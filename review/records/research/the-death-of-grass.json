@@ -1,0 +1,30 @@
+{
+  "id": "the-death-of-grass",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, The Death of Grass, by Michael Joseph, London, in 1956, in its 'Novels of Tomorrow' series, with a jacket by Trevor Denning. It appeared in the US as No Blade of Grass (Simon and Schuster, New York, 1957) and was serialized under that title in The Saturday Evening Post.",
+  "firstEdition": { "publisher": "Michael Joseph", "place": "London", "year": 1956 },
+  "authors": [
+    { "id": "john-christopher", "name": "John Christopher", "nameOriginal": null, "born": 1922, "died": 2012, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A virus that first destroys rice in East Asia mutates and kills wheat, barley and every other grass, bringing famine to Europe and Asia. Warned by his civil-servant friend Roger Buckley that the government will bomb the cities, the engineer John Custance flees London with both families for a remote Westmorland valley where his brother farms. The gunsmith Pirrie joins them, and as England falls into lawlessness the group kills and steals to survive, shedding its old morals and gathering followers. At the valley the brother will admit only John's family; Pirrie stops John going in alone, the group storms the valley, Pirrie and the brother die, and John becomes its master.",
+  "readings": "The SFE sees Christopher as John Wyndham's 'rival and successor' among British disaster novelists, but where Wyndham's 'middle-class indomitability' promises that the crisis will be overcome, his characters live in 'a darker, less secure universe'. Here Custance's personality hardens and decays in an 'ominous Cain and Abel scenario' with his brother: a bleak, unconsoling catastrophe.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Christopher, John\"", "url": "https://sf-encyclopedia.com/entry/christopher_john" },
+    { "label": "Wikipedia, The Death of Grass", "url": "https://en.wikipedia.org/wiki/The_Death_of_Grass", "note": "Plot with ending; US title and Saturday Evening Post serial; Penguin 2009 edition with Robert Macfarlane's introduction." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheDeathOfGrass.jpg",
+    "edition": "Michael Joseph, London, 1956",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), the article's infobox image, captioned 'First edition' and described as the 1st-edition front cover; jacket art by Trevor Denning per the SFE (the file page names no artist). Licence would be 'citation'. A Wikimedia Commons search found no image of any edition."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE and Wikipedia. Wikipedia mentions a Saturday Evening Post serial without a date; the SFE records no serialization; the US serial is taken here as following the 1956 London book, so it does not change the year. sfadb's author page has no entry for the novel (its only award line is a 1966 Nebula nomination for another story). The final clause of the readings ('bleak, unconsoling') is the coder-facing summary of the SFE's contrast, not SFE wording. Neither source names John's brother (David in the novel) or says what becomes of Roger Buckley."
+}

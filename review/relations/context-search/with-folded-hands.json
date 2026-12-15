@@ -1,0 +1,23 @@
+{
+  "work": "with-folded-hands",
+  "relations": [
+    {
+      "source": "with-folded-hands",
+      "target": "the-humanoids",
+      "type": "continuation",
+      "evidence": "documented",
+      "strength": 3,
+      "description": "Williamson's novel, serialized as '...And Searching Mind' (1948), is set some 90 years after the novelette and reprises its humanoids and Prime Directive, renaming the inventor Sledge as Mansfield; Wikipedia calls it a sequel in one article and a novel-length rewrite in the other.",
+      "sources": [
+        { "label": "Wikipedia (en): The Humanoids", "url": "https://en.wikipedia.org/wiki/The_Humanoids", "note": "Says the novel 'was in fact a sequel to an earlier novelette', set some 90 years after its events, with the inventor Sledge renamed Mansfield." },
+        { "label": "Wikipedia (en): With Folded Hands", "url": "https://en.wikipedia.org/wiki/With_Folded_Hands", "note": "Calls The Humanoids a 'novel-length rewrite' that changed the setting and inventor, its ending reworked at Campbell's request." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (en): With Folded Hands", "url": "https://en.wikipedia.org/wiki/With_Folded_Hands" },
+    { "label": "Wikipedia (en): The Humanoids", "url": "https://en.wikipedia.org/wiki/The_Humanoids" },
+    { "label": "Web search: \"With Folded Hands\" Williamson response to Asimov Three Laws influenced later story", "url": "https://www.google.com/search?q=%22With+Folded+Hands%22+Williamson+response+to+Asimov+Three+Laws" }
+  ],
+  "notes": "Same author: neither work has a series record in data/works, so the link is recorded here as a continuation; drop it if a Humanoids series record is added. A link to Asimov's robot stories (I, Robot) is often suggested, but no source found states that Williamson wrote it as a reply: Wikipedia ties its origin to Hiroshima and Nagasaki; one blog says the intent is unclear; a Substack essay only contrasts it with Asimov's 'That Thou Art Mindful of Him'. Not recorded. Williamson's own sequel The Humanoid Touch (1980) is not in the index. SFE not tried (HTTP 429 earlier in the batch)."
+}

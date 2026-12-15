@@ -1,0 +1,268 @@
+{
+  "coder": "ctl-26",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "escape orbit|white",
+      "title": "The Escape Orbit",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"White, James\"", "url": "https://sf-encyclopedia.com/entry/white_james" },
+        { "label": "Wikipedia, \"The Escape Orbit\"", "url": "https://en.wikipedia.org/wiki/The_Escape_Orbit" }
+      ],
+      "notes": "Both pages are thin; the escape succeeds, so horizon +1, and the prisoners' faction-ridden community on a low-tech prison world gives society -1."
+    },
+    {
+      "key": "star light|clement",
+      "title": "Star Light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Star Light (novel)\"", "url": "https://en.wikipedia.org/wiki/Star_Light_(novel)" }
+      ],
+      "notes": "Hard-science puzzle of Dhrawn's water-ammonia chemistry; the Mesklinites' covert bid for independence from their human employers ends with the Hoffmans quietly helping them, so horizon +1."
+    },
+    {
+      "key": "funeral for the eyes of fire|bishop",
+      "title": "A Funeral for the Eyes of Fire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Bishop, Michael\"", "url": "https://sf-encyclopedia.com/entry/bishop_michael" },
+        { "label": "Science Fiction Ruminations, review (2014)", "url": "https://sciencefictionruminations.com/2014/01/08/book-review-a-funeral-for-the-eyes-of-fire-michael-bishop-1975/" },
+        { "label": "The Eclectic Theist, review (2022)", "url": "https://eclectictheist.wordpress.com/2022/01/18/fftef/" }
+      ],
+      "notes": "No English Wikipedia article and no page found tells the ending (the forced relocation of the religious Ouemartsee), so horizon stays 0."
+    },
+    {
+      "key": "juniper time|wilhelm",
+      "title": "Juniper Time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Wilhelm, Kate\"", "url": "https://sf-encyclopedia.com/entry/wilhelm_kate" },
+        { "label": "Science Fiction Ruminations, review (2014)", "url": "https://sciencefictionruminations.com/2014/04/11/book-review-juniper-time-kate-wilhelm-1979/" },
+        { "label": "James Nicoll Reviews, \"Out of the Sky\" (2023)", "url": "https://jamesdavisnicoll.com/review/out-of-the-sky" }
+      ],
+      "notes": "The drought reads as a natural cycle to be adapted to rather than a pure threat, so novum -1 rather than -2; Jean ends asserting her own course and survival stays possible, so horizon +1; whether the alien message is real is left unsettled in the pages read."
+    },
+    {
+      "key": "cuckoo s egg|cherryh",
+      "title": "Cuckoo's Egg",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Cuckoo's Egg (novel)\"", "url": "https://en.wikipedia.org/wiki/Cuckoo%27s_Egg_(novel)" }
+      ],
+      "notes": "Contact told from the alien side, with a cloned human raised as envoy; he accepts his origins and sends the first greeting, so horizon +1."
+    },
+    {
+      "key": "only begotten daughter|morrow",
+      "title": "Only Begotten Daughter",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: theological satire about God's daughter, with miracles, Satan and Hell",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Only Begotten Daughter\"", "url": "https://en.wikipedia.org/wiki/Only_Begotten_Daughter" }
+      ],
+      "notes": "The sperm-bank conception is called 'inverse parthenogenesis' in passing, but the book frames it as an immaculate conception; it won the World Fantasy Award."
+    },
+    {
+      "key": "metropolitan|williams",
+      "title": "Metropolitan",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Williams, Walter Jon\"", "url": "https://sf-encyclopedia.com/entry/williams_walter_jon" },
+        { "label": "Wikipedia, \"Metropolitan (novel)\"", "url": "https://en.wikipedia.org/wiki/Metropolitan_(novel)" }
+      ],
+      "notes": "Plasm, an energy drawn from the geometry of buildings and sold by a utility, works as magic in a world-city under an artificial Shield; SFE calls the city dystopian, kept at -1 because governments range from democratic to authoritarian; the revolt succeeds and Aiah leaves to join it, horizon +1."
+    },
+    {
+      "key": "harry potter and the prisoner of azkaban|rowling",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: school of wizardry, with magical time travel",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Harry Potter and the Prisoner of Azkaban\"", "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "chindi|mcdevitt",
+      "title": "Chindi",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Chindi (novel)\"", "url": "https://en.wikipedia.org/wiki/Chindi_(novel)" },
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Worlds Without End, reader review", "url": "https://worldswithoutend.com/novel_review.asp?ID=14203" },
+        { "label": "Kirkus Reviews, \"Chindi\"", "url": "https://www.kirkusreviews.com/book-reviews/jack-mcdevitt/chindi/" }
+      ],
+      "notes": "None of the pages read tells the ending (Kirkus only calls it 'cliffhanging'), so horizon stays 0."
+    },
+    {
+      "key": "rainbows end|vinge",
+      "title": "Rainbows End",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Rainbows End (Vinge novel)\"", "url": "https://en.wikipedia.org/wiki/Rainbows_End_(Vinge_novel)" },
+        { "label": "SFE, entry \"Vinge, Vernor\"", "url": "https://sf-encyclopedia.com/entry/vinge_vernor" },
+        { "label": "Bryan Alexander, \"Reading Rainbows End: the conclusion\"", "url": "https://tagteam.harvard.edu/hub_feeds/2022/feed_items/2255175" }
+      ],
+      "notes": "Pervasive augmented reality shown with relish but with a mind-control plot and the destructive Librareome as costs, so novum +1; the plot is foiled while Rabbit, Gaz and Robert's arc stay unresolved, so horizon 0 (open)."
+    },
+    {
+      "key": "echo|mcdevitt",
+      "title": "Echo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Steven H. Silver, review of Echo", "url": "https://stevenhsilver.com/echo.html" },
+        { "label": "At Boundary's Edge, review (2026)", "url": "https://atboundarysedge.com/2026/04/05/book-review-echo-by-jack-mcdevitt/" }
+      ],
+      "notes": "No Wikipedia article; an SF mystery about whether Tuttle found aliens, kept in rather than boundary 'mystery' because the mystery is the novum itself; no page read tells the reveal, so horizon stays 0."
+    }
+  ]
+}

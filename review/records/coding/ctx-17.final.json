@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-moon-and-the-sun",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "terrestrial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "alternate-history",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        },
+        {
+          "code": "language-communication",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept alternate-history (B, C); dropped otherness (A); kept love-desire (B, C)"
+    }
+  ]
+}

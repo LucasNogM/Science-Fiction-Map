@@ -1,0 +1,42 @@
+{
+  "id": "first-contact",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science-Fiction, May 1945, as by Murray Leinster (the pen name of William Fitzgerald Jenkins). It was reprinted in many anthologies, among them The Science Fiction Hall of Fame, Volume One (1970), and in the collections The Best of Murray Leinster (Del Rey, 1978) and First Contacts: The Essential Murray Leinster (NESFA, 1998).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "murray-leinster", "name": "Murray Leinster", "nameOriginal": null, "born": 1896, "died": 1975, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novelette", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Murray Leinster", "url": "https://www.sfadb.com/Murray_Leinster" }, "note": "The 1946 Retro Hugo, presented at L.A.con III in 1996." }
+  ],
+  "synopsis": "Near the Crab Nebula, the human exploration ship Llanvabon meets an alien ship, the first ever encountered. Both crews see the same deadlock at once: neither dares go home while the other might follow it and learn where its world lies, and neither can trust the other not to attack. The ships lie side by side while the crews talk through an improvised code; the aliens are bipeds who see by infrared and speak by microwave. The young officer Tommy Dort makes friends with his counterpart, whom he calls Buck, though Buck tells him it is too bad they must kill each other. Tommy finds a way out: he and the captain board the alien ship wearing suits rigged to explode, and propose that the crews swap ships, each first stripping its own of anything that could lead to its home. The aliens collapse in their version of laughter: they had been about to propose the same plan. The exchange is made, each side gaining the other's technology and its library of fiction, and the ships part, agreeing to meet there again. Tommy is sure the two races will get along: he and Buck had traded dirty jokes.",
+  "readings": "The SFE calls it 'perhaps the best known' of first-contact stories and reads it as posing 'the problem of contact as a puzzle grounded in mutual suspicion and Paranoia, eventually short-circuited by a gimmick solution'. That premise drew a direct answer from Ivan Yefremov, whose 'Cor Serpentis' (1959) argues that any society advanced enough to build starships must have outgrown 'such unworthy suspicions', which it ascribes to the taint of capitalism. Robert Silverberg (2009) credits the story with one of the first, if not the first, universal translators in the genre, and John W. Taylor (1990) treated its style as typical of the Golden Age. Its attitude is wary rather than alarmed: the alien is a mirror of human caution, and the ending is hopeful, with mutual trust reached through ingenuity and shared humour.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"First Contact\"", "url": "https://sf-encyclopedia.com/entry/first_contact" },
+    { "label": "Wikipedia, First Contact (novelette)", "url": "https://en.wikipedia.org/wiki/First_Contact_(novelette)", "note": "Plot, radio adaptations, Silverberg (2009) on the universal translator, Taylor (1990), and the 2000 Paramount suit." },
+    { "label": "Wikipedia, Murray Leinster", "url": "https://en.wikipedia.org/wiki/Murray_Leinster", "note": "Real name and dates." }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:First_Contact_(novelette)_cover.jpg",
+    "edition": "Astounding Science-Fiction, May 1945 (Street & Smith, New York), cover by William Timmins",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use, 267 x 371 px), the article's infobox image, described as 'Astounding cover, May 1945' and credited to Astounding Stories/William Timmins, from sfcovers.net. Commons has no Astounding category for 1945."
+  },
+  "relationLeads": [
+    {
+      "work": "Cor Serpentis (Ivan Yefremov, 1959)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "Written in direct response to Leinster, Ivan Yefremov's 'Cor Serpentis' (1959; trans 1961 as title story of The Heart of the Serpent, anth 1961 Moscow, ed anon) argues that any society sufficiently advanced to have developed Starships must be sufficiently mature to have outgrown such unworthy suspicions (ascribed to the tainting influence of capitalism) and to deduce that another such society will have attained at least equal maturity.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"First Contact\"", "url": "https://sf-encyclopedia.com/entry/first_contact", "note": "The quote joins six verbatim fragments returned separately, with link markup removed. The Russian title is 'Сердце Змеи' (Serdtse Zmei)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, magazine and author agree in the SFE and Wikipedia; Wikipedia and sfadb call it a novelette, within the corpus 'short-story' format. The SFE author entry (Leinster) returned HTTP 429 and was not read; dates and real name come from Wikipedia. The first book appearance was not established: it is not in the Shasta collection Sidewise in Time (1950), and the earliest collection named by Wikipedia is The Best of Murray Leinster (1978); earlier anthology reprints are likely. firstEdition is null because the story never had a book of its own. The SFWA Hall of Fame selection is a reference list, not an award. Radio adaptations (1951, 1955, 1958) and the Star Trek trademark suit are not recorded as relations."
+}

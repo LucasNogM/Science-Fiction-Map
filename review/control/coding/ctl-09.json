@@ -1,0 +1,351 @@
+{
+  "coder": "ctl-09",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "deathworld|harrison",
+      "title": "Deathworld",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Deathworld\"", "url": "https://en.wikipedia.org/wiki/Deathworld" }
+      ],
+      "notes": "The psionic biosphere turns lethal in answer to the city's aggression; Jason brokers coexistence, the old city fades and adapters become 'Pyrrans', so horizon +1 (conservative over +2)."
+    },
+    {
+      "key": "too many magicians|garrett",
+      "title": "Too Many Magicians",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Garrett, Randall\"", "url": "https://sf-encyclopedia.com/entry/garrett_randall" },
+        { "label": "Wikipedia, \"Too Many Magicians\"", "url": "https://en.wikipedia.org/wiki/Too_Many_Magicians" }
+      ],
+      "notes": "Alternate Plantagenet empire where magic works by Frazerian laws studied scientifically (SFE: science fantasy); also a locked-room mystery, so 'mystery' was the other kind; ending not found, horizon kept at 0."
+    },
+    {
+      "key": "margaret and i|wilhelm",
+      "title": "Margaret and I",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [
+        "expanded-consciousness: a scientific discovery of altered or expanded states of consciousness (here a dead physicist's secret research), which psi-powers only approximates"
+      ],
+      "sources": [
+        { "label": "SFE, entry \"Wilhelm, Kate\"", "url": "https://sf-encyclopedia.com/entry/wilhelm_kate" },
+        { "label": "Science Fiction Ruminations, \"Book Review: Margaret and I\"", "url": "https://sciencefictionruminations.com/2014/03/02/book-review-margaret-and-i-kate-wilhelm-1971/" },
+        { "label": "Science Fiction Ruminations, \"Guest Post: Margaret and I\"", "url": "https://sciencefictionruminations.com/2015/05/03/guest-post-margaret-and-i-kate-wilhelm-1971/" }
+      ],
+      "notes": "Psychological novel narrated by Margaret's unconscious, with near-future political crisis and research into expanded consciousness serving as metaphor (boundary 'other'; no Wikipedia article); neither review gives the ending, so horizon 0."
+    },
+    {
+      "key": "islands|randall",
+      "title": "Islands",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Randall, Marta\"", "url": "https://sf-encyclopedia.com/entry/randall_marta" },
+        { "label": "SFE, entry \"Islands\"", "url": "https://sf-encyclopedia.com/entry/islands" },
+        { "label": "Lulu, publisher's description of \"Islands\" (via search)", "url": "https://www.lulu.com/shop/marta-randall/islands/paperback/product-24006285.html" }
+      ],
+      "notes": "The only mortal in a world of medically immortal, souvenir-hunting people turns to archaeology in drowned ruins and makes a find that lets her transcend her corporeal life (SFE), so horizon +1; society 0 over -1 as the sources only hint at the immortals' shallowness."
+    },
+    {
+      "key": "vampire tapestry|charnas",
+      "title": "The Vampire Tapestry",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "exclusion": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Vampire Tapestry\"", "url": "https://en.wikipedia.org/wiki/The_Vampire_Tapestry" }
+      ],
+      "notes": "Weyland is a biological, long-lived predator species, not a supernatural vampire, so horror with an SF basis; he is both threat and sympathetic figure (novum 0 over -1) and ends by retreating into hibernation, an open, cyclical close."
+    },
+    {
+      "key": "this is the way the world ends|morrow",
+      "title": "This Is the Way the World Ends",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "exclusion": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "satirizes" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "war-violence", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"This Is the Way the World Ends (novel)\"", "url": "https://en.wikipedia.org/wiki/This_Is_the_Way_the_World_Ends_(novel)" },
+        { "label": "SFE, entry \"Morrow, James\"", "url": "https://sf-encyclopedia.com/entry/morrow_james" },
+        { "label": "EBSCO Research Starters, \"This Is the Way the World Ends by James Morrow\"", "url": "https://www.ebsco.com/research-starters/literature-and-writing/way-world-ends-james-morrow" }
+      ],
+      "notes": "Black satire of deterrence: the ghostly 'unadmitted' and a Nostradamus frame make 'supernatural-frame' the other possible kind; Paxton is convicted of crimes against the future and ends carving humanity's gravestone, so horizon -2."
+    },
+    {
+      "key": "briar rose|yolen",
+      "title": "Briar Rose",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "no novum: realistic Holocaust novel framed by a Sleeping Beauty retelling",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Briar Rose (novel)\"", "url": "https://en.wikipedia.org/wiki/Briar_Rose_(novel)" }
+      ],
+      "notes": "The fairy-tale motifs exist only in the grandmother's story, reshaped from her survival at Chelmno."
+    },
+    {
+      "key": "winter rose|mckillip",
+      "title": "Winter Rose",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: fey magic and a family curse in a rural forest",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Winter Rose (novel)\"", "url": "https://en.wikipedia.org/wiki/Winter_Rose_(novel)" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "storm of swords|martin",
+      "title": "A Storm of Swords",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with magic, dragons and resurrections",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Storm of Swords\"", "url": "https://en.wikipedia.org/wiki/A_Storm_of_Swords" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "down and out in the magic kingdom|doctorow",
+      "title": "Down and Out in the Magic Kingdom",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "conventional" },
+        { "code": "networks-cyberspace", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Down and Out in the Magic Kingdom\"", "url": "https://en.wikipedia.org/wiki/Down_and_Out_in_the_Magic_Kingdom" }
+      ],
+      "notes": "Post-scarcity Bitchun Society with a reputation economy and backups, shown with costs (Whuffie can be bought with murder); Julius regains standing but loses Lil and his friend, and Dan deadheads, so horizon 0 over +1."
+    },
+    {
+      "key": "rollback|sawyer",
+      "title": "Rollback",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Rollback (novel)\"", "url": "https://en.wikipedia.org/wiki/Rollback_(novel)" },
+        { "label": "SFE, entry \"Sawyer, Robert J\"", "url": "https://sf-encyclopedia.com/entry/sawyer_robert_j" },
+        { "label": "Metaphorosis Reviews, \"Rollback – Robert J. Sawyer\"", "url": "https://reviews.metaphorosis.com/?p=794" }
+      ],
+      "notes": "Rejuvenation works for Don but not for Sarah, who must decode the second alien message; no source gives the plot of the ending, but reviews call it 'rushed and wishful' and overly upbeat, so horizon +1."
+    },
+    {
+      "key": "god s war|hurley",
+      "title": "God's War",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Hurley, Kameron\"", "url": "https://sf-encyclopedia.com/entry/hurley_kameron" },
+        { "label": "LitStack, \"LitStack Review: 'God's War' by Kameron Hurley\"", "url": "https://www.litstack.com/gods-war-kameron-hurley/" }
+      ],
+      "notes": "Colony world wrecked by a centuries-long holy war, with insect biotechnology run by pheromone-wielding 'magicians' (read as SF, not magic; no Wikipedia article); SFE calls the matriarchal state a dystopia, but neither page gives the ending, so horizon 0."
+    },
+    {
+      "key": "skin game|butcher",
+      "title": "Skin Game",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: urban fantasy with wizards, fallen angels and a heist in Hades' vault",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Skin Game (novel)\"", "url": "https://en.wikipedia.org/wiki/Skin_Game_(novel)" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "revenant gun|lee",
+      "title": "Revenant Gun",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1 },
+      "proposals": [
+        "consensus-physics: technology whose physical effects depend on a population's shared calendar or belief, so that rule over minds is rule over physics; social-engineering and new-physics each catch half of it"
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Revenant Gun\"", "url": "https://en.wikipedia.org/wiki/Revenant_Gun" },
+        { "label": "SFE, entry \"Lee, Yoon Ha\"", "url": "https://sf-encyclopedia.com/entry/lee_yoon_ha" }
+      ],
+      "notes": "Exotic technology runs on calendar adherence enforced by ritual torture (Wikipedia: science fantasy; SFE: military SF with fantasy elements); Kujen is killed, the sentient moths are freed and Cheris starts over, so horizon +1."
+    },
+    {
+      "key": "legends and lattes|baldree",
+      "title": "Legends & Lattes",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: cozy story of an orc opening a café in a secondary world with magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Legends & Lattes\"", "url": "https://en.wikipedia.org/wiki/Legends_%26_Lattes" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "raven scholar|hodgson",
+      "title": "The Raven Scholar",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary-world succession contest with a cursed blade and supernatural gifts",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Raven Scholar\"", "url": "https://en.wikipedia.org/wiki/The_Raven_Scholar" }
+      ],
+      "notes": ""
+    }
+  ]
+}

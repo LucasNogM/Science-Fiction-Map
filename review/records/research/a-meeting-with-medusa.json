@@ -1,0 +1,35 @@
+{
+  "id": "a-meeting-with-medusa",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Playboy, December 1971, as 'A Meeting with Medusa'. It was collected in Clarke's The Wind from the Sun: Stories of the Space Age (Harcourt Brace Jovanovich, New York, 1972) and first published on its own as one half of a Tor double (Tor, New York, 1988; cover by Vincent Di Fate).",
+  "firstEdition": { "publisher": "Tor", "place": "New York", "year": 1988 },
+  "authors": [
+    { "id": "arthur-c-clarke", "name": "Arthur C. Clarke", "nameOriginal": null, "born": 1917, "died": 2008, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novella", "year": 1972, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" } },
+    { "award": "Locus Award", "category": "Short Fiction", "year": 1972, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" }, "note": "Reader poll without a shortlist; placed 2nd (tie)." },
+    { "award": "Nebula Award", "category": "Novella", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" }, "note": "The SFE and Wikipedia call it the 1972 Nebula (the award's own year label); sfadb dates it 1973, the year presented." },
+    { "award": "Seiun Award", "category": "Foreign Short Story", "year": 1974, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" }, "note": "For the Japanese translation." }
+  ],
+  "synopsis": "Howard Falcon, commander of an experimental giant airship, is gravely injured when it crashes. Years later he leads the first descent into Jupiter's atmosphere in the Kon-Tiki, lifted by a balloon of heated hydrogen. Below the clouds he finds glowing plankton, manta-like creatures a hundred yards across, and the Medusa, a jellyfish-like giant a mile wide on which the mantas seem to prey. When the Medusa takes an interest in his craft, Falcon fires his reserve power and escapes upward. Back home, he is revealed to be largely prosthetic: a cyborg, faster and hardier than any human and fit to range further into space, but cut off from his own kind.",
+  "readings": "The SFE counts it, with 'Sunjammer', among the two most interesting stories of Clarke's later years: 'the story of a Cyborg explorer meeting Alien life in the atmosphere of Jupiter', which won the Nebula for best novella.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c" },
+    { "label": "Wikipedia, A Meeting with Medusa", "url": "https://en.wikipedia.org/wiki/A_Meeting_with_Medusa" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:AMeetingwithMedusa.jpg",
+    "edition": "A paperback edition, publisher and year not stated (possibly the Tor double, New York, 1988)",
+    "isFirstEdition": false,
+    "notes": "The protocol wants the cover of Playboy, December 1971, where the story first appeared; no image of that issue was found on Commons, and none is in the Wikipedia article. The candidate is the infobox image, captioned 'Cover to a paperback version': a non-free English Wikipedia file (200 x 330 px) from the uploader's library, with no edition named; it needs a look to identify the edition. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year (Playboy, December 1971), author, title and novella form agree in the SFE, Wikipedia and sfadb (novella categories). firstEdition is the 1988 Tor double: the SFE lists it as 'chap dos' in the text and 'pb' in the bibliography, without naming the other half; the story's first book appearance was the collection The Wind from the Sun (1972). The synopsis follows Wikipedia, which does not quote the closing passage; the SFE adds nothing on the plot."
+}

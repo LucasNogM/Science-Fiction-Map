@@ -1,0 +1,75 @@
+{
+  "id": "niels-klim",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "country",
+        "corpus": "DK",
+        "found": "DE (first published in Germany, per the English Wikipedia)",
+        "source": {
+          "label": "Wikipedia (en), Niels Klim's Underground Travels",
+          "url": "https://en.wikipedia.org/wiki/Niels_Klim%27s_Underground_Travels",
+          "note": "Wikipedia: 'Holberg knew that the satirical content of the novel would cause an uproar in Denmark-Norway, so the book was first published in Germany, in Latin.' The SFE instead gives the 1741 first edition as Copenhagen, imprint 'Hafniae & Lipsiae', Sumptibus Jacobi Preussii, adding that the same firm may have issued a Leipzig edition at about the same time; its infobox and the Danish Wikipedia give Denmark-Norway. The joint Copenhagen-Leipzig imprint supports DK; a reviewer should decide."
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in Latin in 1741 as Nicolai Klimii iter subterraneum, under the imprint 'Hafniae & Lipsiae' (Copenhagen and Leipzig), at the expense of Jacob Preuss; Dutch, French, German and Danish translations followed the same year and an English one in 1742. An expanded revision appeared in 1745.",
+  "firstEdition": { "publisher": "Jacob Preuss", "place": "Copenhagen and Leipzig", "year": 1741 },
+  "authors": [
+    { "id": "ludvig-holberg", "name": "Ludvig Holberg", "nameOriginal": null, "born": 1684, "died": 1754, "country": "DK", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Niels Klim, a poor student newly graduated from Copenhagen, returns to Bergen and, exploring a cave that breathes warm air, falls through it into a hollow Earth, where a tiny inner sun is circled by the planet Nazar. After drifting in orbit and fighting a griffin, he lands on Nazar, a world of intelligent walking trees. In Potu, whose slow-thinking people distrust quick minds, his fast learning counts against him and he is made a mere courier for his long legs. Touring the lands of Nazar, each a satire of European customs, he proposes that women be barred from high office in Potu and is banished to the inner face of the Earth's crust. There he passes through lands of sentient monkeys and other strange peoples and reaches the Quamites, the only human-looking people below; he gives them weapons, conquers their neighbours, becomes emperor, marries and has a son, but grows tyrannical and is overthrown. Fleeing into a cave, he falls back to the surface near Bergen twelve years after he left, is taken for the Wandering Jew, and settles down as principal of the Bergen school, leaving his story with his friend the mayor, Abelin.",
+  "readings": "The SFE calls it 'a satirical Utopian novel, deriding Holberg's contemporary world', inspired by More's Utopia, Swift's Gulliver's Travels and Montesquieu's Lettres persanes, 'one of the most influential eighteenth-century works of Proto SF Satire' and one of the first fictional uses of Halley's hollow Earth; it was judged 'dangerously radical in Denmark'. Wikipedia lists its targets as philosophy, religion, government, science, morals and the equality of the sexes, seen through a newcomer to utopian societies, and notes the pretence of a true account backed by Pliny. The Danish Wikipedia stresses that the strange societies let Holberg mock his contemporaries without punishment (cf. Søren Peter Hansen, 'Modern thoughts disguised as ancient genres', 2008). The satire falls on Klim himself, whose European prejudice and imperial ambition end in his fall.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Holberg, Ludvig\"", "url": "https://sf-encyclopedia.com/entry/holberg_ludvig" },
+    { "label": "Wikipedia (da), Niels Klims underjordiske Rejse", "url": "https://da.wikipedia.org/wiki/Niels_Klims_underjordiske_Rejse" },
+    { "label": "Wikipedia (en), Niels Klim's Underground Travels", "url": "https://en.wikipedia.org/wiki/Niels_Klim%27s_Underground_Travels" }
+  ],
+  "coverCandidate": {
+    "kind": "frontispiece",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Nicolaus_Klimius_imperator_subterraneus.jpg",
+    "edition": "Jacob Preuss, Copenhagen and Leipzig, 1741",
+    "isFirstEdition": true,
+    "notes": "Commons file, 1,812 x 3,142 px, public domain, described in Latin as an illustration 'ex editione anni 1741', from the Internet Archive scan nicolaiklimiiite00holb; a full-page portrait of Klim as 'subterranean emperor', very probably the frontispiece, though the page does not say so. Used on several Wikipedias. Alternatives: File:Nicolai_klimii_iter1.jpg (folding map 'tabula mundi subterranei', same 1741 scan, p. 380). The English and Danish infobox image File:Niels_klim_illustration_førsteudgave.jpg is an 1886 wood engraving by H. P. Hansen from Illustreret Dansk Litteraturhistorie, not from the 1741 book; the Commons DjVu scan of the Latin text is the 1754 third edition. No title page of the 1741 edition was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "This is a satirical Utopian novel, deriding Holberg's contemporary world and inspired primarily by Thomas More's Utopia",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Holberg, Ludvig\"", "url": "https://sf-encyclopedia.com/entry/holberg_ludvig" }
+    },
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "... inspired primarily by Thomas More's Utopia (Part 2 1516 in Latin; both parts 1551 in English), Jonathan Swift's Gulliver's Travels (1726; rev 1735), ...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Holberg, Ludvig\"", "url": "https://sf-encyclopedia.com/entry/holberg_ludvig" }
+    },
+    {
+      "work": "Lettres persanes (Montesquieu, 1721)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "... and the Lettres persanes (1721) of Montesquieu (1689-1755).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Holberg, Ludvig\"", "url": "https://sf-encyclopedia.com/entry/holberg_ludvig", "note": "End of the same sentence as the More and Swift leads." }
+    },
+    {
+      "work": "Improbable Fables, or a Journey to the Center of the Earth (Faddei Bulgarin, 1825)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The novel was a model for the satirical allegory Improbable Fables, or a Jorney to the Center of the Earth by Russian writer Faddei Bulgarin.",
+      "source": { "label": "Wikipedia (en), Niels Klim's Underground Travels", "url": "https://en.wikipedia.org/wiki/Niels_Klim%27s_Underground_Travels", "note": "The year of Bulgarin's work (1825) is not given by the source; 'Jorney' is the source's spelling." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, title and Latin original agree in the SFE, both Wikipedias and the Commons scans; the place of first publication is in doubt (see the correction: Copenhagen-Leipzig imprint per the SFE, Germany per the English Wikipedia). Author: born Bergen 3 December 1684, died Copenhagen 28 January 1754 (SFE); country DK as the corpus and SFE treat him as Danish, though he was born in Norway (then Denmark-Norway), so NO is arguable. The Wikipedia statement that the work 'is referenced in Poe's \"The Fall of the House of Usher\"' (a book on Usher's shelf) was not recorded as a lead, being a mention rather than an influence. Adaptations: Hans Scherfig's comic (1955-1956, book 1961) and the 1984 DR television series."
+}

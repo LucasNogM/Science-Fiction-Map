@@ -1,0 +1,45 @@
+{
+  "id": "the-girl-who-was-plugged-in",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in New Dimensions 3, an original anthology edited by Robert Silverberg (Nelson Doubleday, for the Science Fiction Book Club, Garden City, New York, October 1973); Signet reprinted the anthology in paperback as New Dimensions III in February 1974. Its first publication on its own was as a Tor double (back-to-back paperback), New York, 1989.",
+  "firstEdition": { "publisher": "Tor Books", "place": "New York", "year": 1989 },
+  "authors": [
+    { "id": "james-tiptree-jr", "name": "James Tiptree Jr.", "nameOriginal": null, "born": 1915, "died": 1987, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novella", "year": 1974, "result": "winner", "source": { "label": "The Science Fiction Awards Database, James Tiptree Jr.", "url": "https://www.sfadb.com/James_Tiptree_Jr" } },
+    { "award": "Nebula Award", "category": "Novelette", "year": 1974, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, James Tiptree Jr.", "url": "https://www.sfadb.com/James_Tiptree_Jr" } },
+    { "award": "Locus Award", "category": "Short Fiction", "year": 1974, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, James Tiptree Jr.", "url": "https://www.sfadb.com/James_Tiptree_Jr" }, "note": "Fourth place in the Locus poll." },
+    { "award": "Jupiter Award", "category": "Novelette", "year": 1974, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, James Tiptree Jr.", "url": "https://www.sfadb.com/James_Tiptree_Jr" } }
+  ],
+  "synopsis": "In a near future where advertising is banned, corporations sell their products through manufactured celebrities who are seen using them. P. Burke, seventeen and disfigured by a pituitary disease, is shunned by everyone and tries to kill herself. The corporation GTX recruits her as a 'remote operator': from a cabinet in a laboratory, wired into a console, she lives through Delphi, a beautiful fifteen-year-old body grown without a working brain. Delphi becomes an overnight media sensation and tours the world, quietly promoting GTX products, while P. Burke lies in the lab, happy only through her. Paul Isham, the rebellious son of a GTX executive, falls in love with Delphi on the set of a soap opera, and P. Burke loves him back but cannot tell him the truth. When Paul learns part of it, he takes Delphi for an ordinary girl enslaved by implants, breaks into the laboratory and finds a misshapen woman connected to machines; in rage and confusion he rips out her wires, killing her. Delphi remains biologically alive and is given to another operator.",
+  "readings": "Critics read the story as a satire of consumer capitalism, celebrity and the commodified female body. Heather J. Hicks (1996) notes that P. Burke 'welcomes the chance to shed the ignominious flesh and bone' and that Delphi's body becomes 'synonym with the products she advertises', and reads P. Burke as a figure of Alice Sheldon herself; Veronica Hollinger (1999) treats gender as performance ('P. Burke is the actor and Delphi is her role'). Scott Bukatman (1993) reads being 'plugged in' as being plugged into male definitions of femininity, and the fusion with the machine as a defeat, 'as opposed to the romanticized approach of cyberpunk'. Lindsey Dolich Felt calls it a 'proto-cyberpunk novella' and reads its disabled heroine through 'error and noise'. Its outlook is dystopian and bitter.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Tiptree, James Jr\"", "url": "https://sf-encyclopedia.com/entry/tiptree_james_jr", "note": "Author's dates; first Hugo; bibliography (New Dimensions 3, 1973; Tor, New York, 1989, cover by Peter Gudynas)." },
+    { "label": "Wikipedia (en), \"The Girl Who Was Plugged In\"", "url": "https://en.wikipedia.org/wiki/The_Girl_Who_Was_Plugged_In", "note": "Plot; readings by Hicks (1996), Hollinger (1999), Stevenson (2007) and Bukatman (1993); adaptations." },
+    { "label": "Lindsey Dolich Felt, \"Cyberpunk's Other Hackers: The Girls Who Were Plugged In\", Catalyst: Feminism, Theory, Technoscience", "url": "https://interaccess.org/tf-readings/cyberpunks-other-hackers-the-girls-who-were-plugged-in", "note": "Abstract only; year of the article not shown." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:New_Dimensions_3.jpg",
+    "edition": "New Dimensions 3, ed. Robert Silverberg, Nelson Doubleday (Science Fiction Book Club), Garden City, New York, 1973 (cover by Dennis Anderson)",
+    "isFirstEdition": true,
+    "notes": "The anthology in which the story first appeared; non-free file on English Wikipedia (fair use), captioned 'Cover of first edition' in the New Dimensions 3 article, source ISFDB. The story's own article shows instead the 1989 Tor double (File:The_Girl_Who_Was_Plugged_In.jpg, 'first standalone publication', cover credited to Peter Gudynas), not the first appearance. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "Weird Romance: Two One-Act Musicals of Speculative Fiction (Alan Menken, David Spencer and Alan Brennert, 1992)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "[The story was adapted] as the first act of \"Weird Romance: Two One-Act Musicals of Speculative Fiction\"",
+      "source": { "label": "Wikipedia (en), \"The Girl Who Was Plugged In\"", "url": "https://en.wikipedia.org/wiki/The_Girl_Who_Was_Plugged_In", "note": "Off-Broadway musical with music by Alan Menken; a stage adaptation, recorded as rewriting for want of an adaptation type. Co-authors from memory, not checked. The story was also filmed for television (Welcome to Paradox, 1998)." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, venue and author agree in SFE (New Dimensions 3, 1973; 'her first Hugo'), Wikipedia (New Dimensions 3, Doubleday, October 1973) and sfadb (all awards credited to New Dimensions 3). Format is in conflict: SFE and Wikipedia call it a novella and the Hugo placed it in that category, but the Nebula and Jupiter awards classed it as a novelette and sfadb lists it among its top novelettes; under the protocol's thresholds a novelette would be a short story. No word count was found to settle it, so no correction is made and confidence is medium. firstEdition is the 1989 Tor double (SFE: novella chapbook, Tor, New York, 1989), its first book on its own though shared with another work; null would also be defensible. Alice Bradley Sheldon was born Alice Hastings Bradley in Chicago on 24 August 1915 and died in McLean, Virginia, on 19 May 1987 (SFE, Wikipedia); she wrote as James Tiptree Jr. from 1967 and was publicly identified as a woman in 1977. A film by Jennifer Kent, with Sophie Thatcher, was announced in 2026."
+}

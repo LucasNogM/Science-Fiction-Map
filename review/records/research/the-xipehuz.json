@@ -1,0 +1,72 @@
+{
+  "id": "the-xipehuz",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in July 1887 in L'Immolation, a volume of five texts issued in Paris by Albert Savine under the joint pseudonym 'J.-H. Rosny', though the elder brother wrote it alone. A separate edition from Savine went on sale in December 1887 with the date 1888 on its cover.",
+  "firstEdition": { "publisher": "Albert Savine", "place": "Paris", "year": 1888 },
+  "authors": [
+    { "id": "j-h-rosny-aine", "name": "J.-H. Rosny aîné", "nameOriginal": null, "born": 1856, "died": 1940, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A modern narrator introduces a text set in the Neolithic Near East among the Zahelals, a nomadic people of about fifty tribes. The Pjehou tribe finds strange living, thinking crystalline forms in a forest clearing; the Xipéhuz kill the warriors who attack them, and the priests answer with sacrifices and mark off their domain. The creatures spread and massacre more tribes; an attempt to burn the forest fails. The sage Bakhoûn, who has left nomadic life and rejects superstition, studies them for years and narrates most of the story: he names them, observes their emotions, reproduction and deaths, finds that they communicate by signs of light, and discovers that the star at the base of each body is vulnerable. With a stronger bow he kills one. More than 100,000 warriors then attack; the Xipéhuz adapt and win the first assault, until Bakhoûn takes command and, with a numerical superiority of about thirty-five to one, exterminates them at heavy cost. He refuses the kingship offered after the victory and, alone at the edge of the forest, mourns the destroyed species, lamenting that fate stained the splendour of life with murder.",
+  "readings": "For the SFE it is a prehistoric tale of an early human society meeting an inimical species, perhaps a case of non-convergent evolution, perhaps aliens, which it exterminates after a savage war. Critics read it above all as a Darwinian 'war of the kingdoms' (guerre des règnes): unlike Wells's Martians, the Xipéhuz are not evil, and the human victory is a matter of survival, not morality; Jean-Marc Gouanvic notes that Rosny accepts their fate as evolutionary necessity while still calling it murder. Christina Lord reads Bakhoûn's final grief as a conflict between sympathy for a thinking species and the will to survive, and Serge Lehman makes Bakhoûn the inventor of the scientific method that saves humanity. Its attitude is sober and elegiac rather than triumphant: the alien is a genuine other, and its destruction is necessary but mourned.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Rosny aîné, J-H\"", "url": "https://sf-encyclopedia.com/entry/rosny_aine_j_h" },
+    { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz" },
+    { "label": "Wikipedia (en), Les Xipéhuz", "url": "https://en.wikipedia.org/wiki/Les_Xipéhuz" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:LesXipéhuz.jpg",
+    "edition": "Mercure de France, Paris, 1910",
+    "isFirstEdition": false,
+    "notes": "Commons file described as the cover of the 1910 edition of Les Xipéhuz (identified as Mercure de France in the French and English Wikipedia infoboxes), sourced from an AbeBooks listing, Public Domain Mark. No image of L'Immolation (Savine, 1887), the book in which the story first appeared, or of the 1887/1888 Savine separate edition was found on Commons (searches 'Xipéhuz' and 'Rosny Immolation'). The earliest revision of the file carried a non-free use rationale, later replaced by the public-domain tag."
+  },
+  "relationLeads": [
+    {
+      "work": "The Death of the Earth (J.-H. Rosny aîné, 1910)",
+      "corpusId": "the-death-of-the-earth",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Il reprend à nouveau ce thème dans son roman post-apocalyptique La Mort de la Terre (1910)",
+      "source": { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz", "note": "The theme is humanity facing self-organizing, intelligent inorganic beings; in La Mort de la Terre the 'Ferromagnétaux' replace humanity." }
+    },
+    {
+      "work": "Les Jours et les Nuits (Alfred Jarry, 1897)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Par ailleurs, l'œuvre a également fait l'objet de nombreux hommages littéraires. [...] Les Jours et les Nuits, roman d'un déserteur paru en 1897",
+      "source": { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz" }
+    },
+    {
+      "work": "La Grande Panne (Théo Varlet, 1930)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Par ailleurs, l'œuvre a également fait l'objet de nombreux hommages littéraires. [...] dans La Grande Panne paru en 1930",
+      "source": { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz" }
+    },
+    {
+      "work": "La Bête hors des âges (Henri Vernes, 1996)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Par ailleurs, l'œuvre a également fait l'objet de nombreux hommages littéraires. [...] au cours d'une aventure de Bob Morane publiée en 1996",
+      "source": { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz", "note": "The title is given in the article's note 75, not in the body text." }
+    },
+    {
+      "work": "La Brigade chimérique (Serge Lehman and Fabrice Colin, 2009)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Lehman and Colin 'témoignent de leur lecture du récit de J.-H. Rosny aîné' by placing a Xipéhuz fossil in the comic.",
+      "source": { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz", "note": "Quote partly paraphrased from the fetched summary; only the phrase in quotation marks is verbatim. Year of the comic (2009-2010) from general knowledge, not from the source." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, author, titles and the first appearance in L'Immolation (1887) agree in the SFE and the French and English Wikipedias. Format is in doubt: the SFE calls it one of Rosny's 'most important novellas' and the English Wikipedia lead says 'novella', while its infobox says 'short story' and the French article 'nouvelle'; no word count was found, so the corpus value short-story was neither confirmed nor corrected. The SFE gives the publisher as 'André Savine'; the French Wikipedia gives Albert Savine, which is the known Paris publisher. The separate edition is dated 1888 on its cover (SFE: 1888) but was on sale in December 1887 (French Wikipedia). Author: born Joseph-Henri-Honoré Boex in Brussels, 17 February 1856, died Paris 15 February 1940 (SFE); the SFE calls him a 'French-speaking Belgian author', but he lived and published in Paris and presided over the Académie Goncourt, so country is set to FR; a reviewer may prefer BE. The only sfadb record (2013 SF&F Translation Award nomination) is for the Wesleyan collection Three Science Fiction Novellas, not for this work. The English Wikipedia article carries a 2026 notice that parts may be machine-generated; it was used only as a secondary check. Not recorded as leads: the French article contrasts the story with Wells's The War of the Worlds and Maupassant's Le Horla, and says Léon Groc and Theodore Sturgeon later depicted thinking minerals of extraterrestrial origin, without claiming influence."
+}

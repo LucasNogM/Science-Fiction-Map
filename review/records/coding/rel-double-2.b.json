@@ -1,0 +1,132 @@
+{
+  "coder": "rel-double-2 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "334",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society -1 rather than -2: critics place it among urban dystopias, but MODICUM's welfare bureaucracy is paternalistic rather than totalizing and its tenants endure and adapt, so the conservative value. Overpopulation (ecological-crisis) and the vetting of childbearing (social-engineering) are background conditions, hence conventional; alternative-society could also be read as subverts, since the book refuses the dystopian plot of revolt or climax."
+    },
+    {
+      "id": "the-shockwave-rider",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "originates" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "networks-cyberspace coded originates for the worm and the hacker who rewrites identities on a data net, the form cyberpunk took up; Gerrold's When HARLIE Was One (1972) already had a self-replicating program, so develops is the alternative. Novum 0 because the net is double-edged (control in the oligarchy's hands, liberation once freed); horizon +1 rather than +2 because the closing plebiscite is left open to the reader."
+    },
+    {
+      "id": "blood-music",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "originates" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "pandemic", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "consciousness", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "nanotechnology (novum): no code covers nanotechnology, the molecular or cellular machines that rebuild bodies and matter (here 'wet' nanotechnology of engineered intelligent cells; also assemblers, grey goo, as in The Diamond Age). genetic-engineering is the nearest code here only because the noocytes are engineered lymphocytes."
+      ],
+      "notes": "genetic-engineering is coded originates for the intelligent engineered cells ('the defining novel of wet nanotechnology', an early biopunk novel), not for genetic engineering as such; pandemic is subverts because SFE calls it 'an ultimately benign Pandemic'. Novum +1 and not ambivalent: the first half reads as body horror, but the work resolves the noocytes into a transcendence in which 'nothing is lost'."
+    },
+    {
+      "id": "replay",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "originates" },
+        { "code": "alternate-history", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in although it won the World Fantasy Award and SFE calls it a time-loop fantasy: the loop is unexplained but never presented as magic (protocol section 3, as with Kindred), and each replay branches an alternate history. time-travel is originates for the 'Replay' trope Broderick credits it with founding (Lupoff's '12:01' is an earlier, slighter loop); cosmic-meaning held at 2 rather than 3 despite the metaphysical readings of Campbell and Berglund."
+    },
+    {
+      "id": "a-deepness-in-the-sky",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is Focus (mind control, social-engineering); novum -1 rather than -2 because the work dwells on Focus's productivity and Pham's temptation to found a lasting empire on it before condemning it as slavery, and contact with the Spiders is presented favourably. Society -1 because the Emergent slave regime is one of several societies shown (Qeng Ho, Spiders); horizon +1 follows the overthrow and Pham's vow, though Gevers reads a balance of hope and gloom (0) and SFE stresses the irony that the survivors head the wrong way."
+    },
+    {
+      "id": "hominids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alternative-society could rival parallel-worlds as the main novum, since the Neanderthal society (Companion implants and alibi archives, sterilization of a criminal's kin, sexes living apart) is the thought experiment; parallel-worlds kept first as the premise and crossing. consciousness (the split traced to the quantum emergence of consciousness, which Babcock calls the underlying theme) is left out at the six-question limit."
+    }
+  ]
+}

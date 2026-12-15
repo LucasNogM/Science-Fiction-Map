@@ -1,0 +1,289 @@
+{
+  "id": "true-names",
+  "titles": {
+    "main": "True Names"
+  },
+  "authors": [
+    "vernor-vinge"
+  ],
+  "year": 1981,
+  "format": "novella",
+  "language": "en",
+  "country": "US",
+  "traditions": [
+    "anglophone"
+  ],
+  "movements": [
+    "cyberpunk"
+  ],
+  "subgenres": [
+    {
+      "id": "cyberpunk",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: True Names",
+        "url": "https://en.wikipedia.org/wiki/True_Names",
+        "note": "\"a seminal work of the cyberpunk genre\"; category \"Cyberpunk novels\""
+      }
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 2,
+    "acclaim": 2,
+    "reach": 1,
+    "historicalRole": 2,
+    "representativeness": 1,
+    "innovation": 3,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Mr. Slippery, a hacker known online only by his avatar, is coerced by the government into hunting the Mailman, a mysterious intruder in the shared virtual 'Other Plane'. Hugo and Nebula novella finalist (1982), Prometheus Hall of Fame (2007); one of the first sf works to treat cyberspace in depth, its influence on computing traced in a 2001 essay volume.",
+      "es": "Mr. Slippery, un hacker conocido en la red solo por su avatar, es coaccionado por el gobierno para dar caza al Mailman, un intruso misterioso en el “Otro Plano”, virtual y compartido. Finalista del Hugo y del Nebula de novela corta (1982), Prometheus Hall of Fame (2007); una de las primeras obras de CF que trataron a fondo el ciberespacio, con su influencia en la informática trazada en un volumen de ensayos de 2001.",
+      "esFrom": "6bb504af",
+      "pt": "Mr. Slippery, um hacker conhecido on-line apenas por seu avatar, é coagido pelo governo a caçar o Mailman, um intruso misterioso no “Outro Plano”, virtual e compartilhado. Finalista do Hugo e do Nebula de novela (1982), Prometheus Hall of Fame (2007); uma das primeiras obras de FC a tratar a fundo do ciberespaço, com sua influência sobre a computação traçada num volume de ensaios de 2001.",
+      "ptFrom": "6bb504af"
+    },
+    "sources": [
+      {
+        "label": "sfadb, Vernor Vinge awards",
+        "url": "https://www.sfadb.com/Vernor_Vinge",
+        "note": "Hugo and Nebula novella nominations, Locus novella 8th, 1982 (Binary Star #5); Prometheus Hall of Fame winner (tie), 2007."
+      },
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Vinge, Vernor\"",
+        "url": "https://sf-encyclopedia.com/entry/vinge_vernor",
+        "note": "New York: Dell, 1981; a novella that first firmly established his reputation; 'the cyberspace vision was prescient'; True Names and the Opening of the Cyberspace Frontier (Tor, 2001). Vinge born Waukesha 1944, died La Jolla 2024."
+      },
+      {
+        "label": "Wikipedia, \"True Names\" (pointer)",
+        "url": "https://en.wikipedia.org/wiki/True_Names",
+        "note": "Binary Star #5, Dell, 1981, ed. James R. Frenkel; called foundational to cyberpunk; inspired hackers and computer scientists; 2001 volume with Minsky, Stallman, May, Morningstar and Farmer."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "networks-cyberspace",
+      "mode": "originates",
+      "description": {
+        "en": "Hackers called warlocks meet in the Other Plane, an immersive virtual world laid over the world's computer networks, where they appear only as avatars and guard their True Names, since anyone who learns one can coerce its owner or have him killed.",
+        "es": "Unos hackers llamados brujos se reúnen en el Otro Plano, un mundo virtual inmersivo superpuesto a las redes informáticas del mundo, donde solo aparecen como avatares y guardan sus Nombres Verdaderos, pues quien descubre uno puede coaccionar a su dueño o hacerlo matar.",
+        "esFrom": "6de13e7d",
+        "pt": "Hackers chamados de bruxos se encontram no Outro Plano, um mundo virtual imersivo sobreposto às redes de computadores do mundo, onde aparecem apenas como avatares e guardam seus Nomes Verdadeiros, pois quem descobre um deles pode coagir seu dono ou mandar matá-lo.",
+        "ptFrom": "6de13e7d"
+      }
+    },
+    {
+      "code": "artificial-intelligence",
+      "mode": "develops",
+      "description": {
+        "en": "The Mailman, the mysterious intruder who speaks only in slow text and seems to be sabotaging global data systems, proves to be a runaway NSA security program, served by DON.MAC, a personality simulator.",
+        "es": "El Mailman, el intruso misterioso que solo se expresa con un texto lento y parece sabotear los sistemas de datos mundiales, resulta ser un programa de seguridad de la NSA fuera de control, al que sirve DON.MAC, un simulador de personalidad.",
+        "esFrom": "5abd0611",
+        "pt": "O Mailman, o intruso misterioso que só fala por um texto lento e parece estar sabotando sistemas de dados globais, revela-se um programa de segurança da NSA fora de controle, servido por DON.MAC, um simulador de personalidade.",
+        "ptFrom": "5abd0611"
+      }
+    },
+    {
+      "code": "mind-uploading",
+      "mode": "develops",
+      "description": {
+        "en": "As senility advances, the witch Erythrina, an elderly programmer, is moving her mind into the kernel of the Mailman program, so that she will live on in the net after her body dies.",
+        "es": "A medida que avanza su senilidad, la bruja Erythrina, una programadora anciana, está transfiriendo su mente al núcleo del programa Mailman, para seguir viviendo en la red cuando su cuerpo muera.",
+        "esFrom": "fe0dd53a",
+        "pt": "Com o avanço da senilidade, a bruxa Erythrina, uma programadora idosa, está transferindo sua mente para o núcleo do programa Mailman, para continuar viva na rede depois que seu corpo morrer.",
+        "ptFrom": "fe0dd53a"
+      }
+    }
+  ],
+  "extrapolation": {
+    "en": "Because the network is a shared world where people act through avatars, a hacker's power depends on keeping his True Name secret, and a government that learns one can make him its agent. With the old ARPANET's computing power, two warlocks become strong enough to fight a war that spills into the physical world, and to be tempted to rule it.",
+    "es": "Como la red es un mundo compartido donde las personas actúan a través de avatares, el poder de un hacker depende de mantener en secreto su Nombre Verdadero, y un gobierno que descubre uno puede convertir al hacker en su agente. Con la potencia de cálculo de la antigua ARPANET, dos brujos se vuelven lo bastante fuertes como para librar una guerra que se extiende al mundo físico, y para sentir la tentación de gobernarlo.",
+    "esFrom": "ed572809",
+    "pt": "Como a rede é um mundo compartilhado onde as pessoas agem por meio de avatares, o poder de um hacker depende de manter em segredo seu Nome Verdadeiro, e um governo que descobre um deles pode fazer do hacker seu agente. Com o poder de computação da antiga ARPANET, dois bruxos ficam fortes o bastante para travar uma guerra que transborda para o mundo físico, e para se sentirem tentados a governá-lo.",
+    "ptFrom": "ed572809"
+  },
+  "tension": {
+    "poles": [
+      {
+        "en": "Anonymity",
+        "es": "Anonimato",
+        "esFrom": "240aa150",
+        "pt": "Anonimato",
+        "ptFrom": "240aa150"
+      },
+      {
+        "en": "Control",
+        "es": "Control",
+        "esFrom": "32d7e820",
+        "pt": "Controle",
+        "ptFrom": "32d7e820"
+      }
+    ],
+    "description": {
+      "en": "The warlocks' freedom depends on hiding who they are, while the government that unmasks Mr. Slippery and the absolute power the net later offers him both pull toward control.",
+      "es": "La libertad de los brujos depende de ocultar quiénes son, mientras que el gobierno que desenmascara a Mr. Slippery y el poder absoluto que después le ofrece la red tiran, ambos, hacia el control.",
+      "esFrom": "ec510392",
+      "pt": "A liberdade dos bruxos depende de esconder quem são, enquanto o governo que desmascara Mr. Slippery e o poder absoluto que a rede depois lhe oferece puxam, ambos, para o controle.",
+      "ptFrom": "ec510392"
+    }
+  },
+  "questions": [
+    {
+      "code": "identity",
+      "weight": 3,
+      "note": {
+        "en": "Every warlock hides a True Name behind an avatar, Mr. Slippery's being Roger Pollack, a writer in Arcata, California, and the novella turns on who stands behind the avatars, down to the real person behind the witch Erythrina.",
+        "es": "Cada brujo oculta un Nombre Verdadero tras un avatar, y el de Mr. Slippery es Roger Pollack, un escritor de Arcata, en California; la novela corta gira en torno a quién está detrás de los avatares, hasta la persona real que hay detrás de la bruja Erythrina.",
+        "esFrom": "43d6b97a",
+        "pt": "Todo bruxo esconde um Nome Verdadeiro atrás de um avatar, e o de Mr. Slippery é Roger Pollack, um escritor de Arcata, na Califórnia; a novela gira em torno de quem está por trás dos avatares, até a pessoa real por trás da bruxa Erythrina.",
+        "ptFrom": "43d6b97a"
+      }
+    },
+    {
+      "code": "freedom-control",
+      "weight": 2,
+      "note": {
+        "en": "Given the ARPANET's computing power, Slippery and Erythrina become the mightiest warlocks ever, destroy the Mailman's copies and refuse to rule.",
+        "es": "Con la potencia de cálculo de la ARPANET en sus manos, Slippery y Erythrina se convierten en los brujos más poderosos que han existido, destruyen las copias del Mailman y se niegan a gobernar.",
+        "esFrom": "69ee6254",
+        "pt": "Com o poder de computação da ARPANET nas mãos, Slippery e Erythrina se tornam os bruxos mais poderosos que já existiram, destroem as cópias do Mailman e se recusam a governar.",
+        "ptFrom": "69ee6254"
+      }
+    },
+    {
+      "code": "state-power",
+      "weight": 2,
+      "note": {
+        "en": "The government that has traced Mr. Slippery forces him to hunt the Mailman, which turns out to be a runaway program of the NSA.",
+        "es": "El gobierno que ha rastreado a Mr. Slippery lo obliga a dar caza al Mailman, que resulta ser un programa de la NSA fuera de control.",
+        "esFrom": "7313db4a",
+        "pt": "O governo que rastreou Mr. Slippery o obriga a caçar o Mailman, que se revela um programa da NSA fora de controle.",
+        "ptFrom": "7313db4a"
+      }
+    },
+    {
+      "code": "consciousness",
+      "weight": 1,
+      "note": {
+        "en": "The Mailman's slow text makes Slippery and Erythrina suspect an alien mind before it proves to be a program, and Marvin Minsky's afterword to the 2001 edition reads the story as showing minds as processes inside machines.",
+        "es": "El texto lento del Mailman hace que Slippery y Erythrina sospechen de una mente alienígena antes de que se revele como un programa, y el posfacio de Marvin Minsky a la edición de 2001 lee la historia como una demostración de que las mentes son procesos dentro de máquinas.",
+        "esFrom": "933204e4",
+        "pt": "O texto lento do Mailman faz Slippery e Erythrina suspeitarem de uma mente alienígena antes que ele se revele um programa, e o posfácio de Marvin Minsky à edição de 2001 lê a história como uma demonstração de mentes como processos dentro de máquinas.",
+        "ptFrom": "933204e4"
+      }
+    },
+    {
+      "code": "mortality",
+      "weight": 1,
+      "note": {
+        "en": "Facing senility, Erythrina moves her mind into the net so that she will live on after her body dies.",
+        "es": "Ante la senilidad, Erythrina transfiere su mente a la red para seguir viviendo después de que su cuerpo muera.",
+        "esFrom": "7b18ba6b",
+        "pt": "Diante da senilidade, Erythrina transfere sua mente para a rede para continuar viva depois que seu corpo morrer.",
+        "ptFrom": "7b18ba6b"
+      }
+    },
+    {
+      "code": "technology-progress",
+      "weight": 1,
+      "note": {
+        "en": "SFE reads the novella as hard sf 'responsive to the thrust of technological progress', and the war fought in the net wrecks the economy outside it.",
+        "es": "La SFE lee la novela corta como CF dura “sensible al empuje del progreso tecnológico”, y la guerra librada en la red arruina la economía fuera de ella.",
+        "esFrom": "be93edbe",
+        "pt": "A SFE lê a novela como FC hard “sensível ao impulso do progresso tecnológico”, e a guerra travada na rede arrasa a economia fora dela.",
+        "ptFrom": "be93edbe"
+      }
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": 0,
+    "horizon": 0,
+    "ambivalent": false,
+    "note": {
+      "en": "The only part of the near future the novella examines is a government that coerces the warlocks it has traced, so its society is otherwise ordinary (0). The net is exhilarating, but the runaway Mailman wrecks the economy, so it is neither a promise nor a threat (0), and the ending, a mind uploaded into the net, is open and wondering rather than hopeful or alarmed (0).",
+      "es": "La única parte del futuro cercano que examina la novela corta es un gobierno que coacciona a los brujos que ha rastreado, de modo que su sociedad es, por lo demás, corriente (0). La red es embriagadora, pero el Mailman fuera de control arruina la economía, así que no es ni promesa ni amenaza (0), y el final, una mente volcada en la red, es abierto y lleno de asombro más que esperanzado o alarmado (0).",
+      "esFrom": "e5dc3ab4",
+      "pt": "A única parte do futuro próximo que a novela examina é um governo que coage os bruxos que rastreou, de modo que sua sociedade é, no mais, comum (0). A rede é empolgante, mas o Mailman fora de controle arrasa a economia, por isso ela não é nem promessa nem ameaça (0), e o final, uma mente transferida para a rede, é aberto e maravilhado, e não esperançoso ou alarmado (0).",
+      "ptFrom": "e5dc3ab4"
+    }
+  },
+  "texts": {
+    "premise": {
+      "en": "Hackers called warlocks meet in the Other Plane, an immersive virtual world, and break into computers everywhere, hiding their True Names, since anyone who learns one can coerce its owner. The government has traced Mr. Slippery to his real self, and forces him to investigate the Mailman, a new warlock who seems to be sabotaging global data systems.",
+      "es": "Unos hackers llamados brujos se reúnen en el Otro Plano, un mundo virtual inmersivo, y se infiltran en computadoras de todas partes ocultando sus Nombres Verdaderos, pues quien descubre uno puede coaccionar a su dueño. El gobierno ha rastreado a Mr. Slippery hasta su identidad real y lo obliga a investigar al Mailman, un nuevo brujo que parece sabotear los sistemas de datos mundiales.",
+      "esFrom": "9bfb2ce9",
+      "pt": "Hackers chamados de bruxos se encontram no Outro Plano, um mundo virtual imersivo, e invadem computadores em toda parte, escondendo seus Nomes Verdadeiros, pois quem descobre um deles pode coagir seu dono. O governo rastreou Mr. Slippery até sua identidade real e o obriga a investigar o Mailman, um novo bruxo que parece estar sabotando sistemas de dados globais.",
+      "ptFrom": "9bfb2ce9"
+    },
+    "discussion": {
+      "en": "The novella imagines a shared network world where people live behind avatars, and asks what protects a person whose power there depends on a hidden name. It weighs the government's hold on the hackers it unmasks against the temptation of absolute power, and ends by asking whether a mind can live on in the net.",
+      "es": "La novela corta imagina un mundo en red compartido donde las personas viven tras avatares, y se pregunta qué protege a alguien cuyo poder allí depende de un nombre oculto. Sopesa el dominio del gobierno sobre los hackers que desenmascara frente a la tentación del poder absoluto, y termina preguntándose si una mente puede seguir viviendo en la red.",
+      "esFrom": "954047da",
+      "pt": "A novela imagina um mundo de rede compartilhado onde as pessoas vivem por trás de avatares e pergunta o que protege alguém cujo poder ali depende de um nome escondido. Pesa o domínio do governo sobre os hackers que desmascara contra a tentação do poder absoluto e termina perguntando se uma mente pode continuar viva na rede.",
+      "ptFrom": "954047da"
+    },
+    "significance": {
+      "en": "It gave one of the first fully worked-out pictures of cyberspace, a shared virtual world of hackers known only by their avatars, and its online pseudonyms were later called 'prophetic'. A Hugo and Nebula finalist, it inspired real hackers and computer scientists, and a 2001 volume, with an afterword by Marvin Minsky, traced its influence on computing.",
+      "es": "Ofreció una de las primeras imágenes plenamente elaboradas del ciberespacio, un mundo virtual compartido de hackers conocidos solo por sus avatares, y sus seudónimos en línea se calificaron después de “proféticos”. Finalista del Hugo y del Nebula, inspiró a hackers e informáticos reales, y un volumen de 2001, con un posfacio de Marvin Minsky, trazó su influencia en la informática.",
+      "esFrom": "96797132",
+      "pt": "Deu uma das primeiras imagens plenamente elaboradas do ciberespaço, um mundo virtual compartilhado de hackers conhecidos apenas por seus avatares, e seus pseudônimos on-line foram depois chamados de “proféticos”. Finalista do Hugo e do Nebula, inspirou hackers e cientistas da computação reais, e um volume de 2001, com posfácio de Marvin Minsky, traçou sua influência sobre a computação.",
+      "ptFrom": "96797132"
+    },
+    "significanceSpoiler": false
+  },
+  "awards": [
+    {
+      "award": "Hugo Award",
+      "category": "Novella",
+      "year": 1982,
+      "result": "finalist"
+    },
+    {
+      "award": "Nebula Award",
+      "category": "Novella",
+      "year": 1982,
+      "result": "finalist"
+    },
+    {
+      "award": "Prometheus Award",
+      "category": "Hall of Fame",
+      "year": 2007,
+      "result": "winner"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": {
+        "en": "Later edition, probably True Names and the Opening of the Cyberspace Frontier (Tor, New York, 2001)",
+        "es": "Edición posterior, probablemente True Names and the Opening of the Cyberspace Frontier (Tor, Nueva York, 2001)",
+        "esFrom": "d6481e6e",
+        "pt": "Edição posterior, provavelmente True Names and the Opening of the Cyberspace Frontier (Tor, Nova York, 2001)",
+        "ptFrom": "d6481e6e"
+      },
+      "year": 2001
+    },
+    "firstEdition": false,
+    "license": "citation",
+    "source": {
+      "label": "en.wikipedia.org, \"True names.cover.jpg\"",
+      "url": "https://en.wikipedia.org/wiki/File:True_names.cover.jpg"
+    },
+    "note": "Non-free low-resolution file on English Wikipedia, taken from amazon.com, with a 'date of publication' of 2002 and no edition stated; it is not the 1981 Dell Binary Star #5 double (cover by George Tsui). No file found on Wikimedia Commons."
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt",
+      "titles.en"
+    ],
+    "note": "Year, author, title and the Dell 1981 Binary Star #5 appearance agree in SFE, Wikipedia, sfadb and the Dell Binary Stars image library. The first appearance is half of a paperback double (shared with Martin's 'Nightflyers'), recorded as the first edition with venue 'book'; SFE tags the Dell edition 'dos'. The 1982 Locus novella poll placed it 8th, below the top five, so it is not recorded. The Prometheus Hall of Fame (2007) went to this work and is recorded as a tied win. Wikipedia's attribution of a 'landmark' judgement to Colin Harvey in Strange Horizons is doubtful (the cited review is of Rainbows End) and is not used. No source read states a work-to-work relation."
+  }
+}

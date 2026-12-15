@@ -1,0 +1,29 @@
+{
+  "id": "of-one-blood",
+  "conflicts": [
+    {
+      "field": "author:pauline-hopkins.died",
+      "corpus": "1930",
+      "decision": "keep",
+      "value": "1930",
+      "reason": "A contemporary notice in The Crisis (1930), quoted by MIT's Black History project, reports that she 'died in Cambridge, Mass., in August', and the Cambridge Historical Society gives August 1930, from burns in a fire at her home; the SFE's '13 August 1940' (which also repeats the day and month as her birth date) is a slip.",
+      "sources": [
+        {
+          "label": "MIT Black History, 'Pauline Elizabeth Hopkins, ca. 1901' (quotes The Crisis, 1930)",
+          "url": "https://blackhistory.mit.edu/archive/pauline-elizabeth-hopkins-ca-1901"
+        },
+        {
+          "label": "Cambridge Historical Society (History Cambridge), 'All About Pauline Elizabeth Hopkins'",
+          "url": "https://historycambridge.org/articles/pauline-hopkins/"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry 'Hopkins, Pauline' (gives 1940, the value rejected)",
+          "url": "https://www.sf-encyclopedia.com/entry/hopkins_pauline_elizabeth"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "Two points were in doubt: Hopkins's death year (SFE 1940, Wikipedia 1930) and the end of the serial (SFE January 1903, Wikipedia November 1903). The death is fixed at August 1930 by a 1930 notice in The Crisis and by the Cambridge Historical Society, so 1930 stands; the serial ran from November 1902 to November 1903 according to the University of Illinois library's Civil War authors collection and the Cambridge Historical Society, against the SFE alone, and no field depends on its end since year 1902 counts from the first installment. The corpus bookYear 1988 is the Schomburg omnibus (The Magazine Novels of Pauline Hopkins), the first appearance in book form; the first separate edition is Washington Square Press, 2004."
+}

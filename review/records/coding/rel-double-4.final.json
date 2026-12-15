@@ -1,0 +1,296 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "gravitys-rainbow",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped extraordinary-invention (C); kept identity (A, B); dropped colonialism-empire (C)"
+    },
+    {
+      "id": "on-wings-of-song",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped mind-uploading (A); kept psi-powers (B, C); dropped evolution-transcendence (A); kept love-desire (A, B); dropped childhood-youth (B); dropped state-power (C); dropped inequality-class (C)"
+    },
+    {
+      "id": "bloodchild",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "subverts"
+        }
+      ],
+      "questions": [
+        {
+          "code": "family-reproduction",
+          "weight": 3
+        },
+        {
+          "code": "embodiment",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "dropped space-colonization (A); dropped alien-worlds (B); kept love-desire (A, C); dropped otherness (B)"
+    },
+    {
+      "id": "the-child-garden",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "collective-minds",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "identity",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "kept good-society (A, C); dropped love-desire (B)"
+    },
+    {
+      "id": "parable-of-the-sower",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "climate-change",
+          "mode": "develops"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept corporate-power (A, B); kept race-racism (A, B); dropped displacement-exile (C); dropped heroism-leadership (C)"
+    },
+    {
+      "id": "air",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "develops"
+        },
+        {
+          "code": "mind-uploading",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "memory",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped identity (A)"
+    }
+  ]
+}

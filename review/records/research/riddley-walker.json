@@ -1,0 +1,104 @@
+{
+  "id": "riddley-walker",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Jonathan Cape, London, on 16 October 1980, 220 pages, with a cover by Mon Mohan; it was not serialized. The US edition followed from Summit Books in 1981, and Indiana University Press issued an expanded edition with the author's afterword, notes and glossary in 1998.",
+  "firstEdition": { "publisher": "Jonathan Cape", "place": "London", "year": 1980 },
+  "authors": [
+    { "id": "russell-hoban", "name": "Russell Hoban", "nameOriginal": null, "born": 1925, "died": 2011, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "John W. Campbell Memorial Award",
+      "category": "Novel",
+      "year": 1982,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Russell Hoban\"", "url": "https://www.sfadb.com/Russell_Hoban" }
+    },
+    {
+      "award": "Nebula Award",
+      "category": "Novel",
+      "year": 1982,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Russell Hoban\"", "url": "https://www.sfadb.com/Russell_Hoban" },
+      "note": "Nominated for the 1981 Summit Books edition; Wikipedia dates it 1981 by the award's own year."
+    },
+    {
+      "award": "Ditmar Award",
+      "category": "International Fiction",
+      "year": 1983,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Russell Hoban\"", "url": "https://www.sfadb.com/Russell_Hoban" }
+    }
+  ],
+  "synopsis": "About two thousand years after a nuclear war, the 'Bad Time', the people of Inland live an Iron Age life in what was Kent, ruled from the 'Mincery' by the Pry Mincer Abel Goodparley and his deputy Erny Orfing, who keep the official myth alive through Eusa shows, puppet plays that garble the legend of Saint Eustace with the splitting of the atom. Riddley Walker, twelve, kills a wild boar on his naming day; his father, a 'connexion man' who interprets the shows, dies soon after, and Riddley inherits the role. A pack of dogs leads him to the Ardship of Cambry, an eyeless boy of the mutant 'Eusa folk', whom Goodparley holds and tortures in the hope that they remember how to rebuild the '1 Big 1', the bomb; Riddley cannot save him. On the run across the ruined land he reaches Cambry, the remains of Canterbury, and pieces together the old story, while the struggle for the past's 'clevverness' ends in the rediscovery of gunpowder and Goodparley's fall. Riddley ends on the road with a Punch and Judy puppet show, using its riddles to spread an older, instinctive 'first knowing' instead of the old power.",
+  "readings": "The SFE calls it 'a genuine – and quite extraordinary – Ruined Earth tale', distinguished by its language, 'a remarkably inventive and internally consistent presentation of an evolved and living form of English'; Hoban's grasp of the 'moral and cultural complexities' is 'acute', and Riddley's 'groping progress' leads him to understand 'the dangers of a return to the old ways'. Al Alvarez (New York Review of Books, 1981) called it 'an artistic tour de force' and Riddley 'Huck Finn after an atomic disaster', reading its message as redemption not through 'clevverness' but through '1st knowing'. John Mullan saw the dialect as an 'extraordinary risk' that 'naturalises the shattered world'; Peter Schwenger says it 'slows us to the pace of an oral culture'. Dennis Vannatta finds in its harsh retelling of the Eusa story 'the seeds of hope'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Hoban, Russell\"", "url": "https://sf-encyclopedia.com/entry/hoban_russell" },
+    { "label": "Wikipedia, \"Riddley Walker\"", "url": "https://en.wikipedia.org/wiki/Riddley_Walker" },
+    { "label": "Al Alvarez, \"Past, Present & Future\", The New York Review of Books, 19 November 1981", "url": "https://www.nybooks.com/articles/1981/11/19/past-present-future/" },
+    { "label": "Dennis Vannatta, \"Riddley Walker by Russell Hoban\", EBSCO Research Starters (2019)", "url": "https://www.ebsco.com/research-starters/literature-and-writing/riddley-walker-russell-hoban" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Riddley_Walker_cover.jpg",
+    "edition": "Jonathan Cape, London, 1980 (first edition hardcover; cover by Mon Mohan)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. Nothing found on Wikimedia Commons. The infobox captions it 'First edition' and the upload comment says '1st edition'; the file page believes the rights belong to Jonathan Cape or the artist, and names no artist. The credit comes from the SFE checklist ('hb/Mon Mohan')."
+  },
+  "relationLeads": [
+    {
+      "work": "Cloud Atlas (David Mitchell, 2004)",
+      "corpusId": "cloud-atlas",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Riddley Walker is a source for the 'Sloosha's Crossin'' portion of Cloud Atlas",
+      "source": { "label": "Martin Paul Eve, \"'some kind of thing it aint us but yet its in us': David Mitchell and Russell Hoban\", Birkbeck eprints (conference paper, 2014)", "url": "https://eprints.bbk.ac.uk/12183/", "note": "From the abstract, which attributes the statement to Mitchell himself in a Book World interview; the paper analyses 'Mitchell's formal linguistic replication of Riddley Walker'." }
+    },
+    {
+      "work": "A Clockwork Orange (Anthony Burgess, 1962)",
+      "corpusId": "a-clockwork-orange",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Peter Ruppert noted that Hoban's novel draws on such well-known dystopias as A Clockwork Orange, Lord of the Flies, and A Canticle for Leibowitz.",
+      "source": { "label": "Wikipedia, \"Riddley Walker\"", "url": "https://en.wikipedia.org/wiki/Riddley_Walker", "note": "Citing Peter Ruppert, 'Riddley Walker', Utopian Studies 10:2 (1999), pp. 254-255; Ruppert also likens the language to the Nadsat of Burgess's novel." }
+    },
+    {
+      "work": "Lord of the Flies (William Golding, 1954)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Peter Ruppert noted that Hoban's novel draws on such well-known dystopias as A Clockwork Orange, Lord of the Flies, and A Canticle for Leibowitz.",
+      "source": { "label": "Wikipedia, \"Riddley Walker\"", "url": "https://en.wikipedia.org/wiki/Riddley_Walker", "note": "Citing Peter Ruppert, Utopian Studies 10:2 (1999)." }
+    },
+    {
+      "work": "A Canticle for Leibowitz (Walter M. Miller Jr., 1959)",
+      "corpusId": "a-canticle-for-leibowitz",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Peter Ruppert noted that Hoban's novel draws on such well-known dystopias as A Clockwork Orange, Lord of the Flies, and A Canticle for Leibowitz.",
+      "source": { "label": "Wikipedia, \"Riddley Walker\"", "url": "https://en.wikipedia.org/wiki/Riddley_Walker", "note": "Citing Peter Ruppert, Utopian Studies 10:2 (1999)." }
+    },
+    {
+      "work": "The Legend of Saint Eustace (wall painting, Canterbury Cathedral, 15th century)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Hoban began the novel in 1974,] inspired by the medieval wall painting of the legend of Saint Eustace at Canterbury Cathedral.",
+      "source": { "label": "Wikipedia, \"Riddley Walker\"", "url": "https://en.wikipedia.org/wiki/Riddley_Walker", "note": "Citing John Mullan, The Guardian, 13 November 2010. The bracketed opening paraphrases the start of the sentence. The painting's legend becomes the novel's Eusa story." }
+    },
+    {
+      "work": "Mad Max Beyond Thunderdome (George Miller and George Ogilvie, 1985)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "[Robert C. Cumbow says the film took] 'whole ideas, themes and characterizations' [from Hoban's novel].",
+      "source": { "label": "Wikipedia, \"Riddley Walker\"", "url": "https://en.wikipedia.org/wiki/Riddley_Walker", "note": "Citing Robert C. Cumbow, Slant Magazine, 19 June 2010. Only the quoted phrase is verbatim; a film, so a lead outside the corpus by nature." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE checklist (London: Jonathan Cape, 1980), sfadb and Wikipedia (Cape, 16 October 1980). Author country: Hoban was American-born ('US-born' in the SFE) but lived in London from 1969 and wrote the novel there; US is given as his chief association, which a reviewer may weigh against GB. The Locus 1982 poll placed it 10th, below the cut of five, so it is left out. The ending is given at the level the sources support (Alvarez: Riddley leaves to preach '1st knowing' through a Punch and Judy show; Vannatta: Goodparley is brought down); whether Goodparley dies in the gunpowder blast is not stated by them. Alvarez's reading of Riddley as 'Huck Finn after an atomic disaster' is a comparison, not recorded as a lead."
+}

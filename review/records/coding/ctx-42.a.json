@@ -1,0 +1,200 @@
+{
+  "coder": "ctx-42 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "horde-of-the-counterwind",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is not in the sources (French Wikipedia stops before the Horde reaches, or fails to reach, the Extrême-Amont), so the horizon is kept at 0. Alien-worlds codes the invented secondary world, a strip between ice zones swept by a wind of nine forms; new-physics was considered for the wind but the sources do not describe its laws. The critics' 'dépassement' (surpassing oneself) has no exact code and is split between heroism-leadership and cosmic-meaning."
+    },
+    {
+      "id": "the-speedy-journey",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is not in the only source read (German Wikipedia on the author), so the horizon is kept at 0. Space-travel codes the vacuum-sphere airship after Lana Terzi, with its technical detail; alien-contact the Martians' religious utopia on Mars's moon. The allegorical figures (the five senses, Fama, Bellona, angel-like beings, centaurs) support science-fantasy, though 'other' (Baroque allegory) could be argued. Society +1 rather than +2: the Martians know God directly, but the angel-like beings are not free of sin."
+    },
+    {
+      "id": "lesabendio",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-worlds codes Pallas and its shape-shifting, suction-footed beings; artifacts-megastructures the tower built to rise above the cloud; alternative-society the Pallasian community read as a utopia (Benjamin's politics, Barber's 'political parable'). The ending is given only up to Lesa's climb and the change of consciousness it brings to all Pallasians; what becomes of Lesa is not said, so the horizon stays at the conservative +1 and society at +1 because the parable keeps conflict in view."
+    },
+    {
+      "id": "star-of-the-unborn",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "deep-time", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources give the ending only as F. W.'s return to the present, so the horizon is kept at 0. Alternative-society codes the 'astromental' utopia a hundred thousand years ahead (deep-time); the summoning by the dead friend B. H. is the supernatural frame. Society +1: a world without disease, greed, work or nationality whose possibility the third part questions; novum 0 between 0 and +1, since the far future's achievements are compared with the present rather than celebrated."
+    },
+    {
+      "id": "andymon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is not in the sources (the authors' summary stops at the decision to terraform, with the warning that there is no easy road to utopia), so the horizon is kept at 0. Space-colonization codes the ship and the terraforming of Andymon; genetic-engineering the colonists grown from fertilized eggs late in the voyage; alternative-society the 'anti-authoritarian utopia' critics see in it. Society +1 rather than +2 because the utopia is presented as hard-won."
+    },
+    {
+      "id": "das-jesus-video",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A thriller built on one time-travel premise, closed as a loop in the epilogue (the young tourist John is the future time traveller); 'mystery' as boundary kind was considered, but the time travel carries the plot, so it stays in. No critical reading was found. Horizon between 0 and +1 (the Vatican destroys one tape, but a copy found at Qumran circulates worldwide and transforms Foxx, while Eisenhardt suspects a fake); the conservative 0."
+    },
+    {
+      "id": "the-abolition-of-species",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Genetic-engineering codes the guided evolution that replaced humanity with the Gente, speaking animals who edit their genomes and change species or sex (biological-alteration and mind-uploading, for their copies into artificial bodies, were the alternatives); space-colonization the Gente societies on Venus and Mars; artificial-intelligence the Keramikaner, a collective of ceramic machines (robots-androids or collective-minds possible). Evolution-transcendence is central for the Martian Aristoi's five-thousand-year experiment on struggle against cooperation. Horizon +1: after the war Feuer and Padmasambhava return to an almost empty Earth to explore it for a thousand years."
+    },
+    {
+      "id": "grime",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "networks-cyberspace", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering codes the basic income tied to a morally judging surveillance and scoring system; alternative-society the near-future Britain where women's and minorities' rights are curtailed; networks-cyberspace the hacker community the four join. Horizon -1: their revenge proves needless, and a change of government integrates them into society only to leave them isolated from one another."
+    },
+    {
+      "id": "el-paraiso-de-las-mujeres",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "terrestrial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society codes the technically advanced Lilliputian republic where women govern, fight and teach and men are subordinate labourers; terrestrial-intelligence the tiny people of Swift's Lilliput. Mode 'satirizes' and the satire boundary are doubtful: in his prologue Blasco says readers wrongly take the book as a satire of American feminism and presents it as a sequel to Gulliver, so 'develops' and the fabulation kind are alternatives. The Lilliput episode is a dream; horizon +1 because the frame ends with Margaret calling Gillespie home."
+    },
+    {
+      "id": "storia-filosofica-dei-secoli-futuri",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "The future history (a chronicle of centuries to come: wars, federations, revolutions, decline) has no code of its own; alternative-society is the nearest, but a future-history code, or a mention of it in alternative-society or history-civilization, would fit works like this one better."
+      ],
+      "notes": "Alternative-society codes the mock chronicle of the future to 2222 (Peace of Ljubljana, European federation of 1960, peasant revolution of 2030, age of apathy); robots-androids the artificial 'omuncoli' made for manual labour from 2066. The form is satirical and humorous, so 'satirizes' is an alternative mode for the main code. Novum 0: critics read it as weighing optimism against pessimism about science (the omuncoli free humans but breed dependence); horizon -1 for the apathy, the plague and the cooling Earth on the eve of the world's end, softened only by the narrator's doubt about his own account."
+    }
+  ]
+}

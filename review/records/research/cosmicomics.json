@@ -1,0 +1,52 @@
+{
+  "id": "cosmicomics",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as Le cosmicomiche by Giulio Einaudi, Turin, in 1965 (series Supercoralli, cover after M. C. Escher). Eight of its twelve stories had appeared first in Il Giorno (from 'Lo zio pesce', later 'Lo zio acquatico', 1 May 1964), Il Caffè (four stories, November 1964) and L'Espresso (November 1965); four first appeared in the book.",
+  "firstEdition": { "publisher": "Giulio Einaudi", "place": "Turin", "year": 1965 },
+  "authors": [
+    { "id": "italo-calvino", "name": "Italo Calvino", "nameOriginal": null, "born": 1923, "died": 1985, "country": "IT", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Ditmar Award", "category": "International SF", "year": 1970, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Italo Calvino", "url": "https://www.sfadb.com/Italo_Calvino" } },
+    { "award": "National Book Award", "category": "Translation", "year": 1969, "result": "winner", "source": { "label": "Wikipedia (en), Cosmicomics", "url": "https://en.wikipedia.org/wiki/Cosmicomics" }, "note": "Given to William Weaver's English translation (Harcourt, Brace and World, 1968)." }
+  ],
+  "synopsis": "Twelve linked tales, each opened by a short italic statement of a scientific hypothesis, are told by Qfwfq, a being as old as the universe who has taken many forms, with his relatives and rivals (Kgwgk, Pfwfp). In 'The Distance of the Moon', when the Moon nearly touched the Earth, people climbed up from boats to gather moon-milk; Qfwfq loves the captain's wife, who loves his deaf cousin, and as the Moon draws away she chooses to stay on it while Qfwfq returns to Earth, ever after gazing up at her. Other tales recall the condensation of the planets, the first sign ever made in space, the time when all matter was crowded into one point before the Big Bang, a colourless world before the atmosphere, an uncle who refuses to leave the water, the last dinosaur living unrecognized among newer species, and messages exchanged across galaxies, garbled by the time light takes. In the last tale, 'The Spiral', Qfwfq is a mollusc who secretes the first shell as an act of love; its form calls into being the eyes of others that would see it, and so the whole visible world down to the present.",
+  "readings": "For the SFE, the cosmicomics are where Calvino 'comes closest to sf': fantasticated scientific postulates unpacked 'with a sometimes Absurdist, cartoonish clarity', fables about life, mathematics, evolution and the distinction between reality and appearance, which in the end 'seem radiantly witty, moving and, after their strange fashion, effectively didactic'. Sergio Cappello, as reviewed by Giusy De Luca, traces the method to Leopardi's Operette morali, from which Calvino took the idea of building stories on cosmological conjectures and the use of irony, and finds behind the scientific discourse an ironic imitation of myth. The tone is playful and enthusiastic about science as a stimulus to imagination, without dread: the cosmos is a comedy of love, loss and transformation in which human feelings run through all matter.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Calvino, Italo\"", "url": "https://sf-encyclopedia.com/entry/calvino_italo" },
+    { "label": "Giusy De Luca, \"Calvino et Queneau frères littéraires\", Acta fabula 10.7 (2009), review of Sergio Cappello, Les années parisiennes d'Italo Calvino (2007)", "url": "https://www.fabula.org/revue/document5157.php" },
+    { "label": "Wikipedia (it), Le cosmicomiche", "url": "https://it.wikipedia.org/wiki/Le_cosmicomiche" },
+    { "label": "Wikipedia (en), Cosmicomics", "url": "https://en.wikipedia.org/wiki/Cosmicomics" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Cosmicomiche.jpg",
+    "edition": "Giulio Einaudi, Turin, 1965",
+    "isFirstEdition": true,
+    "notes": "Non-free, low-resolution cover (252 x 399 px) on the English Wikipedia, described as '1st edition', sourced from AbeBooks; the English article's caption calls it the original Einaudi edition of 1965 with art by M. C. Escher, and the SFE records the first edition's cover as 'hb/M C Escher'. Commons has no cover (search 'cosmicomiche'), and the Italian Wikipedia infobox shows none. Citation licence; the Escher artwork is still under copyright."
+  },
+  "relationLeads": [
+    {
+      "work": "t zero (Italo Calvino, 1967)",
+      "corpusId": "t-zero",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Most of these cosmicomics appear in two linked volumes",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Calvino, Italo\"", "url": "https://sf-encyclopedia.com/entry/calvino_italo", "note": "The two volumes named are Le Cosmicomiche (1965) and Ti con zero (1967); the Italian Wikipedia calls Ti con zero the sequel ('seguito') of Le cosmicomiche." }
+    },
+    {
+      "work": "Operette morali (Giacomo Leopardi, 1827)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Calvino emprunte aux Operette morali l'idée d'organiser le récit à partir de conjectures cosmologiques",
+      "source": { "label": "Giusy De Luca, \"Calvino et Queneau frères littéraires\", Acta fabula 10.7 (2009)", "url": "https://www.fabula.org/revue/document5157.php", "note": "Reports Sergio Cappello's argument (Les années parisiennes d'Italo Calvino, 2007, p. 60); the review adds that Calvino also borrowed Leopardi's irony." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1965, Einaudi (Turin), author, titles and format agree in the SFE and the Italian and English Wikipedias. The earliest part, 'Lo zio pesce' (later 'Lo zio acquatico'), appeared in Il Giorno on 1 May 1964, so a firstPartYear of 1964 may apply. Author: born Santiago de Las Vegas, Cuba, 15 October 1923; died Siena, 19 September 1985 (SFE); country IT. The National Book Award was won by Weaver's translation; a reviewer should decide whether a translation prize counts as the work's. The 1971 Ditmar nomination was for Time and the Hunter (t zero), not this book. Not recorded as a lead: Pixar's short La Luna (2011) is 'based on the same premise as The Distance of the Moon' (English Wikipedia), a film, not a literary work."
+}

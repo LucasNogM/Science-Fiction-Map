@@ -1,0 +1,47 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "ukiut-300-ngornerat",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": ""
+    }
+  ]
+}

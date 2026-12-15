@@ -1,0 +1,203 @@
+{
+  "coder": "ctx-02 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "voyage-to-faremido",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "good-society", "weight": 2 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Robots-androids for the inorganic machine beings, whose bodies and nature against organic life are the point; the SFE frames them as 'problems of AI', so artificial-intelligence is the alternative. Human-nature is central as a Swiftian judgement of humankind at war from a non-human vantage. Society and novum +1 rather than +2: Gulliver admires the harmonious society, but the Swiftian frame leaves room for irony. Horizon 0: the beings send him home to a humanity still at war, and the sources do not say how the book closes beyond the 'nature personified' revelation."
+    },
+    {
+      "id": "the-house-of-a-thousand-floors",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The dream frame does not make it a boundary case (protocol section 3). The thousand-floor tower is coded as a megastructure because it is a world of its own; social-engineering stands for Muller's all-seeing Eye. Corporate-power follows Weiss's own description of it as an allegory of capitalism. Horizon 0 between the tyrant's defeat and the awakening read as political awakening (+1) and the deflation of waking from a dream."
+    },
+    {
+      "id": "elza-pilota",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Simulated-reality stands for the closing revelation that the characters' world is a 'little Earth', an artificial planet built by a scientist with accelerated history (a constructed reality, not a computer simulation; artifacts-megastructures is the alternative). Good-society for the ironic subtitle 'the perfect society'. The final scenes are not in the sources; horizon -1 rather than -2 because the doomed world is bracketed as an experiment, which Lengyel suggests Babits did for a more positive ending."
+    },
+    {
+      "id": "einsteins-brain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "satirizes" },
+        { "code": "biological-alteration", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by what recurs in the stories the sources name: scientists and inventors as ironized types ('Inventor of His Own Undoing', the halfwit scientist of 'The Idiot from Xeenemünde', 'Captain Nemo's Last Voyage'), hence organized-science; biological-alteration is the face surgery of 'The Lost Face'. No plot of the title story and no endings are in the sources, so horizon stays 0; novum -1 follows the SFE's ironic, sceptical reading of Nesvadba's stories in general, not of this book."
+    },
+    {
+      "id": "a-perfect-vacuum",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code fits the device of the whole book, reviews of nonexistent books (fictional metatexts); art-culture covers it only as a question. A reviewer may consider whether imaginary books and documents need a code or an inclusion note."
+      ],
+      "notes": "The reviews share no single speculative element, so the codes follow the two pieces criticism singles out: 'Non Serviam' (personoids, minds living in a computer world; simulated-reality is the alternative) and 'The New Cosmogony' (the universe's laws shaped by a game among civilizations). Mode develops rather than originates for the cosmogony, which later works echo, to stay conservative. Religion-faith and personhood come from the personoids' theology and their maker's duties; stance 0 throughout for an ironic, speculative book."
+    },
+    {
+      "id": "fiasco",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Subverts: the first-contact story turned against itself, with humans as the aggressors who force contact (Orliński's reading). Artificial-life is the man rebuilt from frozen corpses and revived, whose identity (Parvis or Pirx) stays open. Novum -1 because the aliens are no threat; the attempt at contact is what destroys. Horizon -2: Quinta is set ablaze and Tempe understands too late to tell anyone."
+    },
+    {
+      "id": "ice-dukaj",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "New-physics is the Ice itself, which freezes matter, turns many-valued logic two-valued and halts history; Dukaj says the 'science' here is the philosophy of history, hence the two central questions. The Ice is shown as double-edged (frozen order and the cold-iron industry against the Thaw), so novum 0. The ending is not in any source read, so horizon stays 0; society -1 for a Poland held by a frozen Tsarist empire."
+    },
+    {
+      "id": "new-tales-of-mr-absurdity",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "space-travel", "mode": "satirizes" },
+        { "code": "unexplored-earth", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 doubt: the corpus has boundary 'other'; I would use science-fantasy, since a soul torn from its body by a typhoon carries a voyage whose episodes are, per the sources, partly scientific and partly fairy tale. Satirizes for a Munchausen braggart's tall tale; reality-illusion for the boaster's unreliable account. The episodes and the ending are not in the sources, so the questions are thin and the stance 0 throughout."
+    },
+    {
+      "id": "the-blue-blooded-people",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Psi-powers stands for Fang Tian's brainwaves, strong enough to drive people to suicide. Displacement-exile is central with otherness: a Saturnian stranded for two centuries who longs for home, which the zh Wikipedia reads as the author's self-portrait as an exile. War-violence for the weapons tests that turned his people into monsters. Horizon -1: he finds his world ruined and is the only one left sane, though he survives."
+    },
+    {
+      "id": "five-jade-disks",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded largely from the trilogy-level readings (SFE, Kirkus): the volume's characters, events and ending are in no source found, so horizon stays 0 although the epic is called tragic. The galactic empire and the colony are conventions put to allegorical use (China's split, Taiwan as the last redoubt, colonizers ignoring the earlier inhabitants); art-culture for the retelling of Chinese myth. Society -1 for an occupied, divided city; novum -1 for the critique of imperial conquest."
+    }
+  ]
+}

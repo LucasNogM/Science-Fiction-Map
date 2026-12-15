@@ -1,0 +1,37 @@
+{
+  "id": "metropolis",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1925",
+      "decision": "keep",
+      "value": "1925",
+      "reason": "The serial's start is still disputed between two scholarly film books, Minden and Bachmann, Fritz Lang's Metropolis (2002), p. 59, cited by the English Wikipedia for a 1925 run in Illustriertes Blatt, and Elsaesser, Metropolis (BFI, 2000), for August 1926; no scan or catalogue of the magazine was found, the NDB dates only the novel (1926), and so the corpus value stays until the Illustriertes Blatt issues are checked.",
+      "sources": [
+        {
+          "label": "Wikipedia (en), 'Metropolis (novel)', citing Michael Minden and Holger Bachmann, Fritz Lang's Metropolis: Cinematic Visions of Technology and Fear (Camden House, 2002), p. 59",
+          "url": "https://en.wikipedia.org/wiki/Metropolis_(novel)"
+        },
+        {
+          "label": "Neue Deutsche Biographie 7 (1966), Rolf Burgmer, 'Harbou, Thea von' (works list: 'Metropolis, 1926, engl. 1927')",
+          "url": "https://www.deutsche-biographie.de/sfz68435.html"
+        },
+        {
+          "label": "Jonkers Rare Books, Metropolis (Scherl, 1927 premiere edition): 'first serialized in the magazine Illustriertes Blatt in 1925'",
+          "url": "https://www.jonkers.co.uk/rare-book/14303/metropolis/thea-von-harbou"
+        },
+        {
+          "label": "Wikipedia (de), 'Metropolis (Roman)' (lists 'Verlag August Scherl GmbH, 1925' and a 'Bucheinband 1925', both unreferenced)",
+          "url": "https://de.wikipedia.org/wiki/Metropolis_(Roman)"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry 'Von Harbou, Thea' (1926)",
+          "url": "https://sf-encyclopedia.com/entry/von_harbou_thea"
+        }
+      ]
+    }
+  ],
+  "verified": ["authors", "titles.main", "format"],
+  "confidence": "low",
+  "note": "The year rests on when the serial in Illustriertes Blatt began: 1925 according to Minden and Bachmann (2002, cited by the English Wikipedia) and a rare-book dealer, August 1926 according to Elsaesser (BFI, 2000), whose cited Scherl letter of 22 February 1926 shows the text still being edited that year. The book edition is 1926 (August Scherl, Berlin), as the NDB, the SFE and WorldCat (OCLC 22402104) agree, so bookYear 1926 holds; the author's dates (27 December 1888 to 1 July 1954) are confirmed by the NDB. The corpus year 1925 is kept, and the conflict needs the Illustriertes Blatt issues of 1925 and 1926, which neither the DNB (blocked) nor any digitized copy found could supply."
+}

@@ -1,0 +1,107 @@
+{
+  "id": "xyz",
+  "titles": {
+    "main": "XYZ"
+  },
+  "authors": [
+    "clemente-palma"
+  ],
+  "year": 1934,
+  "format": "novel",
+  "language": "es",
+  "country": "PE",
+  "traditions": [
+    "latin-american"
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 0,
+    "acclaim": 0,
+    "reach": 0,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "SFE's Peru entry names, among Palma's works, 'above all, the novel XYZ'. It calls the novel 'especially current and relevant because it was the first to raise these topics in Latin America': cloning, virtual reality and artificial life. That is a first of themes, not of a tradition or movement. Critics see it as a precedent of Morel. Untranslated, no awards or lists.",
+      "es": "La entrada de la SFE sobre Perú nombra, entre las obras de Palma, “sobre todo, la novela XYZ”. La llama “especialmente actual y relevante porque fue la primera en plantear estos temas en América Latina”: la clonación, la realidad virtual y la vida artificial. Se trata de una primacía en los temas, no en una tradición ni en un movimiento. La crítica la ve como un precedente de La invención de Morel. Sin traducción, sin premios ni listas.",
+      "esFrom": "e04a3182",
+      "pt": "O verbete Peru da SFE cita, entre as obras de Palma, “sobretudo, o romance XYZ”. Chama o romance de “especialmente atual e relevante por ter sido o primeiro a levantar esses temas na América Latina”: a clonagem, a realidade virtual e a vida artificial. Trata-se de uma primazia de temas, não de uma tradição ou de um movimento. A crítica o vê como um precedente de A invenção de Morel. Sem tradução, sem prêmios nem listas.",
+      "ptFrom": "e04a3182"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, \"Peru\"",
+        "url": "https://sf-encyclopedia.com/entry/peru"
+      },
+      {
+        "label": "Mónica Belevan, Minor Literature[s] (2017)",
+        "url": "https://minorliteratures.com/2017/05/12/untranslated-xyz-by-clemente-palma-monica-belevan/"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "artificial-life",
+      "mode": "develops",
+      "description": {
+        "en": "On Rollandia, a Pacific island he has leased, the algebraist Rolland Poe makes short-lived replicas of Hollywood stars, among them Greta Garbo, Joan Crawford and Rudolph Valentino, out of albumin and radium, each with its model's memories and personality.",
+        "es": "En Rollandia, una isla del Pacífico que ha arrendado, el algebrista Rolland Poe fabrica con albúmina y radio réplicas efímeras de estrellas de Hollywood, entre ellas Greta Garbo, Joan Crawford y Rudolph Valentino, cada una con los recuerdos y la personalidad de su modelo.",
+        "esFrom": "1fa76c84",
+        "pt": "Em Rollandia, uma ilha do Pacífico que arrendou, o algebrista Rolland Poe fabrica, com albumina e rádio, réplicas de vida curta de astros de Hollywood, entre eles Greta Garbo, Joan Crawford e Rudolph Valentino, cada uma com as memórias e a personalidade de seu modelo.",
+        "ptFrom": "1fa76c84"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "personhood",
+      "weight": 3
+    },
+    {
+      "code": "media-consumerism",
+      "weight": 2
+    },
+    {
+      "code": "scientific-responsibility",
+      "weight": 2
+    },
+    {
+      "code": "love-desire",
+      "weight": 2
+    },
+    {
+      "code": "identity",
+      "weight": 1
+    },
+    {
+      "code": "corporate-power",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": -1,
+    "horizon": -1,
+    "ambivalent": false,
+    "note": {
+      "en": "Hollywood and the island are the world of the 1930s, satirized for its star types but not examined as a society (0). The replicas are sterile, short-lived types rather than persons, and their maker is a Promethean bound to pay for his play with fire, so the novum is seen with wariness (-1); the creations dissolve in public in a cinema and Poe shoots himself, leaving only a letter to an unknown son, a bleak close (-1).",
+      "es": "Hollywood y la isla son el mundo de la década de 1930, satirizado en sus tipos de estrella pero no examinado como sociedad (0). Las réplicas son tipos estériles y efímeros más que personas, y su creador es un Prometeo condenado a pagar por jugar con fuego, de modo que el novum se ve con recelo (-1); las criaturas se disuelven en público en un cine y Poe se mata de un disparo, sin dejar más que una carta a un hijo desconocido, un final sombrío (-1).",
+      "esFrom": "cb4dbca4",
+      "pt": "Hollywood e a ilha são o mundo dos anos 1930, satirizado em seus tipos de astro, mas não examinado como sociedade (0). As réplicas são tipos estéreis e de vida curta, e não pessoas, e seu criador é uma figura prometeica fadada a pagar por brincar com fogo, por isso o novum é visto com desconfiança (-1); as criações se dissolvem em público num cinema e Poe se dá um tiro, deixando apenas uma carta a um filho desconhecido, um desfecho sombrio (-1).",
+      "ptFrom": "cb4dbca4"
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "year",
+      "format"
+    ],
+    "note": "Year: SFE (Peru) and Belevan give 1934, Spanish Wikipedia's article on Palma gives 1935 (Lima); the corpus value 1934 is kept. Publisher of the first edition not established: Belevan cites a 'Luis Vives Editorial' edition without a date, which may not be the first. SFE has no entry for Palma (the slug palma_clemente returns 404) and there is no Wikipedia article on the novel. Palma born 3 December 1872, died 13 September 1946, both in Lima. No cover on Commons. Reviewer (normalized): firstEdition set to null because its publisher or year was not found (known: Lima, 1934)."
+  }
+}

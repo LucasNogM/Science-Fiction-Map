@@ -1,0 +1,39 @@
+{
+  "id": "the-road",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Alfred A. Knopf, New York, on 26 September 2006, with a jacket designed by Chip Kidd.",
+  "firstEdition": { "publisher": "Alfred A. Knopf", "place": "New York", "year": 2006 },
+  "authors": [
+    { "id": "cormac-mccarthy", "name": "Cormac McCarthy", "nameOriginal": null, "born": 1933, "died": 2023, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "National Book Critics Circle Award", "category": "Fiction", "year": 2007, "result": "finalist", "source": { "label": "Wikipedia (en), \"The Road\"", "url": "https://en.wikipedia.org/wiki/The_Road" }, "note": "The award for books of 2006, presented in March 2007; Wikipedia lists it under 2006." },
+    { "award": "Pulitzer Prize", "category": "Fiction", "year": 2007, "result": "winner", "source": { "label": "Wikipedia (en), \"The Road\"", "url": "https://en.wikipedia.org/wiki/The_Road" }, "note": "Announced 16 April 2007." },
+    { "award": "James Tait Black Memorial Prize", "category": "Fiction", "year": 2007, "result": "winner", "source": { "label": "Wikipedia (en), \"James Tait Black Memorial Prize\"", "url": "https://en.wikipedia.org/wiki/James_Tait_Black_Memorial_Prize" }, "note": "The 2006 prize, for books published in Britain in 2006, awarded at a ceremony in August 2007." },
+    { "award": "Believer Book Award", "category": "Fiction", "year": 2007, "result": "winner", "source": { "label": "Wikipedia (en), \"The Road\"", "url": "https://en.wikipedia.org/wiki/The_Road" }, "note": "The award for books of 2006; Wikipedia lists it under 2006. The year of announcement was not checked and is assumed to be 2007 by analogy with the other 2006-book prizes." },
+    { "award": "Quill Award", "category": "General Fiction", "year": 2007, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cormac McCarthy", "url": "https://www.sfadb.com/Cormac_McCarthy" } },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 2008, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cormac McCarthy", "url": "https://www.sfadb.com/Cormac_McCarthy" } },
+    { "award": "Xatafi-Cyberdark Award", "category": "Foreign Book", "year": 2008, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cormac McCarthy", "url": "https://www.sfadb.com/Cormac_McCarthy" }, "note": "For the Spanish translation, La carretera." },
+    { "award": "Best of the James Tait Black", "category": "Fiction", "year": 2012, "result": "finalist", "source": { "label": "Wikipedia (en), \"James Tait Black Memorial Prize\"", "url": "https://en.wikipedia.org/wiki/James_Tait_Black_Memorial_Prize" }, "note": "One-off prize among past fiction winners; won by Angela Carter's Nights at the Circus." }
+  ],
+  "synopsis": "Years after an unexplained catastrophe has burned the world and killed nearly all plants and animals, a man and his young son walk south through an ash-covered America toward the coast, pushing their belongings in a shopping cart, because they will not survive another northern winter. The boy's mother, pregnant when the disaster struck, later killed herself. The father, coughing blood, tells the boy they are 'the good guys' who are 'carrying the fire', and keeps a revolver with two bullets so that they will not be taken by the cannibal gangs. He shoots a marauder who seizes the boy; in a mansion they find a cellar of captives kept as food and flee; a hidden bunker gives them food and rest; they share a meal with an old man, Ely. On the coast a thief steals their cart, and the father forces him to strip, to the boy's distress. Wounded by an arrow, the father weakens and dies, telling the boy to go on alone. After three days by the body, the boy is taken in by a man with a wife and two children, who assures him they are good guys too.",
+  "readings": "The SFE entry (John Clute) calls The Road, 'in a sense', McCarthy's only sf novel proper: an 'undescribable' event has tipped the world into 'the irretrievable Ecological degradation so long predicted', and the lifeless world it depicts is, if anything, 'too convincing'; it reads the ending as a 'prophetic, godless darkness' that the film tried to lighten. Michael Chabon, in the New York Review of Books, refused the sf label and called the book a 'lyrical epic of horror'; George Monbiot called it 'the most important environmental book ever written', and the Guardian counts it among the best climate novels though climate is never named. The outlook is bleak and post-apocalyptic, with a narrow hope held in the father's love and the boy's goodness.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"McCarthy, Cormac\"", "url": "https://sf-encyclopedia.com/entry/mccarthy_cormac" },
+    { "label": "Wikipedia (en), \"The Road\"", "url": "https://en.wikipedia.org/wiki/The_Road", "note": "Plot, publication date, reception (Michael Chabon, George Monbiot) and prizes." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The-road.jpg",
+    "edition": "Alfred A. Knopf, New York, 2006, hardcover, jacket designed by Chip Kidd",
+    "isFirstEdition": true,
+    "notes": "On Wikimedia Commons, tagged public domain as text below the threshold of originality (title and author on black). Captioned 'First edition hardcover' in the English Wikipedia infobox; the image comes from the L. W. Currey bookseller site. The file page names no printing, but the design matches the SFE's credit of the Knopf first edition to Chip Kidd."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Alfred A. Knopf, New York, 2006) and Wikipedia (Knopf, 26 September 2006). Award years follow the year of presentation: Wikipedia lists the James Tait Black, Believer and NBCC entries under 2006, the year of the books they honour. sfadb's 7th place in the 2007 Locus poll is left out under the places-1-to-5 rule. The SFE suggests the man may be in some respects the 'awakened protagonist' of No Country for Old Men (2005); this is a reading, not a stated relation, and is not recorded as a lead. Film (2009) and Manu Larcenet's graphic novel (2024) are adaptations."
+}

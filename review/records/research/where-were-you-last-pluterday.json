@@ -1,0 +1,33 @@
+{
+  "id": "where-were-you-last-pluterday",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original, Sam, of de Pluterdag, by J.M. Meulenhoff, Amsterdam, in 1968, as no. 14 of its M=SF series (159 pages; cover by Ruurd Groot and Frank Stoovelaar). The English translation by Danny De Laet and Willy Magiels, Where Were You Last Pluterday?, followed from DAW Books, New York, in 1973.",
+  "firstEdition": { "publisher": "J.M. Meulenhoff", "place": "Amsterdam", "year": 1968 },
+  "authors": [
+    { "id": "paul-van-herck", "name": "Paul van Herck", "nameOriginal": null, "born": 1938, "died": 1989, "country": "BE", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Europa Award (Eurocon)", "category": "Novel", "year": 1972, "result": "winner", "source": { "label": "Wikipedia (nl), \"Sam, of de Pluterdag\"", "url": "https://nl.wikipedia.org/wiki/Sam,_of_de_Pluterdag", "note": "First prize at the first European Science Fiction Convention, Trieste, 1972, citing the European Science Fiction Society's list of awards 1972-1979. The English Wikipedia says the same; the SFE Benelux entry (screening source) calls it 'the first Europa Award'." }, "note": "Not on SFADB (no page for the author). The sources read do not name the category; 'Novel' follows the work's format and should be checked against the ESFS list." }
+  ],
+  "synopsis": "In a near future, a secret extra day of the week, Pluterday, opens to anyone who saves enough time in daily life, by flying instead of taking the train, for instance. Since only the rich can afford such savings, Pluterday belongs to a privileged 'happy few', and its existence is hidden from everyone else, so that the extra day sustains a concealed class society. The novel follows Sam, as its Dutch title says, but none of the sources read describes his story or the ending: the SFE and both Wikipedias give only the premise.",
+  "readings": "The SFE reads the novel as 'a Satire of a society in which the higher classes have access to an extra day of the week': a comic attack on class privilege, in which leisure time itself becomes a hidden property of the rich. The English Wikipedia calls it 'serio-comic'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"van Herck, Paul\"", "url": "https://sf-encyclopedia.com/entry/van_herck_paul", "note": "Born Berchem, Antwerp, 19 May 1938; died 19 June 1989; Belgian (Flemish); Meulenhoff, Amsterdam, 1968; DAW 1973 (cover Karel Thole). Premise only." },
+    { "label": "Wikipedia (nl), \"Sam, of de Pluterdag\"", "url": "https://nl.wikipedia.org/wiki/Sam,_of_de_Pluterdag", "note": "Meulenhoff, Amsterdam, 1968, M=SF 14; premise; Eurocon 1972 prize; six translations." },
+    { "label": "Wikipedia (en), \"Where were you last Pluterday?\"", "url": "https://en.wikipedia.org/wiki/Where_were_you_last_Pluterday%3F", "note": "Premise, 'serio-comic', Eurocon prize, translations; read only to look for the plot, which it does not give." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Where_Were_You_Last_Pluterday.jpg",
+    "edition": "J.M. Meulenhoff, Amsterdam, 1968 (M=SF 14), cover by Ruurd Groot and Frank Stoovelaar",
+    "isFirstEdition": true,
+    "notes": "Non-free file hosted locally on the English Wikipedia (fair use, source ISFDB record 320278), so a 'citation' cover. The infobox captions it 'First edition', and a 2013 upload comment reads 'replace by 1st edition (Belgium)'; the file page itself does not name the edition, so a reviewer should confirm it shows the Meulenhoff cover and not DAW's 1973 cover by Karel Thole. Nothing on Wikimedia Commons; the Dutch article has no image."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Identity agrees in the SFE and the Dutch Wikipedia (Meulenhoff, Amsterdam, 1968). The English Wikipedia says Meulenhoff published it 'in Belgium', which conflicts with both; the corpus country NL agrees with the SFE. The author was Belgian (Flemish), so his country is BE, while the work's country stays NL. Format 'novel' at 159 pages is plausible but no source gives a word count. The sources give no plot beyond the premise and no ending; one search found none either, so the synopsis is short of the 80 words of story the coders need, and a reviewer should supply the plot and ending before coding the horizon. SFADB has no page for van Herck."
+}

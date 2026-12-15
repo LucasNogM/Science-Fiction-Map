@@ -1,0 +1,42 @@
+{
+  "id": "little-brother",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as Little Brother by Tor Books (Tor Teen), New York, on 29 April 2008, with afterwords by Bruce Schneier and Andrew 'bunnie' Huang, and released the same year as a free download under a Creative Commons licence (CC BY-NC-SA).",
+  "firstEdition": { "publisher": "Tor Books", "place": "New York", "year": 2008 },
+  "authors": [
+    { "id": "cory-doctorow", "name": "Cory Doctorow", "nameOriginal": null, "born": 1971, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Emperor Norton Award", "category": null, "year": 2008, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } },
+    { "award": "Locus Award", "category": "Young Adult Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" }, "note": "2nd place." },
+    { "award": "Golden Duck Award", "category": "Hal Clement Award (Young Adult)", "year": 2009, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" }, "note": "Tie." },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 2009, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" }, "note": "Tie." },
+    { "award": "Prometheus Award", "category": "Novel", "year": 2009, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } },
+    { "award": "SF Site Readers Poll", "category": "SF/Fantasy Book", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" }, "note": "Reader poll without a shortlist: 3rd place." },
+    { "award": "Sunburst Award", "category": "Young Adult", "year": 2009, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } },
+    { "award": "White Pine Award", "category": null, "year": 2009, "result": "winner", "source": { "label": "Wikipedia, \"Little Brother (Doctorow novel)\"", "url": "https://en.wikipedia.org/wiki/Little_Brother_(Doctorow_novel)" }, "note": "Ontario Library Association, Forest of Reading programme; not in sfadb." },
+    { "award": "Premio Italia", "category": "International Novel", "year": 2010, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2012, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cory Doctorow", "url": "https://www.sfadb.com/Cory_Doctorow" } }
+  ],
+  "synopsis": "Marcus Yallow, a seventeen-year-old San Francisco hacker, is skipping school with friends to play an alternate-reality game when terrorists bomb the Bay Bridge and BART. Department of Homeland Security agents seize the group as suspects and interrogate them for six days; Marcus is released under threat, but his friend Darryl disappears. As DHS turns the city into a surveillance state, Marcus, as 'M1k3y', builds Xnet, an encrypted mesh network, and leads a youth movement that jams and mocks the surveillance, meeting and falling for Ange. Learning that Darryl is alive in a secret prison, 'Gitmo-by-the-Bay', he gives his story to a journalist; detained again and waterboarded, he is rescued when the California Highway Patrol storms the prison on the governor's orders, arrests the agents and frees Darryl.",
+  "readings": "Reviewers read it as a didactic Orwell for the post-9/11 surveillance state: Kirkus called it an 'unapologetically didactic tribute to 1984' and a 'terrifying glimpse of the future—or the present', and the New York Times noted that it 'isn't shy about its intent to disseminate subversive ideas' to young readers, presenting questioning authority as a good.",
+  "contentSources": [
+    { "label": "Wikipedia, \"Little Brother (Doctorow novel)\"", "url": "https://en.wikipedia.org/wiki/Little_Brother_(Doctorow_novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Little_Brother.jpg",
+    "edition": "Tor Books, New York, 2008 (US cover; edition inferred)",
+    "isFirstEdition": true,
+    "notes": "English Wikipedia infobox; non-free file described as 'The American cover of Cory Doctorow's Little Brother', from the author's website; its metadata date (21 April 2008) precedes publication, so it is most likely the Tor first-edition cover, but the page names no edition."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE kept answering HTTP 429, so the author's dates come from the English Wikipedia article 'Cory Doctorow' (born Toronto, 17 July 1971; Canadian-British, long resident in the US): country given as CA. The Emperor Norton Award is dated 2008 by sfadb. A reviewer may want to check the White Pine year, which comes only from Wikipedia."
+}

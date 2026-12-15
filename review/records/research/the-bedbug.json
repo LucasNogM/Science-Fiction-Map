@@ -1,0 +1,41 @@
+{
+  "id": "the-bedbug",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "stage",
+  "firstPublication": "Written in the autumn of 1928 as a 'feericheskaya komediya' in nine scenes; premiered at the Meyerhold State Theatre, Moscow, on 13 February 1929, directed by Vsevolod Meyerhold with music by Dmitri Shostakovich and designs by Alexander Rodchenko and the Kukryniksy, and printed the same year in the magazine Molodaya Gvardiya (1929, nos. 3-4). The book followed from Gosudarstvennoe izdatel'stvo, Moscow, 1929.",
+  "firstEdition": { "publisher": "Gosudarstvennoe izdatel'stvo", "place": "Moscow", "year": 1929 },
+  "authors": [
+    { "id": "vladimir-mayakovsky", "name": "Vladimir Mayakovsky", "nameOriginal": "Владимир Маяковский", "born": 1893, "died": 1930, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1929, under the NEP, Ivan Prisypkin, a former worker and party member who now calls himself Pierre Skripkin, takes foxtrot lessons from the hanger-on Oleg Bayan and drops Zoya Berezkina, who shoots herself, to marry Elzevira Renaissance, a hairdresser's daughter. The drunken 'red wedding' ends in a brawl; the stove topples, the salon burns, and the firemen count every body but one. Fifty years later, in 1979, the Earth Federation votes to resurrect a man found frozen in a flooded cellar. At the Institute of Human Resurrection, where the elderly Zoya now works, Prisypkin climbs out hungover with his guitar, and a bedbug thawed with him escapes. His habits spread like an epidemic through the clean, rational society: dogs learn to beg, workers fall ill from beer, a girl sleepwalks through foxtrots to his romances. The bedbug is caught, and both are put on show at the zoo as parasites of the past, the bedbug and the philistine. Brought out before the crowd, Prisypkin sees the audience and calls to them as his own people, asking why he alone is in the cage, until he is dragged away.",
+  "readings": "The SFE's Russia entry calls Klop a brilliant play in which 'this leading Soviet poet satirizes a dull, virtuous, overclean future without condoning the energetic, alcoholic prole who represents the present generation': Mayakovsky finds both extremes undesirable. Its Mayakovsky entry adds that Klop and Banya criticized the growing rigidity of the Soviet system sharply enough to draw official censure. In 1929 Stefan Mokulsky sensed an 'anti-Soviet whiff' in the future scenes, while the theatre's council called it a Soviet Government Inspector; Alexander Mikhailov reads the zoo finale as an open blow against philistinism, and Evgeny Yablokov sees in Mayakovsky's self-parody the point where romantic dreams end. The satire cuts both ways: alarmed by the philistine present, cool and ironic towards the sterile utopia that cages it.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Mayakovsky, Vladimir\"", "url": "https://sf-encyclopedia.com/entry/mayakovsky_vladimir" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Russia\"", "url": "https://sf-encyclopedia.com/entry/russia" },
+    { "label": "Википедия (ru), \"Клоп (пьеса)\"", "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%BE%D0%BF_(%D0%BF%D1%8C%D0%B5%D1%81%D0%B0)" },
+    { "label": "Викитека (ru), \"Клоп (Маяковский)\"", "url": "https://ru.wikisource.org/wiki/%D0%9A%D0%BB%D0%BE%D0%BF_(%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)", "note": "Full text, read for the scenes and the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:G_Kovenchuk-Bedbug_1974_Book_cover.jpg",
+    "edition": "Iskusstvo, Leningrad, 1974, illustrated by Georgy Kovenchuk",
+    "isFirstEdition": false,
+    "notes": "No image of the 1929 Gosizdat book or of the Molodaya Gvardiya issues exists on Wikimedia. This 1974 cover is the earliest Russian-language edition found; its file gives 1973 in the date field and 1974 in the caption, and its 'PD-ineligible' tag looks doubtful for an illustrated cover by an artist who died in 2015, so the license needs checking before use. The infobox of both Wikipedias uses instead the 1929 premiere poster by the Kukryniksy and Rodchenko (File:RIAN_archive_674327_Premiere_poster_of_\"Bug\"_play_based_on_Vladimir_Mayakovsky's_work.jpg, CC BY-SA 3.0, credit 'RIA Novosti archive, image #674327 / В. Шияновский'), which is not one of the protocol's image kinds but is the only free first-appearance image."
+  },
+  "relationLeads": [
+    {
+      "work": "The Fatal Eggs (Mikhail Bulgakov, 1925)",
+      "corpusId": "the-fatal-eggs",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Идея «красной свадьбы» … придуманная Олегом Баяном, — это пародийная вариация на тему «Роковых яиц»",
+      "source": { "label": "Википедия (ru), \"Клоп (пьеса)\"", "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%BE%D0%BF_(%D0%BF%D1%8C%D0%B5%D1%81%D0%B0)", "note": "Attributed to Yevgeny Yablokov, Mikhail Bulgakov, Vladimir Mayakovsky: dialog satirikov (Moscow, 1994). A parodic variation on one motif (the 'red' wedding against Persikov's red ray); 'subversion' is an alternative type." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year: the SFE Russia entry dates Klop 1928 (the year of writing, autumn 1928 per Russian Wikipedia); the premiere (13 February 1929) and the magazine and book publications are all 1929, so the corpus year 1929 stands and no correction is recorded. Venue: the premiere is chosen as the first appearance, but the exact dates of Molodaya Gvardiya 1929 nos. 3-4 were not found, so the magazine may have appeared at the same time. The first book's place is given by the SFE as Moscow; Gosizdat imprints of the period often read Moscow-Leningrad, not verified here. Parallels not recorded as leads: Dmitry Bykov sees an echo of Banya, Marietta Chudakova a thematic kinship with Heart of a Dog (corpus id heart-of-a-dog), and the final monologue recalls Gogol's Government Inspector. English translations by May Hayward (1960) and Guy Daniels (1968). Identity agrees in the SFE Mayakovsky entry (premiere February 1929, Molodaya Gvardiya and Gosizdat 1929) and the Russian and English Wikipedias; the SFE Russia entry's 1928 is explained as the writing year."
+}

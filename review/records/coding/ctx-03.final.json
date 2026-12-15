@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-begums-fortune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 0,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept corporate-power (A, C); dropped freedom-control (B)"
+    }
+  ]
+}

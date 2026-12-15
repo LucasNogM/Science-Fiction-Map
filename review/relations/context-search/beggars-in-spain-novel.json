@@ -1,0 +1,35 @@
+{
+  "work": "beggars-in-spain-novel",
+  "relations": [
+    {
+      "source": "atlas-shrugged",
+      "target": "beggars-in-spain-novel",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Kress built Yagaiism, the Sleepless' ethic that productive people owe nothing to unproductive 'beggars' and that contract founds society, on Objectivism, and says the book grapples with Ayn Rand's principles against Le Guin's communal vision (Wikipedia, citing an SF Site interview; Daily Dragon). The sources name Rand, not Atlas Shrugged.",
+      "sources": [
+        { "label": "Wikipedia: Beggars in Spain", "url": "https://en.wikipedia.org/wiki/Beggars_in_Spain", "note": "Yagaiism is 'a moral worldview Kress based on objectivism'; the trilogy 'grapples with the conflicting principles of Ayn Rand on one hand' and Le Guin's communal community on the other (citing an SF Site interview)." },
+        { "label": "Debbie Yutko, 'Nancy Kress, Author Extraordinaire', Daily Dragon Online, 2024", "url": "https://dailydragon.dragoncon.org/?p=18469", "note": "'Kress considered the two poles of thought between Ayn Rand and Ursula Le Guin—selfishness versus communal living'; out of that came the economic underpinnings of the book." }
+      ]
+    },
+    {
+      "source": "the-dispossessed",
+      "target": "beggars-in-spain-novel",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Kress set Le Guin's propertyless communal society against Rand's individualism when designing the novel's economics, and answers it sceptically: abolishing property would not end crime, since 'crimes of passion' and the 'born cantankerous' remain (Daily Dragon; Wikipedia via SF Site). The sources name Le Guin, not The Dispossessed.",
+      "sources": [
+        { "label": "Debbie Yutko, 'Nancy Kress, Author Extraordinaire', Daily Dragon Online, 2024", "url": "https://dailydragon.dragoncon.org/?p=18469", "note": "'Although Le Guin's communal sharing sounds wonderful, Kress doesn't believe that no property would result in no crime.'" },
+        { "label": "Wikipedia: Beggars in Spain", "url": "https://en.wikipedia.org/wiki/Beggars_in_Spain", "note": "The book grapples with Rand's principles and 'Ursula K. Le Guin's picture of communist-like community on the other'." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia: Beggars in Spain", "url": "https://en.wikipedia.org/wiki/Beggars_in_Spain" },
+    { "label": "Web search: Nancy Kress interview Beggars in Spain Ayn Rand Le Guin", "url": "https://en.wikipedia.org/wiki/Nancy_Kress" },
+    { "label": "Daily Dragon Online: Nancy Kress, Author Extraordinaire", "url": "https://dailydragon.dragoncon.org/?p=18469" }
+  ],
+  "notes": "Both relations rest on Kress naming Rand and Le Guin and their visions (Objectivist individualism; a propertyless communal society), not book titles: Atlas Shrugged and The Dispossessed are our identification of the works that carry those visions, so a reviewer may prefer to downgrade them to 'inferred' or drop them as author-level links. The SF Site interview itself was not reached. No later work named as drawing on the novel; its sequels are order within the series. SFE not consulted (fetch budget used)."
+}

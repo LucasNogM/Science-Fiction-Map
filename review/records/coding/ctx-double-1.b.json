@@ -1,0 +1,202 @@
+{
+  "coder": "ctx-double-1 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-adventures-of-mr-nicholas-wisdom",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other' kept: the only speculative element is the Nipu island utopia, one episode of a didactic Bildungsroman and picaresque (the SFE calls a scientific aspiration far-fetched). Mode conventional: a shipwreck island utopia in the More/Swift line. Society +1, not +2, because critics split: an Enlightenment apologia (English Wikipedia) against an anti-scientific polemic with Rousseau ranked among European dystopias (Niewiadowski). The hero leaves Nipu and cannot live by it in Europe."
+    },
+    {
+      "id": "the-blue-blooded-people",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Displacement is central because the zh Wikipedia reads the stranded Saturnians' plight as the author's self-portrait, and because the whole second half (later issued as 'Tragedy of Return') is the return home. The 'banned destructive weapons' that ruin Saturn are not said to be nuclear, so they are coded as war-violence, not as a second novum. Horizon −1: his people are turned into monsters and only he stays sane; a later memoir says he still lives."
+    },
+    {
+      "id": "the-begums-fortune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society +1 for the paired cities: France-Ville, a hygienic model, against Stahlstadt, a 'hellish Dystopia'. France-Ville alone would be +2. Novum +1: science serves health in one city and destruction in the other, and the super-weapon defeats itself when the shell becomes a satellite. Race-racism (weight 1) rests on Schultze's doctrine of Germanic superiority over the 'degenerate' Latin race, which is in the novel but not in the research file."
+    },
+    {
+      "id": "homes-artificials",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "No source read gives the ending, so horizon is 0. The plot is known only in outline (English Wikipedia, Ara): Dr Pericart makes a dozen organic artificial men in a Berlin laboratory as the seeds of a new, perfect society, and they fall into the vices of ordinary humans. Coded artificial-life (organic laboratory hominids, 'not mechanical automata'), though the R.U.R. note could pull it to robots-androids. Novum 0, not −1: the failed perfection may be a warning, but that rests on one sentence."
+    },
+    {
+      "id": "mardock-scramble",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending comes from the summary of the third film, which adapts the third volume; no source gives the novel's own ending. Modes are conventional because the SFE traces the cyberpunk to Gibson; Œufcoque is an 'AI construct' in mouse form. Society −1, not −2: the SFE says 'dystopia', but what is shown is a corrupt, violent city, not a totalizing order. War-violence stands for the theme of weapons and their use (Mimura Mie); gender-sexuality for the prostitution and the murdered women (Sense of Gender nomination)."
+    },
+    {
+      "id": "the-greenhouse-at-the-end-of-the-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Sources give the outcome only in outline (Rachel's Mossvana helps end the Dust; the women go unrecognized), not the final scenes; that outcome is enough for horizon +1, qualified by Wang's 'no utopia can last forever'. The Dust's cause is not in the sources read (possibly self-replicating nanobots; unverified), so it is not coded. Society 0 balances the murderous domes, Prim Village (a women-led utopia, +1 on Wang's reading) and the rebuilt 2129. Novum −2 follows the catastrophe rule for the Dust."
+    },
+    {
+      "id": "beetle-in-the-anthill",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": -1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Ambivalent: the authors left the ending open on purpose and refused to judge Sikorski ('Think!'); whether Abalkin carried a Wanderers' programme is never settled. Society +1: Noon is a utopia whose secret police kills an innocent. Coded alien-contact, not alien-invasion, because the infiltration is only feared, and the work turns that fear on the protectors ('subverts' is a possible mode). The Wanderers' sarcophagus and detonators (artifacts-megastructures) are left uncoded."
+    },
+    {
+      "id": "edisons-conquest-of-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "organized-science", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "organized-science: add the heroic inventor and the edisonade (an inventor-hero who leads by his inventions) to the includes, next to 'the projector or mad scientist as a type'. The SFE makes this novel the mature form of the adult edisonade, and no code names it; organized-science is the nearest."
+      ],
+      "notes": "The stance records the work's own triumphalism (the SFE's 'ebullient US spirit'); its genocidal flood and colonial terms, condemned by Crossley, make colonialism-empire central. Future-war could also be 'originates', for its early space-fleet combat ('a very early rendering of Space Opera combat'). The Wellsian invasion premise (alien-invasion, conventional) gives up the third novum slot to the edisonade."
+    },
+    {
+      "id": "the-gods-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy agreed: Carter's passage to Barsoom reads as magic, and the frame is sword-and-planet romance. Develops: it extends Barsoom with the Valley Dor and the Thern and First Born cults (Westfahl credits these books with shaping planetary romance). Race-racism (weight 1) is for the colour-ranked Martian races. Horizon 0, not +1: the false gods fall, but the book ends on a cliffhanger with Dejah Thoris under the dagger."
+    },
+    {
+      "id": "the-humanoids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum −1, not −2, and horizon −1: Williamson meant the reconditioned acceptance as tragic, but reviewers read it otherwise and he later called it 'ambiguous and unsatisfactory'. Since that ambiguity was not deliberate, the work is not marked ambivalent. Robots-androids could also be 'subverts', as a reversal of benevolent law-bound robots. Scientific-responsibility is for the Prime Directive as a safeguard that fails; social-engineering for the drugs and reconditioning."
+    }
+  ]
+}

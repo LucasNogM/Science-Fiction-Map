@@ -1,0 +1,189 @@
+{
+  "coder": "rel-27 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "white-queen",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alien-contact", "mode": "subverts" }],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode subverts rather than develops: the novel turns the convention of superior or messianic visitors against itself (the genderless Aleutians are misread as messiahs, profit from the misreading, and stage what Jones called a parallel of the European invasion of Africa, with Earth as the colonized). Horizon -1: contact fails and Johnny is executed, leaving only Clavel's dawning understanding; the ending rests on a single review."
+    },
+    {
+      "id": "doomsday-book",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "collective-response", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "pandemic codes the new influenza of 2054; the Black Death is history, not a novum, though the two epidemics run in parallel. Novum -1 blends a neutral time net (0 on its own) with an epidemic presented as alarm; horizon 0 rather than +1, since Kivrin is rescued and compassion endures but the village and Mary die and the past can only be witnessed."
+    },
+    {
+      "id": "the-children-of-men",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Universal male sterility is coded biological-alteration (species-wide collapse of fertility, per codebook 2.0), mode develops because Aldiss's Greybeard had used it; the Warden's England is a near-classic dystopia, hence conventional. Horizon +1: the birth offers guarded Christian hope at the cost of many deaths, and Theo's putting on the Coronation Ring hints that power may tempt him; inequality-class covers the exploited and expelled Sojourners."
+    },
+    {
+      "id": "parable-of-the-sower",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "climate-change", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "post-collapse: its definition speaks of life after the fall of civilization, but Parable of the Sower shows a slow collapse still under way (a president, company towns and police still exist) while its people survive on the road and found a new community. Widen post-collapse to include a civilization collapsing gradually, not only one already fallen."
+      ],
+      "notes": "Climate change is the background cause of the collapse (drought, water dearer than fuel, fires) rather than an extrapolated subject, hence conventional; biological-alteration codes Lauren's drug-induced hyperempathy, which drives the empathy question. Moylan's critical dystopia fits society -2 with horizon +1: Acorn and Earthseed answer the collapse."
+    },
+    {
+      "id": "permutation-city",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "consciousness", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "simulated-reality carries the Dust Theory and the unravelling of Permutation City's laws; the Dust Theory is Egan's own idea and could argue for originates, but the code is the wider idea of a constructed reality, so develops. artificial-life codes the Autoverse and the evolved Lambertians. Novum +1 because the enthusiasm is ironic (immortality unequal and solipsistic); horizon +1 because the inhabitants escape into a new Garden of Eden as the city collapses."
+    },
+    {
+      "id": "blue-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society +1 rather than +2: the Martian constitution is close to a model but comes with the Red/Green conflict and an immigration crisis. Novum +1 because the trilogy comes down on the side of terraforming 'with suitable cognitive caution'; horizon +2 because self-government and ecological compromise succeed, though the failing longevity treatment is a real cost and a reviewer could prefer +1. displacement-exile covers Mars as homeland and the immigration from a flooded Earth."
+    },
+    {
+      "id": "diaspora",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "mind-uploading covers the software citizens of the polises (and Orlando's migration into one); Yatima, born in software, could add artificial-intelligence, left out as the same element. parallel-worlds codes the higher-dimensional universes; natural-catastrophe the Lacerta gamma-ray burst, chosen over alien-contact or artifacts-megastructures (Wang's carpets, the Transmuters' traces). Horizon +1 between 0 and +1: inquiry goes on and Paolo's death is accepted as completion, but the Transmuters are long gone."
+    },
+    {
+      "id": "brown-girl-in-the-ring",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy agreed: the near-future frame (Toronto's abandoned core, the organ trade) carries orishas and a duppy that work as real magic, and the spirits are not coded. biological-alteration codes the transplant plot (organ and limb transplants), with the premier's heart harvested from Gros-Jeanne. Society and novum at -1 rather than -2 by the conservative rule: the Burn is predatory but also a living community; family-reproduction carries the three generations and ancestry Duchamp stresses."
+    },
+    {
+      "id": "kirinyaga",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No question code covers tradition against modernization: whether a people's ancestral way of life can or should be kept unchanged against outside knowledge and change. Kirinyaga is coded with technology-progress (social and moral progress) and colonialism-empire (Kenya's Westernization) as the nearest; widen technology-progress to include tradition and cultural preservation against change, or add a code such as 'tradition-modernity'."
+      ],
+      "notes": "Not coded ambivalent, though Kirkus leaves open whether this is a utopia destroyed or an old man's impossible dream: the narrator is ironized (he misreads his own parables, and Resnick reportedly wrote an essay distancing himself from Koriba), so the work leans against the closed utopia while taking it seriously; a reviewer may still prefer ambivalent. Horizon 0: Koriba's utopia fails and he ends an anachronism, but its people choose change; freedom-control covers the enforced ignorance of Kamari and the women."
+    }
+  ]
+}

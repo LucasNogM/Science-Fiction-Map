@@ -1,0 +1,76 @@
+{
+  "id": "gateway",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Galaxy Science Fiction in three instalments, November 1976, December 1976 and March 1977, with illustrations by Vincent Di Fate. The first book edition was a hardcover from St. Martin's Press, New York, in April 1977, with a cover by Boris Vallejo; a final chapter cut from the book appeared as \"Postscript to Gateway\" in Galaxy, August 1977.",
+  "firstEdition": { "publisher": "St. Martin's Press", "place": "New York", "year": 1977 },
+  "authors": [
+    { "id": "frederik-pohl", "name": "Frederik Pohl", "nameOriginal": null, "born": 1919, "died": 2013, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Hugo Award",
+      "category": "Novel",
+      "year": 1978,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Frederik Pohl\"", "url": "https://www.sfadb.com/Frederik_Pohl" }
+    },
+    {
+      "award": "Nebula Award",
+      "category": "Novel",
+      "year": 1978,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Frederik Pohl\"", "url": "https://www.sfadb.com/Frederik_Pohl" },
+      "note": "Nebula for novels of 1977, presented in 1978; Wikipedia dates it 1977 by the award's own year."
+    },
+    {
+      "award": "John W. Campbell Memorial Award",
+      "category": "Novel",
+      "year": 1978,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Frederik Pohl\"", "url": "https://www.sfadb.com/Frederik_Pohl" }
+    },
+    {
+      "award": "Locus Award",
+      "category": "SF Novel",
+      "year": 1978,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Frederik Pohl\"", "url": "https://www.sfadb.com/Frederik_Pohl" }
+    },
+    {
+      "award": "Ditmar Award",
+      "category": "International Fiction",
+      "year": 1978,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Frederik Pohl\"", "url": "https://www.sfadb.com/Frederik_Pohl" }
+    },
+    {
+      "award": "Prix Apollo",
+      "category": "Novel",
+      "year": 1979,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Frederik Pohl\"", "url": "https://www.sfadb.com/Frederik_Pohl" },
+      "note": "Awarded to the French translation; the prize has a single novel category."
+    }
+  ],
+  "synopsis": "Robinette Broadhead, a food-shale miner on a poor, overcrowded Earth, wins a lottery and buys passage to Gateway, a hollowed asteroid where the vanished Heechee left about a thousand faster-than-light ships whose destinations no one can predict: a voyage may bring a fortune or death. Terrified, Bob delays for months, falls in love with Gelle-Klara Moynlin, who shares his fear, and beats her after a failed first trip. A solo second trip reaches Gateway Two and earns a bonus. On the third, he and Klara join two linked ships sent to a destination most ship computers refuse, and are trapped at the edge of a black hole. To save some of the crew, one ship must be thrown into the hole; in the scramble Bob ends up alone in the ship that escapes, while Klara and the others fall behind the event horizon. Rich and haunted, he tells all this, in alternating chapters, to Sigfrid von Shrink, a computer psychoanalyst. When he finally relives the moment, Sigfrid reminds him that time has nearly stopped for Klara, still falling and perhaps believing he betrayed her; Bob begins to live with his guilt.",
+  "readings": "The SFE calls Gateway 'almost certainly Pohl's best novel', innovative for him in interleaving the naive explorer's story with 'ingenious sidebar Infodumps' and with 'the AI-mediated psychoanalysis of an older Broadhead who has gained wealth at cost of vast guilt and insecurity'. Heechee travel works as 'a lottery offering riches to a few lucky explorers but injury or death to many', in a cosmos 'not well designed for humans to comprehend', a modesty the SFE says sets the series apart from Pohl's contemporaries. James Nicoll reads it as a portrait of a society that has lost all empathy, where wealth decides who gets medical care and who is disposable, and where 'anyone who does anything but look out for Number One is a chump': 'an unpleasant world, but all too plausible'. C. Ben Ostrander praised it for caring about its characters rather than solving big problems.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Pohl, Frederik\"", "url": "https://sf-encyclopedia.com/entry/pohl_frederik" },
+    { "label": "Wikipedia, \"Gateway (novel)\"", "url": "https://en.wikipedia.org/wiki/Gateway_(novel)" },
+    { "label": "James Nicoll, \"I've Got Money Now\", James Nicoll Reviews", "url": "https://jamesdavisnicoll.com/review/ive-got-money-now" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:GatewayNovel.JPG",
+    "edition": "St. Martin's Press, New York, 1977 (first edition hardcover; cover art by Boris Vallejo)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. Nothing found on Wikimedia Commons. The file page calls it the first-edition front cover (source: Between the Covers reference library) but names neither publisher nor artist; the artist comes from the SFE checklist ('hb/Boris Vallejo') and Wikipedia's infobox. The work first appeared in Galaxy, but the protocol takes the first book edition's cover for serialized novels."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE checklist (New York: St Martin's Press, 1977, 'first appeared November 1976-March 1977 Galaxy'), sfadb and Wikipedia; the corpus year 1976 follows the first instalment. The Heechee sequels are not repeated as relation leads, since the series record already links them. Wikipedia's lead speaks of four sequels but its navbox lists five later books; this does not affect the record. The synopsis's last beat (Bob beginning to live with his guilt) follows Wikipedia's 'starts to heal' and the SFE; the cut 'Postscript' chapter is not part of the book text."
+}

@@ -1,0 +1,197 @@
+{
+  "coder": "ctx-04 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "les-soleils-noirs-darcadie",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Weakest coding of the batch: no source read describes any of the fourteen stories (BDFI gives only the contents: Mathon, Douay, Duvic, Andrevon, Klein, Le Clerc de La Herverie, Olivier-Martin, Jeury, Suragne, Planchat, Michel, Houssin, Hubert, Curval). Codes rest on the SFE's 'manifesto for the New Wave' and its France entry on these authors' political statements in speculative form, read as political extrapolations of society; art-culture for the anthology's programmatic stance on the genre. All stance values 0 because the stories' attitudes and endings are unknown; a reviewer with the book should recode."
+    },
+    {
+      "id": "2084-the-end-of-the-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: neither the research sources nor English Wikipedia and a review fetched here give it, so horizon is kept at 0. Abistan develops the Orwellian dystopia into an extrapolation of Islamist theocracy (SFE); social-engineering is conventional for the Newspeak-like Abilang, thought surveillance and enforced forgetting, all explicit homages to Nineteen Eighty-Four."
+    },
+    {
+      "id": "altneuland",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "A programmatic utopia in the visitor-to-utopia form: the cooperative, secular New Society is offered as a model, and the travellers stay. environmental-engineering for the SFE's 'high-Technology Utopia' run on electricity. Colonialism-empire at 1 records the question of the Arab population, which the novel answers with equal rights and peaceful coexistence; critics (Stolow) read its geopolitics more critically."
+    },
+    {
+      "id": "the-tunnel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code clearly covers great terrestrial engineering works (tunnels, bridges, canals) as the speculative element of the engineering novel; artifacts-megastructures is the nearest, as a vast constructed object, and environmental-engineering covers only energy and reshaping the environment. Consider naming such works in the includes of artifacts-megastructures."
+      ],
+      "notes": "Novum +1 rather than +2: the tunnel is completed after 26 years against panics, disasters and strikes, but Wikipedia reads the book as ambivalent, the work being obsolete on the day it opens because aircraft cross the ocean in hours. Horizon 0 for that ironic close; society 0 for an ordinary capitalist near future without the First World War."
+    },
+    {
+      "id": "der-untergang-der-stadt-passau",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Post-collapse develops the Canticle model into a Bavarian pseudo-medieval chronicle; the plague is only the cause. Technology-progress and ecology-nature follow German Wikipedia's reading in Amery's environmentalism: Passau, living off the remnants of industrial civilization, cannot survive. Novum -1 rather than -2 because the work treats the collapse as the ground for a new history more than as horror; horizon 0, since Passau's fall is also the victory of a sustainable, low-technology order."
+    },
+    {
+      "id": "fall-out",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A reactor accident rather than war, as an anti-nuclear warning to young readers; technology-progress central for that critique of nuclear power. Empathy for the fear and shunning of the irradiated; collective-response for evacuation and public denial. Horizon -1: her family dead and herself ill, Janna-Berta's defiant truth-telling to her grandparents is the faint possibility."
+    },
+    {
+      "id": "der-letzte-seiner-art",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Embodiment central for the failing implants of a partly failed super-soldier; mortality for the Stoicism of Seneca framing his decision to surrender. Society 0 (a personal thriller in an ordinary Irish town; -1 is arguable for a military that eliminates its own survivors). Horizon -1: the narrative ends with his decision to give himself up before he is killed; the sources do not say what finally happens to him."
+    },
+    {
+      "id": "the-method",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the METHODE's biopolitical control (compulsory health reports, DNA testing, total surveillance), with the health dictatorship itself as alternative-society. Embodiment for the body as a site of state control; justice-vengeance for Moritz's wrongful DNA conviction and Mia's trial. Horizon -1 rather than -2: the regime defuses her by a last-second pardon and re-education, but she has not confessed."
+    },
+    {
+      "id": "homes-artificials",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "human-nature", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown, so horizon 0. Beyond the research file, English Wikipedia and a search excerpt of a Revista de Girona article say Doctor Pericart, believing humanity doomed to repeat its errors by 'atavism' entrenched in laws, tries a society without clothes on a city that relapses into legislation, then, 'transformed into a demigod', creates individualized laboratory hominids (one reportedly from accelerated seal sperm) to seed a new, unsocialized society. Artificial-life rather than robots-androids because the beings are bred, not built. The 'demigod' phrase may hide a fantastic element; kept in. Novum 0: the attitude to Pericart's creatures is not known."
+    },
+    {
+      "id": "el-mundo-de-yarek",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Plot beyond the premise from the Goodreads blurb and reader reviews: Lennart Yarek is convicted of genocide for classifying the aarea of the planet Viento as non-intelligent animals, opening their world to colonization (they commit mass suicide), and is exiled for twenty years to a supposedly dead planet, where after hibernation he finds humanlike natives, lies to shield them, and the book closes with another trial and a twist reviewers find unexpected and divisive. Horizon 0 because the ending's outcome is not clear from these sources; society -1 for the colonial interests and public indifference behind the verdict."
+    }
+  ]
+}

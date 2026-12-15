@@ -1,0 +1,32 @@
+{
+  "id": "player-piano",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book by Charles Scribner's Sons, New York, on 18 August 1952, as Player Piano, Vonnegut's first novel; reissued for the genre market as Utopia 14 (Bantam, New York, 1954).",
+  "firstEdition": { "publisher": "Charles Scribner's Sons", "place": "New York", "year": 1952 },
+  "authors": [
+    { "id": "kurt-vonnegut-jr", "name": "Kurt Vonnegut Jr.", "nameOriginal": null, "born": 1922, "died": 2007, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "International Fantasy Award", "category": "Fiction", "year": 1953, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kurt Vonnegut, Jr.", "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr" } }
+  ],
+  "synopsis": "After a third world war, managers and engineers have automated nearly all work in America, and in Ilium, New York, the displaced masses live in Homestead. Dr. Paul Proteus, manager of the Ilium Works, grows uneasy with the system; a parallel thread follows the visiting Shah of Bratpuhr. Drawn by his friend Finnerty and the clergyman Lasher to the rebel Ghost Shirt Society, Paul is ordered by his superiors to infiltrate it; the rebels kidnap him and make him their figurehead, and he is arrested. At his trial a riot frees him, and the mob smashes every machine, useful or not. The army surrounds Ilium, the people begin rebuilding the machines, and Paul, Finnerty and Lasher surrender.",
+  "readings": "The SFE calls Vonnegut's first novel 'the Dystopia of Automation', in which ordinary life degrades as machines take over production and government; its blend of 'heavy irony, bordering on black Humour, and unashamed sentimentality' 'became the hallmark of Vonnegut's work'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vonnegut, Kurt, Jr\"", "url": "https://sf-encyclopedia.com/entry/vonnegut_kurt_jr", "note": "New York: Charles Scribner's Sons, 1952; vt Utopia 14 (Bantam, 1954); verdict on the novel." },
+    { "label": "Wikipedia, Player Piano (novel)", "url": "https://en.wikipedia.org/wiki/Player_Piano_(novel)", "note": "Publication date, plot with ending, Conklin's and Boucher and McComas's reviews, Vonnegut's 1973 remark on Brave New World." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:PlayerPianoFirstEd.jpg",
+    "edition": "Charles Scribner's Sons, New York, 1952",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use, 256 x 388 px), the article's infobox image, captioned 'First edition, hardcover'; the file page gives no publisher, year, artist or source, so the first edition rests on the caption and the file name. No file on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE (New York: Charles Scribner's Sons, 1952) and Wikipedia (Scribner's, 18 August 1952). The Brazilian title (Revolução no futuro) was not checked: none of the three pages gives it. Wikipedia quotes Vonnegut (1973) as having 'cheerfully ripped off the plot of Brave New World', itself drawn from Zamyatin's We; relation leads are not recorded for light records."
+}

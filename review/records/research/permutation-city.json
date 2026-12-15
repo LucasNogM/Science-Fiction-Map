@@ -1,0 +1,48 @@
+{
+  "id": "permutation-city",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by Millennium (Orion), London, in 1994, with a cover by Chris Moore; the US edition was a HarperPrism paperback, New York, 1995. Sections were adapted from Egan's story \"Dust\" (1992).",
+  "firstEdition": { "publisher": "Millennium", "place": "London", "year": 1994 },
+  "authors": [
+    { "id": "greg-egan", "name": "Greg Egan", "nameOriginal": null, "born": 1961, "died": null, "country": "AU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } },
+    { "award": "Ditmar Award", "category": "Long Fiction", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1995, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "Listed by sfadb as nominee." },
+    { "award": "Philip K. Dick Award", "category": "Paperback Original", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "For the HarperPrism paperback (1995)." },
+    { "award": "Premio Italia", "category": "International Novel", "year": 1999, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "3rd place." },
+    { "award": "Seiun Award", "category": "Foreign Long Fiction", "year": 2000, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "Listed by sfadb as nominee." }
+  ],
+  "synopsis": "In a climate-stricken 2050, computing power is traded on an exchange and the rich can survive death as 'Copies', scanned brain emulations without legal rights whose speed depends on what they can pay. In Sydney Paul Durham, who has experimented on Copies of himself, sells wealthy Copies a refuge that can never be shut down, and hires Maria Deluca, an enthusiast of the Autoverse, an artificial chemistry, to design a seed for an evolving biosphere. Durham's 'Dust Theory' holds that any pattern of computation, however scattered, finds itself and persists: he runs a brief 'Garden of Eden' configuration of a self-expanding cellular-automaton universe, expecting it to go on existing after deletion with the investors' Copies and Maria's seed planet Lambert inside it. The run is deleted, and Durham kills himself. Some seven thousand subjective years later, inside Permutation City, Maria is revived: intelligent, swarm-living Lambertians have evolved, and as their own physics outgrows the city's, the laws of the simulation begin to unravel. An expedition tries to persuade the Lambertians that they were created, but they reject the creator theory and their universe overrides the city's. As it collapses, the inhabitants launch a new Garden of Eden, and Maria persuades a reluctant Durham to come with her.",
+  "readings": "The SFE says the novel 'searchingly examines the implications' of binding virtual realities 'in terms involving Mathematics, Computer science and Cosmology', and counts Egan, with Ted Chiang, among sf's 'most rigorous and challenging' speculators. Wikipedia stresses its premise that 'consciousness can be produced by a computer program' and its point that 'economic inequality can persist even in one's (virtual) afterlife'. Ross Farnell (Science Fiction Studies, 2000) reads it as a fusion of hard and metaphysical sf whose contrast between AI Copies and evolved artificial-life swarms tests the genre's long pursuit of immortality and the posthuman. The attitude is intellectually enthusiastic but ironic: digital immortality is real yet unequal and solipsistic, and the created world refuses its creators.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Egan, Greg\"", "url": "https://sf-encyclopedia.com/entry/egan_greg" },
+    { "label": "Wikipedia (en), \"Permutation City\"", "url": "https://en.wikipedia.org/wiki/Permutation_City" },
+    { "label": "Ross Farnell, \"Attempting Immortality: AI, A-Life, and the Posthuman in Greg Egan's Permutation City\", Science Fiction Studies 27.1 (2000), 69-92", "url": "https://www.depauw.edu/sfs/backissues/80/farnell80art.htm", "note": "Known only from its abstract as reported in a catalogue record; the SFS page returned 404 when fetched." },
+    { "label": "Greg Egan, \"Permutation City\" (author's site)", "url": "https://www.gregegan.net/PERMUTATION/Permutation.html", "note": "Editions; US first edition HarperPrism, 1995." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:PermutationCity(1stEd).jpg",
+    "edition": "Millennium, London, 1994 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Non-free low-resolution scan on English Wikipedia, described as the '1994 Millennium first edition hardcover'; artist not named on the file page, but the SFE credits the hardback cover to Chris Moore. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Dust (Greg Egan, 1992)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Sections of the story were adapted from Egan's 1992 short story \"Dust\", which dealt with many of the same philosophical themes.",
+      "source": { "label": "Wikipedia (en), \"Permutation City\"", "url": "https://en.wikipedia.org/wiki/Permutation_City" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Millennium, London, 1994), Wikipedia (Millennium/Orion, 1994) and the first-edition cover file; the Wikipedia infobox gives Australia as the place, which is the author's country, not the place of publication. Egan's country is AU (born Perth, 1961) although the corpus country of the work is GB, the place of first publication. sfadb also lists Locus 1995 (22nd place), left out under the rule of places 1 to 5. Wikipedia says Diaspora and Schild's Ladder 'deal with related issues from other perspectives' and that Max Tegmark's 2003 Scientific American article cited the novel; neither is a stated literary relation, so neither is recorded. The Dust lead is typed 'rewriting' because the novel adapts sections of the story; 'continuation' would also be defensible."
+}

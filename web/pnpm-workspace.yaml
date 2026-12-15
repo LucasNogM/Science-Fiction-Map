@@ -1,0 +1,14 @@
+# node_modules is a plain folder inside the OneDrive-synced project, so pnpm must not link it:
+# OneDrive follows junctions and stops uploading anything (see README), and a hard link shares the
+# file record with the pnpm store, so OneDrive's placeholder conversion would reach the store too.
+nodeLinker: hoisted
+packageImportMethod: copy
+
+auditConfig:
+  ignoreGhsas:
+    # braces <= 3.0.3: stack exhaustion with deeply nested patterns. No patched version exists.
+    # It comes in through vite-plugin-singlefile > micromatch, which calls micromatch only when the
+    # plugin's `inlinePattern` option is set; this project does not set it. Even then, the patterns
+    # would come from our own config, and the plugin runs at build time only, so nothing ships in
+    # the HTML. Accepted on 2026-10-11; drop this entry once braces or the plugin is fixed.
+    - GHSA-vfj7-8cjw-p6xm

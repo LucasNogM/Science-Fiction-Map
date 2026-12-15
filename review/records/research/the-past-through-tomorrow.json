@@ -1,0 +1,40 @@
+{
+  "id": "the-past-through-tomorrow",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by G. P. Putnam's Sons, New York, in 1967, with a jacket by Ben Feder. It gathers in one volume the 21 Future History stories written between 1939 and 1962, the earliest of them first printed in Astounding: the contents of The Man Who Sold the Moon (1950), The Green Hills of Earth (1951) and Revolt in 2100 (1953) plus Methuselah's Children, without \"Let There Be Light\" and with \"The Menace from Earth\" and \"Searchlight\" added. New English Library split it in two volumes, without Methuselah's Children, in London in 1977.",
+  "firstEdition": { "publisher": "G. P. Putnam's Sons", "place": "New York", "year": 1967 },
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The collection arranges Heinlein's Future History stories along the internal chronology of his chart, from the late twentieth century into the twenty-second. It opens on near-future America: a machine that predicts the hour of death ('Life-Line'), engineers striking on the moving roadways that carry the nation's traffic ('The Roads Must Roll'), the strain of running an atomic power plant ('Blowups Happen'). The entrepreneur D. D. Harriman schemes and finances humanity's first trip to the Moon ('The Man Who Sold the Moon') and, old and dying, finally reaches it ('Requiem'). Stories of the opening of the solar system follow: pilots, colonists, a lunar city and the blind singer of the spaceways, Rhysling ('The Green Hills of Earth'). The United States then falls to the theocracy of the Prophet Nehemiah Scudder, overthrown by a revolution ('If This Goes On—'), after which a Covenant protects individual freedom and those who reject it are exiled ('Coventry'). The book closes with Methuselah's Children: the long-lived Howard Families, persecuted when their secret comes out, escape Earth on a starship with Lazarus Long, find no home among the stars, and return generations later to an Earth that has learned to extend human life.",
+  "readings": "SFE calls the Future History outline 'an extraordinarily acute idea', tying together otherwise disparate stories, and credits Heinlein with having 'domesticated the future', presenting it as 'a venue where people actually lived'; the SFE entry on future histories says the device is 'most famously used' by him and that his chart 'caught the imagination of 1940s Fandom', while the Heinlein entry notes that it was 'imitated by many other writers', with success by Poul Anderson and Larry Niven. Algis Budrys, reviewing the book in Galaxy (1967), praised 'some of the finest writing this field has ever known' and 'a rewarding and perhaps accurate cross-section of a writer's career'. Read as a whole, the stories trace a confident, engineering-minded expansion into space interrupted by a slide into unreason and religious dictatorship; the attitude is broadly optimistic about technology and wary of mass credulity and state power.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Future Histories\"", "url": "https://sf-encyclopedia.com/entry/future_histories" },
+    { "label": "Wikipedia (en), \"The Past Through Tomorrow\"", "url": "https://en.wikipedia.org/wiki/The_Past_Through_Tomorrow", "note": "Contents with years; storyline summary; Budrys reviews, Galaxy, October 1967 and February 1968." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Pasttomorrow.jpg",
+    "edition": "G. P. Putnam's Sons, New York, 1967, hardcover, jacket by Ben Feder",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, described as the 'original 1967 printing'; the article's caption reads 'First edition (publ. Putnam)' and 'Cover art by Ben Feder', matching SFE. Licence would be 'citation'. No image was found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Time Enough for Love (Robert A. Heinlein, 1973)",
+      "corpusId": "time-enough-for-love",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "[Time Enough for Love is] a late coda to the Future History series.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a", "note": "Continues the story of Lazarus Long from Methuselah's Children, the last item in this collection; the statement concerns the series as a whole." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (New York: G P Putnam's Sons, 1967, jacket Ben Feder) and Wikipedia (Putnam, 1967; 21 stories, 1939-1962) agree. No award for the collection on sfadb; the 1966 Hugo nomination for Best All-Time Series went to the Future History as a series and is left out, as are awards to individual stories (Retro Hugos and Prometheus Hall of Fame for 'Requiem', 'Coventry', 'If This Goes On—', 'The Roads Must Roll', 'The Man Who Sold the Moon'). Corpus works contained in the book: methuselahs-children, the-roads-must-roll, the-man-who-sold-the-moon, if-this-goes-on. SFE names Olaf Stapledon as Heinlein's 'most famous immediate predecessor' in future history, without stating an influence, and says the device was imitated by Anderson and Niven, without naming works; neither is recorded as a lead. The order of stories in the synopsis follows the Future History chronology as generally printed; the exact sequence was not checked against a contents page."
+}

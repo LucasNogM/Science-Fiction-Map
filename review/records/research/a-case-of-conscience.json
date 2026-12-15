@@ -1,0 +1,42 @@
+{
+  "id": "a-case-of-conscience",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Ballantine Books, New York, in 1958 (cover by Richard Powers). Its first part had appeared as the novella 'A Case of Conscience' in If, September 1953 (cover by Ken Fagg); the second part was written for the book.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1958 },
+  "authors": [
+    { "id": "james-blish", "name": "James Blish", "nameOriginal": null, "born": 1921, "died": 1975, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1959, "result": "winner", "source": { "label": "The Science Fiction Awards Database, James Blish", "url": "https://www.sfadb.com/James_Blish" } },
+    { "award": "British Science Fiction Association Award", "category": "Best Novel of 1958 (retrospective)", "year": 2008, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, James Blish", "url": "https://www.sfadb.com/James_Blish" } }
+  ],
+  "synopsis": "In 2049 the Peruvian Jesuit biologist Ramon Ruiz-Sanchez is one of four scientists judging whether the planet Lithia should be opened to humanity. Its reptilian Lithians live a peaceful, rational, just life without crime or any religion, a moral perfection reached without God. Ruiz-Sanchez befriends the Lithian Chtexa, while the physicist Cleaver wants to exploit the planet's lithium for nuclear weapons. Ruiz-Sanchez concludes, heretically, that Lithia is a creation of Satan meant to prove that goodness needs no God, and argues for quarantine. Chtexa gives him a fertilized egg to raise on Earth. In part two, the Lithian Egtverchi grows up on an overcrowded Earth whose people live in underground shelters, becomes a television demagogue, provokes a deadly riot and escapes back to Lithia. In Rome, the Pope charges Ruiz-Sanchez with the Manichaean heresy and points out that, had he been right, he should have exorcised the planet. Watching Lithia through a new instantaneous telescope while Cleaver's experiment begins there, Ruiz-Sanchez pronounces the exorcism and Lithia explodes; the novel leaves open whether prayer or Cleaver's error destroyed it.",
+  "readings": "The SFE calls it 'one of the first serious attempts to deal with Religion in sf' and, 'despite playing fast and loose with aspects of Catholic doctrine', one of the more sophisticated: a priest faces a world whose people seem free of Original Sin and which he takes for a trap built by the Adversary 'with all the rigour of a fine Thought Experiment'. It opens the After Such Knowledge sequence, which asks whether the desire for secular knowledge is a misuse of the mind, even evil. Damon Knight ranked it among the best sf of the 1950s; Anthony Boucher found the second half chaotic; Guy Consolmagno said its theology 'isn't Jesuit theology'. The novel is troubled and ambiguous rather than hopeful, leaving faith, science and the destruction of an innocent world unresolved.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Blish, James\"", "url": "https://sf-encyclopedia.com/entry/blish_james" },
+    { "label": "Wikipedia, A Case of Conscience", "url": "https://en.wikipedia.org/wiki/A_Case_of_Conscience" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ACaseOfConscience(novel).jpg",
+    "edition": "Ballantine Books, New York, 1958, paperback (cover by Richard Powers)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 240 x 411 px), captioned 'Paperback first edition' in the infobox, which credits Richard Powers; the file page calls it 'the first Ballantine edition, a 1959 softcover', a date that conflicts with the 1958 first edition, so the printing should be checked. License would be 'citation'. Commons holds the public-domain cover of If, September 1953 (https://commons.wikimedia.org/wiki/File:Cover_If_195309.jpg, Ken Fagg), where part one first appeared."
+  },
+  "relationLeads": [
+    {
+      "work": "The Sparrow (Mary Doria Russell, 1996)",
+      "corpusId": "the-sparrow",
+      "type": "response",
+      "direction": "later",
+      "quote": "It is clear that Mary Doria Russell's The Sparrow (1996) is dialectically related to this earlier work.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Blish, James\"", "url": "https://sf-encyclopedia.com/entry/blish_james" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Ballantine, New York, 1958, with part one in If, September 1953, agrees in the SFE and Wikipedia. Under the protocol's expansion rule the 1958 novel is the work; a firstPartYear of 1953 may apply. Left out of awards and flagged for review: the 2004 Retro Hugo for best novella (the 1954 award), won by the 1953 If novella, which is part one of this novel but has no record of its own. Blish was born in Orange, New Jersey, 23 May 1921, and died in Henley-on-Thames, 30 July 1975 (SFE); country US, though he moved to England in 1969. Not recorded as leads: the Finnegans Wake riddle the Jesuit solves (a quotation inside the plot, not a stated debt), and Clarke's 'The Star' and Lem's Fiasco, listed by Wikipedia only under 'See also'. The later volumes (Doctor Mirabilis, Black Easter, The Day After Judgment) form a thematic sequence, not a narrative continuation. Egtverchi's career as a television demagogue follows the novel as commonly summarized; Wikipedia says only that he destabilizes Earth and incites a riot."
+}

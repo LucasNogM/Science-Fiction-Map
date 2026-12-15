@@ -1,0 +1,25 @@
+{
+  "id": "the-twenty-second-century",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1924",
+      "decision": "change",
+      "value": "1931",
+      "reason": "The author's own preface to the second edition (signed 'Prayag, 16-1-35'), in the Sahitya-Sevak-Sangh, Chhapra, edition digitized by the Digital Library of India, says the book 'was written in 1924 AD' and refers to 'the time of its first edition (in 1931 AD)'; 1924 is the writing year (the first preface is dated Hazaribagh jail, from 9-2-24) and Wikipedia's 1923 has no support, while nothing in the front matter mentions any earlier periodical printing, so the first publication is 1931, with 1924 as writtenYear.",
+      "sources": [
+        {
+          "label": "Rahul Sankrityayan, Baisvi Sadi, 2nd ed. (Chhapra: Sahitya-Sevak-Sangh), Digital Library of India item 2015.401998, prefaces to the first edition (Hazaribagh jail, 9-2-24) and to the second edition (Prayag, 16-1-35), full text",
+          "url": "https://archive.org/stream/in.ernet.dli.2015.401998/2015.401998.Baisvi-Sadi_djvu.txt"
+        },
+        {
+          "label": "Internet Archive metadata for the same copy (publisher 'Sahitya Sevak Sangh, Chapra', 165 pp.; the DLI date 1931 is the first-edition year, the copy itself carries the 1935 preface)",
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.401998/metadata"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main"],
+  "confidence": "high",
+  "note": "The year was in doubt between 1924 (corpus), 1923 (English Wikipedia, unsourced) and an unknown first edition. The second edition of the book, digitized by the Digital Library of India, carries the author's preface of 16 January 1935 stating that the book was written in 1924 and first published in 1931, and no earlier periodical printing is mentioned, so year should be 1931 (writtenYear 1924). The second edition was published by Sahitya-Sevak-Sangh, Chhapra (Bihar); the publisher of the 1931 first edition is not stated in the pages read, so firstEdition can take year 1931 and place India but its publisher stays unconfirmed. The second-edition preface spells the title with long i (बाईसवीं), as the corpus does; the OCR of the title page is too garbled to tell."
+}

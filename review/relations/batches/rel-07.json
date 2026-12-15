@@ -1,0 +1,416 @@
+{
+  "batch": "rel-07",
+  "pairs": [
+    {
+      "pair": "the-iron-heel--it-cant-happen-here",
+      "source": {
+        "id": "the-iron-heel",
+        "title": "The Iron Heel",
+        "year": 1908,
+        "authors": [
+          "Jack London"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "it-cant-happen-here",
+        "title": "It Can't Happen Here",
+        "year": 1935,
+        "authors": [
+          "Sinclair Lewis"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-iron-heel",
+          "type": "influence",
+          "quote": "In addition to inspiring future political novels such as It Can't Happen Here by Sinclair Lewis and Nineteen Eighty-Four by George Orwell, The Iron Heel has been cited as an early example of social science fiction.",
+          "source": {
+            "label": "Wikipedia (en), \"The Iron Heel\"",
+            "url": "https://en.wikipedia.org/wiki/The_Iron_Heel"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-iron-heel--nineteen-eighty-four",
+      "source": {
+        "id": "the-iron-heel",
+        "title": "The Iron Heel",
+        "year": 1908,
+        "authors": [
+          "Jack London"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "nineteen-eighty-four",
+        "title": "Nineteen Eighty-Four",
+        "year": 1949,
+        "authors": [
+          "George Orwell"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-iron-heel",
+          "type": "influence",
+          "quote": "The Iron Heel is cited by George Orwell's biographer Michael Shelden as having influenced Nineteen Eighty-Four.",
+          "source": {
+            "label": "Wikipedia (en), \"The Iron Heel\"",
+            "url": "https://en.wikipedia.org/wiki/The_Iron_Heel",
+            "note": "The lead also names Nineteen Eighty-Four among the political novels it inspired; Orwell himself praised the book's prophecy of fascism."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-war-in-the-air--the-world-set-free",
+      "source": {
+        "id": "the-war-in-the-air",
+        "title": "The War in the Air",
+        "year": 1908,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-world-set-free",
+        "title": "The World Set Free",
+        "year": 1913,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-world-set-free",
+          "type": "influence",
+          "quote": "presciently updated his choice of weapon of destruction",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"",
+            "url": "https://sf-encyclopedia.com/entry/wells_h_g",
+            "note": "Fragment; the SFE presents the atomic bombs of The World Set Free as Wells's update of the aerial bombing of The War in the Air. Weak: a development within the author's own work."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-hampdenshire-wonder--odd-john",
+      "source": {
+        "id": "the-hampdenshire-wonder",
+        "title": "The Hampdenshire Wonder",
+        "year": 1911,
+        "authors": [
+          "J. D. Beresford"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "odd-john",
+        "title": "Odd John: A Story Between Jest and Earnest",
+        "year": 1935,
+        "authors": [
+          "Olaf Stapledon"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "odd-john",
+          "type": "influence",
+          "quote": "...directly inspired by Beresford: E V Odle's The Clockwork Man (1923) and Olaf Stapledon's Odd John (1935)...",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Superman\"",
+            "url": "https://sf-encyclopedia.com/entry/superman",
+            "note": "The preceding sentence discusses Beresford's The Hampdenshire Wonder. Wikipedia adds that the novel 'alludes to J. D. Beresford's superhuman child character Victor Stott in The Hampdenshire Wonder (1911)'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-princess-of-mars--aelita",
+      "source": {
+        "id": "a-princess-of-mars",
+        "title": "A Princess of Mars",
+        "year": 1912,
+        "authors": [
+          "Edgar Rice Burroughs"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "aelita",
+        "title": "Aelita",
+        "original": "Аэлита",
+        "year": 1922,
+        "authors": [
+          "Aleksey Tolstoy"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "aelita",
+          "type": "influence",
+          "quote": "a landmark of early Soviet sf, inspired by Edgar Rice Burroughs",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Russia\"",
+            "url": "https://sf-encyclopedia.com/entry/russia",
+            "note": "The SFE names Burroughs, not a single book; the Russian Wikipedia cites Tynyanov on 'явные параллели с марсианскими романами Э. Берроуза' (clear parallels with Burroughs's Martian novels). The link to A Princess of Mars as the series' first volume is an assumption for the reviewer to confirm."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-princess-of-mars--la-ciudad-muerta-de-korad",
+      "source": {
+        "id": "a-princess-of-mars",
+        "title": "A Princess of Mars",
+        "year": 1912,
+        "authors": [
+          "Edgar Rice Burroughs"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "la-ciudad-muerta-de-korad",
+        "title": "La ciudad muerta de Korad",
+        "year": 1964,
+        "authors": [
+          "Oscar Hurtado"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "la-ciudad-muerta-de-korad",
+          "type": "influence",
+          "quote": "[poemas] cargados de intertextualidades con la saga marciana de Edgar Rice Burroughs",
+          "source": {
+            "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+            "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad",
+            "note": "The source names the whole Martian (Barsoom) saga, not one book; A Princess of Mars is chosen because Korad, the dead city of the title, is where John Carter first arrives on Barsoom in it (Erbzine, seen only through a search-result summary). A reviewer may prefer a lead to the series."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-princess-of-mars--the-martian-chronicles",
+      "source": {
+        "id": "a-princess-of-mars",
+        "title": "A Princess of Mars",
+        "year": 1912,
+        "authors": [
+          "Edgar Rice Burroughs"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-martian-chronicles",
+        "title": "The Martian Chronicles",
+        "year": 1950,
+        "authors": [
+          "Ray Bradbury"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-princess-of-mars",
+          "type": "influence",
+          "quote": "...they were an inspiration for his The Martian Chronicles (1950).",
+          "source": {
+            "label": "Wikipedia (en), \"A Princess of Mars\"",
+            "url": "https://en.wikipedia.org/wiki/A_Princess_of_Mars",
+            "note": "Said of Burroughs's Mars tales as a whole, of which Bradbury was a fan. The SFE names Bradbury among the writers who 'owe a debt to Burroughs'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-lost-world--sannikov-land",
+      "source": {
+        "id": "the-lost-world",
+        "title": "The Lost World",
+        "year": 1912,
+        "authors": [
+          "Arthur Conan Doyle"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "sannikov-land",
+        "title": "Sannikov Land",
+        "original": "Земля Санникова",
+        "year": 1926,
+        "authors": [
+          "Vladimir Obruchev"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "sannikov-land",
+          "type": "influence",
+          "quote": "По сути, романная фабула является калькой классического колониального романа, такого как «Затерянный мир» А. Конан Дойля",
+          "source": {
+            "label": "Википедия (ru), \"Земля Санникова (роман)\"",
+            "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)",
+            "note": "Attributed to the literary scholar O. A. Skubach; the claim is a plot pattern ('a calque of a classic colonial novel such as The Lost World'), not a stated borrowing. The 1930s critic V. Sytin also drew 'параллели с произведениями Артура Конан Дойля и «Капитаном Гаттерасом» Жюля Верна'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-lost-world--the-diary-of-a-space-traveller",
+      "source": {
+        "id": "the-lost-world",
+        "title": "The Lost World",
+        "year": 1912,
+        "authors": [
+          "Arthur Conan Doyle"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-diary-of-a-space-traveller",
+        "title": "The Diary of a Space Traveller",
+        "original": "ব্যোমযাত্রীর ডায়রি",
+        "year": 1961,
+        "authors": [
+          "Satyajit Ray"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-diary-of-a-space-traveller",
+          "type": "influence",
+          "quote": "Ray admitted that he had based Prof. Shonku on the character Professor Challenger, by Arthur Conan Doyle,",
+          "source": {
+            "label": "Wikipedia (en), \"Professor Shonku\"",
+            "url": "https://en.wikipedia.org/wiki/Professor_Shonku",
+            "note": "Ray called Shonku a 'mild-mannered Professor Challenger'. The SFE Ray entry also says Shonku is modelled on Challenger 'from novels including The Lost World (1912)'. The influence concerns the series' hero, who first appears in this story."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-voyage-to-arcturus--out-of-the-silent-planet",
+      "source": {
+        "id": "a-voyage-to-arcturus",
+        "title": "A Voyage to Arcturus",
+        "year": 1920,
+        "authors": [
+          "David Lindsay"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "out-of-the-silent-planet",
+        "title": "Out of the Silent Planet",
+        "year": 1938,
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-voyage-to-arcturus",
+          "type": "influence",
+          "quote": "The novel was a central influence on C. S. Lewis's 1938–1945 Space Trilogy",
+          "source": {
+            "label": "Wikipedia (en), \"A Voyage to Arcturus\"",
+            "url": "https://en.wikipedia.org/wiki/A_Voyage_to_Arcturus",
+            "note": "Said of the trilogy as a whole. The SFE agrees that the novel's main influence 'has been upon C S Lewis', whose Cosmic Trilogy 'similarly treats reality as a scrim'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-voyage-to-arcturus--perelandra",
+      "source": {
+        "id": "a-voyage-to-arcturus",
+        "title": "A Voyage to Arcturus",
+        "year": 1920,
+        "authors": [
+          "David Lindsay"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "perelandra",
+        "title": "Perelandra",
+        "year": 1943,
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-voyage-to-arcturus",
+          "type": "influence",
+          "quote": "The novel was a central influence on C. S. Lewis's 1938–1945 Space Trilogy",
+          "source": {
+            "label": "Wikipedia (en), \"A Voyage to Arcturus\"",
+            "url": "https://en.wikipedia.org/wiki/A_Voyage_to_Arcturus",
+            "note": "Said of the trilogy as a whole, not of this volume by name. The third volume, That Hideous Strength (1945), is in the corpus index as excluded."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "back-to-methuselah--the-makropulos-affair",
+      "source": {
+        "id": "back-to-methuselah",
+        "title": "Back to Methuselah: A Metabiological Pentateuch",
+        "year": 1921,
+        "authors": [
+          "George Bernard Shaw"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-makropulos-affair",
+        "title": "The Makropulos Affair",
+        "original": "Věc Makropulos",
+        "year": 1922,
+        "authors": [
+          "Karel Čapek"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-makropulos-affair",
+          "type": "response",
+          "quote": "[The play] was initially seen as a response to Back to Methuselah, a series of five plays by George Bernard Shaw published in 1921. Čapek denied this link.",
+          "source": {
+            "label": "David B. Hogan, \"Věc Makropulos and the ownership of immortality\", Hektoen International, Summer 2026",
+            "url": "https://hekint.org/2026/07/06/vec-makropulos-and-the-ownership-of-immortality/",
+            "note": "Contested lead: the source reports the reading and Čapek's denial. A German-language study in Bohemia (seen as a search excerpt) says Čapek's preface dates the idea three or four years before R.U.R. and says he knew Shaw's work only from an excerpt; the English Wikipedia says only that the two plays appeared at about the same time with very different conclusions. A reviewer should decide whether to keep it."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

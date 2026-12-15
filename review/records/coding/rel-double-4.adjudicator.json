@@ -1,0 +1,129 @@
+{
+  "coder": "rel-double-4 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "gravitys-rainbow",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "satirizes" },
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "war-violence", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary (other): an encyclopedic historical novel of 1944-45 in which the sf frame (Jamf's infant conditioning of Slothrop, which may explain his prediction of V-2 strikes, and the invented Imipolex G and S-Gerat) shares the stage with seances, spirits and other occult material the work does not rationalize. Main novum is the conditioning and the behaviourist science of control; psi-powers covers the PISCES psychics and the precognition reading of Slothrop's map, treated comically; extraordinary-invention is the Imipolex G / S-Gerat device that drives Slothrop's quest (the V-2 itself is historical, so future-war was not used). war-violence at 3 alongside freedom-control could be read as 2 (conservative rule); horizon -1 rather than -2 because the ending is ambiguous (rocket frozen above the cinema, a hymn offered; Weisenburger's 'anticipated redemption')."
+    },
+    {
+      "id": "on-wings-of-song",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No code names a technologically assisted out-of-body experience ('flying': a biofeedback device plus sincere song lets the self leave the body, which stays on life support, and roam as an invisible 'fairy'; Wikipedia calls it 'electronically assisted astral projection'). Coded psi-powers as nearest, since flight depends on an inner capacity; mind-uploading ('a mind moved outside its original body') is the other candidate. Proposal: add out-of-body travel / astral projection, natural or machine-assisted, to the includes of psi-powers, and exclude it explicitly from mind-uploading."
+      ],
+      "notes": "Novum code for flight sits between psi-powers and mind-uploading (see proposal). alternative-society as satirizes because criticism frames the puritan 'undergoder' Midwest and decadent New York as bitter satire, a 'funhouse future' (Bishop), rather than as an extended dystopia; develops would be the alternative. Novum +1: flight is presented as a real transcendence akin to art, its dangers coming mostly from the society around it, though it also traps and wastes bodies (0 defensible). Society -2: Iowa is a police state with prison camps, at the centre of the satire."
+    },
+    {
+      "id": "bloodchild",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Subverts: the human-alien encounter inverts the invasion and parasite conventions (male pregnancy, the host bond as a love story, humans as refugees paying 'the rent' rather than conquerors). The human refugee settlement on the Tlic world is backdrop, so space-colonization was not coded. race-racism at 1 records the slavery reading (Donawerth) that Butler rejects in her afterword. Ambivalent: the story deliberately sustains coercion and tenderness, exploitation and symbiosis; society -1 for the enclosed Preserve and its bargain, horizon 0 for Gan's consenting yet constrained acceptance."
+    },
+    {
+      "id": "the-child-garden",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Main novum: viruses that write knowledge and approved beliefs into children and press misfits toward a 'cure' (social-engineering); the Consensus is the hive mind of read minds; genetic-engineering covers Rolfa and the grown buildings and machines. The halved lifespan from the viral cancer cure (biological-alteration) and the semitropical climate are left as setting, with the lifespan carried by mortality. Ambivalent: the society is both an efficient, gentle socialist order and a homogenizing one (Boyce); society -1 follows Milena's view of it, +1 is the opposite reading. Horizon +1: the Comedy is staged and the Consensus turns outward, but Milena dies of cancer (the ending rests on reader reviews)."
+    },
+    {
+      "id": "parable-of-the-sower",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A slow collapse rather than a completed fall, coded post-collapse with climate change as one of its causes (economic collapse and corporate debt slavery are the others); biological-alteration is Lauren's hyperempathy, caused by her mother's drug use, and the fire-setting drug 'pyro'. Earthseed is coded through religion-faith, not a novum. Critical dystopia (Moylan): a dystopian society with alarm at the catastrophe, and a horizon hopeful at a cost with the founding of Acorn."
+    },
+    {
+      "id": "air",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Air, a network carried in the mind, developed from the margins of the world in the Mundane SF manner; mind-uploading is the failed test that moves the dying Mrs Tung's mind and memories into Mae, which she carries throughout. Mae's pregnancy and her foresight of the flood read as fantastic (Emsley; Ryman's own 'Mundane fantasy'), but the frame stays sf. inequality-class follows the first title (Have Not Have) and unequal access to the network; colonialism-empire is the cultural-imperialism reading (Melzack). Novum 0 rather than +1: the network brings both disaster and opportunity, and the new ways are 'just different' (Melzack)."
+    }
+  ]
+}

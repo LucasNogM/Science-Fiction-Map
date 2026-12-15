@@ -1,0 +1,52 @@
+{
+  "id": "the-forever-war",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "The parts first appeared in Analog Science Fiction/Science Fact from June 1972 (\"Hero\", Analog, June 1972) to January 1975 (\"End Game\"). The assembled fix-up was published in hardcover by St Martin's Press, New York, in 1974, though the book is dated January 1975.",
+  "firstEdition": { "publisher": "St. Martin's Press", "place": "New York", "year": 1974 },
+  "authors": [
+    { "id": "joe-haldeman", "name": "Joe Haldeman", "nameOriginal": null, "born": 1943, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1976, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1976, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1976, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" } },
+    { "award": "Ditmar Award", "category": "International SF", "year": 1976, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" } }
+  ],
+  "synopsis": "William Mandella, a physics student, is drafted into the United Nations Exploratory Force, an elite corps raised to fight the Taurans, aliens blamed for destroying colony ships. After lethal training on Earth and on the frozen planet Charon, the recruits travel by collapsar jumps; the near-light-speed legs between them mean that months for the soldiers are decades or centuries on Earth. Conditioned by post-hypnotic suggestion, they massacre unresisting Taurans in their first battle. Back on an Earth of overpopulation, rationing, class war and state-encouraged homosexuality, Mandella and his lover Marygay Potter feel like strangers and re-enlist. Mandella survives battle after battle while centuries pass at home, rises in rank by seniority alone and is separated from Marygay. He ends up commanding a strike force born centuries after him, whose language and customs he barely shares, and fights the last battle with swords inside a stasis field. He then learns that humanity has become 'Man', a cloned collective able to talk with the Taurans: the war, more than a thousand years long, began in a misunderstanding exploited by those who wanted it. Mandella joins a colony of old-style humans, where Marygay, who waited for him by travelling at relativistic speed, gives birth to their son.",
+  "readings": "The SFE entry calls the book remarkable as a portrait of the Vietnam experience and seminal as Military SF: its soldiers, cut off by time dilation, are 'doomed to total alienation from the civilization for which they are fighting', and their loyalty to one another is cynically exploited. The entry reads it as counterpointing and in some ways rebutting Heinlein's Starship Troopers, treated throughout as a 'problematic precursor text'. Joan Gordon (1980) argues that the novel refuses to present war as honourable or as a contest of heroes and villains, and shows instead how it dehumanizes; Haldeman himself denied writing a reply to Heinlein. The attitude is anti-war and bitterly ironic, since the war proves pointless from its start, though the ending allows a private, hopeful reunion.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Haldeman, Joe\"", "url": "https://sf-encyclopedia.com/entry/haldeman_joe" },
+    { "label": "Wikipedia (en), \"The Forever War\"", "url": "https://en.wikipedia.org/wiki/The_Forever_War", "note": "Plot; Vietnam reading; Joan Gordon (1980); Haldeman on Starship Troopers; editions of 1991 and 1997." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheForeverWar(1stEd).jpg",
+    "edition": "St. Martin's Press, New York, 1974 (dated 1975), hardcover; artwork uncredited",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the 1974 first-edition hardcover; SFE records the jacket art as uncredited. No file found on Wikimedia Commons (search for \"Forever War\" Haldeman returned nothing)."
+  },
+  "relationLeads": [
+    {
+      "work": "Starship Troopers (Robert A. Heinlein, 1959)",
+      "corpusId": "starship-troopers",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "[The Forever War] counterpoints and in some ways rebuts Robert A Heinlein's vision in Starship Troopers, clearly treating that difficult novel as a problematic precursor text throughout.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Haldeman, Joe\"", "url": "https://sf-encyclopedia.com/entry/haldeman_joe", "note": "Quote assembled from two excerpts of the entry. Wikipedia: 'Haldeman has stated that The Forever War is a result of his experiences in the Vietnam War, although he has also said that he was influenced by Robert Heinlein's Starship Troopers. Commentators have described it as a reaction to Heinlein's novel, a suggestion Haldeman denies.' Possibly contested as a response; documented as an influence." }
+    },
+    {
+      "work": "Forever Peace (Joe Haldeman, 1997)",
+      "corpusId": "forever-peace",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Forever Free (1999) and Forever Peace (1997) are, respectively, direct and thematic sequel novels.",
+      "source": { "label": "Wikipedia (en), \"The Forever War\"", "url": "https://en.wikipedia.org/wiki/The_Forever_War", "note": "SFE says Forever Peace 'does not share any other elements than its title' with the original, so the link is thematic at most and the type may be better read as influence or response. Forever Free is volume 3 of the series and not listed here." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (St Martin's Press, 1974, dated January 1975; fix-up of Analog stories from June 1972). firstPartYear would be 1972. Pre-1991 editions cut the middle section, published separately as \"You Can Never Go Back\" (Amazing, November 1975); the 1991 Avon edition restored it and the 1997 Avon text is called definitive. Left out: Locus poll 1975, 8th place (places 1 to 5 only); the component story \"Hero\" (Analog, June 1972) was a Hugo novella finalist in 1973 and 4th in the Locus poll, and \"End Game\" 14th in the 1976 Locus poll, which belong to the stories, not the book."
+}

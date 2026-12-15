@@ -1,0 +1,30 @@
+{
+  "id": "voyage-to-faremido",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Athenaeum, Budapest, in 1916, under the title Utazás Faremidóba: Gulliver ötödik útja (Gulliver's fifth voyage), with an introductory letter from Karinthy to H. G. Wells. Translated into English by Paul Tabori, with its sequel, as Voyage to Faremido / Capillaria (Corvina Press, Budapest, 1965), an edition that omits the letter to Wells.",
+  "firstEdition": { "publisher": "Athenaeum", "place": "Budapest", "year": 1916 },
+  "authors": [
+    { "id": "frigyes-karinthy", "name": "Frigyes Karinthy", "nameOriginal": null, "born": 1887, "died": 1938, "country": "HU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Presented as Lemuel Gulliver's fifth voyage, the novel has Gulliver, an aviator in the First World War, go off course and crash in Faremido, a land of intelligent robot-like beings made of inorganic matter. Their language is purely musical, chanted in the syllables of the sol-fa scale ('Faremido' is 'fa re mi do'), and in it thought and feeling are one. Gulliver comes to admire their harmonious society, which reproaches the conduct of humankind at war since 1914. The beings show him the beauty of their world and then help him return home; the final chapters reveal that they do not merely understand the secrets of nature but are nature personified.",
+  "readings": "The SFE reads it, with its sequel Capillária, as a convincingly Swiftian fantastic voyage to a society designed with the clarity of a thought experiment, driven by Karinthy's strong objection to the First World War: the harmonious robots of Faremido, whose music spreads across the globe, pointedly reproach human conduct after 1914.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Karinthy, Frigyes\"", "url": "https://sf-encyclopedia.com/entry/karinthy_frigyes", "note": "Dates and places of birth and death; Athenaeum 1916 first edition with subtitle 'Gulliver ötödik útja'; robots communicating in musical tones; anti-war argument; Tabori translation (Corvina, 1965)." },
+    { "label": "Wikipedia (en), \"Voyage to Faremido\"", "url": "https://en.wikipedia.org/wiki/Voyage_to_Faremido", "note": "Plot (aviator, musical language, 'they are nature personified'); translations (English 1965 and 1966, German 1983, Esperanto, French)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Voyage_to_Faremido_(Frigyes_Karinthy),_Covers_72437.jpg",
+    "edition": "Athenaeum, Budapest, 1916 (as described on the file page)",
+    "isFirstEdition": true,
+    "notes": "Commons file, public domain (PD Mark 1.0), 327 x 500 px, sourced from moly.hu; the Hungarian description reads 'Az Utazás Faremidóba című regény első kiadása' and the date field gives 1916, but no publisher is named. Doubt: the en Wikipedia infobox, which uses this image, credits the cover artist as Lilla Lóránt, whom the SFE names as the cover artist of the 1965 Corvina English omnibus (the SFE gives the 1916 cover to a garbled 'Lázló vendrei'). A reviewer should look at the image to confirm it shows the 1916 Athenaeum cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, Hungarian and English titles and format agree in the SFE and the en Wikipedia. The en Wikipedia infobox gives Corvina Press as publisher, which belongs to the 1965 English edition; its publishing history and the SFE give Athenaeum, Budapest, 1916. Karinthy was born in Budapest on 25 June 1887 and died at Siófok on 29 August 1938 (SFE). The SFADB page for Frigyes Karinthy exists and lists no awards. Plot detail is thin in both sources (neither says how Gulliver gets home); the SFE spells the place 'Faremindo' and the title 'Utázas' in its text, typos for Faremido and Utazás."
+}

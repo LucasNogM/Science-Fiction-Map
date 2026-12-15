@@ -1,0 +1,23 @@
+{
+  "id": "good-luck-yukikaze",
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": null,
+    "imageUrl": "https://images-na.ssl-images-amazon.com/images/P/4152082232.09.LZZZZZZZ.jpg",
+    "sourcePage": "https://www.amazon.co.jp/dp/4152082232",
+    "sourceLabel": "Amazon.co.jp, ISBN 4-15-208223-2 (Hayakawa Shobō hardcover, May 1999)",
+    "edition": "Hayakawa Shobō, Tokyo, 1999",
+    "isFirstEdition": true,
+    "credit": null,
+    "license": "citation",
+    "notes": "Unverified: the image URL is Amazon's ISBN-keyed cover address for the 1999 hardcover (ISBN confirmed by the NDL record, 377 p., 20 cm), but neither the image nor the Amazon page was opened within the fetch limit; the NDL thumbnail https://ndlsearch.ndl.go.jp/thumbnail/9784152082237.jpg is an alternative to check."
+  },
+  "searched": [
+    { "label": "Web search, グッドラック 戦闘妖精・雪風 早川書房 1999 単行本 ISBN (only the 2001 Hayakawa Bunko edition)", "url": null },
+    { "label": "Open Library, search for グッドラック 雪風 (no results)", "url": "https://openlibrary.org/search.json?q=グッドラック+雪風&fields=key,title,author_name,first_publish_year,edition_count,cover_i,isbn,publisher&limit=10" },
+    { "label": "Web search, title with 早川書房 1999 and ISBN prefix", "url": null },
+    { "label": "NDL Search OpenSearch API, title グッドラック, author 神林長平 (1999 hardcover ISBN 4-15-208223-2)", "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=グッドラック&creator=神林長平" },
+    { "label": "NDL Search, record of the 1999 hardcover (no thumbnail in the page text)", "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000002784684" }
+  ],
+  "notes": "The candidate is built from the first edition's ISBN and must be checked when downloaded (an empty or placeholder image means no cover)."
+}

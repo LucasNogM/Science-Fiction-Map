@@ -1,0 +1,23 @@
+{
+  "id": "the-space-traders",
+  "coverCandidate": null,
+  "searched": [
+    {
+      "label": "Wikipedia (en), Faces at the Bottom of the Well (HTTP 404, no article)",
+      "url": "https://en.wikipedia.org/wiki/Faces_at_the_Bottom_of_the_Well"
+    },
+    {
+      "label": "Open Library, search Faces at the Bottom of the Well Bell (works OL2716135W and OL8004841W)",
+      "url": "https://openlibrary.org/search.json?q=Faces+at+the+Bottom+of+the+Well+Bell&fields=key,title,author_name,first_publish_year,cover_i,publisher,edition_count&limit=5"
+    },
+    {
+      "label": "Open Library, editions of OL2716135W (two BasicBooks 1992 editions, ISBN 0465068170 cover 6497764 and ISBN 0465068146 cover 6497782)",
+      "url": "https://openlibrary.org/works/OL2716135W/editions.json?limit=100"
+    },
+    {
+      "label": "Web search 0465068146 OR 0465068170 hardcover paperback (Berklee catalogue tags 0465068146 as paperback)",
+      "url": "https://catalog.berklee.edu/eg/opac/record/51923"
+    }
+  ],
+  "notes": "Rejected on inspection: https://covers.openlibrary.org/b/id/6497764-L.jpg did not show the edition named."
+}

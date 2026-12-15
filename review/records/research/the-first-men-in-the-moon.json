@@ -1,0 +1,55 @@
+{
+  "id": "the-first-men-in-the-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized from November 1900 in The Cosmopolitan (New York) and in The Strand Magazine (London), running into 1901, as 'The First Men in the Moon'. The first book edition was published by the Bowen-Merrill Company, Indianapolis, in 1901, illustrated by E. Hering; George Newnes's London edition of the same year, illustrated by Claude Shepperson, is a revised text.",
+  "firstEdition": { "publisher": "Bowen-Merrill Company", "place": "Indianapolis", "year": 1901 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Bedford, a bankrupt London speculator who has retired to Lympne in Kent to write a play, befriends his eccentric neighbour Cavor, who is developing cavorite, a substance opaque to gravity. A first batch blows the air above the laboratory into space and raises a storm. Cavor builds a glass and steel sphere steered by cavorite blinds, and Bedford, scenting profit, flies with him to the Moon. At lunar sunrise the frozen craters burst into vegetation; the two men lose the sphere, eat an intoxicating fungus and are captured by the insect-like Selenites, who live in a hollow, sponge-like Moon. They escape, Bedford killing several Selenites and finding gold; separated from Cavor, who is hurt and recaptured, Bedford reaches the sphere as night falls and returns alone. He lands off Littlestone, sells the gold, and loses the sphere when a curious boy climbs in and is carried away. Later a Dutch electrician picks up Cavor's radio messages: he describes the Selenite society, in which each individual is shaped for a single function and idle workers are drugged until needed, and his audience with the Grand Lunar, whom he tells of human war. The last message breaks off as Cavor begins to explain cavorite; Bedford concludes that he was silenced.",
+  "readings": "The SFE calls it 'the last of what are generally thought of as his greatest Scientific Romances', extending the lunar fantastic voyage and depicting the Selenites' 'hyperorganized' society, whose evolution has 'swelled their brains and atrophied the rest'. Wells said he wanted to 'burlesque the effects of specialisation' (1933 preface). Brian Stableford calls it 'the first alien dystopia'; David Pringle sees it as 'an introspective reductio of Wells' own eugenic and especially socialist ideals', anticipating Brave New World; J. R. Hammond praises its mix of adventure and social satire. Bedford's greed and the warlike humanity Cavor describes are judged by the Selenites as much as they are judged by him. The novel is satirical and ambivalent: wonder at discovery, alarm at both human rapacity and the perfectly specialised state.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "Wikipedia (en), \"The First Men in the Moon\"", "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:TheFirstMenInTheMoonHGWells.jpg",
+    "edition": "Bowen-Merrill Company, Indianapolis, 1901",
+    "isFirstEdition": true,
+    "notes": "English Wikipedia infobox image; 857 x 1306 px, tagged PD-US-expired / PD-1923. Its Commons page lacks source and author; the original 2019 en.wikipedia upload described it as the 'First US edition' and cited an AbeBooks listing of the Bowen-Merrill book, and it is categorised as a 1901 US book cover. An alternative with clean provenance is File:First_Men_in_the_Moon_(1901)_cover.jpg (George Newnes, London, 1901, the British first edition, from the Internet Archive scan firstmeninmoon00welluoft, PD-anon-70-EU / PD-US-expired), but the SFE places the Bowen-Merrill edition first."
+  },
+  "relationLeads": [
+    {
+      "work": "From the Earth to the Moon (Jules Verne, 1865)",
+      "corpusId": "from-the-earth-to-the-moon",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Wells wrote that he 'tried an improvement on Jules Verne's shot'.",
+      "source": { "label": "Wikipedia (en), \"The First Men in the Moon\"", "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon", "note": "From Wells's 1933 preface to The Scientific Romances. The article also notes Jules Verne was 'publicly hostile to Wells's novel' over cavorite (Robert Crossley, 1986), and that Verne's two Moon novels (1865 and 1869, corpus id around-the-moon for the second) already used the word 'Selenites'." }
+    },
+    {
+      "work": "Out of the Silent Planet (C. S. Lewis, 1938)",
+      "corpusId": "out-of-the-silent-planet",
+      "type": "response",
+      "direction": "later",
+      "quote": "The influence of Wells's book is especially visible in Out of the Silent Planet...",
+      "source": { "label": "Wikipedia (en), \"The First Men in the Moon\"", "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon", "note": "Lewis described his science fiction as 'inspired by and written as an antithesis to those of H. G. Wells'; in his novel 'the businessman-scientist pair are the villains of the piece', and Weston holds views 'diametrically opposite to Cavor's'. Lewis called Wells's novel 'the best of the sort I have read' in a letter to Roger Lancelyn Green." }
+    },
+    {
+      "work": "A Deepness in the Sky (Vernor Vinge, 1999)",
+      "corpusId": "a-deepness-in-the-sky",
+      "type": "homage",
+      "direction": "later",
+      "quote": "Vernor Vinge's A Deepness in the Sky has an antigravity material of the same name.",
+      "source": { "label": "Wikipedia (en), \"The First Men in the Moon\"", "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon", "note": "Paraphrased fragment from the list of later uses of cavorite; the article only states the shared name, so the homage reading is weak." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The SFE and Wikipedia agree that the serial began in November 1900 and the books came in 1901; the SFE dates the Cosmopolitan serial November 1900 to April 1901 and names the Bowen-Merrill edition first and the Newnes text as revised; Wikipedia gives both serials as running November 1900 to June 1901 and does not order the editions. The SFADB lists nothing for this novel. Robert Cromie accused Wells of borrowing from A Plunge into Space (1890, corpus id a-plunge-into-space, excluded); Wells denied knowing it, so no lead was recorded. Other later uses of Cavor and cavorite (The League of Extraordinary Gentlemen comics, The Martian War, Niven and Barnes's The Moon Maze Game, Scarlet Traces) are listed by Wikipedia but not recorded."
+}

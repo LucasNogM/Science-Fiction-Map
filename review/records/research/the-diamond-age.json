@@ -1,0 +1,83 @@
+{
+  "id": "the-diamond-age",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Bantam Books under its Bantam Spectra imprint, New York, in February 1995, as The Diamond Age, with the subtitle Or, A Young Lady's Illustrated Primer on the cover and verso only; cover by Bruce Jensen.",
+  "firstEdition": { "publisher": "Bantam Spectra (Bantam Books)", "place": "New York", "year": 1995 },
+  "authors": [
+    { "id": "neal-stephenson", "name": "Neal Stephenson", "nameOriginal": null, "born": 1959, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "Shortlist; sfadb gives no category." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "Second place; sfadb gives no category." },
+    { "award": "HOMer Award", "category": "Novel", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "Nomination." },
+    { "award": "Prometheus Award", "category": "Novel", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "Nomination." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1997, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Italia Award", "category": "International Novel", "year": 1998, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "2nd place." },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2002, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "Nomination." }
+  ],
+  "synopsis": "In a future remade by nanotechnology, where the world is divided into phyles, tribes of shared culture, and matter compilers fed by the centrally controlled Feed make almost anything, the Neo-Victorian Equity Lord Finkle-McGraw commissions the engineer John Percival Hackworth to build the Young Lady's Illustrated Primer, an interactive book that will raise his granddaughter Elizabeth to an 'interesting life'. Hackworth makes an illicit copy for his daughter Fiona, but it is stolen and given to Nell, a four-year-old thete in the slums of New Chusan, an artificial island near Shanghai. Voiced by the actress Miranda, who becomes a mother to her, the Primer teaches Nell through the tale of Princess Nell. Caught, Hackworth is forced by the mysterious Dr. X to make copies for hundreds of thousands of abandoned Chinese girls, and spends ten years absorbed into the Drummers, an undersea hive mind, working on the Seed, a decentralized nanotechnology meant to free China from the Feed. In the Boxer-like rising of the Fists, the girls raised by the Primers, the Mouse Army, rescue Nell and make her their queen, the head of a new phyle; with Carl Hollywood she finds Miranda in the Drummers' tunnels and saves her from a fatal ritual.",
+  "readings": "The SFE entry calls it 'a calmer, more thoughtful depiction of a world transformed by pervasive Nanotechnology' than Snow Crash's explosive cyberpunk, and praises the density of its worldbuilding. Wikipedia's account of its themes stresses education, class, ethnicity and the nature of artificial intelligence: how tools and close relationships shape a child's growing up, the comparative worth of cultures in a world of phyles rather than nations, and an East-West clash mirrored by the centralized Feed and the decentralized Seed. Michael Berry (San Francisco Chronicle) found its world-building 'extraordinary' but the narrative tangled; Gerald Jonas (New York Times) said it 'mostly holds to his theme' despite stylistic excess; Marc Laidlaw (Wired) thought it 'nearly succeeded in all respects'. The novel treats nanotechnology with curiosity rather than alarm, and places its hope in education.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stephenson, Neal\"", "url": "https://sf-encyclopedia.com/entry/stephenson_neal", "note": "Not fetched in this round (HTTP 429); quotations as recorded in the screening notes of the batch." },
+    { "label": "Wikipedia (en), \"The Diamond Age\"", "url": "https://en.wikipedia.org/wiki/The_Diamond_Age", "note": "Plot (without ending), themes, reception citing Berry, Jonas, Laidlaw and Publishers Weekly, allusions." },
+    { "label": "Wikipedia (fr), \"L'Âge de diamant\"", "url": "https://fr.wikipedia.org/wiki/L'Âge_de_diamant", "note": "Plot including the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Diamond_Age.jpg",
+    "edition": "Bantam Spectra, New York, 1995 (hardcover; cover art by Bruce Jensen)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), sourced from an ISFDB record; the infobox captions it 'First edition' and the 2020 upload comment reads 'preferred 1st edition', but the file page names neither publisher nor artist. License: citation. Nothing found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Snow Crash (Neal Stephenson, 1992)",
+      "corpusId": "snow-crash",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Snow Crash takes place under anarcho-capitalism, a theme Stephenson carries over to his next novel The Diamond Age.",
+      "source": { "label": "Wikipedia (en), \"Snow Crash\"", "url": "https://en.wikipedia.org/wiki/Snow_Crash", "note": "The Diamond Age article adds that the head teacher Miss Matheson 'is found to be the skateboard Kourier YT from Snow Crash'." }
+    },
+    {
+      "work": "The Old Curiosity Shop (Charles Dickens, 1840)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "the lead character's name points directly to Little Nell from Dickens' 1840 novel The Old Curiosity Shop",
+      "source": { "label": "Wikipedia (en), \"The Diamond Age\"", "url": "https://en.wikipedia.org/wiki/The_Diamond_Age", "note": "The same passage says the neo-Victorian setting and chapter headings 'suggest a relation to the work of Charles Dickens'. Quote assembled from the fetch tool's fragments." }
+    },
+    {
+      "work": "Engines of Creation (K. Eric Drexler, 1986)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "much as Eric Drexler envisioned it in his 1986 nonfiction book Engines of Creation",
+      "source": { "label": "Wikipedia (en), \"The Diamond Age\"", "url": "https://en.wikipedia.org/wiki/The_Diamond_Age", "note": "Non-fiction; the sentence describes the novel's nanotech world." }
+    },
+    {
+      "work": "Judge Dee series (Robert van Gulik, 1949 onward)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "based on a creative extension of Robert van Gulik's Judge Dee mystery series",
+      "source": { "label": "Wikipedia (en), \"The Diamond Age\"", "url": "https://en.wikipedia.org/wiki/The_Diamond_Age", "note": "Said of the character Judge Fang; a series, not a single work." }
+    },
+    {
+      "work": "The Wonderful Wizard of Oz (L. Frank Baum, 1900)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "a typographical allusion to The Wonderful Wizard of Oz",
+      "source": { "label": "Wikipedia (en), \"The Diamond Age\"", "url": "https://en.wikipedia.org/wiki/The_Diamond_Age", "note": "Said of the computer 'Wizard 0.2'; a minor allusion." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, publisher and format agree in SFE (Bantam, New York, 1995, per the batch notes) and Wikipedia (Bantam Spectra, February 1995). The SFE page could not be fetched in this round (HTTP 429), so the SFE quotation comes from the screening notes. The English Wikipedia plot lacks an ending; the ending is taken from the French article, which does not say whether the Seed is released: the synopsis stops where the sources do. sfadb's Italia 2nd place is recorded as finalist. Wikipedia also notes that Amazon's first Kindle was codenamed Fiona after the Primer, an influence on a product rather than a work, not recorded as a lead."
+}

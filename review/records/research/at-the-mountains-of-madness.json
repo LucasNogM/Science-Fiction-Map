@@ -1,0 +1,87 @@
+{
+  "id": "at-the-mountains-of-madness",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written in February and March 1931 and rejected by Weird Tales, it was serialized, heavily edited and cut, in Astounding Stories in three parts, February, March and April 1936. The restored text first appeared in book form in the Arkham House collection The Outsider and Others (Sauk City, Wisconsin, 1939), and S. T. Joshi's corrected text in 1985; the first separate edition listed is a 1990 volume (the SFE notes '1990 chap'), apparently from Donald M. Grant with illustrations by Fernando Duval.",
+  "firstEdition": { "publisher": "Donald M. Grant", "place": null, "year": 1990 },
+  "authors": [
+    { "id": "h-p-lovecraft", "name": "H. P. Lovecraft", "nameOriginal": null, "born": 1890, "died": 1937, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "William Dyer, a geologist of Miskatonic University, tells his story to dissuade a new Antarctic expedition. On his own expedition the biologist Lake's advance party found, beyond mountains higher than the Himalayas, fossil organisms neither plant nor animal, impossibly ancient for their complexity. When radio contact fails, Dyer and the student Danforth fly to the camp and find men and dogs slaughtered or dissected, Gedney and a dog missing, and the best specimens gone. Beyond the range lies a vast, long-dead stone city. Its carvings tell the history of the Elder Things, star-born beings who made the shoggoths as plastic slave creatures, and perhaps by accident all Earth life, fought other cosmic invaders, and retreated into an underground sea as the continent froze and the shoggoths rebelled. Following sledge tracks inward, the two men find Gedney's body, revived Elder Things freshly killed, blind giant penguins and finally a shoggoth, from which they flee. Dyer comes to see the Elder Things as fellow scientists. Flying out, Danforth glimpses something beyond the further peaks that breaks his mind, and Dyer warns all explorers away.",
+  "readings": "The SFE ranks the novella, with 'The Shadow Out of Time', as 'perhaps the most accomplished, and most influential on later sf writers' of Lovecraft's tales: in both he 'embedded the old topoi of Gothic horror' in 'an attempt to describe this dark universe in scientific terms', and the story can be read as presenting the Great Old Ones as a Forerunner species. Theodore Sturgeon called it 'first-water, true-blue science fiction', 'a good deal more lucid than much of the master's work'. Edward Guimont argues it shaped later hard-sf planetary expeditions and the Big Dumb Object trope, especially in Arthur C. Clarke, and it popularized the ancient-astronaut idea; S. T. Joshi traces its sources to Poe's Pym. Its attitude is alarm: scientific inquiry uncovers a deep time in which humanity is an accident, and the narrator's last act is a warning to stop exploring.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lovecraft, H P\"", "url": "https://sf-encyclopedia.com/entry/lovecraft_h_p" },
+    { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Outsider_and_Others_book_cover.jpg",
+    "edition": "The Outsider and Others, Arkham House, Sauk City, Wisconsin, 1939 (dust jacket by Virgil Finlay)",
+    "isFirstEdition": false,
+    "notes": "The first book appearance, in a collection, not a separate edition. The protocol's preferred images were not found: the Astounding Stories cover for February 1936 (Howard V. Brown, which illustrated this serial) is not on Commons, whose 1936 Astounding category holds only the June issue (The Shadow Out of Time); no image of the 1990 separate edition was found. This file is non-free on English Wikipedia (fair use, 246 x 406 px): license 'citation'. The English Wikipedia infobox shows instead the first page of Lovecraft's manuscript (File:At_the_Mountains_of_Madness.jpg on Commons, public domain, Brown University Library), which is not an edition."
+  },
+  "relationLeads": [
+    {
+      "work": "The Narrative of Arthur Gordon Pym of Nantucket (Edgar Allan Poe, 1837)",
+      "corpusId": "the-narrative-of-arthur-gordon-pym",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Joshi further cites Lovecraft's most obvious literary source for At the Mountains of Madness as Edgar Allan Poe's only novel, The Narrative of Arthur Gordon Pym of Nantucket, whose concluding section is set in Antarctica.",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness", "note": "Lovecraft cites Pym twice and borrows its cry 'Tekeli-li'. Year as in the corpus index." }
+    },
+    {
+      "work": "The People of the Pit (A. Merritt, 1918)",
+      "corpusId": "the-people-of-the-pit",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Other possible sources include A. Merritt's 'The People of the Pit,' whose description of an underground city in the Yukon bears some resemblance to that of Lovecraft's Elder Things,",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness", "note": "A 'possible' source. The corpus index marks it excluded." }
+    },
+    {
+      "work": "A Million Years After (Katharine Metcalf Roof, 1930)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "and Katharine Metcalf Roof's 'A Million Years After,' a story about dinosaurs hatching from eggs millions of years old that appeared in the November 1930 edition of Weird Tales.",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness", "note": "Continuation of the sentence on 'possible sources'; Lovecraft called the story 'puerile'." }
+    },
+    {
+      "work": "The Purple Cloud (M. P. Shiel, 1901)",
+      "corpusId": "the-purple-cloud",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Some details of the story may also have been taken from M. P. Shiel's 1901 Arctic exploration novel The Purple Cloud, which was republished in 1930.",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness" }
+    },
+    {
+      "work": "At the Earth's Core (Edgar Rice Burroughs, 1914)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Another proposed inspiration for At the Mountains of Madness is Edgar Rice Burroughs's At the Earth's Core (1914), a novel that posits a highly intelligent reptilian race, the Mahar, living in a hollow Earth.",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness", "note": "Proposed by William Fulwiler; its Sagoth servants may have suggested the shoggoths." }
+    },
+    {
+      "work": "At the Mountains of Murkiness (Arthur C. Clarke, 1940)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "Edward Guimont has argued that At the Mountains of Madness, despite its terrestrial setting, helped influence later hard science fiction depictions of planetary expeditions and the Big Dumb Object trope, particularly those of Arthur C. Clarke, whose 1940 parody 'At the Mountains of Murkiness' was one of his first works of fiction.",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness", "note": "A parody. The broader claim of influence on Clarke's later hard sf names no other work." }
+    },
+    {
+      "work": "A Colder War (Charles Stross, 2000)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Charles Stross' 2000 novelette 'A Colder War' is a direct sequel to Lovecraft's story.",
+      "source": { "label": "Wikipedia (en), \"At the Mountains of Madness\"", "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness", "note": "A sequel by another author, set in the Cold War 1980s." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the SFE (February 1936 Astounding; 'cut', restored in 1939) and Wikipedia (February to April 1936; written 1931; 39,980 words per Standard Ebooks, just under the novella limit). The first separate edition is uncertain: the SFE says only '1990 chap' without a publisher; a bookseller listing found by search gives Donald M. Grant, mid-December 1990, 95 pages, illustrated by Fernando Duval (ISBN 9780937986691, a Grant prefix), not verified, place not confirmed. If the reviewer counts only the first book appearance, it is The Outsider and Others (Arkham House, Sauk City, 1939). The synopsis leaves out, for length, that the carvings show wars with the Mi-Go and the spawn of Cthulhu and that Danforth finally mutters of Yog-Sothoth and 'The Colour Out of Space'. Not recorded as leads: Wikipedia cites David A. McIntee on the film Alien (1979) as 'the best Lovecraftian movie ever made, without being a Lovecraft adaptation' and says Alien vs. Predator (2004) reportedly borrows much of its plot (films); The Shadow Out of Time shares the Elder Things and mentions Dyer, without a source calling it a continuation. Lovecraft's Retro Hugo (2020) went to the Cthulhu Mythos as a series, not to this work."
+}

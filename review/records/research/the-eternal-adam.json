@@ -1,0 +1,31 @@
+{
+  "id": "the-eternal-adam",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First printed in La Revue de Paris on 1 October 1910, with changes by the review's director Louis Ganderax, and collected the same year in Hier et demain (Hetzel, Paris, 1910), under Jules Verne's name. The manuscript, originally titled Édom, is in Michel Verne's hand; the original version was published only in 1991 in the Bulletin de la Société Jules Verne.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" },
+    { "id": "michel-verne", "name": "Michel Verne", "nameOriginal": null, "born": null, "died": null, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In a far future, the archaeologist Zartog Sofr-Aï-Sr, of a civilization that debates whether humanity descends from a single ancestor, deciphers a journal found in the ground. Its writer, a Frenchman, tells how a sudden cataclysm submerged the earth and how a handful of survivors took refuge on a volcanic island. Survival becomes their only aim; their knowledge proves useless, their children cannot read, the records they leave for their descendants do not last, and they sink slowly into barbarism. Much later their descendants build a new civilization, Sofr's own. The zartog understands that the journal's writer is the 'eternal Adam' of his people's myth, and that civilization is caught in endless fall and rebirth.",
+  "readings": "The fr Wikipedia calls the story very pessimistic: every human civilization may rest on the ruins of earlier ones destroyed by planetary catastrophe, as Atlantis was, with each surviving couple becoming the Adam and Eve of a new religion; it notes the possible influence of Eugène Huzar's catastrophism.",
+  "contentSources": [
+    { "label": "Wikipedia (fr), \"L'Éternel Adam\"", "url": "https://fr.wikipedia.org/wiki/L%27%C3%89ternel_Adam", "note": "Revue de Paris, 1 October 1910; Hier et demain 1910; original title Édom; authorship debate (Vierne, Gondolo della Riva, Dumas and Porcq); plot (survivors' journal, volcanic island, decline, new civilization); 'très pessimiste'; Huzar." },
+    { "label": "Wikipedia (en), \"The Eternal Adam\"", "url": "https://en.wikipedia.org/wiki/The_Eternal_Adam", "note": "Frame with Zartog Sofr-Aï-Sr(an); survivors' decline; ending: the writer as the unique ancestor, 'eternal fall and rebirth'; Michel Verne credited, from a draft by Jules." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Verne_-_Hier_et_demain,_1910.djvu",
+    "edition": "Hetzel, Paris, 1910 (Hier et demain)",
+    "isFirstEdition": true,
+    "notes": "First book appearance, in the collection Hier et demain; the story's very first appearance was in La Revue de Paris (1 October 1910), of which no image was found. The file is a full DjVu scan (Internet Archive, University of Toronto copy, public domain); the title page has to be located and extracted, as the page does not say which scan page it is (pages 7 and 10 are George Roux illustrations). The Wikipedia infobox image, File:Verne-Adam.jpg (Léon Benett's illustration for the story), is an interior illustration, usable as an alternative."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Identity agrees in the fr and en Wikipedias, which are not fully independent. Authorship: the 1910 text bore Jules Verne's name; the manuscript is in Michel's hand, and the fr Wikipedia infobox and the en lead name Michel, the en article saying Jules drafted it and Michel greatly expanded it, so both corpus authors stand. Michel Verne's dates are not given in the pages read (left null). Jules Verne's dates come from the Commons page of the Hier et demain scan. firstEdition is null because the story first came out as a book only inside the collection Hier et demain; later standalone editions exist (Mille et Une Nuits, 2001; Publie.net, 2015), but the earliest was not determined. The two Wikipedias differ on the cataclysm (fr: the whole globe submerged; en: a disaster that devastates Europe). The SFE and SFADB were not read; the screening already found no award (SFADB citations list only Anatomy of Wonder)."
+}

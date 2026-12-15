@@ -1,0 +1,50 @@
+{
+  "id": "darwins-radio",
+  "conflicts": [
+    {
+      "field": "country",
+      "corpus": "GB",
+      "decision": "keep",
+      "value": "GB",
+      "reason": "The British hardback came first: Locus Online's 1999 UK listings give 'Darwin's Radio (HarperCollins UK 0002257319, hc, May 1999)' and a book database dates ISBN 0-00-225731-9 to 4 May 1999, about four months before the Del Rey edition of 31 August 1999, which matches the SFE's choice of 'London: HarperCollins, 1999' as the edition it cites; the record's firstEdition should therefore read HarperCollins, London, 1999.",
+      "sources": [
+        {
+          "label": "Locus Online, 1999 UK listings (Listings03_uk): 'Bear, Greg Darwin's Radio (HarperCollins UK 0002257319, hc, May 1999) SF novel' (read through a search excerpt; the page returns HTTP 403)",
+          "url": "https://locusmag.com/1999/Monitor/Listings03_uk.html"
+        },
+        {
+          "label": "Books on Track, 'Darwin's Radio (1999)', ISBN 0002257319 / 9780002257312, publication date 1999-05-04",
+          "url": "https://booksontrack.net/book/29396_darwins-radio"
+        },
+        {
+          "label": "infinity plus, Nick Gevers's review (HarperCollins, £16.99, hardback, 440 pages, 1999; first in Nova Express, Fall/Winter 1999)",
+          "url": "https://infinityplus.co.uk/nonfiction/darwinr.htm"
+        },
+        {
+          "label": "Wikipedia (en), 'Darwin's Radio' (Del Rey, 31 August 1999, ISBN 0-345-42333-X)",
+          "url": "https://en.wikipedia.org/wiki/Darwin%27s_Radio"
+        }
+      ]
+    },
+    {
+      "field": "series",
+      "corpus": "null",
+      "decision": "change",
+      "value": "darwin, position 1",
+      "reason": "Darwin's Children (2003) continues the same story with the same characters (Kaye Lang, Mitch Rafelson and their daughter Stella Nova), and the SFE names 'the Darwin sequence – comprising Darwin's Radio (1999) and Darwin's Children (2003)', so it is a narrative series under section 5 and Darwin's Radio is its first volume.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry 'Bear, Greg' (as quoted by the research; the page returned HTTP 429 on this check)",
+          "url": "https://sf-encyclopedia.com/entry/bear_greg"
+        },
+        {
+          "label": "Wikipedia (en), 'Darwin's Children'",
+          "url": "https://en.wikipedia.org/wiki/Darwin%27s_Children"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "The doubt was which 1999 edition came first, Del Rey (New York, 31 August 1999) or HarperCollins (London, month unknown). Locus Online's 1999 UK listings place the HarperCollins hardback (0-00-225731-9) in May 1999 and a book database gives 4 May 1999, so the London edition preceded the American one, as the SFE's citation implies: country GB stands and the first edition is HarperCollins, London, 1999. The record should also join the two-volume Darwin series as volume 1, since Darwin's Children (2003) continues the story with the same characters."
+}

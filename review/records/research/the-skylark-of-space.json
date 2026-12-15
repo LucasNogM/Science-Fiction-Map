@@ -1,0 +1,40 @@
+{
+  "id": "the-skylark-of-space",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written between 1915 and about 1920 by Smith with Lee Hawkins Garby, who handled 'feminine matters such as dialogue', and serialized in Amazing Stories, August to October 1928 (the first instalment shared the August issue with Philip Francis Nowlan's 'Armageddon 2419 A.D.'). The first book edition was published by the Buffalo Book Company, Providence, Rhode Island, in 1946, co-credited on the title page to 'Mrs Lee Hawkins Garby'; Smith's revised and cut text, without Garby's name, appeared from Pyramid Books, New York, in 1958.",
+  "firstEdition": { "publisher": "Buffalo Book Company", "place": "Providence", "year": 1946 },
+  "authors": [
+    { "id": "e-e-smith", "name": "E. E. Smith", "nameOriginal": null, "born": 1890, "died": 1965, "country": "US", "gender": "man" },
+    { "id": "lee-hawkins-garby", "name": "Lee Hawkins Garby", "nameOriginal": null, "born": 1890, "died": 1953, "country": "US", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "Chemist Richard Seaton accidentally discovers that a new element, 'X', liberates the energy of copper as propulsion. He and his wealthy friend Martin Crane build a spaceship, the Skylark, while Seaton's rival, the unscrupulous Marc 'Blackie' DuQuesne of World Steel, steals the plans, builds a ship of his own and kidnaps Seaton's fiancée Dorothy Vaneman, together with Margaret Spencer. An accident sends DuQuesne's ship hurtling out of control far beyond the solar system until its copper is spent near a huge dead star. Following an 'object compass', Seaton and Crane rescue the women and take DuQuesne aboard under truce. Seeking fuel, they mine pure X on a distant world, survive an encounter with a disembodied intelligence, and reach the Green System, where on the planet Osnome two nations are at war. Betrayed by the rulers of Mardonale, the Terrestrials ally with Prince Dunark of Kondal and help destroy Mardonale. The grateful Kondalians rebuild their ship as Skylark Two, armed with Osnomian science; Seaton marries Dorothy and Crane marries Margaret, and Seaton is made nominal Overlord. They return to Earth laden with treasure; near Earth DuQuesne escapes by parachute, and the Skylark lands at Crane's field.",
+  "readings": "The SFE argues that 'no prior models existed in popular fiction' for its combined exuberance and scale: Smith fused the inventor-hero edisonade with the cosmic sweep of Wells, and the Skylark books 'brought the edisonade to its first full maturity', with DuQuesne 'perhaps Smith's most vivid creation'; it faults the women's portrayal, the slangy emotion and the personal feud that drives ever vaster conflicts. Mike Ashley calls it 'the seminal space opera'; Frederik Pohl says it inspired more imitators than almost any work after Wells; R. D. Mullen credits its mix of spy thriller and western with the cosmic voyage. Isaac Asimov called it 'the first great classic' of American sf but 'as literature, a total flop'; Groff Conklin found it 'amateur and awkward', while Damon Knight praised its 'fast, lean plot'. Its attitude is exuberant, celebrating American ingenuity, science and conquest.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Smith, E E\"", "url": "https://sf-encyclopedia.com/entry/smith_e_e" },
+    { "label": "Wikipedia (en), \"The Skylark of Space\"", "url": "https://en.wikipedia.org/wiki/The_Skylark_of_Space" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Skylark_of_space.jpg",
+    "edition": "Buffalo Book Company, Providence, 1946",
+    "isFirstEdition": true,
+    "notes": "Local English Wikipedia file, non-free (fair use); the article's infobox caption calls it the 'Dust-jacket from the first edition', but the file page names no edition or artist. A free alternative on Commons is File:Amazing_Stories,_August_1928.jpg (the issue that began the serial), not verified in detail."
+  },
+  "relationLeads": [
+    {
+      "work": "Islands in the Sky (Arthur C. Clarke, 1952)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "...a starship named The Skylark of Space, 'a name apparently taken from a famous old science fiction story'.",
+      "source": { "label": "Wikipedia (en), \"The Skylark of Space\"", "url": "https://en.wikipedia.org/wiki/The_Skylark_of_Space", "note": "Wikipedia quotes Clarke's novel (cited from a 1960 edition)." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "The SFE and Wikipedia agree on Amazing Stories 1928 (SFE: August to October) and the Buffalo Book Company edition of 1946 (SFE gives Providence; Wikipedia gives no city); Wikipedia says written 1915 to 1921, the SFE 1915 to 1920. Garby's death year is in conflict: the SFE entry 'Garby, Lee Hawkins' gives born 1890, Missouri, died 1953; English Wikipedia gives born 20 February 1890, Missouri, died 10 May 1957, while filing her under '1953 deaths'. The SFE's 1953 is used. The SFADB (Edward_E_Smith) lists nothing for this novel; the 1966 Hugo nomination for Skylark DuQuesne is another volume. Pohl's and Ashley's remarks on imitators are general, not about named works."
+}

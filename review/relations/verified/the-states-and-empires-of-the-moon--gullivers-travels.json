@@ -1,0 +1,41 @@
+{
+  "pair": "the-states-and-empires-of-the-moon--gullivers-travels",
+  "decision": "keep",
+  "relation": {
+    "source": "the-states-and-empires-of-the-moon",
+    "target": "gullivers-travels",
+    "type": "influence",
+    "evidence": "documented",
+    "strength": 2,
+    "description": "Swift drew on Cyrano's satirical voyage, in which an alien society examines and judges the human traveller, especially for the voyages to Brobdingnag and Laputa. Argued by William A. Eddy (1923), Aline Mackenzie Taylor (1955), the 1911 Britannica and Siyeon Lee (2017).",
+    "sources": [
+      {
+        "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"",
+        "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon",
+        "note": "Says the book went on to influence many works seen as early science fiction, including Gulliver's Travels (uncited)."
+      },
+      {
+        "label": "Nancy Crampton, \"The Influence of Cyrano De Bergerac's 'Voyages to the Sun and the Moon' on Jonathan Swift's 'Gulliver's Travels'\", MA thesis, Butler University (1935)",
+        "url": "https://digitalcommons.butler.edu/grtheses/150",
+        "note": "Notes the French claim that Cyrano was the source for Gulliver's Travels and sets out to show Swift's indebtedness to him."
+      },
+      {
+        "label": "William A. Eddy, \"Cyrano de Bergerac and Gulliver's Travels\" (1923); Aline Mackenzie Taylor, \"Cyrano de Bergerac and Gulliver's Voyage to Brobdingnag\" (1955), catalogue records",
+        "url": "https://cetapsrepository.letras.up.pt/items/de838f1f-5cb7-4805-ba68-df9efb728b3c/full",
+        "note": "Scholarly articles devoted to Swift's debt to Cyrano; only the bibliographic records were reachable."
+      },
+      {
+        "label": "Siyeon Lee, \"(Un)dreaming the Celestial New World in The Blazing World and Gulliver's Travels\", 18th-Century English Literature 14.2 (2017)",
+        "url": "https://scholar.gist.ac.kr/handle/local/13514",
+        "note": "Abstract: 'Swift's Voyage to Laputa, also influenced by Cyrano'."
+      },
+      {
+        "label": "Wikipedia (en), \"Francis Godwin\" (text from the 1911 Encyclopaedia Britannica)",
+        "url": "https://en.wikipedia.org/wiki/Francis_Godwin",
+        "note": "Cyrano imitated Godwin, 'from whom (if not from Godwin directly) Jonathan Swift obtained valuable hints in writing of Gulliver's voyage to Laputa'."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "Cyrano is one source among several (Lucian, Rabelais, More); the Cambridge Companion to Gulliver's Travels (2023, satire chapter, per search snippet) lists Cyrano among the voyages Swift could have consulted but ranks Rabelais first, hence strength 2 rather than 3. The SFE entry on Cyrano could not be fetched (HTTP 429). The specific Brobdingnag/Laputa details in the description come from the titles and abstracts of Taylor and Lee."
+}

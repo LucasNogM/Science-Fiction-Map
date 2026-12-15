@@ -1,0 +1,26 @@
+{
+  "id": "the-house-of-a-thousand-floors",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      { "field": "titles.main", "corpus": "Dům o tisíci patrech", "found": "Dům o 1000 patrech", "source": { "label": "The Encyclopedia of Science Fiction, entry \"Weiss, Jan\"", "url": "https://sf-encyclopedia.com/entry/weiss_jan" }, "note": "Orthographic variant only: the SFE bibliography writes the number in digits for the 1929 Melantrich edition (glossed 'The Thousand-Storey House'); the cs Wikipedia spells it out, as the corpus does. Possibly the form on the first edition." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Melantrich, Prague, in 1929; the SFE bibliography gives the title as Dům o 1000 patrech. No earlier serialization is mentioned. Translated into English by Alexandra Büchler as The House of a Thousand Floors (Central European University Press, Budapest, 2014).",
+  "firstEdition": { "publisher": "Melantrich", "place": "Prague", "year": 1929 },
+  "authors": [
+    { "id": "jan-weiss", "name": "Jan Weiss", "nameOriginal": null, "born": 1892, "died": 1972, "country": "CZ", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Petr Brok, a detective, dreams that he wakes without memory in the Mullerdom, a gigantic skyscraper that is a world of its own, ruled absolutely by Ohisver Muller, whose Eye watches everyone; its inhabitants have advanced technology but no love, free will or happiness. Granted a month of invisibility by a mysterious agency, Brok climbs the tower floor by floor, inspecting the miniature worlds on each and searching for Princess Tamara, whom Muller has kidnapped. Seeing Muller as a criminal who enslaves thousands, he is hailed as a new god, the only one able to stop him. He rescues Tamara, and they fall in love. Brok kills Muller and at once wakes from the dream.",
+  "readings": "The Czech Wikipedia calls it one of the first dystopias in Czech literature, an initiation novel. Weiss called it an allegory of capitalism (as reported by Bedřich Václavek, 1929); Helena Korecká saw a response to the First World War and to the monstrousness of primitive capitalism; Ondřej Neff, a record of an intellectual's political and ethical awakening.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Weiss, Jan\"", "url": "https://sf-encyclopedia.com/entry/weiss_jan", "note": "Author's dates and places; Melantrich 1929; plot (amnesiac protagonist, month of invisibility, killing the 'totalitarian ruler', dream frame); 'technolatrous' dystopia, 'allegory-tinted novel'; Büchler translation 2014." },
+    { "label": "Wikipedia (cs), \"Dům o tisíci patrech\"", "url": "https://cs.wikipedia.org/wiki/D%C5%AFm_o_tis%C3%ADci_patrech", "note": "Plot (Petr Brok, Mullerdóm, Ohisver Muller, Princess Tamara, waking after Muller's death); readings of Václavek, Korecká and Neff; translations and stage and radio adaptations." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author and format agree in the SFE and the cs Wikipedia; the English title is the Büchler translation's (SFE). The title variant with digits is recorded as a correction for a reviewer to check against the first edition. No cover: the cs Wikipedia infobox has no image and a Commons search found nothing. The SFADB has no page for Jan Weiss (404); no award found. Weiss was born in Jilemnice on 10 May 1892 and died in Prague on 7 March 1972 (SFE). The two sources differ in plot detail (the SFE has an amnesiac given invisibility; the cs Wikipedia a detective who has it), and the synopsis combines them."
+}

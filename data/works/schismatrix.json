@@ -1,0 +1,295 @@
+{
+  "id": "schismatrix",
+  "titles": {
+    "main": "Schismatrix",
+    "es": "Cismatrix"
+  },
+  "authors": [
+    "bruce-sterling"
+  ],
+  "year": 1985,
+  "format": "novel",
+  "language": "en",
+  "country": "US",
+  "traditions": [
+    "anglophone"
+  ],
+  "movements": [
+    "cyberpunk"
+  ],
+  "subgenres": [
+    {
+      "id": "cyberpunk",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Schismatrix",
+        "url": "https://en.wikipedia.org/wiki/Schismatrix",
+        "note": "Infobox genre: \"Science fiction, Cyberpunk\"; Categories: \"Cyberpunk novels\", \"Biopunk novels\""
+      }
+    },
+    {
+      "id": "space-opera",
+      "evidence": "inferred",
+      "reason": "A lifelong picaresque across the habitats of the whole Solar System, among warring posthuman factions and alien traders, ending in transcendence."
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 2,
+    "acclaim": 2,
+    "reach": 1,
+    "historicalRole": 1,
+    "representativeness": 2,
+    "innovation": 2,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Sterling's future history of a solar system split between gene-engineering Shapers and prosthetic Mechanists, a homage to Stapledon that SFE describes as a mainly posthuman civilization rendered with hard-edged realism. A Nebula and BSFA finalist, it is in Pringle's 100 Best Novels and ten other reference lists at sfadb. With its companion stories it set the posthuman agenda of later space opera.",
+      "es": "Historia del futuro de Sterling sobre un sistema solar dividido entre los Formadores, que recurren a la ingeniería genética, y los Mecanicistas, que recurren a las prótesis; un homenaje a Stapledon que, según la SFE, retrata una civilización mayoritariamente posthumana con un realismo descarnado. Finalista del Nebula y del BSFA, figura en las 100 Best Novels de Pringle y en otras diez listas de referencia en sfadb. Con sus relatos complementarios, fijó la agenda posthumana de la ópera espacial posterior.",
+      "esFrom": "9aa07963",
+      "pt": "A história do futuro, por Sterling, de um sistema solar dividido entre os Moldadores, da engenharia genética, e os Mecanicistas, das próteses, uma homenagem a Stapledon que a SFE descreve como uma civilização sobretudo pós-humana retratada com um realismo áspero. Finalista do Nebula e do BSFA, está nos 100 Best Novels de Pringle e em outras dez listas de referência no sfadb. Com seus contos complementares, fixou a pauta pós-humana da space opera posterior.",
+      "ptFrom": "9aa07963"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Sterling, Bruce\"",
+        "url": "https://sf-encyclopedia.com/entry/sterling_bruce",
+        "note": "Arbor House, New York, 1985; Shapers and Mechanists; 'a homage to Olaf Stapledon'; Schismatrix Plus (Ace, 1996) adds the five Shaper/Mechanist stories."
+      },
+      {
+        "label": "sfadb, Bruce Sterling",
+        "url": "https://www.sfadb.com/Bruce_Sterling",
+        "note": "Nebula nominee 1986, Locus 18th 1986, BSFA nominee 1987."
+      },
+      {
+        "label": "sfadb, Bruce Sterling citations",
+        "url": "https://www.sfadb.com/Bruce_Sterling_Citations",
+        "note": "11 citations, including Pringle's 100 Best Novels (1985), Clute 1995, Hartwell 1996, Cambridge Companion 2003, Barron 2004."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "genetic-engineering",
+      "mode": "develops",
+      "description": {
+        "en": "The Shapers, one of the two factions that split the solar system, remake humanity through genetic engineering, and at the end the post-humanist Lifesiders remake themselves to live in the ocean of Europa, which they seed with life smuggled from Earth.",
+        "es": "Los Formadores, una de las dos facciones que dividen el sistema solar, rehacen la humanidad mediante la ingeniería genética, y al final los Lifesiders, posthumanistas, se rehacen a sí mismos para vivir en el océano de Europa, que siembran con vida sacada de contrabando de la Tierra.",
+        "esFrom": "92e4f965",
+        "pt": "Os Moldadores, uma das duas facções que dividem o sistema solar, refazem a humanidade pela engenharia genética e, no fim, os Lifesiders pós-humanistas se refazem para viver no oceano de Europa, que semeiam com vida contrabandeada da Terra.",
+        "ptFrom": "92e4f965"
+      }
+    },
+    {
+      "code": "cyborgs-body-modification",
+      "mode": "develops",
+      "description": {
+        "en": "The rival Mechanists extend and rebuild their bodies with prosthetic technology, and Lindsay, a Mechanist-born aristocrat trained as a Shaper diplomat, moves between the two ways of remaking the human.",
+        "es": "Sus rivales, los Mecanicistas, amplían y reconstruyen sus cuerpos con tecnología protésica, y Lindsay, un aristócrata nacido entre los Mecanicistas y educado como diplomático de los Formadores, se mueve entre las dos maneras de rehacer lo humano.",
+        "esFrom": "0fd8517e",
+        "pt": "Os Mecanicistas, seus rivais, ampliam e reconstroem o corpo com tecnologia protética, e Lindsay, um aristocrata nascido entre os Mecanicistas e formado como diplomata dos Moldadores, transita entre os dois modos de refazer o humano.",
+        "ptFrom": "0fd8517e"
+      }
+    },
+    {
+      "code": "space-colonization",
+      "mode": "develops",
+      "description": {
+        "en": "Humanity lives in orbiting habitats across the solar system, from a lunar republic to pirate habitats, asteroid mining settlements and the state of Czarina-Kluster that Lindsay spends decades building.",
+        "es": "La humanidad vive en hábitats orbitales repartidos por el sistema solar, desde una república lunar hasta hábitats piratas, asentamientos mineros en asteroides y el Estado de Czarina-Kluster, que Lindsay pasa décadas construyendo.",
+        "esFrom": "74ca6457",
+        "pt": "A humanidade vive em habitats orbitais por todo o sistema solar, de uma república lunar a habitats piratas, colônias de mineração em asteroides e o Estado de Czarina-Kluster, que Lindsay passa décadas construindo.",
+        "ptFrom": "74ca6457"
+      }
+    }
+  ],
+  "extrapolation": {
+    "en": "Because genetic engineering and prosthetics let humans remake themselves, humanity in the solar system splits into rival Shapers and Mechanists and then into ever more forms. Lindsay's long life spans the factions' cold war, a commercial peace imposed by alien traders and the rise of post-humanists who leave the human shape behind.",
+    "es": "Como la ingeniería genética y las prótesis permiten a los humanos rehacerse, la humanidad del sistema solar se divide en Formadores y Mecanicistas rivales y después en formas cada vez más numerosas. La larga vida de Lindsay abarca la guerra fría entre las facciones, una paz comercial impuesta por comerciantes alienígenas y el auge de los posthumanistas, que abandonan la forma humana.",
+    "esFrom": "ee9a43c7",
+    "pt": "Como a engenharia genética e as próteses permitem que os humanos se refaçam, a humanidade do sistema solar se divide entre Moldadores e Mecanicistas rivais e depois em formas cada vez mais numerosas. A longa vida de Lindsay atravessa a guerra fria entre as facções, uma paz comercial imposta por comerciantes alienígenas e a ascensão de pós-humanistas que deixam para trás a forma humana.",
+    "ptFrom": "ee9a43c7"
+  },
+  "tension": {
+    "poles": [
+      {
+        "en": "Preservation",
+        "es": "Preservación",
+        "esFrom": "9ca6fa0d",
+        "pt": "Preservação",
+        "ptFrom": "9ca6fa0d"
+      },
+      {
+        "en": "Divergence",
+        "es": "Divergencia",
+        "esFrom": "a6206a57",
+        "pt": "Divergência",
+        "ptFrom": "a6206a57"
+      }
+    ],
+    "description": {
+      "en": "Preservationists like Vera Kelland hold to a human essence they see technology eroding, while Shapers, Mechanists and finally the Lifesiders leave it behind, and Lindsay, who abandons Kelland's suicide pact, spends his life moving among them.",
+      "es": "Los preservacionistas como Vera Kelland se aferran a una esencia humana que ven erosionada por la tecnología, mientras los Formadores, los Mecanicistas y finalmente los Lifesiders la dejan atrás, y Lindsay, que abandona el pacto suicida de Kelland, pasa la vida moviéndose entre ellos.",
+      "esFrom": "6efcfc56",
+      "pt": "Preservacionistas como Vera Kelland se apegam a uma essência humana que veem a tecnologia corroer, enquanto Moldadores, Mecanicistas e, por fim, os Lifesiders a deixam para trás, e Lindsay, que abandona o pacto suicida de Kelland, passa a vida transitando entre eles.",
+      "ptFrom": "6efcfc56"
+    }
+  },
+  "questions": [
+    {
+      "code": "evolution-transcendence",
+      "weight": 3,
+      "note": {
+        "en": "Humanity splinters into Shapers, Mechanists and further forms, in what the SFE calls 'a spacefaring mainly Posthuman civilization', and Lindsay ends among the post-humanist Lifesiders and then as a bodiless explorer of the universe.",
+        "es": "La humanidad se fragmenta en Formadores, Mecanicistas y otras formas, en lo que la SFE llama “una civilización espacial mayoritariamente posthumana”, y Lindsay termina entre los Lifesiders posthumanistas y después como explorador incorpóreo del universo.",
+        "esFrom": "8a3763c3",
+        "pt": "A humanidade se fragmenta em Moldadores, Mecanicistas e outras formas, no que a SFE chama de “uma civilização espacial sobretudo pós-humana”, e Lindsay termina entre os Lifesiders pós-humanistas e depois como um explorador sem corpo do universo.",
+        "ptFrom": "8a3763c3"
+      }
+    },
+    {
+      "code": "technology-progress",
+      "weight": 2,
+      "note": {
+        "en": "Preservationists such as Vera Kelland see technology eroding the human essence, while the novel treats the divergence technology brings as evolution and opportunity.",
+        "es": "Preservacionistas como Vera Kelland ven cómo la tecnología erosiona la esencia humana, mientras que la novela trata la divergencia que trae la tecnología como evolución y oportunidad.",
+        "esFrom": "9f9a5dcd",
+        "pt": "Preservacionistas como Vera Kelland veem a tecnologia corroer a essência humana, enquanto o romance trata a divergência trazida pela tecnologia como evolução e oportunidade.",
+        "ptFrom": "9f9a5dcd"
+      }
+    },
+    {
+      "code": "identity",
+      "weight": 2,
+      "note": {
+        "en": "Lindsay, a Mechanist-born aristocrat trained as a Shaper diplomat, crosses factions and remakes himself over a life of exiles and new careers, as theatre impresario, banker, builder of a state and finally a bodiless being.",
+        "es": "Lindsay, aristócrata nacido entre los Mecanicistas y educado como diplomático de los Formadores, cruza de una facción a otra y se rehace a lo largo de una vida de exilios y nuevas carreras: empresario teatral, banquero, constructor de un Estado y, por último, un ser incorpóreo.",
+        "esFrom": "9218daed",
+        "pt": "Lindsay, um aristocrata nascido entre os Mecanicistas e formado como diplomata dos Moldadores, atravessa facções e se refaz ao longo de uma vida de exílios e novas carreiras, como empresário teatral, banqueiro, construtor de um Estado e, por fim, um ser sem corpo.",
+        "ptFrom": "9218daed"
+      }
+    },
+    {
+      "code": "history-civilization",
+      "weight": 2,
+      "note": {
+        "en": "The SFE calls the novel 'a one-volume Future History of the interplanetary expansion and transformation of the human race', told in homage to Stapledon by a historian outside time.",
+        "es": "La SFE llama a la novela “una Historia del Futuro en un solo volumen de la expansión interplanetaria y la transformación de la raza humana”, narrada en homenaje a Stapledon por un historiador situado fuera del tiempo.",
+        "esFrom": "1b4b8c78",
+        "pt": "A SFE chama o romance de “uma História do Futuro em um volume da expansão interplanetária e da transformação da raça humana”, narrada em homenagem a Stapledon por um historiador situado fora do tempo.",
+        "ptFrom": "1b4b8c78"
+      }
+    },
+    {
+      "code": "corporate-power",
+      "weight": 1,
+      "note": {
+        "en": "Alien traders, the Investors, impose a commercial peace on the warring factions, and on a pirate habitat Lindsay founds a bank with the Shaper courtesan Kitsune.",
+        "es": "Unos comerciantes alienígenas, los Inversores, imponen una paz comercial a las facciones en guerra, y en un hábitat pirata Lindsay funda un banco con la cortesana Kitsune, una Formadora.",
+        "esFrom": "8aceb56e",
+        "pt": "Comerciantes alienígenas, os Investidores, impõem uma paz comercial às facções em guerra, e num habitat pirata Lindsay funda um banco com a cortesã Kitsune, uma Moldadora.",
+        "ptFrom": "8aceb56e"
+      }
+    },
+    {
+      "code": "war-violence",
+      "weight": 1,
+      "note": {
+        "en": "The Shapers and Mechanists wage a cold war of espionage and economics that breaks into open war, and Lindsay's feud with Constantine ends in a duel that leaves both catatonic.",
+        "es": "Formadores y Mecanicistas libran una guerra fría de espionaje y economía que estalla en guerra abierta, y la enemistad de Lindsay con Constantine termina en un duelo que deja a ambos catatónicos.",
+        "esFrom": "787f1b16",
+        "pt": "Moldadores e Mecanicistas travam uma guerra fria de espionagem e economia que desemboca em guerra aberta, e a rixa de Lindsay com Constantine termina num duelo que deixa ambos catatônicos.",
+        "ptFrom": "787f1b16"
+      }
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": 1,
+    "horizon": 1,
+    "ambivalent": false,
+    "note": {
+      "en": "The habitats, pirate states and Lindsay's Czarina-Kluster appear as varied political experiments, neither model nor dystopia (0). The book treats the splintering of humanity through genes and machines as evolution and opportunity, though the factions' cold war takes a heavy toll (+1), and it ends in transcendence, at the cost of suicides and of Lindsay's own failure to undergo the Lifesider change (+1).",
+      "es": "Los hábitats, los Estados piratas y la Czarina-Kluster de Lindsay aparecen como experimentos políticos diversos, ni modelo ni distopía (0). El libro trata la fragmentación de la humanidad mediante genes y máquinas como evolución y oportunidad, aunque la guerra fría entre las facciones se cobra un alto precio (+1), y termina en la trascendencia, a costa de suicidios y de que el propio Lindsay no logre someterse a la transformación de los Lifesiders (+1).",
+      "esFrom": "64b018c8",
+      "pt": "Os habitats, os Estados piratas e a Czarina-Kluster de Lindsay aparecem como experimentos políticos variados, nem modelo nem distopia (0). O livro trata a fragmentação da humanidade por genes e máquinas como evolução e oportunidade, embora a guerra fria entre as facções cobre um preço alto (+1), e termina em transcendência, ao custo de suicídios e do próprio fracasso de Lindsay em passar pela transformação dos Lifesiders (+1).",
+      "ptFrom": "64b018c8"
+    }
+  },
+  "texts": {
+    "premise": {
+      "en": "In a solar system of orbiting habitats split between the gene-engineering Shapers and the prosthetic Mechanists, Abelard Lindsay, a Mechanist-born lunar aristocrat trained as a Shaper diplomat, joins his friend Philip Constantine in a revolt against their republic's life-extended rulers. Exiled, he begins a lifelong feud with Constantine.",
+      "es": "En un sistema solar de hábitats orbitales dividido entre los Formadores, que recurren a la ingeniería genética, y los Mecanicistas, que recurren a las prótesis, Abelard Lindsay, aristócrata lunar nacido entre los Mecanicistas y educado como diplomático de los Formadores, se une a su amigo Philip Constantine en una revuelta contra los gobernantes de vida prolongada de su república. Exiliado, inicia una enemistad con Constantine que durará toda su vida.",
+      "esFrom": "365e3d58",
+      "pt": "Num sistema solar de habitats orbitais dividido entre os Moldadores, da engenharia genética, e os Mecanicistas, das próteses, Abelard Lindsay, um aristocrata lunar nascido entre os Mecanicistas e formado como diplomata dos Moldadores, junta-se ao amigo Philip Constantine numa revolta contra os governantes de vida prolongada de sua república. Exilado, inicia uma rixa com Constantine que durará a vida inteira.",
+      "ptFrom": "365e3d58"
+    },
+    "discussion": {
+      "en": "Following one man across a long life of exiles, careers and loyalties, the novel watches humanity splinter into many forms as genes and machines remake it. It asks what remains human when the body can be redesigned at will, and treats the divergence of the species less as a loss than as evolution and opportunity.",
+      "es": "Siguiendo a un hombre durante una larga vida de exilios, carreras y lealtades, la novela observa cómo la humanidad se fragmenta en muchas formas a medida que los genes y las máquinas la rehacen. Se pregunta qué queda de humano cuando el cuerpo puede rediseñarse a voluntad, y trata la divergencia de la especie menos como una pérdida que como evolución y oportunidad.",
+      "esFrom": "3c3f2a7e",
+      "pt": "Acompanhando um homem ao longo de uma vida longa de exílios, carreiras e lealdades, o romance observa a humanidade se fragmentar em muitas formas à medida que genes e máquinas a refazem. Pergunta o que resta de humano quando o corpo pode ser redesenhado à vontade e trata a divergência da espécie menos como perda do que como evolução e oportunidade.",
+      "ptFrom": "3c3f2a7e"
+    },
+    "significance": {
+      "en": "Sterling's only novel of his Shaper/Mechanist universe, it told what the SFE calls 'a one-volume Future History' of humanity's transformation, a homage to Stapledon written with hard-edged realism. With its companion stories, its split of humanity into gene-engineered and prosthetic factions set the posthuman agenda of later space opera.",
+      "es": "Única novela de Sterling en su universo de Formadores y Mecanicistas, contó lo que la SFE llama “una Historia del Futuro en un solo volumen” de la transformación de la humanidad, un homenaje a Stapledon escrito con un realismo descarnado. Junto con sus relatos complementarios, su división de la humanidad en facciones modificadas genéticamente y protésicas fijó la agenda posthumana de la ópera espacial posterior.",
+      "esFrom": "25f693ff",
+      "pt": "Único romance de Sterling em seu universo de Moldadores e Mecanicistas, contou o que a SFE chama de “uma História do Futuro em um volume” da transformação da humanidade, uma homenagem a Stapledon escrita com um realismo áspero. Com seus contos complementares, sua divisão da humanidade em facções da engenharia genética e das próteses fixou a pauta pós-humana da space opera posterior.",
+      "ptFrom": "25f693ff"
+    },
+    "significanceSpoiler": false
+  },
+  "awards": [
+    {
+      "award": "Nebula Award",
+      "category": "Novel",
+      "year": 1986,
+      "result": "finalist"
+    },
+    {
+      "award": "BSFA Award",
+      "category": "Novel",
+      "year": 1987,
+      "result": "finalist"
+    },
+    {
+      "award": "Xatafi-Cyberdark Award",
+      "category": "Foreign Book",
+      "year": 2006,
+      "result": "finalist"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "Arbor House",
+      "place": {
+        "en": "New York",
+        "es": "Nueva York",
+        "esFrom": "815eca97",
+        "pt": "Nova York",
+        "ptFrom": "815eca97"
+      },
+      "year": 1985
+    },
+    "firstEdition": true,
+    "license": "citation",
+    "source": {
+      "label": "en.wikipedia.org, \"Schismatrix(1stEd).jpg\"",
+      "url": "https://en.wikipedia.org/wiki/File:Schismatrix(1stEd).jpg"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "Year, publisher and author agree in the SFE (Arbor House, New York, 1985) and Wikipedia (Arbor House, June 1985). The Locus 1986 poll placed it 18th, and Schismatrix Plus 15th among collections in 1997; both are outside the places recorded. Wikipedia dates Schismatrix Plus 1995 in one place and 1996 in another; the SFE gives Ace Books, New York, 1996. The five Shaper/Mechanist stories ('Swarm', 'Spider Rose', 'Cicada Queen', 'Sunken Gardens', 'Twenty Evocations', 1982-84) share the setting; Wikipedia says 'Cicada Queen' introduces Wellspring, whose background the novel expands, but none of them is in the corpus. The SFE says Peter Watts's Blindsight (2006) 'expands upon this topos', referring to the hive mind of 'Swarm', not to the novel."
+  }
+}

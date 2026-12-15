@@ -1,0 +1,31 @@
+{
+  "id": "uchronie",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "The opening of this 'roman philosophique' appeared after the coup of 2 December 1851 in the Revue philosophique et religieuse, directed by Charles Fauvety, in 1857; that first version's exact title and date are not recorded in the sources read. The completed, revised and expanded work was published as a book in 1876 by the Bureau de la Critique philosophique as Uchronie (l'utopie dans l'histoire): esquisse historique apocryphe du développement de la civilisation européenne tel qu'il n'a pas été, tel qu'il aurait pu être; a second edition followed (Félix Alcan, Paris, 1901).",
+  "firstEdition": { "publisher": "Bureau de la Critique philosophique", "place": "Paris", "year": 1876 },
+  "authors": [
+    { "id": "charles-renouvier", "name": "Charles Renouvier", "nameOriginal": null, "born": 1815, "died": 1903, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "An 'apocryphal historical sketch' of European civilization as it was not, but might have been. The history turns around 165-175 CE: Marcus Aurelius shares power with the philosopher Avidius Cassius and names him his heir, and the Antonines banish the Christians to the East. Under Cassius art, learning and science flourish; with no Constantine, Christianity fails to take hold, and the Western church never gains its power. Renouvier then rewrites about a thousand years of European history, the church's advance held back though not without reversals, as far as the sixteenth century, showing a Europe that develops in freedom from Christian domination. The sources read do not describe the closing pages or the book's frame.",
+  "readings": "The fr Wikipedia presents it as a philosophical novel that rewrites a thousand years of history as it could have been, and for which Renouvier forged the word 'uchronie', 'utopia in history', which became the common name of a genre; it cites Besson and Synowiecki (2015) on Renouvier as the 'pioneer of uchronia'.",
+  "contentSources": [
+    { "label": "Wikipedia (fr), \"Charles Renouvier\"", "url": "https://fr.wikipedia.org/wiki/Charles_Renouvier", "note": "Renouvier 1 January 1815 (Montpellier) to 1 September 1903 (Prades); opening published in Fauvety's Revue philosophique after 1851, completed in 1876; bibliography dates the work 1857, revised second edition 1876; premise (Antonines banish the Christians to the East); word forged for the work." },
+    { "label": "Uchronia: The Alternate History List, \"Renouvier, Charles. Uchronie (l'utopie dans l'histoire)\"", "url": "https://uchronia.com/label/renouchron.html", "note": "Editions 1876 (Bureau de la Critique Philosophique), 1901 (Alcan), 1988 (Fayard); Spanish translation 1945; revision of an 1857 item in the Revue philosophique et religieuse; divergence c. 165 CE; Avidius Cassius as heir; Christianity fails in the East, no Constantine. Read in place of the SFE, which returned HTTP 429 on every attempt." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Renouvier, Charles Bernard\"", "url": "https://sf-encyclopedia.com/entry/renouvier_charles_bernard", "note": "Not read (HTTP 429); seen only as a search summary: Marcus Aurelius shares power with Avidius Cassius and names him heir; the timeline runs into the 1500s with the church's advance restrained, not without reversals." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Uchronie_(l%27Utopie_dans_l%27histoire)_-_esquisse_historique_apocryphe_du_d%C3%A9veloppement_de_la_civilisation_europ%C3%A9enne_tel_qu%27il_n%27a_pas_%C3%A9t%C3%A9_tel_qu%27il_aurait_pu_%C3%AAtre_(IA_uchronielutopied00reno).pdf",
+    "edition": "Félix Alcan, Paris, 1901 (second edition)",
+    "isFirstEdition": false,
+    "notes": "Full PDF scan (Internet Archive, Duke University Libraries copy), US public domain (PD-1923 tag); the title page is presumably page 1 and has to be extracted. Commons also has a DjVu of the same edition, File:Renouvier - Uchronie, deuxième édition, 1901.djvu (not opened). No image of the 1876 first edition or of the 1857 review was found. The fr Wikipedia article on Renouvier has no image of the book."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry could not be read (HTTP 429, five attempts); the uchronia.com catalogue was read in its place, and the SFE content was seen only as a search summary. Year 1857 (first version in the Revue philosophique et religieuse) agrees in the fr Wikipedia bibliography and uchronia.com; the en Wikipedia gives only 1876. The place of the 1876 edition is not stated in the pages read; Paris is assumed for the Bureau de la Critique philosophique. The synopsis rests on catalogue and encyclopedia summaries, not on a plot summary; the frame of the book (often described as a manuscript handed down by a persecuted early-modern author and his descendants) is not confirmed by the sources read and is left out. The work has no English title in the corpus; uchronia.com glosses it 'Uchronia (Utopia in History)'."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "air",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a trade paperback by St. Martin's Griffin, New York, in 2004 (October, per Wikipedia), under the title Air: Or, Have Not Have; Gollancz, London, published it in hardback as Air in July 2005, and all later editions use the short title. It grew from the novelette 'Have Not Have' (The Magazine of Fantasy & Science Fiction, April 2001).",
+  "firstEdition": { "publisher": "St. Martin's Griffin", "place": "New York", "year": 2004 },
+  "authors": [
+    { "id": "geoff-ryman", "name": "Geoff Ryman", "nameOriginal": null, "born": 1951, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Sunburst Award", "category": "Adult Novel", "year": 2005, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" }, "note": "sfadb gives no category." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 2005, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" }, "note": "2nd place." },
+    { "award": "Philip K. Dick Award", "category": "Paperback Original", "year": 2005, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" }, "note": "Wikipedia dates it by the award year, 2004." },
+    { "award": "Nebula Award", "category": "Novel", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2006, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 2006, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" }, "note": "The 2005 BSFA Award, for the Gollancz edition, presented in 2006." },
+    { "award": "James Tiptree Jr. Award", "category": "Winner", "year": 2006, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" }, "note": "The 2005 Tiptree Award, presented in 2006." }
+  ],
+  "synopsis": "In the near future, Air, a network that lives in the mind and needs no computer, is about to reach everyone. Chung Mae, the shrewd but illiterate fashion adviser of Kizuldah, a remote highland village in the Central Asian state of Karzistan that has barely got television, is caught in its first, disastrous national test together with her elderly neighbour Mrs Tung, who dies; Mae is left carrying the dead woman's ninety years of memories and her grumbling voice. With the full launch due a year later, Mae sets out to prepare her village: she learns about the world, builds a small business selling traditional Eloi clothes to American fashion houses, and teaches others. Her independence sets her against her husband, who leaves, against jealous neighbours and against wary officials. She carries a seemingly impossible pregnancy, conceived in her stomach, and foresees a flood; when it comes, it kills several villagers while Mae, 'both Cassandra and Noah', tries to save them. The novel closes with the birth of her child, in a village that has lost old ways and gained new ones and is ready for the second coming of Air.",
+  "readings": "The SFE reads the title as Teilhard de Chardin's noosphere and the book as 'an extrapolated concretizing of the known', the near-future realism Ryman argued for. In Strange Horizons, Geneva Melzack centres it on 'cultural imperialism and cultural appropriation': change is inevitable, the new ways 'perhaps no better than the old', and the way forward is to carry the past along; Iain Emsley calls it partly 'a first contact novel', hopeful yet mournful. Jo Walton finds it about 'what it means to be human and how everything changes', and 'one of the best and most important books so far of the present century'. Often read as Mundane SF's exemplar (Jeff Somers), it was called 'Mundane fantasy' by Ryman himself, as Ted Chiang notes, and 'largely mundane' by Brian Attebery. Its attitude to the network is ambivalent but humane.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ryman, Geoff\"", "url": "https://sf-encyclopedia.com/entry/ryman_geoff" },
+    { "label": "Geneva Melzack and Iain Emsley, \"Two Views: Air by Geoff Ryman\", Strange Horizons, 2005", "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/two-views-air-by-geoff-ryman/" },
+    { "label": "Jo Walton, \"The future of the Third World: Geoff Ryman's Air\", Tor.com (Reactor), 2 July 2009", "url": "https://reactormag.com/the-future-of-the-third-world-geoff-rymans-air/" },
+    { "label": "Wikipedia (en), \"Mundane science fiction\"", "url": "https://en.wikipedia.org/wiki/Mundane_science_fiction", "note": "Cites Ted Chiang, 'Is Air Mundane?', Extrapolation 49:2 (2008); Brian Attebery in The Oxford Handbook of Science Fiction (2014); Jeff Somers, Barnes & Noble (2015)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:GeoffRyman_Air.jpg",
+    "edition": "St. Martin's Griffin, New York, 2004, trade paperback (as Air: Or, Have Not Have)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First edition cover' in the infobox; the file page names St. Martin's Griffin as publisher but not the year or artist. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Have Not Have (Geoff Ryman, 2001)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Ryman initially wrote a short story for The Magazine of Fantasy & Science Fiction entitled 'Have Not Have', which was included in the April 2001 edition. This was expanded into a novel initially titled Air: Or, Have Not Have",
+      "source": { "label": "Wikipedia (en), \"Air (novel)\"", "url": "https://en.wikipedia.org/wiki/Air_(novel)", "note": "The SFE agrees: 'short version appeared April 2001' in F&SF. The story was a Sturgeon Award finalist (2002) and is not in the corpus." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (New York: St Martin's Griffin, 2004) and Wikipedia (October 2004); Wikipedia's infobox wrongly places the St. Martin's edition in the United Kingdom. Kirkus lists a release date of 1 December 2003, apparently a scheduled date: the award eligibility (Philip K. Dick and Campbell 2005, for 2004 books) supports 2004. The first edition's title was Air: Or, Have Not Have; the corpus main title 'Air' is the title of all later editions and is how the work is known. Locus poll 14th (2005) is left out. Author country: the SFE calls Ryman 'Canadian-born' and Wikipedia 'a Canadian writer', resident in the UK since 1973 and also catalogued as British; CA chosen, GB defensible. The synopsis's ending rests on the Strange Horizons reviews (flood kills several villagers; the book closes with a newborn) and Walton (Mae's 'miraculous birth')."
+}

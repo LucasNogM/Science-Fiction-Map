@@ -1,0 +1,104 @@
+{
+  "coder": "ctx-double-4 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "its-a-good-life",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Horror whose threat is a psi-powered child (SFE: sf/horror). The captive town's forced happy thoughts make it a dystopia of thought control; state-power kept at 1 because the tyranny is a child's whim, not a state. The ending (snow kills half the crops, 'but it was a good day') forecloses hope."
+    },
+    {
+      "id": "the-einstein-intersection",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "alien-contact: the definition could say whether it covers alien protagonists who meet humanity only through its relics and myths, on an Earth humans have left; coded here as the nearest code."
+      ],
+      "notes": "The sources do not reliably give the ending (only an eNotes search snippet: Lobey loses Friza again), so the horizon stays at 0. Mythic register (dragons, machete-flute) could suggest science-fantasy, but the frame (aliens, radiation mutation, old computers) is science-fictional. Alien-contact is a doubtful second code."
+    },
+    {
+      "id": "mrs-frisby-and-the-rats-of-nimh",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary: a talking-animal fantasy frame around an SF uplift (laboratory injections). The rats' Plan for a colony that will not steal is shown favourably, at a cost; novum at 0 because the gift of intelligence comes from laboratory captivity and keeps them hunted (between 0 and +1)."
+    },
+    {
+      "id": "the-restaurant-at-the-end-of-the-universe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "satirizes" },
+        { "code": "deep-time", "mode": "satirizes" },
+        { "code": "space-colonization", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Satire on a coherent SF frame, so in. Galactic society shown as absurd and callous (Vogons, the Golgafrinchan B Ark); the ending is comic resignation on prehistoric Earth, horizon between 0 and -1, kept at 0."
+    },
+    {
+      "id": "a-door-into-ocean",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Shora is a utopia in the SFE's reading, but its 'dualistic simplicities' complexify and nonviolence costs abductions and executions, so society +1 rather than +2. Lifeshaping wins the conflict (reversed microbes); the occupation ends at a cost."
+    }
+  ]
+}

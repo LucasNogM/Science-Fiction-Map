@@ -1,0 +1,72 @@
+{
+  "id": "stations-of-the-tide",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1991,
+        "found": 1990,
+        "source": { "label": "Wikipedia, \"Stations of the Tide\"", "url": "https://en.wikipedia.org/wiki/Stations_of_the_Tide" },
+        "note": "The novel was serialized in two parts in Isaac Asimov's Science Fiction Magazine beginning with the Mid-December 1990 issue (Wikipedia; the SFE entry for Swanwick also places the serial in the Mid-December 1990 and January 1991 issues). Under the protocol's serial rule, year would be 1990 and bookYear 1991 (William Morrow). Wikipedia's short description also calls it a 1990 novel."
+      }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in two parts, under the same title, in Isaac Asimov's Science Fiction Magazine, in the Mid-December 1990 and January 1991 issues; the first book edition followed from William Morrow in New York in 1991.",
+  "firstEdition": { "publisher": "William Morrow", "place": "New York", "year": 1991 },
+  "authors": [
+    { "id": "michael-swanwick", "name": "Michael Swanwick", "nameOriginal": null, "born": 1950, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1992, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Michael Swanwick", "url": "https://www.sfadb.com/Michael_Swanwick" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Michael Swanwick", "url": "https://www.sfadb.com/Michael_Swanwick" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Michael Swanwick", "url": "https://www.sfadb.com/Michael_Swanwick" }, "note": "Tied for third place." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1992, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Michael Swanwick", "url": "https://www.sfadb.com/Michael_Swanwick" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Michael Swanwick", "url": "https://www.sfadb.com/Michael_Swanwick" }, "note": "Shortlisted for the UK edition (Legend, 1992)." },
+    { "award": "Kurd Laßwitz Award", "category": "Foreign work", "year": 1999, "result": "finalist", "source": { "label": "Kurd-Laßwitz-Preis 1999, Ausländisches Werk", "url": "https://www.kurd-lasswitz-preis.de/1999/KLP_1999_auslaendisches_Werk.htm" }, "note": "German translation \"In Zeiten der Flut\" (Heyne, 1998) is one of 30 titles on the nomination ballot for best foreign SF work with a German first edition of 1998; the prize went to Ian McDonald's \"Narrenopfer\". Wikipedia's Swanwick article lists it as a nomination. Not in sfadb; a reviewer may judge a 30-title ballot too broad to count as a finalist." }
+  ],
+  "synopsis": "Centuries hence, a nameless bureaucrat of the Department of Technology Transfer, which keeps advanced technology from backward worlds, comes down to the planet Miranda to hunt Gregorian, a self-proclaimed magician suspected of stealing forbidden technology and promising to teach people to change into sea creatures. The Jubilee Tides, due every two centuries, are about to drown most of the land, and the population is caught up in evacuation, witchcraft and apocalyptic fervor. With a local liaison, Chu, a sentient briefcase and copies of himself sent into the network's virtual Puzzle Palace, the bureaucrat traces Gregorian's past in Tidewater: a virgin birth, an apprenticeship to a witch, a trade in relics of the haunts, Miranda's extinct shape-changing natives. He discovers that Gregorian is a clone of his own superior, Korda, who shares the obsession with the haunts. As the tides begin, Gregorian chains him to a wall in the lost city of Ararat to drown; the two take a drug and their identities merge. The briefcase frees him and binds Gregorian. Giving up his power and his attendants, the bureaucrat uses shaping agents within his body to become a sea creature and dives into the rising ocean.",
+  "readings": "John Clute (SFE) reads the novel as a brief, dense, fast-moving recasting of The Tempest's roles: a Prometheus/Caliban thief, a Prospero-like hunter, an Ariel-like portable AI. The hunt becomes an education in what life on Miranda means, what the protagonist is, and how to shed power and servants, while the interstellar network, figured as a Renaissance memory theatre, serves Swanwick's inquiry into fragmented identity in a future where computer-run copies of people do much of the work. Russ Allbery stresses the fusion of magic and technology, pervasive deception, an unreliable narrator and a regime that quarantines knowledge like a contagion. Marjorie Ginsberg points to identity (clones, surrogates, merged selves) and the colonists' guilt over the extinct haunts. The scifipraxis review sees a Kafkaesque administration whose functionary's pursuit becomes a pilgrimage that leads him to abandon everything.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Swanwick, Michael\" (John Clute)", "url": "https://sf-encyclopedia.com/entry/swanwick_michael" },
+    { "label": "Marjorie Ginsberg, \"Stations of the Tide by Michael Swanwick\", EBSCO Research Starters, 2019", "url": "https://www.ebsco.com/research-starters/literature-and-writing/stations-tide-michael-swanwick" },
+    { "label": "Russ Allbery, \"Review: Stations of the Tide\", Eagle's Path, 2007", "url": "https://www.eyrie.org/~eagle/reviews/books/0-380-71524-4.html" },
+    { "label": "scifipraxis book reviews, \"Stations of the Tide\"", "url": "https://scifipraxis.ecafe.org/reviews/stations-of-the-tide.html" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:StationsOfTheTide(1stEd).jpg",
+    "edition": "William Morrow, New York, 1991 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, used in the infobox with the caption \"Cover of first edition (hardcover)\"; the license would be citation. A Wikimedia Commons search found no file for the novel. Cover art by Daniel Horne, per the Wikipedia infobox; the file page itself does not name the artist."
+  },
+  "relationLeads": [
+    {
+      "work": "The Tempest (William Shakespeare, 1611)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Explicitly reimagining The Tempest, drawing on Gene Wolfe, and with a dash of Heart of Darkness",
+      "source": { "label": "scifipraxis book reviews, \"Stations of the Tide\"", "url": "https://scifipraxis.ecafe.org/reviews/stations-of-the-tide.html", "note": "Supported by the SFE entry (Clute), which casts the protagonist as Prospero, the thief as a \"Prometheus/Caliban figure\" and the briefcase AI as Ariel-like, and by a Substack review: \"The novel contains several allusions to other classics, the most prominent being Shakespeare's The Tempest.\" (https://harishpi.substack.com/p/book-review-stations-of-the-tide)" }
+    },
+    {
+      "work": "Heart of Darkness (Joseph Conrad, 1899)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Explicitly reimagining The Tempest, drawing on Gene Wolfe, and with a dash of Heart of Darkness",
+      "source": { "label": "scifipraxis book reviews, \"Stations of the Tide\"", "url": "https://scifipraxis.ecafe.org/reviews/stations-of-the-tide.html" }
+    },
+    {
+      "work": "Dune (Frank Herbert, 1965)",
+      "corpusId": "dune",
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "Dune gets another obvious homage, as does (more loosely) Asimov's ever-present Laws of Robotics.",
+      "source": { "label": "Russ Allbery, \"Review: Stations of the Tide\", Eagle's Path, 2007", "url": "https://www.eyrie.org/~eagle/reviews/books/0-380-71524-4.html" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE entry and Wikipedia (Michael Swanwick, born Schenectady, New York, 18 November 1950; William Morrow, New York, 1991), but both date the serial's first instalment to Asimov's Mid-December 1990, against the corpus year 1991 (see corrections). Locus Award 1992, SF novel, 6th place: left out under the places 1 to 5 rule for the pre-2009 poll. The Kurd Laßwitz entry rests on a 30-title nomination ballot and may be dropped. The ending is drawn mainly from Ginsberg's EBSCO summary, which says the briefcase binds Gregorian but not what becomes of him or Korda. Leads not recorded: scifipraxis says the novel draws on Gene Wolfe without naming a work; Allbery mentions an \"extended Pratchett nod\" and a loose homage to Asimov's Laws of Robotics without naming specific works; the SFE compares the novel's personality copies to the \"partials\" of Greg Bear's Eon (corpus id eon), a comparison rather than a stated influence. The relation sources other than the SFE are review blogs."
+}

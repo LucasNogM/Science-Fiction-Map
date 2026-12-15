@@ -1,0 +1,54 @@
+{
+  "id": "ringworld",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Ballantine Books, New York, in October 1970 (cover by Dean Ellis), with no prior serialization.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1970 },
+  "authors": [
+    { "id": "larry-niven", "name": "Larry Niven", "nameOriginal": null, "born": 1938, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1971, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1971, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1971, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Ditmar Award", "category": "International SF", "year": 1972, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1979, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } }
+  ],
+  "synopsis": "In 2850 Louis Wu, a 200-year-old Earthman, is recruited by Nessus, a puppeteer, for an expedition with the kzin Speaker-to-Animals and the young Teela Brown, who becomes Louis's lover. The puppeteers, fleeing an explosion at the galactic core, want to know whether a colossal artificial ring around a distant star, a million miles wide and some 600 million miles round, threatens them; the reward is a far faster ship. The ring's automatic defences bring their ship down near a huge peak, Fist-of-God. Crossing the ring on flycycles, the explorers find that its builders' civilization has collapsed and that natives take Louis for one of the god-like builders. Nessus admits that the puppeteers bred Teela for luck through birthright lotteries and shaped the kzin through war. Separated by a storm, Louis and Speaker meet Prill, a survivor of the old ship crews, and Louis concludes that an imported mould destroyed the ring's superconductors. Teela returns with Seeker, a native wanderer, and chooses to stay with him; Louis suspects her luck steered the whole voyage. Realizing that Fist-of-God is a meteorite puncture open to space, Louis has a floating building tow the ship up through it, and they leave, already talking of coming back.",
+  "readings": "The SFE entry calls Ringworld 'the capstone title in his seminal Tales of Known Space sequence': its ring, in effect a band cut from a Dyson sphere, is a Macrostructure whose scale is the book's main event, and Roz Kaveney coined the term Big Dumb Object with it in mind. The entry notes the novel's interest in eugenics and uplift, through the puppeteers' breeding of Teela's luck, a device it thinks 'might have significantly reduced the chance of Niven's writing any successful Known Space stories'; fan complaints that the ring was unstable 'had little negative effect on the storytelling potential of so vast an arena'. Reviewers (Budrys, Charles N. Brown) praised it as first-rate adventure, and Sam Jordison calls it among the most influential sf novels of its half-century. The attitude is enthusiastic about engineering and scale, tempered by the image of a civilization that lost its technology.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Niven, Larry\"", "url": "https://sf-encyclopedia.com/entry/niven_larry" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Big Dumb Objects\"", "url": "https://sf-encyclopedia.com/entry/big_dumb_objects", "note": "The term 'seems to have been coined by Roz Kaveney in her retrospective essay [...] with specific reference to the titular Macrostructure of Larry Niven's Ringworld (1970)'." },
+    { "label": "Wikipedia (en), \"Ringworld\"", "url": "https://en.wikipedia.org/wiki/Ringworld", "note": "Plot; reviews by Budrys, Brown and Jordison; the 'Ringworld is unstable' episode; later variants and Halo." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Ringworld(1stEd).jpg",
+    "edition": "Ballantine Books, New York, 1970, paperback (cover by Dean Ellis)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the first-edition Ballantine paperback of 1970; SFE credits the cover to Dean Ellis. Commons search found only diagrams, renders and fan art of the ring, no cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Strata (Terry Pratchett, 1981)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Terry Pratchett intended his 1981 novel Strata to be a 'piss-take/homage/satire' of Ringworld.",
+      "source": { "label": "Wikipedia (en), \"Ringworld\"", "url": "https://en.wikipedia.org/wiki/Ringworld", "note": "Pratchett's own words mix homage and satire; the type could also be subversion." }
+    },
+    {
+      "work": "Bowl of Heaven (Gregory Benford and Larry Niven, 2012)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "[Bowl of Heaven] returns to the Macrostructure sublime of Ringworld and similar tales.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Niven, Larry\"", "url": "https://sf-encyclopedia.com/entry/niven_larry", "note": "Excerpt; Wikipedia also says Niven and Benford 'later wrote about a similar concept in the Bowl of Heaven novel series'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Ballantine Books, 1970, paperback) and Wikipedia (Ballantine, October 1970). Wikipedia dates the Nebula 1970; sfadb gives 1971, the year of presentation, used here. Wikipedia also reports that the Halo video games took inspiration from the novel and that Iain M. Banks and others devised variants of the ring (no specific work named), left out as not work-to-work statements about literary works. The first paperback printing had Louis teleport eastward to prolong his birthday, corrected to west in later printings. Sequels (The Ringworld Engineers, 1979, and after) belong to the series record."
+}

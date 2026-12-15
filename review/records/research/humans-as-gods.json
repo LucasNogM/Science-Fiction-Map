@@ -1,0 +1,31 @@
+{
+  "id": "humans-as-gods",
+  "identity": {
+    "checked": ["authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in three books by Lenizdat, Leningrad: book 1 as Люди как боги in the sf anthology Эллинский секрет (1966); book 2, В звёздных теснинах, in the collection Вторжение в Персей (1968); book 3, Кольцо обратного времени, in a collection of that title (1977). The three books first appeared together, abridged by the author, in 1982.",
+  "firstEdition": { "publisher": "Lenizdat", "place": "Leningrad", "year": 1982 },
+  "authors": [
+    { "id": "sergei-snegov", "name": "Sergei Snegov", "nameOriginal": "Сергей Александрович Снегов", "born": 1910, "died": 1994, "country": "RU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Aelita", "category": "Main prize", "year": 1984, "result": "winner", "source": { "label": "Wikipedia (ru), \"Люди как боги (роман Снегова)\"", "url": "https://ru.wikipedia.org/wiki/Люди_как_боги_(роман_Снегова)" }, "note": "Given to Snegov for the novel (the trilogy)." }
+  ],
+  "synopsis": "In the fifth century of the Communist Era, the former admiral Eli Gamazin narrates how Earth's fleets meet the friendly Galacts and the hostile Destroyers. Eli becomes admiral, surrenders his flagship to reach the Great Destroyer, refuses to share the Galaxy with him and is imprisoned; his son dies on a forced march, but a prisoners' rising and an alliance with the Galacts defeat the Destroyers. A second expedition then heads for the galactic core to contact the far more powerful Ramirs, survives time ruptures, the loss of comrades and a Ramir spy, and breaks free by curving time. Eli finds the Ramirs indifferent rather than hostile, and his memoir ends declaring that contact has moved from rejection to friendliness.",
+  "readings": "Russian Wikipedia calls it one of the most ambitious utopias of 1960s-70s Soviet sf. Snegov described it as a soft parody of space opera and of biblical texts, meant to set a bright future against the monster-filled futures of Western sf; Ivan Yefremov (letter, 1966) praised its imagination but found its people nervous, hasty and rough.",
+  "contentSources": [
+    { "label": "Wikipedia (ru), \"Люди как боги (роман Снегова)\"", "url": "https://ru.wikipedia.org/wiki/Люди_как_боги_(роман_Снегова)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/Файл:Ludi_Kak_Bogi-cover.jpg",
+    "edition": "Kaliningrad, 1971 (first book edition of books 1 and 2; publisher not named in the caption)",
+    "isFirstEdition": false,
+    "notes": "The Russian Wikipedia infobox cover shows the 1971 Kaliningrad edition of the first two books, not the 1966 anthology, the 1977 collection or the 1982 one-volume edition. Probably a local, non-free file; check before use."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year in doubt under the protocol: book 1 appeared in 1966, book 3 (completing the trilogy) in 1977, and the first one-volume edition of all three in 1982 (abridged). The corpus 1977 is the year of completion; read as a serial the year would be 1966, read as a work assembled from parts it would be 1982 with firstPartYear 1966. Reviewer to decide; 'year' is therefore not in identity.checked. The SFE (sf-encyclopedia.com) refused every connection during this research (ECONNRESET), so its Snegov entry was not read; the author's dates (1910-1994) are taken from the batch's screening note of that entry, not checked here. The SFADB has no page for Sergei Snegov (404). The English title 'Humans as Gods' is Russian Wikipedia's interlanguage title; no English translation is known from these pages."
+}

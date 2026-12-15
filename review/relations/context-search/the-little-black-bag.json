@@ -1,0 +1,24 @@
+{
+  "work": "the-little-black-bag",
+  "relations": [
+    {
+      "source": "the-little-black-bag",
+      "target": "the-marching-morons",
+      "type": "continuation",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Kornbluth's sequel returns to the dysgenic future that produced the bag and reverses the time travel: a twentieth-century man revived there offers the elite the ruthless solution they could not devise. Skulls in the Stars calls it a sequel; Pohl's introduction to The Best of C. M. Kornbluth reportedly does too.",
+      "sources": [
+        { "label": "Skulls in the Stars: The Little Black Bag, by C.M. Kornbluth (2023)", "url": "https://skullsinthestars.com/2023/05/29/the-little-black-bag-by-c-m-kornbluth/", "note": "'Kornbluth himself would answer this question in a sequel called \"The Marching Morons,\" which appeared in 1951.'" },
+        { "label": "Wikipedia (en): The Marching Morons (as summarised by web search, page not fetched)", "url": "https://en.wikipedia.org/wiki/The_Marching_Morons", "note": "Search summary: Pohl's introduction to The Best of C. M. Kornbluth treats 'The Marching Morons' as a direct sequel to 'The Little Black Bag'; the bag comes from the sequel's period. Not verified on the page itself." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (en): The Little Black Bag", "url": "https://en.wikipedia.org/wiki/The_Little_Black_Bag" },
+    { "label": "SFE: Kornbluth, C M", "url": "https://sf-encyclopedia.com/entry/kornbluth_c_m" },
+    { "label": "Web search: Kornbluth The Little Black Bag The Marching Morons same future setting sequel", "url": "https://www.google.com/search?q=Kornbluth+%22The+Little+Black+Bag%22+%22The+Marching+Morons%22+same+future+setting+sequel" },
+    { "label": "Skulls in the Stars: The Little Black Bag", "url": "https://skullsinthestars.com/2023/05/29/the-little-black-bag-by-c-m-kornbluth/" }
+  ],
+  "notes": "The two stories are not in data/series.json, so the sequel is recorded as a continuation by the same author. Search summaries also say Kornbluth and Pohl reused a similar future near the end of Search the Sky (1954); that novel is not in the index and the link is not stated as a relation. Comparisons with the film Idiocracy (2006) do not count. Wikipedia and the SFE state no other relation."
+}

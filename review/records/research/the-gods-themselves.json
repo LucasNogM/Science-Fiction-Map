@@ -1,0 +1,46 @@
+{
+  "id": "the-gods-themselves",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "The novel's three parts first appeared in 1972 as three consecutive stories: the first in Galaxy (March-April 1972), the second in If (March-April 1972) and the third in Galaxy (May-June 1972). The whole was published in hardcover by Doubleday, Garden City, New York, in May 1972.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1972 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "Nebula for 1972, presented in 1973." },
+    { "award": "Locus Award", "category": "Novel", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } }
+  ],
+  "synopsis": "In the twenty-second century the radiochemist Frederick Hallam notices that a sample of tungsten has turned into plutonium-186, an isotope impossible in our universe; it was sent by beings in a parallel 'para-Universe', and from the exchange grows the Inter-Universe Electron Pump, a source of free, clean energy that makes Hallam a hero. The historian Peter Lamont finds that the Pump is slowly changing the laws of physics on our side and will make the Sun explode, but no one will listen to a threat to cheap power, and messages from the para-Universe warning against the Pump go unheeded. The second part, set in the para-Universe, follows the triad Odeen, Dua and Tritt, soft beings of three sexes; Dua discovers that the Pump will destroy the other universe's Sun and tries to stop it, until the triad melds into the Hard One Estwald, the Pump's own creator. On the Moon, the disgraced physicist Ben Denison and the Lunarite guide Selene find a way to draw energy from a third universe that offsets the Pump's effects and restores the balance; Hallam is ruined, and Denison and Selene become lovers.",
+  "readings": "The SFE judges it Asimov's 'finest single creation', 'a complex tale involving potentially catastrophic energy transfers between alternate universes'; Asimov himself called the second part his 'biggest and most effective over-my-head writing'. The title, from Schiller's line 'Against stupidity the gods themselves contend in vain', names its subject: the refusal of scientists, politicians and public to give up cheap energy in the face of evidence, treated sardonically while trusting science to find a way out. Rich Horton (2019) found 'some intriguing SFnal ideas' and an ending in which the science is solved but 'the political issues by no means as well handled', and doubts that history has upheld its awards. Nicholas Whyte is harsher: its three-sexed aliens are 'novel and daring' yet rigidly ranked, women stay in fixed roles, and the solution makes the central drama 'groundless'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia (en), \"The Gods Themselves\"", "url": "https://en.wikipedia.org/wiki/The_Gods_Themselves", "note": "Plot, publication, Silverberg's plutonium-186 challenge, Schiller title, Asimov's own judgements." },
+    { "label": "Rich Horton, \"The Golden Age of Science Fiction: The 1973 Hugo and Nebula Awards for Best Novel: The Gods Themselves\", Black Gate, 22 September 2019", "url": "https://www.blackgate.com/?p=393113", "note": "Magazine issues of the three parts." },
+    { "label": "Nicholas Whyte, review of The Gods Themselves", "url": "https://mail.nicholaswhyte.info/sf/gods.htm" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheGodsThemselves(1stEd).jpg",
+    "edition": "Doubleday, Garden City, New York, 1972, hardcover (cover by David November)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the first hardcover edition, Doubleday 1972; the infobox and SFE credit David November with the cover. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "Gold (Isaac Asimov, 1991)",
+      "corpusId": "gold",
+      "type": "homage",
+      "direction": "later",
+      "quote": "Asimov's short story \"Gold\", one of the last he wrote in his life, describes the efforts of fictional computer animators [to produce a computer-generated drama based on Part Two].",
+      "source": { "label": "Wikipedia (en), \"The Gods Themselves\"", "url": "https://en.wikipedia.org/wiki/The_Gods_Themselves", "note": "End of the sentence paraphrased (the source page gives a 'compu-drama' of the second part). The author's own later story about adapting the novel; excluded from the corpus. Reviewer to judge the type." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Garden City, New York: Doubleday, 1972; magazine parts 1972), Wikipedia (Doubleday, May 1972; parts in Galaxy and Worlds of If) and Horton (issues of each part). Venue is magazine because the first two parts were in issues dated March-April 1972, before the May book. Asimov was born in Petrovichi, Soviet Russia (exact date uncertain, celebrated 2 January 1920), and died in New York on 6 April 1992. The novel grew from a challenge by Robert Silverberg, who in January 1971 used the non-existent isotope plutonium-186 as an example; the title quotes Schiller's The Maid of Orleans (not recorded as a lead: a borrowed line, not a work the novel answers). Whyte reports that the middle part 'supposedly represents Asimov's response to the taunt that he was unable to write about either aliens or sex'; no specific work is named. Wikipedia calls it 'his first original novel in fifteen years'. The 1998 Locus all-time poll and other reference lists are left out."
+}

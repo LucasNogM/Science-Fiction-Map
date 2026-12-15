@@ -1,0 +1,25 @@
+{
+  "id": "the-lord-from-the-spinach-field",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1987",
+      "decision": "keep",
+      "value": "1987",
+      "reason": "Bakker (Al Jadid, 2018) states plainly that the novel 'first appeared as a serial novel in the magazine Sabah al Khayr in 1981', while Campbell's Arabic Science Fiction (2018) dates it 1987; no catalogue record, publisher's note, Arabic press article (Youm7 2023, Al-Jarida 2016) or reference work read gives the serial's dates or the first book edition, so neither date can be confirmed against a source of higher standing and the corpus value stays until the 1981 serial or the 1987 book is documented.",
+      "sources": [
+        {
+          "label": "Barbara Bakker, 'Dystopic Trends in Modern Arabic Literature', Al Jadid 22, no. 75 (2018)",
+          "url": "https://aljadid.com/node/2131"
+        },
+        {
+          "label": "Youm7, 'بعيدا عن فساد الأمكنة.. قصص وروايات صبرى موسى فى المكتبة العربية' (18 January 2023), lists the novel without dates",
+          "url": "https://www.youm7.com/story/2023/1/18/بعيدا-عن-فساد-الأمكنة-قصص-وروايات-صبرى-موسى-فى-المكتبة/6052908"
+        }
+      ]
+    }
+  ],
+  "verified": ["authors", "titles.main"],
+  "confidence": "low",
+  "note": "The year remains in conflict: Bakker gives a first appearance as a serial in Sabah al-Khayr in 1981, Campbell dates the novel 1987 (probably the book edition), and no catalogue, publisher's record or Arabic press source read gives either the serial's run or the first book edition, which is now also reprinted in Moussa's Complete Works, vol. 1 (2014). If the serial is confirmed, year becomes 1981 and bookYear 1987. The English title is still unattested in the corpus form ('The Man from the Spinach Field' in Bakker, 'The Gentleman...' in Campbell, 'The Lord Arrived...' in ArabLit); the author's death on 18 January 2018 is confirmed by Youm7 (the Arabic Wikipedia adds Giza, citing an Akhbar El Yom obituary), and the Arabic Wikipedia gives his birth as 19 February 1932 in Damietta without a source."
+}

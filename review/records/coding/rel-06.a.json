@@ -1,0 +1,199 @@
+{
+  "coder": "rel-06 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "by-his-bootstraps",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops': the code's idea, time travel, predates the story, which gives the sealed causal loop its classic form and its name ('bootstrap paradox'); 'originates' is arguable for that variant alone. identity for Wilson meeting and becoming his later selves; evolution-transcendence (weight 1) for the docile future humanity left by the vanished High Ones. The tone is a playful puzzle, hence 0 on all three axes."
+    },
+    {
+      "id": "universe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "originates" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "space-colonization because the codebook places generation ships there. Mode 'originates' for the forgotten generation ship, whose form (the crew that takes the Ship for the universe, broken by a conceptual breakthrough) the SFE calls paradigmatic and Non-Stop and Captive Universe took up; Wilcox's 1940 story came first as a generation ship, so 'develops' is the alternative. post-collapse for the degraded ship society after the mutiny. limits-of-knowledge follows Franklin's 'limits environment places around consciousness'. Society -1 rather than -2: stratified and superstitious, with infanticide, but not shown as a totalizing system."
+    },
+    {
+      "id": "waldo",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with science-fantasy: the 'Other World' power comes through a hex doctor and reads as magic, though Waldo frames it in scientific terms. psi-powers for the mind drawing power from the Other World; environmental-engineering for broadcast power; extraordinary-invention for the waldoes, which are tools rather than body modification and named real devices. Novum +1 balances broadcast power quietly sapping health against the healing power of the mind; horizon +2 because the hero is cured and the power failure solved, with little cost shown. human-nature for Waldo's misanthropy."
+    },
+    {
+      "id": "first-contact",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "A question code for trust and strategic dilemma between mutually suspicious parties (deterrence, the security dilemma, game-theoretic standoffs) would fit this story and its answer by Yefremov better than otherness plus war-violence; the nearest codes were used."
+      ],
+      "notes": "Mode 'develops': the SFE calls it the best-known first-contact story but names Weinbaum's 'A Martian Odyssey' (1934) as the pioneer and does not credit Leinster with the term; its contribution is contact framed as a puzzle of mutual suspicion. war-violence for the threat of mutual destruction that drives the standoff. Novum 0 between the wariness of the deadlock (-1) and the friendly exchange that ends it (+1)."
+    },
+    {
+      "id": "vintage-season",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "empathy", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "time-travel 'develops' as time tourism; natural-catastrophe for the meteorite strike the tourists come to watch and pandemic for the Blue Death it brings, both conventional devices. empathy is central for the future's detached spectatorship of past suffering; art-culture for the symphonia that turns Oliver's agony into a triumph, which could also be weighted 3. inequality-class (weight 1) for the 'summer people' with access to the future set against the 'year-rounders'. Horizon -1: Oliver and multitudes die, humanity survives."
+    },
+    {
+      "id": "scanners-live-in-vain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "space-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "space-travel for the Great Pain of Space and the end of the form of space travel that required Scanners. labor-automation for the guild that votes to murder the inventor whose method makes its members obsolete. Novum -1: the operation is presented as a mutilation and a tragic cost, not a threat; Stone's science, also part of the novum, frees them. Society -1 for the mutilated habermans and the guild's secret violence. religion-faith (weight 1) follows Pierce's reading."
+    },
+    {
+      "id": "the-day-of-the-triffids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "post-collapse main, as the defining 'cosy catastrophe'; genetic-engineering for the triffids, which the novel suggests were bred by biological tinkering. The blinding 'meteor shower' is left uncoded because the book leaves its cause open between a cosmic event and orbiting weapons (natural-catastrophe or future-war would each be a guess). collective-response for the rival survivor groups (Beadley's colony, Coker's gangs, the feudal regime); colonialism-empire (weight 1) for the SFE's and Määttä's imperial readings; family-reproduction for Beadley's repopulation scheme."
+    },
+    {
+      "id": "a-sound-of-thunder",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops' (consistent with by-his-bootstraps): the trivial-change variant had a precursor in Schachner (1933), though this is its best-known form. ecology-nature weighted 2 for Travis's chain-of-life argument about the mouse. Novum -1 rather than -2: the disaster comes from one client's panic under strict rules, though the research file reads the whole as alarm. Horizon -2: Deutscher's dictatorship cannot be undone and the story ends with Eckels shot."
+    },
+    {
+      "id": "the-demolished-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering for Demolition, the erasure and rebuilding of a personality, presented as cure. identity for the Man with No Face revealed as Reich himself; family-reproduction for the hidden patricide. Society 0 rather than -1: Boucher and McComas's 'ruthless and money-mad' society is a backdrop, kept orderly by the Espers, not the work's subject."
+    },
+    {
+      "id": "bring-the-jubilee",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "alternate-history 'develops': the SFE calls it the first significant South-wins history, but the form was already used (Churchill's essay, 'Sidewise in Time', Lest Darkness Fall). time-travel 'develops' for the historian who erases his own world. displacement-exile for Hodge stranded in the history he made. Society -1 for the poor, violent rump United States. Horizon 0: elegiac and ironic, Hodge loses everyone he loved but judges the restored America better in some respects."
+    }
+  ]
+}

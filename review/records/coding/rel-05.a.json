@@ -1,0 +1,203 @@
+{
+  "coder": "rel-05 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "news-from-nowhere",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sleep-and-waking is a dream frame, not coded as time-travel. Horizon +2 rather than +1: the elegiac close (Ellen's look, the bent labourer) is Guest's exclusion, and the last line turns the dream into a vision to be realized; a reviewer preferring the cost of the revolution in Hammond's history could take +1. labor-automation is weighted 2 for Morris's case for work as pleasure and art against machine drudgery; gender (contract-free marriage, Levitas's critique) is present but left out for the six-code limit."
+    },
+    {
+      "id": "the-invisible-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "extraordinary-invention because the codebook lists invisibility there and names this book as its example; biological-alteration would code the same element twice. Mode 'originates' as the form scientific invisibility took in the genre, though Mitchell's 'The Crystal Man' (1881) came first; 'develops' is the alternative. human-nature for the Ring of Gyges question of what a man does with impunity. Horizon 0: the threat dies with Griffin, the notebooks survive unread with Marvel."
+    },
+    {
+      "id": "a-modern-utopia",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "identity", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering for the eugenic marriage laws, the islands of exile and the central thumbprint index; parallel-worlds for the duplicate Earth with doubles that the travellers cross into, a device more than a subject. technology-progress for the 'kinetic, not static' utopia; identity for the meeting with the samurai double; race-racism for the chapter arguing against race prejudice. Society +2 because the world state is offered as a model despite its admitted exclusions; horizon +1 for the return to London 'in dust and doubt' with trust in slow generational change."
+    },
+    {
+      "id": "the-iron-heel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops' rather than 'originates' despite Fromm's 'earliest modern negative Utopia': Donnelly's Caesar's Column and Wells's When the Sleeper Wakes had already imagined plutocratic future dystopias. Horizon +1: the near-term revolts are crushed and the Oligarchy lasts three centuries, but Meredith's frame guarantees the Brotherhood of Man; a reading weighted on the bleak foreground (as socialist critics read it) would give -1. religion-faith for Bishop Morehouse's conversion and confinement."
+    },
+    {
+      "id": "the-world-set-free",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "originates" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "environmental-engineering codes atomic power as a new energy that remakes industry, distinct from the atomic bombs; alternative-society for the world state of artists. Novum -1 balances alarm at the burning cities against the enthusiasm for atomic energy that 'sets the world free' and the war presented as purgative; under the catastrophe rule alone it would be -2. Society +1 rather than +2: the world state is offered as a model, but much of the book shows the broken pre-war order. collective-response for the Brissago conference."
+    },
+    {
+      "id": "a-voyage-to-arcturus",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with science-fantasy: the crystal torpedo and back rays frame a Gnostic allegory whose beings and powers read as magic. alien-worlds 'develops' because the planetary romance is turned into a pilgrimage through landscapes that each embody a philosophy; the torpedo is only a device. Horizon -1: 'the name of this universe is Pain', with the faint hope of Nightspore joining Krag's struggle; Moorcock reads the ending as ambiguous, which would argue for 0."
+    },
+    {
+      "id": "armageddon-2419-ad",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "future-war conventional: the Yellow Peril invasion of America was an established form (Shiel, London); the anticipated gadgets are details, and the space-opera innovation the SFE credits belongs mostly to the sequel. time-travel for Rogers's 492-year suspended animation, a frame device. race-racism weighted 2 rather than 3: the racial fear frames the conflict (SFE, Yellow Peril) but the story is told as a war of national liberation. Society -1 for the Han occupation, seen mostly from the free forest gangs."
+    },
+    {
+      "id": "the-world-below",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "terrestrial-intelligence for the Amphibians and Dwellers, thinking species that evolved on an Earth without humans, not made or altered by science. human-nature is central as humankind judged from a non-human vantage in the long arguments with the Amphibian (Boucher and McComas's 'sociological criticism'). Society 0: the non-human societies are examined, not offered as models or dystopias; a reader taking the Amphibian's values as the book's ideal could give +1."
+    },
+    {
+      "id": "at-the-mountains-of-madness",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum artifacts-megastructures: the expedition reads the dead city of absent makers (the SFE's Forerunner reading, Guimont's Big Dumb Object); alien-contact for the Elder Things themselves and Dyer's recognition of them as fellow scientists; unexplored-earth for the Antarctic lost world after Poe. Novum -1 rather than -2: the shoggoth and what lies beyond the peaks are threats and the frame is a warning, but the Elder Things are treated with respect; the research file reads it as plain alarm (-2). evolution-transcendence for the Elder Things as makers of Earth life."
+    },
+    {
+      "id": "swastika-night",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded alternative-society, not alternate-history: in 1937 a Nazi-ruled Europe seven centuries on was a future extrapolation, though the SFE now files it as the first Hitler Wins tale (which could argue for mode 'originates'). memory for the destroyed past and the hidden book as its last record; religion-faith for the Hitler cult. Horizon -1: Alfred and Hermann die, but Fred escapes with the book and the slow revolt of the spirit."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "again-dangerous-visions",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday, Garden City, New York, on 17 March 1972, as an anthology of new stories edited by Harlan Ellison, with cover and interior illustrations by Ed Emshwiller (about 760 pages, a first printing of 6,500 copies). Signet in the US and Pan in the UK later split it into two paperback volumes.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1972 },
+  "authors": [
+    { "id": "harlan-ellison", "name": "Harlan Ellison", "nameOriginal": null, "born": 1934, "died": 2018, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Worldcon Special Award", "category": "Special Award", "year": 1972, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Harlan Ellison", "url": "https://www.sfadb.com/Harlan_Ellison" }, "note": "Worldcon Special Convention Award to Ellison 'for Again, Dangerous Visions'; Wikipedia calls it a special Hugo for anthologizing. Given to the editor for this book, not for his career." },
+    { "award": "Locus Award", "category": "Original Anthology", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Harlan Ellison", "url": "https://www.sfadb.com/Harlan_Ellison" } }
+  ],
+  "synopsis": "A second anthology of unpublished stories, open only to writers absent from Dangerous Visions; SFE counts 46 tales, some grouped under one heading per author. It opens with Ellison's introduction 'An Assault of New Dreamers', on the book's genesis and a promised third volume, and John Heidenry's keynote essay, and each story carries an introduction by Ellison and an afterword by its author. The first story is Ross Rocklynne's 'Ching Witch!'. Among the rest are Ursula K. Le Guin's 'The Word for World Is Forest', on a forest people enslaved by human colonists, a story read as about Vietnam; Joanna Russ's 'When It Changed', where men return to a world of women; Kate Wilhelm's 'The Funeral'; Chad Oliver's 'King of the Hill'; Kurt Vonnegut's 'The Big Space Fuck'; T. L. Sherred's 'Bounty'; Gene Wolfe's three short pieces; and stories by Edward Bryant, Thomas M. Disch, M. John Harrison, Gregory Benford and Dean R. Koontz, together with a poem by Ray Bradbury. War, media power, medicine, drugs, overpopulation, race and sex recur. The book closes with James Tiptree Jr.'s 'The Milk of Paradise'.",
+  "readings": "The SFE notes that the volume was bigger than Dangerous Visions but 'created less stir', and singles out its two prize-winners, Le Guin's novella and Russ's story. Revisiting it in 2025, James Nicoll found 'a decent anthology here, buried in all the chaff', a book split between 'dross and classics', whose recurring subjects (war, the power of the media, the 'medical-industrial complex', drugs, overpopulation, race, gender and sex) show the anxieties of the Vietnam years. He judged Ellison's notes 'bombastic, slang-filled, self-aggrandizing', saw in its sprawl the coming failure of the promised third volume, and noted that the contributors are 'overwhelmingly white and male'. Like its predecessor, it is iconoclastic and mostly critical of militarism, consumerism and social control.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dangerous Visions\"", "url": "https://sf-encyclopedia.com/entry/dangerous_visions" },
+    { "label": "Wikipedia (en), \"Again, Dangerous Visions\"", "url": "https://en.wikipedia.org/wiki/Again,_Dangerous_Visions", "note": "Publication date, first printing, contents, awards." },
+    { "label": "James Nicoll Reviews, \"Played this Scene Before\"", "url": "https://jamesdavisnicoll.com/review/played-this-scene-before", "note": "Review of 12 January 2025." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:AgainDangerousVisions(1stEd).jpg",
+    "edition": "Doubleday, Garden City, New York, 1972, hardcover (cover by Ed Emshwiller)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the 1972 Doubleday first edition hardcover; the file page names no artist, but the Wikipedia infobox credits Ed Emshwiller with the cover. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "Dangerous Visions (Harlan Ellison, 1967)",
+      "corpusId": "dangerous-visions",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "It is the follow-up to Dangerous Visions (1967), also edited by Ellison.",
+      "source": { "label": "Wikipedia (en), \"Again, Dangerous Visions\"", "url": "https://en.wikipedia.org/wiki/Again,_Dangerous_Visions", "note": "SFE adds that it excluded any writer already in Dangerous Visions." }
+    },
+    {
+      "work": "The Last Dangerous Visions (Harlan Ellison and J. Michael Straczynski, 2024)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "A sequel was planned, The Last Dangerous Visions, but was never published in Ellison's lifetime.",
+      "source": { "label": "Wikipedia (en), \"Again, Dangerous Visions\"", "url": "https://en.wikipedia.org/wiki/Again,_Dangerous_Visions", "note": "The article adds that it was 'later released in 2024'. Ellison's introduction promised it about six months after this volume (SFE)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (1972, 46 stories) and Wikipedia (Doubleday, 17 March 1972, 760 pages). The author field is the editor. The story count differs by method: SFE gives 46; the Wikipedia contents list has 43 fiction headings, several grouping two or three pieces by one author. Awards won by individual stories are left out: Le Guin's 'The Word for World Is Forest' (Hugo, novella, 1973) and Russ's 'When It Changed' (Nebula, short story, 1973); both stories have their own corpus records (the-word-for-world-is-forest, when-it-changed), first published here. The 1998 Locus all-time anthology poll is a reference list and is left out."
+}

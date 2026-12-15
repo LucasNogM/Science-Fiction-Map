@@ -1,0 +1,39 @@
+{
+  "id": "squaring-the-circle",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a collection of short prose pieces ('proză fantastică') by Editura Dacia, Cluj(-Napoca), in 1975, in an edition from which the censors had cut about a quarter of the contents. The complete text appeared only in 2001 (Dacia, Cluj); a third edition followed (Nemira, Bucharest, 2013). Ursula K. Le Guin's English selection, Squaring the Circle: A Pseudotreatise of Urbogony, was published by Aqueduct Press, Seattle, in 2013.",
+  "firstEdition": { "publisher": "Editura Dacia", "place": "Cluj-Napoca", "year": 1975 },
+  "authors": [
+    { "id": "gheorghe-sasarman", "name": "Gheorghe Săsărman", "nameOriginal": null, "born": 1941, "died": null, "country": "RO", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Not a continuous story but a cycle of brief descriptions of imaginary cities, which the author's 1992 note presents as condensing 'the grandeur and tragedy of five millennia of urban history'; they are set in fictional pasts, presents and futures or in dreamlike symbolic worlds. The complete text has 36 cities; the 1975 edition lost about a quarter of them to the censors. Each piece describes a city through its architecture, laws and customs, in the dry manner of a treatise. Vavylon, which opens the English selection, is a ziggurat whose citizens are declared equal while its ramps are oiled every day to stop anyone climbing. In Musaeum an elite produces immortal works of art that remain unknown, each member too absorbed in his own project to notice the others'. Explorers of Selenia, on the Moon, cannot find a clean site to build on among the psychic refuse of Earth's poets, lovers and dreamers. Motopia is a spreading city of human-automobile hybrids who race along endless highways, lure visitors with propaganda and feed on them. Two other cities, Sah-Harah and Moebia, were later expanded into episodes of the author's novel 2000 (1982).",
+  "readings": "Mariano Martín Rodríguez, the book's Spanish translator, calls it one of the most interesting collections of 'postmodern urban geofictions', texts in which narration is subordinated to the description of a space that sets their tone. Reviewers read the cities as parables of power: Publishers Weekly praised their 'spellbinding descriptions of architectural impossibilities' and 'slyly subversive social commentary', found them 'more immediate' than Calvino's Invisible Cities, and faulted 'rare, dismissive portrayals of women'. Eleanor Arnason saw in Vavylon 'a class society that claims to be egalitarian' and thought of Stalinist Romania; she set the book beside Calvino, Gorodischer's Kalpa Imperial and Le Guin's Changing Planes as 'Faux history? Fantastic geography? Imaginary anthropology?' The stance is satirical and wary, as in Motopia's warning that the real danger is to look away.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Romania\"", "url": "https://sf-encyclopedia.com/entry/romania" },
+    { "label": "Mariano Martín Rodríguez, \"Las dos ciudades imaginarias intercaladas en la novela 2000 (1982), de Gheorghe Săsărman\", Ángulo Recto 2:1 (2010), abstract", "url": "https://revistas.ucm.es/index.php/ANRE/article/view/ANRE1010120016A" },
+    { "label": "Weightless Books, Squaring the Circle (publisher description, Arnason and Publishers Weekly blurbs)", "url": "https://weightlessbooks.com/?p=35674" },
+    { "label": "Sci Phi Journal, \"Motopia\" (translator's note and story, 2022)", "url": "https://www.sciphijournal.org/index.php/2022/06/28/motopia/" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "2000 (Gheorghe Săsărman, 1982)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "Săsărman extrajo dos ciudades de la colección citada (Sah-Harah y Moebia) y las intercaló en su novela de ciencia ficción 2000 (1982).",
+      "source": {
+        "label": "Mariano Martín Rodríguez, Ángulo Recto 2:1 (2010), abstract",
+        "url": "https://revistas.ucm.es/index.php/ANRE/article/view/ANRE1010120016A",
+        "note": "The abstract adds that the two cities were expanded with narrative elements into short stories with individual protagonists."
+      }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher, title and format agree in the SFE Romania entry ('coll 1975, Cluj-Napoca: Editura Dacia') and Romanian Wikipedia ('Editura Dacia, Cluj 1975 (ediție cenzurată)'); English title from the SFE and Aqueduct Press. One search result (an ARCASF nomination page for the 2019 Eurocon awards) reportedly gives 1978; it could not be opened, and no other source supports it. Săsărman, born 9 April 1941 in Bucharest, has lived in Munich since 1983 and holds German citizenship (ro.wikipedia), but is chiefly a Romanian writer, hence RO. No sfadb page exists for him and no award for the book was found; the ARCASF pages (national proposals for ESFS awards) could not be checked. The synopsis cannot give an ending: the sources found do not identify the order of the 36 pieces or the closing city. No cover of any edition was found on Wikimedia Commons (the author's category holds only two portraits) or on Romanian or English Wikipedia, which have no article on the book."
+}

@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-mountain-in-the-sea",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "terrestrial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "robots-androids",
+          "mode": "develops"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "consciousness",
+          "weight": 3
+        },
+        {
+          "code": "language-communication",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 2
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept robots-androids (A, B); dropped artificial-intelligence (C); kept otherness (A, C); dropped human-nature (B)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "the-child-garden",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Unwin Hyman, London, in 1989 as The Child Garden; or A Low Comedy (jacket by Dave McKean, per SFE); St. Martin's Press published it in the United States. Its first section had appeared, in shorter form, as the two-part novella \"Love Sickness\" in Interzone 20 and 21 (Summer and Autumn 1987).",
+  "firstEdition": { "publisher": "Unwin Hyman", "place": "London", "year": 1989 },
+  "authors": [
+    { "id": "geoff-ryman", "name": "Geoff Ryman", "nameOriginal": null, "born": 1951, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1990, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1990, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1990, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Geoff Ryman", "url": "https://www.sfadb.com/Geoff_Ryman" } }
+  ],
+  "synopsis": "In a future London turned semitropical by climate change, a viral cure for cancer has halved human lifespans to about 35 years, so children are taught by viruses that write knowledge and approved beliefs into them, engineered people photosynthesise, and buildings and machines are grown. Society is socialist and governed by the Consensus, a hive mind assembled from everyone's 'read' minds. Milena, a young actress, is secretly immune to the viruses, and so both outside the Consensus and unprotected; she fears being read and 'cured' of her love for women. She falls in love with Rolfa, a genetically engineered Polar woman of great musical gift who has composed an opera of Dante's Divine Comedy, and sets out to stage it with holograms. Rolfa is lost to her, but Milena carries on the work, and the Consensus, which she discovers to be lonely and afraid of death, sees her as a kind of salvation and backs her. The Comedy is staged from Earth orbit for the whole world, Milena scattering roses over the planet, and the Consensus turns outward to seek other intelligences like itself. Lacking the viral protection, Milena develops cancer and the novel follows her to her death.",
+  "readings": "The SFE entry calls the novel 'one of the sturdiest monuments of \"Humanist\" sf', a long, rich book about 'identity and the making of great art' in a transfigured Britain, touching drugs, dystopia, ecology, feminism, gender, hive minds, medicine and music, though with 'some moments of clogged selfconsciousness'. J.J.S. Boyce sees 'shades of 1984' in a society without villains, where 'neither evil nor conspiratorial' rulers enforce a homogenization that 'grinds down anyone who doesn't quite fit'; he accepts a reading about heteronormative pressure but finds a wider 'appeal against losing what makes us all special'. Jo Walton calls it a masterpiece. The book is ambivalent: its society brings real gains (cancer cured, ecology healed) at the price of short lives and conformity, and it answers with a humanist faith in love and art.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ryman, Geoff\"", "url": "https://sf-encyclopedia.com/entry/ryman_geoff" },
+    { "label": "Wikipedia (en), \"The Child Garden\"", "url": "https://en.wikipedia.org/wiki/The_Child_Garden", "note": "Setting, Milena, Rolfa, the Dante opera and the Consensus; the synopsis there stops before the ending." },
+    { "label": "J.J.S. Boyce, \"The Child Garden by Geoff Ryman\", aescifi.ca", "url": "https://aescifi.ca/the-child-garden-by-geoff-ryman/", "note": "Critical review: viruses, Consensus, conformity, comparison with Nineteen Eighty-Four." },
+    { "label": "Goodreads, \"The Child Garden\" (reader reviews)", "url": "https://www.goodreads.com/book/show/258096.The_Child_Garden", "note": "Used only for the late plot (the Comedy staged from orbit, Rolfa's disappearance, the Consensus seeking other intelligences, Milena's cancer and death), which no critical source read gives." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheChildGarden(1stEd).jpg",
+    "edition": "Unwin Hyman, London, 1989, hardcover first edition (jacket by Dave McKean, per SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of first edition (hardcover)' and taken from an AbeBooks image; the file page names no artist. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Love Sickness (Geoff Ryman, 1987)",
+      "corpusId": "love-sickness",
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Book one was first serialised as \"Love Sickness\" in two parts in the summer and autumn 1987 issues of the UK SF magazine Interzone.",
+      "source": { "label": "Wikipedia (en), \"The Child Garden\"", "url": "https://en.wikipedia.org/wiki/The_Child_Garden", "note": "Paraphrased from the article, not verbatim. SFE adds that the 1989 book substantially expanded the Interzone text." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, publisher and format agree in SFE (London: Unwin Hyman, 1989) and Wikipedia (Unwin Hyman, 1989); confidence is medium only because the ending in the synopsis rests on reader reviews, not on a critical source: a coder should check the final chapters against the text. For the record, firstPartYear could be 1987 (\"Love Sickness\", Interzone 20-21), which has its own corpus line; its BSFA short fiction award (1988) belongs to the novella, though the Wikipedia article attributes a '1988 BSFA' to the novel. Locus Award 1990: 21st in the SF novel poll, below the places recorded. Author country: Ryman was born in Canada, lived in the US from age 11 and has lived in Britain since 1973; Wikipedia calls him a Canadian writer, so CA is given, but GB is a defensible alternative. The opera of Dante's Divine Comedy is a plot element and the subtitle 'A Low Comedy' plays on it, but no source read states it as a relation, so no lead is recorded."
+}

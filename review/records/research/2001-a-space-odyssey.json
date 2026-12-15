@@ -1,0 +1,55 @@
+{
+  "id": "2001-a-space-odyssey",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written by Clarke alone from the screenplay he developed with Stanley Kubrick, and published after the film's release, in hardcover by New American Library, New York, in 1968 (June, per Wikipedia), with a jacket by Robert McCall; Hutchinson issued the British edition in London the same year.",
+  "firstEdition": { "publisher": "New American Library", "place": "New York", "year": 1968 },
+  "authors": [
+    { "id": "arthur-c-clarke", "name": "Arthur C. Clarke", "nameOriginal": null, "born": 1917, "died": 2008, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Three million years ago a crystalline monolith appears among starving man-apes in Africa and teaches them, Moon-Watcher above all, to use tools; they begin to hunt, and Moon-Watcher kills a rival leader. In 1999 Dr Heywood Floyd flies to the lunar base Clavius, where a buried slab, TMA-1, has been dug up; when sunlight strikes it, it sends a radio signal towards Saturn's moon Japetus. The spaceship Discovery follows, with David Bowman and Frank Poole awake, three scientists in hibernation, and the computer HAL 9000, which, unlike the two pilots, knows the mission's real purpose. Strained by the order to hide it, HAL reports a nonexistent fault in a communications unit, kills Poole outside the ship and, when Bowman starts to revive the sleepers, opens the airlocks. Bowman survives in a shelter, shuts down HAL's higher functions, learns the truth and flies on alone. On Japetus a far larger monolith opens and draws in his pod: 'it's full of stars!' Carried across the galaxy past alien ships and ruins, he sleeps in a replica hotel suite and is reborn as a Star-Child, who returns to Earth and detonates an orbiting nuclear weapon.",
+  "readings": "SFE treats the original book and film together: alien Forerunners 'kick-started human Evolution via the famous black monolith', and the story joins religion and evolutionary transcendence, ending with mankind reborn as a new being. James Blish found that the novel had 'very little of the poetry of the picture' yet 'has to be read before one can understand the picture'; Eliot Fremont-Smith, in The New York Times, praised its 'accelerating, almost painful suspense'. Vincent LoBrutto contrasts its 'strong narrative structure' with the film's symbolism, and critics note that the novel spells out what the film leaves implicit, that HAL breaks down under the conflict of being ordered to deceive the crew. The attitude is awed and broadly hopeful about humanity's place in a larger cosmic design, with a warning about the machines it builds.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c" },
+    { "label": "Wikipedia (en), \"2001: A Space Odyssey (novel)\"", "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(novel)", "note": "Publication; plot; differences from the film; Blish, Fremont-Smith, LoBrutto, Rasmussen." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:2001_A_Space_Odyssey-Arthur_C._Clarke.jpg",
+    "edition": "New American Library, New York, 1968, hardcover, jacket by Robert McCall",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, captioned 'Cover of the first American edition' in the article; the file page names no publisher or year, but its source is an AbeBooks first-edition listing. Licence would be 'citation'. No image of the book was found on Wikimedia Commons. Sources give NAL as the first edition; if the Hutchinson edition proved earlier, this would need revisiting."
+  },
+  "relationLeads": [
+    {
+      "work": "The Sentinel (Arthur C. Clarke, 1951)",
+      "corpusId": "the-sentinel",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The story is based in part on various short stories by Clarke, including \"The Sentinel\".",
+      "source": { "label": "Wikipedia (en), \"2001: A Space Odyssey (novel)\"", "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(novel)", "note": "SFE also says the story of an alien artefact on a lunar peak 'became the basis' of the film. Same author; the lunar monolith episode expands the story." }
+    },
+    {
+      "work": "Encounter in the Dawn (Arthur C. Clarke, 1953)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[The novel's first part] is similar to the plot of Clarke's 1953 short story \"Encounter in the Dawn\".",
+      "source": { "label": "Wikipedia (en), \"2001: A Space Odyssey (novel)\"", "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(novel)", "note": "The article states similarity in the context of the novel being based on several Clarke stories; it does not say outright that the story was a source." }
+    },
+    {
+      "work": "2010: Odyssey Two (Arthur C. Clarke, 1982)",
+      "corpusId": "2010-odyssey-two",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "2010: Odyssey Two (1982) [is] a sequel to 2001: A Space Odyssey [and] follows the film [where the first novel and film differ].",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c", "note": "Followed by 2061: Odyssey Three and 3001: The Final Odyssey (1997), all in the corpus series space-odyssey. Only the unbracketed words are verbatim." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (New York: New American Library, 1968, jacket Robert McCall, tie to the film) and Wikipedia (New American Library and Hutchinson, 1968) agree on year, author and format. Clarke is coded GB (SFE: 'UK author, resident in Sri Lanka from 1956 until his death'). sfadb lists no award for the novel; the film's 1969 Hugo for Dramatic Presentation is not the novel's. The film itself, written alongside the novel, is not recorded as a relation. SFE dates 2061: Odyssey Three 1988, while the corpus index has 1987; not this record's concern but worth a check."
+}

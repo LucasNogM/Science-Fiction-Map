@@ -1,0 +1,63 @@
+{
+  "id": "sannikov-land",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book in Moscow in 1926 by the publisher Puchina, under the full title «Земля Санникова, или Последние онкилоны» (Sannikov Land, or The Last Onkilons), 325 pages; no earlier serialization is recorded. Written mainly in 1924 (some sources say 1922-1924); a revised, illustrated ONTI edition with a new afterword and maps followed in 1935.",
+  "firstEdition": { "publisher": "Puchina", "place": "Moscow", "year": 1926 },
+  "authors": [
+    { "id": "vladimir-obruchev", "name": "Vladimir Obruchev", "nameOriginal": "Владимир Афанасьевич Обручев", "born": 1863, "died": 1956, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1904 a speaker at the Russian Geographical Society denies that the legendary Sannikov Land exists; the young political exile Matvei Gorunov argues that volcanic heat could warm an Arctic island and hide the vanished Onkilon people, and Academician Shenk funds an expedition. With the exiles Ordin and Kostyakov, a Cossack and the Yakut guide Gorokhov, Gorunov crosses the sea ice and finds, inside a huge volcanic crater, a warm land of Ice Age animals and Stone Age peoples: the Onkilons, who fled Chukchi raiders centuries before, and their enemies the Vampu. Taken for sorcerers because of their guns, the explorers take Onkilon wives and help the Onkilons defeat the Vampu. Then the volcano reawakens; the shaman blames the strangers, the women are ordered to leave them, and earthquakes flood the crater within two days, destroying the land and its people. Gorokhov shoots the shaman to stop an attack and finds his drowned wife; Kostyakov dies in a landslide with the sledges of samples. The survivors, with Ordin's wife Annuir, return over the ice. Shenk believes Gorunov but finds the proof too thin; the Russo-Japanese War and Shenk's death end plans for a new expedition, and the report is shelved.",
+  "readings": "The SFE counts it, with Plutonia, among the 'early classics of Russian sf', a lost-world tale in Jules Verne's manner for young readers, 'informatively crammed with geological and palaeontological data'. Soviet critics praised its science and landscapes while faulting flat characters and caricatured 'savages'; A. F. Britikov credited the charm of plausible invention, and V. P. Bulycheva sees its core conflict as primitive against scientific worldviews. Susanne Frank reads the hidden Arctic island as a utopia behind the ice, echoing Hyperborea and Atlantis, which Obruchev deliberately strips of its utopian aura by destroying it; O. A. Skubach reads the plot as a colonial adventure. The attitude is enthusiastic about scientific exploration and knowledge, elegiac about the lost world, which vanishes and leaves science without proof.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Obruchev, Vladimir A\"", "url": "https://sf-encyclopedia.com/entry/obruchev_vladimir_a" },
+    { "label": "Википедия (ru), \"Земля Санникова (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Writing and publication history, plot, reception from 1926 to 2013, interpretations (Frank, Bulycheva, Skubach, Britikov), translations." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_3.jpg",
+    "edition": "Puchina, Moscow, 1926",
+    "isFirstEdition": true,
+    "notes": "Local file on the Russian Wikipedia (Файл:Земля_Санникова_3.jpg), not on Commons; used in the novel's infobox with the caption 'Обложка первого издания 1926 года'. Tagged with the generic PD-Russia template (an editor note asks for PD-Russia-expired or PD-Russia-1996), artist not named, source given as fantlab.ru/edition123706. Published 1926, so public domain in the US since 2022."
+  },
+  "relationLeads": [
+    {
+      "work": "The Enchanted Land (Karel Glouh, n.d.)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Побудительным толчком к написанию «Земли Санникова» было прочтение романа чешского фантаста Карла Глоуха «Заколдованная земля»",
+      "source": { "label": "Википедия (ru), \"Земля Санникова (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "The article dates only the Russian translation (1923); the Czech original's year was not found. Susanne Frank adds: 'Полемизируя с романом Й. Глоуха, Обручев воспользовался его сюжетом' (the author's initial is given as Й. there, Karl elsewhere)." }
+    },
+    {
+      "work": "The Lost World (Arthur Conan Doyle, 1912)",
+      "corpusId": "the-lost-world",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "По сути, романная фабула является калькой классического колониального романа, такого как «Затерянный мир» А. Конан Дойля",
+      "source": { "label": "Википедия (ru), \"Земля Санникова (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Attributed to the literary scholar O. A. Skubach; the claim is a plot pattern ('a calque of a classic colonial novel such as The Lost World'), not a stated borrowing. The 1930s critic V. Sytin also drew 'параллели с произведениями Артура Конан Дойля и «Капитаном Гаттерасом» Жюля Верна'." }
+    },
+    {
+      "work": "The Voyages and Adventures of Captain Hatteras (Jules Verne, 1864)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "В первую очередь это были «Путешествие и приключения капитана Гаттераса» Жюля Верна",
+      "source": { "label": "Википедия (ru), \"Земля Санникова (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Attributed to Susanne Frank (Humboldt University, Berlin), among the works that preceded the novel and are genetically linked to it; Obruchev read Verne in the original. Verne's novel was serialized 1864-1865, book 1866." }
+    },
+    {
+      "work": "Plutonia (Vladimir Obruchev, 1924)",
+      "corpusId": "plutonia",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "В обзоре В. А. Друянова (1984) «Земля Санникова» названа «слепком» предыдущего романа, озаглавленного «Плутония».",
+      "source": { "label": "Википедия (ru), \"Земля Санникова (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Druyanov calls it a 'cast' of the author's earlier novel; the SFE also pairs the two as similar lost-world novels. The type is the reviewer's to judge." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1926, title and format agree in the SFE and the Russian Wikipedia. Publisher conflict: the SFE gives the 1926 first edition as 'ONTI, Moscow', but ONTI did not exist in 1926 (it issued the revised 1935 edition); the Russian Wikipedia and the cover file's category give Puchina, followed here. English: 'Sannikov Land', trans. David Skvirsky, Moscow, Foreign Languages Publishing House, 1955; London, Harrap, 1968, as 'Sannikov's Land'. The Russian Wikipedia also records a 1955 Tel Aviv Hebrew plagiarism under the name Kh. Rabin, exposed by Zeev Bar-Sella in 1991, and a 1947 screen novella by Leonid Platov using one of Obruchev's characters; the 1973 Mosfilm film kept only the premise. The ending of the 1926 text may differ in details from later revised editions (afterword revised as Arctic data changed)."
+}

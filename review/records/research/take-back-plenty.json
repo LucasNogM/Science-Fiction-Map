@@ -1,0 +1,61 @@
+{
+  "id": "take-back-plenty",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Unwin Hyman (Unwin Paperbacks), London, in 1990, with cover art by Steve Crisp; 359 pages. The first of the Tabitha Jute/Plenty sequence. An American paperback (Avon) followed in 1992.",
+  "firstEdition": { "publisher": "Unwin Hyman (Unwin Paperbacks)", "place": "London", "year": 1990 },
+  "authors": [
+    { "id": "colin-greenland", "name": "Colin Greenland", "nameOriginal": null, "born": 1954, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1991, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Colin Greenland", "url": "https://www.sfadb.com/Colin_Greenland" }, "note": "The award is for the best sf novel published in the UK; sfadb gives no category." },
+    { "award": "BSFA Award", "category": "Novel", "year": 1991, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Colin Greenland", "url": "https://www.sfadb.com/Colin_Greenland" }, "note": "Wikipedia dates it 1990, the year of the novels it covered." },
+    { "award": "Philip K. Dick Award", "category": "Paperback Original", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Colin Greenland", "url": "https://www.sfadb.com/Colin_Greenland" }, "note": "For the American paperback (Avon, 1992); Wikipedia dates the nomination 1992." }
+  ],
+  "synopsis": "It is carnival time on Mars, in a solar system of canals, Venusian swamps and many alien species, whose human inhabitants are kept from the stars by the Capellans, the aliens who dominate human space. Tabitha Jute, a freelance pilot who owns and flies the old cargo barge Alice Liddell, and who talks with its computer, is broke, on the run and fined after a carnival brawl, at risk of losing the ship that is her livelihood and her closest companion. The entertainer Marco Metz offers to pay her to carry him and his cabaret troupe to Plenty, a vast artificial world, in fact a compact world ship. The easy run turns into a chase through hyperspace with the police behind them, and one disaster follows another as the ship falls apart. Metz has hired her under false pretences: he is the estranged father of two members of his band, who seem to be lovers, and he means to seize an alien relic of the Frasque. The sources read do not give the ending.",
+  "readings": "SFE calls it a devotedly exuberant space opera, free of the disdain that had disfigured some UK space opera, whose high jinks are genuinely earned and whose parodies are 'accomplished with love', though at moments Greenland seems all too knowing; with Iain M. Banks's Culture books and Stephen Baxter's Xeelee series, it began the British revival of space opera as an arena for large-scale stories. Michael Moorcock praised it as 'intelligent, literate space opera' in the line of Bester, Harness and Delany. David Hebblethwaite counts it among the founding texts of the New British Space Opera: heroism is deflated, Tabitha being an ordinary, fallible human, but the fun survives, in a book both self-aware and celebratory. A dissenting reviewer found Tabitha incompetent and Metz predatory. Its attitude is affectionate and comic rather than alarmed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Greenland, Colin\"", "url": "https://sf-encyclopedia.com/entry/greenland_colin" },
+    { "label": "Wikipedia (en), \"Take Back Plenty\"", "url": "https://en.wikipedia.org/wiki/Take_Back_Plenty", "note": "A stub: premise, Moorcock's comment, awards, sequels." },
+    { "label": "David Hebblethwaite, \"Colin Greenland, Take Back Plenty (1990)\", David's Book World (2010)", "url": "https://www.davidsbookworld.com/2010/06/10/colin-greenland-take-back-plenty-1990/" },
+    { "label": "Unsigned review of Take Back Plenty, University of York personal pages", "url": "https://www-users.york.ac.uk/~ss44/books/pages/g/ColinGreenland.htm", "note": "The dissenting review; the reviewer gave up at page 133." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Take_Back_Plenty.jpg",
+    "edition": "Unwin Hyman (Unwin Paperbacks), London, 1990 (cover art by Steve Crisp)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), sourced from an ISFDB record; the 2020 upload comment reads 'preferred 1st edition' and the infobox captions it 'First edition'. The artist is from the Wikipedia infobox, not the file page. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Stars My Destination (Alfred Bester, 1956)",
+      "corpusId": "the-stars-my-destination",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Michael Moorcock described the novel as 'intelligent, literate space opera' in the tradition of The Stars My Destination, Charles L. Harness's The Paradox Men and Nova.",
+      "source": { "label": "Wikipedia (en), \"Take Back Plenty\"", "url": "https://en.wikipedia.org/wiki/Take_Back_Plenty", "note": "Paraphrase returned by the page reader, not the article's exact wording; the article cites 'Michael Moorcock, Take Back Plenty 1990', apparently a cover blurb. A lineage claim, weaker than a stated debt." }
+    },
+    {
+      "work": "Nova (Samuel R. Delany, 1968)",
+      "corpusId": "nova",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Michael Moorcock described the novel as 'intelligent, literate space opera' in the tradition of The Stars My Destination, Charles L. Harness's The Paradox Men and Nova.",
+      "source": { "label": "Wikipedia (en), \"Take Back Plenty\"", "url": "https://en.wikipedia.org/wiki/Take_Back_Plenty", "note": "Same blurb as above; paraphrased, not exact wording." }
+    },
+    {
+      "work": "The Paradox Men (Charles L. Harness, 1953)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Michael Moorcock described the novel as 'intelligent, literate space opera' in the tradition of The Stars My Destination, Charles L. Harness's The Paradox Men and Nova.",
+      "source": { "label": "Wikipedia (en), \"Take Back Plenty\"", "url": "https://en.wikipedia.org/wiki/Take_Back_Plenty", "note": "Same blurb as above; paraphrased, not exact wording." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Unwin, 1990, agrees in sfadb, SFE and Wikipedia; a worldswithoutend listing summarized in a search gives Unwin Hyman 1989, not confirmed elsewhere. The ending could not be found: Wikipedia is a stub, and the reviews read (Hebblethwaite, the York reviewer, worldswithoutend) avoid it or stop early; a coder will need the novel or a fuller summary for the outcome (the fate of Plenty, the Frasque relic, the Alice Liddell and the Capellan barrier). The synopsis is therefore incomplete and shorter on plot than required. The Moorcock quote in the relation leads is a paraphrase from the page reader; check the article's exact wording before use."
+}

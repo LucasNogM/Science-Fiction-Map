@@ -1,0 +1,54 @@
+{
+  "id": "snow-crash",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Bantam Books under its Bantam Spectra imprint, New York, in June 1992 (ISBN 0-553-08853-X).",
+  "firstEdition": { "publisher": "Bantam Spectra (Bantam Books)", "place": "New York", "year": 1992 },
+  "authors": [
+    { "id": "neal-stephenson", "name": "Neal Stephenson", "nameOriginal": null, "born": 1959, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Prometheus Award", "category": "Best Novel", "year": 1993, "result": "finalist" },
+    { "award": "Arthur C. Clarke Award", "category": "Best Novel", "year": 1994, "result": "finalist" },
+    { "award": "BSFA Award", "category": "Best Novel", "year": 1994, "result": "finalist" },
+    { "award": "Grand Prix de l'Imaginaire", "category": "Translated Novel", "year": 1997, "result": "winner" },
+    { "award": "Prix Ozone", "category": "SF Novel, Foreign", "year": 1997, "result": "winner" },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 2001, "result": "winner" }
+  ],
+  "synopsis": "In a near-future Los Angeles that has broken away from a collapsed United States into franchised, privately run enclaves, Hiro Protagonist, a hacker who delivers pizza for the Mafia, teams up with Y.T., a teenage skateboard courier, to sell intelligence to the CIC. In the Metaverse, a virtual city entered through avatars, a man named Raven offers a data file called Snow Crash; after seeing it, Hiro's friend Da5id is left brain-damaged. Through his former lover Juanita and the research of Lagos, Hiro learns that the virus acts on the brain's deep linguistic structures, like an ancient Sumerian mind-programming recalled in the myth of Babel. The media magnate L. Bob Rife spreads it as a drug and a digital infection, using the Raft, a vast flotilla of refugees nearing the Pacific coast. Y.T. is captured as leverage against the Mafia boss Uncle Enzo. Hiro boards the Raft and recovers the nam-shub of Enki, a counter-virus that breaks Rife's control, then stops Raven from releasing the digital virus at a Metaverse concert. Rife dies fleeing in his plane, Raven and Uncle Enzo fight to a draw, Y.T. goes home to her mother, and Hiro and Juanita reconcile.",
+  "readings": "The SFE entry reads Snow Crash as Stephenson's first true sf novel, a cyberpunk chase through privatized enclaves whose virus ties language to religion, and praises its 'bravura attack and fine control'. Lisa Nakamura, and M. Keith Booker with Anne-Marie Thomas, read it as a parody of cyberpunk; Gary K. Wolfe and Gary Westfahl stress its satiric, absurdist humour about a franchised, anarcho-capitalist America. Walter Benn Michaels argues that its central notion, that languages are codes able to program minds, cuts what a speech act does off from what it means. Richard Rorty takes the novel as the sign of a culture that has lost national hope. The stance is satirical rather than alarmed: the corporate break-up of the state is mocked more than mourned, while the virtual world is the book's lasting invention.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stephenson, Neal\"", "url": "https://sf-encyclopedia.com/entry/stephenson_neal" },
+    { "label": "Wikipedia (en), \"Snow Crash\"", "url": "https://en.wikipedia.org/wiki/Snow_Crash", "note": "Plot; critical reception citing Nakamura (2002), Booker and Thomas (2009), Wolfe (2005), Westfahl (2005), Michaels (2004) and Rorty (1998)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Snowcrash.jpg",
+    "edition": "Bantam Books, New York, 1992 (cover art attributed to Jean-François Podevin)",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia (fair use), sourced from an ISFDB record. The article's infobox caption calls it the 'US paperback cover', but the 2020 upload comment reads 'preferred 1st edition', and a rare-book dealer credits Podevin with the jacket of the 1992 hardcover first edition, so the image may show the first-edition art. Marked as not first edition until the printing is confirmed. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Origin of Consciousness in the Breakdown of the Bicameral Mind (Julian Jaynes, 1976)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[The Origin of Consciousness in the Breakdown of the Bicameral Mind] was one of the main influences on Snow Crash.",
+      "source": { "label": "Wikipedia (en), \"Snow Crash\"", "url": "https://en.wikipedia.org/wiki/Snow_Crash", "note": "Non-fiction; SFE also says Stephenson 'later made use of' Jaynes's speculative text in Snow Crash." }
+    },
+    {
+      "work": "The Diamond Age (Neal Stephenson, 1995)",
+      "corpusId": "the-diamond-age",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Snow Crash takes place under anarcho-capitalism, a theme Stephenson carries over to his next novel The Diamond Age.",
+      "source": { "label": "Wikipedia (en), \"Snow Crash\"", "url": "https://en.wikipedia.org/wiki/Snow_Crash", "note": "The article also says the concept of distributed republics 'was reused by Stephenson in The Diamond Age'; SFE contrasts the later novel's 'calmer, more thoughtful depiction' with Snow Crash's 'explosive rendering of Cyberpunk'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (June 1992, Bantam). sfadb also lists 10th place in the 1993 Locus poll (SF novel), left out under the places-1-to-5 rule. Wikipedia dates the BSFA nomination 1993; sfadb gives 1994, the year of presentation, used here. The Clarke Award is for the best novel published in the UK; sfadb gives no category."
+}

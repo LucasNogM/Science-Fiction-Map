@@ -1,0 +1,40 @@
+{
+  "id": "his-masters-voice",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel, Głos Pana, by Czytelnik in Warsaw in 1968, with a cover by Andrzej Heidrich; no prior serialization was found. Michael Kandel's English translation, His Master's Voice, followed from Harcourt Brace Jovanovich (New York) in 1983.",
+  "firstEdition": { "publisher": "Czytelnik", "place": "Warsaw", "year": 1968 },
+  "authors": [
+    { "id": "stanis-aw-lem", "name": "Stanisław Lem", "nameOriginal": null, "born": 1921, "died": 2006, "country": "PL", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The mathematician Peter Hogarth writes a memoir of his time on Master's Voice (MAVO), a secret Pentagon project in the Nevada desert that tries to decode a neutrino signal, found by chance, that seems to come from Canis Minor. Before he joins, the scientists have used part of the code to synthesize a strange colloid, 'Frog Eggs', and a solid form, 'Lord of the Flies', which excites nearby insects; no one can say what they are. Theories multiply: the signal is a genetic blueprint, or it once raised the odds of life arising on Earth; one scientist, out of ideas, even reads pulp science fiction and finds it worthless. Hogarth and a colleague find that Frog Eggs can apparently move a nuclear explosion to a distant point at the speed of light, a weapon that would end deterrence; they work in secret before telling the military, then establish that the effect grows less precise with distance and is useless as a weapon, which Hogarth reads as the Senders' foresight. The project ends no wiser than it began, unsure whether the signal is a message at all, its theories revealing more about their authors and humanity than about the Senders.",
+  "readings": "The SFE sees in the novel Lem's 'radical doubts about human self-determination and sovereignty' and about communication, which threatened to turn it into 'solipsist musings, lectures and ideational adventure', a fate it 'may have avoided ... by a tour de force of narrative tone'. Wikipedia reads it as a philosophical novel on epistemology, information, probability and evolution, on the ethics of military-funded research, and on how human nature limits science: the signal works like a Rorschach test. The Polish Wikipedia reads it as Lem's polemic with his own utopian debut, The Astronauts, where an alien signal was decoded by unanimous scientists; here the signal resists decoding and hypotheses multiply. Biographers Orliński and Gajewska find in Rappaport's memory of a wartime execution one of Lem's rare autobiographical passages. Its outlook is sceptical about knowledge rather than alarmed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lem, Stanisław\"", "url": "https://sf-encyclopedia.com/entry/lem_stanislaw" },
+    { "label": "Wikipedia (pl), Głos Pana", "url": "https://pl.wikipedia.org/wiki/Głos_Pana" },
+    { "label": "Wikipedia (en), His Master's Voice (novel)", "url": "https://en.wikipedia.org/wiki/His_Master%27s_Voice_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:HisMastersVoice.jpg",
+    "edition": "Czytelnik, Warsaw, 1968",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on the English Wikipedia, 239 x 416 px, described as the first-edition cover and sourced from the Lemopedia on lem.pl (its URL points to the 1968 Czytelnik edition); the SFE and the English infobox credit the cover to Andrzej Heidrich. Not on Commons; the Polish Wikipedia has no cover. License would be citation."
+  },
+  "relationLeads": [
+    {
+      "work": "The Astronauts (Stanisław Lem, 1951)",
+      "corpusId": "the-astronauts",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Dzieło można odczytywać jako polemikę Stanisława Lema z własnym debiutem książkowym – utopijną powieścią Astronauci.",
+      "source": { "label": "Wikipedia (pl), Głos Pana", "url": "https://pl.wikipedia.org/wiki/Głos_Pana", "note": "The following sentences contrast the decoded signal of Astronauci with the undecidable one here. The Astronauts is in the corpus index as excluded." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and translator agree in the SFE (Czytelnik, Warsaw, 1968; Kandel, Harcourt Brace Jovanovich, 1983) and both Wikipedias. sfadb lists no award for this novel. The Polish Wikipedia names a roman à clef key (Baloyne as Jan Błoński, Prothero as Jan Józef Szczepański, Hogarth and Rappaport both partly Lem), and quotes Lem's letter to Kandel saying Rappaport's near-execution in Lwów in 1941 was his own. Adam Głaz's 2014 Science Fiction Studies article pairs the novel with Peter Watts's Blindsight (corpus id blindsight), but no source read states an influence, so no lead was recorded. The synopsis names the colleague in the weapon episode only as 'a colleague', since the English Wikipedia leaves him unnamed."
+}

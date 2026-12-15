@@ -1,0 +1,15 @@
+{
+  "id": "the-undersea-warship",
+  "coverCandidate": null,
+  "searched": [
+    { "label": "Web search, \"海島冒険奇譚 海底軍艦 押川春浪 文武堂 明治33 国立国会図書館デジタルコレクション\"", "url": null },
+    { "label": "Web search, \"\\\"海底軍艦\\\" 押川春浪 明治33年 初版 表紙 文武堂 画像\"", "url": null },
+    { "label": "NDL Search OpenSearch API, title 海底軍艦 / creator 押川 (the 1900 Bunbudō first edition is catalogued but not digitized)", "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=海底軍艦&creator=押川&cnt=20" },
+    { "label": "NDL Digital Collections IIIF manifest, 1906 Bunbudō 18th printing (HTTP 404)", "url": "https://dl.ndl.go.jp/api/iiif/14509620/manifest.json" },
+    { "label": "NDL Digital Collections item record, 1906 Bunbudō 18th printing (in-library access only)", "url": "https://dl.ndl.go.jp/api/item/search/info:ndljp/pid/14509620" },
+    { "label": "Waseda University Library, Kotenseki database search 海底軍艦 (connection reset)", "url": "https://www.wul.waseda.ac.jp/kotenseki/search.php?cndbn=海底軍艦" },
+    { "label": "Nihon no Furuhon'ya, search 海底軍艦 文武堂 (empty page)", "url": "https://www.kosho.or.jp/products/list.php?search_word=海底軍艦 文武堂" },
+    { "label": "Internet Archive advanced search 海底軍艦 (no matching book)", "url": "https://archive.org/advancedsearch.php?q=%E6%B5%B7%E5%BA%95%E8%BB%8D%E8%89%A6&fl[]=identifier&fl[]=title&fl[]=date&fl[]=publisher&fl[]=creator&rows=30&output=json" }
+  ],
+  "notes": "No usable image found: the 1900 Bunbudō first edition is catalogued at the NDL but not digitized, and the only digitized Bunbudō printing there (18th printing, 1906, pid 14509620) is restricted to in-library access; the 1972 Horupu facsimile of the first edition might be a fallback if a listing showing it is found."
+}

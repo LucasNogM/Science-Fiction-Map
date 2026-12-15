@@ -1,0 +1,47 @@
+{
+  "id": "the-drowned-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "country",
+        "corpus": "US",
+        "found": "GB",
+        "source": { "label": "Wikipedia, The Drowned World", "url": "https://en.wikipedia.org/wiki/The_Drowned_World", "note": "The novel first appeared in a shorter form in the UK edition of Science Fiction Adventures, January 1962 (the SFE gives the same magazine and date and calls the book 'exp 1962'). The first book edition was American (Berkley, New York, 1962), which may be why the corpus has US. Under the protocol's 'first published' rule the country would be GB, unless the magazine version is treated as a separate, earlier story; a reviewer's call." }
+      }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in a shorter form in the British magazine Science Fiction Adventures, January 1962. Expanded, it appeared as a paperback from Berkley (Berkley Medallion), New York, in 1962 (cover by Richard Powers), and in hardcover from Victor Gollancz, London, in 1962 according to Wikipedia.",
+  "firstEdition": { "publisher": "Berkley Publishing (Berkley Medallion)", "place": "New York", "year": 1962 },
+  "authors": [
+    { "id": "j-g-ballard", "name": "J. G. Ballard", "nameOriginal": null, "born": 1930, "died": 2009, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Solar storms have melted the ice caps, and the Earth has grown hot and wet. London lies under silt-laden tropical lagoons full of giant plants, iguanas and alligators, and the few survivors have retreated towards the poles. The biologist Robert Kerans works with a military survey unit under Colonel Riggs, alongside the physician Alan Bodkin; the wealthy Beatrice Dahl lives in isolated luxury in a flooded building nearby. The team begins to share vivid dreams of a swollen sun over primeval swamps, which Bodkin explains as ancient memories released by the returning Triassic climate. After the officer Hardman deserts and heads south, Riggs orders the unit north, but Kerans, Bodkin and Beatrice stay. The looter Strangman arrives with his men and drains part of the lagoon to plunder the drowned city; his men kill Bodkin when he plans to sabotage the dikes, Strangman tortures Kerans, and Beatrice falls under his control. Riggs returns, frees Kerans and makes Strangman give up the city, and Kerans blows the dikes so that the water floods back. Then, leaving Beatrice, Kerans follows Hardman south, finds him nearly blind and ruined, and goes on alone towards the burning equator, away from what remains of organized life.",
+  "readings": "The SFE says it 'gained him acceptance as a major author', with 'brilliant descriptions of an inundated London and an Ecology reverting to the Triassic'. Where Wyndham's disaster novels pit heroes against catastrophe, Ballard 'inverted that model, creating a hero who conspires with rather than fights against the Climate-Change disaster'; his cataclysms are 'liebestods' whose protagonists are drawn to destruction, which some genre readers took as gloomy and life-hating. Jim Clarke argues that it 'predates but encodes key components of what we now recognise as Climate fiction', and the SFE calls it an influence on the iconography of later climate-change scenarios. Later critics read it as a rejection of the renewal promised by the cosy catastrophe (Christopher Daley), as a 'nonhuman utopia' (Ljubica Matek) or an 'ironic colonial romance' (David Ian Paddy). Its attitude is neither alarmed nor hopeful: disaster becomes an inner journey that the hero embraces.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ballard, J G\"", "url": "https://sf-encyclopedia.com/entry/ballard_j_g" },
+    { "label": "Jim Clarke, 'J.G. Ballard's The Drowned World (1962): Psycho-Geographical Cli-Fi', in Cli-Fi: A Companion (Peter Lang, 2018), abstract", "url": "https://pureportal.coventry.ac.uk/en/publications/jg-ballards-the-drowned-world-1962-psycho-geographical-cli-fi/" },
+    { "label": "Wikipedia, The Drowned World", "url": "https://en.wikipedia.org/wiki/The_Drowned_World" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheDrownedWorld(1stEd).jpg",
+    "edition": "Berkley (Berkley Medallion), New York, 1962, paperback (cover by Richard Powers, per the SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 250 x 417 px), described as the 1962 Berkley first-edition paperback, cropped from an AbeBooks scan; artist not named on the file page. It is the article's infobox image, although the infobox text names Gollancz, London, 1962. Not on Commons; no Commons file of the January 1962 Science Fiction Adventures was found. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Heart of Darkness (Joseph Conrad, 1899)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "a vision intensified by clear analogues between the savage Antihero Strangman and his gang in the jungle, and Mr Kurtz in Joseph Conrad's Heart of Darkness",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Ballard, J G\"", "url": "https://sf-encyclopedia.com/entry/ballard_j_g", "note": "Joined from two verbatim fragments of one sentence. 'Analogues' may describe a parallel rather than a debt; the reviewer may prefer 'homage' or drop it. Not a science fiction work." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year and magazine agree in the SFE and Wikipedia (Science Fiction Adventures, January 1962). The first book edition is uncertain between Berkley, New York (SFE: the only book edition listed, expanded 1962; Wikipedia's first-edition cover image) and Gollancz, London (Wikipedia's infobox, 1962, which some sources date 1963); no month was found for either, so Berkley is given as the first edition on the SFE's authority. Not recorded as a lead, because no single work is named: the SFE says Ballard 'more characteristically inverted that model', the model being 'John Wyndham's disaster novels' to which it ties The Wind from Nowhere (the-day-of-the-triffids and the-kraken-wakes are in the corpus). Critics group the novel with The Drought and The Crystal World (corpus id the-crystal-world) as a sequence of 'ambiguous apocalypse', a grouping rather than a relation. sfadb lists no award for the novel."
+}

@@ -1,0 +1,213 @@
+{
+  "coder": "ctx-16 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "he-she-and-it",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Yod, called a cyborg in the novel but wholly artificial, is coded robots-androids, developed through the golem parallel; art-culture marks the braided retelling of Rabbi Loew's golem, and the Jewish free town's faith is present but left uncoded for lack of a slot. Novum -1: Yod is a person, yet a made weapon, and he and Shira ensure no other is built; horizon +1 because Tikva lives at the cost of his sacrifice."
+    },
+    {
+      "id": "xenocide",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is unresolved (the fleet still coming, Jane facing shutdown), so the horizon is 0. Genetic-engineering covers Path's godspoken, whose 'voice of the gods' is an induced compulsion, and the taming of the descolada; the descolada as a plague lethal to humans could also take pandemic, left out for lack of a slot."
+    },
+    {
+      "id": "mostly-harmless",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "satirizes" },
+        { "code": "artificial-intelligence", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Vogon-made Guide Mark II, a scheming device acting across the probabilities, is the AI; Tricia McMillan, the Trillian who never left, is the parallel-worlds double. Horizon -2: every Earth in every reality is destroyed and the cast with it, the 'melancholia' the SFE notes and Adams's own 'rather bleak book'."
+    },
+    {
+      "id": "ammonite",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The native virus that killed every man and lets Jeep's women conceive together through deepsearch is coded biological-alteration (humans whose biology differs in sex), with the virus as disease under pandemic. Society 0 rather than +1: Jeep's all-female cultures include slavers and war, a deliberate non-utopia; novum +1 because Marghe gives up the vaccine and embraces the infection."
+    },
+    {
+      "id": "green-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society 0 between two readings: the metanat order that rules Mars and Earth is oppressive, while the underground's Dorsa Brevia agreement sketches a better one. Novum +1 follows the SFE's 'comes down on the side of planetary transformation', with the Reds' case argued; horizon +1 for independence won with few deaths, at the cost of drowned Burroughs and a flooded Earth."
+    },
+    {
+      "id": "the-rediscovery-of-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs across the Instrumentality stories: the far-future Instrumentality, the underpeople (animals shaped into human form to serve) and the decadent utopia that rediscovers risk. Society 0 between a benevolent but decadent order and the serious injustice to the underpeople; horizon 0 because their struggle, as the SFE says, is never resolved."
+    },
+    {
+      "id": "mirror-dance",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cloning drives both strands: Mark, Miles's clone, and the clones Jackson's Whole grows as bodies for their originals' brains; Miles's cryonic revival is coded artificial-life (reanimation). Novum 0 between the clone trade, shown as horror, and the clone Mark, affirmed as a person and a son."
+    },
+    {
+      "id": "fairyland",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is weakly sourced (search summaries and a Vector post describing a closing scene that is both illusion and the place Alex sought), so the horizon is kept at 0. Biological-alteration covers Alex's psychoactive viruses; art-culture follows the Vector reading of a book about how old stories are used to understand the new world; the near-future climate upheaval is background and not coded."
+    },
+    {
+      "id": "the-prestige",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No code covers matter transmission or duplication of a whole person (Tesla's machine recreates Angier elsewhere and leaves a dead 'prestige' body): extraordinary-invention is the fallback. Either a code for teleportation and duplication, or a note under mind-uploading saying whether whole-body copies belong there."
+      ],
+      "notes": "Agree with the boundary: the SFE places it 'between sf and fantasy' and Langford finds the last section 'more Gothic than science fiction'; 'other' (a Gothic historical novel of stage magic around one sf device) fits, though science-fantasy is arguable. Novum -1 for a machine that leaves a corpse at every performance and splits Angier into a dying original and a ghostly double."
+    },
+    {
+      "id": "excession",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Minds, 'the true Culture', and their cabal that goads the Affront into war are the main novum; the Excession, an Outside Context Problem that defeats every probe and withdraws, carries limits-of-knowledge. Society +1, not +2: the Culture is a 'secular paradise' whose interventions and Minds' conspiracies are morally complex."
+    }
+  ]
+}

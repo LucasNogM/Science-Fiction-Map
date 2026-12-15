@@ -1,0 +1,341 @@
+{
+  "list": "recheck-03",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "new-atlantis",
+      "changed": true,
+      "novum": [
+        {
+          "code": "organized-science",
+          "mode": "originates",
+          "description": {
+            "en": "Salomon's House, a state college devoted to 'the knowledge of causes, and secret motions of things', divides research among ranks of fellows, gathers the world's learning through secret merchants of light and turns it into inventions, among them engines, submarines and flying machines that anticipate later technology."
+          }
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "Bensalem is a Christian island in the South Sea, closed to foreigners by its lawgiver King Solamona, where officials accept no payment from individuals, the family is honoured in a public feast, chastity is the rule and a state college, Salomon's House, directs the pursuit of knowledge."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3,
+          "note": {
+            "en": "The Father of Salomon's House sets out a programme whose end is 'the enlarging of the bounds of human empire, to the effecting of all things possible', and lists the engines, submarines, flying machines and sound-houses it has produced."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 2,
+          "note": {
+            "en": "Bensalem, where officials accept no payment from individuals, the family is honoured in a public feast and there are no brothels or courtesans, is set against the vices of Europe in the merchant Joabin's account of the island."
+          }
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2,
+          "note": {
+            "en": "Salomon's House is devoted to 'the knowledge of causes, and secret motions of things', and its merchants of light sail abroad under foreign identities to bring home the knowledge of other nations, which ranks of fellows test, compile and interpret."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "The islanders first ask the sailors whether they are Christians, and the governor tells how the Gospel reached Bensalem in a cedar ark, with the scriptures and a letter from St Bartholomew, after a sage of Salomon's House prayed before a pillar of light rising from the sea."
+          }
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1,
+          "note": {
+            "en": "The fellows of Salomon's House decide which of their discoveries to make public and take an oath to conceal those they think fit to keep secret, some of them even from the State."
+          }
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1,
+          "note": {
+            "en": "The narrator watches the Feast of the Family, held in honour of the family, and Joabin contrasts Bensalem's marriage customs with those of More's 'Feigned Commonwealth'."
+          }
+        }
+      ],
+      "reason": "Replaced extraordinary-invention, a stand-in that described Salomon's House's whole catalogue of inventions (now excluded there as a programme of many inventions), with organized-science in mode originates (the codebook's own example), and moved it first because the extrapolation, tension and significance all rest on the research college; alternative-society is kept unchanged as second; questions unchanged."
+    },
+    {
+      "id": "twenty-thousand-leagues",
+      "changed": false,
+      "reason": "The Nautilus is a single invention rather than a programme of science, so extraordinary-invention stands, Nemo's hatred is aimed at oppressor nations rather than raising human nature as a question, and no widened code adds a question or changes a weight."
+    },
+    {
+      "id": "the-war-of-the-worlds",
+      "changed": false,
+      "reason": "Human-nature (human complacency judged from the Martian vantage) shows only at weight 1, and the record already has six questions with no weight-1 entry weaker than it; nation-nationalism does not apply because Wells turns the national invasion story into a species one; evolution-transcendence already carries the degeneration theme at weight 2."
+    },
+    {
+      "id": "last-and-first-men",
+      "changed": false,
+      "reason": "Collective-minds applies (the Martian cloud-minds and the Last Men's group mind), but the record already has three novum codes and the group mind is less central than the deep time, engineered species and move to Venus and Neptune that the extrapolation names; candidate questions (human-nature, nation-nationalism for the First Men's wars) would be at weight 1 and are no stronger than the six already coded."
+    },
+    {
+      "id": "nightfall",
+      "changed": false,
+      "reason": "The widened collective-response (public trust in a warning that contradicts what people see) fits the sceptical journalist already in its weight-1 note, and by rule 5 the weight stays at 1; no new code applies."
+    },
+    {
+      "id": "the-stars-my-destination",
+      "changed": true,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops",
+          "description": {
+            "en": "People can 'jaunte', teleporting by an act of will up to a thousand miles, and the novel works out what follows: upper-class women locked in jaunte-proof rooms, prisons sunk in caverns, and a social and economic upheaval that has set the Inner Planets at war with the Outer Satellites."
+          }
+        },
+        {
+          "code": "cyborgs-body-modification",
+          "mode": "develops",
+          "description": {
+            "en": "To hunt the Vorga's crew, Foyle has his body altered into a killing machine whose cyborg rewiring gives him superhuman agility and the power to see in the dark."
+          }
+        },
+        {
+          "code": "future-war",
+          "mode": "conventional",
+          "description": {
+            "en": "The Inner Planets and the Outer Satellites are at war, and the Nomad's secret cargo is PyrE, an explosive set off by telepathy that both sides believe will decide the war."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "justice-vengeance",
+          "weight": 3,
+          "note": {
+            "en": "Left to die when the passing Vorga ignores his signal, Foyle builds his life around hunting its crew, until he learns that the captain who abandoned him is Olivia Presteign, whom he loves, and guilt turns him from revenge to seeking punishment."
+          }
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2,
+          "note": {
+            "en": "The PyrE blast that throws Foyle through space and time and his discovery that he can jaunte between the stars make the illiterate brute a 'quasi-Superman', in the SFE's words, and a possible next step for humanity."
+          }
+        },
+        {
+          "code": "identity",
+          "weight": 1,
+          "note": {
+            "en": "Foyle remakes himself as the rich dandy Geoffrey Fourmyle, while the scars of the tiger mask tattooed on his face return whenever his emotions rise, betraying the brute he was."
+          }
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1,
+          "note": {
+            "en": "Great industrial clans rival governments, and the industrialist Presteign has Foyle imprisoned to get the Nomad's cargo for himself."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1,
+          "note": {
+            "en": "A cargo cult in the asteroid belt tattoos Foyle's face and at the end awaits his revelation, while Foyle comes to see faith as the key to jaunting through space."
+          }
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 1,
+          "note": {
+            "en": "At the end Foyle, whom the SFE sees as about to become a Messiah, scatters the PyrE among crowds and tells ordinary people to choose their own fate rather than leave it to the powerful, while the asteroid cargo cult awaits his revelation."
+          }
+        }
+      ],
+      "reason": "Added heroism-leadership at weight 1 for Foyle's messianic turn at the end and his choice to hand ordinary people the decision instead of the clans and the state (rule 5: 1 rather than 2, since it fills only the final chapters); the six-question limit is reached; novum and other questions unchanged (cyborgs-body-modification still applies, as Foyle's rewiring is mechanical, not a transplant)."
+    },
+    {
+      "id": "the-venus-expedition",
+      "changed": true,
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "conventional",
+          "description": {
+            "en": "In the Cold War space race a secret American ship, the VP, and a Soviet rival, the CCCP, race each other to Venus, and a Korean student from a space-aviation school in Hawaii ends up aboard the Soviet ship."
+          }
+        },
+        {
+          "code": "alien-contact",
+          "mode": "conventional",
+          "description": {
+            "en": "On Venus the expedition meets an alien, the Alpha being, whose presence makes the outcome of the voyage unpredictable."
+          }
+        },
+        {
+          "code": "alien-worlds",
+          "mode": "conventional",
+          "description": {
+            "en": "Venus is a harsh, unexplored terrain that the expedition must face, with scenes such as a geological analysis of its alien soil."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "discovery-wonder",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "language-communication",
+          "weight": 1
+        },
+        {
+          "code": "technology-progress",
+          "weight": 1
+        },
+        {
+          "code": "survival",
+          "weight": 1
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1
+        }
+      ],
+      "reason": "Added nation-nationalism at weight 1: the American and Soviet ships race as national rivals, critics single out that Korean youths rather than foreigners drive the adventure and tie the Hakwon serial to the national ideology of the time, and the closing plea that 'the Earth is one' answers national rivalry; childhood-youth was considered but the sources show only a youth audience and student heroes, not childhood as a question, so it is left out; novum unchanged."
+    },
+    {
+      "id": "ringworld",
+      "changed": false,
+      "reason": "No new code applies: the puppeteers and kzin come from other worlds, no mind is collective, Teela's bred luck is already genetic-engineering, and no widened or clarified code adds a question or changes a weight."
+    },
+    {
+      "id": "the-shadow-of-the-torturer",
+      "changed": true,
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops",
+          "description": {
+            "en": "Urth is the Earth aeons in the future under a dying sun, a world so old that its earlier age of science survives only as ruins, relics and archaic words, in the Dying Earth line that the SFE says Jack Vance's work helped shape."
+          }
+        },
+        {
+          "code": "artifacts-megastructures",
+          "mode": "conventional",
+          "description": {
+            "en": "The Citadel in which the torturers' guild lives is built of towers that are, as the SFE notes, ancient spaceships, and the decaying city of Nessus lies enclosed by a vast Wall at whose gate the volume breaks off."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "justice-vengeance",
+          "weight": 3,
+          "note": {
+            "en": "The torturers' guild carries out the punishments of the state; Severian breaks its oath to spare Thecla her torment, is exiled to Thrax as executioner instead of being put to death, and on the road executes Agia's brother, who had tried to take his sword Terminus Est."
+          }
+        },
+        {
+          "code": "memory",
+          "weight": 2,
+          "note": {
+            "en": "Severian claims to forget nothing and narrates his life from a later vantage, but in what the SFE calls an 'unreliable' retrospect, so his memory frames and colours everything the reader learns."
+          }
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2,
+          "note": {
+            "en": "Beneath a seemingly medieval surface lie the traces of a long-declined civilization, from the Citadel's towers, once spaceships, to the crumbling city of Nessus, and the volume shows a world that has forgotten what it once was."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "Severian discovers he is carrying the Claw of the Conciliator, a holy relic Agia stole, in a sequence the SFE reads as one in which 'sf and Catholicism breed together', and whose narrator Wolfe called 'a Christian figure'."
+          }
+        },
+        {
+          "code": "mortality",
+          "weight": 1,
+          "note": {
+            "en": "Death surrounds Severian's trade and his road, from the necropolis where he saves the rebel Vodalus and his near-drowning in the river Gyoll to Thecla's suicide and Dorcas, a young woman risen from a lake of the dead."
+          }
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 1,
+          "note": {
+            "en": "Severian, an orphan raised by the torturers' guild in the Citadel, tells of his boyhood and apprenticeship there, from his near-drowning in the Gyoll and his rescue of Vodalus in the necropolis to his elevation to journeyman."
+          }
+        }
+      ],
+      "reason": "Added childhood-youth at weight 1 for Severian's upbringing and apprenticeship in the torturers' guild, which fills the opening of the volume (rule 5: 1 rather than 2); the widened reality-illusion (unreliable accounts) was not added because Severian's unreliable retrospect is already coded under memory, and the six-question limit is now reached; novum unchanged."
+    },
+    {
+      "id": "the-wandering-earth",
+      "changed": true,
+      "novum": [
+        {
+          "code": "environmental-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "Thousands of giant engines built on the Earth's surface first stop the planet's rotation and then drive it out of its orbit, bringing floods and searing heat to the world they are meant to save."
+          }
+        },
+        {
+          "code": "natural-catastrophe",
+          "mode": "conventional",
+          "description": {
+            "en": "Astronomers find that the Sun will soon flare in a helium flash that will destroy the inner Solar System, the cosmic threat that sets the story going."
+          }
+        },
+        {
+          "code": "space-colonization",
+          "mode": "develops",
+          "description": {
+            "en": "The Earth itself becomes a generation ship: humanity, retreated into underground cities, sets out on a 2,500-year voyage toward Proxima Centauri that only its distant descendants will finish."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "collective-response",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "displacement-exile",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 1
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 1
+        }
+      ],
+      "reason": "Added childhood-youth at weight 1: the narrator grows up as the planet halts and leaves its orbit, his school takes the class on a tour to teach children the plan to move the Earth, and a teacher argues the case for the Earth against the starship faction (Wikipedia); the widened collective-response (trust in a warning when the Sun looks unchanged) fits the rebels and is already at weight 3; novum unchanged."
+    }
+  ]
+}

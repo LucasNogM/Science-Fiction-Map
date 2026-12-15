@@ -1,0 +1,133 @@
+{
+  "coder": "rel-double-4 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "gravitys-rainbow",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "psi-powers", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Paranoia and conspiracy (the suspicion that a hidden system, 'They', orders events) is the novel's operative emotion and has no code; freedom-control is the nearest. A question code for paranoia and hidden control, or a widening of freedom-control to name it, would fit this and much of Dick."
+      ],
+      "notes": "Boundary kind: I chose fabulation rather than the corpus's 'other' because the SFE files Pynchon under Fabulations (a literary historical novel borrowing sf devices); séances with the dead also mix a supernatural frame in. The main novum is Slothrop's power to predict (and perhaps attract) V-2 strikes, treated as a comic, unresolved joke on precognition (chance vs conditioning), hence satirizes; the conditioning by Jamf and Pointsman's Pavlovian programme is developed into the novel's vision of control. Society, novum and horizon each sat between -1 and -2 (dark, paranoid, fatalistic ending under the falling rocket); I took the conservative -1 because the anarchic comedy and the Counterforce leave a sliver of resistance."
+    },
+    {
+      "id": "on-wings-of-song",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "'Flying' is electronically assisted astral projection: the mind leaves the body through singing and a biofeedback machine. psi-powers does not list out-of-body travel, and mind-uploading covers copies, backups and transfers rather than a mind roaming free of its living body. Suggest adding astral projection / out-of-body travel, machine-assisted or not, to the includes of psi-powers (and excluding it from mind-uploading)."
+      ],
+      "notes": "Novum code is a judgement call between psi-powers and mind-uploading (see proposal). The near-future America (theocratic, repressive Farm Belt; free but unequal, decadent coasts) is bitter satire, hence satirizes; society -1 rather than -2 because the repression is regional, not totalizing. Flying is presented as a real Romantic Sublime, hence +1, though it takes Boa away; horizon -1 since Daniel loses the will to fly and is shot dead."
+    },
+    {
+      "id": "bloodchild",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Subverts because the story reverses the conventions of contact and colonization: the human settlers are the colonized hosts, and the man is the one made pregnant. alien-worlds records the Tlic's parasitoid xenobiology behind the 'pregnant man story'. Ambivalent by design (Butler's symbiosis and love story vs the critics' slavery and colonial readings); race-racism is kept at 1 because it rests on criticism that Butler's afterword rejects."
+    },
+    {
+      "id": "the-child-garden",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "mortality", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": true },
+      "proposals": [],
+      "notes": "social-engineering records the viruses that write knowledge and approved beliefs into children and can 'cure' deviance; collective-minds the Consensus, made lonely and mortal rather than menacing; genetic-engineering the biotech world (Polars, photosynthesising people, grown buildings). Climate change is backdrop and not coded. Ambivalent: the society has no villains and real gains (cancer cured, ecology healed) against short lives and enforced conformity; society -1 for the conformity that grinds down misfits. Horizon +1: Milena dies of cancer, but the Comedy is staged and the Consensus turns outward."
+    },
+    {
+      "id": "parable-of-the-sower",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "post-collapse for the slow systemic collapse lived from below, with climate change as its shown cause; biological-alteration for Lauren's drug-induced hyperempathy, which carries the empathy question. A critical dystopia (Moylan): society -2 and the catastrophe -2, while Earthseed and the founding of Acorn give a hopeful horizon at a cost (+1)."
+    },
+    {
+      "id": "air",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Melzack centres the novel on cultural imperialism and appropriation (Western symbols imposed through the network, Eloi dress sold to American fashion houses), with no conquest involved. colonialism-empire is the nearest code but speaks only of conquest and colonial domination; suggest widening it to include cultural imperialism and appropriation, or adding a question code for tradition and modernity (what a culture keeps and loses when the new arrives)."
+      ],
+      "notes": "mind-uploading records Mrs Tung's personality and memories carried on inside Mae after the Air test, a secondary element; the impossible pregnancy and Mae's foreseeing of the flood are read as metaphor ('Mundane fantasy') and not coded. inequality-class at 2 for the original title's 'have not / have' and the last village to go online, though reviewers do not stress it. Novum 0 rather than +1: the network is neither threat nor promise, with change inevitable and 'perhaps no better than the old'; horizon +1 for the birth and the village ready for Air, after the flood deaths."
+    }
+  ]
+}

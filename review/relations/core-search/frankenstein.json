@@ -1,0 +1,52 @@
+{
+  "work": "frankenstein",
+  "relations": [
+    {
+      "source": "frankenstein",
+      "target": "i-robot",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Asimov said he wrote his robot stories against the 'Frankenstein complex', the plot of the creature destroying its maker, and built the Three Laws to refute it; 'Robbie' openly evokes the Frankenstein story. Gorman Beauchamp (1980) argues the stories end up reinforcing the complex they reject.",
+      "sources": [
+        {
+          "label": "\"I, Robot\", Novels for Students (Gale), via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/arts/educational-magazines/i-robot",
+          "note": "Says Asimov 'wrote his robot stories in response to, and in refutation of, the so-called Frankenstein complex'; quotes Asimov's 1964 introduction ('Frankenstein and Rossum') and Gorman Beauchamp, 'The Frankenstein Complex and Asimov's Robots', Mosaic (1980)."
+        },
+        {
+          "label": "Robohub, \"The original 'I, Robot' had a Frankenstein complex\"",
+          "url": "https://robohub.org/the-original-i-robot-had-a-frankenstein-complex",
+          "note": "Describes Asimov's coinage of the term and the Three Laws as his response to the Frankenstein fear (seen in search results; not fetched)."
+        }
+      ]
+    },
+    {
+      "source": "frankenstein",
+      "target": "the-island-of-doctor-moreau",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Wells reworks Victor Frankenstein's quest to create life for a generation shaped by Darwin: Moreau's vivisected Beast Folk replace the assembled creature. Roger Bowen reads the novel as this reworking; Siv Frøydis Berg (The Wellsian) treats Frankenstein as one of its two main precursors.",
+      "sources": [
+        {
+          "label": "Roger Bowen, \"Science, Myth, and Fiction in H. G. Wells's Island of Dr. Moreau\" (Studies in the Novel, 1976), reproduced on a University of Vermont course site",
+          "url": "https://blog.uvm.edu/scalexan-vsf/?p=474",
+          "note": "Per search result: Wells reworks Frankenstein's quest for a generation 'weaned on the Darwinian revolution'. Not fetched in full."
+        },
+        {
+          "label": "Siv Frøydis Berg, article in The Wellsian",
+          "url": "https://thewellsian.awh.durham.ac.uk/ojs/index.php/Wellsian/article/view/481",
+          "note": "Per search result: treats Shelley's Frankenstein and Goethe's Faust II as the two main precursors of Moreau. Not fetched in full."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "SFE: Shelley, Mary Wollstonecraft", "url": "https://sf-encyclopedia.com/entry/shelley_mary_wollstonecraft" },
+    { "label": "Wikipedia: Frankenstein", "url": "https://en.wikipedia.org/wiki/Frankenstein" },
+    { "label": "Encyclopedia.com (Gale): I, Robot", "url": "https://www.encyclopedia.com/arts/educational-magazines/i-robot" },
+    { "label": "Search results on Moreau and Frankenstein (Bowen; Berg)", "url": "https://blog.uvm.edu/scalexan-vsf/?p=474" }
+  ],
+  "notes": "Works outside the index linked to Frankenstein by the sources. Earlier: John Milton, Paradise Lost (1667); Samuel Taylor Coleridge, The Rime of the Ancient Mariner (1798); William Godwin, Caleb Williams (1794), St. Leon (1799) and Fleetwood (1805); Goethe, The Sorrows of Young Werther (1774); C.-F. Volney, The Ruins (1791); Fantasmagoriana (1812, from Apel and Laun's Gespensterbuch); Madame de Genlis, Pygmalion et Galatée; F.-F. Nogaret, Le Miroir des événemens actuels (1790, possible source, unproven); James Henry Lawrence, The Empire of the Nairs (1811, contested). Later: Richard Brinsley Peake, Presumption; or, the Fate of Frankenstein (play, 1823); Alasdair Gray, Poor Things (1992); Michael Bishop, Brittle Innings (1994); Philip Pullman, Frankenstein (play, 1990); Eando Binder, the Adam Link stories beginning with 'I, Robot' (1939), which tie the robot's mistreatment to Frankenstein's creature. The Moreau sources were read only through search summaries, so the Moreau relation should be checked against Bowen's and Berg's full texts."
+}

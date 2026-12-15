@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-coming-race",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "environmental-engineering",
+          "mode": "originates"
+        },
+        {
+          "code": "unexplored-earth",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "dropped war-violence (A); kept love-desire (A, C); kept technology-progress (B, C)"
+    }
+  ]
+}

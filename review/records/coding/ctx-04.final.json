@@ -1,0 +1,39 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "homes-artificials",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "artificial-life",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "human-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped social-engineering (A); dropped evolution-transcendence (A); dropped freedom-control (A); dropped technology-progress (B); kept scientific-responsibility (B, C); dropped personhood (C)"
+    }
+  ]
+}

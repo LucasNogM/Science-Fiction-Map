@@ -1,0 +1,36 @@
+{
+  "id": "the-speed-of-dark",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in the UK as Speed of Dark, a paperback from Orbit, London, in 2002; the US edition, titled The Speed of Dark, followed as a Ballantine hardback, New York, in 2003.",
+  "firstEdition": { "publisher": "Orbit", "place": "London", "year": 2002 },
+  "authors": [
+    { "id": "elizabeth-moon", "name": "Elizabeth Moon", "nameOriginal": null, "born": 1945, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Elizabeth Moon", "url": "https://www.sfadb.com/Elizabeth_Moon" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 2004, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Elizabeth Moon", "url": "https://www.sfadb.com/Elizabeth_Moon" } },
+    { "award": "Locus Award", "category": "Science Fiction Novel", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Elizabeth Moon", "url": "https://www.sfadb.com/Elizabeth_Moon" }, "note": "5th place in the reader poll." }
+  ],
+  "synopsis": "In a near future where autism can be cured in infancy, Lou Arrendale belongs to the last generation born too early and works with other autistic adults in Section A of a pharmaceutical firm, prized for pattern recognition. He fences with non-autistic friends and is drawn to one, Marjory. A new manager, Gene Crenshaw, tries to force the section into an experimental treatment to reverse autism, at the cost of their jobs, while a stalker cuts Lou's tyres and plants explosives in his car. Once lawyers lift the threat, Lou chooses the treatment anyway, as growth that opens doors closed to him. Afterwards he wonders why the old Lou agreed, and the epilogue shows him working in space, content.",
+  "readings": "The SFE (John Clute) calls the novel 'an important text within the sf canon' and 'a fierce advocacy' of the view that autistic people are 'more different than they are \"improper\"', a passion rooted in Moon's life as the mother of an autistic son; it finds the moral debate over the coercive cure only 'moderately complex'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Moon, Elizabeth\"", "url": "https://sf-encyclopedia.com/entry/moon_elizabeth" },
+    { "label": "Wikipedia, \"The Speed of Dark\"", "url": "https://en.wikipedia.org/wiki/The_Speed_of_Dark" },
+    { "label": "Ada Hoffmann, \"Autistic Book Party, Episode 21: The Speed of Dark\" (2016)", "url": "https://www.ada-hoffmann.com/2016/01/12/autistic-book-party-episode-21-the-speed-of-dark/" },
+    { "label": "Kirkus Reviews, \"The Speed of Dark\"", "url": "https://www.kirkusreviews.com/book-reviews/elizabeth-moon/the-speed-of-dark/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:SpeedOfDark(1stEd).jpg",
+    "edition": "Orbit, London, 2002 (paperback, as Speed of Dark)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article; the file name says first edition and the caption says paperback, which fits the Orbit UK paperback SFE lists as the first edition, but the image itself was not seen. Non-free file on English Wikipedia, not on Commons (license: citation)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Title: the UK first edition appeared as Speed of Dark, without the article; the corpus main title The Speed of Dark is the usual one, but a reviewer may want to record Speed of Dark as titles.first. Wikipedia's infobox gives the place as the United States, against SFE's London. The ending (Lou takes the treatment; epilogue in space) is not in SFE or Wikipedia: it comes from Ada Hoffmann's review, which reads the book very differently from SFE, arguing that it 'decides eradication isn't so bad' and undercuts the tragedy so that 'everything is more or less fine'."
+}

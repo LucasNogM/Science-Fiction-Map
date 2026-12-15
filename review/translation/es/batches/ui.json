@@ -1,0 +1,2997 @@
+{
+ "about": "the interface's own strings: the dictionary (by key) and the other texts (by their English)",
+ "strings": [
+  {
+   "key": "title",
+   "en": "Science Fiction Map",
+   "pt": "Mapa da Ficção Científica"
+  },
+  {
+   "key": "homeLead",
+   "en": "How the ideas of literary science fiction emerged, spread, changed and answered one another.",
+   "pt": "Como as ideias da ficção científica literária surgiram, se espalharam, mudaram e responderam umas às outras."
+  },
+  {
+   "key": "markPre",
+   "en": "Science fiction ",
+   "pt": ""
+  },
+  {
+   "key": "markBold",
+   "en": "map",
+   "pt": "Mapa"
+  },
+  {
+   "key": "markPost",
+   "en": "",
+   "pt": " da ficção científica"
+  },
+  {
+   "key": "skip",
+   "en": "Skip to the content",
+   "pt": "Pular para o conteúdo"
+  },
+  {
+   "key": "search",
+   "en": "Search titles and authors",
+   "pt": "Buscar títulos e autores"
+  },
+  {
+   "key": "searchNone",
+   "en": "No work matches “{0}”.",
+   "pt": "Nenhuma obra corresponde a “{0}”."
+  },
+  {
+   "key": "searchMore",
+   "en": "{0} more: keep typing to narrow the list",
+   "pt": "mais {0}: continue digitando para restringir a lista"
+  },
+  {
+   "key": "menu",
+   "en": "Menu",
+   "pt": "Menu"
+  },
+  {
+   "key": "screens",
+   "en": "Screens",
+   "pt": "Telas"
+  },
+  {
+   "key": "moreMenu",
+   "en": "More",
+   "pt": "Mais"
+  },
+  {
+   "key": "language",
+   "en": "Language",
+   "pt": "Idioma"
+  },
+  {
+   "key": "filters",
+   "en": "Filters",
+   "pt": "Filtros"
+  },
+  {
+   "key": "count",
+   "en": "{0} of {1} works",
+   "pt": "{0} de {1} obras"
+  },
+  {
+   "key": "countRest",
+   "en": "of {0} works",
+   "pt": "de {0} obras"
+  },
+  {
+   "key": "nWorks",
+   "en": "{0} works",
+   "pt": "{0} obras"
+  },
+  {
+   "key": "removeFilter",
+   "en": "Remove the filter {0}",
+   "pt": "Remover o filtro {0}"
+  },
+  {
+   "key": "oneWork",
+   "en": "1 work",
+   "pt": "1 obra"
+  },
+  {
+   "key": "spoilers",
+   "en": "Spoilers",
+   "pt": "Spoilers"
+  },
+  {
+   "key": "hidden",
+   "en": "hidden",
+   "pt": "ocultos"
+  },
+  {
+   "key": "shown",
+   "en": "shown",
+   "pt": "visíveis"
+  },
+  {
+   "key": "clearFilters",
+   "en": "Clear filters",
+   "pt": "Limpar filtros"
+  },
+  {
+   "key": "level",
+   "en": "Level",
+   "pt": "Nível"
+  },
+  {
+   "key": "group",
+   "en": "Novum group",
+   "pt": "Grupo de novum"
+  },
+  {
+   "key": "questionGroup",
+   "en": "Questions it discusses",
+   "pt": "Questões que discute"
+  },
+  {
+   "key": "authorsSec",
+   "en": "Authors",
+   "pt": "Autoria"
+  },
+  {
+   "key": "chartView",
+   "en": "Chart",
+   "pt": "Gráfico"
+  },
+  {
+   "key": "tradition",
+   "en": "Tradition",
+   "pt": "Tradição"
+  },
+  {
+   "key": "traditions",
+   "en": "Traditions",
+   "pt": "Tradições"
+  },
+  {
+   "key": "years",
+   "en": "Years",
+   "pt": "Anos"
+  },
+  {
+   "key": "from",
+   "en": "from",
+   "pt": "de"
+  },
+  {
+   "key": "to",
+   "en": "to",
+   "pt": "até"
+  },
+  {
+   "key": "woman",
+   "en": "A woman among the authors",
+   "pt": "Uma mulher entre os autores"
+  },
+  {
+   "key": "movement",
+   "en": "Movement",
+   "pt": "Movimento"
+  },
+  {
+   "key": "anyMovement",
+   "en": "Any movement",
+   "pt": "Qualquer movimento"
+  },
+  {
+   "key": "codesFilter",
+   "en": "Codes",
+   "pt": "Códigos"
+  },
+  {
+   "key": "wholeCorpus",
+   "en": "Shares are computed over the whole corpus; a filter narrows only the lists of works behind them.",
+   "pt": "As parcelas são calculadas sobre o corpus inteiro; um filtro restringe só as listas de obras por trás delas."
+  },
+  {
+   "key": "stageNote",
+   "en": "This screen is built in stage {0}.",
+   "pt": "Esta tela é construída na etapa {0}."
+  },
+  {
+   "key": "notFound",
+   "en": "No work on the map has the address “{0}”.",
+   "pt": "Nenhuma obra do mapa tem o endereço “{0}”."
+  },
+  {
+   "key": "perYear",
+   "en": "Works per year",
+   "pt": "Obras por ano"
+  },
+  {
+   "key": "perYearSub",
+   "en": "Drag to choose a range of years",
+   "pt": "Arraste para escolher um intervalo de anos"
+  },
+  {
+   "key": "perYearZoom",
+   "en": "Drag to move or resize",
+   "pt": "Arraste para ajustar"
+  },
+  {
+   "key": "perYearSubShort",
+   "en": "Drag to choose years",
+   "pt": "Arraste para escolher"
+  },
+  {
+   "key": "allWorks",
+   "en": "all works",
+   "pt": "todas as obras"
+  },
+  {
+   "key": "filteredWorks",
+   "en": "filtered works",
+   "pt": "obras filtradas"
+  },
+  {
+   "key": "filteredNeedsFilter",
+   "en": "No filter is on here: every work of these years passes. Choose one in Filters.",
+   "pt": "Nenhum filtro ativo aqui: todas as obras destes anos passam. Escolha um em Filtros."
+  },
+  {
+   "key": "needSelection",
+   "en": "Select a work to show the works related to it",
+   "pt": "Selecione uma obra para mostrar as obras relacionadas a ela"
+  },
+  {
+   "key": "colourBy",
+   "en": "Colour by",
+   "pt": "Cor por"
+  },
+  {
+   "key": "byGroup",
+   "en": "novum group",
+   "pt": "grupo de novum"
+  },
+  {
+   "key": "byTrad",
+   "en": "tradition",
+   "pt": "tradição"
+  },
+  {
+   "key": "foldSeries",
+   "en": "Fold series",
+   "pt": "Agrupar séries"
+  },
+  {
+   "key": "dataTable",
+   "en": "Data table",
+   "pt": "Tabela de dados"
+  },
+  {
+   "key": "resetSel",
+   "en": "Reset selection",
+   "pt": "Limpar seleção"
+  },
+  {
+   "key": "tlLabel",
+   "en": "Timeline: {0} of {1} works; the data table lists them",
+   "pt": "Linha do tempo: {0} de {1} obras; a tabela de dados as lista"
+  },
+  {
+   "key": "allYears",
+   "en": "All years",
+   "pt": "Todos os anos"
+  },
+  {
+   "key": "outside",
+   "en": "outside the filters",
+   "pt": "fora dos filtros"
+  },
+  {
+   "key": "activeN",
+   "en": "{0} active",
+   "pt": "{0} ativos"
+  },
+  {
+   "key": "tapAgain",
+   "en": "Tap again to open",
+   "pt": "Toque de novo para abrir"
+  },
+  {
+   "key": "worksTab",
+   "en": "Works",
+   "pt": "Obras"
+  },
+  {
+   "key": "erasTab",
+   "en": "Eras",
+   "pt": "Eras"
+  },
+  {
+   "key": "windowCol",
+   "en": "Window",
+   "pt": "Janela"
+  },
+  {
+   "key": "shareCol",
+   "en": "Share of the mix",
+   "pt": "Fatia da mistura"
+  },
+  {
+   "key": "carriesCol",
+   "en": "Works carrying it",
+   "pt": "Obras que o trazem"
+  },
+  {
+   "key": "marksCol",
+   "en": "Marks",
+   "pt": "Marcas"
+  },
+  {
+   "key": "noneHere",
+   "en": "No work here passes the filters.",
+   "pt": "Nenhuma obra daqui passa nos filtros."
+  },
+  {
+   "key": "searchAll",
+   "en": "All {0} in the catalog ›",
+   "pt": "Todas as {0} no catálogo ›"
+  },
+  {
+   "key": "stanceKey",
+   "en": "mean stance, from −2 to +2",
+   "pt": "postura média, de −2 a +2"
+  },
+  {
+   "key": "clickCell",
+   "en": "A click lists its works.",
+   "pt": "Um clique lista suas obras."
+  },
+  {
+   "key": "descSociety",
+   "en": "The society the work shows, from a dystopia (−2: systematically oppressive or broken, and that is central) to a utopia (+2: offered as a model); 0 is an ordinary society, or one the work does not examine. The work's own attitude, not the reader's.",
+   "pt": "A sociedade que a obra retrata, da distopia (−2: opressiva ou quebrada de modo sistemático, e isso é central) à utopia (+2: oferecida como modelo); 0 é uma sociedade comum, ou que a obra não examina. A atitude da própria obra, não a do leitor."
+  },
+  {
+   "key": "descNovum",
+   "en": "The work's attitude to its novum, from alarm (−2: above all a threat) to enthusiasm (+2: a promise); 0 is neutral, the novum a tool or a setting. A catastrophe is judged as the work presents it; the ways out show in the horizon.",
+   "pt": "A atitude da obra diante do seu novum, do alarme (−2: antes de tudo uma ameaça) ao entusiasmo (+2: uma promessa); 0 é neutra, o novum como ferramenta ou cenário. Uma catástrofe é julgada como a obra a apresenta; as saídas aparecem no horizonte."
+  },
+  {
+   "key": "descHorizon",
+   "en": "Where the ending points, from fatalism (−2: the outcome forecloses hope) to hope (+2: things can be made better); 0 is open or undecided.",
+   "pt": "Para onde aponta o final, do fatalismo (−2: o desfecho fecha a esperança) à esperança (+2: as coisas podem melhorar); 0 é aberto ou indefinido."
+  },
+  {
+   "key": "horizonHidden",
+   "en": "The horizon tells where the stories end, and under a filter a cell of a few works can tell each of their endings. It stays hidden while the spoilers are.",
+   "pt": "O horizonte conta onde as histórias terminam, e com um filtro uma célula de poucas obras pode contar o final de cada uma. Fica oculto enquanto os spoilers estiverem."
+  },
+  {
+   "key": "showSpoilers",
+   "en": "Show the spoilers",
+   "pt": "Mostrar os spoilers"
+  },
+  {
+   "key": "stanceFiltered",
+   "en": "Computed over the works that pass the filters. The ≈ marks of the robustness check, made on the whole corpus, are left out.",
+   "pt": "Calculado sobre as obras que passam nos filtros. As marcas ≈ da verificação de robustez, feita sobre o corpus inteiro, ficam de fora."
+  },
+  {
+   "key": "peakKey",
+   "en": "peak of a code; hollow where it did not hold",
+   "pt": "pico de um código; vazado onde não se sustentou"
+  },
+  {
+   "key": "noneAtAll",
+   "en": "No work here.",
+   "pt": "Nenhuma obra aqui."
+  },
+  {
+   "key": "hiddenOne",
+   "en": "hidden",
+   "pt": "oculto"
+  },
+  {
+   "key": "trendShort",
+   "en": "{0} points a decade",
+   "pt": "{0} pontos por década"
+  },
+  {
+   "key": "fewKey",
+   "en": "fewer than 3 works",
+   "pt": "menos de 3 obras"
+  },
+  {
+   "key": "noWorksKey",
+   "en": "no works",
+   "pt": "nenhuma obra"
+  },
+  {
+   "key": "fewCell",
+   "en": "too few to read alone",
+   "pt": "poucas para se ler sozinhas"
+  },
+  {
+   "key": "fewL",
+   "en": "Under 3 works",
+   "pt": "Menos de 3 obras"
+  },
+  {
+   "key": "beforeY",
+   "en": "before {0}",
+   "pt": "antes de {0}"
+  },
+  {
+   "key": "lnSub",
+   "en": "Twelve ideas followed through the genre, one work at a time: what each work does with the idea, in the order of the years.",
+   "pt": "Doze ideias seguidas pelo gênero, uma obra de cada vez: o que cada obra faz com a ideia, na ordem dos anos."
+  },
+  {
+   "key": "lnMeta",
+   "en": "{0}–{1} · {2} · {3}",
+   "pt": "{0}–{1} · {2} · {3}"
+  },
+  {
+   "key": "oneTradition",
+   "en": "1 tradition",
+   "pt": "1 tradição"
+  },
+  {
+   "key": "nTraditions",
+   "en": "{0} traditions",
+   "pt": "{0} tradições"
+  },
+  {
+   "key": "lnPass",
+   "en": "{0} of its {1} works pass the filters",
+   "pt": "{0} das suas {1} obras passam nos filtros"
+  },
+  {
+   "key": "lnOut",
+   "en": "Only the works that pass the filters are shown; a lineage with none of them is left out.",
+   "pt": "Só aparecem as obras que passam nos filtros; uma linhagem sem nenhuma delas fica de fora."
+  },
+  {
+   "key": "lnShown",
+   "en": "{0} of the {1} steps pass the filters; the others are left out.",
+   "pt": "{0} dos {1} passos passam nos filtros; os outros ficam de fora."
+  },
+  {
+   "key": "lnNone",
+   "en": "No step of this lineage passes the filters.",
+   "pt": "Nenhum passo desta linhagem passa nos filtros."
+  },
+  {
+   "key": "lnNotPassing",
+   "en": "does not pass the filters",
+   "pt": "não passa nos filtros"
+  },
+  {
+   "key": "openLineage",
+   "en": "Read the lineage ›",
+   "pt": "Ler a linhagem ›"
+  },
+  {
+   "key": "allLineages",
+   "en": "‹ All lineages",
+   "pt": "‹ Todas as linhagens"
+  },
+  {
+   "key": "lnRail",
+   "en": "The steps on the years",
+   "pt": "Os passos nos anos"
+  },
+  {
+   "key": "lnCurrent",
+   "en": "the step in view",
+   "pt": "o passo em vista"
+  },
+  {
+   "key": "relPrev",
+   "en": "Recorded link with",
+   "pt": "Relação registrada com"
+  },
+  {
+   "key": "prevStep",
+   "en": "‹ Previous step",
+   "pt": "‹ Passo anterior"
+  },
+  {
+   "key": "nextStep",
+   "en": "Next step ›",
+   "pt": "Próximo passo ›"
+  },
+  {
+   "key": "evSub",
+   "en": "Each event of the real world on the years, the years before 1800 compressed as on the timeline, and on its row the works that carry one of its novum codes: in light before it, in grey from it on. The earliest is ringed, with its lead over the event; a diamond marks the works the event names as having imagined it. The last columns give the share of works with the idea in the 20 years before the event and in the 20 from it, hatched under 3 works and dotted where the 20 years reach the present.",
+   "pt": "Cada acontecimento do mundo real nos anos, os anos antes de 1800 comprimidos como na linha do tempo, e na sua linha as obras que trazem um dos seus códigos de novum: claras antes dele, cinzentas a partir dele. A mais antiga tem um anel, com sua antecedência sobre o acontecimento; um losango marca as obras que o acontecimento cita como tendo-o imaginado. As últimas colunas dão a parcela das obras com a ideia nos 20 anos antes do acontecimento e nos 20 a partir dele, hachurada abaixo de 3 obras e pontilhada onde os 20 anos chegam ao presente."
+  },
+  {
+   "key": "evSubCol",
+   "en": "Each event of the real world, with the lead of the earliest work with one of its ideas, and the share of works with the idea in the 20 years before it and in the 20 from it. An event opens into its works.",
+   "pt": "Cada acontecimento do mundo real, com a antecedência da obra mais antiga com uma das suas ideias, e a parcela das obras com a ideia nos 20 anos antes dele e nos 20 a partir dele. Um acontecimento se abre nas suas obras."
+  },
+  {
+   "key": "evFiltered",
+   "en": "Computed over the works that pass the filters; only the events with one of them are shown.",
+   "pt": "Calculado sobre as obras que passam nos filtros; só aparecem os acontecimentos com alguma delas."
+  },
+  {
+   "key": "evEvent",
+   "en": "Event",
+   "pt": "Acontecimento"
+  },
+  {
+   "key": "evLead",
+   "en": "Lead",
+   "pt": "Antecedência"
+  },
+  {
+   "key": "evBeforeH",
+   "en": "20 years before",
+   "pt": "20 anos antes"
+  },
+  {
+   "key": "evAfterH",
+   "en": "20 from it",
+   "pt": "20 a partir dele"
+  },
+  {
+   "key": "evBefore",
+   "en": "a work before the event",
+   "pt": "uma obra antes do acontecimento"
+  },
+  {
+   "key": "evAfter",
+   "en": "a work from the event on",
+   "pt": "uma obra a partir do acontecimento"
+  },
+  {
+   "key": "evNamed",
+   "en": "the event names it as having imagined it",
+   "pt": "o acontecimento a cita como tendo-o imaginado"
+  },
+  {
+   "key": "evKeyEvent",
+   "en": "the event",
+   "pt": "o acontecimento"
+  },
+  {
+   "key": "evKeyEarliest",
+   "en": "the earliest work, and its lead",
+   "pt": "a obra mais antiga, e sua antecedência"
+  },
+  {
+   "key": "evIdeas",
+   "en": "Ideas",
+   "pt": "Ideias"
+  },
+  {
+   "key": "evEarliest",
+   "en": "Earliest work",
+   "pt": "Obra mais antiga"
+  },
+  {
+   "key": "evLeadOf",
+   "en": "{0} before the event",
+   "pt": "{0} antes do acontecimento"
+  },
+  {
+   "key": "evNoEarlier",
+   "en": "No work with the idea before it.",
+   "pt": "Nenhuma obra com a ideia antes dele."
+  },
+  {
+   "key": "evNamedBy",
+   "en": "Imagined, it says, by",
+   "pt": "Imaginado, segundo ele, por"
+  },
+  {
+   "key": "evBefore20",
+   "en": "The 20 years before",
+   "pt": "Os 20 anos antes"
+  },
+  {
+   "key": "evAfter20",
+   "en": "The 20 years from it",
+   "pt": "Os 20 anos a partir dele"
+  },
+  {
+   "key": "evShareOf",
+   "en": "{0} of {1}; interval {2}",
+   "pt": "{0} de {1}; intervalo {2}"
+  },
+  {
+   "key": "evBeforeL",
+   "en": "Before the event",
+   "pt": "Antes do acontecimento"
+  },
+  {
+   "key": "evAfterL",
+   "en": "From the event on",
+   "pt": "A partir do acontecimento"
+  },
+  {
+   "key": "evListBefore",
+   "en": "All years before it: {0}",
+   "pt": "Todos os anos antes dele: {0}"
+  },
+  {
+   "key": "evListAfter",
+   "en": "All years from it on: {0}",
+   "pt": "Todos os anos a partir dele: {0}"
+  },
+  {
+   "key": "evCategories",
+   "en": "Categories of events",
+   "pt": "Categorias de acontecimentos"
+  },
+  {
+   "key": "evOrder",
+   "en": "Order",
+   "pt": "Ordem"
+  },
+  {
+   "key": "evByYear",
+   "en": "by year",
+   "pt": "por ano"
+  },
+  {
+   "key": "evByLead",
+   "en": "by lead",
+   "pt": "por antecedência"
+  },
+  {
+   "key": "oneYear",
+   "en": "1 year",
+   "pt": "1 ano"
+  },
+  {
+   "key": "nYears",
+   "en": "{0} years",
+   "pt": "{0} anos"
+  },
+  {
+   "key": "evMini",
+   "en": "{0} in the 20 years before, {1} in the 20 from it",
+   "pt": "{0} nos 20 anos antes, {1} nos 20 a partir dele"
+  },
+  {
+   "key": "trSub",
+   "en": "How an idea ages: for each novum, its first work and the mix of the modes its works take in each 20-year window, from the one that originates it to the conventional, the subverted and the satirized. Each window starts 5 years after the one before, so the bars overlap and a work counts in four of them, side by side. A code opens into its works.",
+   "pt": "Como uma ideia envelhece: para cada novum, sua primeira obra e a mistura dos modos que suas obras assumem em cada janela de 20 anos, da que a origina à convencional, à subvertida e à satirizada. Cada janela começa 5 anos depois da anterior, por isso as barras se sobrepõem e uma obra conta em quatro delas, lado a lado. Um código se abre nas suas obras."
+  },
+  {
+   "key": "trSubOne",
+   "en": "The share of each mode among the works with the code, in 20-year windows advancing by 5; above, the works per window. The windows overlap, so a work counts in four bars side by side. A line marks the first work, when it falls within the windows.",
+   "pt": "A parcela de cada modo entre as obras com o código, em janelas de 20 anos que avançam de 5 em 5; acima, as obras por janela. As janelas se sobrepõem, por isso uma obra conta em quatro barras lado a lado. Uma linha marca a primeira obra, quando ela cai dentro das janelas."
+  },
+  {
+   "key": "trModes",
+   "en": "What the modes record",
+   "pt": "O que os modos registram"
+  },
+  {
+   "key": "trNone",
+   "en": "No work with this code passes the filters.",
+   "pt": "Nenhuma obra com este código passa pelos filtros."
+  },
+  {
+   "key": "trNoWindows",
+   "en": "The works with this code that pass the filters all come before the windows, which begin in {0}.",
+   "pt": "As obras com este código que passam pelos filtros vêm todas antes das janelas, que começam em {0}."
+  },
+  {
+   "key": "trChartL",
+   "en": "the share of each mode in each window, and the works per window; the data table lists them by keyboard",
+   "pt": "a parcela de cada modo em cada janela, e as obras por janela; a tabela de dados as lista pelo teclado"
+  },
+  {
+   "key": "trFirstL",
+   "en": "first work",
+   "pt": "primeira obra"
+  },
+  {
+   "key": "trBefore",
+   "en": "before the windows, which begin in {0}",
+   "pt": "antes das janelas, que começam em {0}"
+  },
+  {
+   "key": "trFiltered",
+   "en": "Filtered: the shares, the counts and the first work are those of the works that pass the filters; the codes none of them carries are left out.",
+   "pt": "Filtrado: as parcelas, as contagens e a primeira obra são as das obras que passam pelos filtros; os códigos que nenhuma delas tem ficam de fora."
+  },
+  {
+   "key": "trFirst",
+   "en": "first:",
+   "pt": "primeira:"
+  },
+  {
+   "key": "trFirstKey",
+   "en": "the first work",
+   "pt": "a primeira obra"
+  },
+  {
+   "key": "trAll",
+   "en": "All {0}",
+   "pt": "Todas as {0}"
+  },
+  {
+   "key": "trAllCodes",
+   "en": "‹ All novum codes",
+   "pt": "‹ Todos os códigos de novum"
+  },
+  {
+   "key": "trFewShort",
+   "en": "fewer than 3 works",
+   "pt": "menos de 3 obras"
+  },
+  {
+   "key": "trClick",
+   "en": "A click lists the works of that window and mode.",
+   "pt": "Um clique lista as obras daquela janela e daquele modo."
+  },
+  {
+   "key": "gpSub",
+   "en": "Do two ideas share works more often than chance would put them together? Chance is the works with one code, times the works with the other, over all the works.",
+   "pt": "Duas ideias aparecem juntas mais do que o acaso as juntaria? O acaso é: as obras com um código, vezes as obras com o outro, divididas por todas as obras."
+  },
+  {
+   "key": "gpExample",
+   "en": "For example, {0} and {1} share {2} where chance gives {3}: {4} times as often.",
+   "pt": "Por exemplo, {0} e {1} dividem {2} onde o acaso dá {3}: {4} vezes mais."
+  },
+  {
+   "key": "gpKeyT",
+   "en": "How each cell is classified",
+   "pt": "Como cada célula é classificada"
+  },
+  {
+   "key": "gpNameScale",
+   "en": "Against chance",
+   "pt": "Contra o acaso"
+  },
+  {
+   "key": "gpRuleScale",
+   "en": "Green: more often than chance, fuller up to 10 times. Magenta: less often, fuller down to a third; full magenta is a gap. Faint: near chance.",
+   "pt": "Verde: mais que o acaso, mais cheio até 10 vezes. Magenta: menos, mais cheio até um terço; magenta cheio é uma lacuna. Fraco: perto do acaso."
+  },
+  {
+   "key": "gpFamNovum",
+   "en": "Novum codes",
+   "pt": "Códigos de novum"
+  },
+  {
+   "key": "gpFamQuestion",
+   "en": "Questions",
+   "pt": "Questões"
+  },
+  {
+   "key": "gpFamilies",
+   "en": "Novum codes above, questions below, braced on the left; the lower-left block pairs one of each. A work counts for a code if it is one of its novum codes or a question it weighs 2 or more.",
+   "pt": "Códigos de novum em cima, questões embaixo, com chaves à esquerda; o bloco inferior esquerdo junta um de cada. Uma obra conta para um código se ele é um dos seus códigos de novum ou uma questão que ela pesa 2 ou mais."
+  },
+  {
+   "key": "gpNameNone",
+   "en": "Too few to say",
+   "pt": "Poucas obras para dizer"
+  },
+  {
+   "key": "gpRuleNone",
+   "en": "Chance would put the two together in fewer than 3 works, so sharing none says nothing. Not a gap: 0 together where chance gives 4.9 is a gap; where chance gives 0.8, too few to say.",
+   "pt": "O acaso juntaria os dois em menos de 3 obras, então não dividir nenhuma não diz nada. Não é uma lacuna: 0 juntas onde o acaso dá 4,9 é uma lacuna; onde dá 0,8, poucas para dizer."
+  },
+  {
+   "key": "gpSubPairs",
+   "en": "The 60 pairs that meet most often against chance, among those in 3 works or more: how many works carry both, how many chance would give, and the ratio.",
+   "pt": "Os 60 pares que mais se encontram além do acaso, entre os que estão em 3 obras ou mais: quantas obras trazem os dois, quantas o acaso daria, e a razão."
+  },
+  {
+   "key": "gpSubGaps",
+   "en": "The gaps: pairs that chance would put together in 3 works or more, found in a third of that or fewer.",
+   "pt": "As lacunas: pares que o acaso juntaria em 3 obras ou mais, encontrados em um terço disso ou menos."
+  },
+  {
+   "key": "gpSubStance",
+   "en": "Each theme's works on each axis, split by sign, against all the works: their bar on top, its splits carried down as dotted guides. A stance gap, outlined, is a sign that chance would give the theme in 3 works or more and that it takes in 1 or none.",
+   "pt": "As obras de cada tema em cada eixo, divididas por sinal, contra todas as obras: a barra delas no topo, seus cortes descendo como guias pontilhadas. Uma lacuna de postura, tracejada, é um sinal que o acaso daria ao tema em 3 obras ou mais e que ele assume em 1 ou nenhuma."
+  },
+  {
+   "key": "gpFamT",
+   "en": "Themes",
+   "pt": "Temas"
+  },
+  {
+   "key": "gpFamNovumSub",
+   "en": "what a work imagines",
+   "pt": "o que uma obra imagina"
+  },
+  {
+   "key": "gpFamQuestionSub",
+   "en": "what a work asks, when it weighs 2 or more",
+   "pt": "o que uma obra pergunta, quando pesa 2 ou mais"
+  },
+  {
+   "key": "gpGapsN",
+   "en": "{0} stance gaps",
+   "pt": "{0} lacunas de postura"
+  },
+  {
+   "key": "gpGapsOne",
+   "en": "1 stance gap",
+   "pt": "1 lacuna de postura"
+  },
+  {
+   "key": "gpGapsNone",
+   "en": "no stance gap",
+   "pt": "nenhuma lacuna de postura"
+  },
+  {
+   "key": "gpAllWorks",
+   "en": "All works",
+   "pt": "Todas as obras"
+  },
+  {
+   "key": "gpStanceGapTip",
+   "en": "a stance gap: chance would give {0}, found {1}",
+   "pt": "uma lacuna de postura: o acaso daria {0}, encontradas {1}"
+  },
+  {
+   "key": "gpBarClick",
+   "en": "A click lists the works of that sign.",
+   "pt": "Um clique lista as obras daquele sinal."
+  },
+  {
+   "key": "gpSignsL",
+   "en": "Each theme's works by sign on each axis, against all the works; the data table lists them by keyboard",
+   "pt": "As obras de cada tema por sinal em cada eixo, contra todas as obras; a tabela de dados as lista pelo teclado"
+  },
+  {
+   "key": "gpSignsTable",
+   "en": "Each theme's works by sign",
+   "pt": "As obras de cada tema por sinal"
+  },
+  {
+   "key": "sgKeyNeg",
+   "en": "below 0 (dystopian, alarmed, fatalist)",
+   "pt": "abaixo de 0 (distópica, alarmada, fatalista)"
+  },
+  {
+   "key": "sgKeyPos",
+   "en": "above 0 (utopian, enthusiastic, hopeful)",
+   "pt": "acima de 0 (utópica, entusiasmada, esperançosa)"
+  },
+  {
+   "key": "sgKeyGap",
+   "en": "a stance gap, where all the works would put the sign",
+   "pt": "uma lacuna de postura, onde o conjunto poria o sinal"
+  },
+  {
+   "key": "sgKeyGuide",
+   "en": "where all the works split",
+   "pt": "onde o conjunto se divide"
+  },
+  {
+   "key": "gpFiltered",
+   "en": "Computed over the works that pass the filters; the robustness check, made over the whole corpus, is left out.",
+   "pt": "Calculado sobre as obras que passam nos filtros; a verificação de robustez, feita sobre o corpus inteiro, fica de fora."
+  },
+  {
+   "key": "gpTogether",
+   "en": "{0} together; {1} by chance",
+   "pt": "{0} juntas; {1} pelo acaso"
+  },
+  {
+   "key": "gpLift",
+   "en": "{0} times as often as chance",
+   "pt": "{0} vezes o acaso"
+  },
+  {
+   "key": "gpGapLine",
+   "en": "a gap: {0} together, {1} by chance",
+   "pt": "uma lacuna: {0} juntas, {1} pelo acaso"
+  },
+  {
+   "key": "gpGapIs",
+   "en": "a gap: a third of chance or less",
+   "pt": "uma lacuna: um terço do acaso ou menos"
+  },
+  {
+   "key": "gpFew",
+   "en": "too few to say: chance would give fewer than 3 together",
+   "pt": "poucas para dizer: o acaso daria menos de 3 juntas"
+  },
+  {
+   "key": "gpClick",
+   "en": "A click lists the works with both.",
+   "pt": "Um clique lista as obras com os dois."
+  },
+  {
+   "key": "gpMatrixL",
+   "en": "The pairs of codes: how often they meet against chance, and the gaps. The Strongest pairs view lists every pair of a code, by keyboard.",
+   "pt": "Os pares de códigos: quanto se encontram além do acaso, e as lacunas. A vista Pares mais fortes lista todos os pares de um código, pelo teclado."
+  },
+  {
+   "key": "gpView",
+   "en": "View",
+   "pt": "Vista"
+  },
+  {
+   "key": "gpMatrix",
+   "en": "Matrix",
+   "pt": "Matriz"
+  },
+  {
+   "key": "gpPairs",
+   "en": "Strongest pairs",
+   "pt": "Pares mais fortes"
+  },
+  {
+   "key": "gpGaps",
+   "en": "Gaps",
+   "pt": "Lacunas"
+  },
+  {
+   "key": "gpStance",
+   "en": "Stance gaps",
+   "pt": "Lacunas de postura"
+  },
+  {
+   "key": "gpPairsS",
+   "en": "Pairs",
+   "pt": "Pares"
+  },
+  {
+   "key": "gpStanceS",
+   "en": "Stance",
+   "pt": "Postura"
+  },
+  {
+   "key": "gpPairCol",
+   "en": "Pair",
+   "pt": "Par"
+  },
+  {
+   "key": "gpTogetherCol",
+   "en": "Together",
+   "pt": "Juntas"
+  },
+  {
+   "key": "gpExpectedCol",
+   "en": "By chance",
+   "pt": "Pelo acaso"
+  },
+  {
+   "key": "gpLiftCol",
+   "en": "Against chance",
+   "pt": "Além do acaso"
+  },
+  {
+   "key": "gpFoundCol",
+   "en": "Found",
+   "pt": "Encontradas"
+  },
+  {
+   "key": "gpTimes",
+   "en": "{0}×",
+   "pt": "{0}×"
+  },
+  {
+   "key": "gpSignCol",
+   "en": "Sign",
+   "pt": "Sinal"
+  },
+  {
+   "key": "gpSign0",
+   "en": "0, neither side",
+   "pt": "0, nenhum dos lados"
+  },
+  {
+   "key": "gpSignNeg",
+   "en": "below 0 ({0})",
+   "pt": "abaixo de 0 ({0})"
+  },
+  {
+   "key": "gpSignPos",
+   "en": "above 0 ({0})",
+   "pt": "acima de 0 ({0})"
+  },
+  {
+   "key": "gpAllWith",
+   "en": "every work with the theme",
+   "pt": "todas as obras com o tema"
+  },
+  {
+   "key": "gpKeyMore",
+   "en": "more often than chance (full: 10 times or more)",
+   "pt": "mais que o acaso (cheio: 10 vezes ou mais)"
+  },
+  {
+   "key": "gpKeyLess",
+   "en": "less often than chance (full: a gap)",
+   "pt": "menos que o acaso (cheio: uma lacuna)"
+  },
+  {
+   "key": "gpKeyGap",
+   "en": "a gap: seldom together, though chance would bring them",
+   "pt": "uma lacuna: raramente juntos, embora o acaso os juntasse"
+  },
+  {
+   "key": "gpKeyNone",
+   "en": "too few works to say",
+   "pt": "poucas obras para dizer"
+  },
+  {
+   "key": "gpUntested",
+   "en": "fewer than 5 works together, not put to the robustness check",
+   "pt": "menos de 5 obras juntas, fora da verificação de robustez"
+  },
+  {
+   "key": "gpPairsOf",
+   "en": "Pairs of",
+   "pt": "Pares de"
+  },
+  {
+   "key": "gpTop60",
+   "en": "the 60 strongest pairs",
+   "pt": "os 60 pares mais fortes"
+  },
+  {
+   "key": "gpChecked",
+   "en": "The robustness check held for {1} of the {0} strongest pairs (5 works or more). A collection that reprints works of the corpus counts only for its new pieces.",
+   "pt": "A verificação de robustez sustentou {1} dos {0} pares mais fortes (5 obras ou mais). Uma coletânea que reimprime obras do corpus conta só pelas peças novas."
+  },
+  {
+   "key": "gpNamesEn",
+   "en": "The names of the codes are in English until they are translated.",
+   "pt": "Os nomes dos códigos estão em inglês até serem traduzidos."
+  },
+  {
+   "key": "tdCompare",
+   "en": "Compare",
+   "pt": "Comparar"
+  },
+  {
+   "key": "tdTraditions",
+   "en": "Traditions",
+   "pt": "Tradições"
+  },
+  {
+   "key": "tdWomen",
+   "en": "Women among the authors",
+   "pt": "Mulheres entre os autores"
+  },
+  {
+   "key": "tdWomenS",
+   "en": "Women",
+   "pt": "Mulheres"
+  },
+  {
+   "key": "tdMovements",
+   "en": "Movements",
+   "pt": "Movimentos"
+  },
+  {
+   "key": "tdSubT",
+   "en": "How the literary traditions treated the same ideas: where their works were first published, over time; their stance on the three axes; and the themes that come up more often in each than in all the works.",
+   "pt": "Como as tradições literárias trataram as mesmas ideias: onde suas obras foram publicadas primeiro, ao longo do tempo; sua postura nos três eixos; e os temas que aparecem mais em cada uma do que no conjunto das obras."
+  },
+  {
+   "key": "tdSubW",
+   "en": "The works with a woman among their authors or editors against the others: their stance on the three axes, and the themes that come up more often in each than in all the works.",
+   "pt": "As obras com uma mulher entre os autores ou organizadores, contra as demais: sua postura nos três eixos, e os temas que aparecem mais em cada grupo do que no conjunto das obras."
+  },
+  {
+   "key": "tdSubM",
+   "en": "The movements of ten works or more: their stance on the three axes, and the themes that come up more often in each than in all the works.",
+   "pt": "Os movimentos de dez obras ou mais: sua postura nos três eixos, e os temas que aparecem mais em cada um do que no conjunto das obras."
+  },
+  {
+   "key": "tdFiltered",
+   "en": "Filtered: the map, the groups, their stance and their themes are computed over the works that pass the filters, and “all the works” means all of those; a group with fewer than 10 of them is left out.",
+   "pt": "Filtrado: o mapa, os grupos, sua postura e seus temas são calculados sobre as obras que passam pelos filtros, e “todas as obras” quer dizer todas elas; um grupo com menos de 10 delas fica de fora."
+  },
+  {
+   "key": "tdMapT",
+   "en": "Where the works were first published",
+   "pt": "Onde as obras foram publicadas primeiro"
+  },
+  {
+   "key": "tdMapSub",
+   "en": "Each country at its capital, the circle's area its works in the period. Pick a tradition on the right to see where its works were first published.",
+   "pt": "Cada país na sua capital, a área do círculo as suas obras no período. Escolha uma tradição à direita para ver onde suas obras foram publicadas primeiro."
+  },
+  {
+   "key": "tdListSub",
+   "en": "The works of each tradition in the period, and the countries where they were first published; a tradition or a country lists its works.",
+   "pt": "As obras de cada tradição no período, e os países onde foram publicadas primeiro; uma tradição ou um país lista suas obras."
+  },
+  {
+   "key": "tdMapL",
+   "en": "Map of the countries where the works were first published; the data table lists them by keyboard",
+   "pt": "Mapa dos países onde as obras foram publicadas primeiro; a tabela de dados os lista pelo teclado"
+  },
+  {
+   "key": "tdPlaces",
+   "en": "The countries of first publication",
+   "pt": "Os países da primeira publicação"
+  },
+  {
+   "key": "tdCountryCol",
+   "en": "Country",
+   "pt": "País"
+  },
+  {
+   "key": "tdListL",
+   "en": "The traditions of the period, each listing its works",
+   "pt": "As tradições do período, cada uma listando suas obras"
+  },
+  {
+   "key": "tdNoMean",
+   "en": "fewer than 10 works",
+   "pt": "menos de 10 obras"
+  },
+  {
+   "key": "tdPicked",
+   "en": "{0}: {1} in {2} countries",
+   "pt": "{0}: {1} em {2} países"
+  },
+  {
+   "key": "tdCredit",
+   "en": "Map: Natural Earth, public domain; Equal Earth projection, which keeps areas true.",
+   "pt": "Mapa: Natural Earth, domínio público; projeção Equal Earth, que mantém as áreas verdadeiras."
+  },
+  {
+   "key": "tdHere",
+   "en": "{0} first published here",
+   "pt": "{0} publicadas primeiro aqui"
+  },
+  {
+   "key": "tdClick",
+   "en": "A click lists the works.",
+   "pt": "Um clique lista as obras."
+  },
+  {
+   "key": "tdPick",
+   "en": "The traditions, to pick one out on the map",
+   "pt": "As tradições, para destacar uma no mapa"
+  },
+  {
+   "key": "tdStanceT",
+   "en": "Stance",
+   "pt": "Postura"
+  },
+  {
+   "key": "tdStanceSub",
+   "en": "The mean stance of each group's works on the three axes, with its 95% interval; groups of 10 works or more among those that pass the filters. The thin line is all of them together.",
+   "pt": "A postura média das obras de cada grupo nos três eixos, com seu intervalo de 95%; grupos de 10 obras ou mais entre as que passam nos filtros. A linha fina é o conjunto de todas elas."
+  },
+  {
+   "key": "tdWhole",
+   "en": "All the works",
+   "pt": "Todas as obras"
+  },
+  {
+   "key": "tdWoman",
+   "en": "A woman among the authors or editors",
+   "pt": "Uma mulher entre os autores ou organizadores"
+  },
+  {
+   "key": "tdTimeT",
+   "en": "Over time",
+   "pt": "Ao longo do tempo"
+  },
+  {
+   "key": "tdTimeSub",
+   "en": "The share of the works with a woman among the authors or editors in each 20-year window, advancing by 5, with its 95% interval; hatched where a window has fewer than 3 works, dashed where it is cut at the present.",
+   "pt": "A parcela das obras com uma mulher entre os autores ou organizadores em cada janela de 20 anos, que avança de 5 em 5, com seu intervalo de 95%; hachurada onde a janela tem menos de 3 obras, tracejada onde é cortada no presente."
+  },
+  {
+   "key": "tdTimeAll",
+   "en": "All the years: {0}, {1} of {2}",
+   "pt": "Todos os anos: {0}, {1} de {2}"
+  },
+  {
+   "key": "tdTimeAllS",
+   "en": "all the years {0}",
+   "pt": "todos os anos {0}"
+  },
+  {
+   "key": "tdTimeK",
+   "en": "{0} by a woman, of {1}",
+   "pt": "{0} com uma mulher, de {1}"
+  },
+  {
+   "key": "tdTimeCol",
+   "en": "By a woman",
+   "pt": "Com uma mulher"
+  },
+  {
+   "key": "tdShareCol",
+   "en": "Share",
+   "pt": "Parcela"
+  },
+  {
+   "key": "tdTimeW",
+   "en": "Over time: under the filter “a woman among the authors” every work has one, so the share over time is left out.",
+   "pt": "Ao longo do tempo: sob o filtro “uma mulher entre os autores” toda obra tem uma, por isso a parcela ao longo do tempo fica de fora."
+  },
+  {
+   "key": "tdNoWoman",
+   "en": "No woman among the authors or editors",
+   "pt": "Nenhuma mulher entre os autores ou organizadores"
+  },
+  {
+   "key": "tdCodesT",
+   "en": "The themes more frequent in each",
+   "pt": "Os temas mais frequentes em cada um"
+  },
+  {
+   "key": "tdCodesSub",
+   "en": "For each group, the themes (novum codes, and the questions a work weighs) that come up at least half as often again among its works as among all the works, in 3 of its works or more: at most five, the most marked first. Each chip gives the theme's share of the group's works against its share of all the works; a chip lists its works.",
+   "pt": "Para cada grupo, os temas (códigos de novum, e as questões que uma obra pesa) que aparecem entre as suas obras pelo menos uma vez e meia mais do que no conjunto das obras, em 3 obras do grupo ou mais: no máximo cinco, o mais marcado primeiro. Cada etiqueta dá a parcela do tema nas obras do grupo contra a parcela dele no conjunto; uma etiqueta lista suas obras."
+  },
+  {
+   "key": "tdShareVs",
+   "en": "{0} of the group's works, against {1} of all the works",
+   "pt": "{0} das obras do grupo, contra {1} do conjunto das obras"
+  },
+  {
+   "key": "tdTimes",
+   "en": "{0} times as often",
+   "pt": "{0} vezes mais"
+  },
+  {
+   "key": "tdNone",
+   "en": "No theme stands out.",
+   "pt": "Nenhum tema se destaca."
+  },
+  {
+   "key": "tdChip",
+   "en": "{0} against {1}",
+   "pt": "{0} contra {1}"
+  },
+  {
+   "key": "tdExample",
+   "en": "For example, in the group “{2}”, {0} is in {1} of the works, against {3} of all the works: {4} times as often.",
+   "pt": "Por exemplo, no grupo “{2}”, {0} está em {1} das obras, contra {3} do conjunto das obras: {4} vezes mais."
+  },
+  {
+   "key": "tdNoGroups",
+   "en": "No group has 10 works or more among those that pass the filters.",
+   "pt": "Nenhum grupo tem 10 obras ou mais entre as que passam pelos filtros."
+  },
+  {
+   "key": "tdKeyCountry",
+   "en": "works first published in a country, by area",
+   "pt": "obras publicadas primeiro num país, pela área"
+  },
+  {
+   "key": "tdKeyPicked",
+   "en": "the works of the tradition picked out",
+   "pt": "as obras da tradição destacada"
+  },
+  {
+   "key": "tdKeyMean",
+   "en": "mean stance and its 95% interval",
+   "pt": "postura média e seu intervalo de 95%"
+  },
+  {
+   "key": "tdKeyWhole",
+   "en": "all the works",
+   "pt": "todas as obras"
+  },
+  {
+   "key": "fewHide",
+   "en": "hidden",
+   "pt": "ocultas"
+  },
+  {
+   "key": "fewShow",
+   "en": "shown",
+   "pt": "visíveis"
+  },
+  {
+   "key": "riverSub",
+   "en": "The mix of ideas over time: the novum groups of the works in each 20-year window, advancing by 5. Each window is drawn at its middle year, and since the windows overlap, a work counts in four of them.",
+   "pt": "A mistura de ideias ao longo do tempo: os grupos de novum das obras em cada janela de 20 anos, que avança de 5 em 5. Cada janela é desenhada no seu ano do meio e, como as janelas se sobrepõem, uma obra conta em quatro delas."
+  },
+  {
+   "key": "rvFiltered",
+   "en": "Filtered: only the works that pass, without the whole corpus's trends and peaks.",
+   "pt": "Filtrado: só as obras que passam, sem as tendências e os picos do corpus inteiro."
+  },
+  {
+   "key": "perWindow",
+   "en": "Works per window",
+   "pt": "Obras por janela"
+  },
+  {
+   "key": "perWindowSub",
+   "en": "the number on top",
+   "pt": "o número no topo"
+  },
+  {
+   "key": "mixT",
+   "en": "The mix",
+   "pt": "A mistura"
+  },
+  {
+   "key": "mixT2",
+   "en": "novum groups, scaled to 100%",
+   "pt": "grupos de novum, escalados a 100%"
+  },
+  {
+   "key": "detT",
+   "en": "Share of works, by group",
+   "pt": "Parcela das obras, por grupo"
+  },
+  {
+   "key": "detSub",
+   "en": "The share of works carrying the group, with its 95% interval, and of each of its codes. A work can carry several, so the shares do not add up to 100%.",
+   "pt": "A parcela das obras que trazem o grupo, com seu intervalo de 95%, e a de cada um de seus códigos. Uma obra pode trazer vários, por isso as parcelas não somam 100%."
+  },
+  {
+   "key": "ivOn",
+   "en": "shown",
+   "pt": "visível"
+  },
+  {
+   "key": "ivOff",
+   "en": "hidden",
+   "pt": "oculto"
+  },
+  {
+   "key": "lastFull",
+   "en": "{0}, the last full window",
+   "pt": "{0}, a última janela completa"
+  },
+  {
+   "key": "trendUp",
+   "en": "rising {0} points a decade",
+   "pt": "sobe {0} pontos por década"
+  },
+  {
+   "key": "trendDown",
+   "en": "falling {0} points a decade",
+   "pt": "cai {0} pontos por década"
+  },
+  {
+   "key": "peakIn",
+   "en": "peak in {0}",
+   "pt": "pico em {0}"
+  },
+  {
+   "key": "robustL",
+   "en": "robust",
+   "pt": "robusto"
+  },
+  {
+   "key": "clickBand",
+   "en": "A click on a band lists its works in that window.",
+   "pt": "Um clique numa faixa lista suas obras naquela janela."
+  },
+  {
+   "key": "groupsTab",
+   "en": "Groups",
+   "pt": "Grupos"
+  },
+  {
+   "key": "codesTab",
+   "en": "Codes of the group",
+   "pt": "Códigos do grupo"
+  },
+  {
+   "key": "carriesIt",
+   "en": "{0} of the works carry it",
+   "pt": "{0} das obras o trazem"
+  },
+  {
+   "key": "coverCol",
+   "en": "Cover",
+   "pt": "Capa"
+  },
+  {
+   "key": "novumCol",
+   "en": "Main novum",
+   "pt": "Novum principal"
+  },
+  {
+   "key": "stSoc",
+   "en": "Society",
+   "pt": "Sociedade"
+  },
+  {
+   "key": "stNov",
+   "en": "Novum",
+   "pt": "Novum"
+  },
+  {
+   "key": "stHor",
+   "en": "Horizon",
+   "pt": "Horizonte"
+  },
+  {
+   "key": "sortAsc",
+   "en": "ascending",
+   "pt": "crescente"
+  },
+  {
+   "key": "sortDesc",
+   "en": "descending",
+   "pt": "decrescente"
+  },
+  {
+   "key": "sortBy",
+   "en": "Sort by {0}",
+   "pt": "Ordenar por {0}"
+  },
+  {
+   "key": "matching",
+   "en": "Works matching “{0}”",
+   "pt": "Obras que contêm “{0}”"
+  },
+  {
+   "key": "clearSearch",
+   "en": "Clear the search",
+   "pt": "Limpar a busca"
+  },
+  {
+   "key": "noMatch",
+   "en": "No work passes the filters and the search.",
+   "pt": "Nenhuma obra passa nos filtros e na busca."
+  },
+  {
+   "key": "searchCount",
+   "en": "{0} works match",
+   "pt": "{0} obras encontradas"
+  },
+  {
+   "key": "stanceSub",
+   "en": "The mean stance of the works that carry each theme, in 20-year periods. A cell shows the mean, and its tooltip the number of works; a cell of fewer than 3 works is hidden unless the switch above shows it, hatched. The first column gathers every work before 1830; All years is the mean over all the theme's works, not a mean of the periods.",
+   "pt": "A postura média das obras que trazem cada tema, em períodos de 20 anos. Uma célula mostra a média, e sua dica o número de obras; uma célula com menos de 3 obras fica oculta, a menos que o seletor acima a mostre, hachurada. A primeira coluna reúne todas as obras antes de 1830; Todos os anos é a média sobre todas as obras do tema, não uma média dos períodos."
+  },
+  {
+   "key": "stanceCounts",
+   "en": "A work counts in every theme it carries (each novum, and each question of weight 2 or more), so filtering by one theme leaves the other themes of the same works on the map.",
+   "pt": "Uma obra conta em cada tema que traz (cada novum e cada questão de peso 2 ou mais); por isso, filtrar um tema deixa no mapa os outros temas das mesmas obras."
+  },
+  {
+   "key": "axisL",
+   "en": "Axis",
+   "pt": "Eixo"
+  },
+  {
+   "key": "horizonOut",
+   "en": "The {0} works whose ending is unknown are left out of the horizon.",
+   "pt": "As {0} obras cujo final é desconhecido ficam fora do horizonte."
+  },
+  {
+   "key": "themeCol",
+   "en": "Theme",
+   "pt": "Tema"
+  },
+  {
+   "key": "periodCol",
+   "en": "Period",
+   "pt": "Período"
+  },
+  {
+   "key": "meanCol",
+   "en": "Mean",
+   "pt": "Média"
+  },
+  {
+   "key": "wholeL",
+   "en": "All years",
+   "pt": "Todos os anos"
+  },
+  {
+   "key": "meanOf",
+   "en": "mean {0}",
+   "pt": "média {0}"
+  },
+  {
+   "key": "robustSign",
+   "en": "the sign holds in the robustness check",
+   "pt": "o sinal se sustenta na verificação de robustez"
+  },
+  {
+   "key": "notRobustSign",
+   "en": "the sign does not hold in the robustness check",
+   "pt": "o sinal não se sustenta na verificação de robustez"
+  },
+  {
+   "key": "pickTheme",
+   "en": "Theme",
+   "pt": "Tema"
+  },
+  {
+   "key": "unknownEnding",
+   "en": "unknown ending",
+   "pt": "final desconhecido"
+  },
+  {
+   "key": "mix",
+   "en": "Novum mix",
+   "pt": "Mistura de novum"
+  },
+  {
+   "key": "mixSub",
+   "en": "scaled to 100%",
+   "pt": "escalada a 100%"
+  },
+  {
+   "key": "mixSubF",
+   "en": "filtered works, 100%",
+   "pt": "obras filtradas, 100%"
+  },
+  {
+   "key": "mixSubW",
+   "en": "whole corpus, 100%",
+   "pt": "corpus inteiro, 100%"
+  },
+  {
+   "key": "events",
+   "en": "Events",
+   "pt": "Eventos"
+  },
+  {
+   "key": "compressed",
+   "en": "before 1800, compressed",
+   "pt": "antes de 1800, comprimido"
+  },
+  {
+   "key": "openW",
+   "en": "open the work ›",
+   "pt": "abrir a obra ›"
+  },
+  {
+   "key": "selected",
+   "en": "Selected",
+   "pt": "Selecionada"
+  },
+  {
+   "key": "countFull",
+   "en": "of {0} works · {1} relations · {2} traditions",
+   "pt": "de {0} obras · {1} relações · {2} tradições"
+  },
+  {
+   "key": "earlierOne",
+   "en": "earlier than the selection",
+   "pt": "anterior à selecionada"
+  },
+  {
+   "key": "laterOne",
+   "en": "later than the selection",
+   "pt": "posterior à selecionada"
+  },
+  {
+   "key": "ofMix",
+   "en": "{0} of the mix",
+   "pt": "{0} da mistura"
+  },
+  {
+   "key": "carry",
+   "en": "{0} of the works carry it",
+   "pt": "{0} das obras o trazem"
+  },
+  {
+   "key": "ciRange",
+   "en": "95% interval {0}–{1}",
+   "pt": "intervalo de 95% {0}–{1}"
+  },
+  {
+   "key": "seriesVolumes",
+   "en": "{0} volumes on the map",
+   "pt": "{0} volumes no mapa"
+  },
+  {
+   "key": "howTo",
+   "en": "How to read",
+   "pt": "Como ler"
+  },
+  {
+   "key": "method",
+   "en": "Methodology and credits",
+   "pt": "Metodologia e créditos"
+  },
+  {
+   "key": "mtSections",
+   "en": "The sections of the methodology",
+   "pt": "As seções da metodologia"
+  },
+  {
+   "key": "mtSection",
+   "en": "Section",
+   "pt": "Seção"
+  },
+  {
+   "key": "mtOnPage",
+   "en": "On this page",
+   "pt": "Nesta página"
+  },
+  {
+   "key": "mtEnglish",
+   "en": "This text is in English until it is translated.",
+   "pt": "Este texto está em inglês até ser traduzido."
+  },
+  {
+   "key": "mtCoverage",
+   "en": "Corpus coverage",
+   "pt": "Cobertura do corpus"
+  },
+  {
+   "key": "mtCodebook",
+   "en": "All the codes",
+   "pt": "Todos os códigos"
+  },
+  {
+   "key": "mtCredits",
+   "en": "Credits",
+   "pt": "Créditos"
+  },
+  {
+   "key": "mtCbIntro",
+   "en": "The {0} codes of the codebook, version {1}: {2} novum codes in {3} groups, what a work imagines, and {4} questions in {5} groups, what it asks. Each code has its definition, what it includes and excludes, and examples.",
+   "pt": "Os {0} códigos do livro de códigos, versão {1}: {2} códigos de novum em {3} grupos, o que uma obra imagina, e {4} questões em {5} grupos, o que ela pergunta. Cada código tem sua definição, o que inclui e exclui, e exemplos."
+  },
+  {
+   "key": "mtIncludes",
+   "en": "Includes:",
+   "pt": "Inclui:"
+  },
+  {
+   "key": "mtExcludes",
+   "en": "Excludes:",
+   "pt": "Exclui:"
+  },
+  {
+   "key": "mtExamples",
+   "en": "Examples:",
+   "pt": "Exemplos:"
+  },
+  {
+   "key": "mtCovers",
+   "en": "Covers",
+   "pt": "Capas"
+  },
+  {
+   "key": "mtCoversIntro",
+   "en": "{0} of the {1} works have an image: the cover of their first edition, or its title page or frontispiece for books from before illustrated covers, or the magazine a story first appeared in; {2} are from the first edition itself. Images in the public domain or under an open licence are credited as the licence asks; protected covers are shown small, for identification, as quotation.",
+   "pt": "{0} das {1} obras têm imagem: a capa da primeira edição, ou a folha de rosto ou o frontispício nos livros de antes das capas ilustradas, ou a revista em que um conto saiu primeiro; {2} são da própria primeira edição. Imagens em domínio público ou sob licença aberta são creditadas como a licença pede; capas protegidas aparecem pequenas, para identificação, como citação."
+  },
+  {
+   "key": "mtWork",
+   "en": "Work",
+   "pt": "Obra"
+  },
+  {
+   "key": "mtImage",
+   "en": "Image",
+   "pt": "Imagem"
+  },
+  {
+   "key": "mtEdition",
+   "en": "Edition",
+   "pt": "Edição"
+  },
+  {
+   "key": "mtCredit",
+   "en": "Credit",
+   "pt": "Crédito"
+  },
+  {
+   "key": "mtLicence",
+   "en": "Licence",
+   "pt": "Licença"
+  },
+  {
+   "key": "mtSource",
+   "en": "Source",
+   "pt": "Fonte"
+  },
+  {
+   "key": "mtNotFirst",
+   "en": "a later edition",
+   "pt": "uma edição posterior"
+  },
+  {
+   "key": "mtFonts",
+   "en": "Fonts",
+   "pt": "Fontes tipográficas"
+  },
+  {
+   "key": "mtFontsText",
+   "en": "Poppins, Barlow Semi Condensed and Literata, from the Google Fonts collection, under the SIL Open Font License 1.1, embedded as subsets of the characters the page shows.",
+   "pt": "Poppins, Barlow Semi Condensed e Literata, da coleção do Google Fonts, sob a SIL Open Font License 1.1, embutidas como subconjuntos dos caracteres que a página mostra."
+  },
+  {
+   "key": "mtMap",
+   "en": "Map",
+   "pt": "Mapa"
+  },
+  {
+   "key": "mtMapText",
+   "en": "The world map is Natural Earth's 1:110m countries, in the public domain, drawn in the Equal Earth projection, which keeps areas true.",
+   "pt": "O mapa-múndi são os países 1:110m do Natural Earth, em domínio público, desenhados na projeção Equal Earth, que mantém as áreas verdadeiras."
+  },
+  {
+   "key": "howTo1",
+   "en": "Each dot is a work, at the year it was first published, in the lane of its main novum group or, by tradition, of the region of its tradition; its size is its level.",
+   "pt": "Cada ponto é uma obra, no ano em que saiu pela primeira vez, na raia do grupo do seu novum principal ou, por tradição, da região da sua tradição; o tamanho é o seu nível."
+  },
+  {
+   "key": "howTo2",
+   "en": "Select a work: arcs join it to the earlier and later works it is related to, thicker for a stronger relation, dashed when contested, dotted when inferred. The other works recede.",
+   "pt": "Selecione uma obra: arcos a ligam às obras anteriores e posteriores com que se relaciona, mais grossos para uma relação mais forte, tracejados quando contestada, pontilhados quando inferida. As outras obras recuam."
+  },
+  {
+   "key": "howTo3",
+   "en": "The years before 1800 are compressed. Drag across the works per year to look at a range of years; double-click it, or press All years, to see them all again.",
+   "pt": "Os anos antes de 1800 estão comprimidos. Arraste sobre as obras por ano para ver um intervalo de anos; clique duas vezes, ou em Todos os anos, para ver todos de novo."
+  },
+  {
+   "key": "howTo4",
+   "en": "At the foot, the mix of novum groups in 20-year windows, scaled to 100%. Each window starts 5 years after the one before, so a work counts in four of them. Hatched windows have fewer than 3 works, and the dotted line marks the windows cut at the present.",
+   "pt": "No pé, a mistura de grupos de novum em janelas de 20 anos, escalada a 100%. Cada janela começa 5 anos depois da anterior, por isso uma obra conta em quatro delas. Janelas hachuradas têm menos de 3 obras, e a linha pontilhada marca as janelas cortadas no presente."
+  },
+  {
+   "key": "phoneSub",
+   "en": "Years run down the page; each column is a lane, each dot a work, sized by its level.",
+   "pt": "Os anos descem a página; cada coluna é uma raia, cada ponto uma obra, do tamanho do seu nível."
+  },
+  {
+   "key": "titleCol",
+   "en": "Title",
+   "pt": "Título"
+  },
+  {
+   "key": "authorCol",
+   "en": "Author",
+   "pt": "Autor"
+  },
+  {
+   "key": "laneCol",
+   "en": "Lane",
+   "pt": "Raia"
+  },
+  {
+   "key": "prov",
+   "en": "provisional relevance, since 2022",
+   "pt": "relevância provisória, desde 2022"
+  },
+  {
+   "key": "arcKey",
+   "en": "arc: relation; thicker = stronger; dashed = contested, dotted = inferred",
+   "pt": "arco: relação; mais grosso = mais forte; tracejado = contestada, pontilhado = inferida"
+  },
+  {
+   "key": "thin",
+   "en": "fewer than 3 works",
+   "pt": "menos de 3 obras"
+  },
+  {
+   "key": "cut",
+   "en": "cut at the present",
+   "pt": "cortada no presente"
+  },
+  {
+   "key": "notRobust",
+   "en": "not robust",
+   "pt": "não robusto"
+  },
+  {
+   "key": "interval",
+   "en": "95% interval",
+   "pt": "Intervalo de 95%"
+  },
+  {
+   "key": "workPanel",
+   "en": "Work",
+   "pt": "Obra"
+  },
+  {
+   "key": "back",
+   "en": "Back",
+   "pt": "Voltar"
+  },
+  {
+   "key": "prev",
+   "en": "Previous",
+   "pt": "Anterior"
+  },
+  {
+   "key": "next",
+   "en": "Next",
+   "pt": "Próxima"
+  },
+  {
+   "key": "close",
+   "en": "Close",
+   "pt": "Fechar"
+  },
+  {
+   "key": "year",
+   "en": "Year",
+   "pt": "Ano"
+  },
+  {
+   "key": "era",
+   "en": "Era",
+   "pt": "Era"
+  },
+  {
+   "key": "since",
+   "en": "since",
+   "pt": "desde"
+  },
+  {
+   "key": "language1",
+   "en": "Language",
+   "pt": "Idioma"
+  },
+  {
+   "key": "country",
+   "en": "Country",
+   "pt": "País"
+  },
+  {
+   "key": "format",
+   "en": "Format",
+   "pt": "Formato"
+  },
+  {
+   "key": "venue",
+   "en": "Venue",
+   "pt": "Veículo"
+  },
+  {
+   "key": "awards",
+   "en": "Awards",
+   "pt": "Prêmios"
+  },
+  {
+   "key": "winner",
+   "en": "winner",
+   "pt": "vencedor"
+  },
+  {
+   "key": "finalist",
+   "en": "finalist",
+   "pt": "finalista"
+  },
+  {
+   "key": "relevance",
+   "en": "Relevance",
+   "pt": "Relevância"
+  },
+  {
+   "key": "provV",
+   "en": "provisional, since 2022",
+   "pt": "provisória, desde 2022"
+  },
+  {
+   "key": "precursor",
+   "en": "Precursor",
+   "pt": "Precursora"
+  },
+  {
+   "key": "precursorV",
+   "en": "before 1810",
+   "pt": "antes de 1810"
+  },
+  {
+   "key": "boundaryL",
+   "en": "Boundary case",
+   "pt": "Caso-limite"
+  },
+  {
+   "key": "boundaryWhat",
+   "en": "On the map, though it sits at the border of science fiction.",
+   "pt": "Está no mapa, embora fique na fronteira da ficção científica."
+  },
+  {
+   "key": "writtenY",
+   "en": "Written",
+   "pt": "Escrita em"
+  },
+  {
+   "key": "bookY",
+   "en": "Book edition",
+   "pt": "Edição em livro"
+  },
+  {
+   "key": "firstPartY",
+   "en": "First part",
+   "pt": "Primeira parte"
+  },
+  {
+   "key": "circa",
+   "en": "c.",
+   "pt": "c."
+  },
+  {
+   "key": "movements",
+   "en": "Movements",
+   "pt": "Movimentos"
+  },
+  {
+   "key": "subgenres",
+   "en": "Subgenres",
+   "pt": "Subgêneros"
+  },
+  {
+   "key": "subgenreNamed",
+   "en": "So called by {0}",
+   "pt": "Assim chamada por {0}"
+  },
+  {
+   "key": "subgenreInferred",
+   "en": "Assigned by the project: {0}",
+   "pt": "Atribuído pelo projeto: {0}"
+  },
+  {
+   "key": "subgenreCode",
+   "en": "From the novum code of the same name",
+   "pt": "Pelo código de novum de mesmo nome"
+  },
+  {
+   "key": "series",
+   "en": "Series",
+   "pt": "Série"
+  },
+  {
+   "key": "seriesV",
+   "en": "volume {0} of {1}",
+   "pt": "volume {0} de {1}"
+  },
+  {
+   "key": "editors",
+   "en": "Editors",
+   "pt": "Organizadores"
+  },
+  {
+   "key": "collects",
+   "en": "Collects",
+   "pt": "Reúne"
+  },
+  {
+   "key": "collectsV",
+   "en": "{0} works of the map",
+   "pt": "{0} obras do mapa"
+  },
+  {
+   "key": "contentsV",
+   "en": "{0} pieces in all",
+   "pt": "{0} textos ao todo"
+  },
+  {
+   "key": "firstTitle",
+   "en": "First published as",
+   "pt": "Publicada primeiro como"
+  },
+  {
+   "key": "original",
+   "en": "Original title",
+   "pt": "Título original"
+  },
+  {
+   "key": "cover",
+   "en": "Cover",
+   "pt": "Capa"
+  },
+  {
+   "key": "firstEd",
+   "en": "first edition",
+   "pt": "primeira edição"
+  },
+  {
+   "key": "laterEd",
+   "en": "a later edition",
+   "pt": "uma edição posterior"
+  },
+  {
+   "key": "noCover",
+   "en": "No cover image",
+   "pt": "Sem imagem de capa"
+  },
+  {
+   "key": "premise",
+   "en": "Premise",
+   "pt": "Premissa"
+  },
+  {
+   "key": "discusses",
+   "en": "What it discusses",
+   "pt": "O que discute"
+  },
+  {
+   "key": "matters",
+   "en": "Why it matters",
+   "pt": "Por que importa"
+  },
+  {
+   "key": "tension",
+   "en": "Tension",
+   "pt": "Tensão"
+  },
+  {
+   "key": "novum",
+   "en": "Novum",
+   "pt": "Novum"
+  },
+  {
+   "key": "extrap",
+   "en": "Extrapolation",
+   "pt": "Extrapolação"
+  },
+  {
+   "key": "questions",
+   "en": "Questions",
+   "pt": "Perguntas"
+  },
+  {
+   "key": "weight",
+   "en": "weight",
+   "pt": "peso"
+  },
+  {
+   "key": "stance",
+   "en": "Stance",
+   "pt": "Postura"
+  },
+  {
+   "key": "societyAx",
+   "en": "Dystopia–utopia",
+   "pt": "Distopia–utopia"
+  },
+  {
+   "key": "novumAx",
+   "en": "Alarm–enthusiasm",
+   "pt": "Alarme–entusiasmo"
+  },
+  {
+   "key": "horizonAx",
+   "en": "Fatalism–hope",
+   "pt": "Fatalismo–esperança"
+  },
+  {
+   "key": "societySub",
+   "en": "the society shown",
+   "pt": "a sociedade retratada"
+  },
+  {
+   "key": "novumSub",
+   "en": "the novum",
+   "pt": "o novum"
+  },
+  {
+   "key": "horizonSub",
+   "en": "horizon: where the ending points",
+   "pt": "horizonte: para onde aponta o final"
+  },
+  {
+   "key": "show",
+   "en": "Show",
+   "pt": "Mostrar"
+  },
+  {
+   "key": "hide",
+   "en": "Hide",
+   "pt": "Ocultar"
+  },
+  {
+   "key": "spoilerNote",
+   "en": "Hidden: it tells how the story ends.",
+   "pt": "Oculto: conta como a história termina."
+  },
+  {
+   "key": "stanceNote",
+   "en": "Stance note",
+   "pt": "Nota da postura"
+  },
+  {
+   "key": "ambivalentT",
+   "en": "Ambivalent: the work deliberately sustains opposing readings.",
+   "pt": "Ambivalente: a obra sustenta de propósito leituras opostas."
+  },
+  {
+   "key": "unknownEnd",
+   "en": "Unknown ending: no accessible source tells how it ends, so the horizon counts as missing.",
+   "pt": "Final desconhecido: nenhuma fonte acessível conta como termina, e o horizonte conta como dado ausente."
+  },
+  {
+   "key": "explore",
+   "en": "Explore",
+   "pt": "Explorar"
+  },
+  {
+   "key": "resonance",
+   "en": "Resonance rank",
+   "pt": "Posição em ressonância"
+  },
+  {
+   "key": "resonanceOf",
+   "en": "of {0}",
+   "pt": "de {0}"
+  },
+  {
+   "key": "resNote",
+   "en": "Among {0} measured works: how much the works after it took up what it brought.",
+   "pt": "Entre {0} obras medidas: quanto as obras depois dela retomaram o que ela trouxe."
+  },
+  {
+   "key": "resNoteWeak",
+   "en": "Among {0} measured works. The rank does not hold under the robustness check, so read it as a hint, not a verdict.",
+   "pt": "Entre {0} obras medidas. A posição não se sustenta na verificação de robustez; leia como indício, não como veredito."
+  },
+  {
+   "key": "resNoteUnchecked",
+   "en": "Among {0} measured works. The robustness check covers the 20 most resonant works, so this rank was not tested: read it as a hint.",
+   "pt": "Entre {0} obras medidas. A verificação de robustez cobre as 20 obras mais ressonantes, e esta posição não foi testada: leia como indício."
+  },
+  {
+   "key": "resUndefined",
+   "en": "Not measured: the work is among the first or the last of the map, with too few works before or after it.",
+   "pt": "Não medida: a obra está entre as primeiras ou as últimas do mapa, com poucas obras antes ou depois dela."
+  },
+  {
+   "key": "relCount",
+   "en": "{0} earlier and {1} later related works",
+   "pt": "{0} obras relacionadas anteriores e {1} posteriores"
+  },
+  {
+   "key": "relWorks",
+   "en": "Related works",
+   "pt": "Obras relacionadas"
+  },
+  {
+   "key": "noRelations",
+   "en": "No documented relation to another work of the map.",
+   "pt": "Nenhuma relação documentada com outra obra do mapa."
+  },
+  {
+   "key": "earlierH",
+   "en": "Earlier works",
+   "pt": "Obras anteriores"
+  },
+  {
+   "key": "laterH",
+   "en": "Later works",
+   "pt": "Obras posteriores"
+  },
+  {
+   "key": "thisWork",
+   "en": "this work",
+   "pt": "esta obra"
+  },
+  {
+   "key": "strength",
+   "en": "strength",
+   "pt": "força"
+  },
+  {
+   "key": "lineage",
+   "en": "Lineage",
+   "pt": "Linhagem"
+  },
+  {
+   "key": "step",
+   "en": "Step {0} of {1}",
+   "pt": "Passo {0} de {1}"
+  },
+  {
+   "key": "anticipated",
+   "en": "Anticipated",
+   "pt": "Antecipou"
+  },
+  {
+   "key": "anticipatedSub",
+   "en": "Later events the work is held to have anticipated",
+   "pt": "Eventos posteriores que a obra antecipou"
+  },
+  {
+   "key": "author",
+   "en": "Author",
+   "pt": "Autor"
+  },
+  {
+   "key": "authorsL",
+   "en": "Authors",
+   "pt": "Autores"
+  },
+  {
+   "key": "otherWorks",
+   "en": "Other works on the map",
+   "pt": "Outras obras no mapa"
+  },
+  {
+   "key": "noOther",
+   "en": "No other work by this author on the map.",
+   "pt": "Nenhuma outra obra deste autor no mapa."
+  },
+  {
+   "key": "override",
+   "en": "Level set by hand",
+   "pt": "Nível ajustado à mão"
+  },
+  {
+   "key": "sources",
+   "en": "Sources",
+   "pt": "Fontes"
+  },
+  {
+   "key": "more",
+   "en": "Read more",
+   "pt": "Ler mais"
+  },
+  {
+   "key": "less",
+   "en": "Show less",
+   "pt": "Mostrar menos"
+  },
+  {
+   "key": "untr",
+   "en": "in English until translated",
+   "pt": "em inglês até a tradução"
+  },
+  {
+   "key": "of3",
+   "en": "{0} of 3",
+   "pt": "{0} de 3"
+  }
+ ],
+ "texts": [
+  {
+   "en": "Core",
+   "pt": "Núcleo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Relevant",
+   "pt": "Relevante",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Context",
+   "pt": "Contexto",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "novel",
+   "pt": "romance",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "novella",
+   "pt": "novela",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "short story",
+   "pt": "conto",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "collection",
+   "pt": "coletânea",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "anthology",
+   "pt": "antologia",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "fix-up",
+   "pt": "romance de contos",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "play",
+   "pt": "peça",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "poem",
+   "pt": "poema",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "book",
+   "pt": "livro",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "magazine",
+   "pt": "revista",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "newspaper",
+   "pt": "jornal",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "stage",
+   "pt": "palco",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "web",
+   "pt": "web",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "other",
+   "pt": "outro",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "originates",
+   "pt": "origina",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "develops",
+   "pt": "desenvolve",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "conventional",
+   "pt": "convencional",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "subverts",
+   "pt": "subverte",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "satirizes",
+   "pt": "satiriza",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Introduces the idea, or gives it the form the genre took up",
+   "pt": "Introduz a ideia, ou lhe dá a forma que o gênero adotou",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Substantially extends or rethinks an existing idea",
+   "pt": "Estende ou repensa a fundo uma ideia que já existia",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Uses the idea as an established convention",
+   "pt": "Usa a ideia como uma convenção estabelecida",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Turns the idea's conventions or assumptions against themselves",
+   "pt": "Volta as convenções ou os pressupostos da ideia contra eles mesmos",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Treats the idea ironically or comically",
+   "pt": "Trata a ideia com ironia ou comicidade",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Science",
+   "pt": "Ciência",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Technology",
+   "pt": "Tecnologia",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Politics",
+   "pt": "Política",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "War",
+   "pt": "Guerra",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Society",
+   "pt": "Sociedade",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Environment",
+   "pt": "Ambiente",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Culture",
+   "pt": "Cultura",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "influence",
+   "pt": "influência",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "response",
+   "pt": "resposta",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "subversion",
+   "pt": "subversão",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "rewriting",
+   "pt": "reescrita",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "homage",
+   "pt": "homenagem",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "continuation",
+   "pt": "continuação",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "documented",
+   "pt": "documentada",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "contested",
+   "pt": "contestada",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "inferred",
+   "pt": "inferida",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "science fantasy",
+   "pt": "fantasia científica",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "weird fiction",
+   "pt": "ficção estranha (weird)",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "horror",
+   "pt": "horror",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "fabulation",
+   "pt": "fabulação",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "satire",
+   "pt": "sátira",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "magic realism",
+   "pt": "realismo mágico",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "mystery",
+   "pt": "mistério",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "supernatural frame",
+   "pt": "moldura sobrenatural",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "frame narrative",
+   "pt": "narrativa-moldura",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "cover",
+   "pt": "capa",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "title page",
+   "pt": "folha de rosto",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "frontispiece",
+   "pt": "frontispício",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "magazine cover",
+   "pt": "capa da revista",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "public domain",
+   "pt": "domínio público",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "CC0",
+   "pt": "CC0",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "CC BY",
+   "pt": "CC BY",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "CC BY-SA",
+   "pt": "CC BY-SA",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "reproduced for identification",
+   "pt": "reproduzida para identificação",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "present",
+   "pt": "presente",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "developed",
+   "pt": "desenvolvida",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "central",
+   "pt": "central",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Dystopia",
+   "pt": "Distopia",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Utopia",
+   "pt": "Utopia",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Alarm",
+   "pt": "Alarme",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Enthusiasm",
+   "pt": "Entusiasmo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Fatalism",
+   "pt": "Fatalismo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Hope",
+   "pt": "Esperança",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Influence",
+   "pt": "Influência",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Acclaim",
+   "pt": "Reconhecimento",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Reach",
+   "pt": "Alcance",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Historical role",
+   "pt": "Papel histórico",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Representativeness",
+   "pt": "Representatividade",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Innovation",
+   "pt": "Inovação",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Standing in its tradition",
+   "pt": "Posição na tradição",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "echoes in later works and authors",
+   "pt": "ecos em obras e autores posteriores",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "awards and reference lists",
+   "pt": "prêmios e listas de referência",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "translations, reprints and adaptations",
+   "pt": "traduções, reedições e adaptações",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "its place in the history of the genre",
+   "pt": "seu lugar na história do gênero",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "how fully it stands for its movement or tradition",
+   "pt": "quanto representa seu movimento ou tradição",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "what it brought that was new",
+   "pt": "o que trouxe de novo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "its weight within its own tradition",
+   "pt": "seu peso dentro da própria tradição",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "A dystopia",
+   "pt": "Uma distopia",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Serious injustice or decay",
+   "pt": "Injustiça grave ou decadência",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "An ordinary society, or one the work does not examine",
+   "pt": "Uma sociedade comum, ou que a obra não examina",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Better than ours in important ways, at a visible cost",
+   "pt": "Melhor que a nossa em aspectos importantes, com custos visíveis",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "A utopia, offered as a model",
+   "pt": "Uma utopia, oferecida como modelo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Alarm: the novum is above all a threat",
+   "pt": "Alarme: o novum é acima de tudo uma ameaça",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Wariness",
+   "pt": "Desconfiança",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Neutral: a tool or a setting",
+   "pt": "Neutro: uma ferramenta ou um cenário",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Favourable",
+   "pt": "Favorável",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Enthusiasm: the novum is a promise",
+   "pt": "Entusiasmo: o novum é uma promessa",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Fatalism: the outcome forecloses hope",
+   "pt": "Fatalismo: o desfecho fecha a esperança",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Bleak, with a faint possibility",
+   "pt": "Sombrio, com uma possibilidade tênue",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Open or undecided",
+   "pt": "Aberto ou indefinido",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Hopeful, at a cost",
+   "pt": "Esperançoso, a um custo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Hope: things can be made better",
+   "pt": "Esperança: as coisas podem melhorar",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "en-US",
+   "pt": "pt-BR",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Ancient Greek",
+   "pt": "Grego antigo",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Greenlandic",
+   "pt": "Groenlandês",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "Scots",
+   "pt": "Escocês (scots)",
+   "where": "i18n.ts"
+  },
+  {
+   "en": "When does each speculative idea and each question appear, how widespread does it become, and when does it fade?",
+   "pt": "Quando cada ideia especulativa e cada pergunta aparece, quanto se espalha e quando se apaga?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Where did science fiction express fear and where hope, by theme and by period?",
+   "pt": "Onde a ficção científica expressou medo e onde expressou esperança, por tema e por período?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Which works demonstrably shaped, answered or rewrote which others?",
+   "pt": "Quais obras comprovadamente moldaram, responderam ou reescreveram quais outras?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "What did the genre imagine before it happened, and what did it take up only afterwards?",
+   "pt": "O que o gênero imaginou antes de acontecer, e o que só abordou depois?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "How did different literary traditions treat the same ideas?",
+   "pt": "Como diferentes tradições literárias trataram as mesmas ideias?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Home",
+   "pt": "Início",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "What the map is for, and what each screen shows.",
+   "pt": "Para que serve o mapa, e o que cada tela mostra.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Timeline",
+   "pt": "Linha do tempo",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Catalog",
+   "pt": "Catálogo",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Every work of the map, to look up, sort and compare.",
+   "pt": "Todas as obras do mapa, para consultar, ordenar e comparar.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Theme river",
+   "pt": "Rio de temas",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Stance",
+   "pt": "Postura",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Lineages",
+   "pt": "Linhagens",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Anticipation × reaction",
+   "pt": "Antecipação × reação",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Gaps",
+   "pt": "Lacunas",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Which ideas seldom meet, and which stances a theme seldom takes?",
+   "pt": "Quais ideias raramente se encontram, e que posturas um tema raramente assume?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Tropes",
+   "pt": "Tropos",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "How does an idea age: when does it become a convention, and when is it subverted?",
+   "pt": "Como uma ideia envelhece: quando vira convenção, e quando é subvertida?",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Traditions",
+   "pt": "Tradições",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Methodology",
+   "pt": "Metodologia",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "How the answers were made: the protocol, the codebook, the reliability and the limitations.",
+   "pt": "Como as respostas foram feitas: o protocolo, o livro de códigos, a confiabilidade e as limitações.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Every work on its year, by idea, with the links between them.",
+   "pt": "Cada obra no seu ano, por ideia, com as ligações entre elas.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "One work's record: what it imagines and asks, its stance, its links. Open one from any screen or the search.",
+   "pt": "A ficha de uma obra: o que imagina e pergunta, sua postura, suas ligações. Abra uma em qualquer tela ou pela busca.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "All the works in one table, to look up, sort and compare.",
+   "pt": "Todas as obras numa tabela, para consultar, ordenar e comparar.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "How the mix of ideas shifts from the precursors to now.",
+   "pt": "Como a mistura de ideias muda, dos precursores até hoje.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Where the genre feared and where it hoped, by theme and period.",
+   "pt": "Onde o gênero temeu e onde teve esperança, por tema e por período.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "{0} chains of works that follow one idea as it travels.",
+   "pt": "{0} cadeias de obras que seguem uma ideia pelo caminho.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "What the genre imagined before an event, and what it took up after.",
+   "pt": "O que o gênero imaginou antes de um acontecimento, e o que só abordou depois.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Ideas that rarely meet, and stances a theme rarely takes.",
+   "pt": "Ideias que raramente se encontram, e posturas que um tema raramente assume.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "How an idea ages: when it becomes convention, when it is subverted.",
+   "pt": "Como uma ideia envelhece: quando vira convenção, quando é subvertida.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Where the works come from, and how each tradition treats the same ideas.",
+   "pt": "De onde vêm as obras, e como cada tradição trata as mesmas ideias.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "How the works were chosen and coded, and what the numbers can't say.",
+   "pt": "Como as obras foram escolhidas e codificadas, e o que os números não dizem.",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Work",
+   "pt": "Obra",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Select a work on any screen, or search for one",
+   "pt": "Selecione uma obra em qualquer tela, ou busque uma",
+   "where": "screens/screens.ts"
+  },
+  {
+   "en": "Anglophone",
+   "pt": "Anglófona",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Western Europe",
+   "pt": "Europa Ocidental",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Russia and Eastern Europe",
+   "pt": "Rússia e Europa Oriental",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "East Asia",
+   "pt": "Leste Asiático",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Latin America",
+   "pt": "América Latina",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "South and Southeast Asia",
+   "pt": "Sul e Sudeste Asiático",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Africa, the Middle East and others",
+   "pt": "África, Oriente Médio e outras",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Minds",
+   "pt": "Mentes",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Life",
+   "pt": "Vida",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Space",
+   "pt": "Espaço",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Time",
+   "pt": "Tempo",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Collapse",
+   "pt": "Colapso",
+   "where": "screens/timeline/bands.ts"
+  },
+  {
+   "en": "Other",
+   "pt": "Outros",
+   "where": "screens/timeline/bands.ts"
+  }
+ ]
+}

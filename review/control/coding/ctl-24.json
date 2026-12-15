@@ -1,0 +1,365 @@
+{
+  "coder": "ctl-24",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "clone|thomas",
+      "title": "The Clone",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Clone (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Clone_(novel)" },
+        { "label": "SFE, entry \"Thomas, Theodore L\"", "url": "https://sf-encyclopedia.com/entry/thomas_theodore_l" }
+      ],
+      "notes": "Stephen King called it a horror novel, but SFE treats it as an sf disaster with a clone in the strict biological sense, so in rather than boundary horror; a pathologist finds its weakness and saves the city by nightfall after heavy losses."
+    },
+    {
+      "key": "and chaos died|russ",
+      "title": "And Chaos Died",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"And Chaos Died\"", "url": "https://en.wikipedia.org/wiki/And_Chaos_Died" },
+        { "label": "SFE, entry \"Russ, Joanna\"", "url": "https://sf-encyclopedia.com/entry/russ_joanna" },
+        { "label": "Reactor (Lee Mandelo), \"Reading Joanna Russ: And Chaos Died (1970)\"", "url": "https://reactormag.com/reading-joanna-russ-and-chaos-died-1970/" }
+      ],
+      "notes": "Society 0 because the book sets an overcrowded, bureaucratic Earth (seen satirically on Jai's return) against a small telepathic society whose utopian standing critics dispute; no source read gives the ending, so horizon stays 0."
+    },
+    {
+      "key": "doorways in the sand|zelazny",
+      "title": "Doorways in the Sand",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Doorways in the Sand\"", "url": "https://en.wikipedia.org/wiki/Doorways_in_the_Sand" }
+      ],
+      "notes": "Comic caper around Earth's admission to a galactic alliance and the sentient crystal computer Speicus, reworking Lewis Carroll; the ending (Fred takes a UN post as host of Speicus, doorways open onto the galaxy) is upbeat, horizon +1 rather than +2 as the more conservative value."
+    },
+    {
+      "key": "harpist in the wind|mckillip",
+      "title": "Harpist in the Wind",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with wizards, shapechangers and land-rule magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Harpist in the Wind\"", "url": "https://en.wikipedia.org/wiki/Harpist_in_the_Wind" }
+      ],
+      "notes": "Final volume of the Riddle-Master trilogy; no science-fictional frame for the Earth-Masters is given."
+    },
+    {
+      "key": "man who melted|dann",
+      "title": "The Man Who Melted",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Dann, Jack\"", "url": "https://sf-encyclopedia.com/entry/dann_jack" },
+        { "label": "PopMatters, review of The Man Who Melted", "url": "https://popmatters.com/the-man-who-melted-by-jack-dann-2496209323.html" }
+      ],
+      "notes": "No Wikipedia article (404); neither SFE nor the review gives the ending, so horizon stays 0."
+    },
+    {
+      "key": "earth|brin",
+      "title": "Earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Earth (Brin novel)\"", "url": "https://en.wikipedia.org/wiki/Earth_(Brin_novel)" },
+        { "label": "SFE, entry \"Brin, David\"", "url": "https://sf-encyclopedia.com/entry/brin_david" }
+      ],
+      "notes": "Novum -1 rather than -2: the dying planet and the lost artificial black hole are threats, but Brin's networked, transparent 2038 is drawn with his usual optimism; SFE says Gaia is rescued at the last moment, so horizon +1."
+    },
+    {
+      "key": "calde of the long sun|wolfe",
+      "title": "Caldé of the Long Sun",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Caldé of the Long Sun\"", "url": "https://en.wikipedia.org/wiki/Caldé_of_the_Long_Sun" },
+        { "label": "SFE, entry \"Wolfe, Gene\"", "url": "https://sf-encyclopedia.com/entry/wolfe_gene" }
+      ],
+      "notes": "In: the gods who possess people are AIs in the Mainframe of a generation ship, though the Outsider may be truly divine; horizon +1 because Silk's revolt makes him Caldé and the sequence points to a Moses-like exodus he will not share."
+    },
+    {
+      "key": "civil campaign|bujold",
+      "title": "A Civil Campaign",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Civil Campaign\"", "url": "https://en.wikipedia.org/wiki/A_Civil_Campaign" }
+      ],
+      "notes": "Comedy of manners on neo-feudal Barrayar: engineered butter bugs, a sex skew from parental sex selection and Donna's Betan transition into Lord Dono test its patriarchal mores; every plot ends happily, with Dono seated and Miles engaged."
+    },
+    {
+      "key": "solitaire|eskridge",
+      "title": "Solitaire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [
+        "A code for virtual reality entered knowingly as a lived world (here a VR prison that compresses years of solitary confinement into months): simulated-reality excludes knowing entry and networks-cyberspace is about networks rather than immersive constructed worlds."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Solitaire (Eskridge novel)\"", "url": "https://en.wikipedia.org/wiki/Solitaire_(Eskridge_novel)" },
+        { "label": "Kirkus Reviews, review of Solitaire", "url": "https://www.kirkusreviews.com/book-reviews/kelley-eskridge/solitaire/" }
+      ],
+      "notes": "SFE refused the connection twice (HTTP 429) and neither page read gives the ending beyond Jackal beginning to rebuild herself at the Solitaire bar, so horizon stays 0."
+    },
+    {
+      "key": "glasshouse|stross",
+      "title": "Glasshouse",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Glasshouse (novel)\"", "url": "https://en.wikipedia.org/wiki/Glasshouse_(novel)" },
+        { "label": "SFE, entry \"Stross, Charles\"", "url": "https://sf-encyclopedia.com/entry/stross_charles" },
+        { "label": "Bewildering Stories, review of Glasshouse", "url": "https://www.bewilderingstories.com/issue229/glasshouse_rev.html" }
+      ],
+      "notes": "Society -2 for the sealed experiment SFE calls a dystopian artificial society recreating twentieth-century sexism, set inside a free posthuman polity; none of the pages read gives the ending, so horizon stays 0."
+    },
+    {
+      "key": "blackout|willis",
+      "title": "Blackout/All Clear",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Blackout/All Clear\"", "url": "https://en.wikipedia.org/wiki/Blackout/All_Clear" },
+        { "label": "SFE, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie" }
+      ],
+      "notes": "Historians stranded in the Blitz fear their meddling has broken history, but their small acts turn out to help produce the Allied victory; Polly and Dunworthy get home while Mike dies and Eileen stays, so horizon +1."
+    },
+    {
+      "key": "neptune s brood|stross",
+      "title": "Neptune's Brood",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Neptune's Brood\"", "url": "https://en.wikipedia.org/wiki/Neptune%27s_Brood" },
+        { "label": "SFE, entry \"Stross, Charles\"", "url": "https://sf-encyclopedia.com/entry/stross_charles" },
+        { "label": "Kara.Reviews, review of Neptune's Brood", "url": "https://kara.reviews/neptunes-brood/" }
+      ],
+      "notes": "Post-human interstellar economy of slow money in which colonies are founded deep in debt and new minds owe the cost of their making; reviews call the ending abrupt but none of the pages read says how it resolves, so horizon stays 0."
+    },
+    {
+      "key": "collapsing empire|scalzi",
+      "title": "The Collapsing Empire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Collapsing Empire\"", "url": "https://en.wikipedia.org/wiki/The_Collapsing_Empire" }
+      ],
+      "notes": "Novum -1 rather than -2 because the Flow is both the lifeline of the monopolist empire and the coming catastrophe; the book ends with Cardenia and Marce resolved to warn every system against disbelieving nobles and a rival House holding End, so horizon 0 (open)."
+    },
+    {
+      "key": "midnight bargain|polk",
+      "title": "The Midnight Bargain",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Regency-style secondary world with sorcery and spirit bargains",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "CBC Books, \"C.L. Polk's fantasy novel The Midnight Bargain explores love and magic\" (via search result)", "url": "https://www.cbc.ca/lite/story/1.5881310" },
+        { "label": "Penguin Random House, The Midnight Bargain (via search result)", "url": "https://www.penguinrandomhouse.com/books/735550/the-midnight-bargain-by-c-l-polk/" }
+      ],
+      "notes": "No Wikipedia article (404) and no SFE entry (404); judged from search results describing a sorceress in the Regency-like realm of Chasland whose magic marriage would lock away."
+    },
+    {
+      "key": "ministry of time|bradley",
+      "title": "The Ministry of Time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Ministry of Time (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Ministry_of_Time_(novel)" }
+      ],
+      "notes": "The time door rescues 'time refugees' for a surveilling, power-preserving Ministry; at the end the narrator wrecks it, Gore and Maggie escape free and she, fired, resolves to find them, so horizon +1."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "doomsday-book",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by Bantam Books (Bantam Spectra), New York, in 1992, with a cover by Tim Jacobus; a British edition followed from New English Library.",
+  "firstEdition": { "publisher": "Bantam Spectra", "place": "New York", "year": 1992 },
+  "authors": [
+    { "id": "connie-willis", "name": "Connie Willis", "nameOriginal": null, "born": 1945, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "Tie with Vernor Vinge's A Fire Upon the Deep." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "Listed by sfadb as nominee." },
+    { "award": "Mythopoeic Award", "category": "Adult Fantasy", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "2nd place." },
+    { "award": "Kurd Laßwitz Preis", "category": "Foreign Novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Premio Italia", "category": "International Novel", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } }
+  ],
+  "synopsis": "In Oxford in 2054, where historians study the past by travelling to it as observers, the young medievalist Kivrin Engle is sent to the Christmas of 1320, a period never visited before, over the misgivings of her tutor James Dunworthy. Just after the drop, the technician Badri, who set her coordinates, collapses with a new and deadly influenza; the city is quarantined and the time net is closed. Kivrin arrives ill and is nursed by a manor household; she feigns amnesia while she searches for her drop point, finds that her training, maps and Middle English are of little use, and grows fond of the children Agnes and Rosemund. Dunworthy and his friend the physician Mary Ahrens learn that the fevered Badri sent her to 1348, the year of the Black Death. Plague reaches the village; vaccinated, Kivrin nurses the sick with the priest Father Roche and watches everyone die but a servant who flees; Roche dies believing she was sent by God. In Oxford the epidemic kills Mary among many others. Dunworthy, recovered, goes back with Mary's grand-nephew Colin, finds Kivrin, the village's only survivor, and brings her home in early January.",
+  "readings": "The SFE singles out the climax for an 'intensely mourning gravity' and 'a sense of irretrievable loss' rarely found even in time-travel fiction, noting claims of historical inaccuracy that do not much weaken it. Lydia Laurenson (Reactor, 2020) reads the two parallel epidemics, a past one and a future one, as a story in which 'nothing in Doomsday Book is ever explicitly revealed as an act of God', so that it works for believers and unbelievers alike; the book offers 'a critique of organized religion, even as it portrays a spiritual story', and pairs a tireless twenty-first-century doctor with a fourteenth-century priest who never loses his faith; its fast-acting medicine is 'quietly utopian'. The attitude is humane and elegiac: institutions fail, individual compassion endures, and history cannot be rescued, only witnessed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie" },
+    { "label": "Wikipedia (en), \"Doomsday Book (novel)\"", "url": "https://en.wikipedia.org/wiki/Doomsday_Book_(novel)" },
+    { "label": "Lydia Laurenson, \"Classic Science Fiction About Pandemics Explores Faith in Both Science and Spirituality\" (Reactor, 2020; reprinted on Substack)", "url": "https://lydialaurenson.substack.com/p/classic-science-fiction-about-pandemics" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:DoomsdayBook(1stEd).jpg",
+    "edition": "Bantam Spectra, New York, 1992 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Non-free low-resolution scan on English Wikipedia (infobox image, captioned 'First edition hardcover'), taken from an AbeBooks listing; copyright believed to belong to Bantam Spectra or the cover artist. The SFE credits the hardback cover to Tim Jacobus. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Fire Watch (Connie Willis, 1982)",
+      "corpusId": "fire-watch",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Willis's mythos is a near future, first introduced in her story 'Fire Watch' (1982), in which historians conduct field work by traveling into the past as observers.",
+      "source": { "label": "Wikipedia (en), \"Doomsday Book (novel)\"", "url": "https://en.wikipedia.org/wiki/Doomsday_Book_(novel)", "note": "The SFE likewise says the novel 'resumes the Time Travel sequence' set in the same mid-twenty-first-century institute as Fire Watch." }
+    },
+    {
+      "work": "To Say Nothing of the Dog (Connie Willis, 1998)",
+      "corpusId": "to-say-nothing-of-the-dog",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The novel is the first in a series about Oxford time-traveling historians, which includes To Say Nothing of the Dog (1998) and Blackout/All Clear (2010).",
+      "source": { "label": "Wikipedia (en), \"Doomsday Book (novel)\"", "url": "https://en.wikipedia.org/wiki/Doomsday_Book_(novel)" }
+    },
+    {
+      "work": "Blackout/All Clear (Connie Willis, 2010)",
+      "corpusId": "blackout-all-clear",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The novel is the first in a series about Oxford time-traveling historians, which includes To Say Nothing of the Dog (1998) and Blackout/All Clear (2010).",
+      "source": { "label": "Wikipedia (en), \"Doomsday Book (novel)\"", "url": "https://en.wikipedia.org/wiki/Doomsday_Book_(novel)" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Bantam, New York, 1992), the Wikipedia infobox (Bantam Spectra, 1992) and the first-edition cover file. Awards are dated by sfadb's presentation year: the Wikipedia article gives the Nebula as '1992', the year of the works it honoured; it was presented in 1993. The Oxford time-travel stories share a setting rather than a continuous plot, so the 'continuation' leads to Fire Watch, To Say Nothing of the Dog and Blackout/All Clear describe a common setting and recurring characters (Dunworthy), not a sequel in the strict sense."
+}

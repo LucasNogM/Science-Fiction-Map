@@ -1,0 +1,43 @@
+{
+  "id": "the-dark-forest",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book, 三体II：黑暗森林, by Chongqing Publishing House in May 2008, in the China Sci-Fi Cornerstone series edited by Yao Haijun; no prior serialization was found. Joel Martinsen's English translation, The Dark Forest, followed from Tor (New York) in 2015.",
+  "firstEdition": { "publisher": "Chongqing Publishing House (重庆出版社)", "place": "Chongqing", "year": 2008 },
+  "authors": [
+    { "id": "liu-cixin", "name": "Liu Cixin", "nameOriginal": "刘慈欣", "born": 1963, "died": null, "country": "CN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Translated novel", "year": 2021, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cixin Liu", "url": "https://www.sfadb.com/Cixin_Liu" }, "note": "For the Japanese translation; the Chinese Wikipedia confirms the 52nd Seiun Awards, overseas long fiction." }
+  ],
+  "synopsis": "The Trisolaran fleet will reach Earth in four centuries, and its sophons spy on all human communication and stall fundamental physics. Since they cannot read minds, the UN names four Wallfacers, given vast resources to devise secret defence plans; Trisolaran-allied Wallbreakers expose three of them. The fourth, the idle sociologist Luo Ji, is chosen because Trisolaris wants him dead; from Ye Wenjie he has received the axioms of a 'cosmic sociology'. He broadcasts the position of a star some fifty light-years away as a 'spell' and goes into hibernation. Waking two centuries later in a confident high-tech society, he sees a single Trisolaran probe, the 'droplet', destroy Earth's entire space fleet, while fleeing warships turn on one another for supplies. The star he named has been destroyed, proving his theory: the universe is a dark forest in which any civilization that reveals itself is annihilated. Standing in a grave he has dug beside Ye Wenjie's, Luo Ji threatens to broadcast Trisolaris's coordinates, dooming both worlds. Trisolaris yields, diverts its fleet and lifts the sophon blockade, opening the Deterrence Era.",
+  "readings": "For the SFE the novel extends the first volume's espionage plots with 'intricate deduction and abduction', and its 'particularly notable' astro-sociology, which 'applies Marxist historical materialism' to the likelihood of life elsewhere, is a logical extrapolation of game theory and natural selection: in a universe where civilizations expand while matter is fixed, conflict is inevitable and advanced civilizations will 'conceal, rather than reveal themselves'. The idea gave its name to the dark forest hypothesis, discussed as an answer to the Fermi paradox (Yu, Journal of the British Interplanetary Society, 2015, for whom the novel investigates Liu's concerns about alien contact) and borrowed as a theory of the internet (Konior, 2020). Its attitude to contact is alarmed: survival comes from concealment and a threat of mutual destruction, not from trust.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Liu Cixin\"", "url": "https://sf-encyclopedia.com/entry/liu_cixin" },
+    { "label": "Wikipedia (zh), 三体II：黑暗森林", "url": "https://zh.wikipedia.org/wiki/三体II：黑暗森林" },
+    { "label": "Wikipedia (en), The Dark Forest", "url": "https://en.wikipedia.org/wiki/The_Dark_Forest" },
+    { "label": "Wikipedia (en), Dark forest hypothesis", "url": "https://en.wikipedia.org/wiki/Dark_forest_hypothesis" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://zh.wikipedia.org/wiki/File:三体II-黑暗森林.jpg",
+    "edition": "Chongqing Publishing House, Chongqing, 2008",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file hosted locally on the Chinese Wikipedia, 265 x 375 px, used in the infobox; the page names no edition, but its source is a blog post dated 11 June 2008, a month after the first edition, so it very probably shows the 2008 Chongqing cover. Not on Commons: license would be citation. The English Wikipedia infobox (File:TheDarkForestNovelCover.jpg) shows a later English edition (ISBN 978-1784971595)."
+  },
+  "relationLeads": [
+    {
+      "work": "The Three-Body Problem (Liu Cixin, 2006)",
+      "corpusId": "the-three-body-problem",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "It is the sequel to the Hugo Award-winning novel The Three-Body Problem",
+      "source": { "label": "Wikipedia (en), The Dark Forest", "url": "https://en.wikipedia.org/wiki/The_Dark_Forest" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author and title agree in the Chinese and English Wikipedias, the SFE and a library catalogue (Chongqing Publishing House, 2008, first edition, ISBN 9787536693968); the month (May 2008) comes from the Japanese DBpedia. Conflict worth a glance: the SFE bibliography gives the Chinese first edition as Chengdu, Sichuan Kexue Jishu Chubanshe, 2008 (and its prose says 2007); the catalogue and the Chinese Wikipedia give Chongqing, which is kept. Awards: sfadb lists only the 2021 Seiun; no Galaxy or Xingyun award for this volume appears in the sources read. The continuation, Death's End (corpus id deaths-end), is named only in infobox and navbox fields, so no lead with a quote was recorded for it. The dark forest hypothesis article notes that similar ideas predate the novel (Brin 1983; Greg Bear's The Forge of God, 1987, corpus id the-forge-of-god) but states no influence on Liu, so no lead was recorded. Author: born 23 June 1963 (SFE, which gives Yangquan as birthplace)."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "the-empire-of-corpses",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Kawade Shobō Shinsha, Tokyo, in August 2012 (459 pages), as 屍者の帝国. Project Itoh had left about thirty manuscript pages of the opening at his death in 2009; Toh EnJoe, his friend, completed the novel with the family's consent, announcing the plan in January 2012.",
+  "firstEdition": { "publisher": "Kawade Shobō Shinsha", "place": "Tokyo", "year": 2012 },
+  "authors": [
+    { "id": "project-itoh", "name": "Project Itoh", "nameOriginal": "伊藤計劃", "born": 1974, "died": 2009, "country": "JP", "gender": "man" },
+    { "id": "toh-enjoe", "name": "Toh EnJoe", "nameOriginal": "円城塔", "born": 1972, "died": null, "country": "JP", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nihon SF Taisho Award", "category": "Special Award", "year": 2013, "result": "winner", "note": "33rd Nihon SF Taisho (labelled 2012), shared by both authors. The English Wikipedia dates it 2012; the prize for a given year is presented the following spring, as with the 30th (labelled 2009, presented 2010).", "source": { "label": "Wikipedia (ja), \"屍者の帝国\"", "url": "https://ja.wikipedia.org/wiki/屍者の帝国" } },
+    { "award": "Seiun Award", "category": "Japanese Long Fiction", "year": 2013, "result": "winner", "note": "44th Seiun Award (日本長編部門); the year is given by the English Wikipedia.", "source": { "label": "Wikipedia (ja), \"屍者の帝国\"", "url": "https://ja.wikipedia.org/wiki/屍者の帝国" } },
+    { "award": "SUGOI JAPAN Award", "category": "Entertainment Novel", "year": 2016, "result": "winner", "note": "2nd SUGOI JAPAN Award, first place in the entertainment-novel division (a public vote among nominated works); the article gives the ordinal only, and the year is derived from it (the 1st was held in 2015).", "source": { "label": "Wikipedia (ja), \"屍者の帝国\"", "url": "https://ja.wikipedia.org/wiki/屍者の帝国" } }
+  ],
+  "synopsis": "In a nineteenth century whose industry runs on corpses reanimated by Victor Frankenstein's technique, the medical student John Watson is sent by a British secret agency, with the recording corpse Friday, to Afghanistan, where the priest Alexei Karamazov rules a kingdom of corpses. Karamazov sets him after The One, Victor's first creature, keeper of Victor's notes on creating life. Via Japan and America they reach London, where The One explains that human will is an illusion produced by a parasitic bacterium. An analytical engine that has learned corpse language starts turning all life into corpses until Hadaly destroys it. In 1881 Watson has corpse language implanted in himself, losing his will; Friday, who has gained one, sets out to find it.",
+  "readings": "The Japanese Wikipedia classes the novel as steampunk, alternate history and pastiche, peopled with figures from other fictions (Watson, Karamazov, Friday, Hadaly from Villiers's Tomorrow's Eve), and its plot turns on whether souls belong to humans alone and whether human will is an illusion. It records no critical verdict on the book's attitude.",
+  "contentSources": [
+    { "label": "Wikipedia (ja), \"屍者の帝国\"", "url": "https://ja.wikipedia.org/wiki/屍者の帝国", "note": "Publication, completion by EnJoe, awards, full plot with ending, adaptations." },
+    { "label": "Wikipedia (en), \"Project Itoh\"", "url": "https://en.wikipedia.org/wiki/Project_Itoh", "note": "Itoh's dates; EnJoe's January 2012 announcement; award years." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year (August 2012), authors, title and format agree in the Japanese Wikipedia and the English Wikipedia article on Project Itoh; the English title is that of the English Wikipedia article on the 2015 film. The SFE could not be read (every request to sf-encyclopedia.com failed with a connection reset), so EnJoe's year of birth (1972, Sapporo, 15 September) rests on the SFE note quoted in the batch file, not checked here. The SFADB page for Project Itoh (last updated January 2015) lists only Harmony and 'The Indifference Engine', nothing for this novel, and the SFADB does not cover the Seiun's Japanese categories. Neither Wikipedia article gives an English translation of the novel. Nihon SF Taisho year: 2013 by presentation, 2012 by label; a reviewer may check the Japanese Wikipedia list. Cover: the Japanese infobox has no image and a Commons search for 屍者の帝国 found nothing, so coverCandidate is null."
+}

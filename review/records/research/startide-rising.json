@@ -1,0 +1,62 @@
+{
+  "id": "startide-rising",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Books, New York, in 1983, with a cover by Jim Burns. A revised hardcover followed from Phantasia Press, West Bloomfield, Michigan, in 1985.",
+  "firstEdition": { "publisher": "Bantam Books", "place": "New York", "year": 1983 },
+  "authors": [
+    { "id": "david-brin", "name": "David Brin", "nameOriginal": null, "born": 1950, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Best Novel", "year": 1984, "result": "winner" },
+    { "award": "Nebula Award", "category": "Best Novel", "year": 1984, "result": "winner" },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1984, "result": "winner" },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1984, "result": "finalist" }
+  ],
+  "synopsis": "In 2489 the Terran survey ship Streaker, crewed by about 150 uplifted dolphins, seven humans and an uplifted chimpanzee, finds a derelict fleet of some 50,000 moon-sized ships, perhaps left by the legendary Progenitors. A probe destroys one derelict and kills ten crew, but the ship salvages artifacts and an alien body and reports home. Earth's coded reply tells it to hide and say nothing, and fanatical alien clans, who see the find in religious terms, chase it across space. Streaker takes refuge in the seas of the water world Kithrup for repairs while the rival armadas fight one another overhead. A crashing Thennanin warship raises a tsunami that strands part of the crew; under stress some dolphins slip back into pre-uplift instinct, and the castaways meet the Kiqui, a native species on the verge of sapience. Mutineers led by Takkata-Jim sabotage the ship and leave Captain Creideiki brain-damaged; Takkata-Jim flees in a shuttle and unwittingly draws off the two largest fleets. Hidden inside the hull of the wrecked Thennanin ship, Streaker slips away; Thennanin vessels drive off its last pursuers, and it escapes toward the transfer point after taunting the armadas.",
+  "readings": "The SFE entry calls the novel 'one of the most rousing Space Operas yet written', and credits the Uplift series with popularizing the modern sense of uplift: a galaxy where every species owes long servitude to the Patrons who raised it, and patronless 'wolfling' humans are pariahs. Brin has said that earlier uplift stories treated the process as a 'Frankenstein-like negative concept', and he answers them with a 'joyous partnership' between humans and their dolphin and chimpanzee clients, while criticizing patrons who uplift in order to exploit. Sherryl Vint reads his books as arguing against speciesism, though humans remain the central heroes; others link the patron hierarchy to colonialism, and a Tor.com review names ecology and the stewardship of genetic diversity as major themes. The attitude is hopeful and enthusiastic about uplift.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brin, David\"", "url": "https://sf-encyclopedia.com/entry/brin_david" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Uplift\"", "url": "https://sf-encyclopedia.com/entry/uplift" },
+    { "label": "Wikipedia (en), \"Startide Rising\"", "url": "https://en.wikipedia.org/wiki/Startide_Rising", "note": "Plot and awards." },
+    { "label": "Wikipedia (en), \"Uplift Universe\"", "url": "https://en.wikipedia.org/wiki/Uplift_Universe", "note": "Themes; cites Brin's own statements, Sherryl Vint (2007), Roy-Faderman (2015) and a 2017 Tor.com review. The article is tagged as needing more citations." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:StartideRising(1stEd).jpg",
+    "edition": "Bantam Books, New York, 1983, paperback original (cover by Jim Burns, per SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the '1983 Bantam Books first edition paperback' and taken from an AbeBooks listing; the file page names no artist, SFE credits the cover of the Bantam edition to Jim Burns. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Sundiver (David Brin, 1980)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Sundiver, which is also the first volume in the ongoing Uplift sequence; it continued with Startide Rising (1983; rev 1985) and The Uplift War (1987).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Brin, David\"", "url": "https://sf-encyclopedia.com/entry/brin_david", "note": "Quote assembled from two excerpts of the same passage." }
+    },
+    {
+      "work": "The Uplift War (David Brin, 1987)",
+      "corpusId": "the-uplift-war",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "it continued with Startide Rising (1983; rev 1985) and The Uplift War (1987)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Brin, David\"", "url": "https://sf-encyclopedia.com/entry/brin_david" }
+    },
+    {
+      "work": "Brightness Reef (David Brin, 1995)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Startide Rising served as the seed for three more novels which revolved around the crew of the Earthship Streaker.",
+      "source": { "label": "Wikipedia (en), \"Startide Rising\"", "url": "https://en.wikipedia.org/wiki/Startide_Rising", "note": "The Uplift Storm trilogy: Brightness Reef (1995), Infinity's Shore (1996), Heaven's Reach (1998)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE, sfadb and Wikipedia. The 1985 Phantasia Press hardcover is a revised text. The Science Fiction Chronicle Readers Poll (1984) has no shortlist; the novel tied for 3rd place and is recorded as finalist. The Wikipedia Nebula navigation box gives 1983 (the award year named), the text and sfadb give 1984, the year of presentation, used here. In the corpus index The Uplift War carries no series label although Startide Rising is 'uplift #2'; a reviewer may want to align them."
+}

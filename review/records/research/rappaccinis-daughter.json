@@ -1,0 +1,47 @@
+{
+  "id": "rappaccinis-daughter",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in The United States Magazine and Democratic Review (New York, Henry G. Langley), vol. 15, no. 78, December 1844, as \"Rappaccini's Daughter\", framed as a translation from the writings of the fictitious French author 'M. de l'Aubépine'. Collected in Mosses from an Old Manse (1846).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "nathaniel-hawthorne", "name": "Nathaniel Hawthorne", "nameOriginal": null, "born": 1804, "died": 1864, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Giovanni Guasconti, a young student from Naples, takes lodgings in Padua overlooking the walled garden of Dr Giacomo Rappaccini, a reclusive scientist who grows poisonous plants. In the garden he sees Rappaccini's daughter Beatrice, who tends the deadliest shrub and calls it her sister. Professor Pietro Baglioni, Rappaccini's rival and Giovanni's mentor, warns him that Rappaccini cares more for science than for mankind. Giovanni sees flowers wither in Beatrice's hand and an insect die at her breath, yet he enters the garden and meets her; her touch leaves a purple mark on his wrist. Baglioni tells him the tale of a maiden nourished on poisons whose embrace killed, and gives him an antidote to save her. Giovanni discovers that he too has become poisonous, a spider dying at his breath, and curses Beatrice. She tells him her father raised her on poison and isolated her from all others. Rappaccini arrives, pleased that his experiment has made Giovanni a fit bridegroom for her. Beatrice drinks the antidote and, asking whether there was not more poison in Giovanni's nature than in hers, dies at their feet, while Baglioni cries from the window: 'Rappaccini! Rappaccini! and is this the upshot of your experiment?'",
+  "readings": "The SFE counts it among three Hawthorne stories that 'had profound influences on subsequent nineteenth-century sf' and still stand as masterworks of the genre: tales probing the psychology of the newly prominent scientific expert, here a scientist who tries to make his only child impervious to the world's evils by secretly steeping her in poisons. Sheldon W. Liebman (The New England Quarterly, 1968) reads it against Paradise Lost, with Rappaccini as a man playing God, Beatrice and Giovanni as Adam and Eve with roles reversed and Baglioni as Satan, 'except that in Hawthorne's version the myth is inverted', a second Fall from a promised paradise. Other readings stress the price of meddling with nature, and Giovanni's failure to accept Beatrice as she is. The attitude is dark and alarmed: scientific ambition, rivalry and mistrust together destroy the innocent creature they made.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Hawthorne, Nathaniel\"", "url": "https://sf-encyclopedia.com/entry/hawthorne_nathaniel" },
+    { "label": "Wikipedia (en), \"Rappaccini's Daughter\"", "url": "https://en.wikipedia.org/wiki/Rappaccini%27s_Daughter", "note": "Plot, Liebman's reading, sources (Dante, the poison-maiden legend via Burton and Browne, John Neal), adaptations." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Rappaccini44.png",
+    "edition": "The United States Magazine and Democratic Review, vol. 15, no. 78, Henry G. Langley, New York, December 1844, p. 545",
+    "isFirstEdition": true,
+    "notes": "Not a cover: the opening page of the story in the issue of first appearance, extracted from a HathiTrust scan (University of Minnesota copy); public domain in the US (published before 1925). The protocol has no image kind for a story's opening page; 'title-page' is used as the nearest, and the reviewer may prefer to look for the issue's own title page in the same HathiTrust volume. Used as the English Wikipedia infobox image."
+  },
+  "relationLeads": [
+    {
+      "work": "Paradise Lost (John Milton, 1667)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "earlier",
+      "quote": "English professor Sheldon W. Liebman has drawn parallels between the story and John Milton's 1667 Paradise Lost [...] except that in Hawthorne's version the myth is inverted",
+      "source": { "label": "Wikipedia (en), \"Rappaccini's Daughter\"", "url": "https://en.wikipedia.org/wiki/Rappaccini%27s_Daughter", "note": "Citing Sheldon W. Liebman, The New England Quarterly, 1968; the second part is Liebman's own words as quoted in the article, which continues 'for he is portraying the second Fall'." }
+    },
+    {
+      "work": "La hija de Rappaccini (Octavio Paz, 1956)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "Spanish-language play: La Hija de Rappaccini by Octavio Paz (1956)",
+      "source": { "label": "Wikipedia (en), \"Rappaccini's Daughter\"", "url": "https://en.wikipedia.org/wiki/Rappaccini%27s_Daughter", "note": "Listed among the story's adaptations; Daniel Catán's opera La hija de Rappaccini (1991) sets Paz's play." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (Democratic Review, December 1844) and the English Wikipedia (December 1844; Mosses from an Old Manse, 1846, whose first edition was Wiley and Putnam, New York, not checked here). firstEdition is null because the story was first collected in a book of Hawthorne's stories. No awards (pre-genre). Other stated sources not recorded as leads: Dante (Beatrice; the Scrovegni usurer in the Inferno), the Indian visha kanya legend reaching the West through the Gesta Romanorum and Burton's Anatomy of Melancholy (traced by Octavio Paz), and, as a possibility only, John Neal's novel The Down-Easters (1833). The SFE says Hawthorne's sf builds on Frankenstein (corpus id frankenstein) in general, not this story in particular. Other adaptations: the film Twice-Told Tales (1963), Vaughan Williams's opera The Poisoned Kiss, and several more operas, plays and broadcasts."
+}

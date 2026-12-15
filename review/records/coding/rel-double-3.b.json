@@ -1,0 +1,165 @@
+{
+  "coder": "rel-double-3 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "o-tragedie-cereasca",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Evidence is thin (no source summarizes the plot beyond the dead star, the Venusian witness and Hobana's passage on intra-atomic energy renounced by convention); the dark-star collision follows Flammarion's and Wells's cosmic-catastrophe model, hence conventional. Society +1 rests on Rodriguez's general remark on Anestin's 'decent and highly developed' positivist civilizations and on the atomic-arms convention; it is not certain the passage describes Earth rather than Venus."
+    },
+    {
+      "id": "enterprise-stardust",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded as issue 1 only: the threat of nuclear war is the political motive for the Third Power but not shown as an event, so nuclear-catastrophe was left out; evolution-transcendence for the degenerate Arkonides against a young humanity. Novum +2 because the alien technology is presented as the promise that can unite Earth; horizon +1 rather than +2 because the issue ends at the founding, with the outcome still open and the critics' 'strong man' reading noted."
+    },
+    {
+      "id": "genocidal-organ",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "language-communication", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering covers both the genocide grammar (a linguistic trigger of an evolved brain module, so human-nature) and the First World's total data surveillance; the near-future military apparatus (privatized war, emotion-masked soldiers, mechs) is coded future-war, conventional for cyberpunk-influenced military sf. Horizon between -2 and -1: Clavis relocates the genocide to America, but the reading of his act as autonomy and as a reprieve for the rest of the world keeps the conservative -1."
+    },
+    {
+      "id": "the-coming-race",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "originates" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "race-racism", "weight": 2 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": -1, "ambivalent": true },
+      "proposals": [
+        "environmental-engineering is the nearest code for vril, an all-purpose energy that lights, heals, flies, runs automata, controls weather and destroys cities; its definition centres on reshaping the environment. A code or a widened definition for new power sources as such (the SFE's 'Power Sources'), separate from weather control and geoengineering, would fit vril and similar wonder energies better."
+      ],
+      "notes": "Vril coded originates because it gave the genre (and later occultism) its model of a universal power source. The Vril-ya utopia could be read as subverted (perfect but sterile and lethal to the narrator) or satirized (contemporary democracy, emancipation, Darwinism); develops chosen. Ambivalent marked because the book deliberately sustains admiration and dread of the Vril-ya; race-racism for the bar on intermarriage with an 'inferior race' that drives the climax and the extermination of other races."
+    },
+    {
+      "id": "the-colour-out-of-space",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with the weird boundary: cosmic dread on a rational frame (meteorite, laboratory analysis, a colour outside the spectrum). alien-contact subverts because Lovecraft deliberately replaces pulp sf's anthropomorphic aliens with an entity whose awareness and motives cannot be known, so contact yields only contamination; new-physics for the meteorite's impossible matter. Horizon -1 rather than -2: the blight is local and will be drowned by the reservoir, though a fragment remains."
+    },
+    {
+      "id": "earth-abides",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "art-culture for the loss of literacy and books (Ish's library, Joey's death deciding whether the Tribe will read) and the hammer turned into myth; religion-faith for the young's emerging superstition. Novum -1 rather than the usual alarm for a catastrophe: the plague is framed elegiacally and ecologically, as nature's check on an overabundant species; horizon +1 for 'requiem and rebirth', civilization lost but humanity and the earth enduring."
+    },
+    {
+      "id": "flowers-for-algernon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "embodiment central as intellectual disability (explicitly included in 2.0); scientific-responsibility held at 2 though arguably central (Charlie and Algernon as experimental subjects, Nemur's use of him). Society 0 rather than -1: it is the reader's own society, examined for its cruelty to the disabled but not shown as unjust in a systemic way; novum -1 because the enhancement is tragic and doubted rather than a threat."
+    },
+    {
+      "id": "the-moon-is-a-harsh-mistress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "consciousness", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the lunar penal colony and its war of independence; Mike enables the revolt and alternative-society covers Loonie anarchic customs and line marriage. The kinetic bombardment of Earth is notable but left out at three novum codes (it shows under war-violence, with the freedom-fighting versus terror reading). Society +1: Loonie society is offered as freer and better in important ways, at visible costs (colonial exploitation by the Authority, harsh and lethal customs)."
+    }
+  ]
+}

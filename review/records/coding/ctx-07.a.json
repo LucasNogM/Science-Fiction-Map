@@ -1,0 +1,180 @@
+{
+  "coder": "ctx-07 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "egalias-daughters",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [{ "code": "alternative-society", "mode": "satirizes" }],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: the research sources stop at the founding of the masculist movement; a single Goodreads reader review says the novel closes by replaying its opening scene with the sexes reversed, which would suggest power merely changing hands, but this is unverified, so horizon stays 0. Society -1 rather than -2: the oppression of the menwim is systematic but drawn as everyday custom, not a totalizing state; novum 0 because the inverted society is a satirical mirror of patriarchy, neither feared nor hoped for. Mode satirizes, with develops as the alternative (the sex-role reversal society predates it)."
+    },
+    {
+      "id": "where-were-you-last-pluterday",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "new-physics", "mode": "satirizes" }
+      ],
+      "questions": [{ "code": "inequality-class", "weight": 3 }],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code covers the manipulation of time other than travel through it (an extra hidden day earned by saving time, time hoarded, stolen, banked or stopped). new-physics is coded as the nearest. Proposal: a code 'time manipulation' (or widen time-travel to 'time travel and manipulation') for works where time itself becomes a resource or is altered without anyone moving through it."
+      ],
+      "notes": "Coded from the premise only: no source read gives Sam's story or the ending, so horizon is 0 and only the premise's question (class privilege as hidden extra time) is coded. An EBSCO research starter says Earth is also 'infested with little green men from Mars'; unverified elsewhere (the SFE does not mention it), so not coded. Novum 0: the extra day is a good monopolized by the rich, and the satire targets the monopoly, not the day."
+    },
+    {
+      "id": "the-year-4338",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "environmental-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Unfinished: the letters break off before Biela's comet arrives, while Russia and China pool their efforts to avert the collision, so horizon 0. Society +1 rather than +2: an admired future with visible divisions (craftsmen below an elite schooled for state office) and the visitor's unease at its cold reserve. The 'magnetic telegraphs' later read as foreshadowing the Internet are one device among many, so networks-cyberspace is not coded; a reviewer stressing the anticipation could put it in place of environmental-engineering. The mesmeric trance that carries the narrator into 4338 was period science, not a supernatural frame."
+    },
+    {
+      "id": "the-fatal-eggs",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The red ray is coded biological-alteration (it changes existing embryos), the most specific code, not extraordinary-invention. Mode develops (it takes off from Wells's The Food of the Gods); satirizes is arguable, since the tale is a satire, but its target is the state's seizure of science, not the growth-ray idea. State-power is central and scientific-responsibility only developed, because the codebook sends science misused by the state to state-power. Novum -1 not -2: the ray is a marvel in Persikov's lab and a catastrophe only once power seizes it. Horizon 0: Moscow is saved by a chance frost, not by anyone's doing, and the ray is lost."
+    },
+    {
+      "id": "professor-dowells-head",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The codebook cites the 1925 story as its example of artificial-life; this record is the 1937 novel expanded from it, so the mode is develops rather than originates. Biological-alteration covers the head grafted onto a dead actress's body (the SFE's 'prophetic tale about organ transplantation'). Novum 0 between promise and abuse: Dowell's discovery is presented as a real achievement, Kern's use of it as a crime. Horizon 0 rather than +1: Kern is exposed, but the revived heads, Dowell's included, die."
+    },
+    {
+      "id": "noon-22nd-century",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The communist Earth of 2119 is offered as a model and its setbacks (an exploding self-building machine, an alien shot by mistake) as temporary, in line with the reading of its message as a better future made inevitable. The relativistic jump that brings the two astronauts to 2119 falls under space-travel. Single stories touch mind recording and alien contact; they are not coded as novums because they do not recur."
+    },
+    {
+      "id": "the-snail-on-the-slope",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Genetic-engineering for the Forest women's biological civilization (parthenogenesis, biorobots, life reshaped); alien-worlds for the Forest as an unplaced ecology; alternative-society, satirized, for the Kafkaesque Directorate. Technology-progress records Kandid's refusal of a 'progress' that exterminates men. Society -1 rather than -2 (adjacent values; the Directorate is absurd more than oppressive and Pepper ends as its Director). Horizon -1: Kandid's moral stand is the faint possibility."
+    },
+    {
+      "id": "beetle-in-the-anthill",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": -1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Alien-contact, not alien-invasion: whether the Wanderers' foundlings are agents of infiltration is never settled, and the fear of it is what kills. Alternative-society subverts the authors' own Noon utopia by giving it a secret police. Ambivalent because the authors deliberately left open whether Sikorski was right ('Think!'). Society +1 (still a good society, with the cost made visible); horizon -1 for the killing of a probably innocent man, 0 being the alternative given the open ending; otherness at 2, though it could be read as central with state-power."
+    },
+    {
+      "id": "labyrinth-of-reflections",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "networks-cyberspace", "mode": "develops" }],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Networks-cyberspace, not simulated-reality: Deeptown is entered knowingly, though the 'deep program' makes it feel real and 'deep psychosis' blurs the line, which is the central question. Novum 0: Deeptown is both the gamers' dream and the warning against unlimited freedom that critics read in it. Horizon +1: Leonid loses the diver's detachment but meets Vika in real life. The Loser's nature is never revealed, so no AI or alien code."
+    },
+    {
+      "id": "rahasya",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [{ "code": "extraordinary-invention", "mode": "satirizes" }],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "labor-automation", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code covers mindless automation: a house or society of automatic machines (bells, clockwork servants, self-operating devices) with no mind behind them. artificial-intelligence excludes 'automation with no mind behind it', robots-androids needs artificial beings, and extraordinary-invention is meant for a single invention; labor-automation exists only as a question. Proposal: a novum code 'automation and machines' for automated environments and machinery as the speculative element."
+      ],
+      "notes": "Gate 1 boundary kept, 'out' arguable: the SFE says the story presents the newest real marvels (bells, shower, gas, roof alarm) rather than inventing new ones; only the clockwork clothes-brushing platform reads as invention. Extraordinary-invention is the nearest code for the house of devices (see proposal). Mode satirizes for the comic misadventures; the frame letter, lamenting Bengalis' lack of faith in science, gives the novum +1 and the 'national self-criticism' coded as nation-nationalism."
+    }
+  ]
+}

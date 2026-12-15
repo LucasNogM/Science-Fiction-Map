@@ -1,0 +1,33 @@
+{
+  "id": "the-robots-of-dawn",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover in 1983, as the third of Asimov's Robot novels: the SFE lists a Phantasia Press edition (Huntington Woods, Michigan, cover by Barclay Shaw) as its edition, while Wikipedia gives the Doubleday hardcover (cover by Kiyoshi Kanai) as the first edition.",
+  "firstEdition": { "publisher": "Phantasia Press", "place": "Huntington Woods, Michigan", "year": 1983 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1984, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1984, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "Second place in the Locus poll (before 2009, places 1 to 5 recorded as finalist)." }
+  ],
+  "synopsis": "Earth detective Elijah Baley, fighting his fear of open spaces, is sent to the Spacer world Aurora to clear the roboticist Han Fastolfe, a leader of Aurora's pro-Earth faction and the only man able to have destroyed the mind of the humaniform robot Jander. With the robots Daneel and Giskard, Baley questions Gladia, who loved Jander as a husband, Fastolfe's estranged daughter Vasilia and the suitor Gremionis, and survives a sabotaged car and a storm. He shows that Kelden Amadiro of the Robotics Institute secretly probed Jander to learn humaniform design, forcing a compromise that lets Earth share in colonizing the galaxy. Finally Giskard, secretly telepathic, admits he froze Jander himself to stop Amadiro, and keeps Baley from revealing it.",
+  "readings": "The SFE counts the novel among Asimov's 1980s attempts 'to amalgamate the Robot and Foundation sequences into one overarching series', whose premise is that robots, reasoning toward a Zeroth Law, guard humanity as a whole; it finds these books slowed by 'the undue relaxedness of the new style' and 'logorrheic talking-head protagonists'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, The Robots of Dawn", "url": "https://en.wikipedia.org/wiki/The_Robots_of_Dawn" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The-robots-of-dawn-doubleday-cover.jpg",
+    "edition": "Doubleday, 1983, hardcover; cover by Kiyoshi Kanai",
+    "isFirstEdition": false,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Cover of first edition (hardcover)'; a file on English Wikipedia, so probably non-free (citation). Marked not first edition because the SFE gives the Phantasia Press hardcover (cover by Barclay Shaw) as the edition; if the two appeared together, this is the first trade edition and the flag may be turned to true. A Wikimedia Commons search found only a diagram of the Aurora system, no cover. The file page itself was not opened."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the SFE, sfadb (Doubleday, awards of 1984) and Wikipedia (Doubleday, 1983). The first edition is in doubt: the SFE's bibliography reads 'The Robots of Dawn (Huntington Woods, Maryland: Phantasia Press, 1983) [Robot/Foundation: hb/Barclay Shaw]', while Wikipedia's infobox shows the Doubleday hardcover as the first edition. Huntington Woods is in Michigan, so the SFE's 'Maryland' looks like a slip; the Doubleday place (Garden City, New York) is not given by the sources read. Wikipedia's only review is Dave Langford's (White Dwarf, 1984), praising 'a skilled display of pacing and plotting'."
+}

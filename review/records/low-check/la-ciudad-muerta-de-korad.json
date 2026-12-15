@@ -1,0 +1,29 @@
+{
+  "id": "la-ciudad-muerta-de-korad",
+  "conflicts": [
+    {
+      "field": "format",
+      "corpus": "poem",
+      "decision": "keep",
+      "value": "poem",
+      "reason": "The disagreement is one of wording, not of unit: Acosta (2019), who calls the book a 'cuaderno de poesía' and 'poemario', also reports that Hurtado publicised it as 'el segundo poema de ciencia ficción escrito en el mundo' and, in his Bohemia interview of 21 August 1964 (p. 26), called it a 'fracaso' as 'su poema', the SFE calls it a 'long poem' and the Korad magazine 'la primera novela en verso'; 'poemario' and 'libro de poemas' (Spanish Wikipedia) name a book of verse and are compatible with one long poem whose titled sections Acosta quotes ('Invocación del muerto', 'El banquete de las sombras'), and no source describes it as a collection of independent poems, so the author's own word decides for 'poem'.",
+      "sources": [
+        {
+          "label": "Rinaldo Acosta Pérez-Castañeda, 'En el centenario de Oscar Hurtado', Espacio Laical no. 3 (2019), pp. 64-70 (cover of the 1964 Ediciones R edition reproduced on p. 66; Bohemia interview quoted on p. 67)",
+          "url": "https://www.in-cubadora.com/wp-content/uploads/2021/03/064-070-en-el-centenario-de-oscar-hurtado.pdf"
+        },
+        {
+          "label": "Korad: Revista digital de literatura fantástica y de ciencia ficción no. 1 (May-July 2010), editorial '¿Por qué Korad?' ('la primera novela en verso de la ciencia ficción cubana')",
+          "url": "https://ttrantor.org/des/KORAD01.pdf"
+        },
+        {
+          "label": "Wikipedia (es), 'La ciudad muerta de Korad' ('poemario', 'libro de poemas')",
+          "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "The format was in doubt between 'poem' (corpus; SFE 'long poem'), 'poemario' or 'cuaderno de poesía' (Spanish Wikipedia, Acosta) and 'novela en verso' (Korad magazine). Acosta's article reports that Hurtado himself called the book his 'poema' and 'the second science-fiction poem ever written', and none of the sources treats it as a collection of separate poems; the separately titled pieces Acosta quotes read as sections of the one poem, so 'poem' stands. Year 1964, Ediciones R, Havana, and the author's dates (8 August 1919 to 23 January 1977) are confirmed by Acosta, whose article reproduces the 1964 cover; the poem's story is still undescribed in any source read, so the synopsis remains a description."
+}

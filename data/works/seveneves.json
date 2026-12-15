@@ -1,0 +1,221 @@
+{
+  "id": "seveneves",
+  "titles": {
+    "main": "Seveneves",
+    "es": "Seveneves"
+  },
+  "authors": [
+    "neal-stephenson"
+  ],
+  "year": 2015,
+  "format": "novel",
+  "language": "en",
+  "country": "US",
+  "traditions": [
+    "anglophone"
+  ],
+  "subgenres": [
+    {
+      "id": "apocalyptic",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Seveneves",
+        "url": "https://en.wikipedia.org/wiki/Seveneves",
+        "note": "\"in the wake of apocalyptic events on Earth\"; Category: \"Apocalyptic novels\""
+      }
+    },
+    {
+      "id": "hard-sf",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Seveneves",
+        "url": "https://en.wikipedia.org/wiki/Seveneves",
+        "note": "Categories: \"Hard science fiction\", \"Hard science fiction novels\""
+      }
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 2,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 1,
+    "justification": {
+      "en": "Kurd-Laßwitz-Preis for foreign novel (2016) is its list-A win; the Prometheus counts 1, and Hugo, Campbell and Seiun places are finalist-level. Wolfe's How Great Science Fiction Works is a single list. Five translations (German, Japanese, Spanish, Czech, Bulgarian) give reach 2; the Ron Howard film was never made.",
+      "es": "El Kurd-Laßwitz-Preis a la novela extranjera (2016) es su premio de la lista A; el Prometheus cuenta 1, y sus puestos en el Hugo, el Campbell y el Seiun son de finalista. How Great Science Fiction Works, de Wolfe, es una sola lista. Cinco traducciones (al alemán, al japonés, al español, al checo y al búlgaro) dan alcance 2; la película de Ron Howard nunca se hizo.",
+      "esFrom": "5aa75f56",
+      "pt": "O Kurd-Laßwitz-Preis de romance estrangeiro (2016) é sua vitória da lista A; o Prometheus conta 1, e as colocações no Hugo, no Campbell e no Seiun são de finalista. O How Great Science Fiction Works de Wolfe é uma única lista. Cinco traduções (alemão, japonês, espanhol, tcheco, búlgaro) dão alcance 2; o filme de Ron Howard nunca foi feito.",
+      "ptFrom": "5aa75f56"
+    },
+    "sources": [
+      {
+        "label": "Science Fiction Awards Database, Neal Stephenson",
+        "url": "https://www.sfadb.com/Neal_Stephenson"
+      },
+      {
+        "label": "Science Fiction Awards Database, Neal Stephenson citations",
+        "url": "https://www.sfadb.com/Neal_Stephenson_Citations",
+        "note": "only Wolfe 2016"
+      },
+      {
+        "label": "Masaryk University, review of the Czech translation Sedmeroev",
+        "url": "https://muni.cz/en/research/publications/1550100",
+        "note": "Czech edition"
+      },
+      {
+        "label": "Bookrastinating, editions of Seveneves",
+        "url": "https://bookrastinating.com/book/45072/editions",
+        "note": "Spanish edition Siete Evas"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "natural-catastrophe",
+      "mode": "develops",
+      "description": {
+        "en": "An unknown agent shatters the Moon, and astronomers calculate that within two years its fragments will fall as a 'Hard Rain' that will sterilize Earth for millennia.",
+        "es": "Un agente desconocido hace añicos la Luna, y los astrónomos calculan que en dos años sus fragmentos caerán como una “Lluvia Dura” que esterilizará la Tierra durante milenios.",
+        "esFrom": "35adb606",
+        "pt": "Um agente desconhecido despedaça a Lua, e astrônomos calculam que em dois anos seus fragmentos cairão como uma “Chuva Pesada” que esterilizará a Terra por milênios.",
+        "ptFrom": "35adb606"
+      }
+    },
+    {
+      "code": "space-colonization",
+      "mode": "develops",
+      "description": {
+        "en": "About 1,500 people reach a Cloud Ark of small habitats around the International Space Station, and five thousand years later three billion of their descendants live in orbital habitats and send a team down to a terraformed Earth.",
+        "es": "Unas 1500 personas llegan a un Arca Nube de pequeños hábitats en torno a la Estación Espacial Internacional, y cinco mil años después tres mil millones de sus descendientes viven en hábitats orbitales y envían un equipo a una Tierra terraformada.",
+        "esFrom": "46e28925",
+        "pt": "Cerca de 1.500 pessoas chegam a uma Arca Nuvem de pequenos hábitats em torno da Estação Espacial Internacional, e cinco mil anos depois três bilhões de seus descendentes vivem em hábitats orbitais e enviam uma equipe à superfície de uma Terra terraformada.",
+        "ptFrom": "46e28925"
+      }
+    },
+    {
+      "code": "genetic-engineering",
+      "mode": "develops",
+      "description": {
+        "en": "The seven surviving women able to bear children restart humanity by parthenogenesis, each choosing how her descendants are engineered, so that humanity is reborn as seven races.",
+        "es": "Las siete mujeres supervivientes capaces de tener hijos reinician la humanidad por partenogénesis, y cada una elige cómo se modifican genéticamente sus descendientes, de modo que la humanidad renace como siete razas.",
+        "esFrom": "14894567",
+        "pt": "As sete mulheres sobreviventes capazes de ter filhos recomeçam a humanidade por partenogênese, cada uma escolhendo como seus descendentes serão modificados geneticamente, e assim a humanidade renasce como sete raças.",
+        "ptFrom": "14894567"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "survival",
+      "weight": 3
+    },
+    {
+      "code": "collective-response",
+      "weight": 2
+    },
+    {
+      "code": "technology-progress",
+      "weight": 2
+    },
+    {
+      "code": "evolution-transcendence",
+      "weight": 2
+    },
+    {
+      "code": "human-nature",
+      "weight": 2
+    },
+    {
+      "code": "history-civilization",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": -2,
+    "horizon": 0,
+    "ambivalent": false,
+    "note": {
+      "en": "Neither the doomed Earth nor the rival orbital blocs of the far future are examined as social systems (0), and the shattering of the Moon is presented as catastrophe (-2). The sources stop at the conflict between the orbital races and the descendants of those who sheltered in deep mines and submarines, so the horizon is kept open (0), although humanity's recovery to three billion reads as hopeful.",
+      "es": "Ni la Tierra condenada ni los bloques orbitales rivales del futuro lejano se examinan como sistemas sociales (0), y la destrucción de la Luna se presenta como catástrofe (-2). Las fuentes se detienen en el conflicto entre las razas orbitales y los descendientes de quienes se refugiaron en minas profundas y submarinos, así que el horizonte se mantiene abierto (0), aunque la recuperación de la humanidad hasta tres mil millones se lee como esperanzadora.",
+      "esFrom": "75662dd5",
+      "pt": "Nem a Terra condenada nem os blocos orbitais rivais do futuro distante são examinados como sistemas sociais (0), e a destruição da Lua é apresentada como catástrofe (-2). As fontes param no conflito entre as raças orbitais e os descendentes dos que se abrigaram em minas profundas e submarinos, por isso o horizonte fica aberto (0), embora a recuperação da humanidade até três bilhões soe esperançosa.",
+      "ptFrom": "75662dd5"
+    }
+  },
+  "awards": [
+    {
+      "award": "Prometheus Award",
+      "category": "Novel",
+      "year": 2016,
+      "result": "winner"
+    },
+    {
+      "award": "Kurd Lasswitz Preis",
+      "category": "Foreign Novel",
+      "year": 2016,
+      "result": "winner"
+    },
+    {
+      "award": "Hugo Award",
+      "category": "Novel",
+      "year": 2016,
+      "result": "finalist"
+    },
+    {
+      "award": "John W. Campbell Memorial Award",
+      "category": "Science Fiction Novel",
+      "year": 2016,
+      "result": "finalist"
+    },
+    {
+      "award": "Locus Award",
+      "category": "SF Novel",
+      "year": 2016,
+      "result": "finalist"
+    },
+    {
+      "award": "Seiun Award",
+      "category": "Translated Novel",
+      "year": 2019,
+      "result": "finalist"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "William Morrow",
+      "place": {
+        "en": "New York",
+        "es": "Nueva York",
+        "esFrom": "815eca97",
+        "pt": "Nova York",
+        "ptFrom": "815eca97"
+      },
+      "year": 2015
+    },
+    "firstEdition": true,
+    "license": "citation",
+    "source": {
+      "label": "en.wikipedia.org, \"Seveneves Book Cover.jpg\"",
+      "url": "https://en.wikipedia.org/wiki/File:Seveneves_Book_Cover.jpg"
+    },
+    "credit": "Harper Collins / William Morrow"
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt",
+      "cover"
+    ],
+    "note": "Year, author, publisher and format agree in the SFE (New York: HarperCollins/William Morrow, 2015) and Wikipedia (William Morrow, 19 May 2015). Neither source tells how the encounter with the Diggers and Pingers resolves; the SFE stops at 'conflict ensues' and Wikipedia's epilogue detail (Cal Blankenship's photo recognized by his descendants) is all it gives, so the synopsis ends there. Moon's destroyer: the SFE says a possibly small black hole, Wikipedia an unidentified force; the synopsis says only 'unknown agent'."
+  }
+}

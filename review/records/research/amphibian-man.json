@@ -1,0 +1,49 @@
+{
+  "id": "amphibian-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written in 1927 and serialized in the Moscow magazine Vokrug Sveta, nos. 1-13, 1928, as \"Chelovek-amfibiya\". A book edition followed the same year from Zemlya i Fabrika; Belyaev revised the text, cutting a chapter and reworking the ending, for the Detizdat edition of 1938.",
+  "firstEdition": { "publisher": "Zemlya i Fabrika", "place": "Moscow-Leningrad", "year": 1928 },
+  "authors": [
+    { "id": "alexander-belyaev", "name": "Alexander Belyaev", "nameOriginal": "Александр Романович Беляев", "born": 1884, "died": 1942, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Near Buenos Aires, pearl divers flee a 'sea devil' that rides dolphins and slashes their nets. The pearl trader Pedro Zurita sets out to capture it and plants his agent Cristo in the estate of Dr Salvator, a surgeon who treats the Indian poor. Cristo discovers the secret: Ichthyander, a young man whom Salvator saved as a dying infant by grafting shark gills into him, so that he can live in water and on land. Ichthyander rescues Gutierre, adopted daughter of the diver Baltazar, from drowning and loves her, but Zurita claims the rescue, marries her and later seizes Ichthyander to dive for pearls. Baltazar recognises Ichthyander as his own lost son; his complaint and Zurita's lead to the arrest of Salvator, denounced by a bishop as a blasphemer. At the trial Salvator defends his work and foresees humanity settling the oceans, but is jailed; Ichthyander, his lungs failing in air, is declared a ward of Zurita. A warden ordered to poison him frees him instead, and Ichthyander, who can no longer live on land, swims towards Salvator's friend on a Pacific island. Gutierre leaves Zurita for Olsen; Baltazar, gone mad, calls for his son from the shore.",
+  "readings": "The SFE sees the hero as a youngster 'thoroughly ill at ease' among normal people and places the book with Professor Dowell's Head as a blend of science and emotional drama, part of the work that made Belyaev the first Soviet sf 'classic'. Alesja Serada (Corpus Mundi, 2021) reads its core question as what makes someone 'human' in a society: the novel argues that a person who lives like a dolphin may be denied humanity, so that legal personhood brings no autonomy; capitalist greed (Zurita), the Church's claim that the body is sacred (the bishop) and even the scientist's possessiveness all exploit him, and the colonial setting exposes the Indians' 'less than human' status. Mikhail Zolotonosov sees Belyaev giving a 1909 antisemitic source a humanist, Soviet turn. The attitude is enthusiastic about surgery's promise but bitter about the society that cannot accept its outcome.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Beliaev, Alexander\"", "url": "https://sf-encyclopedia.com/entry/beliaev_alexander" },
+    { "label": "Википедия (ru), \"Человек-амфибия\"", "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%B0%D0%BC%D1%84%D0%B8%D0%B1%D0%B8%D1%8F", "note": "Publication, plot of the canonical text, sources (La Hire, 'Chelovek-ryba'), Zolotonosov." },
+    { "label": "Alesja Serada, \"The Obligatory Underwater Level: Posthuman Genealogy of Amphibian Human in Media\", Corpus Mundi, 2021", "url": "https://cyberleninka.ru/article/n/the-obligatory-underwater-level-posthuman-genealogy-of-amphibian-human-in-media" },
+    { "label": "Fantlab, \"Человек-амфибия\"", "url": "https://fantlab.ru/work3069", "note": "Vokrug Sveta nos. 1-13, 1928; magazine and book texts compared; Belyaev's sources." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%91%D0%B5%D0%BB%D1%8F%D0%B5%D0%B2_%C2%AB%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%B0%D0%BC%D1%84%D0%B8%D0%B1%D0%B8%D1%8F%C2%BB.jpg",
+    "edition": "Detgiz, Moscow-Leningrad, 1946 (3rd edition)",
+    "isFirstEdition": false,
+    "notes": "Non-free file hosted locally on the Russian Wikipedia (fair use), so a 'citation' cover; artist not credited (the file page names 'А. Блэк' as author or rights holder, role unclear). No cover of the 1928 Zemlya i Fabrika book or of the 1928 Vokrug Sveta issues exists on Wikimedia Commons; Commons has only seven 1928 illustrations for Belyaev's magazine afterword (Category:Afterword to the «Amphibian Man» novel (Belyaev), source litforum.ru), which are not covers. No English Wikipedia article on the novel exists."
+  },
+  "relationLeads": [
+    {
+      "work": "The Island of Doctor Moreau (H. G. Wells, 1896)",
+      "corpusId": "the-island-of-doctor-moreau",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "introduces a horrific gallery of surgically modified creatures, inspired by H.G. Wells's Thee Island of Doctor Moreau",
+      "source": { "label": "Alesja Serada, \"The Obligatory Underwater Level\", Corpus Mundi, 2021", "url": "https://cyberleninka.ru/article/n/the-obligatory-underwater-level-posthuman-genealogy-of-amphibian-human-in-media", "note": "'Thee' is a typo in the source. The SFE says more generally that Belyaev's work was shaped by Wells and Verne." }
+    },
+    {
+      "work": "L'Homme qui peut vivre dans l'eau (Jean de La Hire, 1909)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "непосредственным образцом для Беляева стал роман «Человек-рыба»: он был переработан «по-советски» и получил вместо антисемитского — гуманистическое звучание",
+      "source": { "label": "Википедия (ru), \"Человек-амфибия\"", "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA-%D0%B0%D0%BC%D1%84%D0%B8%D0%B1%D0%B8%D1%8F", "note": "Attributed to Mikhail Zolotonosov (Moskovskie Novosti, 2003). The direct model is the anonymous Russian adaptation 'Chelovek-ryba' (Zemshchina, St Petersburg, 1909), itself made from La Hire's Le Matin serial (July-September 1909); Fantlab also names La Hire's 'Iktaner i Moizetta' as one of Belyaev's two sources." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (Vokrug Sveta 1928, nos. 1-13), the Russian Wikipedia and Fantlab. First book edition: the Russian Wikipedia gives two 1928 book editions from Zemlya i Fabrika, without a city; 'Moscow-Leningrad' is the usual imprint of that house but was not verified in a catalogue. A web excerpt (royallib) gives a print run of 5,000 and says the next edition came about a decade later, much changed; the SFE lists no Russian book edition. Death year: the SFE gives December 1941 or January 1942 (remains found January 1942, some sources 6 January 1942), Fantlab 1942; 1942 is used. English title: 'Amphibian Man' is the title of the 1961 film and of the 1986 Raduga translation ('Amphibia Man' in SFE); the 1959 translation was 'The Amphibian'. The synopsis follows the canonical (1938) text; the Russian Wikipedia does not say whether Ichthyander reaches the island, and the 1928 serial's ending differed. Fantlab's annotation says the 1928 serial had a chapter 'Podvodnyi vrag' later cut, and that Belyaev also drew on a newspaper report of a 1926 Buenos Aires trial of a surgeon. Later works stated to draw on it, not recorded as leads: sequels by Aleksandr Klimai (1993, 2008) and Evgeny Konstantinov (2020); Serada calls Del Toro's film The Shape of Water an 'unintentionally close' reproduction of the 1961 film."
+}

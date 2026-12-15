@@ -1,0 +1,46 @@
+{
+  "id": "not-before-sundown",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Tammi, Helsinki, in 2000 (hardback, 268 pages, cover by Jyrki Loukkaanhuhta), the author's first novel; two more printings followed that year after it won the Finlandia Prize. English translation by Herbert Lomas, Not Before Sundown (London: Peter Owen, 2003), lightly edited for the US as Troll: A Love Story (New York: Grove, 2004); translated into some thirteen languages between 2002 and 2011.",
+  "firstEdition": { "publisher": "Tammi", "place": "Helsinki", "year": 2000 },
+  "authors": [
+    { "id": "johanna-sinisalo", "name": "Johanna Sinisalo", "nameOriginal": null, "born": 1958, "died": null, "country": "FI", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Finlandia Prize", "category": "Fiction", "year": 2000, "result": "winner", "note": "The first fantasy or sf work to win Finland's main literary prize.", "source": { "label": "Wikipedia (fi), \"Ennen päivänlaskua ei voi\"", "url": "https://fi.wikipedia.org/wiki/Ennen_p%C3%A4iv%C3%A4nlaskua_ei_voi" } },
+    { "award": "Kuvastaja", "category": "Best Finnish fantasy book", "year": 2001, "result": "winner", "note": "The Finnish Tolkien Society's prize, given for books of the previous year; this was its first award.", "source": { "label": "Wikipedia (fi), \"Kuvastaja-palkinto\"", "url": "https://fi.wikipedia.org/wiki/Kuvastaja-palkinto" } },
+    { "award": "Gaylactic Spectrum Award", "category": "Novel", "year": 2004, "result": "finalist", "note": "As Troll: A Love Story.", "source": { "label": "The Science Fiction Awards Database, Johanna Sinisalo", "url": "https://www.sfadb.com/Johanna_Sinisalo" } },
+    { "award": "James Tiptree, Jr. Award", "category": "Gender-exploring sf or fantasy", "year": 2005, "result": "winner", "note": "Shared with Joe Haldeman's Camouflage; the 2004 award, presented in 2005 (the SFADB year), for Lomas's translation.", "source": { "label": "The Science Fiction Awards Database, Johanna Sinisalo", "url": "https://www.sfadb.com/Johanna_Sinisalo" } }
+  ],
+  "synopsis": "In a present-day Tampere where trolls are a real but rare, half-legendary northern predator, Mikael Hartikainen, a 33-year-old gay advertising photographer nicknamed Angel, rescues a sick troll cub from thugs in the courtyard of his building, takes it home and names it Pessi. Meaning only to nurse it until it can live wild, he hides it and studies trolls through folklore, science and the web, while Pessi's pheromones draw him ever deeper under its spell and the troll grows jealous of the smell of other men on him. Around Angel are his ex, the veterinarian Dr Spiderman, who suspects that a changing climate is unbalancing nature; Martes, a cold, straight art director whom Angel desires and who exploits him, putting Pessi in a jeans advertisement; Ecke, a shy computer and antiquarian bookseller who loves him; and Palomita, a Filipina mail-order bride kept like an animal by her brutal husband downstairs. Short first-person chapters by these characters alternate with news items, tales and texts on trolls. The tensions build to a violent, catastrophic climax that seems to bear out the vet's fears: the balance between the wild and the human shifts, nothing returns to how it was, and Palomita's fate is left open.",
+  "readings": "The SFE sees the novel exploring Sinisalo's recurring themes of 'otherness, alienation, attraction, sexuality and Gender' through a mosaic of real and invented texts that make trolls a near-extinct predator. Geneva Melzack (Vector) reads the troll as 'the wildness of nature and sexuality embodied': its pheromones sexualize every encounter, no public sexual identity fits Angel's private experience, and in a built world the wild can only be tamed as story. Kirkus calls it a black comedy with an unsettling, dystopian edge, likening it to Čapek's War with the Newts, its finale bearing out fears that climate change is unbalancing nature; the English Wikipedia adds that gay characters let it examine power in relationships apart from gender roles. The attitude is ambivalent and disquieting rather than hopeful: the wild is seductive and dangerous, and taking it in changes everything.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sinisalo, Johanna\"", "url": "https://sf-encyclopedia.com/entry/sinisalo_johanna" },
+    { "label": "Wikipedia (fi), \"Ennen päivänlaskua ei voi\"", "url": "https://fi.wikipedia.org/wiki/Ennen_p%C3%A4iv%C3%A4nlaskua_ei_voi", "note": "Premise, characters, structure, awards; it does not describe the ending." },
+    { "label": "Kirkus Reviews, \"Troll\" (Grove, 2004)", "url": "https://kirkusreviews.com/book-reviews/johanna-sinisalo/troll/print", "note": "Plot, characters, the 'catastrophic finale' tied to the vet's climate theory." },
+    { "label": "Geneva Melzack, review of Not Before Sundown, Vector 247, republished on vector-bsfa.com, 6 December 2017", "url": "https://vector-bsfa.com/2017/12/06/from-our-archive-on-falling-in-love/", "note": "Also the complete review's summary, https://www.complete-review.com/reviews/suomi/sinisaj.htm, for the jeans ad, Pessi's jealousy and Palomita." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Ennen_p%C3%A4iv%C3%A4nlaskua_ei_voi.jpg",
+    "edition": "Tammi, Helsinki, 2000 (hardback, cover by Jyrki Loukkaanhuhta), as the infobox suggests",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 215 x 358 px, from kirjasampo.fi), used in the infobox that gives the first edition's details (Tammi 2000, hardback, cover by Loukkaanhuhta); the file page itself names no edition, so the identification should be checked. The Finnish Wikipedia's File:Ennen_päivänlaskua.jpg (non-free, 160 x 259 px, from pokkarit.fi, a paperback seller) is probably a later paperback. Nothing on Commons. License: citation."
+  },
+  "relationLeads": [
+    {
+      "work": "Päivänsäde ja menninkäinen (Reino Helismaa, song)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The title and chapter names come from the Finnish song \"Päivänsäde ja Menninkäinen\" by Tapio Rautavaara and Reino Helismaa.",
+      "source": { "label": "Wikipedia (en), \"Not Before Sundown\"", "url": "https://en.wikipedia.org/wiki/Not_Before_Sundown", "note": "Sentence as summarized by the fetch, not verbatim. The Finnish article says the title and the titles of the five parts are lines of the song, written by Helismaa and sung by Rautavaara. A popular song, not a literary work; recorded for completeness." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, author, title, publisher and format agree in the SFE, the SFADB and both Wikipedias. Confidence is medium because the ending could not be established from any source read: the Finnish Wikipedia, the SFE and the reviews avoid spoilers, saying only that the plot builds to a violent, 'catastrophic finale' (Kirkus), that the power relations between nature and humans are shifting, that readers wonder whether the troll's arrival was part of a larger plan (Porvoo library reading circle, 2021), and that Palomita's story is left unfinished (Jokken kirjanurkka blog); the fates of Angel, Pessi and Martes remain to be checked against the text. The Tiptree is dated 2004 in the English Wikipedia (the award year) and 2005 in the SFADB (the year presented). The Finnish Wikipedia also lists the Tampere city literary prize and Akateeminen Kirjakauppa's 'most popular debut' as wins, without years; not itemized. Kirkus's comparison with War with the Newts and the novel's quotations from the Kalevala and other troll texts are not recorded as leads. Author born Sodankylä, 22 June 1958 (SFE)."
+}

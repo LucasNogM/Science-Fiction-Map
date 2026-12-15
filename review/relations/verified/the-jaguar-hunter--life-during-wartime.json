@@ -1,0 +1,31 @@
+{
+  "pair": "the-jaguar-hunter--life-during-wartime",
+  "decision": "keep",
+  "relation": {
+    "source": "the-jaguar-hunter",
+    "target": "life-during-wartime",
+    "type": "rewriting",
+    "evidence": "documented",
+    "strength": 2,
+    "description": "Shepard expanded the collection's novella 'R & R' (Asimov's, April 1986), about the soldier David Mingolla in a near-future Central American war, into the novel, whose first part it forms. Wikipedia's Shepard and novel articles and Evelyn Leeper's 1988 review record the novella as the novel's origin.",
+    "sources": [
+      {
+        "label": "Wikipedia (en), \"Lucius Shepard\"",
+        "url": "https://en.wikipedia.org/wiki/Lucius_Shepard",
+        "note": "'R&R' (Isaac Asimov's Science Fiction Magazine, April 1986) 'later became part of the 1987 novel Life During Wartime'."
+      },
+      {
+        "label": "Wikipedia (en), \"Life During Wartime (novel)\"",
+        "url": "https://en.wikipedia.org/wiki/Life_During_Wartime_(novel)",
+        "note": "Shepard's second novel, Bantam, 1987; grew out of the novella 'R&R'. Evelyn C. Leeper's 1988 review treats the book as four linked novellas, 'R & R' among them."
+      },
+      {
+        "label": "Wikipedia (en), \"The Jaguar Hunter\"",
+        "url": "https://en.wikipedia.org/wiki/The_Jaguar_Hunter",
+        "note": "Collection released May 1987 by Arkham House; its contents include 'R & R' (Isaac Asimov's Science Fiction Magazine, 1986). The 1989 Bantam and later editions drop the story."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "Same author. The link runs through the collection's novella 'R & R' (corpus id r-and-r, excluded), which the novel incorporates as its first part and continues; by the brief's rule a story expanded by its own author into a novel is rewriting, so the lead's 'continuation' was changed. The SFE's remark that 'R&R' 'shapes the first part of the book' (from the lead) could not be re-read: the SFE returned 429. Same-year flag: the collection appeared in May 1987 (Arkham House); the novel is dated 1987 (Bantam) but its month could not be confirmed (ISFDB returned 403). Either way the novella itself (April 1986) predates the novel, so the direction holds. Strength 2 rather than 3 because 'R & R' is one of eleven stories in the collection."
+}

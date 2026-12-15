@@ -1,0 +1,63 @@
+{
+  "id": "last-and-first-men",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Methuen and Co, London, on 23 October 1930 (Wikipedia gives the day; the SFE describes the first edition as a non-pictorial hardback). It was Stapledon's first novel and opened what the SFE calls his Future History/Last Men cycle; no earlier serial is recorded.",
+  "firstEdition": { "publisher": "Methuen", "place": "London", "year": 1930 },
+  "authors": [
+    { "id": "olaf-stapledon", "name": "Olaf Stapledon", "nameOriginal": null, "born": 1886, "died": 1950, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "One of the Eighteenth, or Last, Men speaks across two billion years through the 'docile but scarcely adequate brain' of a present-day man to tell the history of eighteen human species. The First Men, our own kind, pass through European wars, an American-Chinese conflict that ends in a world state and a religion of motion, then exhaust their fuel and collapse; a later Patagonian civilisation ends when a mining accident sets off a catastrophe that leaves thirty-five survivors at the North Pole. Their descendants give rise to the Second Men, whose long war with invading Martians destroys both. Later species turn to music and to biological engineering: the Third Men breed the Fourth Men, giant brains, who design the Fifth Men; these remake Venus for themselves, wiping out its sea-dwelling natives, when Earth becomes uninhabitable. Species rise and fall through flying men and degenerate forms until the Eighth Men create the Ninth Men for Neptune, where a long eclipse of mind follows. The Eighteenth Men, near-immortal and joined in a telepathic group mind, learn that a stellar catastrophe will soon sterilize the Solar System; unable to escape, they release a virus-borne seed of life into the galaxy and await their end.",
+  "readings": "The SFE places the book at the head of Stapledon's cosmic histories: on a two-billion-year scale eighteen races rise and fall, the First Men peaking in Socrates and Jesus, and evolution climbs toward posthumanity only for the transfigured species to perish. It notes that the book 'caused something of a sensation' and gives early images of terraforming (Venus) and of humans engineered for other worlds (Neptune). Wikipedia stresses history as 'a repetitive cycle' in which later civilisations rise higher, an anticipation of genetic engineering and 'an early example of the fictional supermind'. Its attitude is contested: Wendy Graham found it 'very gloomy on the whole' and faulted its romantic view of species suicide, while C. S. Lewis admired its invention 'though not its philosophy' and called the abandonment of one planet for another 'Satanic'. Clarke and Aldiss read it as a formative vision of humanity's place in cosmic time.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stapledon, Olaf\"", "url": "https://sf-encyclopedia.com/entry/stapledon_olaf" },
+    { "label": "Wikipedia, Last and First Men", "url": "https://en.wikipedia.org/wiki/Last_and_First_Men" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Lastandfirstmen_firstedition.jpg",
+    "edition": "Methuen, London, 1930 (dust jacket)",
+    "isFirstEdition": true,
+    "notes": "Commons file 'Lastandfirstmen firstedition.jpg' (232 x 320 px), captioned 'First edition cover of Last and First Men (1930)', tagged public domain as text ineligible for copyright; source a L. W. Currey listing. Used in the English Wikipedia infobox. The SFE describes the first edition as non-pictorial, consistent with a lettered jacket. Low resolution."
+  },
+  "relationLeads": [
+    {
+      "work": "Star Maker (Olaf Stapledon, 1937)",
+      "corpusId": "star-maker",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Another work by Stapledon, called Star Maker (1937) could also be considered a sequel to Last and First Men.",
+      "source": { "label": "Wikipedia, Last and First Men", "url": "https://en.wikipedia.org/wiki/Last_and_First_Men" }
+    },
+    {
+      "work": "Last Men in London (Olaf Stapledon, 1932)",
+      "corpusId": "last-men-in-london",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1932, Stapledon followed Last and First Men with the more obscure and less acclaimed Last Men in London.",
+      "source": { "label": "Wikipedia, Last and First Men", "url": "https://en.wikipedia.org/wiki/Last_and_First_Men", "note": "Second volume of the corpus series last-men; the corpus index marks it excluded." }
+    },
+    {
+      "work": "That Hideous Strength (C. S. Lewis, 1945)",
+      "corpusId": "that-hideous-strength",
+      "type": "influence",
+      "direction": "later",
+      "quote": "If I am mistaken in this, Mr. Stapledon is so rich in invention that he can afford to lend, and I admire his invention (though not his philosophy) so much that I should feel no shame to borrow.",
+      "source": { "label": "Wikipedia, Last and First Men", "url": "https://en.wikipedia.org/wiki/Last_and_First_Men", "note": "Lewis's preface to That Hideous Strength, quoted in the article's section on influence; Lewis credits the idea mainly to a scientific colleague and only possibly to Stapledon, and the article does not say which Stapledon book he meant. The corpus index marks That Hideous Strength excluded." }
+    },
+    {
+      "work": "In the Walls of Eryx (H. P. Lovecraft, 1936)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Edward Guimont and Horace Smith have argued that Last and First Men served as an influence for Lovecraft's one explicitly space opera story, \"In the Walls of Eryx\" (1936).",
+      "source": { "label": "Wikipedia, Last and First Men", "url": "https://en.wikipedia.org/wiki/Last_and_First_Men", "note": "Quote reassembled from the fetched text, which gave the clause 'served as an influence for Lovecraft's one explicitly space opera story' verbatim; the opening words may differ slightly. The story was written with Kenneth Sterling." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher, author and title agree in the SFE (Methuen, London, 1930) and Wikipedia (Methuen, 23 October 1930, 336 pages). No award or poll place for the work: the sfadb page for Stapledon lists only career honours (Cordwainer Smith Rediscovery Award 2001, SF Hall of Fame 2014) and Retro Hugo nominations for Darkness and the Light and Sirius; no Retro Hugos exist for 1930-1931. Wikipedia also lists Dougal Dixon's Man After Man (1990) and C. M. Kosemen's All Tomorrows (2008) as 'based on the same premise', a weaker claim not recorded as a lead; Jóhann Jóhannsson's 2017 multimedia work and 2020 film adapt the book."
+}

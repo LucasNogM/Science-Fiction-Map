@@ -1,0 +1,56 @@
+{
+  "id": "erewhon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published anonymously in London in 1872 by Trübner and Co. as \"Erewhon, or Over the Range\"; a revised edition followed the same year, and a further revision under Butler's name in 1901 (Grant Richards). Its 'Book of the Machines' chapters grew out of articles Butler had written for The Press of Christchurch, New Zealand, beginning with 'Darwin among the Machines' (1863).",
+  "firstEdition": { "publisher": "Trübner and Co.", "place": "London", "year": 1872 },
+  "authors": [
+    { "id": "samuel-butler", "name": "Samuel Butler", "nameOriginal": null, "born": 1835, "died": 1902, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Higgs, an Englishman on a sheep run in a remote colony, crosses an unexplored mountain range, deserted by his native guide Chowbok, and enters Erewhon. He is jailed, his watch being a forbidden machine, and nursed by the jailer's daughter Yram, who teaches him Erewhonian. Sent to the capital, he lodges with Senoj Nosnibor, who is being treated by a 'straightener' for embezzlement, since in Erewhon crime is cured like illness while illness, misfortune and ugliness are punished as crimes. Higgs studies the country's institutions: the Musical Banks, whose currency everyone honours and nobody uses; the Colleges of Unreason; the rights of animals and vegetables; and 'The Book of the Machines', which led the Erewhonians, centuries before, to destroy their machines lest these evolve consciousness and supplant mankind. He falls in love with Nosnibor's younger daughter Arowhena, though the family wants him to marry the elder, Zulora. Fearing prosecution, he persuades the king to let him build a balloon and escapes in it with Arowhena; they come down at sea, are rescued, and marry in England. Higgs, convinced the Erewhonians are the lost tribes of Israel, plans to convert them, and to profit by shipping them out as labour.",
+  "readings": "The SFE reads it as a utopia in New Zealand 'where Machines have been banned', its 'topsy-turvy setting' 'densely packed with parodic commentary on all aspects of nineteenth-century civilization', mixing 'Dystopian elements freely with its more attractive aspects'; its treatment of evolution is a harsh parody of Darwin, and its Automation entry credits it with first imagining a 'self-sustaining, independently evolving mechanical life-system'. George Orwell (1945) saw in it 'imagination of a very high order to see that machinery could be dangerous as well as useful'; Alan Turing expected machines 'to take control, in the way that is mentioned in Samuel Butler's Erewhon'. An 1873 reviewer set it beside Gulliver's Travels. The attitude is ironic and double-edged: the machine argument is offered half in earnest, half as reductio, and Erewhon is neither model nor nightmare.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Butler, Samuel\"", "url": "https://sf-encyclopedia.com/entry/butler_samuel" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Automation\"", "url": "https://sf-encyclopedia.com/entry/automation" },
+    { "label": "Wikipedia (en), \"Erewhon\"", "url": "https://en.wikipedia.org/wiki/Erewhon", "note": "Origins in The Press articles, characters, Orwell, Turing, Otago Witness review, later references." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Erewhon_Cover.jpg",
+    "edition": "Trübner and Co., London, 1872",
+    "isFirstEdition": true,
+    "notes": "Commons describes it as 'First ed cover' dated 1872, with 'Butler/Trubner and Co' in the author field; Public Domain Mark (PD-old-70), and the page asks for a US public-domain tag that is missing. It is the English Wikipedia infobox image ('First-edition cover'). The file does not say whether it shows the first or the revised 1872 issue, nor whether it is the binding or the title page; a reviewer should look at the image. A title page of the first edition was not looked for."
+  },
+  "relationLeads": [
+    {
+      "work": "On the Origin of Species (Charles Darwin, 1859)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "The novel is one of the first to explore ideas of artificial intelligence, as influenced by Darwin's recently published On the Origin of Species (1859) and the machines developed out of the Industrial Revolution",
+      "source": { "label": "Wikipedia (en), \"Erewhon\"", "url": "https://en.wikipedia.org/wiki/Erewhon", "note": "Non-fiction. The SFE Butler entry describes Butler's treatment of Darwin as a harsh parody and attempted reductio ad absurdum of the theory of evolution, which supports 'response' over 'influence'; Butler's 1872 preface denies any intent to mock Darwin." }
+    },
+    {
+      "work": "Erewhon Revisited Twenty Years Later (Samuel Butler, 1901)",
+      "corpusId": "erewhon-revisited",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "He recommended the novel, though not its sequel, Erewhon Revisited.",
+      "source": { "label": "Wikipedia (en), \"Erewhon\"", "url": "https://en.wikipedia.org/wiki/Erewhon", "note": "'He' is Orwell. The SFE lists both books in its 'Erewhon' series and says the sequel deals with the religion of Sunchildism that Higgs's balloon escape started." }
+    },
+    {
+      "work": "Dune (Frank Herbert, 1965)",
+      "corpusId": "dune",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Critical analysis has often associated the term with Samuel Butler and his 1863 essay 'Darwin among the Machines'",
+      "source": { "label": "Wikipedia (en), \"Butlerian Jihad\"", "url": "https://en.wikipedia.org/wiki/Butlerian_Jihad", "note": "The source links Herbert's 'Butlerian Jihad' to Butler's 1863 essay, the seed of Erewhon's 'Book of the Machines', not to the novel by name, and reports critics' association rather than Herbert's own statement; the Erewhon article names the Butlerian Jihad among the novel's later references. Weak lead for the reviewer." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (Erewhon, or Over the Range, London: Trübner and Co, 1872, anonymously) and the English Wikipedia (1872, Trübner). Main title in the corpus is the short form; the full first title is 'Erewhon, or Over the Range', a subtitle only, so no 'first' title is proposed. The SFE gives Butler's birth as 4 December 1835 at Bingham, Nottinghamshire (his father's rectory was at nearby Langar), and his death as 18 June 1902 in London. The SFE Automation entry says the idea of an independently evolving mechanical life-system 'was first considered in Samuel Butler's Erewhon (1872)' and later underlies Campbell's 'The Last Evolution' (1932); since it states priority rather than influence, it is not recorded as a lead. An 1873 Otago Witness review called it the best English satirical fiction since Gulliver's Travels (corpus id gullivers-travels), a comparison rather than a stated influence. Other later references in the English Wikipedia (Deleuze and Guattari, Huxley's Island, Agatha Christie, David Brin) are allusions. No awards (pre-genre)."
+}

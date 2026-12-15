@@ -1,0 +1,33 @@
+{
+  "work": "journey-to-the-center-of-the-earth",
+  "relations": [
+    {
+      "source": "journey-to-the-center-of-the-earth",
+      "target": "plutonia",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "The geologist Obruchev wrote Plutonia to correct Verne: his preface names Journey to the Center of the Earth as one of the two novels whose errors and implausibility prompted him to give readers a sound picture of prehistoric life in an underground world. So the Russian Wikipedia, citing the preface.",
+      "sources": [
+        {
+          "label": "Russian Wikipedia: Плутония",
+          "url": "https://ru.wikipedia.org/wiki/Плутония",
+          "note": "Quotes Obruchev's preface: the first of the two novels is Verne's Journey to the Center of the Earth, the second Conan Doyle's plateau novel; 'the mistakes made in these novels and their implausibility prompted him to write Plutonia'."
+        },
+        {
+          "label": "Kniga.lv publisher's listing, Sannikov Land. Plutonia (Azbuka, 2025)",
+          "url": "https://kniga.lv/en/shop/zemlja-sannikova-plutonija-s-ill",
+          "note": "Found by search: the idea for Plutonia came to Obruchev after reading Verne's Journey to the Center of the Earth; though he did not believe in the hollow Earth, he wrote a book with a similar plot."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia: Journey to the Center of the Earth", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth" },
+    { "label": "Wikipedia: Plutonia (novel)", "url": "https://en.wikipedia.org/wiki/Plutonia_(novel)" },
+    { "label": "SFE: Vladimir A. Obruchev (HTTP 429, not read)", "url": "https://sf-encyclopedia.com/entry/obruchev_vladimir_a" },
+    { "label": "Wikipedia: Vladimir Obruchev", "url": "https://en.wikipedia.org/wiki/Vladimir_Obruchev" },
+    { "label": "Russian Wikipedia: Плутония", "url": "https://ru.wikipedia.org/wiki/Плутония" }
+  ],
+  "notes": "The same preface names Conan Doyle's The Lost World as the second novel Obruchev set out to correct (the-lost-world -> plutonia, response); the English Wikipedia on Obruchev says both Plutonia and Sannikov Land imitate the pattern of The Lost World. Works outside the index named by Wikipedia: sources Edgar Allan Poe, The Gold-Bug (1843), for the cipher; Louis Figuier, La Terre avant le deluge (1863); Leon Delmas, La Tete de Mimers (1863, alleged plagiarism, not proven). Later works said to be inspired by Journey: Edgar Rice Burroughs, Pellucidar series (At the Earth's Core, 1914); J. R. R. Tolkien, The Hobbit (1937); Halldor Laxness, Under the Glacier (1968), which references it."
+}

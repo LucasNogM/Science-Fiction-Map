@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "parable-of-the-sower",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "climate-change",
+          "mode": "develops"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept corporate-power (A, B); kept race-racism (A, B); dropped displacement-exile (C); dropped heroism-leadership (C)"
+    }
+  ]
+}

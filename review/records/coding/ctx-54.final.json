@@ -1,0 +1,51 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "distress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "new-physics",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped discovery-wonder (A); dropped scientific-responsibility (A); dropped technology-progress (B); dropped media-consumerism (C)"
+    }
+  ]
+}

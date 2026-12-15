@@ -1,0 +1,50 @@
+{
+  "id": "flowers-for-algernon-1966",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "The novel, expanded from the novelette published in The Magazine of Fantasy and Science Fiction in April 1959, was first published in hardcover by Harcourt, Brace and World, New York, in March 1966 (jacket by Carl Smith), under the same title.",
+  "firstEdition": { "publisher": "Harcourt, Brace & World", "place": "New York", "year": 1966 },
+  "authors": [
+    { "id": "daniel-keyes", "name": "Daniel Keyes", "nameOriginal": null, "born": 1927, "died": 2014, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1967, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Daniel Keyes", "url": "https://www.sfadb.com/Daniel_Keyes" }, "note": "Tie, shared with Samuel R. Delany's Babel-17." },
+    { "award": "Hugo Award", "category": "Novel", "year": 1967, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Daniel Keyes", "url": "https://www.sfadb.com/Daniel_Keyes" } }
+  ],
+  "synopsis": "Charlie Gordon, 32, with an IQ of 68, works in a bakery and attends a reading class run by Alice Kinnian. Told in his own 'progress reports', the novel follows his selection by the researchers Nemur and Strauss for an operation to raise intelligence, already performed on the mouse Algernon. Within months his IQ reaches 185. He recovers memories of his mother Rose's abuse and his sister Norma's resentment, loses his job when the co-workers who used to mock him turn against him, and falls in love with Alice, who draws back as he changes. Resenting being treated as a laboratory animal, he flees a scientific convention in Chicago with Algernon and settles in New York, where he has an affair with his neighbour Fay. When Algernon deteriorates and dies, Charlie finds the flaw in the experiment, the 'Algernon-Gordon Effect': the artificially raised intelligence will decay. As he declines he visits his family; his mother knows him only for a moment and his father not at all. He parts from Alice and Strauss, checks himself into the Warren State Home, and in his last report asks that someone put flowers on Algernon's grave.",
+  "readings": "The SFE entry calls it 'arguably the most popular sf novel ever published', widely taught despite controversy over Charlie's sexual awakening. Told in his own words, it sets his 'profound sense of estrangement' among ordinary people, a bitterness 'reminiscent of the anguish of the Frankenstein Monster', and the scientists' treatment of him as a curiosity, which exposes 'deficiencies in the scientific method as applied to human beings'; the closing pages of decline are 'extremely moving'. David Langford reads it as an uplift story that rises only to fall again. Keyes called it a classic tragedy; Andrew Bujalski stresses how society treats people with intellectual disabilities, and Bert Coules the cost of intellect cut off from emotion. The attitude is tragic and sceptical of scientific enhancement, humane towards its subject.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Keyes, Daniel\"", "url": "https://sf-encyclopedia.com/entry/keyes_daniel" },
+    { "label": "Wikipedia (en), \"Flowers for Algernon\"", "url": "https://en.wikipedia.org/wiki/Flowers_for_Algernon", "note": "Publication history; plot of the novel; themes (Langer, Bujalski, Coules, Langford, Cline); reception (Budrys); censorship." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:FlowersForAlgernon.jpg",
+    "edition": "Harcourt, Brace & World, New York, 1966, hardcover (jacket by Carl Smith)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned in the article 'The dust jacket of the novel's first edition'; the file page says '1st edition cover' but names no publisher or year. SFE credits the jacket to Carl Smith. The only Commons file with the title ('Flowers for Algernon.jpg') is an artwork by Marshall P. Baron, not a cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Flowers for Algernon (Daniel Keyes, 1959)",
+      "corpusId": "flowers-for-algernon",
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Flowers for Algernon is a short novelette by American author Daniel Keyes, which he later expanded into a novel…",
+      "source": { "label": "Wikipedia (en), \"Flowers for Algernon\"", "url": "https://en.wikipedia.org/wiki/Flowers_for_Algernon", "note": "The author's own expansion of his story (section 5 of the protocol treats it as a separate work). SFE's bibliography line: 'short version first appeared April 1959 F&SF'. Wikipedia adds that the novel goes further than the novelette into Charlie's feelings, memories and family." }
+    },
+    {
+      "work": "Poetics (Aristotle, c. 335 BCE)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Keyes said that he was] inspired by Aristotle's dictum in the Poetics, which states that a tragedy can only occur for the highborn...",
+      "source": { "label": "Wikipedia (en), \"Flowers for Algernon\"", "url": "https://en.wikipedia.org/wiki/Flowers_for_Algernon", "note": "Non-fiction; Keyes set out to test the dictum by raising a 'lowborn' hero high enough to fall. The statement concerns the story's conception, so it applies to the novel through the story." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Harcourt, Brace and World, 1966) and Wikipedia (March 1966). SFE and Wikipedia date the Nebula 1966 (the award year); sfadb gives 1967, the year of presentation, used here. The 1960 Hugo for short fiction went to the 1959 novelette, which has its own record (flowers-for-algernon), and is not listed here; Keyes's SFWA Author Emeritus honour (2000) is a career award. Doubleday had first bought the novel but Keyes returned the advance rather than accept a happier ending."
+}

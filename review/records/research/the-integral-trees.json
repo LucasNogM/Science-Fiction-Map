@@ -1,0 +1,45 @@
+{
+  "id": "the-integral-trees",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First serialized as 'The Integral Trees' in Analog Science Fiction/Science Fact, October 1983 to January 1984; the book followed from Ballantine Books/Del Rey, New York, in 1984 (hardcover, jacket by Michael Whelan).",
+  "firstEdition": { "publisher": "Ballantine Books/Del Rey", "place": "New York", "year": 1984 },
+  "authors": [
+    { "id": "larry-niven", "name": "Larry Niven", "nameOriginal": null, "born": 1938, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "SF Novel", "year": 1985, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1985, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1985, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1985, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" }, "note": "Reader poll without a shortlist; placed 3rd." }
+  ],
+  "synopsis": "Around the neutron star Levoy's Star, the gas giant Gold has lost its atmosphere into a torus; its dense core, the Smoke Ring, teems with free-fall life, including integral trees a hundred kilometres long, curled by the wind at both ends. Five centuries ago, twenty crew members of the State's starship Discipline settled there; their descendants have grown tall and long-toed. The Quinn Tribe lives on a tuft of the Dalton-Quinn tree, which is drifting out of the habitable zone into drought. The chairman sends nine misfits, among them Clave and the Scientist's apprentice Jeffer, to climb the trunk; attacked by the tree's other tribe, they leap free as the tree splits, its inner half falling to its death. Carried by a whale-like moby to a floating jungle, they are enslaved by London Tree and then freed in a war with the Carther States. During the fighting they seize a Cargo and Repair Module of the first colonists and blast it out of the Smoke Ring, the first of their people to see open stars. Kendy, the recorded mind still running Discipline in orbit, makes contact and guides them back; they settle a new tree, Citizens' Tree.",
+  "readings": "Wikipedia notes that 'like much of Niven's work, the story is heavily influenced by the setting': a breathable gas torus around a neutron star, worked out in detail, with tidally locked trees and an ecology of falling bodies. Dave Langford (White Dwarf, 1984) called it 'delightfully ingenious stuff'. SFE places it in the Sharls Davis Kendy sequence, one of Niven's few later novels outside Known Space, linked to A World Out of Time. Kara Babcock (Kara.Reviews, 2010) praises worldbuilding 'impressive' even beside Ringworld but finds the characters 'flat, almost set pieces'. The critical interest is the hard-sf construction of an alien environment and how humans adapt to it in body and culture; the tone is adventurous and confident in human resilience, while the State's machine-held mission and its control over the colonists is held at a distance.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Niven, Larry\"", "url": "https://sf-encyclopedia.com/entry/niven_larry" },
+    { "label": "Wikipedia (en), \"The Integral Trees\"", "url": "https://en.wikipedia.org/wiki/The_Integral_Trees", "note": "Plot, setting, reviews (Langford in White Dwarf 59)." },
+    { "label": "Kara Babcock, review of The Integral Trees, Kara.Reviews (2010)", "url": "https://kara.reviews/the-integral-trees/" }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheIntegralTrees(1stEd).jpg",
+    "edition": "Analog Science Fiction/Science Fact, October 1983 (first instalment of the serial), probably",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia. The infobox caption reads 'First publication in Analog', and the file's latest upload note says 'replace by earlier periodical publication', but the file description still describes the first hardcover edition (Ballantine Books, 1984, from an AbeBooks scan) and names no issue: the current image is probably the Analog cover, and the earlier version, the 1984 Del Rey hardcover (jacket by Michael Whelan), is the one the protocol asks for. Check the image before use. No cover on Wikimedia Commons (only a diagram, Integral-tree.svg)."
+  },
+  "relationLeads": [
+    {
+      "work": "A World Out of Time (Larry Niven, 1976)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "A World Out of Time directly connects to the Sharls Davis Kendy sequence.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Niven, Larry\"", "url": "https://sf-encyclopedia.com/entry/niven_larry", "note": "Paraphrase of the fetched entry, with 'directly connects to the Sharls Davis Kendy sequence' quoted; the sequence is The Integral Trees and The Smoke Ring. A shared setting (the State, Kendy) rather than a continued story; check the exact wording." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Analog serial October 1983 to January 1984 and the Del Rey 1984 book agree in SFE and Wikipedia, so the corpus year 1983 (first instalment) holds; the book year is 1984. The corpus relevance attributes Langford's 'delightfully ingenious' to SFE, but Wikipedia sources it to his review in White Dwarf 59; the SFE Niven entry fetched says nothing evaluative about the novel. sfadb gives the Locus win, Hugo and Nebula nominations and SF Chronicle 3rd place, all 1985. Kara Babcock's review is a reader's blog, used only as a secondary voice; SFE was rate-limited (HTTP 429) when searched for theme entries mentioning the novel."
+}

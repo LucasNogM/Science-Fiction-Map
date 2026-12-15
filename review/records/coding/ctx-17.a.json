@@ -1,0 +1,202 @@
+{
+  "coder": "ctx-17 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-moon-and-the-sun",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [{ "code": "terrestrial-intelligence", "mode": "develops" }],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Historical romance at Louis XIV's court that the SFE calls a fantasy; kept as boundary 'other' because its one novum, an intelligent sea people studied as a species of natural history, is not magical, while the immortality their flesh is said to grant stays a rumour and is not coded. Novum +1: Sherzad is presented as a wronged person, not a threat; horizon +1 because she is freed at the price of the lovers' exile."
+    },
+    {
+      "id": "to-say-nothing-of-the-dog",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "time-travel", "mode": "develops" }],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops' for the self-correcting continuum and its incongruities, played as comedy after Three Men in a Boat; 'satirizes' was considered, but the comedy targets Victorian manners, not time travel. Horizon +1 rather than +2 (conservative): the continuum repairs itself and lost things are recovered."
+    },
+    {
+      "id": "dark-matter-anthology",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The stories share no single novum, so the codes follow the pieces the sources name: Schuyler's whitening process, Butler's inherited disease from a cancer cure and Delany's neutered spacers; Bell's alien traders; Du Bois's comet. Boundary 'other' because the book mixes sf with fantasy and horror; novum and horizon 0 because the stance varies from story to story."
+    },
+    {
+      "id": "shadow-of-the-hegemon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society 0: an Earth of rival states at war, not a dystopia. Horizon 0 rather than +1 (conservative): Petra is rescued and Peter is chosen Hegemon, but China's conquest of India stands and the sources leave Achilles' fate open."
+    },
+    {
+      "id": "chasm-city",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "pandemic: state whether contagions of machines count. Chasm City's Melding Plague is an alien nanotechnological infection that corrupts implants, bodies and buildings; it is coded pandemic as the nearest code, though the definition speaks only of disease in a population."
+      ],
+      "notes": "The sources do not give the ending (the narrator's true identity, Reivich's fate), and three searches and four reviews did not find it, so the horizon stays 0. Main novum is the plague-ruined Chasm City, with the Melding Plague as its cause and Sky Haussmann's generation-ship flotilla, replayed through an indoctrination virus, as the second strand; society -1 for the squalid Mulch below the posthuman Canopy that hunts its people for sport."
+    },
+    {
+      "id": "old-mans-war",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Future war 'conventional' as a conscious updating of Starship Troopers (SFE); what the novel develops is the transfer of old minds into engineered young bodies, with Jane Sagan grown from Perry's dead wife's DNA. Novum 0: the war is a necessity of a hostile universe and the new body a gift, set against Perry's unease at the killing."
+    },
+    {
+      "id": "the-house-of-the-scorpion",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative society for the narco-state of Opium and the Keepers' regime in Aztlán; social engineering for the eejits, people turned into mindless field slaves (Wikipedia). Novum -1 rather than -2 (conservative): cloning is the instrument of organ harvest, yet the clone is the hero who claims his humanity; horizon +1 because Matt inherits Opium resolved to dismantle it, after its household and Tam Lin are poisoned at the wake."
+    },
+    {
+      "id": "the-years-of-rice-and-salt",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [{ "code": "alternate-history", "mode": "develops" }],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'supernatural-frame' agreed: reincarnation and the bardo frame an otherwise rational alternate history of seven centuries. Society 0 because no single society is shown; horizon +1 because, after the sixty-seven-year Long War, the reborn souls go on toward a slow, costly progress (the SFE's 'reverence for the constant rebirth')."
+    },
+    {
+      "id": "cloud-atlas",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "inequality-class: name slavery and bonded labour explicitly. Cloud Atlas links the enslaved Moriori of 1850 to the cloned fabricant servers of Nea So Copros; slavery is coded inequality-class as the nearest code, since 'exploitation' covers it only implicitly."
+      ],
+      "notes": "Boundary 'other': a literary novel of six nested genre pastiches, only two of them sf, linked by a hint of reincarnation; the modes are 'conventional' because Mitchell uses the corporate dystopia, the clone and the fall as genre forms. Society -1 weighs the corpocracy (a -2 dystopia) against the four historical eras; horizon 0 between the fall the future shows and Ewing's closing resolve to fight slavery."
+    },
+    {
+      "id": "river-of-gods",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "climate-change", "mode": "conventional" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources do not give the climax (the fate of the aeais, Aj and the artefact); two searches found only a review (Strange Horizons) that speaks of abrupt tragic endings and redemptive rains, so the horizon stays 0. Novum 0: the hunted aeais are treated with sympathy but not as a promise; gender-sexuality is for the nutes, people who have chosen to be neither sex."
+    }
+  ]
+}

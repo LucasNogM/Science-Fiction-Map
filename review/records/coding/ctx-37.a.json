@@ -1,0 +1,214 @@
+{
+  "coder": "ctx-37 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "spin",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The time-differential membrane is coded new-physics, with the Hypotheticals' membrane and Arch as artifacts of unknown makers and the Sun's billions of years compressed into a lifetime as deep-time; the terraforming of Mars and the Martian longevity treatment were left out for the three-code limit. Novum 0: the Spin begins as a death sentence and is revealed as an inscrutable preservation. Horizon +1: the membrane lifts and Tyler and Diane cross the Arch to a new world, after Jason's death."
+    },
+    {
+      "id": "eifelheim",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending partly unknown: neither the SFE nor Wikipedia says what becomes of Father Dietrich or how the modern strand closes (a NESFA excerpt adds that not all the Krenken leave and that their flight likely ends in death), so the horizon is kept at 0. The Black Death is historical, not a novum; new-physics covers Sharon's physics and the Krenken drive in the frame story. Novum 0 rather than +1: the Krenken are met with charity and some convert, but the contact ends in their starvation and flight."
+    },
+    {
+      "id": "world-war-z",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Horror boundary agreed: the zombie plague is given a viral, science-fictional basis. Mode develops: the oral history recasts the zombie plague as a global geopolitical crisis of cover-ups, placebo vaccines and the Redeker Plan, which makes collective-response central. Society -1 for the complacent, corrupt prewar world the SFE calls 'the sickness of the world'; horizon +1: a damaged world rebuilds, its survivors mostly hopeful."
+    },
+    {
+      "id": "anathem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The concents of cloistered avout are coded organized-science (invented institutions of theorics) rather than alternative-society; the four cosmi and the branching worldtracks are parallel-worlds. Novum +1: the SFE reads it as a book about 'what rationality can do', and the avout's discipline is what meets the crisis. Horizon +1 rather than +2: peace and parity between avout and the secular powers come after Orolo's death and the destruction of Orithena."
+    },
+    {
+      "id": "the-knife-of-never-letting-go",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Noise, men's thoughts made audible by a native germ, is coded psi-powers (telepathy with a natural cause), not collective-minds: the men stay separate. The Spackle are mostly background in this first volume, so alien-contact is not coded. reality-illusion (1) is for Prentisstown's founding lie that the Spackle killed the women. Horizon -1: the volume ends with Haven surrendered and Todd giving himself up to the Mayor to save the wounded Viola."
+    },
+    {
+      "id": "leviathan-wakes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "artifacts-megastructures: say in its includes whether an alien technology or agent left by unknown makers (here the self-replicating protomolecule that remakes the people of Eros) belongs to it, or add a code for alien technology that is neither a structure nor a visiting intelligence; the protomolecule was coded artifacts-megastructures as the nearest code, with alien-invasion the alternative."
+      ],
+      "notes": "The protomolecule is put first because it drives the plot, though the colonized solar system on the edge of war is the frame; all three modes are conventional, the work being read as a standard example of current space opera. Novum -1 rather than -2: the protomolecule is a horror whose nature stays unknown, while the alarm falls on Protogen's use of it. Horizon 0: Eros is turned from Earth at Miller's cost, but the war goes on and the protomolecule begins an unexplained construction on Venus."
+    },
+    {
+      "id": "wool",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The silo is a society built on one rule (asking to go outside means exile), held together by falsified screens and the enforced amnesia the SFE stresses (social-engineering); the Ruined Earth itself is the stock situation (post-collapse conventional). Novum -1 rather than -2: the silo oppresses, but it is also the only refuge from a toxic surface. Horizon +1: Bernard falls and Juliette is elected mayor, in a world still poisoned and with other silos to face."
+    },
+    {
+      "id": "station-eleven",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Post-collapse is put first because the novel's speculation is about what survives the fall ('shared stories make civilization'), the Georgia Flu being its cause. Novum -2 under the catastrophe rule; society 0, since neither the old world nor the scattered settlements are examined as a system (the prophet's cult is one danger among others). Horizon +1: the Symphony sets out toward distant electric lights, after the loss of 99%."
+    },
+    {
+      "id": "ancillary-mercy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ship and station AIs and their ancillaries are the main novum (develops: the volume ends by claiming AIs as sentient beings in their own right); the Presger and Translator Zeiat matter because their treaty settles the ending. The many-bodied, divided Anaander Mianaai could also be read as collective-minds, left out for the three-code limit. Novum +1 and horizon +1 follow the SFE's 'tentatively upbeat note' of compassionate AIs against the harsh imperial regime (society -1)."
+    },
+    {
+      "id": "seveneves",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: the SFE stops at 'conflict ensues' and Wikipedia does not say how the encounter between the orbital races and the Earth-bound Diggers and Pingers resolves, so the horizon is kept at 0, although humanity's recovery to three billion in the far-future part reads as hopeful. Novum -2 under the catastrophe rule for the shattered Moon and the Hard Rain; the Eves' engineering of their descendants is coded genetic-engineering."
+    }
+  ]
+}

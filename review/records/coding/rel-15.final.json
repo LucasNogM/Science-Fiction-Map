@@ -1,0 +1,51 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "o-tragedie-cereasca",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "natural-catastrophe",
+          "mode": "conventional"
+        },
+        {
+          "code": "nuclear-catastrophe",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept discovery-wonder (B, C)"
+    }
+  ]
+}

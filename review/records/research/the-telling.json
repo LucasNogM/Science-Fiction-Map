@@ -1,0 +1,36 @@
+{
+  "id": "the-telling",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel by Harcourt, New York, in 2000; no earlier serialization is reported. An Easton Press signed edition appeared the same year.",
+  "firstEdition": { "publisher": "Harcourt", "place": "New York", "year": 2000 },
+  "authors": [
+    { "id": "ursula-k-le-guin", "name": "Ursula K. Le Guin", "nameOriginal": null, "born": 1929, "died": 2018, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Science Fiction Novel", "year": 2001, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Endeavour Award", "category": "single category", "year": 2001, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" }, "note": "Tie; a regional award for books by Pacific Northwest writers." },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } }
+  ],
+  "synopsis": "Sutty, a historian from Earth, goes to Aka as an observer for the Ekumen. Aka's corporatist state, bent on scientific and technical progress, has outlawed the planet's old beliefs, books and practices. Sent to a provincial town, Sutty finds that the Telling, a storytelling tradition close to Taoism, survives in secret, and she is drawn into the resistance of the people who keep it. She learns of books hidden from destruction in a holy place and travels to a library concealed in caves inside a remote mountain, where she discovers that a state Monitor has followed her. When he is badly hurt in an accident she cares for him, her hostility gives way to sympathy, and as they tell each other their histories both are changed by the telling.",
+  "readings": "The French Wikipedia article, citing Raffaella Baccolini (2003), reads the novel as about belief, governance and the telling of stories, valuing shared historical memory for utopia and reconciliation; through Sutty, Le Guin condemns the state's 'secular terrorism', modeled on China's Cultural Revolution, while Marek Oziewicz reads it as a hopeful answer to Tibet's occupation.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Le Guin, Ursula K\"", "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k" },
+    { "label": "Wikipedia, \"The Telling\"", "url": "https://en.wikipedia.org/wiki/The_Telling" },
+    { "label": "Wikipédia, \"Le Dit d'Aka\"", "url": "https://fr.wikipedia.org/wiki/Le_Dit_d%27Aka" },
+    { "label": "The Christian Science Monitor, review \"Where storytelling is a capital offense\" (2000)", "url": "https://www.csmonitor.com/2000/0907/p21s1.html" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:LeGuinCoverArt.jpg",
+    "edition": "Harcourt, New York, 2000 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned \"First Edition Hardback Cover\", illustrator credited as Victor Stabin; SFE credits the first edition's art to Vaughn Andrews (perhaps the designer). Non-free file on English Wikipedia, not on Commons (license: citation)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "The three light-record pages give no ending: English Wikipedia has only a short premise, SFE a one-line summary. Two more pages were read for it (French Wikipedia and a 2000 Christian Science Monitor review), and neither tells what finally becomes of the hidden library or the Monitor; the synopsis stops at the reconciliation the review calls the climax. A coder may need a fuller summary of the last chapters."
+}

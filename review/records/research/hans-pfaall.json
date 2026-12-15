@@ -1,0 +1,57 @@
+{
+  "id": "hans-pfaall",
+  "identity": {
+    "checked": ["year", "authors", "titles.main"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published as \"Hans Phaall -- A Tale\" in the Southern Literary Messenger (Richmond), vol. 1, June 1835, pp. 565-580. Reprinted without Poe's name as \"Lunar Discoveries, Extraordinary Aerial Voyage by Baron Hans Phaall\" in the New York Transcript (2-5 September 1835); collected as \"Hans Phaall\" in Tales of the Grotesque and Arabesque (1840); retitled \"The Unparalleled Adventure of One Hans Pfaall\" in Poe's revisions of about 1842, the form printed in The Works of the Late Edgar Allan Poe (1850).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "edgar-allan-poe", "name": "Edgar Allan Poe", "nameOriginal": null, "born": 1809, "died": 1849, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A crowd in Rotterdam's Exchange square watches a balloon made of dirty newspapers descend; its passenger, a tiny earless creature, drops a letter for the Burgomaster Superbus Von Underduk and Professor Rubadub, then flies away. The letter is from Hans Pfaall, a bellows-mender who vanished five years earlier. Hounded by creditors, he had studied astronomy, secretly built a balloon filled with a new gas and an apparatus to condense the thin air of space, and lured three creditors to his launch, where a hidden charge of gunpowder blew them up as he rose. His journal follows the nineteen-day voyage: the curve of the Earth below, sealing himself, a cat and pigeons inside a rubber chamber fed by the condenser, the balloon turning over as the Moon's gravity takes hold, a surface of erupting volcanoes, and a fall into a city of small, earless, silent Lunarians. After five years among them he offers the astronomers his knowledge of the Moon in exchange for a pardon for the killings. The officials agree, but the messenger has fled and none but a Lunarian could carry the pardon, so the matter is dropped; sceptics in Rotterdam call it all a hoax.",
+  "readings": "The SFE calls it 'the most undeniable hoax in Poe's sf': the 'remarkably detailed journal' of a Munchausean voyage is explicitly disqualified, yet touches like the curve of the planet at sunrise convey 'what would not be called the Sense of Wonder for another century'; its Space Flight entry credits it as the first space voyage whose hero carefully plans his air supply. Clarke Olney counted Poe a 'science-fiction pioneer' on its strength, and David Ketterer (1971) argued that the hoax gives the tale its unity, joining mock-scientific verisimilitude to burlesque. Poe's appended Note claims a plausibility that Locke's Moon Hoax lacked. The attitude is comic and sceptical: it delights in technical detail and wonder while mocking credulous officials, pompous astronomers and the public's appetite for marvels.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Poe, Edgar Allan\"", "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan", "note": "The 'Space Flight' entry's statement on the air supply is taken from the batch's screening note, not re-read." },
+    { "label": "Edgar Allan Poe Society of Baltimore, \"The Unparalleled Adventure of One Hans Pfaall\"", "url": "https://www.eapoe.org/works/info/pt014.htm", "note": "Texts, title changes, reprints and translations." },
+    { "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"", "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall" },
+    { "label": "Wikisource, \"The Unparalleled Adventure of One Hans Pfaall\"", "url": "https://en.wikisource.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall", "note": "Full text with Poe's Note, read for the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:HansPhaall35.jpg",
+    "edition": "Southern Literary Messenger, vol. 1, Richmond, June 1835, p. 565",
+    "isFirstEdition": true,
+    "notes": "Not a cover: the opening page of 'Hans Phaall -- A Tale' in the issue of first appearance, from the University of Michigan's Making of America scan; public domain in the US. The Messenger had no illustrated covers; the protocol has no kind for a story's opening page, so 'title-page' is used as the nearest. Used as the English Wikipedia infobox image. Commons also holds the whole of volume 1 (File:The_Southern_Literary_Messenger_volume_1.djvu) if the issue's own title page is preferred."
+  },
+  "relationLeads": [
+    {
+      "work": "A Voyage to the Moon (George Tucker, 1827)",
+      "corpusId": "a-voyage-to-the-moon-tucker",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "J. O. Bailey writes that Poe's story 'certainly owes a great deal' to Tucker's",
+      "source": { "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"", "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall", "note": "Citing J. O. Bailey, PMLA, 1942; the article adds Harrison and Edwards (1979) and Adam Roberts (2016), who says Poe plagiarised several pages. Poe had been Tucker's student at the University of Virginia." }
+    },
+    {
+      "work": "The Moon Hoax (Richard Adams Locke, 1835)",
+      "corpusId": "the-moon-hoax",
+      "type": "influence",
+      "direction": "later",
+      "quote": "The story is thought to have inspired 'The Great Moon Hoax' by Richard Adams Locke which was published a month after the Poe hoax.",
+      "source": { "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"", "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall", "note": "Poe himself, in the Note appended to the story, claimed priority over Locke's Sun articles; the article also says Locke's hoax pre-empted Poe's planned sequels." }
+    },
+    {
+      "work": "From the Earth to the Moon (Jules Verne, 1865)",
+      "corpusId": "from-the-earth-to-the-moon",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Poe's story had an influence on, and is referenced in, Jules Verne's From the Earth to the Moon (1865) which can be seen as a retelling of the story.",
+      "source": { "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"", "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall", "note": "Citing John Tresch (2002). 'Retelling' may support 'rewriting'; the batch's screening note says Verne answered it, after discussing it in his 1864 essay 'Edgar Poe et ses oeuvres'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (Southern Literary Messenger, June 1835; retitled in the 1850 Works), the Poe Society and the English Wikipedia. The present spelling 'Pfaall' dates from Poe's lost revisions of about 1842 (Poe Society). Format: 'short-story' not checked; the 1850 text with Poe's appended Note runs to a length near the 17,500-word line and should be measured if the code matters. firstEdition is null: the tale first appeared in book form in Poe's collection Tales of the Grotesque and Arabesque (1840). Translated by Baudelaire as 'Aventure sans pareille d'un certain Hans Pfaall' (Le Pays, 14 March-20 April 1855; Histoires extraordinaires, 1856); an earlier French version, 'L'Aéronaute hollandais' (Revue britannique, 1852), is attributed to Amédée Pichot. The SFE Riddell entry says J. L. Riddell's Orrin Lindsay's Plan of Aerial Navigation (1847) draws heavily on Poe's story (not recorded as a lead: read only as a search excerpt, corpus not checked). No awards (pre-genre)."
+}

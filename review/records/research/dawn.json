@@ -1,0 +1,44 @@
+{
+  "id": "dawn",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Warner Books, New York, in 1987 (jacket art by Enric, per SFE), as the first volume of the Xenogenesis sequence. The three volumes were collected as Xenogenesis (Science Fiction Book Club, 1989) and later as Lilith's Brood (Warner, 2000).",
+  "firstEdition": { "publisher": "Warner Books", "place": "New York", "year": 1987 },
+  "authors": [
+    { "id": "octavia-e-butler", "name": "Octavia E. Butler", "nameOriginal": null, "born": 1947, "died": 2006, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Octavia E. Butler", "url": "https://www.sfadb.com/Octavia_E_Butler" }, "note": "Nomination for the Gollancz edition." }
+  ],
+  "synopsis": "Lilith Iyapo, a Black American widow who survived a nuclear war, wakes in a sealed cell, repeatedly questioned by an unseen voice. Her captors are the Oankali, tentacled gene traders with three sexes, whose living ship has held the human survivors in suspended animation for some 250 years while restoring the ruined Earth. The price of rescue is a 'gene trade': the Oankali will merge with humanity, whose mix of intelligence and hierarchical behaviour they judge fatal. Lilith is bound to the young ooloi Nikanj, whose chemistry gives her new strength and control over the ship's walls, and is charged with awakening and preparing a group of humans for return to Earth. The humans she wakes distrust her as a collaborator; she takes Joseph Shing as her mate, and Nikanj bonds with both. On the ship's simulated forest training floor the humans revolt against the Oankali, and Curt, seeing a wound of Joseph's heal too fast, kills him. All the rebels except Curt are sent down to Earth anyway, while Lilith is kept aboard to train the next group. Nikanj reveals that it has made her pregnant, without her knowledge, with a child mixed from Joseph's genes and Oankali traits; outwardly compliant, she resolves to do what she can to preserve humanity.",
+  "readings": "The SFE entry reads the Xenogenesis books as the presentation of 'a convincingly Alien species' and its marriage to those humans who can abandon 'the territoriality/aggression knot', an evolutionary dead end; the action on Earth matters less than the concept. Critics cited in the Wikipedia article read the human-Oankali relation through colonization, raising questions of coercion and agency, and through patterns 'from slavery to internment camps to eugenics' that echo the history of enslaved Africans in America (Erika Nelson); Aparajita Nanda (Callaloo, 2013) centres consent and coercion; Adele Newson (1989) calls Lilith 'the epitome of heroic womanism'. Butler said she began the books 'pretty despairing' during the Reagan-era Cold War. The novel is ambivalent: rescue and genetic hope come at the price of bodily autonomy and of humanity as a separate species.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Butler, Octavia\"", "url": "https://sf-encyclopedia.com/entry/butler_octavia" },
+    { "label": "Wikipedia (en), \"Lilith's Brood\"", "url": "https://en.wikipedia.org/wiki/Lilith%27s_Brood", "note": "English Wikipedia has no article of its own on Dawn; this trilogy article gives the plot of each volume and cites Erika Nelson (Tor.com), Adele Newson (1989), Aparajita Nanda (2013) and Joan Slonczewski." },
+    { "label": "LitCharts, \"Dawn (Octavia Butler): Plot Summary\"", "url": "https://www.litcharts.com/lit/dawn-octavia-butler/summary", "note": "Used for the ending: Curt kills Joseph, all but Curt are sent to Earth, Lilith stays to train the next group, the secret pregnancy." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Adulthood Rites (Octavia E. Butler, 1988)",
+      "corpusId": "adulthood-rites",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Her main full-length work of the 1980s was a second sequence, the Xenogenesis books: Dawn (1987), Adulthood Rites (1988) and Imago (1989), all three being assembled as Xenogenesis",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Butler, Octavia\"", "url": "https://sf-encyclopedia.com/entry/butler_octavia" }
+    },
+    {
+      "work": "Imago (Octavia E. Butler, 1989)",
+      "corpusId": "imago-butler",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Her main full-length work of the 1980s was a second sequence, the Xenogenesis books: Dawn (1987), Adulthood Rites (1988) and Imago (1989), all three being assembled as Xenogenesis",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Butler, Octavia\"", "url": "https://sf-encyclopedia.com/entry/butler_octavia" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Warner Books, New York, 1987) and Wikipedia (1987). Locus Award 1988: 17th in the SF novel poll, below the places recorded. No cover of the 1987 Warner first edition was found on Wikimedia Commons or English Wikipedia; the only related file, en.wikipedia File:XexogenesisOctaviaButler.jpg, is the combined GuildAmerica/SFBC omnibus (Xenogenesis, 1989), a different book, so it is not offered. Adulthood Rites and Imago are in the corpus index as excluded works."
+}

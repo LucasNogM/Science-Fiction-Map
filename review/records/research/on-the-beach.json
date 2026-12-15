@@ -1,0 +1,39 @@
+{
+  "id": "on-the-beach",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "A shorter first version ran in four instalments as The Last Days on Earth in the London weekly Sunday Graphic in April 1957; Shute then expanded it into the novel On the Beach, published by William Heinemann, London, in 1957, and by William Morrow, New York, the same year.",
+  "firstEdition": { "publisher": "William Heinemann", "place": "London", "year": 1957 },
+  "authors": [
+    { "id": "nevil-shute", "name": "Nevil Shute", "nameOriginal": null, "born": 1899, "died": 1960, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1963, a year after a short nuclear war fought with cobalt bombs killed everyone in the northern hemisphere, fallout drifting south will reach Melbourne within months; the government hands out suicide pills to spare people a slow death. The American submarine Scorpion, now under the Australian navy, is commanded by Dwight Towers, who still acts as if his wife and children at home were alive. With the Australian officer Peter Holmes and the scientist John Osborne aboard, it sails north to test the hope that radiation is fading and to trace a garbled radio signal from near Seattle. They find the northern coasts lifeless and the radiation undiminished; the signal is a window frame knocking against a telegraph key in the wind. Back home, people carry on their routines: Osborne races his Ferrari, Peter's wife Mary refuses to face the end, and Towers keeps a close but chaste friendship with Moira Davidson. As the sickness arrives, Osborne dies in his car; Peter gives their baby daughter a lethal injection and takes the pill with Mary; Towers scuttles the submarine at sea with his remaining crew; and Moira watches it leave before taking her own pill.",
+  "readings": "The SFE calls it 'the famous On the Beach', a Near Future holocaust tale in which a cobalt-bomb World War Three leaves Australia to 'await the inevitable spread of radioactive contamination', and one of Shute's best-known works of genre interest. David McCullough called it 'the most haunting evocation we have of a world dying of radiation after an atomic war', and The Guardian credits such fictions with raising awareness of the threat of nuclear war. Isaac Asimov thought it would seem 'milk-and-watery' to sf readers, and Cresson Kearney attacked it as 'pseudoscientific' and 'demoralizing' for teaching that atomic war must end humanity. The novel is fatalistic rather than angry: it shows ordinary decency and quiet routine persisting to the end, and offers no escape, using that calm to make extinction felt.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Shute, Nevil\"", "url": "https://sf-encyclopedia.com/entry/shute_nevil" },
+    { "label": "Wikipedia, On the Beach (novel)", "url": "https://en.wikipedia.org/wiki/On_the_Beach_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:OnTheBeach.jpg",
+    "edition": "William Heinemann, London, 1957 (dust jacket by John Rowland)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 257 x 387 px), described as '1st edition cover' and captioned 'First edition cover' in the infobox, which names Heinemann 1957 and the artist John Rowland; the file page itself names no publisher. The SFE credits the Heinemann hardback jacket to John Rowland. Not on Commons; license would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Hollow Men (T. S. Eliot, 1925)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The title also refers to T. S. Eliot's poem The Hollow Men, which includes the lines:",
+      "source": { "label": "Wikipedia, On the Beach (novel)", "url": "https://en.wikipedia.org/wiki/On_the_Beach_(novel)", "note": "Early printings carry lines from the poem ('Gathered on this beach of the tumid river', 'Not with a bang but a whimper') on the title page. A title allusion and epigraph; the reviewer may prefer 'homage'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author and Heinemann, London, 1957 agree in the SFE and the Wikipedia infobox; the body of Wikipedia names William Morrow, New York, 1957, and the order of the two 1957 editions was not established. The Sunday Graphic serial (April 1957, as The Last Days on Earth) rests on Wikipedia alone; if it is not accepted, venue would be 'book'. No awards (sfadb has no award records for Shute); the reference-list citations are left out. Shute (Nevil Shute Norway) was born in London, 17 January 1899, and died in Melbourne, 12 January 1960 (SFE); country GB, though he lived in Australia from about 1950. Not recorded as leads: songs said to be inspired by the novel (Ultravox, Morrissey), the films of 1959 and 2000, and The Last Ship, described only as having similar themes."
+}

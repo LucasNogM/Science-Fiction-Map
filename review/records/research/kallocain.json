@@ -1,0 +1,59 @@
+{
+  "id": "kallocain",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel by Albert Bonniers förlag, Stockholm, in 1940 (220 pages), after Boye wrote it between 1939 and the summer of 1940. First English translation by Gustaf Lannestock, University of Wisconsin Press, Madison, 1966.",
+  "firstEdition": { "publisher": "Albert Bonniers förlag", "place": "Stockholm", "year": 1940 },
+  "authors": [
+    { "id": "karin-boye", "name": "Karin Boye", "nameOriginal": null, "born": 1900, "died": 1941, "country": "SE", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2016, "result": "finalist", "note": "1941 Retro Hugos (for works of 1940), presented in 2016.", "source": { "label": "Science Fiction Awards Database, \"Karin Boye\"", "url": "https://www.sfadb.com/Karin_Boye" } }
+  ],
+  "synopsis": "In a future World State locked in endless conflict with the Universal State, citizens live in underground cities under constant surveillance, and children are taken into state camps. Leo Kall, a loyal chemist in Chemistry City No. 4, invents Kallocain, a truth drug that makes anyone reveal their innermost thoughts, and campaigns for its use against hidden enemies of the state. His voluntary test subjects all confess disloyal thoughts, and the tests turn up a real sect of dissenters who dream of a life of trust without the state. Jealous of his superior Edo Rissen, whom he suspects of loving his wife Linda, Kall denounces him. He then secretly injects Linda, expecting a confession of adultery; instead she reveals genuine feeling for him, forgives him, and they resolve to stay together. At that moment Universal State troops take the city and Kall is carried off as a valuable scientist. He writes the book as a prisoner of a state hardly different from his own, finding his captivity little worse than his former freedom.",
+  "readings": "The SFE calls Kallocain 'one of the several great dystopias set in a dreaded Near Future', drawn from Boye's direct experience of Weimar Germany's collapse: two equally oppressive, male-dominated states, where the drug makes even involuntary inner thoughts punishable and, as in Orwell, 'there is no light at the end of the tunnel'. Critics read it as a novel about the self under totalitarian rule, the drug invading 'the last sanctuary of self'. Richard B. Vowles (1966) placed it beside Brave New World and Nineteen Eighty-Four, finding it less satirical than Huxley, more sophisticated than Orwell and closest to Zamyatin's We. Swedish readings stress the cold society of mutual informers set against love and the longing for freedom; Ilana Masad (NPR, 2023) locates its core in relationships freely given rather than seized. Its attitude to the truth drug is alarm.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Boye, Karin\"", "url": "https://sf-encyclopedia.com/entry/boye_karin" },
+    { "label": "Wikipedia (sv), \"Kallocain\"", "url": "https://sv.wikipedia.org/wiki/Kallocain" },
+    { "label": "Wikipedia (en), \"Kallocain\"", "url": "https://en.wikipedia.org/wiki/Kallocain", "note": "Themes; Vowles (1966), Svedjedal, Masad (NPR, 2023)." },
+    { "label": "Wikipedia (de), \"Kallocain\"", "url": "https://de.wikipedia.org/wiki/Kallocain", "note": "Detailed plot (Rissen, Linda, the invasion); German first edition." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Karin_Boye_-_Kallocain.jpg",
+    "edition": "German first edition, tr. Helga Clemens, Büchergilde Gutenberg, Zürich, 1947 (publisher and place from the de Wikipedia, not from the file page)",
+    "isFirstEdition": false,
+    "notes": "No image of the 1940 Bonniers first edition was found on Commons (category Karin Boye, search 'Kallocain') or in the sv/en Wikipedia infoboxes. This file is labelled 'Deutsche Erstausgabe (1947)', CC BY-SA 4.0, photographed by Phantast987; it is used in the sv infobox. The en infobox uses a local non-free cover of the University of Wisconsin Press 2002 edition (File:KallocainCover.jpg). Commons also holds 'File:Boye Kallocain.pdf' (235 pages, from nb.no, dated 1947, described only as 'Translation'), probably a Norwegian translation; not the first edition either."
+  },
+  "relationLeads": [
+    {
+      "work": "We (Yevgeny Zamyatin, 1924)",
+      "corpusId": "we",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "En trolig inspirationskälla är också romanen Vi av Jevgenij Zamjatin från 1924",
+      "source": { "label": "Wikipedia (sv), \"Kallocain\"", "url": "https://sv.wikipedia.org/wiki/Kallocain", "note": "Disputed: the en Wikipedia cites Boye's biographer Johan Svedjedal, 'there is nothing that indicates that Boye was aware of We when she wrote the novel'; the SFE entry on Sweden (per the screening) also names We as an inspiration." }
+    },
+    {
+      "work": "Det grönare djupet (Johanna Nilsson, 2015)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "År 2015 fick boken en uppföljare av Johanna Nilsson, kallad Det grönare djupet.",
+      "source": { "label": "Wikipedia (sv), \"Kallocain\"", "url": "https://sv.wikipedia.org/wiki/Kallocain" }
+    },
+    {
+      "work": "Kall feber (Jerker Virdborg, 2009)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Boken innehåller flera tydliga referenser till Karin Boyes välkända roman Kallocain.",
+      "source": { "label": "Wikipedia (sv), \"Kall feber\"", "url": "https://sv.wikipedia.org/wiki/Kall_feber" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, publisher and format agree in the SFE, the SFADB and the sv/en/de Wikipedias. The English title is the same as the Swedish. The SFE dates the Lannestock translation 1966 (Wisconsin), the en Wikipedia gives 1966 with Vowles's introduction and a 2002 reissue. On Nineteen Eighty-Four the SFE says Orwell 'almost certainly did not encounter the text', so no influence lead is recorded despite the Gazeta do Povo headline ('a distopia desconhecida que inspirou George Orwell'); Vowles's pairing with Brave New World and Nineteen Eighty-Four is a comparison, not a relation. The en Wikipedia also names Kafka and Pär Lagerkvist's 1930s stories as likely influences, without specific works. The sv Wikipedia says the novel entered the Swedish cultural canon (Sveriges kulturkanon) in 2025, which is not an award."
+}

@@ -1,0 +1,203 @@
+{
+  "coder": "ctx-48 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "synthetic-men-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "artificial-life", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Artificial-life is conventional: vat-grown men who rebel against their maker follow the Frankenstein and R.U.R. pattern, though the runaway cancerous mass of hormad flesh is a fresh touch (develops is arguable). Mind-uploading repeats Ras Thavas's brain transfers from The Master Mind of Mars, here putting Vor Daj in a hormad body, which carries embodiment and the love plot. Novum -2 because the synthetic men are a monstrous menace finally burned away; horizon +1 for Dejah Thoris healed, Morbus destroyed and Vor Daj restored."
+    },
+    {
+      "id": "methuselahs-children",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Longevity develops rather than originates (Shaw's Back to Methuselah and Capek's The Makropulos Affair came first), here reached by the Howard Foundation's selective breeding, coded genetic-engineering; alien-contact covers the godlike Jockaira and the Little People, whose group mind absorbs Mary Sperling (identity at 1). Mortality is central because the escape from death is the theme Panshin singles out; otherness for the Families persecuted by a public that believes they hide a secret. Novum +1: long life is a good the Families flee to keep and that Earth finally achieves; society -1 for a post-theocracy Earth whose mobs and government persecute them."
+    },
+    {
+      "id": "perelandra",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The supernatural frame (Maleldil, the eldila, Ransom's angelic transport, Weston's possession) carries a planetary romance whose ocean Venus the SFE praises for its alien Sense of Wonder; alien-contact develops the encounter into an unfallen Eve tempted to a second Fall. Human-nature for the Fall and moral evil, technology-progress at 1 for Weston's creed of the Life-Force, gender-sexuality at 1 for the 'courtly' view of women the SFE criticizes. Society +1 for the unfallen world offered as an Eden, a couple rather than a social order; horizon +1 rather than +2 for the averted Fall and the Great Dance, at the cost of Ransom's unhealing wound."
+    },
+    {
+      "id": "sirius",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration (an animal uplifted by hormone treatment) develops the Moreau tradition into a full life told from inside the uplifted mind. Human-nature because, as the SFE reads it, the dog is a paradigm of our own limited capacity and a reminder of human inadequacy; embodiment for a human mind in a body without hands, torn by animal impulses; love-desire for the bond with Plaxy the subtitle names. Novum 0: the tragedy comes from the 'violence of normals' rather than from the experiment; horizon -1 because Sirius is shot by a farmer, with the faint consolation of his dying words to Plaxy."
+    },
+    {
+      "id": "rocket-ship-galileo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Conventional: the SFE finds it 'unremarkable in itself', a Moon voyage on a pre-war boys'-adventure model, though the atomic rocket built by amateurs is presented as a near promise (novum +2). Artifacts-megastructures for the ruins of a lunar civilization that destroyed itself in nuclear war, a minor element. Justice-vengeance at 1 for Cargraves's trial of the Nazi commander; horizon +1 rather than +2 for a triumphant return that rests on adventure closure."
+    },
+    {
+      "id": "that-only-a-mother",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops: the radioactive aftermath of atomic war is brought into the home, through a mother's letters and her limbless, precocious daughter, the 'housewife heroine' angle critics stress; biological-alteration for the radiation-born mutants. Personhood at 1 for the reported fathers who kill deformed newborns; gender-sexuality at 1 (Yaszek's housewife-heroine reading) rather than 2, as the story enacts the domestic role more than it examines it. Horizon -1: the ending shows only the father's discovery and the mother's denial, with her love as the faint counterweight."
+    },
+    {
+      "id": "coming-attraction",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in: the social satire rests on a coherent extrapolated America, the 'unpleasantly decadent future USA' of the SFE. Develops rather than satirizes, since the satire is bleak rather than comic and is aimed at American trends, not at the idea of a future society; nuclear-catastrophe is the bombed-out Manhattan of the long war, a backdrop. Gender-sexuality is central for the masked women and the violence and abuse turned into fashion; nation-nationalism for the English visitor's view of America's character. Society -1 rather than -2: a culture in decay, not a totalizing state."
+    },
+    {
+      "id": "the-marching-morons",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The SFE's 'notorious Thought Experiment in dysgenics': a future of morons bred by differential birth rates (evolution-transcendence, as degeneration) and run by a hidden elite, whose problem is 'solved' by a eugenic extermination sold like real estate (social-engineering); time-travel is the sleeper's freeze into the future. Both main modes satirizes, after the SFE's 'controversial Satire'; critics divide on whether its contempt for the masses is mocked or shared, so the novum axis records the horror the story attaches to dysgenics and to the genocide. Society -2 (rather than -1) because the broken, overpopulated order is the subject; horizon -1 since the 'solution' works but its author is killed in disgust."
+    },
+    {
+      "id": "the-weapon-shops-of-isher",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society is the Isher empire balanced by the inviolable Weapon Shops, which sell defensive arms and run a parallel justice under 'The right to buy weapons is the right to be free'; time-travel develops into McAllister's temporal pendulum, swinging ever further. War-violence for the ethics of armed self-defence, corporate-power at 1 for the finance-bound empire Cayle breaks. Society -1 for a rotten imperial order checked by the Shops; novum +1 rather than +2 because the Shops are offered as the guarantee of freedom but within a balance, not as a utopia; horizon +1 for the thwarted Empress, though McAllister's and Fara's fates are left open in the source."
+    },
+    {
+      "id": "player-piano",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "labor-automation", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No novum code fits automated production and management as such: artificial-intelligence excludes 'automation with no mind behind it', robots-androids needs artificial beings, and labor-automation is only a question. Player Piano's speculative element, the near-total automation of industry and of planning (EPICAC), had to be coded through alternative-society; a novum code 'automation' (machines that take over work and administration without being minds or beings) would capture it, and works like The Machine Stops or Player Piano's successors."
+      ],
+      "notes": "The SFE's 'Dystopia of Automation' (society -2), developed from Brave New World's plot by Vonnegut's own account and told with heavy irony; satirizes is arguable for the Shah of Bratpuhr thread, but the main line is not comic. Novum -1 rather than -2: the machines empty work of meaning, yet the rebels' indiscriminate smashing is mocked too, and the people at once start rebuilding them. Horizon -1: the revolt fails and its leaders surrender."
+    }
+  ]
+}

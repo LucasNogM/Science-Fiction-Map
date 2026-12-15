@@ -1,0 +1,40 @@
+{
+  "id": "the-scar",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel by Macmillan, London, in 2002 (Wikipedia gives June 2002), 717 pages, with cover art by Les Edwards credited as Edward Miller; the US edition followed from Del Rey.",
+  "firstEdition": { "publisher": "Macmillan", "place": "London", "year": 2002 },
+  "authors": [
+    { "id": "china-mieville", "name": "China Miéville", "nameOriginal": null, "born": 1972, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } },
+    { "award": "World Fantasy Award", "category": "Novel", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } },
+    { "award": "British Fantasy Award", "category": "August Derleth Award (Novel)", "year": 2003, "result": "winner", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } },
+    { "award": "Philip K. Dick Award", "category": "Paperback original", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" }, "note": "Special citation, for the Del Rey paperback." },
+    { "award": "Locus Award", "category": "Fantasy Novel", "year": 2003, "result": "winner", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } },
+    { "award": "SF Site Readers Poll", "category": "SF/Fantasy Book", "year": 2003, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" }, "note": "2nd place in a reader poll." },
+    { "award": "Kurd Laßwitz Preis", "category": "Foreign Work", "year": 2005, "result": "winner", "source": { "label": "The Science Fiction Awards Database, China Miéville", "url": "https://www.sfadb.com/China_Mieville" } }
+  ],
+  "synopsis": "Fleeing New Crobuzon, the linguist Bellis Coldwine sails for a colony, but pirates seize her ship and press its passengers into Armada, a floating city of lashed-together vessels. The Remade convict Tanner Sack, freed, embraces the city and has himself altered for life in the sea; Bellis, homesick, works in its library and grows close to the spy Silas Fennec, who carries news of a grindylow invasion of New Crobuzon. Armada's rulers, the scarred Lovers, summon the avanc, a sea creature miles long, to tow the city to the Scar, a rift where possibility unravels. Bellis smuggles a warning home, but Silas's betrayals bring war on Armada; nearing the Scar, the citizens mutiny and turn back, and Bellis realizes how thoroughly the swordsman Uther Doul manipulated her.",
+  "readings": "The SFE reads the novel, set at sea, as an homage to 'numerous nautical fictions', from the Ship of Fools to Moby-Dick and Carroll's The Hunting of the Snark, whose crew it echoes in names such as Tintinnabulum. Of the New Weird manner it suggests that seeing the world 'in such a faceted manner may precede seeing the world bare'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Miéville, China\"", "url": "https://sf-encyclopedia.com/entry/mieville_china" },
+    { "label": "Wikipedia (en), \"The Scar (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Scar_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheScar(1stEd).jpg",
+    "edition": "Macmillan, London, 2002, hardback, cover art by Les Edwards (credited as Edward Miller)",
+    "isFirstEdition": true,
+    "notes": "File in the infobox of the English Wikipedia article, captioned 'First edition hardcover'; probably a non-free file local to English Wikipedia, so a citation cover. Commons searches found no cover of Miéville's novels."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Macmillan, London, 2002) and Wikipedia (Macmillan, June 2002); the batch's French Wikipedia pointer gives 26 April 2002, so the month is uncertain but the year is not. Wikipedia dates the BSFA and Philip K. Dick items to 2002 (the eligibility year); sfadb dates them 2003, the year presented. Wikipedia lists scholarly studies by Grace L. Dillon (2007), Christopher Hendrick (2009) and Sherryl Vint ('Possible Fictions: Blochian Hope in The Scar', 2009), titles only. The Locus 2012 21st-century fantasy poll (4th) is an all-time poll, left out."
+}

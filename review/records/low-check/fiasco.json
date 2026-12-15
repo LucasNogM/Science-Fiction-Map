@@ -1,0 +1,33 @@
+{
+  "id": "fiasco",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1986",
+      "decision": "keep",
+      "value": "1986",
+      "reason": "No national-library record of the German first edition could be read (the DNB portal refused automated access, the Library of Congress and HathiTrust returned 403), so the SFE's 1985 is not refuted outright; but Open Library's record of the S. Fischer edition dates it 24 December 1986, the pl and en Wikipedias give 1986, and the SFE's companion date for the Polish first edition (1986) is contradicted by library records of Wydawnictwo Literackie, Kraków, 1987 (ISBN 83-08-01697-9, 'Wyd. 1.'), which suggests the SFE's two dates are each a year early, so the corpus value is kept.",
+      "sources": [
+        {
+          "label": "Open Library, Fiasko, S. Fischer edition (publish date 24 December 1986), via search API",
+          "url": "https://openlibrary.org/works/OL33022985W"
+        },
+        {
+          "label": "HathiTrust catalogue record 000939351, Fiasko, Kraków: Wydawnictwo Literackie, 1987, first edition (seen in search excerpts; page returned 403)",
+          "url": "https://catalog.hathitrust.org/Record/000939351"
+        },
+        {
+          "label": "abc.uw.edu.pl, Fiasko, Wydawnictwo Literackie, Kraków 1987, ISBN 8308016979 (seen in search excerpts)",
+          "url": "https://abc.uw.edu.pl/katalog/ksiazka/7445"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Lem, Stanisław\" (German 1985, Polish 1986)",
+          "url": "https://sf-encyclopedia.com/entry/lem_stanislaw"
+        }
+      ]
+    }
+  ],
+  "verified": ["authors", "titles.main", "titles.en", "format"],
+  "confidence": "low",
+  "note": "The year of the German first edition is still formally in conflict: the SFE gives Fischer 1985 (and Polish 1986), while the Wikipedias and Open Library's S. Fischer record give 1986, and library records put the Polish first edition at Wydawnictwo Literackie 1987, a year after the SFE's date. The balance favours the corpus 1986, which is kept; a look at the Deutsche Nationalbibliothek record for 'Fiasko', S. Fischer, Frankfurt am Main (inaccessible to automated fetches here), would close it."
+}

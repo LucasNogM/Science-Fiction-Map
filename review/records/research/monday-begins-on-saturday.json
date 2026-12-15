@@ -1,0 +1,56 @@
+{
+  "id": "monday-begins-on-saturday",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1965,
+        "found": 1964,
+        "source": { "label": "Википедия (ru), \"Понедельник начинается в субботу\"", "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%B2_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D1%83", "note": "The infobox gives first publication 1964: part one appeared as 'Sueta vokrug divana' in the almanac Fantastika, 1964 god (Molodaya Gvardiya), and the opening of part two in Iskatel' 1964, no. 6. The complete book is 1965 (SFE, Detskaia literatura). Whether a part published in an almanac counts as the first instalment is for the reviewer; if it does, year becomes 1964 and bookYear 1965." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Part one appeared first, as \"Sueta vokrug divana: Skazka dlya nauchnykh rabotnikov mladshego vozrasta\", in the almanac Fantastika, 1964 god (Molodaya Gvardiya, 1964), and the opening of part two in the magazine Iskatel' (1964, no. 6). The complete three-part text was published as a book by Detskaya Literatura, Moscow, in 1965, illustrated by Yevgeny Migunov.",
+  "firstEdition": { "publisher": "Detskaya Literatura", "place": "Moscow", "year": 1965 },
+  "authors": [
+    { "id": "arkady-strugatsky", "name": "Arkady Strugatsky", "nameOriginal": "Аркадий Натанович Стругацкий", "born": 1925, "died": 1991, "country": "RU", "gender": "man" },
+    { "id": "boris-strugatsky", "name": "Boris Strugatsky", "nameOriginal": "Борис Натанович Стругацкий", "born": 1933, "died": 2012, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the summer of 1962 Aleksandr Privalov, a Leningrad programmer on holiday in the north, gives a lift to two young men and is lodged for the night in a museum, a hut on chicken legs kept by the witch Naina Kievna. A talking cat, a wish-granting pike, an inexhaustible coin and a vanishing sofa, which turns out to be a translator of reality, lead him into the Research Institute of Sorcery and Wizardry (NIIChaVo) of the town of Solovets, where magic is studied as science; he joins as head of its computing centre. On New Year's Eve, on duty, he finds the staff working through the holiday, since for them Monday begins on Saturday, and watches the demagogue Professor Vybegallo unveil his models of the consumer: one eats until it bursts, and the 'fully satisfied' man, who would swallow the universe, is destroyed by a genie in a bottle. In April 1963 Privalov is sent by a time machine into futures described in science fiction, and he and his friends solve the riddle of their director, Janus Nevstruev, two persons in one, one of whom lives backwards in time. The book closes with Privalov's own afterword correcting the authors.",
+  "readings": "The SFE places the book in the brothers' darker 'third phase' of 'Voltaire-style' fabulation, in which 'folktale motifs' are 'masterfully updated' and a dark picaresque carries the 'black and white Magic' of estranged scientific and social life; its sequel, Tale of the Troika, sharpens the attack on the 'scientifico-administrative' bureaucracy. Vsevolod Revich sees the magicians helpless before the administrative-command system; Yu. Kozlovsky calls Vybegallo, modelled chiefly on Lysenko, the only Soviet satire of a political demagogue; Roman Fainitsky finds both its utopia of free creative research and its satire of pseudoscience, bureaucracy and consumerism renewed after 1991; Tatyana Chernysheva values its play of science and fairy tale. The attitude is buoyantly hopeful about science as a vocation and comic, not alarmed, in mocking the careerists and consumers who betray it.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Strugatski, Arkady\"", "url": "https://sf-encyclopedia.com/entry/strugatski_arkady" },
+    { "label": "Википедия (ru), \"Понедельник начинается в субботу\"", "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%B2_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D1%83", "note": "Publication history, plot of the three parts, critics, allusions and prototypes." },
+    { "label": "Wikipedia (en), \"Monday Begins on Saturday\"", "url": "https://en.wikipedia.org/wiki/Monday_Begins_on_Saturday" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9F%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%B2_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D1%83.jpg",
+    "edition": "Detskaya Literatura, Moscow, 1965, cover by Yevgeny Migunov",
+    "isFirstEdition": true,
+    "notes": "Non-free file hosted locally on the Russian Wikipedia (fair use, source lib.rus.ec), so a 'citation' cover. The file page calls it the first edition but gives 1964 as its creation date; the infobox caption reads 'Обложка первого отдельного издания'. The artist is not named on the file page; the SFE credits the 1965 hardback to Yevgeniy Migunov. The English Wikipedia infobox (File:MondayBeginsOnSaturday.jpg) is also captioned 'Cover of the first edition', local and non-free. Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "A Connecticut Yankee in King Arthur's Court (Mark Twain, 1889)",
+      "corpusId": "a-connecticut-yankee-in-king-arthurs-court",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "оттолкнувшись от сатирического изображения этого персонажа в романе Марка Твена",
+      "source": { "label": "Википедия (ru), \"Понедельник начинается в субботу\"", "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%B2_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D1%83", "note": "The parody Merlin is built on Twain's satirical portrait of the character, and his story of the sword retells the version in Twain's novel. The section on allusions is tagged as lacking sources." }
+    },
+    {
+      "work": "Tale of the Troika (Arkady and Boris Strugatsky, 1968)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Продолжением повести, связанным с ней персонажами, стала",
+      "source": { "label": "Википедия (ru), \"Понедельник начинается в субботу\"", "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D0%B5%D1%82%D1%81%D1%8F_%D0%B2_%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D1%83", "note": "The sentence continues with 'Сказка о Тройке'. The SFE also calls Skazka o troike (magazine 1968, book 1972) the sequel." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (Moscow: Detskaia literatura, 1965) and both Wikipedias, except for the 1964 partial pre-publication recorded as a correction. Format: the Russian sources call it a 'povest'' in three stories, but at about two hundred pages it is over 40,000 words, so 'novel' stands. Part three parodies stock tropes of Soviet and foreign sf; the Russian Wikipedia names among its targets Kolpakov's 'Griada' (1960), Berdnyk's 'Puti titanov', Kazantsev's 'Vnuki Marsa' and, as one of two possible sources for one detail, Adamov's 'Tayna dvukh okeanov' (corpus id the-secret-of-two-oceans) and 'Pobediteli nedr'; these were not recorded as leads because the attribution to Adamov is tentative and the section is unsourced. The title came from a prank about a non-existent Hemingway book (Boris Strugatsky). Censorship changes (Malyuta Skuratov, ZIM/ZIL) were reversed in the 1992 edition. Arkady Strugatsky was born in Batumi (Georgia) but is associated with Russia. No awards: SFADB lists none for Arkady Strugatsky."
+}

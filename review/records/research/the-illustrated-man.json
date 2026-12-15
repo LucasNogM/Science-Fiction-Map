@@ -1,0 +1,33 @@
+{
+  "id": "the-illustrated-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published by Doubleday, Garden City, New York, in 1951 (reviewed in The New York Times in February 1951): eighteen stories, seventeen of them previously printed elsewhere, linked by a new prologue and epilogue. The British edition (Rupert Hart-Davis, London, 1952) dropped four stories and added two.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1951 },
+  "authors": [
+    { "id": "ray-bradbury", "name": "Ray Bradbury", "nameOriginal": null, "born": 1920, "died": 2012, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "International Fantasy Award", "category": "Fiction", "year": 1952, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ray Bradbury", "url": "https://www.sfadb.com/Ray_Bradbury" }, "note": "sfadb 'nomination'." }
+  ],
+  "synopsis": "On a September walk through Wisconsin, the narrator meets a drifter whose whole body is covered with illustrations, made, he says, by a woman from the future; he loses every job because the pictures move and frighten people. That night, as the man sleeps, the illustrations come alive and tell eighteen stories of possible futures: children who let the lions of their electronic nursery devour their parents ('The Veldt'); astronauts drifting apart after their ship bursts ('Kaleidoscope'); Black settlers on Mars who meet the white survivors of a ruined Earth and choose not to repeat their oppression ('The Other Foot'); a family spending Earth's last night quietly ('The Last Night of the World'); the characters of banned fantasy books dying on Mars as the last copies burn ('The Exiles'); children who help Martians invade ('Zero Hour'); a poor father who gives his children a simulated rocket flight ('The Rocket'). A blank patch on the man's back, he warns, shows each viewer's own future. At dawn the narrator looks into it, sees the Illustrated Man strangling him, and, as the man stirs, runs toward the next town without looking back.",
+  "readings": "The SFE places the book at the start of Bradbury's 'vintage years', whose collections 'are certainly superior to those he produced later', and describes its frame of 'magical tattoos which, springing from the body of the protagonist, become living stories'. Wikipedia identifies its recurring theme as 'the conflict of the cold mechanics of technology and the psychology of people', and the German Wikipedia sees it as a turn from technical description to a poetic science fiction, with 'The Other Foot' as a story about racism. Reviewers in 1951 were divided on the whole: Villiers Gerson praised its 'three-dimensional people', while Anthony Boucher and J. Francis McComas found the frame 'markedly ineffective' and the selection 'less than wisely chosen', though the best stories stood in 'the finest traditions in imaginative fiction'. Its stories are mostly cautionary, wary of machines, war and conformity, with moments of tenderness.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bradbury, Ray\"", "url": "https://sf-encyclopedia.com/entry/bradbury_ray" },
+    { "label": "Wikipedia, The Illustrated Man", "url": "https://en.wikipedia.org/wiki/The_Illustrated_Man", "note": "Contents, frame, reception by Gerson and by Boucher and McComas, adaptations." },
+    { "label": "Wikipedia (German), Der illustrierte Mann", "url": "https://de.wikipedia.org/wiki/Der_illustrierte_Mann", "note": "Frame story and summaries of all eighteen stories." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Illustrated_Man_(1951)_1st_edition_front_cover.jpg",
+    "edition": "Doubleday, Garden City, New York, 1951, jacket by Sydney Butchkes",
+    "isFirstEdition": true,
+    "notes": "On Commons, tagged public domain in the US because the jacket was published without a copyright notice; source Heritage Auctions (HA.com); the infobox image of the English Wikipedia article, captioned 'Dust jacket from the first edition', and used on six other Wikipedias. The SFE bibliography also credits the jacket to Butchkes."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and contents agree in the SFE and Wikipedia; sfadb gives the International Fantasy Award nomination. Doubt: the synopsis's last sentences (the blank patch that shows the viewer's future, and the narrator seeing his own murder in it and running away) come from the book's epilogue as generally known; none of the sources fetched (Wikipedia in English, German and Spanish, the SFE) describes the epilogue, and study-guide pages that might confirm it were blocked. Wikipedia names songs (Elton John's 'Rocket Man') and the film Dark Star as inspired by individual stories; these are not literary works and are not recorded as leads. The SFE dates Jack Smight's film 1968; it was released in 1969."
+}

@@ -1,0 +1,75 @@
+{
+  "id": "dhalgren",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Books, New York, in January 1975 (some copies reached shops in early December 1974), 879 pages, with a cover by Dean Ellis; it was not serialized. A sixth Bantam printing (1977) corrected errors, and the Gregg Press hardcover and later editions carried further corrections.",
+  "firstEdition": { "publisher": "Bantam Books", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "samuel-r-delany", "name": "Samuel R. Delany", "nameOriginal": null, "born": 1942, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Nebula Award",
+      "category": "Novel",
+      "year": 1976,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Samuel R. Delany\"", "url": "https://www.sfadb.com/Samuel_R_Delany" }
+    },
+    {
+      "award": "Locus Award",
+      "category": "Novel",
+      "year": 1976,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Samuel R. Delany\"", "url": "https://www.sfadb.com/Samuel_R_Delany" },
+      "note": "5th place in the Locus poll."
+    },
+    {
+      "award": "Gaylactic Spectrum Award",
+      "category": "Hall of Fame",
+      "year": 2002,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Samuel R. Delany\"", "url": "https://www.sfadb.com/Samuel_R_Delany" },
+      "note": "Hall of Fame induction of the novel."
+    },
+    {
+      "award": "Seiun Award",
+      "category": "Translated Novel",
+      "year": 2012,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Samuel R. Delany\"", "url": "https://www.sfadb.com/Samuel_R_Delany" },
+      "note": "Nominated for the Japanese translation."
+    }
+  ],
+  "synopsis": "A young drifter who cannot remember his name, wearing one shoe, meets a woman in a forest who turns into a tree, finds an 'optic chain' of prisms and mirrors in a cave, and walks across the bridge into Bellona, a Midwestern city cut off from the rest of the United States by an unexplained catastrophe. There radio and telephones are dead, buildings burn without burning down, streets shift, two moons appear and a swollen sun rises. The engineer Tak Loufer names him the Kid. He finds a notebook whose first lines repeat the novel's opening, takes Lanya Colson as lover and later the boy Denny into a lasting trio, and fills the notebook with poems that the publisher Roger Calkins prints as Brass Orchids. He becomes the accidental leader of the Scorpions, a gang hidden behind holographic projections, and witnesses the death of Bobby Richards in a lift shaft. A party at Calkins's estate mixes the gang with the city's remaining notables. The last chapter, a fragmented journal, mirrors his arrival: as a woman enters the city repeating his first words, the Kid leaves Bellona, and the final unfinished sentence loops back into the first.",
+  "readings": "The SFE calls Dhalgren 'a consciously Modernist book, primarily about the possibilities and difficulties of a youth culture' in a violent, nihilist city 'where order has fled', and partly about being a writer: the Kid writes a book that might be Dhalgren itself. Delany describes it as a circular text with multiple entry points, deliberately leaving the Kid's sanity and the city's catastrophe unexplained so as not to halt its play of signs. Reception split the field: Theodore Sturgeon called it 'the very best ever to come out of the science fiction field', Harlan Ellison gave up after 361 pages, and Jeffrey Allen Tucker counts most contemporary genre reviews as hostile. Elizabeth Hand called it a 'Joycean tour-de-force', William Gibson 'a riddle that was never meant to be solved', and Rob Turner (2023) reads it as a key work of postmodern metafiction.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Delany, Samuel R\"", "url": "https://sf-encyclopedia.com/entry/delany_samuel_r" },
+    { "label": "Wikipedia, \"Dhalgren\"", "url": "https://en.wikipedia.org/wiki/Dhalgren" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Dhalgren-bantam-cover.jpg",
+    "edition": "Bantam Books, New York, 1975 (paperback original; cover art by Dean Ellis)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. No Dhalgren cover found on Wikimedia Commons. The file page names the 1975 Bantam edition but not the printing; the 1977 sixth printing kept the same Dean Ellis cover, so a later printing cannot be ruled out. Artist credit from Wikipedia and the SFE checklist ('pb/Dean Ellis'), not from the file page."
+  },
+  "relationLeads": [
+    {
+      "work": "The Instruction Manual (John Ashbery, 1956)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Delany has cited poets W. H. Auden, Rainer Maria Rilke, and Paul Valéry as influences on the book [...] John Ashbery's poem 'The Instruction Manual'.",
+      "source": {
+        "label": "Wikipedia, \"Dhalgren\"",
+        "url": "https://en.wikipedia.org/wiki/Dhalgren",
+        "note": "Influences section, citing K. Leslie Steiner [Delany], 'Some Remarks toward a Reading of Dhalgren', in The Straits of Messina (Serconia Press, 1989). The quote joins two fragments of one passage; the poem is a lead of low weight for an SF map."
+      }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE checklist (New York: Bantam Books, 1975) and Wikipedia (Bantam paperback, January 1975, some copies in shops December 1974). The SFE says it sold 'nearly a million copies in the USA alone'; Wikipedia says just over a million. Wikipedia compares the book to Joyce's Ulysses and its looping ending to Finnegans Wake, but as comparisons, not as stated influence, so they are not recorded as leads. The Gaylactic Spectrum Hall of Fame is recorded as an award to the work, as sfadb lists it under the title. Delany is living as far as the sources show (died null)."
+}

@@ -1,0 +1,43 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-makropulos-affair",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "longevity-immortality",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "mortality",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped good-society (A); kept identity (A, C); dropped scientific-responsibility (A); kept inequality-class (B, C); dropped alienation (B); kept love-desire (B, C)"
+    }
+  ]
+}

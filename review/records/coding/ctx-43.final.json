@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "natural-histories",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "organized-science",
+          "mode": "satirizes"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "artificial-life",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 1
+        },
+        {
+          "code": "art-culture",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept organized-science (A, C); kept social-engineering (A, B); dropped extraordinary-invention (B); dropped simulated-reality (C); kept art-culture (A, C); dropped memory (A); kept media-consumerism (B, C); dropped labor-automation (B)"
+    }
+  ]
+}

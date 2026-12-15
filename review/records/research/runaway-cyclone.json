@@ -1,0 +1,43 @@
+{
+  "id": "runaway-cyclone",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "other",
+  "firstPublication": "Written in 1896 as an entry to the Kuntalin Puraskar, a short-story competition run by the hair-oil maker Hemendramohan Bose that required entries to feature his Kuntalin oil; it won the first prize as \"Niruddesher Kahini\" (The Story of the Missing One), a bilingual text with the narrative in Bangla and the scientific matter in English. Bose rewrote it entirely in Bangla as \"Palatak Tufan\" (Runaway Cyclone) for his essay collection Abyakta (Calcutta, 1921).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "jagadish-chandra-bose", "name": "Jagadish Chandra Bose", "nameOriginal": "জগদীশ চন্দ্র বসু", "born": 1858, "died": 1937, "country": "IN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Kuntalin Puraskar", "category": "Short story", "year": 1896, "result": "winner", "source": { "label": "Strange Horizons, Anil Menon and Vandana Singh, introduction to \"Runaway Cyclone\" and \"Sheesha Ghat\" (30 September 2013)", "url": "https://strangehorizons.com/wordpress/fiction/introduction-to-runaway-cyclone-and-sheesha-ghat/" }, "note": "A commercial story competition run by Hemendramohan Bose, maker of Kuntalin hair oil; Bose was its first winner. Also reported by Gautham Shenoy (FactorDaily, 2016) and the English Wikipedia's Bengali science fiction article. The reviewer should judge whether a sponsor's contest counts as an award." }
+  ],
+  "synopsis": "Calcutta's newspapers print escalating warnings from the meteorological office: a great cyclone is about to strike the city. On 1 October the sky darkens, then clears; the storm never arrives and cannot be traced. The press mocks the meteorologists and the cost of their instruments, and learned journals propose theories, from an invisible comet to a German professor's paper on gravity and radium. Then the narrator reveals that only he knows the truth. Ill, he had sailed for Ceylon on the day of the first forecast; his young daughter, teasing him about his thinning hair, had packed a bottle of hair oil and told him to use it daily. On 1 October his ship met the cyclone at sea; a wave tore away the mast and lifeboat, and, facing death, he remembered that oil calms rough water. He flung the bottle at a towering wave: at once the sea grew still, the wind dropped and the sun came out. This, he concludes, is why the cyclone never reached Calcutta, and he wonders how many thousands one bottle of hair oil saved.",
+  "readings": "The SFE's Bengal entry calls it the most significant work of Bangla sf in its formative stage and a 'highly subversive attack on colonial repression', and says Bose 'founded the genre'. Anil Menon and Vandana Singh read the 1896 text as tongue-in-cheek and scientifically grounded, mocking the press and the colonial scientific establishment and anticipating the 'butterfly effect' some 56 years before Bradbury's 'A Sound of Thunder'; the 1921 revision, they argue, gives the oil a magical origin, drops the imperial references and undoes much of the original's achievement, revealing 'something of the colonial psyche and its conflicts'. Christin Hoene (2020) reads Bose's fiction through the anticolonial politics of science. The attitude is playful and confident in science, satirical toward colonial authority, and ends in comic triumph.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bengal\"", "url": "https://sf-encyclopedia.com/entry/bengal" },
+    { "label": "Strange Horizons, Anil Menon and Vandana Singh, introduction to \"Runaway Cyclone\" and \"Sheesha Ghat\" (30 September 2013)", "url": "https://strangehorizons.com/wordpress/fiction/introduction-to-runaway-cyclone-and-sheesha-ghat/" },
+    { "label": "Strange Horizons, \"Runaway Cyclone\", trans. Bodhisattva Chattopadhyay (2013)", "url": "https://strangehorizons.com/wordpress/fiction/runaway-cyclone/", "note": "English adaptation of the 1921 text with notes on the 1896 version; used for the plot and ending." },
+    { "label": "FactorDaily, Gautham Shenoy, \"What's Jagadish Chandra Bose and his hair oil doing in a sci-fi column?\" (2 December 2016)", "url": "https://archive.factordaily.com/jc-bose-science-fiction-new-worlds-weekly/", "note": "Plot of the 1896 version, the Reuters warning, and the 'first Indian sf' debate." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:%E0%A6%85%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%A4.djvu",
+    "edition": "Abyakta, Bangiya Bijnan Parishad, Kolkata, 1957 (scan of the whole book, 218 pages)",
+    "isFirstEdition": false,
+    "notes": "Weak candidate. No image of the 1896 first printing (the venue of which is not established) or of the 1921 first edition of Abyakta was found on Commons, the English or the Bengali Wikipedia. Commons holds a DjVu scan of a 1957 Abyakta edition (category 'Avyakta'), whose title page could be extracted; it carries the revised 1921 text, not the 1896 story. Tagged public domain (author died 1937), though the US pre-1931 rationale does not fit a 1957 printing. The other files in the category are tiny title-page ornaments and a photo of Bose. The reviewer may prefer null."
+  },
+  "relationLeads": [
+    {
+      "work": "Palatak Tufan (Jagadish Chandra Bose, 1921)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "significantly expanded, altered and appended to Abyakto (coll 1921)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Bengal\"", "url": "https://sf-encyclopedia.com/entry/bengal", "note": "The author's own revision under a new title, the version translated as 'Runaway Cyclone'; Menon and Singh say it 'undid most of the original's achievements'. It is the same work in the corpus, so the reviewer may prefer to keep this in notes only." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year 1896, author and title agree in the SFE Bengal entry, Strange Horizons and FactorDaily, but how and where the 1896 text was first printed is not established: no source names the prize volume or periodical (the Kuntalin prize stories were reportedly printed by the sponsor, unverified); a 2008 Cambridge news item dates the writing to 1898. The English title 'Runaway Cyclone' belongs to the 1921 version ('Palatak Tufan'); the SFE and English Wikipedia render that title 'Runaway Sea-Storm'. Abyakta is dated 1921 in the SFE and 1922 in the English Wikipedia's publication list. The 1896 text also carried a Reuters agent's warning that 'the capital of our Indian Empire is in danger' and a closing scientific passage, both dropped in 1921. 'First Indian sf story' is disputed: Hemlal Dutta's 'Rahasya' (1882) and Jagadananda Ray's 'Shukra Bhraman' are earlier candidates. Not recorded as a lead: the sources contrast the story with Bradbury's 'A Sound of Thunder' (1952) only as a later independent treatment of the butterfly effect. Bose was born in Mymensingh (now Bangladesh); country IN as the country he is chiefly associated with."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "foundations-edge",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday, Garden City, New York, in June 1982, with a cover by Joe Caroff, as the fourth Foundation book, written some thirty years after the original trilogy. It was Asimov's first novel on the New York Times best-seller list.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1982 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1983, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1983, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1983, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "Wikipedia dates it as the 1982 Nebula, the year of eligibility; presented in 1983." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1983, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "2nd place in a reader poll without a shortlist." }
+  ],
+  "synopsis": "Five centuries after the Foundation's founding, Golan Trevize, a councilman of Terminus, insists that the Second Foundation still exists and secretly steers the Seldon Plan. Mayor Harla Branno arrests him and sends him into space with the historian Janov Pelorat, who is searching for legendary Earth, as a lure to draw the Second Foundation out. On Trantor, the Second Foundationer Stor Gendibal finds minds altered by a power stronger than his own and follows Trevize with the farm woman Sura Novi. Trevize reaches Gaia, a world whose people, creatures and rocks share one group mind, and Pelorat falls in love with the Gaian Bliss. Branno's warship and Gendibal meet at Gaia and lock in a stalemate, and Novi reveals herself as Gaia's agent. Gaia explains that Trevize, whose intuition is always right, was brought there to choose the galaxy's future: the First Foundation's physical power, the Second's mental rule, or Galaxia, a galaxy-wide Gaia. He chooses Gaia, which adjusts Branno's and Gendibal's minds so each believes it has won. Troubled that all records of Earth have been erased, Trevize resolves to find Earth.",
+  "readings": "The SFE places the novel in Asimov's 'ambitious attempt to amalgamate the Robot and Foundation sequences' in the 1980s; it says these long books 'sold enormously well' but 'disappointed some readers' by 'the ponderousness of the action' and their 'logorrheic talking-head protagonists'. David Langford likewise found 'endless pages of grey dialogue' boring and faulted the sequel for abandoning the trilogy's goal of a peaceful Second Empire, while Kirkus Reviews called it 'a grandmasterly performance'. The book's question is how humanity should be governed: by force, by a hidden psychohistorical elite, or by a collective mind that merges every individual. Its answer is cautious rather than triumphant: Trevize trusts an intuition he cannot explain and, by Wikipedia's account, picks Gaia because it is the only choice he could undo.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac", "note": "Doubleday, Garden City, New York, 1982, cover by Joe Caroff; the Robot/Foundation amalgamation and the critical judgement of the 1980s novels." },
+    { "label": "Wikipedia (en), \"Foundation's Edge\"", "url": "https://en.wikipedia.org/wiki/Foundation%27s_Edge", "note": "Plot, publication month, bestseller status, reviews (Kirkus, Lee Michaels, Langford)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:IsaacAsimov_Foundation'sEdge.jpg",
+    "edition": "Doubleday, Garden City, New York, 1982, hardcover, cover by Joe Caroff",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the '1982 Doubleday first edition hardcover' and captioned 'Cover of first edition (hardcover)' in the infobox. The file page names no artist; Joe Caroff is credited by Wikipedia's infobox and the SFE. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Second Foundation (Isaac Asimov, 1953)",
+      "corpusId": "second-foundation",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Preceded by: Second Foundation",
+      "source": { "label": "Wikipedia (en), \"Foundation's Edge\"", "url": "https://en.wikipedia.org/wiki/Foundation%27s_Edge", "note": "Infobox; the article calls it 'the fourth book in the Foundation Series', 'written more than thirty years after the stories of the original Foundation trilogy'." }
+    },
+    {
+      "work": "Foundation and Earth (Isaac Asimov, 1986)",
+      "corpusId": "foundation-and-earth",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Followed by: Foundation and Earth",
+      "source": { "label": "Wikipedia (en), \"Foundation's Edge\"", "url": "https://en.wikipedia.org/wiki/Foundation%27s_Edge", "note": "Infobox; the novel ends with Trevize setting out to find Earth." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (Doubleday, Garden City, New York, 1982) and Wikipedia (Doubleday, June 1982). Asimov was born in Petrovichi, then in Soviet Russia, but is chiefly associated with the United States, hence US. The SFE's account of the robot plot behind the Empire concerns the merged Robot/Foundation series as a whole, not this novel's text, so no lead to the Robot novels is recorded."
+}

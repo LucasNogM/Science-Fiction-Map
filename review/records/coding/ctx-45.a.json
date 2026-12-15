@@ -1,0 +1,194 @@
+{
+  "coder": "ctx-45 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "ukiut-300-ngornerat",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alternative-society", "mode": "conventional" }],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from the setting only: no source read (Thomsen's abstract, Danish Wikipedia, Lex) gives the crime plot or the ending, so horizon stays 0 and justice-vengeance rests on the one line that it is a crime novel. Society and novum at +1 rather than +2 (Thomsen reads the modernised, Denmark-moulded Greenland of 2021 as wholeheartedly embraced, but the full text was not read); mode conventional because the anniversary-future utopia frame was established by 1931."
+    },
+    {
+      "id": "the-newest-voyage",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The lunar natural-law utopia of elders and equals is offered as an ideal (+2), but the closing praise of Catherine II's written legislation qualifies it as a golden-age model rather than a programme, so novum +1 and horizon +1 (the ending looks to Russia's lawmaking with hope). The eagle-winged crate flight follows the Godwin-Cyrano lunar-voyage convention; space-travel is kept second because the flight itself (air giving out, the ether) is described, not just used as a backdrop. Kvalboko's account of Earth's horrors gives human-nature (humankind judged by an outsider)."
+    },
+    {
+      "id": "plutonia",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "unexplored-earth", "mode": "conventional" }],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode conventional: the Symmes hollow Earth with surviving prehistoric fauna follows Verne and Doyle; the geologist's ordering of the river journey through ever older epochs is didactic rather than a rethinking of the idea (develops is the other reading). Horizon -1: the First World War seizes the ship, the collections are lost, members die at the front and Trukhanov gives up hope of returning; the inner world itself is presented with wonder (+1)."
+    },
+    {
+      "id": "the-solar-machine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "labor-automation", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No code covers post-scarcity technologies that abolish want, such as synthetic or free food (here helionite turns grass into 'solar bread' and ends the need to work). Coded environmental-engineering because the machine harnesses sunlight; a novum code for abundance or post-scarcity technology, or a wider environmental-engineering definition naming food synthesis, would fit better."
+      ],
+      "notes": "Society -1: Germany bought by the banker Mertens is unjust without being a totalizing dystopia; the Free Union of Creative Labour appears only at the end. The machine first brings collapse, then free work by choice, so novum +1 and horizon +1 (hope at a cost) rather than +2. Critics split on genre (Zerov: utopia; Syvachenko: anti-utopia; Biletskyi: not utopian), which is why good-society is central; not marked ambivalent, as the split is in the reception, not a design the sources attribute to the work."
+    },
+    {
+      "id": "explosion",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "An essay-hypothesis cast as a story: researchers trek through the taiga and conclude that a nuclear-powered alien craft (from Venus, per one Fantlab reviewer) blew up over Tunguska, by analogy with Hiroshima. Mode develops for alien-contact: the Tunguska-spaceship idea predates it (Repp 1930, Semenov 1937), but this story gave it the form later taken up (Lem, Soviet ufology), so originates is arguable. The final scenes and the role of the Black shamaness are not described in the sources (Fantlab tags the story with racism without explanation), so race-racism is not coded and the stance stays neutral, with horizon 0; the craft exploding over empty taiga and sparing people is the only hint of the visitors' character."
+    },
+    {
+      "id": "prisoners-of-power",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The towers' mind-controlling radiation (read by critics as state propaganda and television) is the main novum; alien-contact stands for the progressor theme, Earth's covert intervention on Saraksh, which the ending turns into a conflict between Max's direct action and Sikorski's plan (hence heroism-leadership and a light colonialism-empire). Horizon 0 rather than +1: the Centre is destroyed and Max stays to stop the towers being rebuilt, but Sikorski's reproach leaves the outcome open, and a 1969 critic read the book as showing manipulation as unstoppable."
+    },
+    {
+      "id": "humans-as-gods",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The arc runs from war with the Destroyers to contact with the indifferent Ramirs, ending on contact moving 'from rejection to friendliness', so alien-contact leads; the communist Earth of the Communist Era is offered as a bright model (+2), set by Snegov against Western sf's monster-filled futures. Snegov called it a soft parody of space opera and of biblical texts, but the sources read it as an ambitious utopia, so the space-opera frame is coded conventional rather than satirizes (religion-faith 1 for the biblical parody). Horizon +1 rather than +2 because the hopeful ending is paid for by Eli's son's death and lost comrades."
+    },
+    {
+      "id": "omon-ra",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "space-travel", "mode": "satirizes" },
+        { "code": "simulated-reality", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with the satire boundary: the 'unmanned' Moon mission is a lethal hoax staged in a metro tunnel, and the speculation serves the satire of Soviet heroic myth (the SFE calls it barely sf). The constructed Moon is coded simulated-reality as a reality built for the protagonist, though low-tech (plasticine, 'macaroni stars'). Novum -1 rather than -2: the book mocks the state's spaceflight glory, not Omon's dream of leaving Earth; horizon 0 because Omon survives and surfaces in the metro with nothing resolved beyond the illusion's collapse."
+    },
+    {
+      "id": "a-journal-of-forty-eight-hours-of-the-year-1945",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alternative-society", "mode": "conventional" }],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "The work's only departure from reality is a political future: British rule persisting into 1945 and a rising against it, with no new technology. alternative-society is the nearest code; a code for future history or political prophecy (a future-dated chronicle of events, distinct from a designed social order) would fit such early future-histories better."
+      ],
+      "notes": "Gate 1 kept in, as a future-dated political extrapolation like the invasion tales, though Kalpabiswa argues it is a first step toward sf rather than sf (a reviewer may prefer boundary, other). Society -2: Calcutta under 'Lord Fell Butcher' and 'Colonel John Blood-Thirsty' is brutal colonial rule, central to the story; novum -1 because the speculative future holds both that tyranny and the rising. Horizon -1: the rebellion fails (Roy; the two-page transcription stops earlier and the manner of failure is unknown), yet the narrator says it would have spread to every city 'had it only had time to perfect its machinations'."
+    },
+    {
+      "id": "shukra-bhraman",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Dream frame, which by the protocol does not make it a boundary case; the passage to Venus is unexplained, not magical. Mode develops for alien-worlds because the SFE reads it as a Spencerian fable in which the dark side's ape-like beings and the lit side's more advanced Venusians stage evolution by environment. race-racism 1 rests only on Kalpabiswa's suggestion that the two kinds of Venusian may figure Africa and the West; cosmic-meaning 1 on its Hindu spiritualism and cosmic consciousness. Horizon 0: the dream ends on lingering doubt, with no outcome to judge."
+    }
+  ]
+}

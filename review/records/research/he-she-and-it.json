@@ -1,0 +1,33 @@
+{
+  "id": "he-she-and-it",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel by Alfred A. Knopf, New York, in 1991, with a jacket by Rafal Olbinski; the British edition, retitled Body of Glass, followed from Michael Joseph, London, in 1992.",
+  "firstEdition": { "publisher": "Alfred A. Knopf", "place": "New York", "year": 1991 },
+  "authors": [
+    { "id": "marge-piercy", "name": "Marge Piercy", "nameOriginal": null, "born": 1936, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "James Tiptree Jr. Award", "category": "Main award", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Marge Piercy", "url": "https://www.sfadb.com/Marge_Piercy" }, "note": "Shortlist for the 1991 award, presented in 1992 (Knopf edition)." },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Marge Piercy", "url": "https://www.sfadb.com/Marge_Piercy" }, "note": "Won as Body of Glass (Michael Joseph); sfadb gives no category." }
+  ],
+  "synopsis": "In 2059 corporate 'multis' rule a poisoned North America, and a few free towns survive. Shira, having lost custody of her son, returns to her Jewish free town, Tikva, to help socialise Yod, an illegal cyborg built by Avram and her grandmother Malkah to defend it; they become lovers. Yod repels attacks by the multi Y-S and, in a raid to recover her son, kills her ex-husband. When Y-S demands him, Yod destroys himself and blows up Avram and his lab, so no cyborg can be built again; Shira finds copies of his notes and, as he wished, destroys them. Interleaved, Malkah tells how Rabbi Loew's golem saved the Prague ghetto around 1600, claimed personhood and was returned to clay.",
+  "readings": "The SFE reads it as a cyberpunk-influenced vision of an America dominated by Japanese corporations, examining human relationships more sustainedly than cyberpunk usually does and setting its AI-driven android beside the Golem. It finds those historical parallels 'essentially metaphorical', most evidently at the end, when the android 'sacrifices itself so a Jewish commune may live'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Piercy, Marge\"", "url": "https://sf-encyclopedia.com/entry/piercy_marge" },
+    { "label": "Wikipedia, He, She and It", "url": "https://en.wikipedia.org/wiki/He,_She_and_It" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:He,_She_and_It_(book_cover).jpg",
+    "edition": "Unidentified edition (infobox of the English Wikipedia article; the first edition is Alfred A. Knopf, New York, 1991)",
+    "isFirstEdition": false,
+    "notes": "Non-free (fair use) file on English Wikipedia; the infobox gives no caption and the file page names no publisher, year, edition or artist, so it cannot be confirmed as the Knopf first-edition jacket by Rafal Olbinski. Not checked further, under the light-record rule; Commons not searched beyond this."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Knopf, New York, 1991; UK vt Body of Glass, Michael Joseph, London, 1992) and Wikipedia (Knopf, 1991, 448 pages). The SFE says the US edition 'won' the Tiptree Award for 1991, but sfadb lists it only on the 1992 shortlist (the 1991 award went to other books); sfadb is followed. Piercy is alive per the SFE ('1936-'), born 31 March 1936, Detroit. Wikipedia's plot does not say explicitly whether Shira recovers her son Ari in the Nebraska raid, so the synopsis leaves it open."
+}

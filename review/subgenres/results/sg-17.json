@@ -1,0 +1,285 @@
+{
+  "batch": "sg-17",
+  "works": [
+    {
+      "id": "the-adventures-of-mr-nicholas-wisdom",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Adventures of Mr. Nicholas Wisdom", "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Mr._Nicholas_Wisdom", "note": "\"the fictional island of Nipu\", a \"utopian society\"; Category: Utopian novels" }
+        }
+      ]
+    },
+    {
+      "id": "twenty-thousand-leagues",
+      "subgenres": [
+        {
+          "id": "extraordinary-voyage",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Twenty Thousand Leagues Under the Seas", "url": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas", "note": "infobox series \"Voyages extraordinaires\"; lead: \"a science fiction adventure novel\"" }
+        },
+        {
+          "id": "hard-sf",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Twenty Thousand Leagues Under the Seas", "url": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas", "note": "Category: Hard science fiction novels" }
+        }
+      ],
+      "doubt": "Hard SF rests only on a Wikipedia category; it is given for the novel's well-known technical and scientific exposition, not for strict rigour."
+    },
+    {
+      "id": "journey-to-the-land-of-israel",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Elhanan Leib Lewinsky", "url": "https://en.wikipedia.org/wiki/Elhanan_Leib_Lewinsky", "note": "\"utopian tale of a visit to a perfect, future Jewish state\"" }
+        }
+      ]
+    },
+    {
+      "id": "lisboa-no-ano-2000",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "CIUHCT: A cidade como espaço de utopia, desenvolvimento e sustentabilidade", "url": "https://ciuhct.org/divulgacao/exposicoes/cidade-como-espaco-de-utopia-desenvolvimento-e-sustentabilidade", "note": "\"três visões utópicas sobre a ligação de Lisboa a Almada\", among them \"o túnel do engenheiro Melo de Matos (1906)\"" }
+        }
+      ],
+      "doubt": "The exhibition page names the 1906 tunnel vision of Melo de Matos as utopian, not the text by its title; the fit itself is plain (a guided tour of the ideal Lisbon the country should have)."
+    },
+    {
+      "id": "beyond-the-planet-earth",
+      "subgenres": [
+        {
+          "id": "hard-sf",
+          "evidence": "inferred",
+          "reason": "Tsiolkovsky built the novel on his own spaceflight science, showing the design of the rocket, the flight, weightlessness and orbital habitats as a careful, didactic extrapolation."
+        },
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Marcin Pomarański, \"Konstantin Tsiolkovsky's heroic techno-utopia\" (CEEOL)", "url": "https://ceeol.com/search/article-detail?id=1016753", "note": "\"The scientist's utopian vision\"; humanity \"living in peace and universal harmony in space\"" }
+        }
+      ],
+      "doubt": "No English or Russian Wikipedia article opened; Fantlab's crowd classifier (https://fantlab.ru/work70956) lists \"«Твёрдая» научная фантастика | Утопия\", which supports both but is not counted as a source. Could also be read as a late extraordinary voyage (a rocket voyage to the Moon told for the knowledge it teaches); left out because it goes on to space colonisation."
+    },
+    {
+      "id": "a-record-of-nonchalant",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Angela Yiu, \"A New Map of Hell: Satō Haruo's Dystopian Fiction\", Japan Forum (2009)", "url": "https://cetapsrepository.letras.up.pt/items/1d8032f5-a26b-49cf-8d9d-0b04419ce364/full", "note": "article title \"Satō Haruo's Dystopian Fiction\"; the abstract shown in search results reads the 1929 story" }
+        }
+      ],
+      "doubt": "The repository page carries only the title; that the article treats this story comes from search-result abstracts, which also call it a pioneering Japanese dystopia (a stratified 29th-century city built on a prison model)."
+    },
+    {
+      "id": "war-with-the-newts",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: War with the Newts", "url": "https://en.wikipedia.org/wiki/War_with_the_Newts", "note": "\"a 1936 satirical science fiction novel\"; \"a dark satire\"; Category: Dystopian novels" }
+        },
+        {
+          "id": "apocalyptic",
+          "evidence": "inferred",
+          "reason": "The newts sink the continents and the novel ends \"with Earth's landmass one-fifth destroyed\" and human civilisation facing its end."
+        }
+      ],
+      "doubt": "Wikipedia also files it under Lost world novels (a surviving fossil species found in an isolated bay), but that holds only for the opening; left out. Čapek called it \"my utopian novel\"."
+    },
+    {
+      "id": "voyage-to-kazohinia",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Voyage to Kazohinia", "url": "https://en.wikipedia.org/wiki/Voyage_to_Kazohinia", "note": "\"Kazohinia is a utopia/dystopia modelled partly on Gulliver's Travels\"; infobox \"utopian fiction\"" }
+        },
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Voyage to Kazohinia", "url": "https://en.wikipedia.org/wiki/Voyage_to_Kazohinia", "note": "\"a utopia/dystopia\"; infobox \"Dystopian novel\"; Category: Dystopian novels" }
+        }
+      ],
+      "doubt": "The work's verdict is split: the rational Hin society is an ambiguous utopia the narrator rejects as inhuman, while the mad Behin society is a satirical dystopia of ours; both kept because the work shows both."
+    },
+    {
+      "id": "the-little-black-bag",
+      "subgenres": [],
+      "doubt": "The frame in 2450, a world of dull masses run by a bright minority, is dystopian, but it is only a frame for a story set in the present."
+    },
+    {
+      "id": "ceux-de-nulle-part",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipédia (fr): Ceux de nulle part", "url": "https://fr.wikipedia.org/wiki/Ceux_de_nulle_part", "note": "\"un roman de science-fiction (et plus précisément un space opera)\"; Catégorie: Roman de space opera" }
+        }
+      ],
+      "doubt": "The same article also calls it a \"planet opera\" because much of it is set on Ella, the Hiss world; not given, since the plot is a war across stars."
+    },
+    {
+      "id": "inter-ice-age-4",
+      "subgenres": [],
+      "doubt": "The melting ice caps that will drown the Earth and the gilled children bred for it suggest apocalyptic, but the deluge is forecast, not lived through; the novel is a conspiracy plot around a prediction machine."
+    },
+    {
+      "id": "the-man-in-the-high-castle",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Man in the High Castle", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle", "note": "Category: Dystopian novels" }
+        }
+      ],
+      "doubt": "Dystopia rests on a Wikipedia category only; the Axis-ruled world is a functioning oppressive order, but the novel dwells on everyday life in it rather than offering a warning extrapolated from trends. Alternate history comes from the novum code."
+    },
+    {
+      "id": "the-girl-who-leapt-through-time",
+      "subgenres": []
+    },
+    {
+      "id": "heart-of-a-dog",
+      "subgenres": [],
+      "doubt": "A satire of the early Soviet order, set in the Moscow of its day; not a future society, so not a dystopia."
+    },
+    {
+      "id": "mrs-frisby-and-the-rats-of-nimh",
+      "subgenres": []
+    },
+    {
+      "id": "the-girl-who-was-plugged-in",
+      "subgenres": [
+        {
+          "id": "cyberpunk",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: List of cyberpunk works", "url": "https://en.wikipedia.org/wiki/List_of_cyberpunk_works", "note": "listed under Print media, Novels: \"The Girl Who Was Plugged In (1973) by James Tiptree Jr.\"" }
+        }
+      ],
+      "doubt": "The story's own Wikipedia article does not call it cyberpunk; the fit (corporate power, a remotely operated body, a street girl's view) is plain, as a precursor."
+    },
+    {
+      "id": "children-of-dune",
+      "subgenres": [
+        {
+          "id": "planetary-romance",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Planetary romance", "url": "https://en.wikipedia.org/wiki/Planetary_romance", "note": "\"The Dune cycle by Frank Herbert (from 1963)—especially the early novels predominantly set on Arrakis—integrates\" hallmark planetary-romance elements" }
+        }
+      ],
+      "doubt": "The Dune cycle is also often called space opera, but this volume is set on Arrakis and turns on the planet's ecology."
+    },
+    {
+      "id": "kindred",
+      "subgenres": []
+    },
+    {
+      "id": "burning-chrome",
+      "subgenres": [
+        {
+          "id": "cyberpunk",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Burning Chrome", "url": "https://en.wikipedia.org/wiki/Burning_Chrome", "note": "infobox genre \"Cyberpunk\"; Category: Cyberpunk short stories" }
+        }
+      ]
+    },
+    {
+      "id": "always-coming-home",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Always Coming Home", "url": "https://en.wikipedia.org/wiki/Always_Coming_Home", "note": "Category: Utopian novels; Category: Solarpunk works" }
+        },
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Always Coming Home", "url": "https://en.wikipedia.org/wiki/Always_Coming_Home", "note": "\"The book's setting is a time so post-apocalyptic that no cultural source can remember the apocalypse\"; Category: American post-apocalyptic novels" }
+        }
+      ]
+    },
+    {
+      "id": "the-collected-stories-of-philip-k-dick",
+      "subgenres": [],
+      "doubt": "A complete collection of 118 stories spanning many subgenres; none dominates the whole."
+    },
+    {
+      "id": "santa-clara-poltergeist",
+      "subgenres": [
+        {
+          "id": "cyberpunk",
+          "evidence": "named",
+          "source": { "label": "The Encyclopedia of Science Fiction: Fawcett, Fausto (from search results)", "url": "https://sf-encyclopedia.com/entry/fawcett_fausto", "note": "search-result text, paraphrased, not a quotation: a futuristic tale around Copacabana mixing cyberpunk motifs with Afro-Brazilian religion, sex and psychic powers" }
+        }
+      ],
+      "doubt": "No Wikipedia article on the novel; Portuguese Wikipedia applies the label to the author (\"um grande expoente do rap rock e da literatura cyberpunk no Brasil\"), and the SFE wording was seen only as a search-result summary."
+    },
+    {
+      "id": "forward-the-foundation",
+      "subgenres": [],
+      "doubt": "The Foundation series is often called space opera, but this volume is political intrigue confined to Trantor, with no adventure among the stars."
+    },
+    {
+      "id": "starlight-1",
+      "subgenres": [],
+      "doubt": "An unthemed anthology of science fiction and fantasy; no Wikipedia article opened."
+    },
+    {
+      "id": "shadow-of-the-hegemon",
+      "subgenres": [
+        {
+          "id": "military-sf",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Military science fiction", "url": "https://en.wikipedia.org/wiki/Military_science_fiction", "note": "names the \"Ender's Game series by Orson Scott Card\"; the novel is filed in Category: Ender's Game series books" }
+        }
+      ],
+      "doubt": "The source names the series, not this volume; the novel is a geopolitical war on Earth led by Battle School strategists, so military SF holds but space opera, which the same sentence also implies, does not."
+    },
+    {
+      "id": "market-forces",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Market Forces", "url": "https://en.wikipedia.org/wiki/Market_Forces", "note": "\"It is a dystopian vision where large corporations constantly battle to rule entire countries using humans as pawns\"; Category: Dystopian novels" }
+        }
+      ],
+      "doubt": "Corporate power suggests cyberpunk, but no networks or altered bodies and no source calls it so; left out."
+    },
+    {
+      "id": "the-hunger-games",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Hunger Games (novel)", "url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(novel)", "note": "\"a 2008 dystopian young adult novel\"" }
+        },
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Hunger Games (novel)", "url": "https://en.wikipedia.org/wiki/The_Hunger_Games_(novel)", "note": "\"the future, post-apocalyptic nation of Panem in North America\"; Category: American post-apocalyptic novels" }
+        }
+      ]
+    },
+    {
+      "id": "lagoon",
+      "subgenres": [],
+      "doubt": "An Africanfuturist first-contact novel; the violence in Lagos is not a civilisation-scale collapse, and the closing utopian remaking of Nigeria is too brief to make it a utopia."
+    },
+    {
+      "id": "the-testaments",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Testaments", "url": "https://en.wikipedia.org/wiki/The_Testaments", "note": "infobox genre \"Dystopian fiction\"; Category: Dystopian novels" }
+        }
+      ]
+    }
+  ]
+}

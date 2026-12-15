@@ -1,0 +1,56 @@
+{
+  "id": "the-shockwave-rider",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Harper and Row, New York, in 1975, with a cover by Creston Ely and an author's introduction; it was not serialized.",
+  "firstEdition": { "publisher": "Harper and Row", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "john-brunner", "name": "John Brunner", "nameOriginal": null, "born": 1934, "died": 1995, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Locus Award",
+      "category": "Novel",
+      "year": 1976,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"John Brunner\"", "url": "https://www.sfadb.com/John_Brunner" },
+      "note": "2nd place in the Locus poll."
+    },
+    {
+      "award": "Ditmar Award",
+      "category": "International SF",
+      "year": 1976,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"John Brunner\"", "url": "https://www.sfadb.com/John_Brunner" }
+    }
+  ],
+  "synopsis": "In an early twenty-first-century United States run by a corrupt elite through a total data network, scarred by a Bay Area earthquake and splintered into restless 'subcults', Nick Haflinger is held at Tarnover, a secret government school that hunts and trains gifted children. Under interrogation by Paul Freeman, flashbacks tell how he fled Tarnover, disgusted that it treated people as things, and, able to reprogram the net from any phone, lived through a string of invented identities, among them a preacher and a systems rationalizer at the firm G2S. There he met Kate Lilleberg, who saw through him; they hid in Precipice, a utopian town of quake survivors that runs Hearing Aid, an anonymous confession line, which Nick shielded with a self-replicating 'tapeworm'. After a televised fight betrays him, Freeman, sickened by his own work, gives Nick access to the system, and Nick escapes with Kate. He then releases a new worm that pours the government's secrets into the network, freezes criminal accounts and redirects credit to the needy, and forges a countermand that stops a vindictive nuclear strike. The novel ends with a national computer plebiscite on abolishing poverty, asking the reader: 'Well, how did you vote?'",
+  "readings": "The SFE places the novel with The Jagged Orbit and The Sheep Look Up in 'a kind of thematic series of Dystopias', using reportage techniques for 'a world enmeshed in a Communications explosion'; it is famous for predicting the computer virus, 'here called a worm', and anticipates 'several concerns of Cyberpunk'. Wikipedia reads it against Nixon's fall and the Chilean coup, as a book of 1970s powerlessness in which the network knows people better than they know themselves and Toffler's future shock drives them into tribalism. Spider Robinson found its message sharp and timely but the story limping and the characters 'cut from cardboard'; Gerald Jonas thought its arbitrary social detail made 'the entire fictional edifice' collapse. Gary Zacharias notes that, unlike most dystopias, it ends in hope, with change through shared civic action.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john" },
+    { "label": "Wikipedia, \"The Shockwave Rider\"", "url": "https://en.wikipedia.org/wiki/The_Shockwave_Rider" },
+    { "label": "Gary Zacharias, \"The Shockwave Rider by John Brunner\", EBSCO Research Starters (2019)", "url": "https://ebsco.com/research-starters/history/shockwave-rider-john-brunner" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheShockwaveRider(1stEd).jpg",
+    "edition": "Harper and Row, New York, 1975 (first edition hardcover; cover art by Creston Ely)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. Nothing found on Wikimedia Commons. The file page identifies it as the first-edition hardcover but names no artist; the credit comes from the SFE checklist ('hb/Creston Ely') and the Wikipedia infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "Future Shock (Alvin Toffler, 1970)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The title derives from the futurist work Future Shock by Alvin Toffler.",
+      "source": { "label": "Wikipedia, \"The Shockwave Rider\"", "url": "https://en.wikipedia.org/wiki/The_Shockwave_Rider", "note": "Cites Brunner's own introduction to the 1975 Harper and Row edition. Future Shock is non-fiction, so the lead is to a work outside the corpus by nature." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE checklist (New York: Harper and Row, 1975) and Wikipedia (Harper & Row, 1975, ISBN 0-06-010559-3). Wikipedia's infobox gives the country as the United Kingdom, Brunner's country; the first edition was American, which matches the corpus value US. The batch note says sfadb lists no awards, but the sfadb author page records a Locus 2nd place and a Ditmar nomination in 1976. The Xerox PARC 'worm' programs that took their name from the novel are not literary works and are not recorded as leads. Goldman's 1978 SFS essay on Brunner's dystopias could not be fetched (HTTP 404)."
+}

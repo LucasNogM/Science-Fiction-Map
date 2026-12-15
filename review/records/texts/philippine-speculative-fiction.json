@@ -1,0 +1,9 @@
+{
+  "id": "philippine-speculative-fiction",
+  "boundaryNote": "A mixed anthology of the fantastic, gathered under the editors' call to 'create the fantastic', in which science fiction is one strand among fantasy, fable and other kinds of speculative writing.",
+  "novum": {
+    "alien-worlds": "The sources give the eighteen stories only by title, so the code stands for the invented worlds of the fantastic that the editors' manifesto calls for ('To find the fantastic, we must create the fantastic'), not for the planet or ecology of any one story."
+  },
+  "stanceNote": "Eighteen unrelated stories, known from the sources only by their titles, share no single society, attitude to a novum or outcome, so all three values are 0. The enthusiasm Ocampo records belongs to the series' role in winning acceptance for the fantastic, not to the stories' own outlook.",
+  "objections": "alien-worlds is not supported by any source: no source read describes a story in volume 1 that explores an imagined planet or an invented world with its species and ecology, which is what the code means, and the coder calls it a low-confidence placeholder. The coder's proposal (a protocol rule or placeholder for mixed anthologies) is the better fix; failing that, unless a story in this volume can be shown to be science fiction, gate 1 should be reconsidered, since the stories readers single out read as fantasy or fable."
+}

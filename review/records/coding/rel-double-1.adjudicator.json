@@ -1,0 +1,163 @@
+{
+  "coder": "rel-double-1 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-makropulos-affair",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "identity", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than subverts: immortality as a curse predates Čapek (Swift's Struldbrugs), though the play turns Shaw's optimism around, so subverts is a possible reading. Horizon +1 follows Čapek's preface and Klíma (a finite life is good enough), at the cost of Janek's and Emilia's deaths. The Act III debate over who should get the formula (everyone, an elite of strong men, Elina's heirs) is weighted 1 for inequality-class; 2 is defensible given Hogan's reading. The elixir rests on Metchnikoff's theory of ageing, not magic, so Gate 1 in."
+    },
+    {
+      "id": "metropolis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum -2: the machine city devours its workers and the robot double is made to incite destruction; the machines survive the ending, so -1 is possible, but the resolution belongs to the horizon (+1, reconciliation after the flood and the deaths). Heroism-leadership covers Freder as the awaited mediator and the crowd led by the false Maria; Franke's remark on the motif's later Nazi use is reception, not the work's attitude."
+    },
+    {
+      "id": "if-we-cannot-go-at-the-speed-of-light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "empathy", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs: space travel in four of seven stories (title story, 'My Space Hero', 'Spectrum', 'Pilgrims'), alien contact in 'Spectrum' and 'Symbiosis Hypothesis', mind uploading in 'Archival Loss' (singled out by Pinsker; 2017 grand prize). Genetic selection ('Pilgrims'), body modification ('My Space Hero') and tangible emotions appear in one story each and are left out. Novum 0: technology both strands people (obsolete routes) and opens wonder; Nicoll's 'old-fashioned feel' would argue conventional for space travel."
+    },
+    {
+      "id": "the-blazing-world",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "organized-science", "mode": "satirizes" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy kept: spirits, souls and Fortune sit beside the natural-philosophy debate and the submarine war. Society +2 because the Blazing World's harmony under one sovereign and one religion is offered as the model and restored at the end; +1 is defensible (Wikipedia notes no consensus on Cavendish's own politics). Novum +1 weighs the celebrated utopia against the satire of instrument-based science; horizon +1 because the Duchess's plea before Fortune stays unresolved. Parallel-worlds develops (Pearl: a revision of the lunar voyage); no source claims priority."
+    },
+    {
+      "id": "the-invisible-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode originates: earlier invisibility tales exist (Dalton 1833, Mitchell's 'The Crystal Man' 1881, both cautionary per the SFE), but Wells's scientist made invisible by optics, and invisibility as a megalomania-inducing curse, is the form films and later works took up; develops is the alternative. Human-nature carries the Ring of Gyges question of acting with impunity. Horizon 0: Griffin is destroyed and his secret is lost to the uncomprehending Marvel, neither hope nor doom."
+    },
+    {
+      "id": "the-demolished-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering is Demolition, the erasure and rebuilding of a personality as punishment. Novum +1: the Espers keep order and Demolition is presented as cure and rebirth, though modern readers may find it sinister. Society 0: the money-mad future is seen with irony but not examined as broken; -1 is possible. Identity for the Man with No Face revealed as Reich himself; family-reproduction for the Oedipal reveal that D'Courtney is his father."
+    },
+    {
+      "id": "the-sirens-of-titan",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "satirizes" },
+        { "code": "new-physics", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-contact for Tralfamadore's steering of human history and Salo's one-dot message; social-engineering for the antenna-controlled, memory-wiped Martian army and Rumfoord's engineered war and church; new-physics for the chrono-synclastic infundibulum. Space travel among the planets is left out as frame. Novum -1: every novum serves manipulation that strips people of free will, treated comically rather than as alarm. Horizon -1: a purposeless cosmos with love 'for whoever is around' as the faint possibility; 0 is defensible given the tender ending."
+    },
+    {
+      "id": "rite-of-passage",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum space-colonization (asteroid Ships and colony worlds after Earth's destruction); the Ship's Trial-bound quasidemocracy is alternative-society. Society -1: an enlightened but elitist society that hoards knowledge and votes to destroy a planet, not totalizing. Novum 0: the Ship is home and setting; the critique falls on its society. War-violence carries the condemnation of planetary destruction that Wikipedia reads against Smith's Skylark and Lensman; the reworking of the Heinlein juvenile could argue subverts for alternative-society."
+    }
+  ]
+}

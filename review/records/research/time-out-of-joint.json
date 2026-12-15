@@ -1,0 +1,39 @@
+{
+  "id": "time-out-of-joint",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1958 and first published in hardcover by J. B. Lippincott, Philadelphia, in 1959 (jacket by Arthur Hawkins), under the same title; an abridged version was then serialized in the British magazine New Worlds Science Fiction, December 1959 to February 1960.",
+  "firstEdition": { "publisher": "J. B. Lippincott", "place": "Philadelphia", "year": 1959 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In a quiet American town in 1959, Ragle Gumm lives with his sister Margo and her husband Vic Nielson and makes his living by winning, day after day, a newspaper puzzle contest, 'Where Will the Little Green Man Be Next?'. Oddities pile up: a soft-drink stand dissolves into a slip of paper reading 'SOFT-DRINK STAND', a phone book lists dead numbers, a magazine names an unknown star, Marilyn Monroe, and pilots on a radio speak his name. His neighbour Bill Black fears Gumm is 'becoming sane again'. A first escape is turned back by absurd obstacles; with Vic he finally breaks out. The truth: it is about 1998, Earth is at war with independence-seeking colonists on the Moon, and Gumm, whose gift is predicting where their missiles will fall, had planned to defect and then retreated into a childhood fantasy. The government built the 1950s town over the ruins of a Wyoming town so that he would keep forecasting strikes in the guise of the contest. Restored, Gumm resolves to go to the Moon after all; Vic returns to the town, and the ending hints that the colonists are readier for peace than Earth's propaganda claims.",
+  "readings": "The SFE calls it 'a bridge novel' between Dick's mainstream and genre work: its hero lives in a 'Zoo-like Pocket-Universe enclave created for him by a war-torn society' to exploit his precognition, yet 'retains the desire and capacity to defeat illusion and regain objective reality', a theme of unreal worlds that came to dominate his later books. Howard Canaan reads it as a novel about what counts as real and about ordinary people whose world comes apart; James Burton sees the town as a 'factitious unity' held together by consensus and pressure to conform, Gumm's apparent madness being a sane response to a warped society, as in Hamlet. Dave Langford and Colin Greenland praised its paranoid deadpan. Its attitude is sceptical of the cosy Eisenhower-era consensus and of state manipulation, but ends with a hopeful turn toward escape and the Moon.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia, Time Out of Joint", "url": "https://en.wikipedia.org/wiki/Time_Out_of_Joint" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Time_Out_of_Joint_(1959).jpg",
+    "edition": "J. B. Lippincott, Philadelphia and New York, 1959 (dust jacket by Arthur Hawkins)",
+    "isFirstEdition": true,
+    "notes": "Commons file, public domain in the US (1931-1963, not renewed; the permission note says the copy's jacket carried no separate notice), 391 x 574 px, sourced from Heritage Auctions; captioned 'Cover of first edition (hardcover)' in the Wikipedia infobox. The SFE credits the Lippincott hardback jacket to Arthur Hawkins."
+  },
+  "relationLeads": [
+    {
+      "work": "Hamlet (William Shakespeare, c. 1600)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "The title is a reference to Shakespeare's play Hamlet.",
+      "source": { "label": "Wikipedia, Time Out of Joint", "url": "https://en.wikipedia.org/wiki/Time_Out_of_Joint", "note": "The line 'The time is out of joint; O cursed spite!'. Wikipedia adds that the novel 'echoes themes in Shakespeare's Hamlet, where the supposed madness of the protagonist is a rational response' (James Burton's reading)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Lippincott 1959 agrees in the SFE (Philadelphia, 1959; written 1958) and Wikipedia; the Wikipedia Dick navbox dates it 1958, an error or the year of writing. No awards: sfadb lists none for the novel; its eight citations are reference lists. Not recorded as leads: The Truman Show (1998), EDtv and Don't Worry Darling, and Heinlein's 'They' and Pohl's 'The Tunnel Under the World', all listed by Wikipedia only as other constructed-reality fictions, without a stated debt; Wikipedia also notes the artificiality motif in Dick's earlier The Cosmic Puppets and Eye in the Sky, again without a stated relation. The Marilyn Monroe and phone-book details follow Wikipedia's plot."
+}

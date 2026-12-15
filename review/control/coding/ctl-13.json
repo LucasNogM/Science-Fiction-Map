@@ -1,0 +1,362 @@
+{
+  "coder": "ctl-13",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "time is the simplest thing|simak",
+      "title": "The Fisherman",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Time Is the Simplest Thing\"", "url": "https://en.wikipedia.org/wiki/Time_Is_the_Simplest_Thing" },
+        { "label": "SFE, entry \"Simak, Clifford D\"", "url": "https://sf-encyclopedia.com/entry/simak_clifford_d" }
+      ],
+      "notes": "Telepathic star explorers under a corporate monopoly are hunted as witches; Blaine finds a way for the paranormals to escape bodily to other worlds and stays to see them safe, so horizon +1."
+    },
+    {
+      "key": "eskimo invasion|howard",
+      "title": "The Eskimo Invasion",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Howard, Hayden\"", "url": "https://sf-encyclopedia.com/entry/howard_hayden" },
+        { "label": "James Nicoll Reviews, \"Baby, Baby\"", "url": "https://jamesdavisnicoll.com/review/baby-baby" }
+      ],
+      "notes": "No Wikipedia article; overpopulation by fast-breeding Esks seeded by a disembodied alien, read either as alarm or as satire of population panic, so novum -1; West wakes from cryosleep in 2010 to a world worse than he feared, so horizon -1 (ending only partly known)."
+    },
+    {
+      "key": "what entropy means to me|effinger",
+      "title": "What Entropy Means to Me",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Effinger, George Alec\"", "url": "https://sf-encyclopedia.com/entry/effinger_george_alec" },
+        { "label": "Science Fiction Ruminations, review of What Entropy Means to Me", "url": "https://sciencefictionruminations.com/2012/12/13/book-review-what-entropy-means-to-me-george-alec-effinger-1972/" }
+      ],
+      "notes": "No Wikipedia article; a metafictional quest fable told on the colony world Home, whose founding family has become a religion: the SF frame is thin, so boundary fabulation; it ends with the narrator going upriver too and Dore's fate unknown, so horizon 0."
+    },
+    {
+      "key": "dying of the light|martin",
+      "title": "Dying of the Light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "love-desire", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dying of the Light (novel)\"", "url": "https://en.wikipedia.org/wiki/Dying_of_the_Light_(novel)" },
+        { "label": "SFE, entry \"Martin, George R R\"", "url": "https://sf-encyclopedia.com/entry/martin_george_r_r" }
+      ],
+      "notes": "Planetary romance on a rogue festival planet drifting into the dark, among a declining Kavalar honour culture; many die and the ending is deliberately ambiguous, so horizon 0 rather than -1."
+    },
+    {
+      "key": "pride of chanur|cherryh",
+      "title": "The Pride of Chanur",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Chanur novels\" (redirect from The Pride of Chanur)", "url": "https://en.wikipedia.org/wiki/The_Pride_of_Chanur" }
+      ],
+      "notes": "First contact told from the hani side, with the lone human as the alien, inside a trade compact of species; the hani crew keeps Tully against the kif and he is reunited with humans, so horizon +1."
+    },
+    {
+      "key": "deserted cities of the heart|shiner",
+      "title": "Deserted Cities of the Heart",
+      "gate1": "boundary",
+      "boundaryKind": "magic-realism",
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Shiner, Lewis\"", "url": "https://sf-encyclopedia.com/entry/shiner_lewis" },
+        { "label": "Kirkus Reviews, \"Deserted Cities of the Heart\"", "url": "https://www.kirkusreviews.com/book-reviews/lewis-shiner/deserted-cities-of-the-heart/" }
+      ],
+      "notes": "No Wikipedia article; SFE reads it as magic realism, with sacred mushrooms sending Eddie to the Maya collapse; he returns preaching against violence, the rebels lay down arms and an eruption destroys the US-funded mercenaries, so horizon +1."
+    },
+    {
+      "key": "glory season|brin",
+      "title": "Glory Season",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Glory Season\"", "url": "https://en.wikipedia.org/wiki/Glory_Season" }
+      ],
+      "notes": "Engineered clone matriarchy on Stratos, read both as feminist utopia and as its critique, so society 0; the Visitor dies but Maia survives, becomes a symbol and chooses sexual reproduction, so horizon +1."
+    },
+    {
+      "key": "game of thrones|martin",
+      "title": "A Game of Thrones",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with magic and dragons",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Martin, George R R\"", "url": "https://sf-encyclopedia.com/entry/martin_george_r_r" }
+      ],
+      "notes": "SFE calls the sequence essentially fantasy in a Secondary World; its long seasons hint at astronomy but are never explained."
+    },
+    {
+      "key": "cosmonaut keep|macleod",
+      "title": "Cosmonaut Keep",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Cosmonaut Keep\"", "url": "https://en.wikipedia.org/wiki/Cosmonaut_Keep" },
+        { "label": "SFE, entry \"MacLeod, Ken\"", "url": "https://sf-encyclopedia.com/entry/macleod_ken" },
+        { "label": "Infinity Plus, reviews of Cosmonaut Keep", "url": "https://infinityplus.co.uk/nonfiction/cosmokeep.htm" }
+      ],
+      "notes": "Near-future Red Europe at first contact, joined to a far colony shared with saurs and kraken-piloted ships under gatekeeping gods; no source read gives the ending, so horizon kept at 0."
+    },
+    {
+      "key": "omega|mcdevitt",
+      "title": "Omega",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Omega (McDevitt novel)\"", "url": "https://en.wikipedia.org/wiki/Omega_(McDevitt_novel)" },
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Steven H Silver, review of Omega", "url": "https://stevenhsilver.com/omega.html" }
+      ],
+      "notes": "An Academy effort to save the pre-industrial Goompahs from a civilization-destroying omega cloud without breaking the non-interference Protocol; no source read gives the ending, so horizon kept at 0."
+    },
+    {
+      "key": "powers|guin",
+      "title": "Powers",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with magical powers",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Powers (novel)\"", "url": "https://en.wikipedia.org/wiki/Powers_(novel)" }
+      ],
+      "notes": "Young-adult fantasy of the Annals of the Western Shore; Gavir's foresight is called a magical power and the world has no speculative frame."
+    },
+    {
+      "key": "2312|robinson",
+      "title": "2312",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "climate-change", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"2312 (novel)\"", "url": "https://en.wikipedia.org/wiki/2312_(novel)" }
+      ],
+      "notes": "A settled Solar System with a Mondragon-style planned economy beside a poor, climate-battered Earth; the qube plot is foiled, Earth is rewilded from the terraria and Swan and Wahram marry, so horizon +1."
+    },
+    {
+      "key": "grace of kings|liu",
+      "title": "The Grace of Kings",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary-world epic fantasy (silkpunk)",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Ken Liu\" (redirect from The Grace of Kings)", "url": "https://en.wikipedia.org/wiki/The_Grace_of_Kings" }
+      ],
+      "notes": "Wikipedia calls the Dandelion Dynasty Liu's debut epic fantasy series; SFE refused connections (HTTP 429) on every try."
+    },
+    {
+      "key": "witchmark|polk",
+      "title": "Witchmark",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: gaslamp secondary world with magic and fae",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Witchmark\"", "url": "https://en.wikipedia.org/wiki/Witchmark" }
+      ],
+      "notes": "Witches, storm-singing mages and the souls of the dead power Aeland; nothing is framed as science."
+    },
+    {
+      "key": "spear|griffith",
+      "title": "Spear",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Arthurian retelling with magic and Celtic myth",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Spear (Griffith novel)\"", "url": "https://en.wikipedia.org/wiki/Spear_(Griffith_novel)" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "when we were real|gregory",
+      "title": "When We Were Real",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Gregory, Daryl\"", "url": "https://sf-encyclopedia.com/entry/gregory_daryl" },
+        { "label": "Kirkus Reviews, \"When We Were Real\"", "url": "https://kirkusreviews.com/book-reviews/daryl-gregory-2/when-we-were-real/print" },
+        { "label": "Publishers Weekly, \"When We Were Real\"", "url": "https://www.publishersweekly.com/9781668060049" }
+      ],
+      "notes": "No Wikipedia article; a pilgrimage tour of simulation glitches with a dying engineer, nuns and a hunted professor; the reviews are warm but none gives the ending and the big questions stay open, so horizon kept at 0."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "grime",
+  "titles": {
+    "main": "GRM. Brainfuck",
+    "en": "Grime",
+    "es": "GRM Brainfuck"
+  },
+  "authors": [
+    "sibylle-berg"
+  ],
+  "year": 2019,
+  "format": "novel",
+  "language": "de",
+  "country": "DE",
+  "traditions": [
+    "germanophone"
+  ],
+  "subgenres": [
+    {
+      "id": "dystopia",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia (de): GRM. Brainfuck",
+        "url": "https://de.wikipedia.org/wiki/GRM._Brainfuck",
+        "note": "\"ist ein dystopischer Roman\" (is a dystopian novel)"
+      }
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 2,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Four teenagers from Rochdale join London's hackers in a near-future Britain where a basic income is tied to total surveillance and social scoring. Won the Swiss Book Prize (2019), reached No. 4 on the Spiegel bestseller list with over 150,000 copies sold, was translated into English as Grime (2022) and four other languages, and staged as a musical at the Thalia Theater (2021).",
+      "es": "Cuatro adolescentes de Rochdale se unen a los hackers de Londres en una Gran Bretaña de futuro cercano donde una renta básica va unida a la vigilancia total y a la puntuación social. Ganó el Premio Suizo del Libro (2019), llegó al puesto 4 de la lista de más vendidos del Spiegel con más de 150 000 ejemplares vendidos, se tradujo al inglés como Grime (2022) y a otras cuatro lenguas, y se montó como musical en el Thalia Theater (2021).",
+      "esFrom": "b6fae025",
+      "pt": "Quatro adolescentes de Rochdale se juntam aos hackers de Londres numa Grã-Bretanha de futuro próximo em que uma renda básica está atrelada à vigilância total e a uma pontuação social. Ganhou o Schweizer Buchpreis (2019), chegou ao 4º lugar na lista de mais vendidos da Spiegel, com mais de 150.000 exemplares vendidos, foi traduzido para o inglês como Grime (2022) e para outras quatro línguas, e encenado como musical no Thalia Theater (2021).",
+      "ptFrom": "b6fae025"
+    },
+    "sources": [
+      {
+        "label": "Kiepenheuer & Witsch, foreign rights page for GRM",
+        "url": "https://kiwi-verlag.de/verlag/rights/book/sibylle-berg-grm-9783462000207",
+        "note": "Swiss Book Prize 2019; rights sold to St. Martin's Press (English, tr. Tim Mohr, December 2022), Alianza, CAN, Inaque, Books-XXI; Spiegel bestseller, over 150,000 copies."
+      },
+      {
+        "label": "Wikipedia (pointer): GRM. Brainfuck (German)",
+        "url": "https://de.wikipedia.org/wiki/GRM._Brainfuck",
+        "note": "Kiepenheuer & Witsch, April 2019, 640 pp.; Spiegel list peak No. 4."
+      },
+      {
+        "label": "Wikipedia (pointer): Sibylle Berg",
+        "url": "https://en.wikipedia.org/wiki/Sibylle_Berg",
+        "note": "Born Weimar, 2 June 1962; Swiss citizen since 2012; 'describes themself as non-binary'; Grime (St. Martin's Griffin, 2022); Thalia Theater musical, 2021."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "social-engineering",
+      "mode": "develops",
+      "description": {
+        "en": "Mass unemployment has brought an unconditional basic income tied to a technical state surveillance that watches the citizens and judges them morally.",
+        "es": "El desempleo masivo ha traído una renta básica incondicional unida a una vigilancia técnica del Estado que observa a los ciudadanos y los juzga moralmente.",
+        "esFrom": "492eeaf9",
+        "pt": "O desemprego em massa trouxe uma renda básica incondicional atrelada a uma vigilância técnica do Estado que observa os cidadãos e os julga moralmente.",
+        "ptFrom": "492eeaf9"
+      }
+    },
+    {
+      "code": "alternative-society",
+      "mode": "conventional",
+      "description": {
+        "en": "The novel's near-future Britain is a society of poverty, mass unemployment and violence in which the rights of women and minorities are curtailed.",
+        "es": "La Gran Bretaña de futuro cercano de la novela es una sociedad de pobreza, desempleo masivo y violencia en la que se recortan los derechos de las mujeres y de las minorías.",
+        "esFrom": "fa9a1b71",
+        "pt": "A Grã-Bretanha de futuro próximo do romance é uma sociedade de pobreza, desemprego em massa e violência, na qual os direitos das mulheres e das minorias são restringidos.",
+        "ptFrom": "fa9a1b71"
+      }
+    },
+    {
+      "code": "networks-cyberspace",
+      "mode": "conventional",
+      "description": {
+        "en": "The four Rochdale teenagers settle illegally in abandoned factories outside London beside a hacker community, out of the system's sight.",
+        "es": "Los cuatro adolescentes de Rochdale se instalan ilegalmente en fábricas abandonadas en las afueras de Londres, junto a una comunidad de hackers, fuera de la vista del sistema.",
+        "esFrom": "bf8ff3eb",
+        "pt": "Os quatro adolescentes de Rochdale se instalam ilegalmente em fábricas abandonadas nos arredores de Londres, ao lado de uma comunidade de hackers, longe dos olhos do sistema.",
+        "ptFrom": "bf8ff3eb"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "inequality-class",
+      "weight": 3
+    },
+    {
+      "code": "freedom-control",
+      "weight": 3
+    },
+    {
+      "code": "childhood-youth",
+      "weight": 2
+    },
+    {
+      "code": "justice-vengeance",
+      "weight": 2
+    },
+    {
+      "code": "alienation",
+      "weight": 1
+    },
+    {
+      "code": "gender-sexuality",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": -2,
+    "novum": -2,
+    "horizon": -1,
+    "ambivalent": false,
+    "note": {
+      "en": "The near-future Britain of basic income, surveillance and curtailed rights is systematically oppressive (-2), and its surveillance is above all an instrument of control (-2). A change of government finally brings the four into society, but that integration leaves them isolated from one another, so the horizon is bleak with only a faint possibility (-1).",
+      "es": "La Gran Bretaña de futuro cercano, con su renta básica, su vigilancia y sus derechos recortados, es sistemáticamente opresiva (-2), y su vigilancia es ante todo un instrumento de control (-2). Un cambio de gobierno integra por fin a los cuatro en la sociedad, pero esa integración los deja aislados entre sí, de modo que el horizonte es sombrío, con solo una tenue posibilidad (-1).",
+      "esFrom": "a5150a6f",
+      "pt": "A Grã-Bretanha de futuro próximo, com renda básica, vigilância e direitos restringidos, é sistematicamente opressiva (-2), e sua vigilância é antes de tudo um instrumento de controle (-2). Uma mudança de governo por fim integra os quatro à sociedade, mas essa integração os deixa isolados uns dos outros, de modo que o horizonte é sombrio, com apenas uma tênue possibilidade (-1).",
+      "ptFrom": "a5150a6f"
+    }
+  },
+  "awards": [
+    {
+      "award": "Schweizer Buchpreis",
+      "category": "Novel",
+      "year": 2019,
+      "result": "winner"
+    },
+    {
+      "award": "Deutscher Science-Fiction-Preis",
+      "category": "Bester Roman",
+      "year": 2020,
+      "result": "finalist"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "Kiepenheuer & Witsch",
+      "place": {
+        "en": "Cologne",
+        "es": "Colonia",
+        "esFrom": "f92fd06d",
+        "pt": "Colônia",
+        "ptFrom": "f92fd06d"
+      },
+      "year": 2019
+    },
+    "firstEdition": true,
+    "license": "citation",
+    "source": {
+      "label": "Perlentaucher, GRM. Brainfuck (Kiepenheuer & Witsch, Köln, 2019, hardcover, 640 pages, ISBN 9783462051438)",
+      "url": "https://www.perlentaucher.de/buch/sibylle-berg/grm.html"
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.en",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "Record marked 'light'. The SFE (no entry checked; the site was unreachable throughout this session) and the sfadb (no page for Berg, 404) gave nothing, so the de Wikipedia article on the novel is the main source. Author facts come from the screening's note on the en Wikipedia article on Berg (born Weimar, 2 June 1962; Swiss citizen since 2012; 'describes themself as non-binary'), not from a page read here. Country: de Wikipedia calls Berg a German-Swiss author; DE is chosen for the German literary and political career (Cologne publisher, German MEP since 2024), but CH, where Berg has lived since the 1990s and won the Swiss Book Prize, is defensible; a reviewer should decide. Not confirmed here: the English title 'Grime' (St. Martin's, 2022, per the screening's KiWi rights page). Series: de Wikipedia calls it the first part of a trilogy, hence the correction item; whether RCE continues the same story or characters, as the protocol's series rule requires, is not stated. The Kurd-Laßwitz-Preis list on de Wikipedia does not include the novel. The fates of the four beyond their isolation at the end are not described. No cover on Commons (only re:publica 2019 photos and a quotation poster, File:Sibylle Berg Plakat Zitat GRM.jpg) and no infobox image in the de Wikipedia article."
+  }
+}

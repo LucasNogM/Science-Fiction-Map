@@ -1,0 +1,39 @@
+{
+  "id": "the-tragedy-of-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1862,
+        "found": 1861,
+        "source": { "label": "Wikipedia, \"The Tragedy of Man\"", "url": "https://en.wikipedia.org/wiki/The_Tragedy_of_Man" },
+        "note": "English Wikipedia gives 1861, the date printed on the first edition's title page. Hungarian Wikipedia gives the publication date as 12 January 1862 and the SFE says the book was 'dated 1861 but published early 1862', so the corpus year 1862 should stand; recorded only because a source differs."
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book in Pest in January 1862 (12 January, per Hungarian Wikipedia), for the Kisfaludy Society and printed by Emich Gusztáv, although the title page is dated 1861. The play was first staged at the National Theatre in Budapest on 21 September 1883, directed by Ede Paulay.",
+  "firstEdition": { "publisher": "Kisfaludy Társaság (Emich Gusztáv)", "place": "Pest", "year": 1862 },
+  "authors": [
+    { "id": "imre-madach", "name": "Imre Madách", "nameOriginal": null, "born": 1823, "died": 1864, "country": "HU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "After the Creation, Lucifer, the spirit of denial, mocks God's work and is granted the two trees of Eden; he tempts Eve and Adam, who are cast out. Lucifer then puts Adam to sleep and shows him history in a dream: as pharaoh, Miltiades, a Roman, Tancred, Kepler and Danton, and in nineteenth-century London, Adam watches each ideal decay. The dream runs into the future: a socialist phalanstery that parts mothers from children, a flight into space, and a dying Earth under a fading sun. Waking, Adam resolves to kill himself and end humanity before it begins, but Eve tells him she is pregnant; he yields, and the Lord tells him: \"strive on, and have faith!\"",
+  "readings": "English Wikipedia notes that every era Adam visits ends in decline, the reverse of Hegelian progress, and that Madách's Lucifer, harsher than Milton's, wants humanity's failure proved. The closing command can be read cynically or as \"hope beyond all hope\"; the article judges the hopeful reading closer to Madách's intent.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Madách, Imre\"", "url": "https://sf-encyclopedia.com/entry/madach_imre" },
+    { "label": "Wikipedia (hu), \"Az ember tragédiája (dráma)\"", "url": "https://hu.wikipedia.org/wiki/Az_ember_trag%C3%A9di%C3%A1ja_(dr%C3%A1ma)" },
+    { "label": "Wikipedia, \"The Tragedy of Man\"", "url": "https://en.wikipedia.org/wiki/The_Tragedy_of_Man" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Az_ember_trag%C3%A9di%C3%A1ja_(els%C5%91_kiad%C3%A1s)_1861.jpg",
+    "edition": "Kisfaludy Társaság (Emich Gusztáv), Pest, 1861 [published January 1862]",
+    "isFirstEdition": true,
+    "notes": "Title page of the first edition, used in the infobox of English Wikipedia ('First edition'). The Commons description calls it a frontispiece in English and 'Titelblatt' in German; it is the title page. Public domain (PD-old; published before 1931). Author field credits Emich Gusztáv (printer); earlier file history says 'unbekannt'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, titles and format (a dramatic poem in fifteen scenes, premiered in 1883) agree in Hungarian and English Wikipedia and the SFE. The only conflict is the title-page date 1861 against publication in early 1862; the corpus year 1862 is right. The SFE gives the publisher as 'Pest: Kisfaludy Társaság'; Hungarian Wikipedia gives 'Pest, Emich Gusztáv', the printer, so both are recorded. The SFE calls the play a 'philosophical, rather pessimistic fantasy about the destiny of mankind' and notes its space scene and Dying Earth under a reddish Sun; it gives Madách's birth and death at Alsósztregova (now Dolná Strehová, Slovakia), but he is a Hungarian author, so country HU. Hungarian Wikipedia adds that the play was banned for periods under communist rule, partly because the phalanstery scene was read as mocking communist utopia. No awards to the work itself."
+}

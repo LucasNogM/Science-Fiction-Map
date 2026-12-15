@@ -1,0 +1,49 @@
+{
+  "name": "sf-map",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "setup:deps": "node scripts/setup-deps.mjs",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "export:data": "node scripts/export-app-data.ts && node scripts/export-metrics.ts && node scripts/export-method.ts && node scripts/export-essay.ts",
+    "check:fonts": "node scripts/check-fonts.ts",
+    "build": "pnpm run export:data && pnpm run check:fonts && pnpm run typecheck && vite build && node scripts/publish.mjs",
+    "validate": "node scripts/validate.ts",
+    "assemble": "node scripts/assemble-records.ts",
+    "covers": "node scripts/fetch-covers.ts",
+    "corpus:check": "node scripts/check-screening.ts ../review/corpus-screening",
+    "corpus:build": "node scripts/build-corpus.ts ../review/corpus-screening ../review/corpus-screening/seed-list.txt",
+    "corpus:review": "node scripts/corpus-review.ts ../review/corpus-review.xlsx ../review/corpus-screening",
+    "docs:coverage": "node scripts/coverage-report.ts",
+    "docs:codebook": "node scripts/codebook-doc.ts",
+    "docs:toc": "node scripts/md-toc.ts",
+    "docs:findings-tables": "node scripts/findings-tables.ts",
+    "i18n:stamp": "node scripts/i18n-stamp.ts",
+    "essay:translations": "node scripts/essay-translations.ts",
+    "test:unit": "vitest run",
+    "test:e2e": "node scripts/setup-deps.mjs && pnpm run build && playwright test",
+    "check": "pnpm run validate && pnpm run export:data && pnpm run check:fonts && pnpm run typecheck && pnpm run test:unit"
+  },
+  "dependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.0",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "sharp": "^0.35.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^5.0.3"
+  }
+}

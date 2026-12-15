@@ -1,0 +1,29 @@
+{
+  "id": "the-lion-that-eats-the-crescent-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      { "field": "titles.en", "corpus": "The Lion that Eats the Crescent Moon", "found": "The Lion that Ate the Crescent Moon", "source": { "label": "Wikipedia (en), \"Baku Yumemakura\"", "url": "https://en.wikipedia.org/wiki/Baku_Yumemakura" }, "note": "The novel is untranslated, so either rendering is a gloss; the difference is only the tense." }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in S-F Magazine (Hayakawa Shobō) from 1986 to 1988, and published as a book by Hayakawa Shobō, Tokyo, in August 1989, as 上弦の月を喰べる獅子.",
+  "firstEdition": { "publisher": "Hayakawa Shobō", "place": "Tokyo", "year": 1989 },
+  "authors": [
+    { "id": "baku-yumemakura", "name": "Baku Yumemakura", "nameOriginal": "夢枕獏", "born": 1951, "died": null, "country": "JP", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nihon SF Taisho Award", "category": "Grand Prize", "year": 1989, "result": "winner", "note": "10th Nihon SF Taisho; the English Wikipedia gives 1989.", "source": { "label": "Wikipedia (ja), \"上弦の月を喰べる獅子\"", "url": "https://ja.wikipedia.org/wiki/上弦の月を喰べる獅子" } },
+    { "award": "Seiun Award", "category": "Japanese Long Fiction", "year": 1990, "result": "winner", "note": "21st Seiun Award (日本長編部門).", "source": { "label": "Wikipedia (ja), \"上弦の月を喰べる獅子\"", "url": "https://ja.wikipedia.org/wiki/上弦の月を喰べる獅子" } }
+  ],
+  "synopsis": "Mishima Sōhei, a man who collects every spiral he can find, one day sees a spiral staircase that should not exist and starts to climb it. In the Kitakami highlands, in his own time, the young Miyazawa Kenji finds the fossil of a giant nautilus. Across the years the two merge into a single being, Ashvin, who finds himself in another world. There he meets the siblings Damon and Shera and sets out with them for Mount Sumeru, whose summit no one has ever seen; the pilgrimage draws on Buddhist and Hindu cosmology. At the summit, through repeated questions and answers, Ashvin comes to know what he himself is.",
+  "readings": "The Japanese Wikipedia describes it as a broad-scale pilgrimage tale that weaves Buddhist thought and Hindu cosmology into its journey, with the spiral as its organizing image; the protagonist's name comes from the Ashvin twin gods. It gives no critical verdict on the book's attitude.",
+  "contentSources": [
+    { "label": "Wikipedia (ja), \"上弦の月を喰べる獅子\"", "url": "https://ja.wikipedia.org/wiki/上弦の月を喰べる獅子", "note": "Serialization, book, awards, plot to the summit, the cover painting by Ganga Devi that gave the title, influence on Gurren Lagann." },
+    { "label": "Wikipedia (en), \"Baku Yumemakura\"", "url": "https://en.wikipedia.org/wiki/Baku_Yumemakura", "note": "Author's real name (Yoneyama Mineo) and birth (Odawara, 1 January 1951); award years." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the Japanese and English Wikipedia (the English one dates the book August 1989 and gives the Nihon SF Taisho as 1989). The SFE could not be read (every request to sf-encyclopedia.com failed with a connection reset); the batch's SFE note ('1986 S-F Magazine; fixup 1989') agrees. The SFADB does not cover the Seiun's Japanese categories. The ending is thin: the Japanese article says only that at the summit Ashvin learns 'what he himself is' (自分が何であるかを知る) through repeated questions and answers; what he learns is not in the sources read. The title comes from the cover painting by Ganga Devi, not from the story. Cover: the Japanese infobox has no image and a Commons search for the title found nothing, so coverCandidate is null."
+}

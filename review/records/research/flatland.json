@@ -1,0 +1,64 @@
+{
+  "id": "flatland",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Seeley & Co., London, in 1884 under the title Flatland: A Romance of Many Dimensions and the byline 'A Square', with illustrations credited to the same narrator (drawn by Abbott); a 'Second and Revised Edition' followed the same year.",
+  "firstEdition": { "publisher": "Seeley & Co.", "place": "London", "year": 1884 },
+  "authors": [
+    { "id": "edwin-a-abbott", "name": "Edwin A. Abbott", "nameOriginal": null, "born": 1838, "died": 1926, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A Square describes his two-dimensional world, Flatland: women are straight lines, men are polygons whose rank rises with their number of sides, from isosceles labourers to the near-circular priests; irregular figures are destroyed, and women must sound a peace-cry as they move. On the last day of 1999 he dreams of Lineland, whose king cannot conceive of a second dimension and tries to kill him. Then a Sphere visits him, seen as a circle that swells and shrinks; when argument fails, the Sphere lifts him into Spaceland, where he sees his world from above and inside. Converted, the Square reasons that there must be a fourth dimension and more; the Sphere scoffs and returns him home in disgrace. In another dream they visit Pointland, whose single point believes itself the whole universe. Back in Flatland, where the Council has silenced talk of the third dimension and killed or jailed its witnesses, he fails to convince even his grandson, is arrested for preaching it and imprisoned; his brother, also in prison, remains unconvinced. Seven years into his sentence he writes his memoir, hoping it will free some future minds from the limits of two dimensions.",
+  "readings": "The SFE treats Flatland as 'a neat analogy for imagining a hypothetical fourth spatial Dimension', the start of a line of more or less didactic sequels. Its first part is read as a satire of the class and gender hierarchies of Victorian society: rigid caste, managed mobility, silenced innovators; some readers have called the treatment of women misogynistic, and Abbott's preface to the second edition answers that the Square identifies 'perhaps too closely' with Flatland's views. Rosemary Jann (Victorian Studies, 1985) reads it as Abbott's case for a 'Natural Christianity': imagination is 'the fundamental mechanism of both scientific and religious thought', and the book is 'an allegory aimed at correcting the arrogance of the materialist intellect and dogmatic faith'. Its attitude is satirical toward closed minds and hopeful about imaginative leaps, though the prophet ends in prison. Interest revived after Einstein made the fourth dimension topical.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entries \"Abbott, Edwin A\" and \"Flatland\"", "url": "https://sf-encyclopedia.com/entry/flatland" },
+    { "label": "Wikipedia (en), \"Flatland\"", "url": "https://en.wikipedia.org/wiki/Flatland" },
+    { "label": "Victorian Science Fiction (UVM Blogs), \"Rosemary Jann: Scientific Imagination and 'Natural Christianity'\"", "url": "https://blog.uvm.edu/scalexan-vsf/?p=581", "note": "Student summary of Rosemary Jann, \"Abbott's Flatland: Scientific Imagination and 'Natural Christianity'\", Victorian Studies 28.3 (1985), pp. 473-490, with page-cited quotations." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Houghton_EC85_Ab264_884f_-_Flatland,_cover.jpg",
+    "edition": "Seeley & Co., London, 1884",
+    "isFirstEdition": true,
+    "notes": "Photograph of the cover of the 1884 Seeley first edition, Houghton Library, Harvard University (*EC85 Ab264 884f); Public Domain Mark; Houghton asks for the credit '*EC85 Ab264 884f, Houghton Library, Harvard University'. Used in the English Wikipedia infobox with the caption 'The cover to Flatland, first edition'. The book has an illustrated printed cover, so a cover is used rather than the title page."
+  },
+  "relationLeads": [
+    {
+      "work": "An Episode of Flatland (Charles Howard Hinton, 1907)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "...C H Hinton's An Episode of Flatland (1907), whose Flatlanders 'stand on' an endless line...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Flatland\"", "url": "https://sf-encyclopedia.com/entry/flatland", "note": "Fragment of a long sentence listing the 'more or less didactic' sequels to Abbott's book; the tool returned only excerpts." }
+    },
+    {
+      "work": "Sphereland (Dionys Burger, 1957)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "A sequel, Sphereland, was written by Dionys Burger in 1957.",
+      "source": { "label": "Wikipedia (en), \"Flatland\"", "url": "https://en.wikipedia.org/wiki/Flatland", "note": "Dutch original Bolland (1957), English translation Sphereland (1965); the SFE entry \"Flatland\" also lists it among the sequels, 'extending the concepts to Cosmology'." }
+    },
+    {
+      "work": "The Planiverse (A. K. Dewdney, 1984)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "...A K Dewdney's The Planiverse (1984), which renames Astria as Arde and offers ingeniously imagined solutions...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Flatland\"", "url": "https://sf-encyclopedia.com/entry/flatland", "note": "Fragment of the same sentence listing sequels." }
+    },
+    {
+      "work": "Flatterland (Ian Stewart, 2001)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "...Ian Stewart's Flatterland (2001), extending the traditional Flatlander tour to modern concepts of Mathematics and Physics.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Flatland\"", "url": "https://sf-encyclopedia.com/entry/flatland", "note": "Fragment of the same sentence listing sequels." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (entries \"Abbott, Edwin A\" and \"Flatland\") and English Wikipedia agree on Seeley, London, 1884, the 'A Square' byline and the revised edition of the same year; Wikipedia calls it a satirical novella of 96 pages. No English title field: the main title is English. SFADB has no award records for Abbott, and no awards existed for a work of this date. Wikipedia's own list dates Sphereland 1965 (the translation) against its 1957 text (the Dutch original)."
+}

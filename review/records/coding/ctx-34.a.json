@@ -1,0 +1,216 @@
+{
+  "coder": "ctx-34 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "eon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the asteroid Thistledown and the endless corridor of the Way (SFE notes the debt to Rendezvous with Rama, so develops, not originates); parallel-worlds covers the Stone's origin in another future and the Way's gates onto other universes. Mind uploading (partials, reincarnation in City Memory) is present but left out for the three-code limit. Novum 0 because the Stone is a wonder yet its arrival hastens the war; horizon 0 because the Death happens and Earth lies in nuclear winter while the Jart are defeated and the Hexamon remnant orbits Earth (the sources do not say whether aid to Earth begins in this volume)."
+    },
+    {
+      "id": "a-door-into-ocean",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: the all-female, power-free Sharer society, their 'lifeshaping' of organisms and their own reproduction, and the ocean-moon ecology of Shora. Society +1 rather than +2: Shora is a utopia offered admiringly but at a heavy visible cost (torture, executions), and Valedon is a rigid hierarchy. Horizon +1: nonviolence wins the withdrawal, at that cost. Otherness (Spinel's crossing, the Valans' contempt for the 'catfish') and language-communication (Shoran grammar of sharing) are present but left out for the six-code limit."
+    },
+    {
+      "id": "foundation-and-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "The question 'individual against collective' (whether individual minds should be merged into a group mind such as Galaxia) has no code: freedom-control is framed around conditioning, surveillance and social pressure, and evolution-transcendence around successors. A code or an inclusion note for individuality versus collectivity would fit this and other collective-mind works."
+      ],
+      "notes": "Main novum is Galaxia, the galaxy-wide group mind Trevize chose, which the quest is meant to confirm; robots-androids covers Daneel's millennia of guidance under the Zeroth Law, which joins the Robot and Foundation sequences. Novum +1: the book ends by confirming Galaxia. Horizon 0 rather than +1: the plan goes ahead with Daneel, but the ending rests on Trevize's unease under Fallom's gaze."
+    },
+    {
+      "id": "speaker-for-the-dead",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: contact with the pequeninos and the slow unravelling of Lusitania's Descolada biology (dead pequeninos become trees); the Starways Congress is the frame. The AI Jane is present but left out for the three-code limit. Empathy kept at 2, though the Speaker's truth-telling and Ender's atonement for xenocide could make it central. Society 0: Milagre is an ordinary colony under an overbearing Congress, not the subject. Horizon +1: the pequeninos are understood, the family is healed and the Hive Queen is settled, but defiance of Congress looms."
+    },
+    {
+      "id": "the-uplift-war",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is uplift (neo-chimpanzees, and the gorillas secretly uplifted by rogue humans), which Brin introduced in Sundiver, so develops; the Gubru occupation of Garth is coded alien-invasion; the patron-client Five Galaxies are the frame. Society -1: the Galactic order of patron and client is rigid and exploitative, without being the subject. Horizon +1 rather than +2: the occupation fails and Earthclan gains allies, but Earth's position stays precarious."
+    },
+    {
+      "id": "cyteen",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: cloning of Ariane Emory and of the azi at Reseune; social-engineering covers the tape-teaching that conditions the azi and the replaying of Emory's upbringing to recreate her mind. Identity is central (whether Ari II is or can become Emory). Society -1: Union rests on manufactured, conditioned azi and on Reseune's power intrigue, not a totalizing dystopia. Novum 0 and horizon 0: the work neither condemns nor celebrates the technique, and Ari II takes power with Emory's plan, ending open."
+    },
+    {
+      "id": "the-gate-to-womens-country",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: the walled towns of women with men in garrisons outside, the Council's secret selective breeding against violence (coded genetic-engineering, which includes breeding programmes; it is also an eugenic policy), three hundred years after a nuclear war. The work presents Women's Country and its breeding favourably (society +1, novum +1), with the costs shown in Stavia's loss of her son and the garrison sent to die; critics such as Donawerth read the solution as biological determinism with a 'chillingly homophobic' side, which the stance does not adopt. The sources do not say how Stavia's own story ends; horizon +1 rests on the Council's plan going forward."
+    },
+    {
+      "id": "grass",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: the prairie ecology of Grass, whose savage Hippae and gentle foxen prove two forms of one species; contact with them; and the plague spreading through human space, which the Hippae spread. Society -1: the theocracy Sanctity is repressive and the bon aristocracy decadent, but neither is the centre. Novum 0 between wonder (the foxen, the 'glow' SFE notes) and menace (the Hippae). The sources stop at the open war and do not give the ending (cure, Marjorie's fate), so the horizon is kept at 0."
+    },
+    {
+      "id": "her-smoke-rose-up-forever",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "pandemic", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs across the eighteen stories: contact with aliens (And I Awoke and Found Me Here on the Cold Hill's Side, The Women Men Don't See, A Momentary Taste of Being) and engineered or species-wide plagues (The Last Flight of Doctor Ain, Houston, Houston, Do You Read?, The Screwfly Solution); time displacement and remote bodies appear in single stories only. Horizon -1 rather than -2: SFE says nearly every story ends in a death of the spirit, of hope, of the body or of the race, which points to -2, but some stories leave a way out (the women who leave Earth with the aliens), so the more conservative value is taken."
+    },
+    {
+      "id": "use-of-weapons",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: the Culture and its Contact and Special Circumstances interventions in civilizations still caught in scarcity, with Minds and drones as convention. Colonialism-empire stands for the Culture's interventionism, which SFE reads as the source of its guilt. Identity is central through the final twist (the man is Elethiomel, not Zakalwe). Society +1: the Culture is better than ours, at the visible cost of what it does elsewhere. Novum 0: the book 'provides no easy answers' on the Culture's use of its weapon-men. Horizon -1: he is rejected by Livueta and survives only through the drone's surgery."
+    }
+  ]
+}

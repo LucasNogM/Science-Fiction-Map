@@ -1,0 +1,1662 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "somnium",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        {
+          "code": "alien-worlds",
+          "mode": "originates"
+        },
+        {
+          "code": "space-travel",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "discovery-wonder",
+          "weight": 3
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 3,
+        "representativeness": 1,
+        "innovation": 3,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept cosmic-meaning (A, B); dropped otherness (B); dropped religion-faith (B); dropped survival (C)"
+    },
+    {
+      "id": "frankenstein",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "artificial-life",
+          "mode": "originates"
+        }
+      ],
+      "questions": [
+        {
+          "code": "scientific-responsibility",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "dropped empathy (A); dropped discovery-wonder (B)"
+    },
+    {
+      "id": "twenty-thousand-leagues",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "extraordinary-invention",
+          "mode": "develops"
+        },
+        {
+          "code": "unexplored-earth",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "discovery-wonder",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        },
+        {
+          "code": "alienation",
+          "weight": 1
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 2,
+        "reach": 3,
+        "historicalRole": 2,
+        "representativeness": 3,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept unexplored-earth (C); kept ecology-nature (A, B); kept alienation (A, C); kept war-violence (A, B); dropped resistance-revolution (A); kept colonialism-empire (B, C); dropped displacement-exile (B)"
+    },
+    {
+      "id": "the-time-machine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "time-travel",
+          "mode": "originates"
+        },
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 3,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "dropped alternative-society (A); dropped biological-alteration (B); kept technology-progress (A, B); kept cosmic-meaning (A, B); novum set at review: biological-alteration, widened in 1.0 to the divergent evolution of humanity, added for the Eloi and Morlocks"
+    },
+    {
+      "id": "sultanas-dream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "environmental-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "gender-sexuality",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 2,
+        "novum": 2,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept environmental-engineering (C); kept war-violence (A, B); kept religion-faith (A, B)"
+    },
+    {
+      "id": "the-machine-stops",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "originates"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "alienation",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 3,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept embodiment (A, B); dropped family-reproduction (B)"
+    },
+    {
+      "id": "rur",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "robots-androids",
+          "mode": "originates"
+        }
+      ],
+      "questions": [
+        {
+          "code": "labor-automation",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": 0,
+        "ambivalent": true
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept resistance-revolution (A, B); kept family-reproduction (A, B)"
+    },
+    {
+      "id": "we",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "originates"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "dropped good-society (A); kept love-desire (A, B); dropped technology-progress (B)"
+    },
+    {
+      "id": "o-presidente-negro",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "time-travel",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "race-racism",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept gender-sexuality (A, B); dropped history-civilization (A); kept state-power (A, B); dropped love-desire (B); dropped family-reproduction (C)"
+    },
+    {
+      "id": "brave-new-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        },
+        {
+          "code": "art-culture",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 3,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept art-culture (A, B); kept inequality-class (A, B); dropped technology-progress (C)"
+    },
+    {
+      "id": "the-invention-of-morel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "simulated-reality",
+          "mode": "originates"
+        },
+        {
+          "code": "mind-uploading",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "love-desire",
+          "weight": 3
+        },
+        {
+          "code": "mortality",
+          "weight": 3
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "consciousness",
+          "weight": 2
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept mind-uploading (A, B); dropped longevity-immortality (C); kept consciousness (A, B); dropped limits-of-knowledge (A); dropped art-culture (A); dropped memory (B); dropped identity (C); kept reality-illusion (C)"
+    },
+    {
+      "id": "nineteen-eighty-four",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "memory",
+          "weight": 2
+        },
+        {
+          "code": "language-communication",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 3,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept resistance-revolution (A, B); kept love-desire (A, B)"
+    },
+    {
+      "id": "foundation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "originates"
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept technology-progress (A, B); dropped corporate-power (A); dropped colonialism-empire (B); dropped war-violence (B)"
+    },
+    {
+      "id": "aniara",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "develops"
+        },
+        {
+          "code": "artificial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "nuclear-catastrophe",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "displacement-exile",
+          "weight": 3
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "dropped art-culture (A); dropped technology-progress (B)"
+    },
+    {
+      "id": "andromeda",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 2,
+        "novum": 2,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 1,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept alien-contact (A, B); dropped interstellar-civilization (C); kept discovery-wonder (A, B); kept love-desire (A, B); dropped scientific-responsibility (B)"
+    },
+    {
+      "id": "solaris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "subverts"
+        },
+        {
+          "code": "alien-worlds",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "limits-of-knowledge",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 3
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "memory",
+          "weight": 2
+        },
+        {
+          "code": "personhood",
+          "weight": 1
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept alien-worlds (A, B); kept personhood (A, B); kept cosmic-meaning (A, B); dropped identity (C)"
+    },
+    {
+      "id": "planet-of-the-apes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 3,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "dropped alien-contact (A); dropped biological-alteration (B); kept history-civilization (A, B); dropped language-communication (A); dropped inequality-class (B); novum set at review: the ape society is built seriously in order to satirize humans, so its mode is develops, not satirizes"
+    },
+    {
+      "id": "dune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-worlds",
+          "mode": "develops"
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "ecology-nature",
+          "weight": 3
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": true
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept alien-worlds (A, B); kept genetic-engineering (C); dropped genetic-engineering (over the limit of 3); dropped resistance-revolution (A); dropped evolution-transcendence (A); dropped state-power (B); dropped war-violence (B); lowered religion-faith to weight 2 (at most two central questions)"
+    },
+    {
+      "id": "the-left-hand-of-darkness",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "gender-sexuality",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "survival",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept alien-worlds (A, B); dropped interstellar-civilization (C); dropped love-desire (A); kept religion-faith (A, B); kept survival (A, C); kept empathy (B, C); dropped displacement-exile (B); novum set at review: biological-alteration, widened in 1.0 to humans whose biology differs from ours in sex, replaces alien-worlds"
+    },
+    {
+      "id": "roadside-picnic",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "artifacts-megastructures",
+          "mode": "originates"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "subverts"
+        }
+      ],
+      "questions": [
+        {
+          "code": "limits-of-knowledge",
+          "weight": 3
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept alien-contact (A, B); kept inequality-class (A, B); dropped empathy (A); dropped scientific-responsibility (B)"
+    },
+    {
+      "id": "japan-sinks",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "natural-catastrophe",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "displacement-exile",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2
+        },
+        {
+          "code": "collective-response",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 1,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept history-civilization (A, B); dropped scientific-responsibility (A); dropped love-desire (A); dropped mortality (B); dropped ecology-nature (B); kept collective-response (C); dropped state-power (C)"
+    },
+    {
+      "id": "kindred",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "time-travel",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "race-racism",
+          "weight": 3
+        },
+        {
+          "code": "memory",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept gender-sexuality (A, B); dropped survival (A); kept freedom-control (B, C); Gate 1 in by majority"
+    },
+    {
+      "id": "neuromancer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "originates"
+        },
+        {
+          "code": "artificial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "cyborgs-body-modification",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "corporate-power",
+          "weight": 3
+        },
+        {
+          "code": "embodiment",
+          "weight": 2
+        },
+        {
+          "code": "consciousness",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": true
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 3,
+        "representativeness": 3,
+        "innovation": 3,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept evolution-transcendence (A, B); dropped personhood (B); dropped identity (C)"
+    },
+    {
+      "id": "story-of-your-life",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "language-communication",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept psi-powers (A, B); dropped discovery-wonder (A); dropped memory (B); dropped otherness (B)"
+    },
+    {
+      "id": "the-three-body-problem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "new-physics",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-invasion",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "limits-of-knowledge",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 1
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 3,
+        "reach": 3,
+        "historicalRole": 3,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "proposals": [],
+      "notes": "kept alien-contact (A, B); kept scientific-responsibility (A, C); kept state-power (A, B); kept cosmic-meaning (A, B); kept ecology-nature (A, B); dropped technology-progress (B); dropped otherness (C); dropped war-violence (C)"
+    },
+    {
+      "id": "frankenstein-in-baghdad",
+      "gate1": "boundary",
+      "boundaryKind": "magic-realism",
+      "novum": [
+        {
+          "code": "artificial-life",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 3
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept identity (A, B); kept colonialism-empire (A, B); kept mortality (A, B); kept religion-faith (A, B); kept state-power (A, B); kept justice-vengeance (C); dropped personhood (C); dropped history-civilization (C); dropped state-power (over the limit of 6)"
+    },
+    {
+      "id": "the-fifth-season",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "natural-catastrophe",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "race-racism",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 2,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept post-collapse (A, B); dropped deep-time (C); kept identity (A, B); kept freedom-control (A, B); dropped state-power (C)"
+    },
+    {
+      "id": "the-obelisk-gate",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "artifacts-megastructures",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "family-reproduction",
+          "weight": 3
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "proposals": [],
+      "notes": "kept post-collapse (A, B); dropped natural-catastrophe (C); dropped good-society (A); kept embodiment (A, B); dropped war-violence (A); dropped ecology-nature (B); dropped freedom-control (B); dropped history-civilization (C)"
+    },
+    {
+      "id": "the-ministry-for-the-future",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "climate-change",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "collective-response",
+          "weight": 3
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 2
+      },
+      "proposals": [],
+      "notes": "kept alternative-society (A, B); kept resistance-revolution (A, B); dropped survival (A); dropped inequality-class (B); kept collective-response (C)"
+    },
+    {
+      "id": "death-of-the-author",
+      "gate1": "boundary",
+      "boundaryKind": "frame-narrative",
+      "novum": [
+        {
+          "code": "robots-androids",
+          "mode": "develops"
+        },
+        {
+          "code": "artificial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "cyborgs-body-modification",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "embodiment",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 1
+        },
+        {
+          "code": "displacement-exile",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "proposals": [],
+      "notes": "kept artificial-intelligence (A, B); kept cyborgs-body-modification (A, C); dropped post-collapse (B); kept displacement-exile (A, B); kept identity (A, C); dropped personhood (B)"
+    }
+  ]
+}

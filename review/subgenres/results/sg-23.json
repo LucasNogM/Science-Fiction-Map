@@ -1,0 +1,194 @@
+{
+  "batch": "sg-23",
+  "works": [
+    { "id": "frankenstein", "subgenres": [] },
+    {
+      "id": "o-doutor-benignus",
+      "subgenres": [
+        {
+          "id": "extraordinary-voyage",
+          "evidence": "inferred",
+          "reason": "A scientific expedition of 1875 into Brazil's interior by balloon and on mules, told for its discoveries in Verne's manner; Pesquisa FAPESP calls it \"the first Verne-inspired science fiction novel to be published in Brazil\"."
+        }
+      ],
+      "doubt": "Lost world left out: the party seeks lost worlds in the interior but meets an emissary from the Sun, not a surviving lost race."
+    },
+    {
+      "id": "the-island-of-doctor-moreau",
+      "subgenres": [],
+      "doubt": "English Wikipedia files it under \"Biopunk novels\", but the cyberpunk definition (near-future networks, corporations, the street) does not fit an 1896 island tale; an isolated island without a lost race is not a lost world."
+    },
+    {
+      "id": "the-iron-heel",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Iron Heel", "url": "https://en.wikipedia.org/wiki/The_Iron_Heel", "note": "\"a dystopian novel\"; Category: Dystopian novels" }
+        }
+      ]
+    },
+    { "id": "the-hands-of-orlac", "subgenres": [] },
+    {
+      "id": "a-fighting-man-of-mars",
+      "subgenres": [
+        {
+          "id": "planetary-romance",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Barsoom", "url": "https://en.wikipedia.org/wiki/Barsoom", "note": "on the Barsoom series, of which this is a novel: \"The stories are science fantasy, belonging to the subgenre planetary romance\"; \"The series can also be classified as the closely related genre sword and planet\"" }
+        }
+      ]
+    },
+    { "id": "star-maker", "subgenres": [] },
+    { "id": "mimsy-were-the-borogoves", "subgenres": [] },
+    {
+      "id": "the-illustrated-man",
+      "subgenres": [],
+      "doubt": "A mixed collection: some stories are apocalyptic (\"The Highway\", \"The Last Night of the World\") and some planetary (\"The Long Rain\"), but no subgenre characterises the book as a whole."
+    },
+    {
+      "id": "the-midas-plague",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "inferred",
+          "reason": "A functioning future society that forces its poor to consume the output of robot factories, extrapolated from postwar consumerism as a satirical warning."
+        }
+      ],
+      "doubt": "The tone is comic and critics call it a satire (William H. Stoddard, Libertarian Futurist Society blog); the dystopia is satirical and the story ends with a fix that leaves the society standing."
+    },
+    {
+      "id": "dorsai",
+      "subgenres": [
+        {
+          "id": "military-sf",
+          "evidence": "named",
+          "source": { "label": "The Encyclopedia of Science Fiction: Military SF", "url": "https://sf-encyclopedia.com/entry/military_sf", "note": "names The Genetic General, the 1960 book title of Dorsai!; English Wikipedia's infobox also gives \"Military Science Fiction\"" }
+        }
+      ]
+    },
+    {
+      "id": "planet-of-the-apes",
+      "subgenres": [],
+      "doubt": "Set mainly on the planet Soror, it could read as a planetary romance, but French Wikipedia calls it a \"Satire de l'humanité, de la science et de la guerre\" and a \"conte philosophique de science-fiction\"; left out as a satirical fable."
+    },
+    { "id": "flowers-for-algernon-1966", "subgenres": [] },
+    {
+      "id": "the-bulls-hour",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Bull's Hour", "url": "https://en.wikipedia.org/wiki/The_Bull's_Hour", "note": "Category: Dystopian novels; Tormance is \"under the ruthless totalitarian control of the ruling class of government bureaucracy\"" }
+        }
+      ],
+      "doubt": "Set mainly on the planet Tormance and framed by a communist utopian Earth; planetary romance and utopia left out because the book's weight is its critique of Tormance's order."
+    },
+    { "id": "beyond-apollo", "subgenres": [] },
+    {
+      "id": "the-best-of-fritz-leiber",
+      "subgenres": [],
+      "doubt": "A mixed collection of SF, fantasy and horror; \"A Pail of Air\" and \"Coming Attraction\" are post-holocaust stories, but no subgenre characterises the whole."
+    },
+    { "id": "the-bicentennial-man", "subgenres": [] },
+    {
+      "id": "the-hitchhikers-guide-to-the-galaxy",
+      "subgenres": [],
+      "doubt": "Wikipedia calls it a \"science fiction comedy novel\"; it parodies galactic adventure, but its tone is not the romantic one of space opera, so space opera is left out."
+    },
+    {
+      "id": "limes-inferior",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Limes inferior", "url": "https://en.wikipedia.org/wiki/Limes_inferior", "note": "\"social science fiction dystopian novel\"; Category: Dystopian novels" }
+        }
+      ]
+    },
+    {
+      "id": "eon",
+      "subgenres": [
+        {
+          "id": "hard-sf",
+          "evidence": "inferred",
+          "reason": "The novel builds its story on the extrapolated physics and engineering of the hollowed asteroid and the infinite Way, and Stephen Baxter's review on the publisher's site (Hachette) places it in the years Bear became \"a modern great of hard SF\"."
+        }
+      ],
+      "doubt": "Baxter also finds its handling of science looser than that of scientifically trained peers and calls it \"rooted firmly in space opera traditions\"; space opera left out because the action stays near Earth and inside the Stone. The nuclear war (\"the Death\") is an episode, not the subject, so apocalyptic is left out."
+    },
+    {
+      "id": "the-urth-of-the-new-sun",
+      "subgenres": [
+        {
+          "id": "dying-earth",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Urth of the New Sun", "url": "https://en.wikipedia.org/wiki/The_Urth_of_the_New_Sun", "note": "\"Like Book of the New Sun, it is of the Dying Earth subgenre.\"" }
+        }
+      ]
+    },
+    {
+      "id": "use-of-weapons",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Use of Weapons", "url": "https://en.wikipedia.org/wiki/Use_of_Weapons", "note": "Category: Space opera novels" }
+        }
+      ],
+      "doubt": "Zakalwe's campaigns as a mercenary general and the ethics of using people as weapons could make it military SF, but the book is not usually so called; left out."
+    },
+    {
+      "id": "the-iron-dragons-daughter",
+      "subgenres": [],
+      "doubt": "Wikipedia calls it a \"science fantasy novel\"; its industrialised Faerie is not an alternate nineteenth century, so steampunk is left out."
+    },
+    {
+      "id": "forever-peace",
+      "subgenres": [
+        {
+          "id": "military-sf",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Forever Peace", "url": "https://en.wikipedia.org/wiki/Forever_Peace", "note": "Category: Military science fiction novels" }
+        }
+      ]
+    },
+    { "id": "passage-willis", "subgenres": [] },
+    {
+      "id": "never-let-me-go",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia (es): Nunca me abandones", "url": "https://es.wikipedia.org/wiki/Nunca_me_abandones", "note": "\"una novela distópica\"" }
+        }
+      ],
+      "doubt": "English Wikipedia files it under \"Biopunk novels\", but there are no networks, corporations or street, so cyberpunk is left out."
+    },
+    {
+      "id": "the-fat-years",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Fat Years", "url": "https://en.wikipedia.org/wiki/The_Fat_Years", "note": "Category: Dystopian novels; cites a review titled \"Chan Koonchung's dystopian vision of China in 2013\"" }
+        }
+      ]
+    },
+    {
+      "id": "ancillary-mercy",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Ancillary Mercy", "url": "https://en.wikipedia.org/wiki/Ancillary_Mercy", "note": "the lead calls the trilogy it concludes a \"space opera\"; Category: Space opera novels" }
+        }
+      ]
+    },
+    {
+      "id": "there-is-no-antimemetics-division",
+      "subgenres": [],
+      "doubt": "Wikipedia calls it \"a literary work of science fiction–horror\"; the threat to all of humanity could suggest apocalyptic, but the book is about the secret struggle against it, not a catastrophe and its aftermath."
+    }
+  ]
+}

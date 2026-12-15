@@ -1,0 +1,203 @@
+{
+  "coder": "rel-15 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-conqueror-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Cryonic suspension as medicine (freezing the dying to revive them when they can be cured) sits between longevity-immortality (death overcome) and time-travel, whose inclusions name 'the long sleep or suspended animation'. The codebook should say which code takes cryonics when the aim is to defeat death rather than to reach the future."
+      ],
+      "notes": "The sources do not settle the ending: the synopsis rests on the publisher's blurb, Goodreads reader reviews (which disagree on whether Halim enters the Fortress of the Sleepers or simply fails, and one says a late future sequence is a hunger hallucination) and the Markaz Review excerpt, which frames the work as extending life by centuries and defeating 'that ancient enemy'; coded from what these support, so horizon 0 (sad, the dream deferred to an unknown future). Longevity put first because the excerpt and blurb frame the freezing as conquering death; a reviewer applying the time-travel inclusion literally could swap the order. Society 0 rather than -1: Campbell's reading of a critique of Nasserism and stagnation is known only from his article's title. Novum +1 rather than 0: the invention is the hero's noble dream and the world is not ready for it, though the blurb speaks of 'the ethics and madness of science' and Marzouk embodies its misuse."
+    },
+    {
+      "id": "fuga-para-parte-alguma",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The giant Amazonian ants are called mutant in the blurb, but no source gives a cause (radiation is not mentioned), so biological-alteration is coded for a species changed by nature; conventional because the SFE ties it to Wells's 'The Empire of the Ants' and the giant-insect disaster story was well established by 1961. Post-collapse covers the fall of cities and nuclear plants and the three survivors' endless flight. Ecology-nature is central on Campos's reading of the ants as nature's revenge for exploitation."
+    },
+    {
+      "id": "o-tragedie-cereasca",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The novel itself was not read and the sources are thin: Rodriguez (Sci Phi Journal, checked) gives only that a celestial body destroys Earth's inhabitants, seen by an astronomer on Venus, with 'a sense of loss' added to wonder; Hobana and Jurnalul give the atomic war, which may be backstory only, hence nuclear-catastrophe as a second code at 'develops' (an early, not a first, atomic-war motif). The cosmic collision is conventional in the Flammarion 'astronomical novel' tradition. Society 0 rather than +1: the Positivistic future that renounced atomic weapons by convention is attested only indirectly."
+    },
+    {
+      "id": "the-cyberiad",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "satirizes" },
+        { "code": "artificial-intelligence", "mode": "satirizes" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs: robot constructors and the thinking machines they build, treated comically. Simulated-reality is for 'The Seventh Sally', the most discussed story (a miniature kingdom whose subjects may truly suffer), at 'develops'. Society -1 for the cosmos of cruel, capricious kings the constructors serve and outwit; 0 is defensible if the fable-world is read as mere backdrop. Novum -1 because the inventions repeatedly go wrong and critics read the cycle as sceptical of faith in progress, though the tone is playful rather than alarmed."
+    },
+    {
+      "id": "robot-snerg",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "consciousness", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The superbeings come first because the SFE grounds the novel in their 'bleak cosmological model' and the author said Nadistoty would have been a better title; the robot narrator who learns he is BER-66 could equally lead, as Cordasco makes 'robot or human?' the central question. Simulated-reality covers the replica city, the doubles and the doubt whether the shelter is still on Earth (critics compare it to The Matrix and Lem's Corcoran boxes). The ending (the robot develops a consciousness of its own) is from the research synopsis; Cordasco's review does not give it."
+    },
+    {
+      "id": "death-ray-on-a-coral-island",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The laser death ray and the compact atomic battery are coded as extraordinary-invention (the death ray is named in its inclusions); future-war was considered for the super-weapon but no war of the future is shown, only a Cold War technothriller. Novum 0: science is good or evil according to who holds it, a tool the imperialists covet and the patriots turn against them. Ma and Zhang's 'science-gender system' reading (an all-male story) was not coded as gender-sexuality: it concerns an absence the critics point out rather than a question the story takes up."
+    },
+    {
+      "id": "folding-beijing",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering is coded for the folding mechanism and the enforced sleep that keep the three classes apart in time. Society -2 because the class segregation is systematic and central, even though the characters accept it with a shrug; that resignation, with the warmth of Lao Dao's care for Tangtang, shows in the horizon (-1). State-power 1 for the papers, detentions and the official who reverses the Change over a lost data key."
+    },
+    {
+      "id": "micromegas",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alien-contact", "mode": "originates" },
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with boundary satire: the scale, the Newtonian voyage and the plurality of worlds serve the philosophical satire. Alien-contact 'originates' on Roberts and Stableford, who call it the first story of aliens coming to Earth; the worlds of Sirius and Saturn (their senses and lifespans) follow Fontenelle, hence conventional. Society -1 for the human wars and quarrels the giants find absurd; novum 0 because the visitors are a vantage point rather than a promise or threat; horizon 0, since the blank book closes the question of final causes with irony rather than despair."
+    },
+    {
+      "id": "napoleon-and-the-conquest-of-the-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "originates" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "organized-science", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Organized-science is coded for the catalogue of inventions under the universal monarchy (airships, flying cars, weather control, writing machines), a society remade by science rather than one invention. All three stance values are the more conservative of two: the book presents the universal monarchy as a Bonapartist utopia of progress (+2 on Burel's reading), but conquest, imposed faith and the lonely death of Napoleon are visible costs, and Van Herp finds criticism of the regime slipping through; not coded ambivalent, since the irony is at most an undertone."
+    },
+    {
+      "id": "around-the-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Space-travel 'develops' rather than 'originates': the gun-launched voyage was set up in From the Earth to the Moon, and this volume extends it to free flight, weightlessness, steering rockets and a return by splashdown. Alien-worlds is for the selenography (the far side, the possible ruins, the conclusion that the Moon is now lifeless); limits-of-knowledge 1 for the unresolved question of past lunar life."
+    }
+  ]
+}

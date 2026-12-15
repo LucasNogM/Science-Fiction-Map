@@ -1,0 +1,373 @@
+{
+  "group": "events-a",
+  "events": [
+    {
+      "id": "neanderthal-discovery",
+      "year": 1856,
+      "category": "science",
+      "label": "Neanderthal fossil found in Germany's Neander Valley",
+      "description": "Quarry workers near Düsseldorf unearthed bones that Fuhlrott and Schaaffhausen identified as a prehistoric human population distinct from ours; named Homo neanderthalensis in 1864, it opened the question of other human species sharing the planet.",
+      "novum": ["terrestrial-intelligence", "deep-time"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Neanderthal 1\"", "url": "https://en.wikipedia.org/wiki/Neanderthal_1" }
+      ]
+    },
+    {
+      "id": "origin-of-species",
+      "year": 1859,
+      "category": "science",
+      "label": "Darwin publishes On the Origin of Species",
+      "description": "Charles Darwin's book argued that species change over generations by natural selection and descend from common ancestors, making humanity a product of evolution that could keep diverging over vast spans of time.",
+      "novum": ["biological-alteration", "deep-time"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"On the Origin of Species\"", "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species" }
+      ]
+    },
+    {
+      "id": "martian-canals",
+      "year": 1877,
+      "category": "science",
+      "label": "Schiaparelli maps \"canali\" on Mars",
+      "description": "At the 1877 opposition Giovanni Schiaparelli, in Milan, mapped linear \"canali\" on Mars; Percival Lowell later read them as irrigation works of a dying civilization, an image that shaped decades of fiction about Martians.",
+      "novum": ["alien-worlds", "alien-contact", "alien-invasion"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Martian canals\"", "url": "https://en.wikipedia.org/wiki/Martian_canals" }
+      ]
+    },
+    {
+      "id": "galton-eugenics",
+      "year": 1883,
+      "category": "science",
+      "label": "Galton names eugenics, the selective breeding of humans",
+      "description": "In Inquiries into Human Faculty and Its Development, Francis Galton introduced the word eugenics for improving human heredity by controlled breeding, launching a movement that shaped science and state policy into the twentieth century.",
+      "novum": ["genetic-engineering", "social-engineering"],
+      "anticipatedBy": [
+        {
+          "work": "the-city-of-the-sun",
+          "source": {
+            "label": "Mackenzie Cooley, \"The Italian Monk Who Foresaw Europe's Obsession With Eugenics\", Literary Hub (excerpt from The Perfection of Nature, University of Chicago Press)",
+            "url": "https://lithub.com/the-italian-monk-who-foresaw-europes-obsession-with-eugenics/",
+            "note": "The historian presents Campanella as having foreseen Europe's eugenics obsession: his Solarians \"had mastered a Renaissance version of eugenics\", with state-supervised human breeding."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"History of eugenics\"", "url": "https://en.wikipedia.org/wiki/History_of_eugenics" }
+      ]
+    },
+    {
+      "id": "discovery-of-radioactivity",
+      "year": 1896,
+      "category": "science",
+      "label": "Becquerel discovers radioactivity; the Curies follow",
+      "description": "In Paris, Henri Becquerel found that uranium salts emit penetrating rays; Marie and Pierre Curie then isolated polonium and radium, revealing energy locked inside atoms and that elements can transmute.",
+      "novum": ["new-physics", "nuclear-catastrophe"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Radioactive decay\" (History of discovery)", "url": "https://en.wikipedia.org/wiki/Radioactive_decay" }
+      ]
+    },
+    {
+      "id": "special-relativity",
+      "year": 1905,
+      "category": "science",
+      "label": "Einstein's special relativity",
+      "description": "Albert Einstein's paper \"On the Electrodynamics of Moving Bodies\" made time relative to motion, with time dilation, length contraction and mass-energy equivalence; Minkowski soon recast it as four-dimensional spacetime.",
+      "novum": ["new-physics", "space-travel", "time-travel"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Special relativity\"", "url": "https://en.wikipedia.org/wiki/Special_relativity" }
+      ]
+    },
+    {
+      "id": "tunguska-event",
+      "year": 1908,
+      "category": "science",
+      "label": "Tunguska air burst flattens Siberian forest",
+      "description": "On 30 June 1908 a space object, probably an asteroid or comet, exploded over the Podkamennaya Tunguska River in Siberia, flattening about 2,150 km² of forest; fiction later recast it as a crashed alien ship.",
+      "novum": ["natural-catastrophe", "alien-contact"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Tunguska event\"", "url": "https://en.wikipedia.org/wiki/Tunguska_event" },
+        { "label": "Wikipedia, \"Tunguska event in fiction\" (on Kazantsev's 1946 story \"Explosion\" and the alien-ship hypothesis)", "url": "https://en.wikipedia.org/wiki/Tunguska_event_in_fiction" }
+      ]
+    },
+    {
+      "id": "influenza-pandemic-1918",
+      "year": 1918,
+      "category": "science",
+      "label": "The 1918 influenza pandemic",
+      "description": "From 1918 to 1920 an influenza pandemic reached every inhabited continent, infecting about a third of humanity and killing an estimated 25 to 50 million people, the deadliest outbreak of modern times.",
+      "novum": ["pandemic"],
+      "anticipatedBy": [
+        {
+          "work": "the-scarlet-plague",
+          "source": {
+            "label": "\"Pandemic Fear and Literature: Observations from Jack London's The Scarlet Plague\", Emerging Infectious Diseases (CDC), October 2014 essay, abridged podcast transcript",
+            "url": "https://www2c.cdc.gov/podcasts/media/pdf/EID_11-20-14_Pandemic%20Fear%20and%20Literature%20Jack%20London.pdf",
+            "note": "States that \"London's novel foresaw the first and most severe influenza pandemic in history, the Spanish influenza of 1918–1920\", which began six years after the book appeared."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Spanish flu\"", "url": "https://en.wikipedia.org/wiki/Spanish_flu" }
+      ]
+    },
+    {
+      "id": "voronoff-rejuvenation-grafts",
+      "year": 1920,
+      "category": "science",
+      "label": "Voronoff's monkey-gland rejuvenation grafts",
+      "description": "In 1920 the surgeon Serge Voronoff first grafted monkey testicle tissue onto a man to restore youth; the fashionable, later discredited treatment reached thousands of patients and fed satires such as Bulgakov's Heart of a Dog.",
+      "novum": ["longevity-immortality", "biological-alteration"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Serge Voronoff\"", "url": "https://en.wikipedia.org/wiki/Serge_Voronoff" }
+      ]
+    },
+    {
+      "id": "nuclear-fission-discovery",
+      "year": 1938,
+      "category": "science",
+      "label": "Hahn and Strassmann discover nuclear fission",
+      "description": "In Berlin in December 1938 Otto Hahn and Fritz Strassmann found that neutrons split uranium nuclei; Lise Meitner and Otto Frisch explained the process, opening the way to chain reactions, nuclear power and the atomic bomb.",
+      "novum": ["nuclear-catastrophe", "new-physics"],
+      "anticipatedBy": [
+        {
+          "work": "the-world-set-free",
+          "source": {
+            "label": "Wikipedia, \"The World Set Free\"",
+            "url": "https://en.wikipedia.org/wiki/The_World_Set_Free",
+            "note": "The novel imagines scientists solving \"the problem of inducing radio-activity in the heavier elements and so tapping the internal energy of atoms\" in 1933, then atomic bombs; Szilard read it in 1932 and it aided his conception of the real bomb."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Discovery of nuclear fission\"", "url": "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission" }
+      ]
+    },
+    {
+      "id": "dna-double-helix",
+      "year": 1953,
+      "category": "science",
+      "label": "Structure of DNA revealed as a double helix",
+      "description": "Watson and Crick published the double-helix model of DNA in Nature, built on X-ray data from Rosalind Franklin and Maurice Wilkins; its base pairing showed how genetic material copies itself, founding molecular genetics.",
+      "novum": ["genetic-engineering"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid\"", "url": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid" }
+      ]
+    },
+    {
+      "id": "many-worlds-interpretation",
+      "year": 1957,
+      "category": "science",
+      "label": "Everett proposes the many-worlds interpretation",
+      "description": "Hugh Everett's relative-state formulation of quantum mechanics held that the universal wavefunction never collapses but branches at each measurement; popularized as \"many worlds\" in the 1970s, it gave parallel universes a physical footing.",
+      "novum": ["parallel-worlds"],
+      "anticipatedBy": [
+        {
+          "work": "the-garden-of-forking-paths",
+          "source": {
+            "label": "Wikipedia, \"The Garden of Forking Paths\" (citing Dominic Moran, \"Borges and the Multiverse\", Bulletin of Spanish Studies, 2012, and DeWitt and Graham, The Many-Worlds Interpretation of Quantum Mechanics, 1973)",
+            "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths",
+            "note": "\"The story's theme has been said to foreshadow the many-worlds interpretation of quantum mechanics\"; Bryce DeWitt drew the parallel in his preface to the many-worlds anthology."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Many-worlds interpretation\"", "url": "https://en.wikipedia.org/wiki/Many-worlds_interpretation" }
+      ]
+    },
+    {
+      "id": "project-ozma",
+      "year": 1960,
+      "category": "science",
+      "label": "Project Ozma, the first radio search for aliens",
+      "description": "At Green Bank, West Virginia, Frank Drake pointed a radio telescope at Tau Ceti and Epsilon Eridani on the 21 cm hydrogen line, listening for artificial signals: the first modern search for extraterrestrial intelligence. None was found.",
+      "novum": ["alien-contact"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Project Ozma\"", "url": "https://en.wikipedia.org/wiki/Project_Ozma" }
+      ]
+    },
+    {
+      "id": "mariner-4-mars",
+      "year": 1965,
+      "category": "science",
+      "label": "Mariner 4 reveals a cratered, barren Mars",
+      "description": "The first spacecraft images of Mars showed a cratered, Moon-like surface, an atmosphere far thinner than expected and no magnetic field, ending belief in Martian canals and civilizations and recasting Mars as a world to settle.",
+      "novum": ["alien-worlds", "space-colonization"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mariner 4\"", "url": "https://en.wikipedia.org/wiki/Mariner_4" },
+        { "label": "Wikipedia, \"Martian canals\" (Mariner 4 \"debunked for good\" the canals)", "url": "https://en.wikipedia.org/wiki/Martian_canals" }
+      ]
+    },
+    {
+      "id": "first-heart-transplant",
+      "year": 1967,
+      "category": "science",
+      "label": "First human heart transplant, in Cape Town",
+      "description": "On 3 December 1967 Christiaan Barnard's team at Groote Schuur Hospital transplanted the heart of Denise Darvall into Louis Washkansky, who lived 18 days; the operation made organ transplantation a public and ethical question worldwide.",
+      "novum": ["biological-alteration"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Louis Washkansky\"", "url": "https://en.wikipedia.org/wiki/Louis_Washkansky" }
+      ]
+    },
+    {
+      "id": "recombinant-dna",
+      "year": 1973,
+      "category": "science",
+      "label": "Recombinant DNA creates the first transgenic organism",
+      "description": "After Paul Berg spliced the first recombinant DNA in 1972, Herbert Boyer and Stanley Cohen engineered E. coli to carry foreign genes in 1973; fears of escaped organisms led to the 1975 Asilomar conference on biosafety.",
+      "novum": ["genetic-engineering"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Genetic engineering\" (History)", "url": "https://en.wikipedia.org/wiki/Genetic_engineering" },
+        { "label": "Wikipedia, \"Asilomar Conference on Recombinant DNA\"", "url": "https://en.wikipedia.org/wiki/Asilomar_Conference_on_Recombinant_DNA" }
+      ]
+    },
+    {
+      "id": "first-ivf-baby",
+      "year": 1978,
+      "category": "science",
+      "label": "Louise Brown, the first baby conceived by IVF",
+      "description": "Born on 25 July 1978 in Oldham, England, Louise Brown was conceived by in vitro fertilization developed by Robert Edwards, Patrick Steptoe and Jean Purdy; the press hailed the first \"test-tube baby\" in the language of Brave New World.",
+      "novum": ["genetic-engineering"],
+      "anticipatedBy": [
+        {
+          "work": "brave-new-world",
+          "source": {
+            "label": "George Dvorsky, \"Why Brave New World Is No Longer the Terrifying Dystopia It Used To Be\", Gizmodo, 21 September 2015",
+            "url": "https://gizmodo.com/why-brave-new-world-is-no-longer-the-terrifying-dystopi-1731043972",
+            "note": "Says the novel \"gave us the concept of 'test tube babies'\" and \"anticipates a number of key advancements, including powerful reproductive technologies (such as in vitro fertilization\"; it credits Haldane's 1923 Daedalus as the first to speculate about IVF."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Louise Brown\"", "url": "https://en.wikipedia.org/wiki/Louise_Brown" }
+      ]
+    },
+    {
+      "id": "alvarez-impact-hypothesis",
+      "year": 1980,
+      "category": "science",
+      "label": "Alvarez team links dinosaur extinction to asteroid impact",
+      "description": "Luis and Walter Alvarez, Frank Asaro and Helen Michel reported a worldwide iridium spike at the Cretaceous–Paleogene boundary and proposed that an asteroid impact killed the dinosaurs; the Chicxulub crater was later identified as the likely site.",
+      "novum": ["natural-catastrophe", "deep-time"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Alvarez hypothesis\"", "url": "https://en.wikipedia.org/wiki/Alvarez_hypothesis" }
+      ]
+    },
+    {
+      "id": "aids-epidemic",
+      "year": 1981,
+      "category": "science",
+      "label": "First AIDS cases reported, opening the HIV pandemic",
+      "description": "On 5 June 1981 the US CDC reported unusual pneumonia among five gay men in Los Angeles, the first recognized AIDS cases; the virus, HIV, had crossed from chimpanzees in Central Africa decades earlier and spread worldwide.",
+      "novum": ["pandemic"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"History of HIV/AIDS\"", "url": "https://en.wikipedia.org/wiki/History_of_HIV/AIDS" }
+      ]
+    },
+    {
+      "id": "traversable-wormholes",
+      "year": 1988,
+      "category": "science",
+      "label": "Morris and Thorne show wormholes could be traversable",
+      "description": "Kip Thorne and Michael Morris showed that general relativity allows wormholes a traveller could cross, if held open by exotic matter, and with Ulvi Yurtsever how one could become a time machine.",
+      "novum": ["space-travel", "new-physics", "time-travel"],
+      "anticipatedBy": [
+        {
+          "work": "contact",
+          "source": {
+            "label": "Wikipedia, \"Contact (novel)\"",
+            "url": "https://en.wikipedia.org/wiki/Contact_(novel)",
+            "note": "The 1985 novel sends its travellers across the galaxy through wormholes; \"Sagan's friend, physicist Kip Thorne, gave Sagan ideas on the nature of wormholes\" while Sagan was outlining it, three years before the Morris–Thorne papers."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Wormhole\" (Morris–Thorne wormhole, 1988)", "url": "https://en.wikipedia.org/wiki/Wormhole" }
+      ]
+    },
+    {
+      "id": "first-exoplanet-sunlike-star",
+      "year": 1995,
+      "category": "science",
+      "label": "First exoplanet found around a Sun-like star",
+      "description": "Michel Mayor and Didier Queloz of the University of Geneva detected 51 Pegasi b, a giant planet circling its star every four days: the first exoplanet around a Sun-like star and prototype of the hot Jupiters.",
+      "novum": ["alien-worlds"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"51 Pegasi b\"", "url": "https://en.wikipedia.org/wiki/51_Pegasi_b" }
+      ]
+    },
+    {
+      "id": "dolly-the-sheep",
+      "year": 1996,
+      "category": "science",
+      "label": "Dolly, first mammal cloned from an adult cell",
+      "description": "Born on 5 July 1996 at Scotland's Roslin Institute and announced in February 1997, the sheep Dolly was cloned by Ian Wilmut and Keith Campbell through somatic cell nuclear transfer from an adult cell.",
+      "novum": ["genetic-engineering"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dolly (sheep)\"", "url": "https://en.wikipedia.org/wiki/Dolly_(sheep)" }
+      ]
+    },
+    {
+      "id": "oumuamua-interstellar-object",
+      "year": 2017,
+      "category": "science",
+      "label": "ʻOumuamua, the first known interstellar visitor",
+      "description": "Detected on 19 October 2017 by the Pan-STARRS telescope in Hawaii, ʻOumuamua was the first object seen passing through the Solar System from interstellar space; its elongated, cigar-like shape prompted radio searches for alien signals.",
+      "novum": ["alien-contact", "artifacts-megastructures"],
+      "anticipatedBy": [
+        {
+          "work": "rendezvous-with-rama",
+          "source": {
+            "label": "Ray Norris (Western Sydney University), \"No sign of alien life so far on the mystery visitor from space, but we're still looking\", The Conversation, 18 December 2017",
+            "url": "https://theconversation.com/no-sign-of-alien-life-so-far-on-the-mystery-visitor-from-space-but-were-still-looking-89223",
+            "note": "The astronomer recalls that Clarke's novel \"describes the high-speed entry of a cylindrical object into the Solar system\", first taken for an asteroid, and draws the parallel with the fast, cigar-shaped ʻOumuamua."
+          }
+        }
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"1I/ʻOumuamua\"", "url": "https://en.wikipedia.org/wiki/1I/%CA%BBOumuamua" },
+        { "label": "NASA Science, \"'Oumuamua\"", "url": "https://science.nasa.gov/solar-system/comets/oumuamua/" }
+      ]
+    },
+    {
+      "id": "crispr-edited-babies",
+      "year": 2018,
+      "category": "science",
+      "label": "He Jiankui announces the first gene-edited babies",
+      "description": "In Shenzhen, China, He Jiankui announced twin girls whose embryos he had edited with CRISPR to disable the CCR5 gene against HIV; worldwide condemnation followed, and a court sentenced him to prison in 2019.",
+      "novum": ["genetic-engineering"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"He Jiankui affair\"", "url": "https://en.wikipedia.org/wiki/He_Jiankui_affair" }
+      ]
+    },
+    {
+      "id": "covid-19-pandemic",
+      "year": 2020,
+      "category": "science",
+      "label": "The COVID-19 pandemic",
+      "description": "First recorded in Wuhan, China, in December 2019 and declared a pandemic by the WHO on 11 March 2020, COVID-19 brought lockdowns worldwide; about 7 million deaths were officially reported, with estimated true deaths of 18 to 35 million.",
+      "novum": ["pandemic"],
+      "anticipatedBy": [],
+      "sources": [
+        { "label": "Wikipedia, \"COVID-19 pandemic\"", "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic" }
+      ]
+    }
+  ],
+  "notes": "Category science only (physics, astronomy, biology, genetics, medicine). Anticipations are recorded only where a source says the work imagined or foresaw the event. Two anticipation sources are journalism rather than studies (Gizmodo for Brave New World and IVF; The Conversation, by an astronomer, for Rendezvous with Rama and ʻOumuamua), and the Contact entry rests on Wikipedia's account of Thorne advising Sagan on wormholes before 1988, not on an explicit claim of prediction. Checked and left empty: The Time Machine as an anticipation of relativity (no source found); Professor Dowell's Head and the heart transplant (no source); cloning fiction before Dolly (no source names a corpus work); Heart of a Dog is a reaction to Voronoff and its corpus year (1968) is late anyway; COVID-19 'predictions' concern works outside the corpus (Koontz's The Eyes of Darkness) and were rejected by fact-checkers. sf-encyclopedia.com returned HTTP 429 and could not be consulted."
+}

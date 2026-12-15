@@ -1,0 +1,31 @@
+{
+  "pair": "a-princess-of-mars--aelita",
+  "decision": "keep",
+  "relation": {
+    "source": "a-princess-of-mars",
+    "target": "aelita",
+    "type": "influence",
+    "evidence": "contested",
+    "strength": 1,
+    "description": "Tolstoy's Martian romance, in which an Earth engineer reaches Mars and loves its princess amid a revolution, follows the template A Princess of Mars set. The SFE calls Aelita 'inspired by Edgar Rice Burroughs'; Tynyanov saw only 'clear parallels', and Tolstaya and Ronen question his reading.",
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Russia\"",
+        "url": "https://sf-encyclopedia.com/entry/russia",
+        "note": "Calls Aelita 'a landmark of early Soviet sf, inspired by Edgar Rice Burroughs' (quote from the record's lead; the page returned HTTP 429 on re-check). Names the author, not a book."
+      },
+      {
+        "label": "Википедия (ru), \"Аэлита (роман)\", section \"Литературные предшественники\"",
+        "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)",
+        "note": "Yuri Tynyanov (1924) saw borrowings from Wells's The War of the Worlds but only 'явные параллели с марсианскими романами Э. Берроуза'; Anatoly Britikov agreed on the parallels. Elena Tolstaya and Omri Ronen criticise Tynyanov, noting that four Burroughs novels were translated into Russian only by 1924 and presenting Tolstoy as ahead of that wave."
+      },
+      {
+        "label": "ERBzine, review of Aelita",
+        "url": "https://www.erbzine.com/mag17/1742.html",
+        "note": "Reads Aelita as a Soviet counterpart of A Princess of Mars (Earthman, Martian princess, uprising, parting) but concedes it cannot say whether Burroughs inspired it."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "No source names A Princess of Mars itself: the SFE names Burroughs and the Russian critics his 'Martian novels'. A Princess of Mars is used as the founding volume whose premise (an Earthman on Mars wins a Martian princess) Aelita shares; a reviewer may prefer to attach the relation to the Barsoom series if it has a record. Evidence set to contested because the SFE asserts inspiration while the Russian scholarship cited by Wikipedia speaks of parallels and disputes Tynyanov's derivation; whether Tolstoy had read Burroughs (in English or German) by 1921-22 is undocumented."
+}

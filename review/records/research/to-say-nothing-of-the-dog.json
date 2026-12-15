@@ -1,0 +1,47 @@
+{
+  "id": "to-say-nothing-of-the-dog",
+  "identity": {
+    "checked": ["authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1998,
+        "found": 1997,
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie", "note": "Gives 'New York: Bantam Books, 1997' but adds that the book is dated 1998; the English Wikipedia infobox also says 1997." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel by Bantam Books (Bantam Spectra), New York, released late in 1997 though the book itself is dated 1998, with a cover by Eric Dinyer.",
+  "firstEdition": { "publisher": "Bantam Books (Bantam Spectra)", "place": "New York", "year": 1997 },
+  "authors": [
+    { "id": "connie-willis", "name": "Connie Willis", "nameOriginal": null, "born": 1945, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1999, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Locus Award", "category": "SF novel", "year": 1999, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1999, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "Wikipedia dates the nomination 1998, by the eligibility year." },
+    { "award": "SF Site Readers Poll", "category": "SF/fantasy book", "year": 1999, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "Reader poll without a shortlist: 3rd place." },
+    { "award": "Premio Ignotus", "category": "Foreign novel", "year": 2000, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "For the Spanish translation." },
+    { "award": "Prix Ozone", "category": "SF novel (foreign)", "year": 2001, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "For the French translation." },
+    { "award": "Kurd Laßwitz Preis", "category": "Foreign novel", "year": 2002, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "For the German translation." },
+    { "award": "Deutscher Phantastik Preis", "category": "Foreign novel", "year": 2002, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "sfadb lists it as 'Phantastik Preis', nominated." },
+    { "award": "Seiun Award", "category": "Translated novel", "year": 2005, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Connie Willis", "url": "https://www.sfadb.com/Connie_Willis" }, "note": "For the Japanese translation." }
+  ],
+  "synopsis": "In 2057 Oxford, Lady Schrapnell drives the time-lagged historian Ned Henry to find the 'bishop's bird stump', an ugly ornament lost when Coventry Cathedral burned. Sent to 1888, Ned must also return an object his colleague Verity Kindle brought forward, opening an incongruity that threatens the continuum: Princess Arjumand, the cat of the heiress Tossie Mering, in a future where cats are extinct. After a comic boat trip down the Thames, he and Verity try to keep Tossie's history on the course her diary records, but their meddling spreads to Waterloo and the Blitz. Time repairs itself, the mysterious 'Mr C' with whom Tossie elopes is identified, and the bird stump surfaces in 2057, showing lost things can be recovered.",
+  "readings": "John Clute (SFE) calls it 'a long (perhaps excessively long) jeu d'esprit' along the Thames of 1888, modelled on Jerome K. Jerome's Three Men in a Boat, lighter than Doomsday Book. Its oddness, he suggests, lies in Willis's intense nostalgia for Jerome's imaginary England, treated as though it had actually existed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie" },
+    { "label": "Wikipedia (en), To Say Nothing of the Dog", "url": "https://en.wikipedia.org/wiki/To_Say_Nothing_of_the_Dog" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ToSayNothingOfTheDog(1stEd).jpg",
+    "edition": "Bantam Books (Bantam Spectra), New York, 1997 (dated 1998), hardcover",
+    "isFirstEdition": true,
+    "notes": "Fair-use file in the English Wikipedia infobox, captioned 'Cover of first edition (hardcover)', cover art by Eric Dinyer (also credited by the SFE). Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year in doubt: the SFE gives Bantam, New York, 1997 while noting the book is dated 1998, and Wikipedia says 1997; the awards (Hugo and Nebula of 1999) treat it as a work of 1998. A reviewer should decide whether a late-1997 release makes 1997 the year, with 1998 as the imprint date. The ending in the synopsis is thin: Wikipedia does not name 'Mr C' or say where the bird stump is found. The title comes from the subtitle of Jerome K. Jerome's Three Men in a Boat (1889), which both sources name as the model (not recorded as a relation lead, per the light-record rule). Author: Constance Elaine Trimmer Willis, born 31 December 1945, Denver (SFE)."
+}

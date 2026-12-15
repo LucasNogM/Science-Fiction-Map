@@ -1,0 +1,58 @@
+{
+  "id": "i-am-legend",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Fawcett Gold Medal Books, Greenwich, Connecticut, on 7 August 1954, with a cover by Stanley Meltzoff; it had no earlier magazine appearance.",
+  "firstEdition": { "publisher": "Fawcett Gold Medal", "place": "Greenwich, Connecticut", "year": 1954 },
+  "authors": [
+    { "id": "richard-matheson", "name": "Richard Matheson", "nameOriginal": null, "born": 1926, "died": 2013, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Geffen Award", "category": "Translated SF book", "year": 2008, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Richard Matheson", "url": "https://www.sfadb.com/Richard_Matheson" }, "note": "Israeli award for the Hebrew translation (sfadb category 'sf book')." },
+    { "award": "Horror Writers Association, Vampire Novel of the Century Award", "category": "Special award", "year": 2012, "result": "winner", "source": { "label": "Wikipedia, I Am Legend (novel)", "url": "https://en.wikipedia.org/wiki/I_Am_Legend_(novel)" }, "note": "'In 2012, the Horror Writers Association gave I Am Legend the special Vampire Novel of the Century Award', presented with the Bram Stoker Awards for 2011." }
+  ],
+  "synopsis": "After a bacterial pandemic, spread by dust storms, has turned humanity into vampires, Robert Neville lives alone in a fortified house in Los Angeles. At night the creatures, among them his former neighbour Ben Cortman, besiege the house; by day he drinks, stakes the sleeping vampires and scavenges. Flashbacks show the deaths of his wife and daughter. Working with library books and a microscope, he identifies the bacillus behind vampirism and explains garlic, sunlight and stakes scientifically, and he befriends and loses a stray dog. After three years he meets Ruth, an apparently healthy woman. She knocks him out and leaves a note: she belongs to the infected who keep the disease in check with medicine, she was sent to spy on him, and their new society fears him as the killer of their people, her husband among them. Neville stays. Ruth's people storm his house, gleefully destroying the mindless vampires, and capture him wounded. In his cell Ruth gives him suicide pills. Seeing the crowd outside stare at him in dread, he understands that to the new race he is the monster now, a legend.",
+  "readings": "The SFE classes the novel as a post-holocaust story straddling terror fiction and sf, and calls it 'perhaps the very peak of all paranoid sf' for its 'obsessive images of persecution'. Criticism summarized by Wikipedia reads it as a novel of isolation and loneliness and of role reversal: the last man, who rationalizes the vampire myth through science, ends as the monster of a new society. Mathias Clasen calls it 'the product of an anxious artistic mind working in an anxious cultural climate' and credits it with the germ theory of vampirism; Dan Schneider called it 'perhaps the greatest novel written on human loneliness', while Damon Knight found its characters 'child's drawings'. The attitude to the pandemic is alarm, and the ending is bleak for humanity, though the new species inherits the world.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Matheson, Richard\"", "url": "https://sf-encyclopedia.com/entry/matheson_richard" },
+    { "label": "Wikipedia, I Am Legend (novel)", "url": "https://en.wikipedia.org/wiki/I_Am_Legend_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:IAmLegend25028.jpg",
+    "edition": "Fawcett Gold Medal, Greenwich, Connecticut, 1954 (paperback original)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file hosted on English Wikipedia, so the licence would be 'citation'; nothing on Commons. The file page labels it the first-edition cover (it replaced an earlier upload wrongly labelled as the first edition, which was a 1970 reprint) but names neither publisher nor artist; the SFE credits the 1954 cover to Stanley Meltzoff."
+  },
+  "relationLeads": [
+    {
+      "work": "The Last Man (Mary Shelley, 1826)",
+      "corpusId": "the-last-man",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "One major influence upon Matheson and others of the genre is the Mary Shelley novel, The Last Man, about an immune person surviving in a plague-infested world.",
+      "source": { "label": "Wikipedia, I Am Legend (novel)", "url": "https://en.wikipedia.org/wiki/I_Am_Legend_(novel)" }
+    },
+    {
+      "work": "Night of the Living Dead (George A. Romero, 1968)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "It was also an inspiration for George A. Romero's Night of the Living Dead (1968).",
+      "source": { "label": "Wikipedia, I Am Legend (novel)", "url": "https://en.wikipedia.org/wiki/I_Am_Legend_(novel)", "note": "A film, not a literary work." }
+    },
+    {
+      "work": "Children of the Night (Dan Simmons, 1992)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "With I Am Legend, Matheson instituted the germ theory of vampirism, a take on the old archetype which has since been tackled by other writers (notably, Dan Simmons in Children of the Night from 1992).",
+      "source": { "label": "Wikipedia, I Am Legend (novel)", "url": "https://en.wikipedia.org/wiki/I_Am_Legend_(novel)", "note": "Wikipedia quoting Mathias Clasen (2010); the wording states a shared idea rather than direct influence." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Fawcett Gold Medal, Greenwich, Connecticut, 1954) and Wikipedia (7 August 1954). The HWA honour is a one-off special award, recorded as a win; a reviewer may decide whether it counts. Wikipedia also states more generally that the novel influenced the zombie genre and that Stephen King and the makers of Fallout (a video game) cited it, without naming a single literary work."
+}

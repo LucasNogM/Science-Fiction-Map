@@ -1,0 +1,630 @@
+{
+  "batch": "recal-above-03",
+  "entries": [
+    {
+      "id": "walking-the-clouds",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first anthology of Indigenous science fiction", "source": "University of Arizona Press listing and Publishers Weekly review (promotional/review claims, not a named history)", "contested": true }
+      },
+      "scores": { "influence": 2, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award win or finalist place and no canonical list found; journal reviews (Foundation, SAIL) are not acclaim evidence under the table" },
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The 'first anthology of its kind' claim comes only from the publisher and Publishers Weekly; no named history or encyclopedia states it" }
+      ],
+      "justification": "Dillon's introduction 'Imagining Indigenous Futurisms' is credited with launching the term (influence kept at 2), but the anthology has no award or canonical list, and its 'first anthology of Indigenous sf' status rests on publisher and Publishers Weekly blurbs, not a named history. No SFE entry or survey quote found for tradition standing.",
+      "sources": [
+        { "label": "University of Arizona Press, Walking the Clouds", "url": "https://uapress.arizona.edu/book/walking-the-clouds", "note": "publisher's 'first anthology' claim" },
+        { "label": "Wikipedia, Indigenous futurisms", "url": "https://en.wikipedia.org/wiki/Indigenous_futurisms", "note": "pointer: term 'used by Grace Dillon' (Gaertner 2015); Gore review in SAIL 2013" }
+      ],
+      "notes": "No SFE entry found for Dillon or for Indigenous futurism (sf-encyclopedia.com/entry/dillon_grace_l and /indigenous_futurism return 404). If a scholarly survey stating the 'first anthology' claim is found, historical role would return to 2."
+    },
+    {
+      "id": "children-of-time",
+      "evidence": {
+        "awards": [
+          { "award": "Arthur C. Clarke Award", "category": null, "year": 2016, "result": "winner" },
+          { "award": "Seiun Award", "category": "translated novel", "year": 2022, "result": "nominee" },
+          { "award": "Hugo Award", "category": "series (Children of Time sequence)", "year": 2023, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 10,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "reach", "from": 1, "to": 2, "reason": "The author's foreign-editions pages list Children of Time in Arabic, Brazilian Portuguese, Bulgarian, Chinese, Croatian, Czech, Dutch, French and German, besides Japanese and Romanian" }
+      ],
+      "justification": "Arthur C. Clarke Award winner (2016), a single major win; the 2023 Hugo went to the series, not this novel. Seiun nominee in Japan. Published in at least ten languages (Arabic, Bulgarian, Chinese, Croatian, Czech, Dutch, French, German, Japanese, Portuguese), so reach rises to 2. Innovation kept: uplift narrated from inside a non-human evolving society.",
+      "sources": [
+        { "label": "sfadb, Adrian Tchaikovsky", "url": "https://www.sfadb.com/Adrian_Tchaikovsky", "note": null },
+        { "label": "Adrian Tchaikovsky, international editions (A-C)", "url": "https://adriantchaikovsky.com/international1.html", "note": "Arabic, Brazilian, Bulgarian, Chinese" },
+        { "label": "Adrian Tchaikovsky, international editions (C-G)", "url": "https://adriantchaikovsky.com/international2.html", "note": "Croatian, Czech, Dutch, French, German" }
+      ],
+      "notes": "Translation count is a lower bound from two of the author's foreign-edition pages plus the recorded Japanese and Romanian editions. SFE (\"Tchaikovsky, Adrian\") says he 'became of notable sf interest for the Children of Time sequence', a remark on the series without a standing phrase for the novel, and that he repudiated the 2023 series Hugo over vote tampering."
+    },
+    {
+      "id": "central-station",
+      "evidence": {
+        "awards": [
+          { "award": "John W. Campbell Memorial Award", "category": null, "year": 2017, "result": "winner" },
+          { "award": "Arthur C. Clarke Award", "category": null, "year": 2017, "result": "finalist" },
+          { "award": "Locus Award", "category": "SF novel", "year": 2017, "result": "4th place" },
+          { "award": "Chinese Nebula (Xingyun)", "category": "translated work", "year": 2021, "result": "winner" },
+          { "award": "Neukom Institute Literary Arts Award", "category": null, "year": 2018, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 10,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "John W. Campbell Memorial Award winner (2017), confirmed by sfadb, plus a Xingyun award for translated fiction (2021); Clarke finalist and fourth in the Locus poll. No canonical list, so acclaim stays 2. Its publisher reports editions in more than ten languages, which holds reach at 2.",
+      "sources": [
+        { "label": "sfadb, Lavie Tidhar", "url": "https://www.sfadb.com/Lavie_Tidhar", "note": null },
+        { "label": "Tachyon Publications, Central Station", "url": "https://tachyonpublications.com/product/central-station/", "note": "more than ten languages" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Tidhar, Lavie\"", "url": "https://sf-encyclopedia.com/entry/tidhar_lavie", "note": null }
+      ],
+      "notes": "The Xingyun win is from the recorded justification; sfadb does not list it. The Neukom award is a specialist award (counts 1)."
+    },
+    {
+      "id": "ninefox-gambit",
+      "evidence": {
+        "awards": [
+          { "award": "Locus Award", "category": "first novel", "year": 2017, "result": "winner" },
+          { "award": "Hugo Award", "category": "novel", "year": 2017, "result": "finalist" },
+          { "award": "Nebula Award", "category": "novel", "year": 2017, "result": "finalist" },
+          { "award": "Arthur C. Clarke Award", "category": null, "year": 2017, "result": "finalist" },
+          { "award": "Seiun Award", "category": "translated novel", "year": 2021, "result": "nominee" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Locus Award for best first novel (2017), a major win, with Hugo, Nebula and Clarke finalist places and a Seiun nomination for the Japanese translation (sfadb). No canonical list. Innovation kept at 2: calendrical 'exotic technology' makes physics depend on a population's shared belief, a substantial renewal of military space opera.",
+      "sources": [
+        { "label": "sfadb, Yoon Ha Lee", "url": "https://www.sfadb.com/Yoon_Ha_Lee", "note": null },
+        { "label": "Wikipedia, Ninefox Gambit", "url": "https://en.wikipedia.org/wiki/Ninefox_Gambit", "note": "pointer" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "the-obelisk-gate",
+      "evidence": {
+        "awards": [
+          { "award": "Hugo Award", "category": "novel", "year": 2017, "result": "winner" },
+          { "award": "Nebula Award", "category": "novel", "year": 2017, "result": "finalist" },
+          { "award": "World Fantasy Award", "category": "novel", "year": 2017, "result": "finalist" },
+          { "award": "Locus Award", "category": "fantasy novel", "year": 2017, "result": "2nd place" },
+          { "award": "Geffen Award", "category": "translated fantasy book", "year": 2025, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 6,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Hugo Award for Best Novel (2017), a single major win; Nebula and World Fantasy finalist, second in the Locus fantasy poll; the Israeli Geffen award for its Hebrew edition (2025). Translated into at least six languages (Spanish, French, Polish, Hungarian, Hebrew, Portuguese), so reach stays 2. The 2021 TriStar trilogy deal is unproduced.",
+      "sources": [
+        { "label": "sfadb, N. K. Jemisin", "url": "https://www.sfadb.com/N_K_Jemisin", "note": null },
+        { "label": "Lecturalia, El cielo de piedra (Nova)", "url": "https://www.lecturalia.com/libro/100720/el-cielo-de-piedra", "note": "Spanish series La Tierra Fragmentada; El portal de los obeliscos (2018)" },
+        { "label": "Tania Ksiazka, Kamienne niebo (SQN)", "url": "https://www.taniaksiazka.pl/kamienne-niebo-n-k-jemisin-p-1990662.html", "note": "Polish series names Wrota Obeliskow" }
+      ],
+      "notes": "Geffen Award (Israel) is a national award not in list A, counted 1. Translation evidence partly from retailer and library listings (French La porte de cristal, Hungarian Az obeliszkkapu)."
+    },
+    {
+      "id": "the-power",
+      "evidence": {
+        "awards": [
+          { "award": "Baileys Women's Prize for Fiction", "category": null, "year": 2017, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [{ "medium": "television series", "title": "The Power (Prime Video)", "year": 2023, "wide": true }],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first sf novel to win the Women's Prize for Fiction", "source": "recorded justification", "contested": false }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 1, "reason": "The Women's Prize is not in list A (not a national literature's principal prize; eligibility restricted to women), so it counts as a specialist award; sfadb has no genre-award record for Alderman" }
+      ],
+      "justification": "Won the 2017 Baileys Women's Prize, which SFE calls 'non-genre-aligned' and which is not in list A, so acclaim is 1; no genre award or canonical list. The nine-part Prime Video series (2023) keeps reach at 2. Being the prize's first sf winner is a notable episode. SFE's author entry gives no standing phrase.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Alderman, Naomi\"", "url": "https://sf-encyclopedia.com/entry/alderman_naomi", "note": "'won the non-genre-aligned Baileys Women's Prize for Fiction'" },
+        { "label": "Wikipedia, The Power (Alderman novel)", "url": "https://en.wikipedia.org/wiki/The_Power_(Alderman_novel)", "note": "pointer: Prime Video series 2023" }
+      ],
+      "notes": "Reviewer decision: whether the Women's Prize for Fiction is a peer of the Booker for list A. Counted 1 here; at 2 the work would stay in. sfadb.com/Naomi_Alderman returns 404."
+    },
+    {
+      "id": "the-marrow-thieves",
+      "evidence": {
+        "awards": [
+          { "award": "Governor General's Literary Award", "category": "young people's literature, text (English)", "year": 2017, "result": "winner" },
+          { "award": "Sunburst Award", "category": "young adult", "year": 2018, "result": "winner" },
+          { "award": "Kirkus Prize", "category": "young readers' literature", "year": 2017, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 4,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE author entry only summarizes the premise; no named history, survey or study stating its standing in Indigenous sf was found" }
+      ],
+      "justification": "Sunburst Award, young-adult category (2018, sfadb) and the Governor General's Award (2017), both list A wins in one season: acclaim 2. The SFE entry on Dimaline describes the premise without any standing phrase, and searches found studies placing it within Indigenous Futurisms but none calling it a landmark or best-known work, so tradition standing falls to 1.",
+      "sources": [
+        { "label": "sfadb, Cherie Dimaline", "url": "https://www.sfadb.com/Cherie_Dimaline", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Dimaline, Cherie\"", "url": "https://sf-encyclopedia.com/entry/dimaline_cherie", "note": "premise only" },
+        { "label": "Kirkus Prize 2017", "url": "https://www.kirkusreviews.com/prize/2017/", "note": null },
+        { "label": "Goodreads, The Marrow Thieves, editions", "url": "https://www.goodreads.com/work/editions/55810844-the-marrow-thieves", "note": "languages: English, French (Pilleurs de rêves, Boréal), German (Die Traumdiebe, Heyne), Persian" }
+      ],
+      "notes": "Kirkus Prize counts 1. Translations found: French, German, Persian, plus a 2024 Brazilian Portuguese deal; under five, so reach stays 1."
+    },
+    {
+      "id": "the-stone-sky",
+      "evidence": {
+        "awards": [
+          { "award": "Hugo Award", "category": "novel", "year": 2018, "result": "winner" },
+          { "award": "Nebula Award", "category": "novel", "year": 2018, "result": "winner" },
+          { "award": "Locus Award", "category": "fantasy novel", "year": 2018, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 5,
+        "traditionSource": null,
+        "first": { "claim": "completed the first trilogy to win three consecutive Best Novel Hugos", "source": "SFE, entry \"Jemisin, N K\": 'an unprecedented acknowledgement of popularity' (an award record, not the first work of a tradition or movement)", "contested": false }
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Hugo, Nebula and Locus (fantasy) wins in 2018 are one season's evidence, so acclaim is 2 without canonical lists. Translated into Spanish (El cielo de piedra, Nova), Polish (Kamienne niebo, SQN), French, Hungarian (A megkövült égbolt) and Portuguese (Morro Branco): reach 2. The trilogy's Hugo run is a notable episode.",
+      "sources": [
+        { "label": "sfadb, N. K. Jemisin", "url": "https://www.sfadb.com/N_K_Jemisin", "note": null },
+        { "label": "Lecturalia, El cielo de piedra", "url": "https://www.lecturalia.com/libro/100720/el-cielo-de-piedra", "note": null },
+        { "label": "Tania Ksiazka, Kamienne niebo", "url": "https://www.taniaksiazka.pl/kamienne-niebo-n-k-jemisin-p-1990662.html", "note": null },
+        { "label": "Skoob, O céu de pedra", "url": "https://www.skoob.com.br/o-ceu-de-pedra-980354ed981630.html", "note": null }
+      ],
+      "notes": "French and Hungarian editions from library/retailer listings found by search. SFE's Jemisin entry gives no standing phrase for the volume; its 'unprecedented acknowledgement of popularity' concerns the trilogy's Hugos."
+    },
+    {
+      "id": "welcome-to-your-authentic-indian-experience",
+      "evidence": {
+        "awards": [
+          { "award": "Hugo Award", "category": "short story", "year": 2018, "result": "winner" },
+          { "award": "Nebula Award", "category": "short story", "year": 2018, "result": "winner" },
+          { "award": "Theodore Sturgeon Memorial Award", "category": null, "year": 2018, "result": "finalist" },
+          { "award": "World Fantasy Award", "category": "short story", "year": 2018, "result": "finalist" },
+          { "award": "Locus Award", "category": "short story", "year": 2018, "result": "2nd place" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE's Roanhorse entry names the story only as her first genre publication and gives its awards; no history or study stating its standing in Indigenous sf was found; the Locus column is not a history" }
+      ],
+      "justification": "Hugo and Nebula for short story (2018), one season's evidence: acclaim 2; Sturgeon and World Fantasy finalist, second in Locus. SFE says only that she 'began to publish stories of genre interest with' it and that it won both awards, with no standing phrase, so tradition standing falls to 1. The Amazon option (2020) is unproduced.",
+      "sources": [
+        { "label": "sfadb, Rebecca Roanhorse", "url": "https://www.sfadb.com/Rebecca_Roanhorse", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Roanhorse, Rebecca\"", "url": "https://sf-encyclopedia.com/entry/roanhorse_rebecca", "note": "debut and awards only" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "friday-black",
+      "evidence": {
+        "awards": [
+          { "award": "PEN/Jean Stein Book Award", "category": null, "year": 2019, "result": "winner" },
+          { "award": "Dylan Thomas Prize", "category": null, "year": 2019, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 4,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 1, "reason": "The PEN/Jean Stein Book Award is not in list A; sfadb lists no award for Friday Black" },
+        { "dimension": "reach", "from": 2, "to": 1, "reason": "Four translations found (Spanish, Catalan, French, Brazilian Portuguese), below the five the table needs; no released adaptation" }
+      ],
+      "justification": "Won the PEN/Jean Stein Book Award (2019), a prize outside list A, and was a Dylan Thomas Prize finalist; sfadb records no genre award for it. Translated into Spanish (Libros del Asteroide), Catalan (Empúries), French (Albin Michel) and Brazilian Portuguese (Touché), four languages, so reach is 1. SFE's author entry gives it no standing phrase.",
+      "sources": [
+        { "label": "sfadb, Nana Kwame Adjei-Brenyah", "url": "https://www.sfadb.com/Nana_Kwame_Adjei-Brenyah", "note": "lists only Chain-Gang All-Stars" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Adjei-Brenyah, Nana Kwame\"", "url": "https://sf-encyclopedia.com/entry/adjei-brenyah_nana_kwame", "note": "collection 'assembled with other early work'; no standing phrase" },
+        { "label": "Libros del Asteroide, Friday Black press note", "url": "https://librosdelasteroide.com/public/index.php/descargar/nota-de-prensa/5838", "note": "Spanish, 2021" },
+        { "label": "Touché Livros, Friday Black", "url": "https://www.touchelivros.com.br/friday-black-ed-2023/", "note": "Brazilian Portuguese, 2023" }
+      ],
+      "notes": "PEN/Jean Stein Book Award (US) counted 1 as a prize outside list A. Catalan edition: Empúries, 2021, ISBN 9788417879907. Other translations (German, Italian) not searched; five or more would restore reach 2."
+    },
+    {
+      "id": "a-memory-called-empire",
+      "evidence": {
+        "awards": [
+          { "award": "Hugo Award", "category": "novel", "year": 2020, "result": "winner" },
+          { "award": "Nebula Award", "category": "novel", "year": 2020, "result": "finalist" },
+          { "award": "Arthur C. Clarke Award", "category": null, "year": 2020, "result": "finalist" },
+          { "award": "Locus Award", "category": "first novel", "year": 2020, "result": "2nd place" },
+          { "award": "Compton Crook Award", "category": "first novel", "year": 2020, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 15,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "reach", "from": 1, "to": 2, "reason": "Goodreads' editions page offers 15 languages besides English (among them Bulgarian, Chinese, Czech, French, German, Italian, Polish, Russian, Spanish, Turkish); Spanish (Nocturna) and French (Un souvenir nommé empire) editions confirmed by search" },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE says only that Martine 'is of specific sf interest for the Teixcalaan sequence beginning with A Memory Called Empire', a remark about the series, not a standing phrase for this novel; no history found" }
+      ],
+      "justification": "Hugo for Best Novel and the Compton Crook Award (2020), with Nebula and Clarke finalist places and second in the Locus first-novel poll: acclaim 2. Editions in about fifteen languages raise reach to 2. SFE's author entry places her sf interest in the Teixcalaan sequence but gives no standing phrase for the novel, so tradition standing is 1.",
+      "sources": [
+        { "label": "sfadb, Arkady Martine", "url": "https://www.sfadb.com/Arkady_Martine", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Martine, Arkady\"", "url": "https://sf-encyclopedia.com/entry/martine_arkady", "note": null },
+        { "label": "Goodreads, A Memory Called Empire, editions", "url": "https://www.goodreads.com/work/editions/59457173-a-memory-called-empire", "note": "language filter used as a pointer to translated editions" },
+        { "label": "Bibliosurf, Un souvenir nommé empire", "url": "https://www.bibliosurf.com/Un-souvenir-nomme-empire.html", "note": "French edition" }
+      ],
+      "notes": "Compton Crook counts 1 (specialist first-novel award). Translation count rests on Goodreads' language filter, a user-maintained source."
+    },
+    {
+      "id": "gideon-the-ninth",
+      "evidence": {
+        "awards": [
+          { "award": "Locus Award", "category": "first novel", "year": 2020, "result": "winner" },
+          { "award": "Ignotus", "category": "foreign novel", "year": 2022, "result": "winner" },
+          { "award": "William L. Crawford Award", "category": null, "year": 2020, "result": "winner" },
+          { "award": "Hugo Award", "category": "novel", "year": 2020, "result": "finalist" },
+          { "award": "Nebula Award", "category": "novel", "year": 2020, "result": "finalist" },
+          { "award": "World Fantasy Award", "category": "novel", "year": 2020, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Locus Award for best first novel (2020) and Spain's Ignotus for foreign novel (2022), both list A wins, with Hugo, Nebula and World Fantasy finalist places (sfadb): acclaim 2, no canonical list. Representativeness kept at 2: SFE describes a galactic empire where 'spaceships coexist with swordplay', and the protocol names it as a standard example of science fantasy.",
+      "sources": [
+        { "label": "sfadb, Tamsyn Muir", "url": "https://www.sfadb.com/Tamsyn_Muir", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Muir, Tamsyn\"", "url": "https://sf-encyclopedia.com/entry/muir_tamsyn", "note": null }
+      ],
+      "notes": "Crawford Award counts 1. Translations known: Spanish (Ignotus) and Brazilian Portuguese (Alta Novel); full count not checked, reach left at 1."
+    },
+    {
+      "id": "the-testaments",
+      "evidence": {
+        "awards": [
+          { "award": "Booker Prize", "category": null, "year": 2019, "result": "winner (joint)" },
+          { "award": "Kurd-Laßwitz-Preis", "category": "foreign work", "year": 2020, "result": "winner" },
+          { "award": "Goodreads Choice Award", "category": "fiction", "year": 2019, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [
+          { "medium": "television series", "title": "The Testaments (Hulu)", "year": 2026, "wide": true },
+          { "medium": "radio", "title": "BBC Radio 4 serial", "year": 2019, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Joint winner of the 2019 Booker Prize, a list A literary prize (a shared award counts like an unshared one), and of the Kurd-Laßwitz-Preis for foreign work (2020): acclaim 2 without canonical lists. Hulu's series premiered on 8 April 2026, a widely released adaptation, so reach stays 2. Brazilian edition by Rocco (2019).",
+      "sources": [
+        { "label": "sfadb, Margaret Atwood", "url": "https://www.sfadb.com/Margaret_Atwood", "note": "Kurd Lasswitz foreign novel 2020 winner; Locus SF novel 8th; Prometheus nominee" },
+        { "label": "Wikipedia, The Testaments", "url": "https://en.wikipedia.org/wiki/The_Testaments", "note": "pointer: Booker, Hulu premiere 8 April 2026" },
+        { "label": "Skoob, Os Testamentos", "url": "https://www.skoob.com.br/book/11606956", "note": null }
+      ],
+      "notes": "Goodreads Choice is a reader poll (counts 1)."
+    },
+    {
+      "id": "africanfuturism",
+      "evidence": {
+        "awards": [
+          { "award": "Locus Award", "category": "anthology", "year": 2021, "result": "2nd place" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first anthology to engage the term Africanfuturism directly", "source": "Brittle Paper (publisher) billing", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE's Talabi entry says only that it 'collects sf works by major African and African-diaspora writers', with no standing phrase; no history or survey found" }
+      ],
+      "justification": "Second in the 2021 Locus poll for anthology, a finalist place: acclaim 1; the Nommo won by Tsamaase's story belongs to the story, not the book. The 'first Africanfuturism anthology' billing is the publisher's. SFE's Talabi entry only says it 'collects sf works by major African and African-diaspora writers', so tradition standing is 1. Representativeness kept at 2.",
+      "sources": [
+        { "label": "sfadb, Wole Talabi", "url": "https://www.sfadb.com/Wole_Talabi", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Talabi, Wole\"", "url": "https://sf-encyclopedia.com/entry/talabi_wole", "note": null },
+        { "label": "Wikipedia, Africanfuturism: An Anthology", "url": "https://en.wikipedia.org/wiki/Africanfuturism:_An_Anthology", "note": "pointer" }
+      ],
+      "notes": "SFE has no Nigeria entry (404) and its Africa entry is only a cross-reference."
+    },
+    {
+      "id": "deep-wheel-orcadia",
+      "evidence": {
+        "awards": [
+          { "award": "Arthur C. Clarke Award", "category": null, "year": 2022, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 0, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "reach", "from": 0, "to": 1, "reason": "Published by Picador with a Poetry Book Society recommendation and a Clarke win: notable in its own market, which the table scores 1" }
+      ],
+      "justification": "Arthur C. Clarke Award winner (2022), its only award record on sfadb: acclaim 2. Innovation kept at 2: a verse novel in Orcadian with a facing English version, which the Clarke chair said 'makes you rethink what sf can do'. Picador edition and Poetry Book Society recommendation make it notable in its market; no translations found.",
+      "sources": [
+        { "label": "sfadb, Harry Josephine Giles", "url": "https://www.sfadb.com/Harry_Josephine_Giles", "note": null },
+        { "label": "File 770, Giles wins 2022 Arthur C. Clarke Award", "url": "https://file770.com/giles-wins-2022-arthur-c-clarke-award/", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "o2-arena",
+      "evidence": {
+        "awards": [
+          { "award": "Nebula Award", "category": "novelette", "year": 2022, "result": "winner" },
+          { "award": "Hugo Award", "category": "novelette", "year": 2022, "result": "finalist" },
+          { "award": "BSFA Award", "category": "short fiction", "year": 2022, "result": "finalist" },
+          { "award": "British Fantasy Award", "category": "short fiction", "year": 2022, "result": "finalist" },
+          { "award": "Nommo Award", "category": "novelette", "year": 2022, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first African-born Black writer to win the Nebula for novelette", "source": "recorded justification (Wikipedia pointer)", "contested": false }
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE's Ekpeki entry says only that the story 'won a Nebula as best novelette'; SFE has no Nigeria entry and its Africa entry is a cross-reference; no history of African sf found discussing it" }
+      ],
+      "justification": "Nebula for novelette (2022), a list A win, with Hugo, BSFA, British Fantasy and Nommo finalist places: acclaim 2. The SFE entry on Ekpeki records only that it 'won a Nebula as best novelette', and no history of African sf discussing its standing was found, so tradition standing is 1. Being a first African-born winner is a notable episode.",
+      "sources": [
+        { "label": "sfadb, Oghenechovwe Donald Ekpeki", "url": "https://www.sfadb.com/Oghenechovwe_Donald_Ekpeki", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Ekpeki, Oghenechovwe Donald\"", "url": "https://sf-encyclopedia.com/entry/ekpeki_oghenechovwe_donald", "note": null },
+        { "label": "Wikipedia, Nommo Award", "url": "https://en.wikipedia.org/wiki/Nommo_Award", "note": "pointer: Nommo shortlist" }
+      ],
+      "notes": "Nommo finalist place is from the recorded justification; sfadb does not list it."
+    },
+    {
+      "id": "prophet-song",
+      "evidence": {
+        "awards": [
+          { "award": "Booker Prize", "category": null, "year": 2023, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 35,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Booker Prize winner (2023), a list A literary prize for sf published outside the genre: acclaim 2, with no genre award or canonical list. Ireland's best-selling book of 2023 and translated into some 35 languages, among them French, Italian and Portuguese, so reach stays 2. No history of the genre discusses it yet.",
+      "sources": [
+        { "label": "Wikipedia, Prophet Song", "url": "https://en.wikipedia.org/wiki/Prophet_Song", "note": "pointer: Booker win, translations" },
+        { "label": "NPR, Prophet Song", "url": "https://www.npr.org/2023/11/26/1215303899", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "the-ministry-of-time",
+      "evidence": {
+        "awards": [
+          { "award": "Hugo Award", "category": "novel", "year": 2025, "result": "finalist" },
+          { "award": "Arthur C. Clarke Award", "category": null, "year": 2025, "result": "finalist" },
+          { "award": "Locus Award", "category": "first novel", "year": 2025, "result": "3rd place" },
+          { "award": "Goodreads Choice Award", "category": "science fiction", "year": 2024, "result": "winner" },
+          { "award": "Dymocks Book of the Year", "category": null, "year": 2024, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 13,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 2, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 1, "reason": "No list A win: Hugo and Clarke finalist, third in Locus; its wins (Goodreads Choice, Dymocks, ABIA International Book, Libby) are reader or trade awards that count 1" }
+      ],
+      "justification": "Hugo finalist, Clarke shortlist and third in the Locus first-novel poll (sfadb), with wins only of reader and trade awards (Goodreads Choice, Dymocks, ABIA): acclaim 1. The Bookseller reported translation deals in 13 territories, and Spanish (Un puente sobre el tiempo) and Brazilian (Rocco) editions are out: reach 2. The BBC/A24 series began filming in August 2026.",
+      "sources": [
+        { "label": "sfadb, Kaliane Bradley", "url": "https://www.sfadb.com/Kaliane_Bradley", "note": null },
+        { "label": "Wikipedia, The Ministry of Time (novel)", "url": "https://en.wikipedia.org/wiki/The_Ministry_of_Time_(novel)", "note": "pointer: awards, BBC series status" },
+        { "label": "The Bookseller, Sceptre pre-empts Bradley's debut", "url": "https://thebookseller.com/rights/sceptre-pre-empts-bradleys-debut-amid-a-flurry-of-international-interest", "note": "13 territories; Penguin (German), Mondadori (Italian)" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Bradley, Kaliane\"", "url": "https://sf-encyclopedia.com/entry/bradley_kaliane", "note": "no standing phrase; 'acutely knowing' use of the SF Megatext is a quality judgement" }
+      ],
+      "notes": "Reach 2 rests partly on rights deals (13 territories); two translations confirmed published. The TV series is unreleased."
+    },
+    {
+      "id": "the-lord-from-the-spinach-field",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "Ada Barbaro (author of La fantascienza nella letteratura araba, 2013), interview in ArabLit, 2013; Ian Campbell, Arabic Science Fiction (2018), chapter on the novel", "quote": "Barbaro chose works 'more representative and of more impact', among them The Lord Arrived from the Spinach Field, which 'is actually a dystopia'; Campbell's chapters five to ten are 'entirely devoted to detailed analyses' of six novels including it" },
+        "first": { "claim": "first Arabic dystopian novel: dystopia is 'a theme which actually was born with him in Arabic literature' (Barbaro); 'can be considered the precursor to an Arabic dystopian genre' (Bakker, Al Jadid, 2018)", "source": "Ada Barbaro, ArabLit interview 2013; Barbara Bakker, Al Jadid 22:75 (2018)", "contested": false }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 0, "historicalRole": 2, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award, finalist place or canonical list found for the novel; Moussa's Egyptian state prizes are for his career or other books" }
+      ],
+      "justification": "Ada Barbaro, historian of Arabic sf, says dystopia 'was born with him in Arabic literature' with this novel; Bakker says it 'can be considered the precursor to an Arabic dystopian genre': historical role 2. Barbaro lists it among works 'more representative and of more impact', and Campbell's Arabic Science Fiction (2018) gives it a chapter: tradition standing 2.",
+      "sources": [
+        { "label": "ArabLit, Science Fiction in Arabic: 'It Was Not Born All of a Sudden' (Barbaro interview)", "url": "https://arablit.org/2013/09/30/science-fiction-in-arabic-it-was-not-born-all-of-a-sudden/", "note": null },
+        { "label": "Al Jadid, Barbara Bakker, Dystopic Trends in Modern Arabic Literature", "url": "https://aljadid.com/node/2131", "note": null },
+        { "label": "Mashriq & Mahjar 8:2 (2021), review of Campbell, Arabic Science Fiction", "url": "https://lebanesestudies.ojs.chass.ncsu.edu/index.php/mashriq/article/download/320/352/1734?inline=1", "note": "chapter list" },
+        { "label": "ArabLit, Prominent Egyptian Novelist Sabri Moussa, 1932-2018", "url": "https://arablit.org/2018/01/18/prominent-egyptian-novelist-sabri-moussa-1932-2018/", "note": "'father of the dystopic novel'" }
+      ],
+      "notes": "Historical role 2 rests on an interview with the historian rather than her book, corroborated by Bakker's hedged 'can be considered'; the 2018 ArabLit paraphrase says 'a father'. Reviewer may judge the claim qualified (1). Bakker dates the first serial to 1981 (Sabah al-Khayr)."
+    },
+    {
+      "id": "the-queue",
+      "evidence": {
+        "awards": [
+          { "award": "English PEN Translates award", "category": null, "year": 2017, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 5,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No SFE entry; SFE's Arabic SF entry omits it; Bakker's survey uses it as one of 'selected samples of the most recent Arabic dystopian fiction available in English', an example without a standing phrase; other studies are single-work readings without one" }
+      ],
+      "justification": "Translated into English (Melville House, 2016), Turkish, Portuguese, Italian and German: five languages, reach 2. Its only award is an English PEN translation award (counts 1). Bakker's survey of Arabic dystopias treats it as one of 'selected samples of the most recent Arabic dystopian fiction available in English', which gives no standing, and SFE omits it: tradition standing 1.",
+      "sources": [
+        { "label": "Wikipedia, Basma Abdel Aziz", "url": "https://en.wikipedia.org/wiki/Basma_Abdel_Aziz", "note": "pointer: Turkish, Portuguese, Italian, German translations; English PEN award" },
+        { "label": "Al Jadid, Barbara Bakker, Dystopic Trends in Modern Arabic Literature", "url": "https://aljadid.com/node/2131", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Arabic SF\"", "url": "https://sf-encyclopedia.com/entry/arabic_sf", "note": "does not mention the novel" }
+      ],
+      "notes": "Single-work studies exist (Mokrushina, Vestnik SPbU 2021; Beskova, Asian and African Studies 2022, unreadable PDF); none quoted with a standing phrase."
+    },
+    {
+      "id": "iraq-100",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first anthology of science fiction to have emerged from Iraq", "source": "Tor US edition subtitle (2017), repeated by SFE only as the title variant", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 0, "reason": "No award win or finalist place (no sfadb record) and no canonical list; year-end lists (Guardian, NPR, Tor.com, World Literature Today) are not acclaim evidence under the table" },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE's Arabic SF entry lists it only in the bibliography, the SFE Blasim entry describes it without evaluation, and Bakker's survey uses it as a sample; no standing phrase found" }
+      ],
+      "justification": "No award, finalist place or canonical list; year-end selections (Guardian, NPR) do not count: acclaim 0. 'First sf anthology from Iraq' is Tor's subtitle, which SFE reproduces only as a title variant: historical role 1. SFE's Arabic SF entry lists it only in its bibliography: tradition standing 1. Influence kept: it launched Comma's '+100' series.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Blasim, Hassan\"", "url": "https://sf-encyclopedia.com/entry/blasim_hassan", "note": "'an Original Anthology containing tales set in Iraq in 2103'" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Arabic SF\"", "url": "https://sf-encyclopedia.com/entry/arabic_sf", "note": "bibliography only" },
+        { "label": "Al Jadid, Barbara Bakker, Dystopic Trends in Modern Arabic Literature", "url": "https://aljadid.com/node/2131", "note": "used as one of 'selected samples'" },
+        { "label": "Comma Press, Iraq + 100", "url": "https://commapress.co.uk/books/iraq-100", "note": null }
+      ],
+      "notes": "sfadb.com/Hassan_Blasim returns 404. The +100 series (Palestine, Iran, China, Afghanistan) could support an influence of 2; kept at 1 as recorded."
+    },
+    {
+      "id": "the-second-war-of-the-dog",
+      "evidence": {
+        "awards": [
+          { "award": "International Prize for Arabic Fiction", "category": null, "year": 2018, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The judges' citation is not a history; SFE has no Nasrallah entry and its Arabic SF entry omits the novel; Bakker mentions it in passing, as a book 'the media' defined as dystopic" }
+      ],
+      "justification": "Winner of the 2018 International Prize for Arabic Fiction, a list A prize: acclaim 2. Only Persian editions (Gol-Azin 2018, Samam 2020) found, so reach is 1. SFE has no entry for it, and Bakker's survey of Arabic dystopias mentions it only in passing as a book 'the media' called dystopic: tradition standing 1.",
+      "sources": [
+        { "label": "ArabLit, Nasrallah's The Second War of the Dog wins 2018 IPAF", "url": "https://arablit.org/2018/04/24/ibrahim-nasrallahs-the-second-war-of-the-dog-wins-2018-international-prize-for-arabic-fiction/", "note": null },
+        { "label": "Al Jadid, Barbara Bakker, Dystopic Trends in Modern Arabic Literature", "url": "https://aljadid.com/node/2131", "note": "passing mention" },
+        { "label": "Goodreads, editions of Harb al-Kalb al-Thaniya", "url": "https://www.goodreads.com/work/editions/52688678", "note": "Arabic and Persian editions only" }
+      ],
+      "notes": "A 2024 single-work study (UAEU ScholarWorks) reads it as dystopia but was not quoted for standing."
+    },
+    {
+      "id": "palestine-100",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "'probably the first anthology of science fiction from Palestine ever'", "source": "Comma Press (publisher)", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 0, "reason": "No award win or finalist place for the book; year-end lists (NPR, Irish Times, Literary Hub) do not count, and a story's BSFA longlisting is neither a finalist place nor the book's own record" },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE's Arabic SF entry lists it only in the bibliography (as 'Pakestine + 100'); no history or study with a standing phrase found" }
+      ],
+      "justification": "No award or finalist place: year-end lists and a story's BSFA longlisting do not count, so acclaim is 0. Its publisher hedges that it is 'probably the first' Palestinian sf anthology: historical role 1. SFE's Arabic SF entry names it only in the bibliography, so tradition standing is 1. Haddad's story reprinted in Strahan's Year's Best supports reach 1.",
+      "sources": [
+        { "label": "Comma Press, Palestine + 100", "url": "https://commapress.co.uk/books/palestine-100", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Arabic SF\"", "url": "https://sf-encyclopedia.com/entry/arabic_sf", "note": "bibliography only" },
+        { "label": "WFAE/NPR, Palestine + 100 review (Amal El-Mohtar)", "url": "https://www.wfae.org/2019-08-31/palestine-100-explores-contested-territory-past-and-future", "note": null }
+      ],
+      "notes": "sfadb.com/Basma_Ghalayini returns 404."
+    },
+    {
+      "id": "paginas-da-historia-do-brasil",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Brazil\"", "quote": "An early important text is Páginas da história do Brasil, escritas no ano 2000" },
+        "first": { "claim": "among the first works of Latin American sf", "source": "Rachel Haywood Ferreira, The Emergence of Latin American Science Fiction (2011), per recorded justification", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "Pre-award work with no canonical list or equivalent named by a Brazilian history; nothing in the table applies" },
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "SFE calls it 'an early important text', not the first; Haywood Ferreira counts it 'among' the region's first works, a qualified first" }
+      ],
+      "justification": "SFE's Brazil entry calls it 'An early important text', which holds tradition standing at 2. But no named source calls it the first Brazilian sf work: SFE says 'early', and Haywood Ferreira counts it among the region's first, a qualified first, so historical role is 1. No list or edition evidence beyond its 1868-1872 serialization.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Brazil\"", "url": "https://sf-encyclopedia.com/entry/brazil", "note": null },
+        { "label": "Wikipedia (pt), Joaquim Felício dos Santos", "url": "https://pt.wikipedia.org/wiki/Joaquim_Fel%C3%ADcio_dos_Santos", "note": "pointer" }
+      ],
+      "notes": "The SFE Brazil entry calls no single work the first Brazilian sf work."
+    },
+    {
+      "id": "a-rainha-do-ignoto",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Freitas, Emilia\"; SFE, entry \"Brazil\"; Aline Sobreira de Oliveira (2014)", "quote": "SFE Freitas: she 'is now remembered for her novel', a 'subject of study in academic circles'; SFE Brazil: 'A recently rediscovered novel, obscure in its time'; Oliveira: 'a primeira obra longa de fantasia e ficção científica brasileira'" },
+        "first": { "claim": "first long Brazilian work of fantasy and sf", "source": "Aline Sobreira de Oliveira (2014), a single study; SFE does not repeat it", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "Pre-award work with no canonical list; nothing in the table applies" },
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The 'first' comes from one study and is qualified ('long', fantasy and sf together); SFE does not call it first, and earlier Brazilian sf (Páginas, 1868) exists" }
+      ],
+      "justification": "SFE says Freitas 'is now remembered for her novel', a 'subject of study in academic circles': tradition standing 2. Oliveira (2014) calls it 'a primeira obra longa de fantasia e ficção científica brasileira', but one study's qualified first, unrepeated by SFE, makes historical role 1. Reissued in 2003 and 2019: reach 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Freitas, Emilia\"", "url": "https://sf-encyclopedia.com/entry/freitas_emilia", "note": "'is now remembered for her novel'" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Brazil\"", "url": "https://sf-encyclopedia.com/entry/brazil", "note": null },
+        { "label": "Wikipedia (pt), A Rainha do Ignoto", "url": "https://pt.wikipedia.org/wiki/A_Rainha_do_Ignoto", "note": "pointer to Oliveira (2014)" }
+      ],
+      "notes": "Neither SFE entry calls it the first Brazilian sf work."
+    }
+  ]
+}

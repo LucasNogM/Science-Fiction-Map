@@ -1,0 +1,373 @@
+{
+  "coder": "ctl-08",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "pirates of zan|leinster",
+      "title": "The Pirates of Ersatz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [{ "code": "interstellar-civilization", "mode": "conventional" }],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Pirates of Zan\"", "url": "https://en.wikipedia.org/wiki/The_Pirates_of_Zan" },
+        { "label": "SFE, entry \"Leinster, Murray\"", "url": "https://sf-encyclopedia.com/entry/leinster_murray" },
+        { "label": "Galactic Journey, \"A Free Gift! (The Pirates of Ersatz)\"", "url": "https://galacticjourney.org/?p=114" },
+        { "label": "Project Gutenberg, text of \"The Pirates of Ersatz\" (closing chapter)", "url": "https://gutenberg.org/files/24035/24035-h/24035-h.htm" }
+      ],
+      "notes": "Comic ending: the staged piracy enriches Hoddan, wins him Fani and jolts complacent Walden awake ('satiety is death'), though Darth is left to schemers; horizon +1."
+    },
+    {
+      "key": "day of the minotaur|swann",
+      "title": "Day of the Minotaur",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: mythic races (minotaur, dryads, centaurs) and fading magic in Bronze Age Crete",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Thomas Burnett Swann\"", "url": "https://en.wikipedia.org/wiki/Thomas_Burnett_Swann" }
+      ],
+      "notes": "SFE refused the connection (429) and the novel has no Wikipedia article; the author page calls most of his fiction outright fantasy chronicling the decline of magic and mythological races."
+    },
+    {
+      "key": "jack of shadows|zelazny",
+      "title": "Jack of Shadows",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Jack of Shadows\"", "url": "https://en.wikipedia.org/wiki/Jack_of_Shadows" }
+      ],
+      "notes": "Tidally locked world with science on the dayside and magic on the nightside; Jack sets the world spinning and the author called the ending deliberately ambiguous, so horizon 0."
+    },
+    {
+      "key": "stochastic man|silverberg",
+      "title": "The Stochastic Man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "infinity plus, review of \"The Stochastic Man\"", "url": "https://infinityplus.co.uk/nonfiction/stochastic.htm" },
+        { "label": "Worlds Without End blog, GMRC review of \"The Stochastic Man\"", "url": "https://blog.worldswithoutend.com/?p=3334" }
+      ],
+      "notes": "SFE refused connections and there is no Wikipedia article, so reviews stood in; Lew ends funding an institute to teach second sight, which he presents as hope while reviewers read the book as pessimistic about foreknowledge, so horizon 0."
+    },
+    {
+      "key": "radix|attanasio",
+      "title": "Radix",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "deep-time", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Radix (novel)\"", "url": "https://en.wikipedia.org/wiki/Radix_(novel)" },
+        { "label": "SFE, entry \"Attanasio, A A\"", "url": "https://sf-encyclopedia.com/entry/attanasio_a_a" }
+      ],
+      "notes": "Far-future Earth mutating after losing its radiation shield, with a mutant superman's transcendence; neither page nor a search for a review gave the ending, so horizon kept at 0."
+    },
+    {
+      "key": "ragged astronauts|shaw",
+      "title": "The Ragged Astronauts",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Ragged Astronauts\"", "url": "https://en.wikipedia.org/wiki/The_Ragged_Astronauts" },
+        { "label": "SFE, entry \"Shaw, Bob\"", "url": "https://sf-encyclopedia.com/entry/shaw_bob" },
+        { "label": "Wikipedia, \"Land and Overland\"", "url": "https://en.wikipedia.org/wiki/Land_and_Overland" },
+        { "label": "Metaphorosis Reviews, \"The Ragged Astronauts\"", "url": "https://reviews.metaphorosis.com/?p=2441" }
+      ],
+      "notes": "Alternate cosmos with twin planets sharing one atmosphere, crossed by balloon as a feudal world exhausts its resources; horizon +1 rests on the series page, whose sequel summary shows the exodus settled Overland."
+    },
+    {
+      "key": "summer queen|vinge",
+      "title": "The Summer Queen",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Summer Queen\"", "url": "https://en.wikipedia.org/wiki/The_Summer_Queen" }
+      ],
+      "notes": "The sibyl network is repaired and Moon bargains to end the mer hunts, at the cost of her son's life and her sibyl status; whether the Hegemony accepts is left open."
+    },
+    {
+      "key": "starplex|sawyer",
+      "title": "Starplex",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Sawyer, Robert J\"", "url": "https://sf-encyclopedia.com/entry/sawyer_robert_j" },
+        { "label": "Challenging Destiny, review of \"Starplex\"", "url": "https://mail.challengingdestiny.com/reviews/starplex.htm" }
+      ],
+      "notes": "No Wikipedia article, so a review stood in; the multispecies Commonwealth reads as hopeful but is coded 0 conservatively, and the ending chooses peace with a wistful note."
+    },
+    {
+      "key": "sky road|macleod",
+      "title": "The Sky Road",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Ken MacLeod\"", "url": "https://en.wikipedia.org/wiki/Ken_MacLeod" },
+        { "label": "SFE, entry \"MacLeod, Ken\"", "url": "https://sf-encyclopedia.com/entry/macleod_ken" },
+        { "label": "Kirkus Reviews, \"The Sky Road\"", "url": "https://www.kirkusreviews.com/book-reviews/ken-macleod/the-sky-road/print/" }
+      ],
+      "notes": "A historian in a rebuilt far-future Scotland returning to space studies Myra, whose 21st-century 'Deliverance' with orbital nukes against a renegade AI may have wrecked the world to save it; no page read gives the ending, so horizon 0."
+    },
+    {
+      "key": "algebraist|banks",
+      "title": "The Algebraist",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Algebraist\"", "url": "https://en.wikipedia.org/wiki/The_Algebraist" }
+      ],
+      "notes": "The zealous, AI-persecuting Mercatoria is coded -1 rather than -2 conservatively; the ending solves the portal riddle and closes on a hope of freedom, with the Dwellers' choice left open."
+    },
+    {
+      "key": "ragamuffin|buckell",
+      "title": "Ragamuffin",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Ragamuffin (novel)\"", "url": "https://en.wikipedia.org/wiki/Ragamuffin_(novel)" },
+        { "label": "SFE, entry \"Buckell, Tobias S\"", "url": "https://sf-encyclopedia.com/entry/buckell_tobias_s" },
+        { "label": "Tobias S. Buckell, book page \"Ragamuffin\"", "url": "https://www.tobiasbuckell.com/ragamuffin/" }
+      ],
+      "notes": "Caribbean-descended human raiders under an alien Satrapy that rations technology and now seeks to exterminate them; no page read gives the ending (a quoted review says only it is 'never in doubt'), so horizon 0."
+    },
+    {
+      "key": "firebird|mcdevitt",
+      "title": "Firebird",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Wikipedia, \"Alex Benedict\"", "url": "https://en.wikipedia.org/wiki/Alex_Benedict" },
+        { "label": "Steven H Silver, review of \"Firebird\"", "url": "https://stevenhsilver.com/firebird.html" },
+        { "label": "Worlds Without End, reader review of \"Firebird\"", "url": "https://worldswithoutend.com/novel_review.asp?ID=6305" }
+      ],
+      "notes": "Benedict's search for a vanished physicist with multiverse theories leads to resurfacing lost ships and a public debate on AI sentience; the ending rescues the non-rogue AIs and two girls from a lost ship, so horizon +1."
+    },
+    {
+      "key": "goblin emperor|addison",
+      "title": "The Goblin Emperor",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary-world court intrigue among elves and goblins, with steampunk trappings and no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Goblin Emperor\"", "url": "https://en.wikipedia.org/wiki/The_Goblin_Emperor" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "record of a spaceborn few|chambers",
+      "title": "Record of a Spaceborn Few",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Record of a Spaceborn Few\"", "url": "https://en.wikipedia.org/wiki/Record_of_a_Spaceborn_Few" },
+        { "label": "Wikipedia, \"Becky Chambers\"", "url": "https://en.wikipedia.org/wiki/Becky_Chambers" },
+        { "label": "Jeannette Bedard, review of \"Record of a Spaceborn Few\"", "url": "https://jeannettebedard.substack.com/p/a-record-of-a-space-born-few-review" }
+      ],
+      "notes": "Daily life in the fading Exodus Fleet of generation ships, now orbiting a star granted by aliens, as residents weigh staying or leaving; SFE refused connections, and the review says each character settles on the best path in a warm, livable future, so horizon +1."
+    },
+    {
+      "key": "daughter of doctor moreau|garcia",
+      "title": "The Daughter of Doctor Moreau",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Daughter of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Daughter_of_Doctor_Moreau" }
+      ],
+      "notes": "Wells's human-animal hybrids moved to a Yucatán hacienda during the Caste War; after a bloody showdown Carlota, herself a hybrid, plans a refuge for the freed survivors, so horizon +1."
+    },
+    {
+      "key": "katabasis|kuang",
+      "title": "Katabasis",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: magick ritual and a descent into a mythological underworld to retrieve a soul",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Katabasis (novel)\"", "url": "https://en.wikipedia.org/wiki/Katabasis_(novel)" }
+      ],
+      "notes": "The logic puzzles (the Dialetheia, the Hangman's Paradox) are not a scientific frame for the magic or the afterlife."
+    }
+  ]
+}

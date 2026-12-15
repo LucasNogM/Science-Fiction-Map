@@ -1,0 +1,203 @@
+{
+  "coder": "ctx-13 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "inconstant-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than conventional: the solar disaster is told from the night side and deduced step by step from astronomical clues, which SFE singles out. The flare is a catastrophe (alarm), but reasoning lets the couple survive and the ending looks to their children resettling the devastated hemisphere: hopeful at a cost."
+    },
+    {
+      "id": "to-your-scattered-bodies-go",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "A technological resurrection of the dead (here, of everyone who ever lived, restored again after each death) sits between artificial-life (which includes 'reanimation') and longevity-immortality ('death overcome'). Coded longevity-immortality because the point is that death no longer ends anything; the codebook could say which code takes mass resurrection and technological afterlives."
+      ],
+      "notes": "artificial-life is the alternative main code for the resurrection (see proposal). The river planet is coded artifacts-megastructures as a world built by the Ethicals; SFE calls it a planetary romance, so alien-worlds is a possible second code. Society 0: the slave state of Tullus Hostilius and Goering is one episode among the river's many states, not the subject. The resurrection is a mystery whose purpose is unknown, and the volume ends with Burton resolved to learn what the Ethicals want: open horizon."
+    },
+    {
+      "id": "the-iron-dream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "post-collapse", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Satire, but carried by a coherent alternate-history frame, so in rather than a satire boundary. social-engineering covers Feric's eugenic policy (camps for mutants, sterilization, cloned SS) and the Dominators' mind control; post-collapse is the post-holocaust heroic adventure the inner novel parodies. Stance is the work's, not Lord of the Swastika's: Heldon is offered as a horror; novum -1 splits the neutral frame device from the inner novel's alarming nova; horizon -1 because the inner book ends in fascist triumph and the afterword's critic misreads it, a faint warning rather than a closed future."
+    },
+    {
+      "id": "a-wind-in-the-door",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "empathy", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The farandolae, thinking beings inside human mitochondria discovered by a microbiologist, are coded terrestrial-intelligence (native, hidden, neither alien nor engineered); kything is psi-powers. The cherub Proginoskes and the Teacher Blajeny come from theology rather than extrapolation and are left uncoded, which is why the boundary kind holds. Charles Wallace is saved at the price of Proginoskes's self-sacrifice: hopeful at a cost."
+    },
+    {
+      "id": "the-centauri-device",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "subverts" },
+        { "code": "interstellar-civilization", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Harrison's stated 'anti-space opera': the alien relic everyone hunts is only a bomb, and the passive hero drives nothing, so both nova subvert; art-culture records the novel's argument with its own genre and the epilogue that calls the story a guess. Horizon between -1 and -2: the device destroys Truck, the Solar System and Alpha Centauri (SFE says the galaxy), but the tone is tongue-in-cheek and the epilogue implies someone survived to tell it; the conservative -1 is chosen. Novum -1 rather than -2 for the same ironic distance."
+    },
+    {
+      "id": "walk-to-the-end-of-the-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: the research file, two reader reviews and two searches give only the setup and the series blurb (Alldera escapes and is taken in by free women, where Motherlines begins), so horizon is kept at 0; the escape suggests a reviewer who knows the ending might code -1 or +1. The Wasting is blamed on wars and pollution only as backstory, so its cause is not coded. Society and novum -2: the Holdfast is a misogynist dystopia that SFE reads as knowingly echoing Swastika Night."
+    },
+    {
+      "id": "women-of-wonder",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Anthology coded by what recurs (protocol rule 6): bodies changed by mutation or contagion (Merril's 'That Only a Mother', MacLean's 'Contagion'), meetings with alien beings and worlds (Bradley, Dorman, Le Guin, McIntyre), and machine-joined bodies (McCaffrey's 'The Ship Who Sang', Wilhelm's 'Baby, You Were Great'). art-culture records Sargent's long introduction on women's place and images in the genre, which criticism singles out. Stance 0 on all axes: the stories differ, and the book as a whole takes no single attitude to its nova."
+    },
+    {
+      "id": "houston-houston-do-you-read",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The plague that killed the men is backstory and is not coded (pandemic would be the fourth code); cloning is coded genetic-engineering. Society +1: the women's world is peaceful and without hierarchy, at the visible cost of cloned sameness and of the verdict on the men; Murphy reads it as mixing utopia and dystopia, so novum is kept at 0. Horizon 0: the women's future is secure while the three men, the reader's surrogates, are to be killed. Ambivalent left false, but a reviewer may judge the double reading deliberate."
+    },
+    {
+      "id": "the-bicentennial-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "scientific-responsibility at 1 for the Three Laws that bind Andrew and the makers' unease at his creativity. Society 0 rather than -1: prejudice against robots is real but the society is not the subject. Andrew wins recognition as a man only by choosing to die: hopeful at a cost."
+    },
+    {
+      "id": "woman-on-the-edge-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: the feminist utopia of Mattapoisett, the hospital's mind-control experiment, and Connie's mental contact with 2137 (time-travel, develops: which future comes depends on struggle in her present; the contact may be hallucination). Society +1 rather than +2: Mattapoisett is offered as a model but with visible costs, and SFE reads it as a dream; novum +1 follows the main code, with the mind-control programme as the alarming counterweight. Horizon 0: Connie's act ends the programme but she faces lifelong confinement, and the utopia may never come."
+    }
+  ]
+}

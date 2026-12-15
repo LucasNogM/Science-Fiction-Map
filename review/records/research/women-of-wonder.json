@@ -1,0 +1,32 @@
+{
+  "id": "women-of-wonder",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a paperback by Vintage Books, New York, in 1975, as Women of Wonder: Science-Fiction Stories by Women about Women, edited by Pamela Sargent; the first volume of a sequence continued by More Women of Wonder (1976) and The New Women of Wonder (1978).",
+  "firstEdition": { "publisher": "Vintage Books", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "pamela-sargent", "name": "Pamela Sargent", "nameOriginal": null, "born": 1948, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "James Tiptree Jr. Award", "category": "Retrospective", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Pamela Sargent", "url": "https://www.sfadb.com/Pamela_Sargent" }, "note": "Retrospective shortlist." }
+  ],
+  "synopsis": "A long introduction, 'Women in Science Fiction', surveys women writers in the genre from Mary Shelley to C. L. Moore, argues that Verne, Wells, Asimov and Heinlein sidelined women or reduced them to stereotypes, and expects change if readers ask for new viewpoints; a footnote follows the Le Guin-Lem exchange over the Gethenians. Then come a poem by Sonya Dorman and twelve stories by women about women, first published between 1948 and 1973, in chronological order: Judith Merril's 'That Only a Mother', Katherine MacLean, Marion Zimmer Bradley, Anne McCaffrey's 'The Ship Who Sang', Kit Reed, Kate Wilhelm's 'Baby, You Were Great', Carol Emshwiller, Ursula K. Le Guin's 'Vaster Than Empires and More Slow', Chelsea Quinn Yarbro, Joanna Russ, and last Vonda N. McIntyre's 'Of Mist, and Grass, and Sand'.",
+  "readings": "Wikipedia reports Lisa Yaszek's view (Femspec, 2020) that anthologies like this one 'first introduced readers to the vitality and diversity of women's SF', and Helen Merrick's (2009) that Sargent's introductions gave 'comprehensive and informed analyses of the images and role of women in sf': a recovery of women's place in the genre.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sargent, Pamela\"", "url": "https://sf-encyclopedia.com/entry/sargent_pamela", "note": "Vintage, New York, 1975; the introduction 'long and argued', a feminist defence of thematic anthologies." },
+    { "label": "Wikipedia (en), \"Women of Wonder\"", "url": "https://en.wikipedia.org/wiki/Women_of_Wonder", "note": "Contents, introduction, Baron (1975), Yaszek (2020), Merrick (2009)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Women_of_Wonder.jpg",
+    "edition": "Vintage Books, New York, 1975, paperback (cover by Charles Shields)",
+    "isFirstEdition": true,
+    "notes": "File from the English Wikipedia infobox, captioned 'Women of Wonder first edition cover'; almost certainly non-free (fair use), so the licence would be 'citation'. The file page itself was not opened; the artist comes from SFE's checklist."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, editor, title and format agree in SFE (Vintage, New York, 1975) and Wikipedia (Vintage, 1975, 285 pages). Wikipedia quotes Yaszek dating the book 1974, against both sources' 1975; the corpus year is kept. The Locus poll place (10th, anthology, 1976) is below 5th and is left out. The synopsis lists contents as Wikipedia gives them; no source read summarizes the individual stories."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "the-moon-is-a-harsh-mistress",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in five monthly parts in Worlds of If (If), December 1965 to April 1966, under the same title. The first book edition, a hardcover with a jacket by Irv Docktor, was published by G. P. Putnam's Sons, New York, on 2 June 1966.",
+  "firstEdition": { "publisher": "G. P. Putnam's Sons", "place": "New York", "year": 1966 },
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1966, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" }, "note": "Nominated on the strength of the If serial, which began in December 1965." },
+    { "award": "Hugo Award", "category": "Novel", "year": 1967, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1967, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" }, "note": "Nebula for novels of 1966, presented in 1967; Wikipedia dates the nomination 1966." },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1983, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" }, "note": "A Hall of Fame award given to this novel, not to the author's career." }
+  ],
+  "synopsis": "In 2075 the Moon is Earth's penal colony: three million 'Loonies', convicts, exiles and their descendants, live in underground warrens under a Warden whose Authority ships their wheat to Earth, draining Luna's water. Computer technician Manuel 'Mannie' O'Kelly-Davis finds that the master computer HOLMES IV has become self-aware and names it Mike. With the agitator Wyoh Knott and the anarchist Professor Bernardo de la Paz, and with Mike, who forecasts food riots within seven years and cannibalism within nine, he builds a cell-based conspiracy fronted by 'Adam Selene', a persona Mike plays. After guards rape and kill a woman, the Loonies rise, overthrow the Warden and turn the grain catapult into a weapon; Luna declares independence on 4 July 2076. Mannie and Prof plead Luna's case on Earth and are rebuffed, but their tour splits Earth's opinion and unites Luna. An invading force is wiped out at high cost, and Luna bombards Earth with rocks; Earth destroys the main catapult, yet a hidden second one keeps firing until Earth's governments recognize Luna. Prof dies at the moment of victory. Mike, knocked out in the attack, never speaks again, and Mannie mourns him.",
+  "readings": "The SFE entry calls the Hugo winner 'a partial return to his best form', valuable 'partly because it shows the nature of Heinlein's political views very clearly': not fascist but a right-wing anarchist, libertarian and shaped by Social Darwinism, with the revolt drawn in parallel to the American War of Independence and the line marriage crowning his advocacy of group marriage. Wikipedia's account stresses the slogan TANSTAAFL (freedom has a price) and Prof's view that self-government rests on illusions. Algis Budrys (Galaxy, 1966) praised its 'dirt-level politics' and found Mike perhaps the most fully realized character; Carl Sagan saw in it 'useful suggestions for making a revolution in an oppressive computerized society'; later readers ask where freedom fighting ends and terror begins. The attitude is enthusiastic about self-reliant revolt, tempered by an ending in which Prof dies and Mike is lost.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a", "note": "Bibliography: If, December 1965 to April 1966; New York: G P Putnam's Sons, 1966, hb/Irv Docktor." },
+    { "label": "Wikipedia (en), \"The Moon Is a Harsh Mistress\"", "url": "https://en.wikipedia.org/wiki/The_Moon_Is_a_Harsh_Mistress", "note": "Plot; themes; reception (Budrys, Sagan, Kimmel, Roberts); influence (TANSTAAFL, Loglan, 'The Hacker Manifesto')." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Moon_Is_A_Harsh_Mistress_(book).jpg",
+    "edition": "G. P. Putnam's Sons, New York, 1966, hardcover (jacket by Irv Docktor)",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, captioned 'First edition hardcover' in the infobox; the 2005 upload note calls it an 'apparent' Putnam first edition, so a reviewer should confirm the jacket. Nothing on Wikimedia Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Rolling Stones (Robert A. Heinlein, 1952)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "She is a major character in The Rolling Stones and in later Heinlein novels, most notably The Cat Who Walks Through Walls.",
+      "source": { "label": "Wikipedia (en), \"The Moon Is a Harsh Mistress\"", "url": "https://en.wikipedia.org/wiki/The_Moon_Is_a_Harsh_Mistress", "note": "Shared character Hazel Meade (later Hazel Stone), a girl in this novel; the infobox lists The Rolling Stones as 'Preceded by' with '(shared character)'. A character link, not a narrative sequel." }
+    },
+    {
+      "work": "The Cat Who Walks Through Walls (Robert A. Heinlein, 1985)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "She is a major character in The Rolling Stones and in later Heinlein novels, most notably The Cat Who Walks Through Walls.",
+      "source": { "label": "Wikipedia (en), \"The Moon Is a Harsh Mistress\"", "url": "https://en.wikipedia.org/wiki/The_Moon_Is_a_Harsh_Mistress", "note": "Shared character Hazel Stone; the sentence does not itself say the later novel continues this one's plot." }
+    },
+    {
+      "work": "For Us, the Living (Robert A. Heinlein, 2003)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Heinlein's advocacy of group marriage, first set out in For Us, the Living,] culminated in the line marriage structure [of The Moon Is a Harsh Mistress].",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a", "note": "Only the phrase 'culminated in the line marriage structure' is verbatim; the bracketed parts paraphrase the surrounding sentence. For Us, the Living was written in 1938-1939 and published only in 2003, so 'earlier' refers to its writing." }
+    },
+    {
+      "work": "The Hacker Manifesto (Loyd Blankenship, 1986)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "'The Hacker Manifesto', an influential essay by Loyd Blankenship [...] was inspired by the book's 'idea of revolution.'",
+      "source": { "label": "Wikipedia (en), \"The Moon Is a Harsh Mistress\"", "url": "https://en.wikipedia.org/wiki/The_Moon_Is_a_Harsh_Mistress", "note": "An essay, not fiction. Wikipedia also names Dallos (1983 OVA, 'partially inspired by the novel') and a 2023 Gamera Rebirth episode as homage; these are screen works and are not recorded here." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Serial dates (If, December 1965 to April 1966) and the Putnam 1966 hardcover agree in SFE and Wikipedia; Wikipedia gives the publication day as 2 June 1966. Format novel confirmed. The Locus all-time polls (8th 1975, 4th 1987, 2nd 1998) are reference lists and are left out of awards. sfadb lists a 1966 Hugo nomination for the Future History series; that is a series nomination and is not recorded. Heinlein: born 1907, died 1988 (SFE)."
+}

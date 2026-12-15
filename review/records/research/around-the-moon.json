@@ -1,0 +1,56 @@
+{
+  "id": "around-the-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized in the Journal des débats politiques et littéraires, Paris, from 4 November to 8 December 1869, as 'Autour de la Lune'. J. Hetzel et Cie, Paris, published it as a book, 'Autour de la Lune: seconde partie de De la Terre à la Lune', on sale from 13 January 1870; the large illustrated edition, with 44 drawings by Émile Bayard and Alphonse de Neuville, followed on 16 September 1872.",
+  "firstEdition": { "publisher": "J. Hetzel et Cie", "place": "Paris", "year": 1870 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The Columbiad fires the projectile from Florida with Barbicane, Captain Nicholl and Michel Ardan aboard, with two dogs and some hens. Minutes later a small second satellite of the Earth passes close by and bends their course. The travellers settle into the flight: they throw a dead dog out of the window, grow giddy from too much oxygen, and fear a miscalculation will drop them back to Earth. Nearing the Moon, they find they will not land but circle it. Through opera glasses they study its mountains and craters, cross the bitter cold of its shadow, glimpse the far side by the light of a bursting meteor, where they wonder whether they see the ruins of cities, and then view the crater Tycho in sunlight; they conclude the Moon is lifeless now. At the neutral point between Earth and Moon they fire the rockets meant to cushion a landing, hoping to fall onto the Moon, but too late: the projectile falls back toward Earth and plunges into the Pacific. The crew of the USS Susquehanna sees it fall, and after days of vain dredging with J.-T. Maston the searchers find the hollow aluminium shell floating, its three passengers alive, who return to a triumphant welcome.",
+  "readings": "The SFE says of the Moon sequence that 'the series overall exudes a natty exhilaration', the space flight 'sufficiently successful for the Moon to be orbited and the crew to land back on Earth', though firing a gun into space was not 'part of the cutting-edge science of the time'; in the end the Moon, 'once safely circumnavigated, is left to its own resources'. French Wikipedia stresses the novel's anticipation of Apollo 8: an American voyage launched from Florida with three men, lasting under a week and ending in an ocean splashdown after a lunar flyby. It also notes where Verne's science errs, weightlessness felt only at the neutral point instead of throughout the free fall, and how he takes sides in contemporary debates, such as Fourier against Pouillet on the temperature of space. The attitude is enthusiastic and comic, confident in calculation, engineering and exploration.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules" },
+    { "label": "Wikipedia (fr), \"Autour de la Lune\"", "url": "https://fr.wikipedia.org/wiki/Autour_de_la_Lune" },
+    { "label": "Wikipedia (en), \"Around the Moon\"", "url": "https://en.wikipedia.org/wiki/Around_the_Moon" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/w/index.php?title=File:Verne_-_Autour_de_la_Lune.djvu&page=3",
+    "edition": "J. Hetzel et Cie, Paris, [1872]; illustrated edition, 'Les Voyages extraordinaires', '44 dessins par Émile Bayard et A. de Neuville, gravés par Hildibrand', Bibliothèque d'éducation et de récréation",
+    "isFirstEdition": false,
+    "notes": "Page 3 of the public-domain DjVu scan (184 pages, Gallica ark bpt6k103337m), transcribed on French Wikisource: the title page, with a vignette, no year printed; Wikisource and Commons date the scan 1872. The image must be extracted from the DjVu page. The true first edition, Hetzel's unillustrated in-18 of January 1870, was not found on Commons (category 'Around the Moon' and a search checked). The English and French infoboxes use File:Verne_-_Autour_de_la_Lune_(page_5_crop).jpg, a Bayard/Neuville illustration cropped from page 5 of the same 1872 scan, not a title page."
+  },
+  "relationLeads": [
+    {
+      "work": "From the Earth to the Moon (Jules Verne, 1865)",
+      "corpusId": "from-the-earth-to-the-moon",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "continues the trip to the Moon that was only begun in the first novel",
+      "source": { "label": "Wikipedia (en), \"Around the Moon\"", "url": "https://en.wikipedia.org/wiki/Around_the_Moon", "note": "The SFE's bibliography gives the book's full title as 'Autour de la Lune: Seconde partie de: De la Terre à la Lune'." }
+    },
+    {
+      "work": "The Purchase of the North Pole (Jules Verne, 1889)",
+      "corpusId": "the-purchase-of-the-north-pole",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "a loose sequel set two decades later in the Near Future 1890s",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules", "note": "Said of Sans dessus dessous, filed under the same 'Around the Moon' sequence heading; the original Baltimore Gun Club reunites. A sequel to the pair rather than to this volume alone." }
+    },
+    {
+      "work": "A Trip to the Moon (Georges Méliès, 1902)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "A Trip to the Moon by French director Georges Méliès",
+      "source": { "label": "Wikipedia (en), \"Around the Moon\"", "url": "https://en.wikipedia.org/wiki/Around_the_Moon", "note": "Excerpt only; the article says both novels underlie Méliès's 1902 film. A film, not in the corpus; the SFE says Méliès 'loosely adapted From the Earth to the Moon'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1869 (first serial instalment, 4 November 1869) and the Hetzel book of 1870 agree in the SFE and French Wikipedia; English Wikipedia's lead and infobox give 1869 and its bibliography 1870. French Wikipedia gives 13 January 1870 for the first book edition and 16 September 1872 for the large-format illustrated edition; the SFE attaches the Bayard and Neuville illustrations to the 1870 Hetzel book. The plot accounts differ slightly: French Wikipedia says the burning asteroid changes their course and frees them from lunar gravity, English Wikipedia that a bolide met minutes after launch deflects them into lunar orbit and that the rockets fired at the neutral point send them home; the synopsis follows English Wikipedia, with the far-side meteor and the 'cities' from French Wikipedia. The excess of oxygen and Barbicane's other details are from general knowledge of the text, matching English Wikipedia's 'gases leave them woozy'. First English version: Mercier and King, 1873. Verne: born Nantes 8 February 1828, died Amiens 24 March 1905 (SFE). No award (SFADB's Verne page lists nothing for this novel, per the earlier research on From the Earth to the Moon). French Wikipedia also records that the Apollo 15 crew named a crater 'Saint George' after the bottle of Nuits opened in chapter III."
+}

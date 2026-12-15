@@ -1,0 +1,36 @@
+{
+  "id": "fools",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Spectra, New York, in October 1992, under the title Fools (cover by Francisco Maruca); the British edition followed from HarperCollins, London, in 1994.",
+  "firstEdition": { "publisher": "Bantam Spectra (Bantam Books)", "place": "New York", "year": 1992 },
+  "authors": [
+    { "id": "pat-cadigan", "name": "Pat Cadigan", "nameOriginal": null, "born": 1953, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Pat Cadigan", "url": "https://www.sfadb.com/Pat_Cadigan" }, "note": "Given for the HarperCollins UK edition (1994); sfadb gives no category." }
+  ],
+  "synopsis": "In a near future where memories and whole personalities are bought, sold, licensed and implanted, a woman who believes she is the actress Marva wakes at a franchisers' party in an upscale club with no idea how she got there, holding the memory of a murder. She is in fact Marceline, a memory junkie who has lost a week and carries a copy of Marva's persona. Marceline had worked for the Escort Service, helping clients die in the virtual settings of their choice and salvaging their valuable memories. The real Marva had come to her to have removed a persona from the Brain Police buried deep in her mind; as Marva's personality leaked into Marceline's, the police persona crossed over too, still bent on its mission of exposing a ring of personality bootleggers. Hunted by the Escort Service's killers, the shared body descends into the lawless Downs while the three voices, each set in its own typeface, struggle for control and try to reconstruct the missing week and learn which of them is real. The sources consulted do not describe how the novel ends.",
+  "readings": "The SFE entry places Fools beside Synners as a treatment of the same ground, a world in which memories can be bought, sold and implanted and each mind becomes a battleground of rival selves, and praises its 'virtuoso concision'. Paul McAuley calls it 'a brilliantly controlled funhouse mirror of a novel', 'smart, urgent, funny', in which the routine exchange of memory and personality means that no one can trust anyone else, 'not even themselves'. Allie McCarn (Worlds Without End, 2013) reads its central question as whether an authentic self survives once personas are commodities in a world of 'high technology and low society'. The reviewers stress its humour as much as its paranoia: McAuley calls the opening 'a dizzy nightmare' yet the book funny, McCarn 'an incredibly fun book'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Cadigan, Pat\"", "url": "https://sf-encyclopedia.com/entry/cadigan_pat" },
+    { "label": "Paul McAuley, review of Fools, reposted by Hachette UK (SF Gateway), 'From the archives'", "url": "https://www.hachette.co.uk/authors/2016/12/26/from-the-archives-pat-cadigans-fools-a-review-by-paul-mcauley/", "note": "Original venue and date not given; written after the 1995 Clarke Award. Names the actress Marna." },
+    { "label": "Allie McCarn, \"WoGF Review: Fools by Pat Cadigan\", Worlds Without End, 29 July 2013", "url": "https://blog.worldswithoutend.com/?p=10069" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Mindplayers (Pat Cadigan, 1987)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "…is set in the same milieu as her first, Mindplayers…",
+      "source": { "label": "Paul McAuley, review of Fools (Hachette UK, SF Gateway archive)", "url": "https://www.hachette.co.uk/authors/2016/12/26/from-the-archives-pat-cadigans-fools-a-review-by-paul-mcauley/", "note": "Shared setting, not a sequel; quote truncated by the fetch tool. Wikipedia lists Fools as a stand-alone novel." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in SFE (Bantam Spectra, New York, 1992, paperback) and Wikipedia's Cadigan article (Bantam, 1992); there is no Wikipedia article on the novel. The ending is not described in any source found (SFE, McAuley, McCarn, Whyte): the synopsis stops short of it and should be completed by someone who has read the novel. The actress is 'Marva' in the publisher's blurbs and 'Marna' in McAuley's review. Cadigan was born in Schenectady and has lived in London since 1996 (UK citizen 2014); country US kept as the country she is chiefly associated with for this work, but GB is arguable. No cover image on Wikimedia Commons, and no Wikipedia article with an infobox."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "a-martian-odyssey",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Wonder Stories, July 1934 (vol. 6 no. 2, Hugo Gernsback's magazine, illustrated by Frank R. Paul), as Weinbaum's second published story and his first science fiction. It was first collected in the memorial volume The Dawn of Flame and Other Stories (1936) and later gave its name to the collection A Martian Odyssey and Others (1949).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "stanley-g-weinbaum", "name": "Stanley G. Weinbaum", "nameOriginal": null, "born": 1902, "died": 1935, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The Ares, the first expedition to Mars, has landed in Mare Cimmerium. The chemist Dick Jarvis takes an auxiliary rocket out to photograph the planet, crashes some 800 miles away and sets out to walk back. He rescues a bird-like Martian from a tentacled predator; the creature, Tweel, learns a few English words and travels with him in great leaps, though Jarvis never cracks its language or logic. Together they meet a silicon creature that eats sand and walls itself in pyramids of its own waste bricks; a 'dream-beast' that lures Jarvis with an illusion of a woman he knows until Tweel shoots it; and a city of barrel-shaped, four-armed creatures who push carts, repeat 'We are v-r-r-riends' and walk into a grinding wheel. Near the wheel Jarvis finds a glowing crystal that kills diseased tissue. The barrel creatures attack, Tweel refuses to abandon him, and the Ares's second rocket arrives in time; Tweel bounds away over the horizon. Telling the crew his story, Jarvis hears the captain regret they lack the crystal, and admits the creatures attacked because he had taken it.",
+  "readings": "The SFE says the story 'broke new ground' by imagining 'strange and complex ecosystems' and 'weird Alien lifeforms' in a 'fluent' style, and that it 'became immediately and permanently popular', second only to 'Nightfall' as the favourite example of early genre short fiction. Critics summarized by Wikipedia credit it with 'the first really alien aliens in sf' (Bud Webster); Bester said it 'inspired an entire vogue for quaint alien creatures', and Asimov that it 'had the effect on the field of an exploding grenade'. Tor.com finds it 'brimming with humor', with Tweel 'at once likeable and incomprehensible', while Strange Horizons judged it 'dated badly', its plot 'thin' but 'partly redeemed by sheer invention'. The story's attitude to the alien is curious and friendly: intelligence and loyalty need not mean a human way of thinking.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Weinbaum, Stanley G\"", "url": "https://sf-encyclopedia.com/entry/weinbaum_stanley_g" },
+    { "label": "Wikipedia, A Martian Odyssey", "url": "https://en.wikipedia.org/wiki/A_Martian_Odyssey" }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Wonder_stories_193407.jpg",
+    "edition": "Wonder Stories, July 1934 (Gernsback, New York)",
+    "isFirstEdition": true,
+    "notes": "Commons file described as 'Cover of Wonder Stories, July 1934', author field 'Frank R. Paul / Stellar Publishing', tagged public domain in the US (published 1931-1963, copyright not renewed); source philsp.com. Used by the Spanish Wikipedia article 'Una odisea marciana'. The cover art illustrates another story, not this one."
+  },
+  "relationLeads": [
+    {
+      "work": "Valley of Dreams (Stanley G. Weinbaum, 1934)",
+      "corpusId": "valley-of-dreams",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "It was followed four months later by a sequel, 'Valley of Dreams'.",
+      "source": { "label": "Wikipedia, A Martian Odyssey", "url": "https://en.wikipedia.org/wiki/A_Martian_Odyssey", "note": "Second volume of the corpus series jarvis-and-tweel; the corpus index marks it excluded. The SFE calls it 'a less successful sequel'." }
+    },
+    {
+      "work": "Rainbow Mars (Larry Niven, 1999)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Larry Niven included several references to 'A Martian Odyssey' in his Rainbow Mars.",
+      "source": { "label": "Wikipedia, A Martian Odyssey", "url": "https://en.wikipedia.org/wiki/A_Martian_Odyssey" }
+    },
+    {
+      "work": "A Martian Theodicy (Paul Di Filippo, 2002)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 2002, the Peter Crowther-edited anthology Mars Probes included 'A Martian Theodicy' by Paul Di Filippo, a 'thoroughly disrespectful' sequel.",
+      "source": { "label": "Wikipedia, A Martian Odyssey", "url": "https://en.wikipedia.org/wiki/A_Martian_Odyssey", "note": "A sequel by another author, called 'thoroughly disrespectful'; a reviewer may prefer 'subversion'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Magazine, issue, year and author agree in the SFE and Wikipedia (Wonder Stories, July 1934). No award: the sfadb page for Weinbaum lists only the 2008 Cordwainer Smith Rediscovery Award (career) and a 1975 Locus place for The Best of Stanley G. Weinbaum, and no Retro Hugos exist for 1934. Its Locus all-time poll places (15th among 20th-century novelettes in 2012; a 1999 place cited by sfadb) and the 1970 SFWA vote for The Science Fiction Hall of Fame are reference lists, left out of awards. The publisher of The Dawn of Flame (1936) was not confirmed."
+}

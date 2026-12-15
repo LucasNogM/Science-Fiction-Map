@@ -1,0 +1,42 @@
+{
+  "id": "the-doomed-city",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1988,
+        "found": 1987,
+        "source": { "label": "Wikipedia (ru), \"Град обреченный (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4_%D0%BE%D0%B1%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)" },
+        "note": "The infobox gives first publication 1987-1989. Part Five appeared as 'Экспедиция на север' in the Tallinn magazine Радуга, 1987 nos. 1-4; a chess-game excerpt in Знание - сила 1987 no. 12; fragments of Part Three in Ленинградский рабочий in September 1987. The full text began in Нева 1988 no. 9. Whether excerpts count as first publication is for the reviewer; 1988 holds if only the complete serial counts."
+      }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Written 'for the drawer': drafted 1970-1972, fair copy dated 31 July 1975. Excerpts appeared in 1987 (Part Five as 'Экспедиция на север' in Радуга, Tallinn, nos. 1-4; an excerpt in Знание - сила no. 12; fragments in Ленинградский рабочий). The full text was serialized in Нева in two books, 1988 nos. 9-10 and 1989 nos. 2-3, and published as a book by Khudozhestvennaia literatura, Leningrad, in 1989. English translation by Andrew Bromfield (Chicago Review Press, 2016).",
+  "firstEdition": { "publisher": "Khudozhestvennaia literatura (Leningradskoe otdelenie)", "place": "Leningrad", "year": 1989 },
+  "authors": [
+    { "id": "arkady-strugatsky", "name": "Arkady Strugatsky", "nameOriginal": "Аркадий Натанович Стругацкий", "born": 1925, "died": 1991, "country": "RU", "gender": "man" },
+    { "id": "boris-strugatsky", "name": "Boris Strugatsky", "nameOriginal": "Борис Натанович Стругацкий", "born": 1933, "died": 2012, "country": "RU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Great Ring Prize (Великое Кольцо)", "category": "Large form", "year": 1989, "result": "winner", "source": { "label": "Wikipedia (ru), \"Град обреченный (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4_%D0%BE%D0%B1%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)" } },
+    { "award": "Belyaev Prize (Беляевская премия)", "category": "Fantastic book", "year": 1990, "result": "winner", "source": { "label": "Wikipedia (ru), \"Град обреченный (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4_%D0%BE%D0%B1%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)" }, "note": "Given as the prize 'for 1990'; the presentation year was not checked." }
+  ],
+  "synopsis": "People taken from moments of the twentieth century live in a City on a ledge between an endless Yellow Wall and an abyss, under a sun switched on and off, in an Experiment run by unseen Mentors, their jobs reassigned by lot. Andrei Voronin, a young Komsomol astronomer from 1951 Leningrad, goes from garbage collector to investigator to editor as order decays. When the sun fails, the former Wehrmacht sergeant Fritz Geiger seizes power, and Voronin becomes his comfortable science adviser. His expedition north to the world's edge collapses in mutiny and killing, leaving him and Izya Katzman in a desert. There Voronin shoots his own double, dies, hears a Mentor say he has completed the first circle, and wakes in his 1951 Leningrad room.",
+  "readings": "In the criticism the ru Wikipedia gathers, it is Boris Strugatsky's 'parable' of a person in twentieth-century history and, for Mark Amusin, 'a dynamic model of ideologized consciousness', tracing a believer's slide into conformism and power. Chupryin reads it as a warning against experiments on society; Mikhail Uspensky calls it 'the most hopeless work in Russian literature'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Strugatski, Arkady\"", "url": "https://sf-encyclopedia.com/entry/strugatski_arkady", "note": "Written 1970-1987; Khudozhestvennaia literatura, Leningradskoe otdelenie, Leningrad, 1989 (cover Andrey Karapetyan); trans. Andrew Bromfield (Chicago Review Press, 2016); 'perhaps their weightiest work to date'; authors' dates." },
+    { "label": "Wikipedia (ru), \"Град обреченный (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4_%D0%BE%D0%B1%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Writing and publication history; full plot including the ending; awards; critics (Skalandis, Vishnevsky, Chupryin, Amusin, Mirer, Revich, Kajtoch, Bykov, Uspensky)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%93%D1%80%D0%B0%D0%B4_%D0%BE%D0%B1%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9.jpg",
+    "edition": "Khudozhestvennaia literatura, Leningrad, 1989 (cover by Andrey Karapetyan)",
+    "isFirstEdition": true,
+    "notes": "Non-free file local to the ru Wikipedia (fair use, citation), described as the cover of the first book edition; its file page dates the image 1988 and credits only the publisher; source a LiveInternet page. The infobox caption credits the design to A. Karapetyan, as the SFE does. Nothing on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Authors, titles and format agree in the SFE and the ru Wikipedia; the year issue is set out in the correction (excerpts 1987, full serial from Нева 1988 no. 9). writtenYear: 1970-1975 (draft 1970-72, fair copy 1975; the SFE says 'written 1970-1987', counting revisions). The ru Wikipedia notes that Part One was meant as the 'Blue Folder' of Хромая судьба, but does not say it was printed with that novel in 1986, so 1986 is not treated as a first appearance. SFADB has no award records for Arkady Strugatsky (no joint page found); both awards come from the ru Wikipedia."
+}

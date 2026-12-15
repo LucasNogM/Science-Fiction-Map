@@ -1,0 +1,28 @@
+{
+  "id": "venus-city",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in S-F Magazine (Hayakawa Shobō), July to September 1992 issues, as ヴィーナス・シティ; published as a book by Hayakawa Shobō, Tokyo, in 1992, with a Hayakawa Bunko JA paperback in December 1995.",
+  "firstEdition": { "publisher": "Hayakawa Shobō", "place": "Tokyo", "year": 1992 },
+  "authors": [
+    { "id": "goro-masaki", "name": "Gorō Masaki", "nameOriginal": "柾悟郎", "born": 1957, "died": null, "country": "JP", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Japanese Long Fiction", "year": 1993, "result": "winner", "note": "24th Seiun Award (星雲賞日本長編部門).", "source": { "label": "Wikipedia (ja), \"柾悟郎\"", "url": "https://ja.wikipedia.org/wiki/柾悟郎" } },
+    { "award": "Nihon SF Taisho Award", "category": "Grand Prize", "year": 1993, "result": "winner", "note": "14th Nihon SF Taisho, dated 1993 by the Japanese and English Wikipedia; the exact presentation date is not in the sources read.", "source": { "label": "Wikipedia (ja), \"柾悟郎\"", "url": "https://ja.wikipedia.org/wiki/柾悟郎" } }
+  ],
+  "synopsis": "A woman office worker leads a second life in Venus City, a virtual city on a computer network, which she habitually enters as a male avatar. The novel, set largely in this cyber city, follows her between her working life and her life as a man in virtual reality. The sources read give no further plot and no ending.",
+  "readings": "The SFE, as summarized in a web search of its entry, says Masaki's work largely reflects a cyberpunk sensibility, 'particularly the Seiun Award-winning Venus City', whose heroine enters virtual reality as a male avatar. It states no attitude toward the novel's central idea.",
+  "contentSources": [
+    { "label": "Wikipedia (ja), \"柾悟郎\"", "url": "https://ja.wikipedia.org/wiki/柾悟郎", "note": "Serialization in S-F Magazine, book and paperback, both awards with ordinals and year; the setting in a cyber city." },
+    { "label": "Wikipedia (en), \"Gorō Masaki\"", "url": "https://en.wikipedia.org/wiki/Gor%C5%8D_Masaki", "note": "'His most famous work'; author born 1957, Kanagawa; male pronouns." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Masaki Gorō\"", "url": "https://sf-encyclopedia.com/entry/masaki_goro", "note": "Not fetched (connection reset on every request); read only through a web-search summary: Venus City (Tokyo: Hayakawa Shobō, 1992), heroine who enters VR as a male avatar, cyberpunk sensibility." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the Japanese and English Wikipedia and in the SFE as summarized by a web search; the Japanese author article adds the S-F Magazine serial (July-September 1992), which the corpus does not mention but which falls in the same year. The synopsis is premise only: none of the three sources gives the plot or the ending, and two Japanese web searches found nothing; a reviewer with access to the SFE page or a review should complete it before coding. The Japanese article says Tatsumi Takayuki and others praise Masaki's style, without detail. The SFADB does not cover the Seiun's Japanese categories. Cover: no infobox image on either Wikipedia article and nothing on Commons, so coverCandidate is null."
+}

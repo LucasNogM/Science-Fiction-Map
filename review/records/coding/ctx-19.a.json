@@ -1,0 +1,191 @@
+{
+  "coder": "ctx-19 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "ninefox-gambit",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy boundary agreed: the calendar-dependent 'exotic technology' is framed as mathematics but works like consensus magic, coded new-physics (altered physical laws); Jedao's stored mind, anchored to Cheris and fused with her at the end, is coded mind-uploading. Novum 0 between 0 and -1 (the technology is the setting, though its upkeep needs the regime's ritual punishment of calendrical heresy); horizon 0 between 0 and +1, since the book ends on Cheris's vow to overthrow the Hexarchate, not on its outcome."
+    },
+    {
+      "id": "the-stone-sky",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "natural-catastrophe excludes disasters caused by human technology but sends them only to nuclear-catastrophe, climate-change or ecological-crisis. The Stone Sky's Seasons are geological catastrophes provoked by a planetary engineering project (and a living Earth's retaliation); a note saying where such engineering-triggered natural disasters go would help."
+      ],
+      "notes": "Boundary holds: this volume names orogeny 'magic', and the SFE calls the sequence fantasy in timbre, with magic and technology inseparable. The Seasons world is coded post-collapse, with its cause (Syl Anagist's Obelisk Gate, built to tap the Earth's energy, which flung the Moon away and is used again to restore it) as environmental-engineering; orogeny is psi-powers; the tuners bred from the Niess (genetic-engineering) did not fit within three codes. justice-vengeance carries El-Mohtar's reading (what right a world built on oppression and genocide has to be saved); novum -2 follows the catastrophe rule."
+    },
+    {
+      "id": "a-memory-called-empire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Imago machines carry stored copies of predecessors' minds (mind-uploading), and the dying Emperor's wish for one is what drives the plot; the approaching alien threat serves only to end the crisis and is not coded. Horizon 0 between 0 and +1: annexation is averted by turning the Empire towards an alien war, and Mahit goes home uncertain; the research notes that its synopsis does not say how the threat is met."
+    },
+    {
+      "id": "the-old-drift",
+      "gate1": "boundary",
+      "boundaryKind": "magic-realism",
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Magic-realism boundary agreed: a mosquito chorus and magic-realist marvels sit beside a near-future section of Beads, smartphone-like devices built into the hand that become tools of surveillance (networks-cyberspace), and solar-powered micro-drones used in the revolt (robots-androids, a loose fit for mindless machines); the vaccine tested on unknowing Zambians is carried by scientific-responsibility. The ending is not fully known: NPR gives a revolt with 'floods and flames, speeches and sacrifice' but not its outcome, and Naila's death rests on a search excerpt, so horizon stays 0."
+    },
+    {
+      "id": "network-effect",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Murderbot is a manufactured construct of organic and machine parts, so robots-androids (artificial beings whatever they are made of) rather than cyborgs; ART is artificial-intelligence, and the alien remnants contaminating the colony are artifacts-megastructures. Mode develops, though the series' inversion of the killer robot could be read as subverts; society -1 for the Corporation Rim's debt bondage, set against Preservation."
+    },
+    {
+      "id": "a-desolation-called-peace",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "identity", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Horizon +1: a fragile truce replaces a war of extermination, at the cost of a destroyed ship and Mahit's banishment from Lsel; the ending rests on Wikipedia's short synopsis alone. The research synopsis says Nine Hibiscus gives the aliens 'her fleet's position'; as I recall the novel, it is the rogue Sixteen Moonrise's ship she gives up, which a reviewer may check."
+    },
+    {
+      "id": "a-prayer-for-the-crown-shy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No question code covers the purpose or meaning of an individual life (vocation, rest, what a person needs to live well), which this novella asks through Mosscap's question 'What do people need?' and Dex's restlessness; good-society covers it only at the level of the social order, cosmic-meaning only at the scale of the universe, and alienation only as loss. Consider a code such as 'meaning-purpose' or an inclusion note."
+      ],
+      "notes": "The ending is not established in the sources (research file, Reactor review, a search): they give only the visit to Dex's family, where the question is turned back on Mosscap, and an open, shared questioning in a 'gentle, hopeful' tone, so horizon stays 0, though the shared world of A Psalm for the Wild-Built would support +1 or +2 once the close is confirmed. Novum +1 between +1 and +2 (robots and Panga both shown favourably); Dex's restlessness is coded alienation as the nearest code."
+    },
+    {
+      "id": "prophet-song",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "In: the premise is an extrapolated near-future Ireland under emergency rule, though Lynch rejects the dystopia label because such events already happen elsewhere; the civil war is part of that collapse, not a speculation about future warfare, so future-war is not coded. Horizon -1: the ending, which Wikipedia calls ambiguous, leaves Eilish about to board a refugee boat, telling her daughter 'the sea is life'."
+    },
+    {
+      "id": "annie-bot",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is only partly attested: Kirkus confirms she runs away for fear of being wiped or shut down, Plugged In that her changes free her from 'something terrible', and the SFE that she ends freer than Klara but still bound by built-in directives, hence horizon +1, which a reviewer should check against the last chapter. Society 0 because the novel stays inside one household; novum 0 between 0 and -1 (the product is built for an owner's control, but Annie herself is sympathetic)."
+    }
+  ]
+}

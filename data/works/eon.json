@@ -1,0 +1,176 @@
+{
+  "id": "eon",
+  "titles": {
+    "main": "Eon",
+    "es": "Eón"
+  },
+  "authors": [
+    "greg-bear"
+  ],
+  "year": 1985,
+  "format": "novel",
+  "language": "en",
+  "country": "US",
+  "traditions": [
+    "anglophone"
+  ],
+  "subgenres": [
+    {
+      "id": "hard-sf",
+      "evidence": "inferred",
+      "reason": "The novel builds its story on the extrapolated physics and engineering of the hollowed asteroid and the infinite Way, and Stephen Baxter's review on the publisher's site (Hachette) places it in the years Bear became \"a modern great of hard SF\"."
+    }
+  ],
+  "series": {
+    "id": "the-way",
+    "position": 1
+  },
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 2,
+    "reach": 1,
+    "historicalRole": 1,
+    "representativeness": 2,
+    "innovation": 2,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "An asteroid from an alternate future holds a seventh chamber that opens into an endless corridor, the Way. SFE calls it perhaps the best-constructed epic of cosmology yet written in the field, admiring the fertility of its concepts while noting a debt to Rendezvous with Rama. A Clarke Award finalist, it has 11 reference-list citations at sfadb, including Pringle and SF Masterworks.",
+      "es": "Un asteroide procedente de un futuro alternativo alberga una séptima cámara que se abre a un corredor infinito, el Camino. La SFE la considera quizá la epopeya cosmológica mejor construida que se haya escrito hasta ahora en el género, y admira la fecundidad de sus conceptos, aunque señala su deuda con Cita con Rama. Finalista del premio Clarke, suma 11 citas en listas de referencia en sfadb, entre ellas Pringle y SF Masterworks.",
+      "esFrom": "d03c1720",
+      "pt": "Um asteroide vindo de um futuro alternativo guarda uma sétima câmara que se abre para um corredor sem fim, o Caminho. A SFE o chama de talvez a epopeia cosmológica mais bem construída já escrita no gênero, admirando a fertilidade de seus conceitos e apontando uma dívida com Encontro com Rama. Finalista do prêmio Clarke, tem 11 citações em listas de referência no sfadb, entre elas Pringle e a SF Masterworks.",
+      "ptFrom": "d03c1720"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Bear, Greg\"",
+        "url": "https://sf-encyclopedia.com/entry/bear_greg",
+        "note": "Bluejay, New York, 1985; sequel Eternity (1988), prequel Legacy (1995); 'perhaps the best-constructed epic of Cosmology yet written in the field'."
+      },
+      {
+        "label": "sfadb, Greg Bear",
+        "url": "https://www.sfadb.com/Greg_Bear",
+        "note": "Clarke Award shortlist 1987; Locus 12th 1986."
+      },
+      {
+        "label": "sfadb, Greg Bear citations",
+        "url": "https://www.sfadb.com/Greg_Bear_Citations",
+        "note": "11 citations, including Gunn 1988, Pringle 1994, Hartwell 1996, Cambridge Companion 2003, SF Masterworks 2019."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "artifacts-megastructures",
+      "mode": "develops",
+      "description": {
+        "en": "A hollow asteroid, a double of Juno, takes orbit near Earth, and its seventh chamber opens into the Way, an apparently endless corridor along which the descendants of its builders, the Hexamon, live.",
+        "es": "Un asteroide hueco, doble de Juno, se sitúa en órbita cerca de la Tierra, y su séptima cámara se abre al Camino, un corredor en apariencia infinito a lo largo del cual viven los descendientes de sus constructores, el Hexamon.",
+        "esFrom": "19c72dce",
+        "pt": "Um asteroide oco, duplo de Juno, entra em órbita perto da Terra, e sua sétima câmara se abre para o Caminho, um corredor aparentemente sem fim ao longo do qual vivem os descendentes de seus construtores, o Hexamon.",
+        "ptFrom": "19c72dce"
+      }
+    },
+    {
+      "code": "parallel-worlds",
+      "mode": "develops",
+      "description": {
+        "en": "The asteroid comes from an alternate future, and its libraries describe a history that has not yet happened in this one, including a nuclear 'Death' still ahead.",
+        "es": "El asteroide procede de un futuro alternativo, y sus bibliotecas describen una historia que en este aún no ha ocurrido, incluida una “Muerte” nuclear todavía por venir.",
+        "esFrom": "9033e047",
+        "pt": "O asteroide vem de um futuro alternativo, e suas bibliotecas descrevem uma história que ainda não aconteceu neste, inclusive uma “Morte” nuclear ainda por vir.",
+        "ptFrom": "9033e047"
+      }
+    },
+    {
+      "code": "nuclear-catastrophe",
+      "mode": "conventional",
+      "description": {
+        "en": "As NATO and the Soviet Union near nuclear war, the 'Death' foretold in the asteroid's libraries breaks out, stranding survivors aboard and leaving Earth in nuclear winter.",
+        "es": "Mientras la OTAN y la Unión Soviética se acercan a la guerra nuclear, estalla la “Muerte” anunciada en las bibliotecas del asteroide, que deja a supervivientes atrapados a bordo y a la Tierra sumida en un invierno nuclear.",
+        "esFrom": "ae1f6fc9",
+        "pt": "Enquanto a OTAN e a União Soviética se aproximam da guerra nuclear, a “Morte” prevista nas bibliotecas do asteroide se desencadeia, deixando sobreviventes isolados a bordo e a Terra num inverno nuclear.",
+        "ptFrom": "ae1f6fc9"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "discovery-wonder",
+      "weight": 3
+    },
+    {
+      "code": "war-violence",
+      "weight": 2
+    },
+    {
+      "code": "determinism-free-will",
+      "weight": 2
+    },
+    {
+      "code": "history-civilization",
+      "weight": 2
+    },
+    {
+      "code": "technology-progress",
+      "weight": 1
+    },
+    {
+      "code": "limits-of-knowledge",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": 0,
+    "horizon": 0,
+    "ambivalent": false,
+    "note": {
+      "en": "Neither the Cold War Earth nor the Hexamon's Axis City, where progressive Geshels and conservative Naderites feud, is examined as a social model (0). The asteroid is a wonder of concepts that cannot stop the war it foretells, so it is neither promise nor threat (0), and the ending, with the Jart beaten back and the remnant orbiting a nuclear-winter Earth, leaves the horizon open (0).",
+      "es": "Ni la Tierra de la Guerra Fría ni la Ciudad Axis del Hexamon, donde se enfrentan los geshels progresistas y los naderitas conservadores, se examinan como modelo social (0). El asteroide es un prodigio de conceptos que no puede detener la guerra que anuncia, de modo que no es promesa ni amenaza (0), y el final, con los jarts rechazados y los supervivientes en órbita alrededor de una Tierra en invierno nuclear, deja abierto el horizonte (0).",
+      "esFrom": "29f12a66",
+      "pt": "Nem a Terra da Guerra Fria nem a Axis City do Hexamon, onde Geshels progressistas e Naderites conservadores se enfrentam, são examinadas como modelo social (0). O asteroide é uma maravilha de conceitos que não consegue impedir a guerra que prevê, de modo que não é promessa nem ameaça (0), e o final, com os Jart rechaçados e os remanescentes em órbita de uma Terra em inverno nuclear, deixa o horizonte em aberto (0).",
+      "ptFrom": "29f12a66"
+    }
+  },
+  "awards": [
+    {
+      "award": "Arthur C. Clarke Award",
+      "category": "Novel",
+      "year": 1987,
+      "result": "finalist"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": {
+        "en": "Tor Books mass-market paperback (ISBN 0-8125-2047-5 per the infobox), cover by Ron Miller; year not given",
+        "es": "Edición de bolsillo de Tor Books (ISBN 0-8125-2047-5, según el cuadro de información), cubierta de Ron Miller; año no indicado",
+        "esFrom": "a3e52331",
+        "pt": "Edição de bolso da Tor Books (ISBN 0-8125-2047-5, segundo a infocaixa), capa de Ron Miller; ano não indicado",
+        "ptFrom": "a3e52331"
+      },
+      "year": 2047
+    },
+    "firstEdition": false,
+    "license": "citation",
+    "source": {
+      "label": "en.wikipedia.org, \"Eon (novel).jpg\"",
+      "url": "https://en.wikipedia.org/wiki/File:Eon_(novel).jpg"
+    },
+    "note": "Non-free file on English Wikipedia, captioned 'Mass market paperback edition'. The first edition is the Bluejay Books hardback (New York, 1985); no image of it was found on Commons or in the infobox. A Commons search found no cover of the novel."
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format"
+    ],
+    "note": "Year, publisher and format agree in SFE (Bluejay, New York, 1985) and Wikipedia (Bluejay Books, August 1985). The Locus 1986 poll placed it 12th; below the top five, so not recorded. SFE gives Bear's dates as 20 August 1951 (San Diego) to 19 November 2022 (Seattle). Sequel Eternity (1988), prequel Legacy (1995)."
+  }
+}

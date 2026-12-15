@@ -1,0 +1,48 @@
+{
+  "id": "the-invisible-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Pearson's Weekly from 12 June to 7 August 1897, under the title The Invisible Man. The book followed the same year from C. Arthur Pearson in London (subtitled A Grotesque Romance); a New York edition from Edward Arnold, also 1897, has a different text with an added epilogue.",
+  "firstEdition": { "publisher": "C. Arthur Pearson", "place": "London", "year": 1897 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In winter a stranger wrapped in bandages and dark glasses takes a room at the inn of the Sussex village of Iping and works at chemical experiments. When his money runs out and he is suspected of a burglary, he strips to reveal that he is invisible, fights off the constable and escapes. He forces a tramp, Thomas Marvel, to carry his money and notebooks; Marvel tries to betray him and flees to Port Burdock, where Griffin is shot at an inn. Wounded, he hides in the house of Dr Kemp, a former fellow student, and tells his story: an albino student of optics, he found how to make living tissue invisible, tried it on a cat and then himself, and found invisibility in a London winter a misery of cold, hunger and pursuit. He proposes a Reign of Terror with Kemp as accomplice, but Kemp has called in Colonel Adye of the police. Griffin escapes, kills a passer-by, shoots Adye and hunts Kemp into the town, where a crowd beats him to death; his body slowly becomes visible. In an epilogue Marvel, now an innkeeper, secretly pores over the notebooks he cannot understand.",
+  "readings": "The SFE calls the novel 'a second classic study of scientific hubris brought to destruction', after The Island of Doctor Moreau, in which the protagonist's 'criminal misuse' of his discovery leads to 'incursions into a small village terrorizing its residents'; with Moreau and The War of the Worlds it has 'remained famous and copiously discussed'. The SFE entry on invisibility places it among early stories where 'No good comes of it', reading Wells's invisibility as a 'megalomania-inducing curse'. Wikipedia sets the book against Plato's Ring of Gyges, the question of what a man would do if he could act with impunity, and calls Griffin a practitioner of 'random and irresponsible violence'. The attitude is alarmed: the power cuts its owner off from society and turns him to terror.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Invisibility\"", "url": "https://sf-encyclopedia.com/entry/invisibility" },
+    { "label": "Wikipedia (en), \"The Invisible Man\"", "url": "https://en.wikipedia.org/wiki/The_Invisible_Man" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Wells_-_The_Invisible_Man_-_Pearson_cover_1897.jpg",
+    "edition": "C. Arthur Pearson, London, 1897",
+    "isFirstEdition": true,
+    "notes": "The English Wikipedia infobox image, captioned 'First edition cover (UK)'. Low resolution (323 x 513 px), taken from an AbeBooks listing; cover artist unknown; tagged public domain."
+  },
+  "relationLeads": [
+    {
+      "work": "The Perils of Invisibility (W. S. Gilbert, c. 1870)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Wells said that his inspiration for the novella was 'The Perils of Invisibility', one of the Bab Ballads by W. S. Gilbert",
+      "source": { "label": "Wikipedia (en), \"The Invisible Man\"", "url": "https://en.wikipedia.org/wiki/The_Invisible_Man", "note": "A comic ballad; the date is the Bab Ballads period, not given by the source." }
+    },
+    {
+      "work": "The Republic (Plato, c. 375 BC)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Another influence on The Invisible Man was Plato's Republic",
+      "source": { "label": "Wikipedia (en), \"The Invisible Man\"", "url": "https://en.wikipedia.org/wiki/The_Invisible_Man", "note": "Through the legend of the Ring of Gyges in Book II, which posits that an invisible man able to act with impunity would 'go about among men with the powers of a god'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and Wikipedia agree on the 1897 Pearson's Weekly serial and the 1897 Pearson book; the serial dates and the different New York text are from the SFE. Wikipedia once calls the work a 'novella' (and Wells first wrote a 25,000-word version, 'The Man at the Coach and Horses', in 1896); the SFE and the corpus treat it as a novel. The subtitle 'A Grotesque Romance' is from general knowledge of the first edition, not confirmed by either source. John Sutherland (in Wikipedia) counts it among the 'boy's books for grown-ups'. SFADB has no award for the work. Not recorded as leads: the SFE invisibility entry says the film Hollow Man (2000) 'revisits and even darkens' Wells's vision (a film), and that the 1933 film borrowed from Philip Wylie's The Murderer Invisible (a source of the film, not of the novel); Wikipedia's Allen Grove says many writers 'created sequels to the story', without naming them."
+}

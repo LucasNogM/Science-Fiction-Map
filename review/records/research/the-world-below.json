@@ -1,0 +1,48 @@
+{
+  "id": "the-world-below",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book, The World Below, by W. Collins Sons, London, in 1929. It expands The Amphibians: A Romance of 500,000 Years Hence (Merton Press, London, 1925, the press of the Empire Poetry League), which becomes its part one, and adds a second part; a US edition followed from Longmans, Green, New York, in 1930.",
+  "firstEdition": { "publisher": "W. Collins Sons", "place": "London", "year": 1929 },
+  "authors": [
+    { "id": "s-fowler-wright", "name": "S. Fowler Wright", "nameOriginal": null, "born": 1874, "died": 1965, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A Professor has sent two men, Templeton and Brett, half a million years into the future with his time machine, and neither has come back. The unnamed narrator goes after them. He finds an Earth without humans, shared by new thinking species in their own struggle for existence. An Amphibian, a furry, telepathic being, becomes his companion on a long and dangerous journey through a strange land, and the two argue at length over their very different values. He is taken prisoner by the Dwellers, giant beings of the subterranean territories who rule the continent, and the Amphibian leaves him to return to her people. Among the Dwellers he learns that Templeton was dissected in their laboratory and thrown to their animals, and finds Brett caged, insane and content. When the Amphibians help the Dwellers win a battle on the Grey Beaches against the Antipodeans, they ask only for his release. He spends the rest of his stay questioned by the Dwellers' Seekers of Wisdom, then returns to his own time on the night he left, four minutes later, hairless and younger. He will write his account, but will go back only if Clara comes.",
+  "readings": "The SFE grants the book 'classic status as a vividly exotic novel of the far future', while noting that it 'is only half the work it was originally intended to be', a trilogy never finished. Its Earth without humans, where new species are 'engaged in their own struggle for existence', was 'much influenced by H G Wells'; its imagery draws on Wright's translation of Dante's Inferno and its structure 'recapitulates Homer's Odyssey'. Brian Stableford counts Wright among 'the central twentieth-century contributors to the Scientific Romance'. Anthony Boucher and J. Francis McComas praised its 'sociological criticism, spiritual stimulation and satire of high order'; L. Sprague de Camp called it 'one of the most remarkable science-fiction stories ever written', though he faulted its 'long philosophical arguments'. The human visitor is diminished and judged by the beings who have replaced humanity.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wright, S Fowler\"", "url": "https://sf-encyclopedia.com/entry/wright_s_fowler" },
+    { "label": "Wikipedia (en), \"The World Below\"", "url": "https://en.wikipedia.org/wiki/The_World_Below" },
+    { "label": "Standard Ebooks, The World Below (description and text)", "url": "https://standardebooks.org/ebooks/s-fowler-wright/the-world-below", "note": "Read for the premise and the last chapters (Templeton's and Brett's fate, the release and the return)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:World_below.jpg",
+    "edition": "W. Collins Sons, London, 1929",
+    "isFirstEdition": true,
+    "notes": "The English Wikipedia infobox image, captioned 'First edition (UK)'; the upload comment reads 'preferred 1st edition (UK)'. Hosted locally on English Wikipedia as a non-free (fair use) file, 258 x 391 px, artist not named: license 'citation'. A Commons search for Fowler Wright found no image of the 1929 Collins edition or of The Amphibians (1925)."
+  },
+  "relationLeads": [
+    {
+      "work": "Inferno (Dante Alighieri, c. 1314)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "strongly influenced by Wright's work on Inferno",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wright, S Fowler\"", "url": "https://sf-encyclopedia.com/entry/wright_s_fowler", "note": "Fragment, said of the imagery of The Amphibians/The World Below; Wright's translations of the Inferno and Purgatorio ran in the League's journal Poetry." }
+    },
+    {
+      "work": "Odyssey (Homer, c. 8th century BC)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "recapitulates Homer's Odyssey",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wright, S Fowler\"", "url": "https://sf-encyclopedia.com/entry/wright_s_fowler", "note": "Fragment, said of the book's structure." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and Wikipedia agree on Collins, London, 1929 and Longmans, New York, 1930. The date of The Amphibians differs: SFE gives Merton Press 1925 (with the body text saying 1924), Wikipedia and Standard Ebooks 1924; a revised 'second edition' of 1925 changed the subtitle to '50,000 Years Hence' and acknowledged Wells in a preface. The corpus treats The World Below as the work (year 1929); The Amphibians is its earlier first part, so a firstPartYear of 1924 or 1925 may apply. The SFE says the book was 'much influenced by H G Wells' without naming a work, so no Wells lead was recorded. De Camp's objection was to the arguments between the narrator and his non-human companion, which he found 'straw-man'. Later abridged splits: The Amphibians and The World Below (World Editions/Galaxy, New York, 1951), the latter retitled The Dwellers (Panther, 1953). Standard Ebooks counts 104,420 words. SFADB has no award records for Wright; the Astounding 1952 poll and other lists are reference lists, left out."
+}

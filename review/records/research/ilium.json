@@ -1,0 +1,79 @@
+{
+  "id": "ilium",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover as Ilium by Eos, the science-fiction imprint of HarperCollins, New York, in July 2003 (Kirkus gives 22 July 2003), with cover art by Gary Ruddell; Gollancz issued the British edition.",
+  "firstEdition": { "publisher": "Eos (HarperCollins)", "place": "New York", "year": 2003 },
+  "authors": [
+    { "id": "dan-simmons", "name": "Dan Simmons", "nameOriginal": null, "born": 1948, "died": 2026, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "SF Novel", "year": 2004, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" } },
+    { "award": "SF Site Readers Poll", "category": "SF/Fantasy Book", "year": 2004, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" }, "note": "First place in a reader poll without a shortlist." },
+    { "award": "Italia Award", "category": "International Novel", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" }, "note": "Nomination, for the Italian translation." },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" }, "note": "Nomination ('translated long form'), for the Japanese translation." }
+  ],
+  "synopsis": "Beings who play the Greek gods, living on Olympus Mons on a terraformed Mars, are re-staging the Trojan War, and they have resurrected Thomas Hockenberry, a 20th-century Homer scholar, as one of the 'scholics' who check each day's fighting against the Iliad. Aphrodite equips him with a quantum teleporter, an invisibility helmet and the power to change shape, and orders him to spy on and kill Athena. On a far-future Earth, a few thousand pampered 'old-style' humans, illiterate and served by the mechanical voynix, drift between parties, promised a final ascent to the vanished posthumans at the age of one hundred; Daeman, Harman and Ada go looking for the posthumans, watched over by a mysterious stranger, Odysseus, and by an avatar of Prospero. Meanwhile the moravecs, sentient machines of Jupiter's moons, send the Shakespeare-loving Mahnmut and the Proust-loving Orphu to investigate dangerous quantum activity on Mars. As the strands converge, Hockenberry rebels and turns the warriors against the gods: Greeks and Trojans, Achilles and Hector together, make common cause with the moravecs to wage war on Olympos, while on Earth the voynix go feral and turn murderously on the humans they served. The story concludes in Olympos.",
+  "readings": "The SFE reads the book, with Olympos, as combining 'Space Opera, Time Travel, Mythology within an overall ludic fiction frame': the gods are posthumans 'playing a vast game', Troy may be 'a stage set', and The Tempest serves as a template for their game moves. It finds the sequence 'almost as intricate as the Hyperion Cantos, but with a conspicuously lighter touch', with a risk of 'spinning plot wheels'. Adam Roberts (infinity plus) sees Simmons's abiding theme, 'the sheer power of stories', and a claim that 'what will survive of us, when we mutate into post-humans and buzz away, is art', so that SF's far future is 'Homer and Browning rather than EE Doc Smith'. Allan Vorda (Rain Taxi) notes that machines, not humans, keep literature alive; Nisi Shawl (Seattle Times) objects that its canon is 'not the sole sum and source of all literature'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Simmons, Dan\"", "url": "https://sf-encyclopedia.com/entry/simmons_dan" },
+    { "label": "Adam Roberts, review of Ilium, infinity plus, October 2003", "url": "https://www.infinityplus.co.uk/nonfiction/ilium.htm" },
+    { "label": "Simeon Shoul, review of Olympos, infinity plus", "url": "http://www.infinityplus.co.uk/nonfiction/olympos.htm", "note": "Used for the recap of how Ilium ends (heroes allied with the moravecs against the gods; the voynix turning on the humans)." },
+    { "label": "Wikipedia (fr), \"Ilium (roman)\"", "url": "https://fr.wikipedia.org/wiki/Ilium_(roman)", "note": "Synopsis (Hockenberry urges Greeks and Trojans to fight the gods) and literary sources; also used: Allan Vorda, Rain Taxi (https://raintaxi.com/ilium/), and Nisi Shawl, The Seattle Times, 20 July 2003." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Dan_Simmons_Ilium.jpg",
+    "edition": "Eos (HarperCollins), New York, 2003, cover art by Gary Ruddell",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 190 x 290 px), captioned 'Cover to the 2003 first edition' in the infobox; taken from an SF Site review page, credits Gary Ruddell. The file page itself does not name the edition. Not on Commons: license would be citation."
+  },
+  "relationLeads": [
+    {
+      "work": "Iliad (Homer, c. 8th century BCE)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "le roman de Dan Simmons s'inspire du récit de l'Iliade d'Homère",
+      "source": { "label": "Wikipedia (fr), \"Ilium (roman)\"", "url": "https://fr.wikipedia.org/wiki/Ilium_(roman)", "note": "The SFE likewise describes the narrative as built on 'enactments of both Homer's Iliad' and The Tempest; the English Wikipedia says the novel 'relies heavily on intertextuality, in this case with Homer and Shakespeare'." }
+    },
+    {
+      "work": "The Tempest (William Shakespeare, 1611)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "la pièce de théâtre La Tempête est présente à travers les personnages de Prospero, Caliban et Ariel",
+      "source": { "label": "Wikipedia (fr), \"Ilium (roman)\"", "url": "https://fr.wikipedia.org/wiki/Ilium_(roman)", "note": "The SFE has a section on Mars 'where The Tempest is re-enacted'." }
+    },
+    {
+      "work": "Caliban upon Setebos (Robert Browning, 1864)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "le personnage de Caliban est en partie construit à partir du poème Caliban upon Setebos de Robert Browning",
+      "source": { "label": "Wikipedia (fr), \"Ilium (roman)\"", "url": "https://fr.wikipedia.org/wiki/Ilium_(roman)", "note": "Adam Roberts (infinity plus) also names Browning's 'Caliban Upon Setebos' among the book's sources." }
+    },
+    {
+      "work": "The Time Machine (H. G. Wells, 1895)",
+      "corpusId": "the-time-machine",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The two other story arcs (which link up later) take their cues from The Tempest (and more than a touch of The Time Machine)",
+      "source": { "label": "Kirkus Reviews, review of Ilium", "url": "https://www.kirkusreviews.com/book-reviews/dan-simmons/ilium/", "note": "Quote cut short: the source's sentence goes on to say these arcs draw on those works rather than on the Iliad." }
+    },
+    {
+      "work": "Olympos (Dan Simmons, 2005)",
+      "corpusId": "olympos",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "the sequel to Ilium",
+      "source": { "label": "Wikipedia (en), \"Olympos (novel)\"", "url": "https://en.wikipedia.org/wiki/Olympos_(novel)", "note": "Fragment of the article's lead sentence. Olympos is in the corpus index as excluded." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Eos, New York, 2003), the English Wikipedia (Eos/HarperCollins, 2003) and Kirkus (Eos/HarperCollins, 22 July 2003). The ending in the synopsis is kept at the level the sources give (Infinity Plus recap of Ilium in its Olympos review; French Wikipedia): finer points of the Earth strand's climax (Savi, Caliban, the orbital rings) were not found in a source and are left out. Proust's In Search of Lost Time and Nabokov's Ada are cited by Wikipedia as running references, not entered as leads. The author died on 21 February 2026 (English Wikipedia). sfadb's Seiun 2007 and Italia 2006 entries are for translations."
+}

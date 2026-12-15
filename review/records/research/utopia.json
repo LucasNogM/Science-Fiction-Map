@@ -1,0 +1,103 @@
+{
+  "id": "utopia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in Latin and printed at Leuven (Louvain) late in 1516 by Dirk (Thierry) Martens, under Erasmus's editorship and with Pieter Gillis seeing it through the press, as Libellus vere aureus, nec minus salutaris quam festivus, de optimo rei publicae statu deque nova insula Utopia, with prefatory letters and verses by More's humanist friends. A revised text was printed by Froben at Basel in 1518; Ralph Robinson's English translation followed in 1551.",
+  "firstEdition": { "publisher": "Dirk Martens", "place": "Leuven", "year": 1516 },
+  "authors": [
+    { "id": "thomas-more", "name": "Thomas More", "nameOriginal": null, "born": 1478, "died": 1535, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "After prefatory letters vouching for the account, More tells how, on an embassy to Flanders in 1515, he met in Antwerp, through his friend Peter Gilles, Raphael Hythloday, a Portuguese traveller who had sailed with Vespucci. In the first book Hythloday condemns the wars of kings, the hanging of thieves and the enclosures that turn farmland into sheep pasture and drive the poor to theft, and refuses More's advice to serve a king, since a philosopher's counsel is not heard at court. In the second he describes Utopia, a crescent-shaped island cut from the mainland by its founder Utopus, with fifty-four cities, elected magistrates and a prince chosen for life. There is no private property: goods are drawn from common stores, everyone farms and learns a trade, the working day is six hours, gold is used for chamber pots and slaves' chains, meals are communal, hospitals are public, divorce and euthanasia are allowed and religions are tolerated. Hythloday ends by blaming pride for keeping other nations from following Utopia; More, privately doubting many of its customs, admires it and says he wishes rather than expects to see them in Europe.",
+  "readings": "The SFE entry treats Utopia as a thought experiment of the kind that suits much sf: most rational ingredients of the hundreds of later utopias are already in it, though many lack More's insistence that his rationally governed world was amenable to change. It stresses that the book undercuts its own ideal (place names meaning 'river without water' and 'phantom city', a narrator whose name means 'dispenser of nonsense', More as mere listener) and that readers such as Hartlib, who saw Puritan republicanism, and Turner, who saw proto-communism, took it too straightforwardly. Wikipedia sets out the scholarly split between ideal and satire: Quentin Skinner reads it as arguing that a true commonwealth cannot coexist with private property while counselling pragmatism; Giulia Sissa sees Hythloday as a parody of Erasmus; Stephen Greenblatt traces its pleasure principle to Lucretius; Susan Bruce reads it as settler colonialism. Its outlook is hopeful but ironic, an ideal held at a distance.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"More, Sir Thomas\"", "url": "https://sf-encyclopedia.com/entry/more_sir_thomas" },
+    { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_Libellus_vere_aureus_nec_minus_salutaris_quam_festivus._De_Optimo_reipublicae_Statu,_deque_nova_Insula_Utopia_(Biblioth%C3%A8que_Mazarine).jpg",
+    "edition": "Dirk Martens, Leuven, 1516",
+    "isFirstEdition": true,
+    "notes": "Title page of the 1516 first edition, from the copy at the Bibliothèque Mazarine; tagged CC BY-SA 4.0 with credit 'Bibliothèque Mazarine' (uploader Kefaire), although the page itself is public domain; used by the French Wikipedia article 'L'Utopie'. Alternatives: the BnF copy's title page (File:1516_-_Utopia_Thomas_More_(Title)_(Bibliothèque_nationale_de_France).jpg, also CC BY-SA 4.0) and the woodcut map of the island from the 1516 edition used in the English Wikipedia infobox (File:Isola_di_Utopia_Moro.jpg)."
+  },
+  "relationLeads": [
+    {
+      "work": "A True Story (Lucian of Samosata, 160)",
+      "corpusId": "a-true-story",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+      "source": { "label": "Wikipedia (en), \"Lucian\"", "url": "https://en.wikipedia.org/wiki/Lucian", "note": "The article on Utopia adds: 'The fantastic voyage genre owes to Lucian's A True Story; in his lifetime More was better known as a translator of Lucian's satires, with Erasmus, than for Utopia.'" }
+    },
+    {
+      "work": "Republic (Plato, c. 375 BCE)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Some theorists argue that More created Utopia as purposefully idealistic, similar to Plato's Republic or Laws, which are major sources More draws from in Utopia.",
+      "source": { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+    },
+    {
+      "work": "The Praise of Folly (Desiderius Erasmus, 1511)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "More saw the book as a work of political philosophy clearly modelled on Moriae Encomion or Stultitiae Laus (written 1509; 1511; trans Sir Thomas Chaloner as The Praise of Folly 1549) by his friend Erasmus, which similarly consists of a colloquy followed by a more overtly political lecture, but he also referred to the book as a comedy.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"More, Sir Thomas\"", "url": "https://sf-encyclopedia.com/entry/more_sir_thomas", "note": "Wikipedia ('Utopia (book)') reports Giulia Sissa's reading that the book satirizes Erasmus's In Praise of Folly, which it echoes structurally." }
+    },
+    {
+      "work": "Lettera di Amerigo Vespucci delle isole nuovamente trovate in quattro suoi viaggi (Amerigo Vespucci, 1505)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "a fictional Portuguese seaman who had traveled to the New World with Amerigo Vespucci (1454-1512); this journey is described in Lettera di Amerigo Vespucci delle isole nuovamente trovate in quattro suoi viaggi [...] (1504 or 1505), widely read at the time, and in which Vespucci reports leaving 24 men at Cape Frio.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"More, Sir Thomas\"", "url": "https://sf-encyclopedia.com/entry/more_sir_thomas", "note": "A non-fiction travel account used for the narrative frame, not a literary model; the SFE dates it 1504 or 1505. Wikipedia ('Utopia (book)') says More 'links Raphael's travels with' Vespucci's voyages and makes him one of the 24 men left at Cabo Frio." }
+    },
+    {
+      "work": "The City of the Sun (Tommaso Campanella, 1623)",
+      "corpusId": "the-city-of-the-sun",
+      "type": "influence",
+      "direction": "later",
+      "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+      "source": { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+    },
+    {
+      "work": "Description of the Republic of Christianopolis (Johannes Valentinus Andreae, 1619)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+      "source": { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+    },
+    {
+      "work": "New Atlantis (Francis Bacon, 1626)",
+      "corpusId": "new-atlantis",
+      "type": "influence",
+      "direction": "later",
+      "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+      "source": { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+    },
+    {
+      "work": "New Atlantis (Francis Bacon, 1626)",
+      "corpusId": "new-atlantis",
+      "type": "response",
+      "direction": "later",
+      "quote": "women are displayed naked to their potential husbands, a practice satirized by Francis Bacon in his own utopia, New Atlantis [bound in with Sylva Sylvarum 1626; 1627 chap]",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"More, Sir Thomas\"", "url": "https://sf-encyclopedia.com/entry/more_sir_thomas" }
+    },
+    {
+      "work": "Candide (Voltaire, 1759)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+      "source": { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE and Wikipedia: Latin text, Leuven 1516, Erasmus as editor; the SFE names the printer Thierry Martin (Dirk Martens) and Gillis as supervisor of the printing, Wikipedia names no printer. Length: Wikipedia mentions 'all 40,000 words' (of an English text, in Rory Macbeth's 2006 installation), which sits at the protocol's novella/novel threshold; novella kept. The work has no separate English title; titles.en confirmed as identical to main. The SFE entry is signed JC/PKi/PN. No awards existed for a work of this period."
+}

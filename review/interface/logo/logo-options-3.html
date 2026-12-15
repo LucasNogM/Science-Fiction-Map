@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Science Fiction Map · logo options, round 3</title>
+<style>
+  @font-face { font-family: Poppins; font-weight: 400; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/poppins-400.woff"); }
+  @font-face { font-family: Poppins; font-weight: 700; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/poppins-700.woff"); }
+  @font-face { font-family: Barlow; font-weight: 700; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/barlow-semi-condensed-700.woff"); }
+  :root { --ground: #121a23; --ground2: #18212c; --bar: #07090c; --ink: #e8edf2; --ink3: #8d9aa8; --paper: #ece3d0; --accent: #5ec4c0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1920px; background: var(--ground); color: var(--ink); font: 14px/1.4 Poppins, sans-serif; padding: 40px; }
+  header { margin-bottom: 24px; }
+  header h1 { font: 400 26px/1 Poppins; letter-spacing: 0.24em; text-transform: uppercase; }
+  header h1 b { font-weight: 700; }
+  header p { font: 15px/1.5 Poppins; color: var(--ink3); margin-top: 12px; max-width: 1500px; }
+  h2 { font: 700 15px/1 Barlow, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; margin: 6px 0 12px 4px; color: var(--ink3); }
+  h2 i { font-style: normal; color: var(--paper); }
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 26px; }
+  .tile { background: var(--ground2); border: 1px solid rgba(232, 237, 242, 0.14); border-radius: 8px; overflow: hidden; }
+  .lab { padding: 14px 20px 0; }
+  .lab b { font: 700 14px/1 Barlow, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
+  .lab b i { font-style: normal; color: var(--accent); margin-right: 8px; }
+  .lab p { font-size: 12.5px; color: var(--ink3); margin-top: 5px; min-height: 34px; }
+  .stage { display: grid; grid-template-columns: 132px 1fr; align-items: center; gap: 16px; padding: 14px 20px 16px; }
+  .fav { display: grid; grid-template-columns: auto auto auto; gap: 12px; align-items: end; }
+  .fav figure { display: grid; justify-items: center; gap: 6px; }
+  .fav figcaption { font: 11px/1 Poppins; color: var(--ink3); }
+  canvas.zoom { width: 80px; height: 80px; image-rendering: pixelated; border-radius: 3px; outline: 1px solid rgba(232, 237, 242, 0.14); }
+  .tabs { display: grid; gap: 6px; margin-top: 12px; }
+  .tab { display: flex; align-items: center; gap: 8px; width: 200px; height: 30px; padding: 0 12px; border-radius: 8px 8px 0 0; font: 12px/1 "Segoe UI", sans-serif; }
+  .tab.light { background: #f1f3f4; color: #202124; }
+  .tab.dark { background: #35363a; color: #e8eaed; }
+  .bar { background: var(--bar); height: 50px; display: flex; align-items: center; gap: 12px; padding: 0 20px; }
+  .bar .wm { font: 400 12px/1 Poppins; letter-spacing: 0.3em; text-transform: uppercase; white-space: nowrap; }
+  .bar .wm b { font-weight: 700; }
+  svg { display: block; overflow: visible; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Science fiction <b>map</b> · round 3</h1>
+  <p>The galaxy in a ring (09c) and the arms alone (09b) with more turns, and a spaceship that is neither a rocket nor a saucer. Paper and ink only; each favicon drawn for 16 px on a dark tile, shown at 32 and 16 px, enlarged five times, and in light and dark browser tabs. A spiral of many turns cannot keep them all at 16 px: its favicon keeps as many as stay a pixel and a half wide.</p>
+</header>
+<div id="host"></div>
+<script>
+const INK = "#e8edf2", PAPER = "#ece3d0", DARK = "#121a23", G2 = "#18212c";
+const r1 = (v) => Math.round(v * 100) / 100;
+const tile = () => `<rect x="0" y="0" width="16" height="16" rx="3.5" fill="${DARK}"/>`;
+
+// A spiral arm: a band along a radius growing with the angle, narrowing from the core to its tip.
+function spiralArm(cx, cy, r0, rN, w0, rot, turn, squash = 1, wEnd = 0.04) {
+  const N = Math.ceil(48 * Math.max(1, turn / Math.PI)), P = [];
+  for (let i = 0; i <= N; i++) {
+    const t = i / N, a = rot + t * turn, r = r0 + (rN - r0) * Math.pow(t, 0.92);
+    P.push([cx + r * Math.cos(a), cy + r * Math.sin(a) * squash, w0 * Math.pow(1 - t, 0.8) + w0 * wEnd]);
+  }
+  const L = [], R = [];
+  P.forEach(([x, y, w], i) => {
+    const [ax, ay] = P[Math.max(0, i - 1)], [bx, by] = P[Math.min(N, i + 1)];
+    const tx = bx - ax, ty = by - ay, n = Math.hypot(tx, ty) || 1;
+    L.push([x - (ty / n) * w / 2, y + (tx / n) * w / 2]);
+    R.push([x + (ty / n) * w / 2, y - (tx / n) * w / 2]);
+  });
+  return `<path d="M${[...L, ...R.reverse()].map(([x, y]) => `${r1(x)} ${r1(y)}`).join("L")}Z" fill="${PAPER}"/>`;
+}
+// A galaxy: n arms of the given turn about a bright core, in a box of size s; in a ring when ring > 0,
+// with a halo about the core when halo > 0.
+const galaxy = (s, n, turn, w0, ring, core, rIn = 0.05, rOut = 0.39, halo = 0) =>
+  (ring ? `<circle cx="${s / 2}" cy="${s / 2}" r="${s * 0.45}" fill="none" stroke="${INK}" stroke-width="${ring}"/>` : "") +
+  Array.from({ length: n }, (_, k) => spiralArm(s / 2, s / 2, s * rIn, s * rOut, s * w0, (k * 2 * Math.PI) / n, turn)).join("") +
+  (halo ? `<circle cx="${s / 2}" cy="${s / 2}" r="${halo}" fill="${PAPER}" fill-opacity=".25"/>` : "") +
+  `<circle cx="${s / 2}" cy="${s / 2}" r="${core}" fill="${PAPER}"/>`;
+
+// Ships, each standing up in a 100 box (or a 16 box for the favicon), then turned to fly up and to the right.
+const SHIPS = {
+  // A starfighter: a long fuselage, wings swept back to a drive at each tip, a canopy.
+  delta: (k) => `<g transform="scale(${k})">
+    <path d="M47 42L13 78L15 87L46 72Z" fill="${PAPER}"/><path d="M53 42L87 78L85 87L54 72Z" fill="${PAPER}"/>
+    <rect x="10" y="70" width="8" height="20" rx="4" fill="${PAPER}"/><rect x="82" y="70" width="8" height="20" rx="4" fill="${PAPER}"/>
+    <path d="M50 4C55.5 22 57.5 52 56 90H44C42.5 52 44.5 22 50 4Z" fill="${PAPER}"/>
+    <ellipse cx="50" cy="28" rx="2.8" ry="8" fill="${DARK}"/>
+    <path d="M14 94V99M86 94V99M50 94V100" stroke="${PAPER}" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/></g>`,
+  delta16: `<path d="M7.6 6.8L2.4 12.4L2.7 13.8L7.4 11.6Z" fill="${PAPER}"/><path d="M8.4 6.8L13.6 12.4L13.3 13.8L8.6 11.6Z" fill="${PAPER}"/>
+    <rect x="1.4" y="10.8" width="1.9" height="4" rx="0.95" fill="${PAPER}"/><rect x="12.7" y="10.8" width="1.9" height="4" rx="0.95" fill="${PAPER}"/>
+    <path d="M8 0.8C9 3.6 9.4 8.6 9.1 14.4H6.9C6.6 8.6 7 3.6 8 0.8Z" fill="${PAPER}"/><ellipse cx="8" cy="4.6" rx="0.55" ry="1.5" fill="${DARK}"/>`,
+  // A slim hull through two warp rings: the back of each ring behind it, the front over it.
+  warp: (s, hullH, ringW, rx, ry, xs) => {
+    const c = s / 2, back = (x) => `<path d="M${x} ${c - ry}A${rx} ${ry} 0 0 0 ${x} ${c + ry}" fill="none" stroke="${PAPER}" stroke-opacity=".55" stroke-width="${ringW}"/>`;
+    const front = (x) => `<path d="M${x} ${c - ry}A${rx} ${ry} 0 0 1 ${x} ${c + ry}" fill="none" stroke="${PAPER}" stroke-width="${ringW}"/>`;
+    return xs.map(back).join("") + `<path d="M${s * 0.06} ${c}C${s * 0.3} ${c - hullH} ${s * 0.72} ${c - hullH} ${s * 0.95} ${c}C${s * 0.72} ${c + hullH} ${s * 0.3} ${c + hullH} ${s * 0.06} ${c}Z" fill="${PAPER}"/>` + xs.map(front).join("");
+  },
+  // A square sail on its diagonal, its lines running back to the probe it pulls.
+  sail: (k) => `<g transform="scale(${k})">
+    <path d="M16 46L50 98M84 46L50 98" stroke="${INK}" stroke-opacity=".55" stroke-width="1.8"/>
+    <polygon points="50,6 86,44 50,82 14,44" fill="${PAPER}"/>
+    <path d="M50 6V82M14 44H86" stroke="${DARK}" stroke-opacity=".35" stroke-width="2"/>
+    <circle cx="50" cy="96" r="4" fill="${PAPER}"/></g>`,
+  sail16: `<path d="M2.6 7.4L8 15M13.4 7.4L8 15" stroke="${INK}" stroke-opacity=".6" stroke-width="0.8"/><polygon points="8,0.8 14,7 8,13.2 2,7" fill="${PAPER}"/><path d="M8 0.8V13.2M2 7H14" stroke="${DARK}" stroke-opacity=".55" stroke-width="0.9"/><circle cx="8" cy="14.9" r="1" fill="${PAPER}"/>`,
+  // A crescent flying wing: one curved blade, a domed cabin at its middle, drives along its trailing edge.
+  crescent: (k) => `<g transform="scale(${k})">
+    <path d="M4 70C16 30 84 30 96 70C82 56 18 56 4 70Z" fill="${PAPER}"/>
+    <ellipse cx="50" cy="42" rx="11" ry="8" fill="${PAPER}"/><ellipse cx="50" cy="40" rx="6" ry="3.6" fill="${DARK}"/>
+    ${[30, 50, 70].map((x) => `<path d="M${x} ${x === 50 ? 62 : 64}V${x === 50 ? 72 : 74}" stroke="${PAPER}" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>`).join("")}</g>`,
+  crescent16: `<path d="M0.6 11.6C2.6 4.6 13.4 4.6 15.4 11.6C13.2 9.2 2.8 9.2 0.6 11.6Z" fill="${PAPER}"/><ellipse cx="8" cy="6.6" rx="2" ry="1.5" fill="${PAPER}"/><ellipse cx="8" cy="6.3" rx="1.1" ry="0.65" fill="${DARK}"/>`,
+};
+const fly = (inner, c = 50, deg = 40) => `<g transform="rotate(${deg} ${c} ${c})">${inner}</g>`;
+
+const FAMILIES = [
+  ["09", "Galaxy in a ring, more turns", [
+    ["d", "One turn", "Two arms, each a full turn about the core.", galaxy(100, 2, 2 * Math.PI, 0.1, 2.6, 7), tile() + galaxy(16, 2, 2 * Math.PI, 0.15, 1.1, 1.5, 0.06, 0.38)],
+    ["e", "A turn and a half", "Two arms of a turn and a half, thinner, winding closer.", galaxy(100, 2, 3 * Math.PI, 0.075, 2.6, 6.5), tile() + galaxy(16, 2, 2.3 * Math.PI, 0.13, 1.1, 1.4, 0.06, 0.38)],
+    ["f", "One arm, two and a half turns", "A single arm winding out from the core, as a record's groove or a nebula's coil.", galaxy(100, 1, 5 * Math.PI, 0.085, 2.6, 6), tile() + galaxy(16, 1, 3 * Math.PI, 0.15, 1.1, 1.5, 0.06, 0.38)],
+    ["g", "Four arms", "Four arms of a turn each: a fuller, rounder galaxy.", galaxy(100, 4, 2 * Math.PI, 0.075, 2.6, 7), tile() + galaxy(16, 3, 1.6 * Math.PI, 0.13, 1.1, 1.6, 0.06, 0.38)],
+  ]],
+  ["09", "Galaxy, arms alone (09b), more turns", [
+    ["h", "One turn", "Two arms of a full turn out of a haloed core, without the ring.", galaxy(100, 2, 2 * Math.PI, 0.12, 0, 8, 0.06, 0.47, 14), tile() + galaxy(16, 2, 2 * Math.PI, 0.17, 0, 1.7, 0.06, 0.45)],
+    ["i", "A turn and a half", "Two arms of a turn and a half, winding closer.", galaxy(100, 2, 3 * Math.PI, 0.09, 0, 7.5, 0.06, 0.47, 13), tile() + galaxy(16, 2, 2.3 * Math.PI, 0.15, 0, 1.6, 0.06, 0.45)],
+    ["j", "One arm, two and a half turns", "One arm coiling out of the core.", galaxy(100, 1, 5 * Math.PI, 0.1, 0, 7, 0.06, 0.47, 12), tile() + galaxy(16, 1, 3 * Math.PI, 0.17, 0, 1.6, 0.06, 0.45)],
+    ["k", "Four arms", "Four arms of a turn each about a haloed core.", galaxy(100, 4, 2 * Math.PI, 0.09, 0, 8, 0.06, 0.47, 14), tile() + galaxy(16, 3, 1.6 * Math.PI, 0.15, 0, 1.8, 0.06, 0.45)],
+  ]],
+  ["19", "A ship of the future", [
+    ["a", "Starfighter", "A long fuselage, wings swept back to a drive at each tip, a canopy: the starship of the covers.", fly(SHIPS.delta(1)), tile() + fly(SHIPS.delta16, 8)],
+    ["b", "Warp", "A slim hull through two rings, as the warp-drive designs draw it: travel faster than light.", fly(SHIPS.warp(100, 10, 3.4, 8, 30, [36, 62]), 50, -30), tile() + fly(SHIPS.warp(16, 2.2, 1.1, 1.4, 5.4, [5.8, 10]), 8, -30)],
+    ["c", "Light sail", "A square sail on its diagonal pulling a probe on its lines: the ship that light pushes.", fly(SHIPS.sail(1), 50, 30), tile() + fly(SHIPS.sail16, 8, 30)],
+    ["d", "Flying wing", "One curved blade with a domed cabin at its middle and drives along its trailing edge.", fly(SHIPS.crescent(1), 50, 35), tile() + fly(SHIPS.crescent16, 8, 35)],
+  ]],
+];
+
+const svg = (inner, size, box = 100) => `<svg width="${size}" height="${size}" viewBox="0 0 ${box} ${box}">${inner}</svg>`;
+const host = document.getElementById("host");
+const pending = [];
+FAMILIES.forEach(([n, name, variants]) => {
+  host.insertAdjacentHTML("beforeend", `<h2><i>${n}</i> ${name}</h2>`);
+  const row = document.createElement("div");
+  row.className = "row";
+  variants.forEach(([v, vname, why, big, fav]) => {
+    const id = `z${n}${v}`;
+    row.insertAdjacentHTML("beforeend", `
+      <div class="tile">
+        <div class="lab"><b><i>${n}${v}</i>${vname}</b><p>${why}</p></div>
+        <div class="stage">
+          ${svg(big, 132)}
+          <div>
+            <div class="fav">
+              <figure>${svg(fav, 32, 16)}<figcaption>32 px</figcaption></figure>
+              <figure>${svg(fav, 16, 16)}<figcaption>16 px</figcaption></figure>
+              <figure><canvas class="zoom" id="${id}" width="16" height="16"></canvas><figcaption>16 px, ×5</figcaption></figure>
+            </div>
+            <div class="tabs">
+              <div class="tab light">${svg(fav, 16, 16)}Science Fiction Map</div>
+              <div class="tab dark">${svg(fav, 16, 16)}Science Fiction Map</div>
+            </div>
+          </div>
+        </div>
+        <div class="bar">${svg(big, 28)}<span class="wm">Science fiction <b>map</b></span></div>
+      </div>`);
+    pending.push(new Promise((done) => {
+      const img = new Image();
+      img.onload = () => { document.getElementById(id).getContext("2d").drawImage(img, 0, 0, 16, 16); done(); };
+      img.onerror = done;
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">${fav}</svg>`);
+    }));
+  });
+  host.appendChild(row);
+});
+Promise.all(pending).then(() => (document.body.dataset.ready = "1"));
+</script>
+</body>
+</html>

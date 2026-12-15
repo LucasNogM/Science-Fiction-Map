@@ -1,0 +1,1812 @@
+{
+  "batch": "completeness-13",
+  "entries": [
+    {
+      "candidate": "Quicksilver | Neal Stephenson | listed as: novel, 2003 | anglophone | Arthur C. Clarke Award winner (2004); its sequels The Confusion and The System of the World won the Locus SF novel award (2005) as The Baroque Cycle. Boundary case: historical fiction with slight fantastic elements.",
+      "id": "quicksilver",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 1: no novum. A historical novel of Newton, Leibniz and the Royal Society; its speculative touches (alchemy, the hint that Enoch Root does not age) are ornamental (protocol, section 3). Decided at the phase 3 gate, with Cryptonomicon and Pattern Recognition.",
+      "gate1": "out",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Quicksilver",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Neal Stephenson",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1959,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2003,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "First volume of the Baroque Cycle, a secret history of the rise of natural philosophy and modern money around Newton, Leibniz and the Royal Society, with the possibly immortal Enoch Root. Won the Arthur C. Clarke Award (2004); Locus SF novel 3rd. Translated into Spanish (Azogue), German, Italian, Polish, Czech, Russian, Greek, Turkish and Portuguese.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Neal Stephenson\"",
+          "url": "https://www.sfadb.com/Neal_Stephenson",
+          "note": "Clarke Award 2004 win; Locus SF novel 2004, 3rd; the 2005 Locus win and the 2012 Locus poll entry (23rd) are for The Confusion and The System of the World, not Quicksilver"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Stephenson, Neal\"",
+          "url": "https://sf-encyclopedia.com/entry/stephenson_neal",
+          "note": "New York: William Morrow, 2003; 'couched as historical novels', 'the books do have fantastical elements', 'the possibly Immortal Enoch Root'"
+        },
+        {
+          "label": "Goodreads, \"Quicksilver\" editions",
+          "url": "https://www.goodreads.com/work/editions/1610031-quicksilver",
+          "note": "pointer only: 53 editions; language filter lists Spanish, German, Italian, Polish, Czech, Russian, Greek, Turkish, Portuguese; Spanish Azogue (Byblos, 2006) shown"
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 boundary 'other', as for Cryptonomicon (screen-seed-14): a historical novel whose speculative elements (Enoch Root's possible immortality, alchemy, a hinted inner history of the world) are slight; SFE does not call it sf. A reviewer may judge them ornamental and move it out of Gate 1. Reach 2 rests on the Goodreads language filter (a pointer), not on catalogue checks; the Portuguese edition found (Tinta-da-China, 2007, O Ciclo Barroco) is from Portugal. No Brazilian edition found, so pt is null. The Baroque Cycle is not in series.json, so series is null; The Confusion and The System of the World (Locus 2005 win, Locus 2012 poll 23rd as one entry) would be screened as volumes 2 and 3."
+    },
+    {
+      "candidate": "Omega | Jack McDevitt | listed as: novel, 2003 | anglophone | John W. Campbell Memorial Award, first place (2004). Gunn.",
+      "id": "omega-mcdevitt",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Campbell Memorial Award 2004, with one canonical list, Gunn's Basic Science Fiction Library). No translation count, adaptation or named source on its standing found; every other score is 1 or 0.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Omega",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Jack McDevitt",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1935,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2003,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Fourth Priscilla Hutchins (Academy) novel: the 'omega clouds' that destroy anything geometric approach an inhabited world, and the Academy races to save its pre-industrial natives. Won the Campbell Memorial Award (2004); Nebula finalist, Locus SF novel 8th. A main entry in Gunn's Basic Science Fiction Library. No translations or adaptations found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Jack McDevitt\"",
+          "url": "https://www.sfadb.com/Jack_McDevitt",
+          "note": "Campbell Memorial 2004 win; Nebula 2005 nomination; Locus SF novel 2004, 8th; Ace edition"
+        },
+        {
+          "label": "The Science Fiction Awards Database, James Gunn, \"A Basic Science Fiction Library\"",
+          "url": "http://www.sfadb.com/Gunn_Library",
+          "note": "main entry: 'Jack McDevitt, Omega (Ace, 2003)'; the list's recent updates add award winners"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Id carries the surname to tell it apart from Flammarion's Omega: The Last Days of the World in the index. Volume 4 of the Academy series, which is not in series.json. The author's dates were not checked (sfadb gives none). Gunn's list is updated with award winners, so it is not wholly independent of the Campbell win."
+    },
+    {
+      "candidate": "The Empress of Mars | Kage Baker | listed as: novella, 2003 | anglophone | Theodore Sturgeon Memorial Award winner (2004). Locus 2012 poll, 21st-century novella, 9th.",
+      "id": "the-empress-of-mars",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Sturgeon Award 2004 plus one canonical list, the Locus 2012 poll, 21st-century novella, 9th). No translations, adaptation or named source on its standing found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Empress of Mars",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Kage Baker",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1952,
+          "died": 2010,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2003,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Company-universe novella of Mary Griffith's bar on a Mars colony run by a British corporation. Won the Sturgeon Award (2004); Hugo and Nebula finalist, Locus novella 3rd; 9th in the Locus 2012 poll of 21st-century novellas. Expanded into a 2009 novel (Locus SF novel 2nd). No translations or adaptations found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Kage Baker\"",
+          "url": "https://www.sfadb.com/Kage_Baker",
+          "note": "Asimov's, July 2003; Sturgeon 2004 win; Hugo and Nebula 2004 nominations; Locus novella 2004, 3rd; novel version Locus 2010, 2nd"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century novellas: 9th"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "The 2009 novel The Empress of Mars, expanded from this novella, is a separate work under the expansions rule; it was not screened here. The Company series is not in series.json. Author dates not checked against a source."
+    },
+    {
+      "candidate": "Pattern Recognition | William Gibson | listed as: novel, 2003 | anglophone | Locus 2012 21st-century SF novel poll, 8th; Anatomy of Wonder starred. Contemporary techno-thriller, boundary case.",
+      "id": "pattern-recognition",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 1: no novum. The novel is set in the present of its writing (August-September 2002); SFE places it 'more or less in the here and now' and names no speculative device, and Gibson himself counts only 'the footage' and Cayce's brand sensitivity as its sf content, neither presented as scientifically possible beyond the real world.",
+      "gate1": "out",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Pattern Recognition",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "Reconhecimento de Padrões"
+      },
+      "authors": [
+        {
+          "name": "William Gibson",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1948,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2003,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Gibson's first novel set in the present: a coolhunter allergic to brands hunts the maker of anonymous online footage. Starred in Anatomy of Wonder (5th ed.) and 8th in the Locus 2012 poll of 21st-century SF novels; Clarke, BSFA and Locus finalist. Translated into Spanish, German, Japanese, Danish, French, Russian, Italian, Polish, Dutch and Brazilian Portuguese.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Gibson, William\"",
+          "url": "https://sf-encyclopedia.com/entry/gibson_william",
+          "note": "'more or less in the here and now'; dramatizes 'a growing conviction among sf critics' that sf must focus on 'this evanescent Now'; no sf label, no novum"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"William Gibson\" and citations",
+          "url": "https://www.sfadb.com/William_Gibson_Citations",
+          "note": "Clarke and BSFA 2004 shortlists, Locus SF novel 2004 2nd; Barron_Anatomy_5 starred entry; Locus 2012 poll 8th; Andrews and Rennison only as a read-on title (not on BloomsburySF)"
+        },
+        {
+          "label": "Wikipedia, \"Pattern Recognition (novel)\"",
+          "url": "https://en.wikipedia.org/wiki/Pattern_Recognition_(novel)",
+          "note": "pointer only: Putnam, 3 February 2003; set August-September 2002; translations 2004-2005; Gibson: the sf content is 'the footage' and 'Cayce's special talents'"
+        },
+        {
+          "label": "Estante Virtual, \"Reconhecimento de Padrões\"",
+          "url": "https://www.estantevirtual.com.br/livro/reconhecimento-de-padroes-0TL-6775-000-BK",
+          "note": "Brazilian edition: Aleph, 2004, tr. Fábio Fernandes (ISBN 9788576570479)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Close Gate 1 call, flagged for a reviewer: canonical sf lists treat it as sf (Anatomy of Wonder starred, the Locus 21st-century SF poll), and the scores are filled in for that case; with Gate 1 boundary ('other') it would pass on acclaim 2 (two lists, no win) and reach 2 (ten or more languages). Cryptonomicon was admitted as boundary 'other' with a thinner novum than most, but it at least has Enoch Root's longevity; Pattern Recognition has none. The Blue Ant trilogy is not in series.json."
+    },
+    {
+      "candidate": "The Concrete Jungle | Charles Stross | listed as: novella, 2004 | anglophone | Hugo novella winner (2005). Boundary case: Laundry Files, magic as mathematics. Locus 2012 poll, 21st-century novella, 8th. Laundry Files computational demonology, boundary case.",
+      "id": "the-concrete-jungle",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo novella 2005, with one canonical list, the Locus 2012 poll, 21st-century novella, 8th). Translations confirmed or implied in four languages only (French, Italian, Japanese, Bulgarian, through The Atrocity Archives), so reach stays 1; no adaptation or named source on its standing found.",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": {
+        "main": "The Concrete Jungle",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Charles Stross",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1964,
+          "died": null,
+          "country": "GB",
+          "gender": "man"
+        }
+      ],
+      "year": 2004,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Laundry Files novella in which Bob Howard investigates cows turned to concrete by a basilisk effect, magic treated as applied mathematics. First published in The Atrocity Archives (Golden Gryphon, 2004). Won the Hugo for novella (2005); Locus novella 2nd; 8th in the Locus 2012 poll of 21st-century novellas. Seiun and Premio Italia finalist in translation.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Charles Stross\"",
+          "url": "https://www.sfadb.com/Charles_Stross",
+          "note": "Hugo novella 2005 win; Locus novella 2005 2nd; Seiun translated short form 2008 and Premio Italia 2008 nominations"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century novellas: 8th"
+        },
+        {
+          "label": "Scifi-Universe, \"Le Bureau des atrocités\"",
+          "url": "https://www.scifi-universe.com/livres/10491/le-bureau-des-atrocites",
+          "note": "French edition of The Atrocity Archives, tr. Bernard Sigaud; contents not stated"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "First published in the collection The Atrocity Archives (Golden Gryphon Press, Urbana, Illinois, 2004), which is not in the index; country US. Gate 1 boundary science-fantasy: Lovecraftian 'computational demonology'. German, Polish and Russian editions of the Laundry Files were searched for and not found; if a fifth language were confirmed, reach would be 2 and the novella would pass. The Laundry Files are not in series.json."
+    },
+    {
+      "candidate": "Iron Council | China Miéville | listed as: novel, 2004 | anglophone | Arthur C. Clarke Award winner (2005). Boundary case: science fantasy; Perdido Street Station is in the index. Kurd-Laßwitz-Preis 2006, best foreign work; also Arthur C. Clarke and Locus winner (2005). Boundary case: Bas-Lag science fantasy.",
+      "id": "iron-council",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": {
+        "main": "Iron Council",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "China Miéville",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1972,
+          "died": null,
+          "country": "GB",
+          "gender": "man"
+        }
+      ],
+      "year": 2004,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Third Bas-Lag novel: a revolutionary perpetual train, the Iron Council, returns to a New Crobuzon at war, a science-fantasy fable of revolution. Won the Arthur C. Clarke Award and the Locus fantasy novel award (2005) and the Kurd-Laßwitz-Preis for foreign work (2006); Hugo and World Fantasy finalist. Translated into French, German, Italian, Polish, Romanian and Spanish.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"China Miéville\"",
+          "url": "https://www.sfadb.com/China_Mieville",
+          "note": "Clarke 2005 win, Locus fantasy novel 2005 win, Kurd Lasswitz 2006 foreign novel win; Hugo and World Fantasy 2005 nominations"
+        },
+        {
+          "label": "Wikipédia (fr), \"Le Concile de fer\"",
+          "url": "https://fr.wikipedia.org/wiki/Le_Concile_de_fer",
+          "note": "pointer only: Macmillan, London, 2004; French edition Fleuve noir, 2008, tr. Nathalie Mège; articles in German (Der eiserne Rat), Italian (Il treno degli dèi), Polish (Żelazna Rada), Romanian (Consiliul de Fier)"
+        },
+        {
+          "label": "Traficantes de Sueños, \"El consejo de hierro\"",
+          "url": "https://dev.traficantes.net/node/180224",
+          "note": "Spanish edition"
+        }
+      ],
+      "corrections": "Country: the Del Rey edition (New York) came out on 1 July 2004 (Kirkus, 1 June 2004), before Macmillan's (London, September 2004).",
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 boundary science-fantasy, as for Perdido Street Station in the index. Bas-Lag is a shared setting with different protagonists in each book, not a series under protocol section 5, so series is null. Acclaim stays 2: three list-A wins (two in one season, one in Germany a year later) but no canonical list (not in Broderick and Di Filippo or the Locus 2012 fantasy poll). Reach 2 rests on the French edition and on Wikipedia articles in four more languages plus a Spanish listing; catalogues not checked. No Brazilian edition found (Boitempo has published Perdido Street Station, The City & the City and October, not this), so pt is null."
+    },
+    {
+      "candidate": "Life | Gwyneth Jones | listed as: novel, 2004 | anglophone | Philip K. Dick Award winner (2005). SF Masterworks (2022).",
+      "id": "life-jones",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Philip K. Dick Award 2005 plus one canonical list, the SF Masterworks reissue of 2022). SFE gives no statement of its standing, and no translation count or adaptation was found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Life",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Gwyneth Jones",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1952,
+          "died": null,
+          "country": "GB",
+          "gender": "woman"
+        }
+      ],
+      "year": 2004,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A geneticist's discovery of the 'Transferred Y' in a congested near future, a novel that 'testily addresses Feminist issues' and the effect of genetic engineering on gender (SFE). Won the Philip K. Dick Award (2005); Tiptree shortlist; reissued in the SF Masterworks in 2022. No translations found.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Jones, Gwyneth\"",
+          "url": "https://sf-encyclopedia.com/entry/jones_gwyneth",
+          "note": "Seattle, Washington: Aqueduct Press, 2004; 'a singleton'; won the PKD Award 2005; no statement of standing"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Gwyneth Jones\"",
+          "url": "https://www.sfadb.com/Gwyneth_Jones",
+          "note": "PKD 2005 win; Tiptree 2005 shortlist; Locus SF novel 2005, 27th"
+        },
+        {
+          "label": "Wikipedia, \"SF Masterworks\"",
+          "url": "https://en.wikipedia.org/wiki/SF_Masterworks",
+          "note": "pointer only: Life in the relaunch list, 17 February 2022"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Id carries the surname because 'life' alone is ambiguous. First published by Aqueduct Press, Seattle, so country is US. Author dates not checked against a source. White Queen by the same author is in the index."
+    },
+    {
+      "candidate": "Camouflage | Joe Haldeman | listed as: novel, 2004 | anglophone | Nebula novel winner (2006) and James Tiptree Jr. Award for 2004 (sfadb 2005, tie).",
+      "id": "camouflage",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Tiptree Award 2005, shared, and Nebula novel 2006; two wins but no canonical list). Only a Japanese translation (Seiun 2008 finalist) and a fan-published Russian one were found, so reach is 1; no adaptation or named source on its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Camouflage",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Joe Haldeman",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1943,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2004,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A shape-shifting alien that has lived among humans for millennia, and a second such being, converge on an artefact raised from the Pacific; the Tiptree jury rewarded its exploration of gender through the changeling. Won the Tiptree Award (2005, shared) and the Nebula for novel (2006); Locus SF novel 6th. Little translated.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Joe Haldeman\"",
+          "url": "https://www.sfadb.com/Joe_Haldeman",
+          "note": "Tiptree 2005 win (tie); Nebula novel 2006 win; Locus SF novel 2005, 6th; Seiun translated long form 2008 nomination"
+        },
+        {
+          "label": "Fantlab, \"Камуфляж\"",
+          "url": "https://fantlab.ru/work15936",
+          "note": "serialized in Analog, March to May 2004; Ace 2004; only a fan-published Russian edition (2019)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Serialized in Analog (March, April and May 2004) before the Ace hardback of 2004, so year stays 2004. The two wins come from different seasons, but without a canonical list acclaim stays 2. Author dates not checked against a source."
+    },
+    {
+      "candidate": "The Calorie Man | Paolo Bacigalupi | listed as: short-story, 2005 | anglophone | Theodore Sturgeon Memorial Award winner (2006). Locus 2012 poll, 21st-century novelette, 4th.",
+      "id": "the-calorie-man",
+      "decision": "merge",
+      "mergeInto": "pump-six-and-other-stories",
+      "reason": "Collected in Pump Six and Other Stories (Night Shade, 2008), which this batch includes (entry pump-six-and-other-stories); under protocol section 5 the story is not recorded twice.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Calorie Man",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Paolo Bacigalupi",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1972,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2005,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Novelette of a calorie-starved, agribusiness-ruled America and a renegade gene-ripper, the world later developed in The Windup Girl. Won the Sturgeon Award (2006); Hugo finalist; 4th in the Locus 2012 poll of 21st-century novelettes. Seiun finalist in Japanese translation.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Bacigalupi, Paolo\"",
+          "url": "https://sf-encyclopedia.com/entry/bacigalupi_paolo",
+          "note": "F&SF, October/November 2005; Sturgeon win; collected in Pump Six and Other Stories"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Paolo Bacigalupi\"",
+          "url": "https://www.sfadb.com/Paolo_Bacigalupi",
+          "note": "Sturgeon 2006 win; Hugo novelette 2006 nomination; Locus novelette 2006, 10th; Seiun 2008 nomination"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century novelettes: 4th"
+        }
+      ],
+      "corrections": "A novelette (Hugo and Locus novelette categories); short-story is the protocol format for anything under 17,500 words, so the format stands.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Scored alone it would stay out (acclaim 2 only: Sturgeon win plus one list). A landmark of its own in a modest sense: the seed of The Windup Girl's world, which is in the index as an included work; the merge keeps its record inside the collection. If the reviewer does not admit the collection, this story stays out on Gate 2."
+    },
+    {
+      "candidate": "Burn | James Patrick Kelly | listed as: novella, 2005 | anglophone | Nebula novella winner (2007). Premio Italia 2009, international novel (winner; Italian title L'utopia di Walden); also Nebula best novella.",
+      "id": "burn-kelly",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Nebula novella 2007 and Premio Italia 2009, international novel; no canonical list). Only an Italian translation found, no adaptation, no named source on its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Burn",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "James Patrick Kelly",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1951,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2005,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A firefighter on Walden, a colony world founded on Thoreau's ideals, fights fires set by separatists while a virtual visitor from the galactic civilization intrudes. Won the Nebula for novella (2007) and the Premio Italia for international novel (2009, as L'utopia di Walden); Hugo finalist, Locus novella 5th.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"James Patrick Kelly\"",
+          "url": "https://www.sfadb.com/James_Patrick_Kelly",
+          "note": "Nebula novella 2007 win; Premio Italia 2009 international novel win; Hugo novella 2006 nomination; Locus novella 2006, 5th"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format"
+      ],
+      "notes": "Id carries the surname because 'burn' alone is ambiguous. First published as a chapbook by Tachyon Publications, San Francisco, 2005 (not checked here beyond the award years). Author dates not checked against a source."
+    },
+    {
+      "candidate": "Zima Blue | Alastair Reynolds | listed as: short-story, 2005 | anglophone | Locus 2012 poll, 21st-century short story, 10th. Seiun Award 2021, best translated short story (winner).",
+      "id": "zima-blue",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Zima Blue",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Alastair Reynolds",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1966,
+          "died": null,
+          "country": "GB",
+          "gender": "man"
+        }
+      ],
+      "year": 2005,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A journalist interviews Zima, a reclusive artist of cosmic murals who reveals he began as a pool-cleaning robot and returns to that origin. Won the Seiun for translated short story (2021); 10th in the Locus 2012 poll of 21st-century short stories. Adapted as an episode of Netflix's Love, Death & Robots (2019).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Alastair Reynolds\"",
+          "url": "https://www.sfadb.com/Alastair_Reynolds",
+          "note": "Seiun 2021 translated story win; Locus novelette 2006, 22nd"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century short stories: 10th"
+        },
+        {
+          "label": "Wikipedia, \"Zima Blue and Other Stories\"",
+          "url": "https://en.wikipedia.org/wiki/Zima_Blue_and_Other_Stories",
+          "note": "pointer only: first published in Postscripts no. 4, ed. Peter Crowther (2005); collected 2006; adapted for Love, Death & Robots (Netflix, 2019)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Reach 2 rests on the Love, Death & Robots episode (season 1, 2019, directed by Robert Valley), a widely released Netflix series; the director's name is from memory, not from a fetched source. First published in Postscripts no. 4 (PS Publishing, UK, summer 2005), so country GB. Collected in Zima Blue and Other Stories (Night Shade, 2006), which is not in the index. No Brazilian edition found, so pt is null. Locus files it as a novelette, under 17,500 words, so the protocol format is short-story."
+    },
+    {
+      "candidate": "The Djinn's Wife | Ian McDonald | listed as: short-story, 2006 | anglophone | Hugo novelette winner (2007) and BSFA short fiction winner (2007).",
+      "id": "the-djinns-wife",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo novelette and BSFA short fiction, both 2007, one season and so one piece of evidence; no canonical list). No translation count beyond a Japanese Seiun finalist place, no adaptation, no named source on its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Djinn's Wife",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Ian McDonald",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1960,
+          "died": null,
+          "country": "GB",
+          "gender": "man"
+        }
+      ],
+      "year": 2006,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "In the Delhi of 2047, the River of Gods world, a dancer marries an artificial-intelligence diplomat, a 'djinn'. Won the Hugo for novelette and the BSFA short fiction award (2007); Sturgeon shortlist, Locus novelette 8th, Seiun finalist in Japanese. Collected in Cyberabad Days (2009).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Ian McDonald\"",
+          "url": "https://www.sfadb.com/Ian_McDonald",
+          "note": "Hugo novelette 2007 win; BSFA short fiction 2007 win; Sturgeon 2007 shortlist; Locus novelette 2007, 8th; Seiun 2008 nomination"
+        }
+      ],
+      "corrections": "A novelette (Hugo novelette category); under 17,500 words, so short-story stands as the protocol format.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "First published in Asimov's (July 2006), US; not checked against a fetched source. Cyberabad Days, the collection, is not in the index, so there is nothing to merge into. River of Gods (in the index, included) shares the setting but is not a series with this story. Author dates not checked against a source."
+    },
+    {
+      "candidate": "How to Talk to Girls at Parties | Neil Gaiman | listed as: short-story, 2006 | anglophone | Locus short story winner (2007). Boundary case: the girls are alien visitors. Locus 2012 poll, 21st-century short story, 3rd. Alien visitors at a party, boundary case.",
+      "id": "how-to-talk-to-girls-at-parties",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "How to Talk to Girls at Parties",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "Como Conversar com Garotas nas Festas"
+      },
+      "authors": [
+        {
+          "name": "Neil Gaiman",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1960,
+          "died": null,
+          "country": "GB",
+          "gender": "man"
+        }
+      ],
+      "year": 2006,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Two London teenagers in the 1970s crash a party whose girls are visitors from elsewhere, 'tourists' who speak of other worlds. Won the Locus short story award (2007); Hugo finalist; 3rd in the Locus 2012 poll of 21st-century short stories. Adapted as a graphic novel by Moon and Bá (2016) and a film by John Cameron Mitchell (2017).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Neil Gaiman\"",
+          "url": "https://www.sfadb.com/Neil_Gaiman",
+          "note": "Locus short story 2007 win; Hugo short story 2007 nomination"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century short stories: 3rd"
+        },
+        {
+          "label": "Wikipedia, \"How to Talk to Girls at Parties\"",
+          "url": "https://en.wikipedia.org/wiki/How_to_Talk_to_Girls_at_Parties",
+          "note": "pointer only: first published in Fragile Things (2006); classed as sf; graphic novel Dark Horse 2016; film premiered Cannes 2017, wider release 2018"
+        },
+        {
+          "label": "Skoob, \"Coisas Frágeis\"",
+          "url": "https://www.skoob.com.br/book/886",
+          "note": "Brazilian edition of Fragile Things with the story as 'Como Conversar com Garotas nas Festas'; graphic novel and film titled 'Como Falar com Garotas em Festas' (Companhia das Letras, 2017)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 in rather than boundary: the girls' alien nature is never explained but is not presented as magic (one is a 'tourist' who has visited the Sun), the unexplained-novum case of protocol section 3; Wikipedia classes the story as sf, and the film makes them extraterrestrials. Reach 2 rests on the film (theatrical release, though small at the box office) and on the translations of Fragile Things (Brazilian Portuguese confirmed; Japanese and Russian article titles suggest more); a reviewer could read the film as not 'widely released'. First published in Fragile Things (William Morrow, US, 2006), which is not in the index. The Brazilian graphic-novel and film title, Como Falar com Garotas em Festas, belongs to the adaptations."
+    },
+    {
+      "candidate": "Titan | Ben Bova | listed as: novel, 2006 | anglophone | John W. Campbell Memorial Award, first place (2007). Not Varley's Titan (also a candidate). Gunn.",
+      "id": "titan-bova",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Campbell Memorial Award 2007, with one canonical list, Gunn's Basic Science Fiction Library, which adds award winners). No translation count beyond a Spanish Xatafi-Cyberdark finalist place, no adaptation, no named source on its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Titan",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Ben Bova",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1932,
+          "died": 2020,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2006,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Grand Tour novel: the habitat Goddard, with ten thousand exiles aboard, reaches Saturn while a probe on Titan goes silent and the habitat's politics turn on whether Titan holds life. Won the Campbell Memorial Award (2007) and is a main entry in Gunn's Basic Science Fiction Library; otherwise little recorded.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Ben Bova\"",
+          "url": "https://www.sfadb.com/Ben_Bova",
+          "note": "Campbell Memorial 2007 win; Xatafi-Cyberdark 2010 foreign book nomination"
+        },
+        {
+          "label": "The Science Fiction Awards Database, James Gunn, \"A Basic Science Fiction Library\"",
+          "url": "http://www.sfadb.com/Gunn_Library",
+          "note": "main entry: 'Ben Bova, Titan (Hodder & Stoughton, 2006)'"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format"
+      ],
+      "notes": "Id carries the surname to tell it apart from Varley's Titan (1979), a separate candidate. First published by Tor, New York, 2006 (not checked against a fetched source; Gunn cites the UK edition). Sequel to Saturn in the Grand Tour, which is not in series.json. Author dates not checked against a source."
+    },
+    {
+      "candidate": "Temeraire | Naomi Novik | listed as: novel, 2006 | anglophone | Broderick and Di Filippo; Locus 2012 21st-century fantasy poll, 25th (as His Majesty's Dragon). Napoleonic alternate history with dragons, boundary case.",
+      "id": "his-majestys-dragon",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": {
+        "main": "His Majesty's Dragon",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "O Dragão de Sua Majestade"
+      },
+      "authors": [
+        {
+          "name": "Naomi Novik",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1973,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2006,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "First Temeraire novel: in a Napoleonic War fought with an aerial corps of intelligent dragons, a naval captain becomes the companion of a Chinese dragon. In Broderick and Di Filippo's 101 Best Novels 1985-2010 and 25th in the Locus 2012 21st-century fantasy poll; Hugo finalist. Translated into French, Spanish, Italian, Polish, Croatian, Turkish, Chinese and Brazilian Portuguese, among others.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, Broderick and Di Filippo list",
+          "url": "http://www.sfadb.com/Broderick_Di_Filippo",
+          "note": "'Temeraire' (2006) among the 101 best novels 1985-2010"
+        },
+        {
+          "label": "The Science Fiction Awards Database, Locus 2012 poll, 21st-century fantasy novel",
+          "url": "https://www.sfadb.com/Locus_2012_FH21st",
+          "note": "His Majesty's Dragon, 25th of 25"
+        },
+        {
+          "label": "Wikipedia, \"His Majesty's Dragon\"",
+          "url": "https://en.wikipedia.org/wiki/His_Majesty%27s_Dragon",
+          "note": "pointer only: Del Rey, 28 March 2006; UK Voyager as Temeraire, August 2006; Locus first novel 2007 went to the omnibus Temeraire: In the Service of the King; articles in 12 languages"
+        },
+        {
+          "label": "Record, \"O Dragão de Sua Majestade (vol. 1 Temeraire)\"",
+          "url": "https://www.record.com.br/en/products/o-dragao-de-sua-majestade-vol-1-temeraire",
+          "note": "Brazilian edition, 2010, tr. Edmo Suassuna Filho"
+        }
+      ],
+      "corrections": "Listed as Temeraire, its UK title (Voyager, 2006); first published in the US by Del Rey as His Majesty's Dragon (March 2006), the usual title, so main is His Majesty's Dragon.",
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Acclaim 2, not 3: the 2007 Locus first-novel win went to the SFBC omnibus Temeraire: In the Service of the King (the first three novels), and by the protocol's rule for lists that name a collection or series, an award to the omnibus does not count for one volume inside it; credited to this volume, acclaim would be 3 (one win plus two lists) and the level relevant. The Andrews and Rennison citation is their Fantasy list, not the SF list of list B. Gate 1 boundary science-fantasy: the dragons are natural creatures with no magic in the books, treated as zoology in an alternate history, but read as fantasy (Locus files it under fantasy). The Temeraire series is not in series.json; a series record would be needed only if later volumes are screened."
+    },
+    {
+      "candidate": "The Android's Dream | John Scalzi | listed as: novel, 2006 | anglophone | Translated-work prizes of two list-A awards: Seiun 2013 (translated long form) and Kurd-Laßwitz-Preis 2010 (best foreign work).",
+      "id": "the-androids-dream",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Kurd-Laßwitz-Preis 2010 and Seiun 2013 for translated works; two wins in separate seasons but no canonical list). Only German and Japanese translations confirmed, so reach is 1; no adaptation or named source on its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Android's Dream",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "John Scalzi",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1969,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2006,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Comic political thriller: a diplomatic incident with the alien Nidu sends a State Department fixer after a rare genetically engineered sheep, the 'Android's Dream', needed for an alien coronation. Won the Kurd-Laßwitz-Preis for foreign novel (2010, tr. Bernhard Kempen) and the Seiun for translated novel (2013); Locus SF novel 22nd.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"John Scalzi\"",
+          "url": "https://www.sfadb.com/John_Scalzi",
+          "note": "Kurd Lasswitz 2010 foreign novel win; Seiun 2013 translated long form win; Locus SF novel 2007, 22nd"
+        },
+        {
+          "label": "Wikipedia, \"The Android's Dream\"",
+          "url": "https://en.wikipedia.org/wiki/The_Android%27s_Dream",
+          "note": "pointer only: Tor Books, October 2006; no translations or adaptations listed; no other-language articles"
+        },
+        {
+          "label": "John Scalzi, \"The Android's Dream Wins the Seiun Award\" (Whatever, 2013)",
+          "url": "https://whatever.scalzi.com/2013/07/20/the-androids-dream-wins-the-seiun-award/",
+          "note": "Japanese translator Masayuki Uchida; German translator Bernhard Kempen per the 2010 post"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Not part of the Old Man's War series in the index. Two list-A wins from two national fields (German and Japanese) show reach beyond the anglophone market, but the tables score them as acclaim, which stays 2 without a canonical list. Author dates not checked against a source."
+    },
+    {
+      "candidate": "Tideline | Elizabeth Bear | listed as: short-story, 2007 | anglophone | Hugo short story winner (2008) and Theodore Sturgeon Memorial Award (2008, tie).",
+      "id": "tideline",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo short story and Sturgeon Award, shared, both 2008: one season, one piece of evidence; no canonical list). No translation count, adaptation or named source on its standing found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Tideline",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Elizabeth Bear",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1971,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2007,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A damaged war machine, Chalcedony, walking a post-apocalyptic shore, makes memorial necklaces from beach glass and passes her stories to an orphaned boy. Won the Hugo for short story and, shared, the Sturgeon Award (2008); Locus short story 4th; Asimov's readers' poll winner.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Elizabeth Bear\"",
+          "url": "https://www.sfadb.com/Elizabeth_Bear",
+          "note": "Hugo short story 2008 win; Sturgeon 2008 win (tie); Locus short story 2008, 4th; Asimov's poll 2008 win; publication dated variously March, April/May or June 2007"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "First published in Asimov's (June 2007 by most accounts; sfadb entries disagree on the issue). Author dates not checked against a source."
+    },
+    {
+      "candidate": "Shoggoths in Bloom | Elizabeth Bear | listed as: short-story, 2008 | anglophone | Hugo novelette winner (2009). Boundary case: Lovecraftian creatures studied as biology. The 2012 collection of the same title is a separate candidate. Locus collection winner (2013); the collection, separate from the 2008 title novelette (also a candidate).",
+      "id": "shoggoths-in-bloom",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo novelette 2009; Locus novelette 2nd; no canonical list). No translation count, adaptation or named source on its standing found. The 2012 collection's Locus win counts for the collection, not for this novelette.",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "titles": {
+        "main": "Shoggoths in Bloom",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Elizabeth Bear",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1971,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2008,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "In 1938 Maine, a Black marine biologist studies the shoggoths that bloom offshore as animals and learns they were made to serve and can be freed, an answer to Lovecraft through the history of slavery and the coming war. Won the Hugo for novelette (2009); Locus novelette 2nd.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Elizabeth Bear\"",
+          "url": "https://www.sfadb.com/Elizabeth_Bear",
+          "note": "Hugo novelette 2009 win; Locus novelette 2009, 2nd; the collection Shoggoths in Bloom won the Locus collection award in 2013"
+        }
+      ],
+      "corrections": "A novelette (Hugo novelette category); under 17,500 words, so short-story stands as the protocol format.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "The batch line merges two candidates: this entry screens the 2008 novelette (first published in Asimov's, March 2008, not checked against a fetched source). The 2012 collection Shoggoths in Bloom (Prime Books; Locus collection award 2013) is a separate work and is not screened here; if a later batch includes it, this novelette should merge into it. Gate 1 boundary weird: Lovecraft's creatures given a natural, biological frame. Author dates not checked against a source."
+    },
+    {
+      "candidate": "Pump Six | Paolo Bacigalupi | listed as: short-story, 2008 | anglophone | Locus novelette winner (2009). S-F Magazine 2014 all-time poll, foreign short fiction, 14th (第六ポンプ).",
+      "id": "pump-six",
+      "decision": "merge",
+      "mergeInto": "pump-six-and-other-stories",
+      "reason": "Original to Pump Six and Other Stories (Night Shade, 2008), which this batch includes (entry pump-six-and-other-stories); under protocol section 5 the story is not recorded twice.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Pump Six",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Paolo Bacigalupi",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1972,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2008,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A sewage-pump technician in a New York of collapsing infrastructure, among a population dulled by chemical pollution and the feral 'trogs', is the only one left who tries to fix the broken pump. Won the Locus novelette award (2009); Seiun finalist in translation; reported 14th among foreign short fiction in the S-F Magazine 2014 poll.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Paolo Bacigalupi\"",
+          "url": "https://www.sfadb.com/Paolo_Bacigalupi",
+          "note": "Locus novelette 2009 win; Seiun 2011 translated story nomination"
+        },
+        {
+          "label": "Wikipedia, \"Paolo Bacigalupi\"",
+          "url": "https://en.wikipedia.org/wiki/Paolo_Bacigalupi",
+          "note": "pointer only: 'Pump Six' original to the collection (2008)"
+        },
+        {
+          "label": "Wikipedia (ja), \"パオロ・バチガルピ\"",
+          "url": "https://ja.wikipedia.org/wiki/パオロ・バチガルピ",
+          "note": "pointer only: 第六ポンプ is both the story's and the collection's Japanese title (Hayakawa, 2012)"
+        }
+      ],
+      "corrections": "A novelette (Locus novelette category); under 17,500 words, so short-story stands as the protocol format.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Scored alone it would stay out (acclaim 2 only: Locus win plus one list). The S-F Magazine poll place was not checked on the poll's own page; the Japanese title 第六ポンプ is shared by the story and the 2012 Hayakawa collection, so the poll entry may belong to either. If the reviewer does not admit the collection, this story stays out on Gate 2."
+    },
+    {
+      "candidate": "Pump Six and Other Stories | Paolo Bacigalupi | listed as: collection, 2008 | anglophone | Locus collection winner (2009). Grand Prix de l'Imaginaire 2015, best foreign short fiction (as La Fille flûte); also a Locus winner for collection.",
+      "id": "pump-six-and-other-stories",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Pump Six and Other Stories",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Paolo Bacigalupi",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1972,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2008,
+      "bookYear": null,
+      "firstPartYear": 1999,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 2,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Bacigalupi's first collection, gathering 'much of his best early work' (SFE): biopunk and ecological futures including 'The Calorie Man' (Sturgeon Award), 'The People of Sand and Slag', 'Pocketful of Dharma' (Seiun) and 'Pump Six' (Locus novelette). SFE: 'his early stories were influential'. Won the Locus collection award (2009) and the Grand Prix de l'Imaginaire for foreign short fiction (2015).",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Bacigalupi, Paolo\"",
+          "url": "https://sf-encyclopedia.com/entry/bacigalupi_paolo",
+          "note": "Night Shade Books, San Francisco, 2008; 'Although his early stories were influential...'; 'assembled, with much of his best early work, as Pump Six and Other Stories (coll 2008), which won a Locus Award'"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Paolo Bacigalupi\"",
+          "url": "https://www.sfadb.com/Paolo_Bacigalupi",
+          "note": "Locus collection 2009 win; Grand Prix de l'Imaginaire 2015 foreign short fiction win; story awards for The Calorie Man and Pump Six"
+        },
+        {
+          "label": "University of Warsaw catalogue, \"Pompa nr 6 i inne opowiadania\"",
+          "url": "https://abc.uw.edu.pl/katalog/ksiazka/17136",
+          "note": "Polish edition, Mag, 2011"
+        },
+        {
+          "label": "Lecturalia, \"La bomba número seis y otros relatos\"",
+          "url": "https://www.lecturalia.com/blog/2013/11/15/la-bomba-numero-seis-y-otros-relatos-el-futuro-tiene-hambre",
+          "note": "Spanish edition, 2013, tr. Manuel de los Reyes"
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Included on acclaim 2 (two list-A wins, Locus 2009 and the French Grand Prix de l'Imaginaire 2015, no canonical list) and influence 2, which rests on SFE's general statement that 'his early stories were influential' without naming the works they influenced; a reviewer who reads that as too thin would put influence at 1 and the collection out. Its stories 'The Calorie Man' and 'Pump Six' are merged here (entries the-calorie-man and pump-six). Translated into Polish (2011), Japanese (第六ポンプ, Hayakawa, 2012), Spanish (2013) and French (La Fille-flûte et autres fragments de futurs brisés): four languages, so reach 1. firstPartYear 1999 is 'Pocketful of Dharma' (F&SF, February 1999), the earliest story in it. No Brazilian edition found, so pt is null. The Windup Girl, set in the world of 'The Calorie Man' and 'Yellow Card Man', is in the index."
+    },
+    {
+      "candidate": "The Island | Peter Watts | listed as: short-story, 2009 | anglophone | Hugo novelette winner (2010). Locus 2012 poll, 21st-century novelette, 10th.",
+      "id": "the-island-watts",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo novelette 2010 plus one canonical list, the Locus 2012 poll, 21st-century novelette, 10th). No translation of the story was confirmed, no adaptation, no named source on its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Island",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Peter Watts",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1958,
+          "died": null,
+          "country": "CA",
+          "gender": "man"
+        }
+      ],
+      "year": 2009,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Sunflower-cycle novelette: aboard the wormhole-building ship Eriophora, a crew member woken after millennia finds a vast living Dyson-swarm membrane in the path of a gate. Won the Hugo for novelette (2010); Sturgeon finalist, Locus novelette 3rd; 10th in the Locus 2012 poll of 21st-century novelettes; reprinted in two year's-best anthologies.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Peter Watts\"",
+          "url": "https://www.sfadb.com/Peter_Watts",
+          "note": "Hugo novelette 2010 win; Sturgeon 2010 finalist; Locus novelette 2010, 3rd; in The New Space Opera 2"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century novelettes: 10th"
+        },
+        {
+          "label": "Worlds Without End, \"The Island\"",
+          "url": "https://www.worldswithoutend.com/novel.asp?ID=19805",
+          "note": "reprinted in Dozois's Twenty-Seventh Annual Collection and Hartwell and Cramer's Year's Best SF 15"
+        }
+      ],
+      "corrections": "A novelette (Hugo novelette category); under 17,500 words, so short-story stands as the protocol format.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Id carries the surname because 'the-island' alone is ambiguous. First published in The New Space Opera 2 (ed. Gardner Dozois and Jonathan Strahan, Eos, US, 2009). Translations of the story (Japanese, Polish, Russian, French collections of Watts's short fiction) are likely but were not confirmed: the author's CV PDF could not be read. The Sunflower cycle is not in series.json. Author dates not checked against a source."
+    },
+    {
+      "candidate": "The Women of Nell Gwynne's | Kage Baker | listed as: novella, 2009 | anglophone | Nebula novella winner (2010) and Locus novella winner (2010).",
+      "id": "the-women-of-nell-gwynnes",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Nebula and Locus novella awards, both 2010, one season and so one piece of evidence; no canonical list). No translation count, adaptation or named source on its standing found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Women of Nell Gwynne's",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Kage Baker",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1952,
+          "died": 2010,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2009,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Victorian steampunk spy story from the prehistory of Baker's Company: the women of a London brothel that gathers secrets for the Gentlemen's Speculative Society, armed with its inventions, investigate a missing agent at a country-house auction of a weapon. Won the Nebula and Locus novella awards (2010); Hugo and World Fantasy finalist.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Kage Baker\"",
+          "url": "https://www.sfadb.com/Kage_Baker",
+          "note": "Nebula novella 2010 win; Locus novella 2010 win; Hugo and World Fantasy 2010 nominations"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "First published by Subterranean Press (2009) as a standalone book; not checked against a fetched source. Gate 1 in: the speculative element is the Society's technology in an alternate Victorian England, not magic. Author dates not checked against a source."
+    },
+    {
+      "candidate": "Spar | Kij Johnson | listed as: short-story, 2009 | anglophone | Nebula short story winner (2010). Locus 2012 poll, 21st-century short story, 9th.",
+      "id": "spar",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Nebula short story 2010 plus one canonical list, the Locus 2012 poll, 21st-century short story, 9th). No translation count, adaptation or named source on its standing found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Spar",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Kij Johnson",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1960,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2009,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Very short story of a woman adrift in a lifeboat after a collision, locked in wordless, endless sex with an incomprehensible alien. Won the Nebula for short story (2010); Hugo and Sturgeon finalist, Locus short story 2nd; 9th in the Locus 2012 poll of 21st-century short stories.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Kij Johnson\"",
+          "url": "https://www.sfadb.com/Kij_Johnson",
+          "note": "Nebula short story 2010 win; Hugo 2010 nomination; Sturgeon 2010 finalist; Locus short story 2010, 2nd; publication dated October 2009 (Locus entry says July 2009)"
+        },
+        {
+          "label": "Hachette UK, \"Locus poll results\" (2013)",
+          "url": "https://www.hachette.co.uk/commentary-2/2013/01/04/locus-poll-results/",
+          "note": "Locus 2012 poll, 21st-century short stories: 9th"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "First published in Clarkesworld (October 2009); not checked against a fetched source. Author dates not checked against a source."
+    },
+    {
+      "candidate": "Boneshaker | Cherie Priest | listed as: novel, 2009 | anglophone | Locus SF novel winner (2010). Boundary case: steampunk alternate history with zombies. Broderick and Di Filippo. Steampunk with zombies, boundary case.",
+      "id": "boneshaker",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Locus SF novel 2010 plus one canonical list, Broderick and Di Filippo). Translations found in French and Polish only, the film option (Hammer, 2011) was never made, and SFE names it only as an example in its Steampunk entry and makes no statement of its standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Boneshaker",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Cherie Priest",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1975,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2009,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "First Clockwork Century novel: in an alternate 1880s where the Civil War drags on, a widow enters walled Seattle, poisoned by blight gas released by her husband's drilling engine, to find her son among 'rotters'. Won the Locus SF novel award (2010) and is in Broderick and Di Filippo's 101 Best Novels; Hugo and Nebula finalist.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Priest, Cherie\"",
+          "url": "https://sf-encyclopedia.com/entry/priest_cherie",
+          "note": "New York: Tor, 2009; born 30 July 1975, Tampa; Locus Award; 'to breathe the air is to risk becoming a Zombie'; no statement of standing"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Cherie Priest\" and Broderick and Di Filippo list",
+          "url": "http://www.sfadb.com/Broderick_Di_Filippo",
+          "note": "Locus SF novel 2010 win; Hugo and Nebula nominations; listed among the 101 best novels 1985-2010"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Steampunk\"",
+          "url": "https://sf-encyclopedia.com/entry/steampunk",
+          "note": "Priest 'turned to Steampunk' with the Clockwork Century 'starting ... with Boneshaker (2009)': an example, not a statement of standing"
+        },
+        {
+          "label": "Wikipedia, \"Boneshaker (novel)\"",
+          "url": "https://en.wikipedia.org/wiki/Boneshaker_(novel)",
+          "note": "pointer only: rotters are 'non-supernatural zombies' from blight gas; film option 2011; articles in French and Polish (Kościotrzep)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Gate 1 in, not boundary: steampunk alternate history whose zombies are caused by a gas, not by the supernatural. Close to the line: one list-A win plus one canonical list makes acclaim 2, and a second list or five confirmed translations would admit it. The Clockwork Century is not in series.json."
+    },
+    {
+      "candidate": "Shambling Towards Hiroshima | James Morrow | listed as: novella, 2009 | anglophone | Theodore Sturgeon Memorial Award winner (2010). Boundary case: satirical alternate history. Gunn. Satire of a monster-suit bioweapon project, boundary case.",
+      "id": "shambling-towards-hiroshima",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Sturgeon Award 2010, with one canonical list, Gunn's Basic Science Fiction Library). A Japanese translation only (Seiun 2026 finalist), no adaptation, no named source on its standing.",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "titles": {
+        "main": "Shambling Towards Hiroshima",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "James Morrow",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1947,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2009,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "In 1945 a B-movie monster actor is hired by the US Navy to play, in a rubber suit, the bioengineered fire-breathing lizards of a secret project, in a staged demonstration meant to frighten Japan into surrender; a satire of the Bomb and of Godzilla. Won the Sturgeon Award (2010); Hugo and Nebula finalist; a main entry in Gunn's library.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"James Morrow\"",
+          "url": "https://www.sfadb.com/James_Morrow",
+          "note": "Sturgeon 2010 win; Hugo and Nebula novella 2010 nominations; Locus novella 2010, 5th; Seiun 2026 translated novel nomination"
+        },
+        {
+          "label": "The Science Fiction Awards Database, James Gunn, \"A Basic Science Fiction Library\"",
+          "url": "http://www.sfadb.com/Gunn_Library",
+          "note": "main entry: 'James Morrow, Shambling Towards Hiroshima (Tachyon Publications, 2009)'"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Gate 1 boundary satire: the bioengineered behemoths are real within the story but serve the satire of the atomic decision. First published by Tachyon Publications, San Francisco, 2009. Author dates not checked against a source."
+    }
+  ]
+}

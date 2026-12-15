@@ -1,0 +1,88 @@
+{
+  "id": "journey-to-the-center-of-the-earth",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book, without prior serialisation, by J. Hetzel et Cie in Paris on 25 November 1864, as an unillustrated in-18 edition in the Voyages extraordinaires. An enlarged edition of 13 May 1867, with two extra chapters (45 instead of 43) and more prehistory, was the first illustrated one, with engravings by Édouard Riou.",
+  "firstEdition": { "publisher": "J. Hetzel et Cie", "place": "Paris", "year": 1864 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Hamburg in 1863 the impatient mineralogist Otto Lidenbrock finds in an old Icelandic saga a runic cipher that his nephew Axel, the narrator, decodes by chance: the sixteenth-century alchemist Arne Saknussemm claims to have reached the centre of the Earth through the crater of the extinct volcano Sneffels. Urged on by his fiancée Graüben, the reluctant Axel follows his uncle to Iceland, where they hire the silent hunter Hans. They descend into the volcano, take a wrong gallery, nearly die of thirst, and Axel, lost alone, is found again by sound. Far below they reach a vast underground sea, cross it on a raft amid fighting prehistoric reptiles and a storm, and find fossils and, in the 1867 text, a herd of mastodons and a giant humanoid tending them. When a fallen rock blocks the way they blast it with guncotton; the sea floods into the gap and they are carried up a volcanic chimney on rising lava and thrown out on Stromboli, in Italy. Back in Hamburg Lidenbrock becomes famous, Axel marries Graüben, Hans returns to Iceland, and their reversed compass is explained by the electric storm.",
+  "readings": "The SFE (John Clute) calls it exuberant, the book in which Verne turned from future settings to more intense speculation: wonder at the marvels of the world, told with 'a childlike exuberance and clarity', gives sf motifs 'an intensely memorable shape', with moral clarity, the safety of three protagonists (a model he kept all his career) and a sense of nearing the frontier of the known while 'never toppling over'; the 1867 revision widens the arguments about evolution. The English Wikipedia names its breakthrough as a prehistoric realm surviving in the present day. The French Wikipedia reads it as a blend of adventure, scientific data and bold extrapolation, cites Simone Vierne on the descent as an initiatory journey, and Jacques Noiray on its scientist, seen with a progressive optimism tinged by Romantic and Hoffmannesque ambiguity. Its attitude is wonder-struck and enthusiastic about science and exploration.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules" },
+    { "label": "Wikipédia (fr), \"Voyage au centre de la Terre\"", "url": "https://fr.wikipedia.org/wiki/Voyage_au_centre_de_la_Terre" },
+    { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Voyage_au_centre_de_la_Terre_1867_(140964512).jpg",
+    "edition": "J. Hetzel, Paris, 1867 (enlarged illustrated edition, printed by Jules Bonaventure)",
+    "isFirstEdition": false,
+    "notes": "No image of the 1864 in-18 first edition was found on Commons. This is the title page of the 1867 enlarged edition illustrated by Riou, from the National Library of Poland (Polona, GLAM upload, 2022), public domain (PD-old-100, Public Domain Mark). The French Wikipedia infobox uses a Riou drawing ('Journey_to_the_Center_of_the_Earth'_by_Édouard_Riou_38.jpg) captioned as illustrating the original edition, but the SFE says the 1867 edition was the first illustrated one; it is an illustration, not a cover or title page. The English Wikipedia infobox shows the cover of an 1874 English translation."
+  },
+  "relationLeads": [
+    {
+      "work": "La Terre avant le déluge (Louis Figuier, 1863)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Verne used Louis Figuier's then recently published 1863 scientific work La Terre avant le déluge (The World before the Deluge)",
+      "source": { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth", "note": "A work of popular science, the source of the novel's geology and palaeontology; the sentence may continue beyond the part seen." }
+    },
+    {
+      "work": "The Gold-Bug (Edgar Allan Poe, 1843)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The source for the runic ciphered document of Arne Saknusseman that leads to the adventure was inspired by 'The Gold-Bug' (1843) by Edgar Allan Poe and the runic description came from that in L'univers pittoresque (1845, Ambroise-Firmin Didot).",
+      "source": { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth", "note": "The French Wikipedia adds: 'Jules Verne a probablement aussi été influencé par les récits d'Edgar Allan Poe'." }
+    },
+    {
+      "work": "Laura (George Sand, 1864)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "il est plus que probable que Verne a lu Laura",
+      "source": { "label": "Wikipédia (fr), \"Voyage au centre de la Terre\"", "url": "https://fr.wikipedia.org/wiki/Voyage_au_centre_de_la_Terre", "note": "Laura is described as 'un roman fantastique publié par George Sand dans la Revue des Deux Mondes en janvier 1864'; Simone Vierne (1969) reads the two works together as initiatory journeys. Only the fragment quoted was seen." }
+    },
+    {
+      "work": "The Lost World (Arthur Conan Doyle, 1912)",
+      "corpusId": "the-lost-world",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Journey inspired many later authors, including Sir Arthur Conan Doyle in his novel The Lost World, Edgar Rice Burroughs in his Pellucidar series, and J. R. R. Tolkien in The Hobbit.",
+      "source": { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth" }
+    },
+    {
+      "work": "At the Earth's Core and the Pellucidar series (Edgar Rice Burroughs, 1914)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Journey inspired many later authors, including Sir Arthur Conan Doyle in his novel The Lost World, Edgar Rice Burroughs in his Pellucidar series, and J. R. R. Tolkien in The Hobbit.",
+      "source": { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth", "note": "The source names the series, not a volume; At the Earth's Core (1914) is its first book." }
+    },
+    {
+      "work": "The Hobbit (J. R. R. Tolkien, 1937)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Journey inspired many later authors, including Sir Arthur Conan Doyle in his novel The Lost World, Edgar Rice Burroughs in his Pellucidar series, and J. R. R. Tolkien in The Hobbit.",
+      "source": { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth" }
+    },
+    {
+      "work": "Under the Glacier (Halldór Laxness, 1968)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "The glacier has a mystic quality in the story and there are several references to A Journey to the Center of the Earth in connection with it.",
+      "source": { "label": "Wikipedia (en), \"Journey to the Center of the Earth\"", "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth", "note": "Preceded by: 'Halldór Laxness, the only Icelandic author to be awarded the Nobel Prize, set his novel Under the Glacier in the area of Snæfellsjökull.' Original title Kristnihald undir Jökli." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE and both Wikipedias: Paris, Hetzel, 1864 (the French Wikipedia gives 25 November 1864 for the in-18 original edition), enlarged 1867. The first English translation is dated 1870 by the SFE (anonymous, London, also serialised in The Boys' Journal) and 1871 by the English Wikipedia (Griffith & Farran, 'translated by an unknown hand', with renamed characters). The volcano is Sneffels in the novel (Snæfellsjökull). The French Wikipedia says the lava chimney was about to erupt and does not describe an eruption of Stromboli; the English Wikipedia lead says the travellers are expelled by Stromboli's eruption. Obruchev's Plutonia (corpus id plutonia) is often linked to this novel, but no source read here says so, so it is not recorded. No sources read mention awards; none existed for this period."
+}

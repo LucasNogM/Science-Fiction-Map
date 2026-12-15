@@ -1,0 +1,188 @@
+{
+  "coder": "core-02 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "flatland",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "originates" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in: the premise is a reasoned mathematical extrapolation; Lineland and Pointland are dreams, the Sphere's visit is not. Society -2 rather than -1 because the satire shows a caste order fixed by geometry that destroys irregulars and jails heretics; novum +1 rather than +2 because even the Sphere refuses the fourth dimension; horizon -1 for the imprisoned Square's faint hope that his memoir will stir future 'rebels'. limits-of-knowledge stands for the limits a mind's dimensional frame sets on what it can conceive."
+    },
+    {
+      "id": "dr-jekyll-and-mr-hyde",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "biological-alteration", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No question code covers human nature and moral evil: Jekyll's claim that man is 'not truly one, but truly two', the beast within, conscience and sin (also present in the-island-of-doctor-moreau). identity ('divided selves') was used as the nearest code. Proposal: widen identity's includes to the moral division of the self, or add a question code for human nature, good and evil."
+      ],
+      "notes": "Boundary horror confirmed: the transformation is a chemical drug, told as Gothic mystery. Mode originates because the drug-made double gave the genre its form (SFE: an icon, deeply influential on psychology in sf); develops is arguable given Hogg's supernatural double. Horizon -1 rather than -2: the ending is fatal for Jekyll, but the danger dies with him and his impure salt. gender-sexuality rests on reception (Koestenbaum's reading), not on the surface of the text."
+    },
+    {
+      "id": "she",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy confirmed: Ayesha disclaims magic for 'a knowledge of the secrets of Nature', but reincarnation and her powers read as magic. Immortality is coded first as the premise that drives the plot, the lost civilization of Kor second; develops rather than originates for both because earlier immortality tales and King Solomon's Mines (1885) came first, though She became the model of the lost-race romance. Society -1 for the Amahagger among the ruins of Kor under Ayesha's terror, as the work presents them; horizon 0 because her death ends with 'I shall come again' and the survivors waiting."
+    },
+    {
+      "id": "looking-backward",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "time-travel includes 'involuntary displacement in time' but does not say whether a long sleep or suspended animation (the sleeper who wakes in the future, as Julian West does by mesmeric trance) counts. Proposal: list it explicitly in time-travel's includes, or exclude it and say which code takes it."
+      ],
+      "notes": "time-travel is coded, as a convention, for the mesmeric sleep that carries West to 2000 and frames the nightmare return to 1887. Mode develops because the future-state utopia reached by a sleeper existed before (Mercier), though this became its canonical nineteenth-century form. Stance follows the work, not its many hostile replies (Morris) or the SFE's sense of unease; corporate-power is for the trusts consolidated into the nation as the one capitalist."
+    },
+    {
+      "id": "a-connecticut-yankee-in-king-arthurs-court",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in: the displacement in time is unexplained, not magical, and Merlin's closing sleep is a frame device. Mode originates for the pattern of the modern man who remakes the past (SFE: 'certainly established the pattern'), not for time travel as such; alternate-history is not coded because the divergence is erased. Novum 0 because time travel is the delivery device, while the turn from comic enthusiasm for Hank's technology to the massacre at Merlin's Cave is carried by technology-progress and the horizon (-2: the project is annihilated and Hank dies raving). Society -2 because the satire shows sixth-century England as systematically oppressive (slavery, serfdom, the established Church), though the comic register could argue -1; colonialism-empire rests on reception reading Hank's mission as 'benevolent imperialism'."
+    },
+    {
+      "id": "the-island-of-doctor-moreau",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "evolution-transcendence defines only the future evolution of humanity or of life. Moreau's Beast Folk revert to animals and Prendick fears that people will too; degeneration, reversion and humanity's animal past have no code. Proposal: widen evolution-transcendence (for instance 'Evolution, degeneration and transcendence') to include reversion, degeneration and the evolutionary past of humanity."
+      ],
+      "notes": "Society -1 for the island's order of the Law kept by the House of Pain, a parody of human society and religion, not a totalizing dystopia of the reader's world. Horizon -1 from the closing 'in hope and solitude'. evolution-transcendence is the nearest code for reversion and degeneration (see proposal); empathy for Moreau's indifference to pain and the limits of sympathy (Hoad)."
+    },
+    {
+      "id": "the-war-of-the-worlds",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Horizon 0 rather than +1: the epilogue weighs the 'commonweal of mankind' and life spreading through space against the thought that the Martians' destruction may be only a reprieve. evolution-transcendence for the Martians as a picture of humanity's evolutionary future and the Darwinian struggle for existence; society 0 because Victorian England is shown collapsing but is not examined as an order; religion-faith for the curate's breakdown."
+    },
+    {
+      "id": "a-princess-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "originates" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy confirmed: Carter reaches Mars by unexplained, quasi-magical projection. Mode originates because Barsoom gave planetary romance the form the genre took up, despite Arnold and earlier Mars tales; alien-contact (conventional) for life among the Tharks and the alliance Carter forges, while telepathy and the atmosphere plant are minor and not coded. Society 0: cruel Tharks and noble Helium make a romantic setting rather than an examined order (-1 arguable); novum +1 because Barsoom is the object of Carter's longing; horizon 0 for the open cliffhanger. war-violence could be central (martial virtue); kept at 2."
+    },
+    {
+      "id": "the-lost-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Same gap as in the-island-of-doctor-moreau: the ape-men as a surviving missing link, and the battle that decides whether men or apes rule the plateau, concern humanity's evolutionary past, which evolution-transcendence (future evolution only) does not cover."
+      ],
+      "notes": "Mode develops rather than originates: prehistoric survivals and lost-race tales came before (Verne, Haggard), though the SFE calls it perhaps the best-known single work of the subgenre; originates is arguable for the dinosaur plateau. Novum +1 and horizon +1 rather than +2: the work is exuberant about exploration and ends in triumph with a return planned, at the cost of the extermination and enslavement of the ape-men, which it does not regret."
+    }
+  ]
+}

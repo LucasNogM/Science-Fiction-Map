@@ -1,0 +1,292 @@
+{
+  "batch": "sg-21",
+  "works": [
+    {
+      "id": "the-last-man-grainville",
+      "subgenres": [
+        {
+          "id": "dying-earth",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Le Dernier Homme", "url": "https://en.wikipedia.org/wiki/Le_Dernier_Homme", "note": "\"Considered a seminal early work of science fantasy, specifically of the Dying Earth genre\"; category \"Dying Earth (genre)\"" }
+        },
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Le Dernier Homme", "url": "https://en.wikipedia.org/wiki/Le_Dernier_Homme", "note": "\"the first story of modern speculative fiction to depict the end of the world\"; category \"Apocalyptic novels\"" }
+        }
+      ],
+      "doubt": "Dying earth and apocalyptic overlap: the Earth is worn out over ages (dying earth), and the story ends in the end of the world and the Last Judgment (apocalyptic). Dying earth is put first."
+    },
+    {
+      "id": "erewhon",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Erewhon", "url": "https://en.wikipedia.org/wiki/Erewhon", "note": "\"a utopian novel by English writer Samuel Butler\"; category \"Utopian novels\"" }
+        },
+        {
+          "id": "lost-world",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Erewhon", "url": "https://en.wikipedia.org/wiki/Erewhon", "note": "category \"Lost world novels\"" }
+        }
+      ],
+      "doubt": "A satire on Victorian society: the work's verdict on Erewhon is ironic and ambiguous, so utopia (an ambiguous, satirical utopia) rests mainly on the sources' label."
+    },
+    {
+      "id": "the-time-machine",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Time Machine", "url": "https://en.wikipedia.org/wiki/The_Time_Machine", "note": "\"an 1895 dystopian science fiction novella\"; category \"Dystopian novels\"" }
+        },
+        {
+          "id": "dying-earth",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Time Machine", "url": "https://en.wikipedia.org/wiki/The_Time_Machine", "note": "\"This work is an early example of the Dying Earth subgenre.\"; category \"Dying Earth (genre)\"" }
+        }
+      ],
+      "doubt": "Wikipedia also files it under 'Apocalyptic novels' and 'British post-apocalyptic novels', but the decline is evolutionary over aeons, not a catastrophe, so apocalyptic is left out. The Eloi and Morlocks are a degenerated society more than a ruling order; dying earth could come first."
+    },
+    {
+      "id": "red-star",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Red Star (novel)", "url": "https://en.wikipedia.org/wiki/Red_Star_(novel)", "note": "category \"Utopian novels\"; a cited review is titled \"Red Star: The First Bolshevik Utopia\"" }
+        }
+      ]
+    },
+    {
+      "id": "rur",
+      "subgenres": [
+        { "id": "apocalyptic", "evidence": "inferred", "reason": "The Robots revolt and exterminate humanity, leaving one last man among them, an end of the human race and its aftermath." }
+      ],
+      "doubt": "Wikipedia quotes Luciano Floridi calling it \"a classic of technologically dystopian literature\", but the play shows no functioning oppressive society, so dystopia is left out."
+    },
+    {
+      "id": "the-world-below",
+      "subgenres": [],
+      "doubt": "A far-future Earth half a million years on, without humans; not a dying earth (no failing sun or last age of the planet), and no source names a subgenre."
+    },
+    {
+      "id": "galactic-patrol",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Galactic Patrol (novel)", "url": "https://en.wikipedia.org/wiki/Galactic_Patrol_(novel)", "note": "category \"Space opera novels\"; P. Schuyler Miller quoted: \"Doc Smith is to space-opera\"" }
+        }
+      ],
+      "doubt": "Wikipedia also files it under 'Military science fiction novels', but it is a 1937 future-war tale, before military SF's 1950s start (rule 3)."
+    },
+    {
+      "id": "ashes-ashes",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipédia (fr): Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)", "note": "\"un roman de science-fiction post-apocalyptique\"; category \"Roman post-apocalyptique\"" }
+        },
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipédia (fr): Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)", "note": "\"Le récit est une dystopie\"; category \"Roman dystopique\"" }
+        }
+      ],
+      "doubt": "Dystopia covers the machine-bound Paris of 2052 and the patriarchal, machine-banning order built after the collapse; the collapse itself dominates the novel."
+    },
+    {
+      "id": "foundation",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "FictionDB: Foundation", "url": "https://fictiondb.com/title/foundation~isaac-asimov~115251.htm", "note": "Main Genre: \"Space Opera\"" }
+        }
+      ],
+      "doubt": "Only a catalog record names it; the Wikipedia novel article gives no subgenre, and the series article's 'Military science fiction novels' category does not fit (not centred on armed forces). A galactic-empire saga more political than adventurous, so a loose fit for space opera."
+    },
+    {
+      "id": "the-body-snatchers",
+      "subgenres": []
+    },
+    {
+      "id": "alas-babylon",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "The Encyclopedia of Science Fiction: Post-Holocaust", "url": "https://sf-encyclopedia.com/entry/post-holocaust", "note": "the Post-Holocaust theme entry names Alas, Babylon; Wikipedia also calls it \"an early example of post-nuclear apocalyptic fiction\"" }
+        }
+      ]
+    },
+    {
+      "id": "darkness-carneiro",
+      "subgenres": [
+        { "id": "apocalyptic", "evidence": "inferred", "reason": "All light ceases on Earth for weeks, a worldwide catastrophe that the story follows as disaster fiction." }
+      ],
+      "doubt": "Known only from its premise (the SFE author entry, seen in a search result: all forms of light cease to exist on Earth for weeks on end); how far society collapses was not confirmed."
+    },
+    {
+      "id": "babel-17",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Babel-17", "url": "https://en.wikipedia.org/wiki/Babel-17", "note": "\"Babel-17 combines the adventure conventions of space opera with a sustained inquiry into language and signs.\"" }
+        }
+      ],
+      "doubt": "Set during an interstellar war, but not centred on armed forces, so not military SF."
+    },
+    {
+      "id": "rite-of-passage",
+      "subgenres": [],
+      "doubt": "A coming-of-age story aboard a Ship and on a colony world, long after Earth's destruction; the post-holocaust background and the Ship's questionable society are not central enough for apocalyptic or utopia/dystopia, and the scale is not space opera."
+    },
+    {
+      "id": "334",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: 334 (novel)", "url": "https://en.wikipedia.org/wiki/334_(novel)", "note": "\"criticism has often treated it as an urban dystopia\"; category \"Dystopian novels\"" }
+        }
+      ]
+    },
+    {
+      "id": "flow-my-tears-the-policeman-said",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Flow My Tears, the Policeman Said", "url": "https://en.wikipedia.org/wiki/Flow_My_Tears,_the_Policeman_Said", "note": "\"The novel is set in a futuristic dystopia where the United States has become a police state\"; category \"Dystopian novels\"" }
+        }
+      ]
+    },
+    {
+      "id": "man-plus",
+      "subgenres": [],
+      "doubt": "The detailed engineering of a cyborg for Mars could make it hard SF, but no critic or reference found names it so (only a Goodreads review); not a planetary romance, Mars appearing only at the end."
+    },
+    {
+      "id": "shikasta",
+      "subgenres": [
+        { "id": "apocalyptic", "evidence": "inferred", "reason": "Its history of Earth culminates in a nuclear Third World War that kills 99% of the population, and its last part follows the survivors' rebuilding." }
+      ],
+      "doubt": "Lessing's 'space fiction' is a cosmic allegory whose framing dominates; the harmonious post-war order might suggest utopia, left out."
+    },
+    {
+      "id": "legend-of-the-galactic-heroes-dawn",
+      "subgenres": [
+        {
+          "id": "military-sf",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Legend of the Galactic Heroes", "url": "https://en.wikipedia.org/wiki/Legend_of_the_Galactic_Heroes", "note": "infobox genre \"Military science fiction\"" }
+        },
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Legend of the Galactic Heroes", "url": "https://en.wikipedia.org/wiki/Legend_of_the_Galactic_Heroes", "note": "infobox genre \"Space opera\"" }
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "subgenres": [
+        {
+          "id": "hard-sf",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Contact (novel)", "url": "https://en.wikipedia.org/wiki/Contact_(novel)", "note": "\"Contact is a 1985 hard science fiction novel\"; category \"Hard science fiction novels\"" }
+        }
+      ]
+    },
+    {
+      "id": "the-sea-and-summer",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Andrew Milner, \"The Sea and Eternal Summer: Science Fiction, Futurology and Climate Change\", Swamphen", "url": "https://openjournals.library.sydney.edu.au/Swamphen/article/view/10612", "note": "abstract, of The Sea and Summer: \"almost certainly the earliest Australian climate change dystopia\"" }
+        }
+      ],
+      "doubt": "The frame story looks back from a future after the greenhouse collapse, so apocalyptic could be added, but the core story is the stratified, still-functioning society of Sweet and Swill."
+    },
+    {
+      "id": "the-fall-of-hyperion",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Hyperion Cantos", "url": "https://en.wikipedia.org/wiki/Hyperion_Cantos", "note": "series article, category \"Space opera novels\"" }
+        }
+      ],
+      "doubt": "The novel's own article names no subgenre. The series article also has 'Dystopian fiction' and 'Post-apocalyptic fiction', which fit the later Endymion books more than this one, though the fall of the farcaster web here is a catastrophe."
+    },
+    {
+      "id": "parable-of-the-sower",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Parable of the Sower (novel)", "url": "https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)", "note": "\"It is set in a post-apocalyptic Earth heavily affected by climate change and social inequality.\"" }
+        },
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Parable of the Sower (novel)", "url": "https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)", "note": "infobox genre \"Dystopian fiction\"; category \"Dystopian novels\"" }
+        }
+      ],
+      "doubt": "Order has largely collapsed; dystopia rests on what remains of it, a weak state and corporate company towns with debt slavery."
+    },
+    {
+      "id": "atlas",
+      "subgenres": [],
+      "doubt": "A fabulation of an imaginary city modelled on Hong Kong, told through maps; no subgenre applies. No Wikipedia article for the book was found, only the author's."
+    },
+    {
+      "id": "a-planet-for-rent",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Restless Books: A Planet for Rent", "url": "https://restlessbooks.org/bookstore/p/a-planet-for-rent", "note": "publisher's page quoting Juan Vidal (NPR): \"a dystopian future\"" }
+        }
+      ]
+    },
+    {
+      "id": "the-swarm",
+      "subgenres": [
+        { "id": "apocalyptic", "evidence": "inferred", "reason": "A hostile marine intelligence unleashes a tsunami on northern Europe, epidemics and the collapse of shipping, a global disaster novel in the line of The Kraken Wakes." }
+      ],
+      "doubt": "German Wikipedia calls it a \"Science-Fiction-Thriller\", but the threat is an intelligent species, not a technology, so not technothriller; and much of the plot races to stop the catastrophe rather than live through it."
+    },
+    {
+      "id": "morning-star-of-lingao",
+      "subgenres": []
+    },
+    {
+      "id": "the-long-way-to-a-small-angry-planet",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Long Way to a Small, Angry Planet", "url": "https://en.wikipedia.org/wiki/The_Long_Way_to_a_Small,_Angry_Planet", "note": "category \"Space opera novels\"; Adam Roberts: \"a huge amount of space-opera-y fun\"" }
+        }
+      ]
+    },
+    {
+      "id": "the-ballad-of-songbirds-and-snakes",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Ballad of Songbirds and Snakes", "url": "https://en.wikipedia.org/wiki/The_Ballad_of_Songbirds_and_Snakes", "note": "\"a dystopian young adult action-adventure novel\"; category \"Dystopian novels\"" }
+        }
+      ],
+      "doubt": "Wikipedia also files it under 'American post-apocalyptic novels'; Panem is built on ruins, but the work centres on the functioning tyranny, so apocalyptic is left out."
+    }
+  ]
+}

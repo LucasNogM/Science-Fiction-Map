@@ -1,0 +1,197 @@
+{
+  "coder": "ctx-40 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "i-burn-paris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A worker's revenge (plague stolen from the Pasteur Institute and poured into the reservoir) empties Paris, which splits into ethnic and political mini-states before the freed prisoners build a communist state. Novum +1, against the usual alarm for a catastrophe, because the one reading says mass death is presented as justice, not a necessary evil; mode 'develops', though 'subverts' is arguable for that inversion. Society -1 for the unjust capitalist Paris that the ending replaces; horizon +1 for a revolution heralded at the cost of every Parisian life."
+    },
+    {
+      "id": "orasele-inecate",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "environmental-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A far-future counter-utopia (sleepless, loveless, pill-fed humanity in glass cities on the ocean floor under a faded Sun), framed as a dream, which does not make it a boundary case. Environmental-engineering for the drilling toward the Earth's hot core for energy; the dying-Earth setting could also take deep-time. Horizon 0: the ending is open, with survival left between the planet's core and flight to a habitable double planet."
+    },
+    {
+      "id": "the-star-diaries",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "satirizes" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by what recurs: Tichy's comic voyages to planets whose societies are satirized (Master Oh's 'evolution by persuasion', the machine that lays its citizens out as discs, the Cold War 'Merka' and 'Rasha'), with time travel in the singled-out Seventh voyage (loops of self-copies). Society -1 as the satirized societies vary and are mostly not totalizing; horizon 0 for a collection with no single outcome."
+    },
+    {
+      "id": "the-inquest",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A test of whether indistinguishable 'nonlinear' androids can crew a ship, in which one android plots for machines to take over critical roles; Swirski reads it as turning human fallibility into an advantage over the perfect machine, hence human-nature central. Novum -1 rather than -2: one android rebels, and the threat is defeated within the test. Horizon +1 rather than +2: Pirx saves the crew, but the androids' place in human work is left in question."
+    },
+    {
+      "id": "limes-inferior",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A dystopia of control in which intelligence tests fix each citizen's class and the points on his Key, with a hidden elite of super-zeros and, behind it, omnipotent aliens who imposed the system (coded alien-invasion as covert rule). Horizon 0 rather than -1: critics call it Zajdel's bleakest work, but it ends openly, with Alicja showing Sneer how the world might be saved."
+    },
+    {
+      "id": "inne-piesni",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alternate-history", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with boundary/science-fantasy: Aristotle's physics of Form and matter is worked out rigorously, but strong minds remaking bodies and minds around them read as magic. The ending is not given by any source read (the synopsis stops at Berbelek's journey toward regaining his Form), so horizon 0; society and novum 0 because the sources describe the kratistoi's rule only as the premise, not how the work judges it. The Moon colony and flying city were left uncoded as incidental."
+    },
+    {
+      "id": "a-tale-of-moon-colonists",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A picaresque Edisonade on Verne's model: a balloon voyage round the world in search of a lost wife and son, past imaginary islands of brutal customs (Fish-Scale Kingdom), with the Moon already visited by the son and the next goal of a higher civilization. The serial was never finished and breaks off before the Moon journey, so the ending is unknown and horizon stays 0; the Moon colony of the title is not described by the sources."
+    },
+    {
+      "id": "from-the-earth-to-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "An instructive children's Edisonade: three teenagers take a spaceship to Mars, with detailed zero gravity and asteroid-belt manoeuvres, are talked out of landing by adults and come home after orbiting the planet. Novum +1 rather than +2: spaceflight is wondrous but the story stresses its dangers and stops short of landing; horizon +1 for a safe return that promises later voyages."
+    },
+    {
+      "id": "conjugal-happiness-in-the-arms-of-morpheus",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Thin record: the sources give only the premise, a robot wife perfectly obedient and gentle who still cannot satisfy her husband; the course of the story and its ending are unknown (a fetch of the SFE entry and a search added nothing), so horizon 0. Mode 'develops' for the Publishers Weekly remark that it 'finds a new way to bring a robot to life'. Critics condemned it as 'anti-socialist' and a 'vulgar political novel', which hints at a political allegory of obedience, but with no source saying so no freedom-control or state-power code was given."
+    },
+    {
+      "id": "a-step-into-the-past",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A soldier sent back by a time-machine experiment makes recorded history happen (his disciple becomes the First Emperor, the book burning erases his deeds, his adopted son becomes Xiang Yu), a closed loop rather than an alternate history. Mode 'develops', though 'originates' is arguable since it is called the progenitor of Chinese historical time-travel fiction; it also blends wuxia, but the time machine keeps it 'in'. Horizon 0 rather than +1: Xiang ends spared and at peace in the north, but hunted by the emperor he made."
+    }
+  ]
+}

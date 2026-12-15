@@ -1,0 +1,41 @@
+{
+  "id": "tau-zero",
+  "identity": {
+    "checked": ["authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1970,
+        "found": 1967,
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Anderson, Poul\"", "url": "https://sf-encyclopedia.com/entry/anderson_poul" },
+        "note": "The SFE's bibliography line reads 'Tau Zero (Garden City, New York: Doubleday, 1970) [shorter version first appeared June-August 1967 Galaxy as \"To Outlive Eternity\"]', and its text gives the same Galaxy dates. If the 1967 serial counts as the work's first appearance, year becomes 1967, bookYear 1970, titles.first 'To Outlive Eternity' and venue 'magazine'. If it counts as a separate, shorter story under the protocol's expansion rule (Wikipedia calls it a short story the novel builds on; the SFE says the story 'was expanded as Tau Zero'), the corpus's 1970 stands. A reviewer's call."
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "A shorter version appeared as 'To Outlive Eternity' in Galaxy, June to August 1967. The expanded novel, Tau Zero, was published in hardcover by Doubleday, Garden City, New York, in 1970, in a jacket by Anita Siegel.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1970 },
+  "authors": [
+    { "id": "poul-anderson", "name": "Poul Anderson", "nameOriginal": null, "born": 1926, "died": 2001, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1971, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Poul Anderson", "url": "https://www.sfadb.com/Poul_Anderson" } },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Poul Anderson", "url": "https://www.sfadb.com/Poul_Anderson" }, "note": "Given for the Japanese translation." }
+  ],
+  "synopsis": "The colony ship Leonora Christine, fifty crew aboard, sets out for Beta Virginis on a Bussard ramjet, time dilation turning its few years into decades on Earth. Midway it passes through a small nebula that wrecks its deceleration system, and the radiation of the running engines prevents repair. Unable to stop, the crew keep accelerating to leave the galaxy for space thin enough to make repairs, as tau falls toward zero and aeons pass outside. Constable Charles Reymont holds the crew together, sometimes at great personal cost. The repaired ship finds no matter to brake against before the universe collapses; it survives the Big Crunch, rides through the new Big Bang, and at last lands on an Earth-like world.",
+  "readings": "The SFE finds Tau Zero 'less successful as fiction', its characters tending 'to the soap-operatic', but 'the Thought Experiment it embodies is strikingly well conceived' and 'its speculations on Cosmology are fascinating': a ship that cannot stop outlives the universe, and after a new Big Bang its people set out to colonize a world of the successor cosmos.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Anderson, Poul\"", "url": "https://sf-encyclopedia.com/entry/anderson_poul" },
+    { "label": "Wikipedia, \"Tau Zero\"", "url": "https://en.wikipedia.org/wiki/Tau_Zero" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TauZero(Anderson).jpg",
+    "edition": "Doubleday, Garden City, New York, 1970, hardcover (jacket by Anita Siegel)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 262 x 388 px), the infobox image captioned 'Cover of first edition (hardcover)'; the file page names the 1970 Doubleday hardcover. The artist comes from the SFE bibliography and the infobox. Nothing on Commons. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Author, title, form and the 1970 Doubleday edition agree in the SFE and Wikipedia; the year is in doubt only through the 1967 Galaxy version (see corrections). sfadb also lists a Locus poll 7th place (1971), left out under the rule of places 1 to 5; it lists nothing for 'To Outlive Eternity'. Anderson: born 25 November 1926, Bristol, Pennsylvania; died 31 July 2001, Orinda, California (SFE)."
+}

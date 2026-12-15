@@ -1,0 +1,460 @@
+{
+  "coder": "ctx-double-5 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "one-extinguished-star",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        {
+          "code": "alien-worlds",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "human-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 1
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Spirit-guided (Laplace) dream voyage: supernatural-frame. The extinct civilization of Arudza-Dari (climate control, solar energy) is a model set against Earth's 'animality', but it is gone: society +1, not +2. The ending (waking, unsure if it was a dream) is open: horizon 0."
+    },
+    {
+      "id": "i-burn-paris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "pandemic",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "resistance-revolution",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Plague deliberately loosed on Paris; survivors build a communist state on the ruins. Criticism says the mass death is presented as justice, so the usual alarm reading of a catastrophe does not hold: novum 0 between alarm and approval. The ending heralds revolution but over a dead city: horizon +1 rather than +2."
+    },
+    {
+      "id": "the-mysterious-island",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "organized-science",
+          "mode": "develops"
+        },
+        {
+          "code": "extraordinary-invention",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 1
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Main novum is the engineer's programme of rebuilding industry from nothing (scientific Robinsonade); the Nautilus is carried over from Twenty Thousand Leagues. Confidence in science meets a limit at the eruption: novum +1, not +2. The castaway band is admirable but too small to read as a social order: society 0 rather than +1."
+    },
+    {
+      "id": "grime",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "networks-cyberspace",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        },
+        {
+          "code": "alienation",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Near-future Britain where a basic income is tied to surveillance and social scoring; the hackers are setting more than novum. Ending: a new government absorbs the four into society, which isolates them from one another; their fates beyond that are not given, so horizon -1 rather than -2."
+    },
+    {
+      "id": "natural-histories",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "organized-science",
+          "mode": "satirizes"
+        },
+        {
+          "code": "artificial-life",
+          "mode": "develops"
+        },
+        {
+          "code": "simulated-reality",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 1
+        },
+        {
+          "code": "art-culture",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Collection coded by what recurs: a catalogue of inventions (NATCA's devices sold by Simpson), treated with irony; the second and third codes are the Mimete duplicator and the Torec sensation recorder; the verse-writing machine (artificial-intelligence) is left out. No single ending: several stories end badly (Torec addiction), but the tone is ironic, not fatalistic, so horizon 0 rather than -1."
+    },
+    {
+      "id": "virtue-and-vice-in-the-middle-time",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Boundary 'other': the sf is only the far-future frame (Ato Vari writing, after an unexplained 'Great Collapse', a pastiche Monte Cristo novel of 1974 Aarhus); the frame-narrative kind is the reverse case. Mode develops rather than conventional because the future vantage is used to estrange the present and the novel form. Sources do not give the ending of either story: horizon 0. Society -1 for the wrongful conviction, corrupt officials and smear press, 0 also defensible."
+    },
+    {
+      "id": "ukiut-300-ngornerat",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Future Greenland of 2021, modern and integrated with Denmark (Thomsen: optimistic, 'moulded in the image of the former coloniser'); society and novum +1 rather than +2, since traditional culture barely survives. The crime plot and its ending are not in the sources: horizon 0."
+    },
+    {
+      "id": "the-land-ironclads",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "future-war",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Mode develops, not originates: future-war fiction and armoured war machines predate it, and its tank 'prophecy' is partly legend (Brome, Budrys). Novum 0: the slaughter of helpless riflemen is balanced by the story's evident regard for the cool young engineers; -1 also defensible."
+    },
+    {
+      "id": "anthem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "language-communication",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Collectivist dystopia after a catastrophic war, developed through the loss of the word 'I'. Horizon +1, not +2: the exultant ending frees only the couple, while the society stays intact. Identity 2 rather than 3, as the self is carried mostly by freedom-control."
+    },
+    {
+      "id": "the-weapon-shops-of-isher",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "time-travel",
+          "mode": "conventional"
+        },
+        {
+          "code": "longevity-immortality",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Main novum is the Isher order balanced by the inviolable Weapon Shops (van Vogt's own variant, so develops); the time pendulum and the immortal Hedrock are secondary. Society -1 (corrupt, finance-bound empire held in check); the Shops are idealized, novum +1 rather than +2. State-power 2, 3 also defensible. Horizon +1: the Empress is thwarted, at McAllister's cost."
+    }
+  ]
+}

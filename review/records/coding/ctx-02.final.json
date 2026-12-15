@@ -1,0 +1,51 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-blue-blooded-people",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "conventional"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "displacement-exile",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept psi-powers (A, C); kept justice-vengeance (A, B); dropped alienation (C)"
+    }
+  ]
+}

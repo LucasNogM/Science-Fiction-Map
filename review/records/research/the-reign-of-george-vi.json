@@ -1,0 +1,30 @@
+{
+  "id": "the-reign-of-george-vi",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published anonymously in London in 1763 as The Reign of George VI. 1900-1925, a book of about 190 pages printed for W. Nicoll; a German translation followed at Leipzig. Charles Oman reprinted it with a preface as 'a forecast written in the year 1763' (Rivingtons, London, 1899).",
+  "firstEdition": { "publisher": "W. Nicoll", "place": "London", "year": 1763 },
+  "authors": [
+    { "id": "anonymous", "name": "Anonymous", "nameOriginal": null, "born": null, "died": null, "country": null, "gender": "unknown" }
+  ],
+  "awards": [],
+  "synopsis": "George VI accedes in 1900 to a Britain burdened by debt and threatened by a Russia that has absorbed Scandinavia. When Russian troops land and sack Durham, the king overrides Parliament to raise funds, defeats the invaders at Wetherby and takes command of the fleet, destroying the Russian navy. France declares war in 1901; George takes Flanders and northern French towns, wins a night battle and imposes peace. After years of building (a new capital, Stanley, and royal academies) he fights again from 1917, relieving Vienna, invading France, entering Paris, defeating Spain and seizing Mexico and the Philippines. The chronicle runs to 1925 and ends with George reforming conquered France under English garrisons, granting it juries, habeas corpus and a free press, while Britain and its loyal American colonies prosper.",
+  "readings": "Charles Oman, in his 1899 preface, reads it as political persuasion dressed as prophecy: puppet-like ministers show 'what ought to be done and what avoided', and the remedy is an active 'Patriot King'. The future is pictured without steam, its growth by sail and canal. The outlook is confident and patriotic, ending in British victory and prosperity.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Anonymous SF Authors\"", "url": "https://sf-encyclopedia.com/entry/anonymous_sf_authors", "note": "'the earliest known example of the Future War novel'." },
+    { "label": "Charles Oman (ed.), The Reign of George VI, 1900-1925: a forecast written in the year 1763, republished (Rivingtons, 1899), Internet Archive", "url": "https://archive.org/details/reigngeorgeviaf00omangoog", "note": "Oman's preface and the chapter-by-chapter plot; read to the end of chapter III in full and through Oman's notes for the rest." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_reign_of_George_VI_-_1763.djvu",
+    "edition": "W. Nicoll, London, 1763",
+    "isFirstEdition": true,
+    "notes": "Full scan of the 1763 edition (Internet Archive reignofgeorgevi00unkn), public domain; the title page must be extracted from the DjVu: the Commons preview uses page 7, which may be it. Category:The Reign of George VI (1763) holds ornaments from the same book."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, anonymity, title and London publication agree in the SFE, the Internet Archive and Wikimedia Commons records of the 1763 edition, and Oman's preface. There is no Wikipedia article on the work (the title redirects to a list of fictional rulers), so the 1899 reprint was read in its place. The printer's name is spelled 'W. Nicoll' on Commons and 'W. Nicholl' in the Internet Archive metadata. The LibriVox recording attributes the book to Samuel Madden, a confusion with his Memoirs of the Twentieth Century (1733); Oman could not identify the author. The end of the synopsis rests on Oman's notes on chapters IX-X (reforms in France, loyal American colonies); whether the book narrates George's death in 1925 was not confirmed. Spain recovers Gibraltar and perhaps Minorca in the 1920 settlement, per Oman. No sfadb page applies."
+}

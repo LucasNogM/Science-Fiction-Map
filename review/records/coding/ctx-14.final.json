@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-many-colored-land",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "time-travel",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "displacement-exile",
+          "weight": 3
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "art-culture",
+          "weight": 1
+        },
+        {
+          "code": "otherness",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped colonialism-empire (A); dropped alienation (A); kept freedom-control (B, C)"
+    }
+  ]
+}

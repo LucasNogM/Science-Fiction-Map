@@ -1,0 +1,42 @@
+{
+  "id": "before-the-golden-age",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday, Garden City, New York, in April 1974, as Before the Golden Age: A Science Fiction Anthology of the 1930s, edited with commentary by Isaac Asimov (986 pages). Fawcett reissued it in 1975 as three paperbacks, and Futura/Orbit in London as four (1975-1976).",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1974 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Reprint Anthology", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } }
+  ],
+  "synopsis": "An anthology of twenty-five stories from the science fiction magazines of 1931 to 1938, the years before John W. Campbell's Astounding opened the 'Golden Age', chosen by Asimov for how much they shaped him as a boy reader. They are arranged by year and framed by a long autobiographical commentary on his childhood as a prodigy in the 1930s and on what each story meant to him; the book also includes 'Big Game', a story he wrote in 1941 and never sold. It opens with Edmond Hamilton's 'The Man Who Evolved' (1931), followed by work by Neil R. Jones ('The Jameson Satellite'), S. P. Meek, P. Schuyler Miller, Clifford D. Simak, Charles R. Tanner's Tumithak stories, Jack Williamson, Laurence Manning ('The Man Who Awoke'), Donald Wandrei, Murray Leinster ('Sidewise in Time', 'Proxima Centauri'), Raymond Z. Gallun ('Old Faithful'), Stanley G. Weinbaum ('Parasite Planet'), Leslie F. Stone, John W. Campbell, John D. Clark and Nat Schachner. It closes with Ross Rocklynne's 'The Men and the Mirror' (1938).",
+  "readings": "Asimov's own introduction concedes that the stories are 'clumsy, primitive, and naive', and his commentary turns the book into memoir: Wikipedia calls it 'an autobiographical prequel' to The Early Asimov. Theodore Sturgeon (Galaxy, 1974) found it 'uniquely and delightfully Asimov', and Alexei and Cory Panshin (F&SF, 1974) 'a book that needed doing', for which Asimov alone had 'the clout and the personal investment of love'; Gerald Jonas (New York Times, 1976) thought 'a little of this looking backward goes a long way'. James Nicoll (2022) values it mainly as history: 'Not all of the stories are dreadful, although many are', several are racist, and only one is by a woman. The book's attitude is affectionate and nostalgic towards the pulp era.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac", "note": "Bibliography only: Doubleday, 1974, hardback cover by Tim Lewis; Futura/Orbit split." },
+    { "label": "Wikipedia (en), \"Before the Golden Age\"", "url": "https://en.wikipedia.org/wiki/Before_the_Golden_Age", "note": "Contents, commentary, Sturgeon, the Panshins and Jonas." },
+    { "label": "James Nicoll Reviews, review of Before the Golden Age", "url": "https://jamesdavisnicoll.com/review/youll-get-the-message", "note": "Review of 17 July 2022." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Btga41.jpg",
+    "edition": "Doubleday, Garden City, New York, 1974, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First edition cover' and described as the first edition cover; taken from a Black Gate web page, artist not named. SFE credits Tim Lewis with the 1974 hardback cover. Not checked against an image of the Doubleday jacket. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "The Early Asimov (Isaac Asimov, 1972)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "[...] which effectively makes the volume an autobiographical prequel to his earlier collection The Early Asimov.",
+      "source": { "label": "Wikipedia (en), \"Before the Golden Age\"", "url": "https://en.wikipedia.org/wiki/Before_the_Golden_Age", "note": "The commentary continues backward the autobiographical notes of The Early Asimov; a prequel of memoir, not of fiction." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Garden City, New York: Doubleday, 1974) and Wikipedia (Doubleday, April 1974, 986 pages). The author field is the editor. The count of stories is 25 by the 1930s magazines, 26 with Asimov's own 'Big Game'. One of the reprinted stories has its own corpus record (sidewise-in-time, Leinster, 1934); reprinting is not recorded as a relation. The 1998 Locus all-time anthology poll and other reference lists are left out. Wikipedia says Asimov conceived the book after a dream in April 1973."
+}

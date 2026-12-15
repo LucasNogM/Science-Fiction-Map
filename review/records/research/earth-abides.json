@@ -1,0 +1,41 @@
+{
+  "id": "earth-abides",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a novel by Random House, New York, in 1949, with no prior serialization; the title page quotes Ecclesiastes 1:4.",
+  "firstEdition": { "publisher": "Random House", "place": "New York", "year": 1949 },
+  "authors": [
+    { "id": "george-r-stewart", "name": "George R. Stewart", "nameOriginal": null, "born": 1895, "died": 1980, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "International Fantasy Award", "category": "Fiction", "year": 1951, "result": "winner", "source": { "label": "The Science Fiction Awards Database, George R. Stewart", "url": "https://www.sfadb.com/George_R_Stewart" }, "note": "The first International Fantasy Award; confirmed by the SFE." }
+  ],
+  "synopsis": "Isherwood 'Ish' Williams, a graduate student doing fieldwork in the Sierra Nevada, is bitten by a rattlesnake and falls ill; he recovers to find that a fast-spreading disease has killed nearly all of humanity. After driving to New York and back, he settles in his Berkeley home, where reading Ecclesiastes moves him to stop drifting: he takes Em, a fellow survivor, as his wife, and a small community gathers around them. Ish tries to keep learning alive, but the electricity and water fail, the children lose interest in reading, and the adults are content to scavenge; his hopes rest on his bright son Joey. In the twenty-second year the community hangs Charlie, a stranger carrying disease, but a typhoid epidemic follows and kills Joey. Ish turns to teaching survival skills such as making bows, while the young grow superstitious, revering the old 'Americans' and Ish's hammer. Decades later, the last of the original survivors, he watches his great-grandson Jack's people live as hunters, using coins for arrowheads, and accepts that the old civilization is gone. Rescued from a fire, he dies on the Bay Bridge after naming Jack keeper of the hammer, thinking: 'Men go and come, but Earth abides.'",
+  "readings": "The SFE calls it 'one of the finest of all Post-Holocaust/Ruined Earth novels' and 'Stewart's superb elegy', a book of 'requiem and rebirth' in which civilization fades into a Long Night while 'the fruitful natural world abides'; it notes that Ish's name echoes Ishi, the last of the Yana. P. Schuyler Miller (1950) saw it as one of the first novels about 'the science of ecology', and August Derleth (1952) as an example of the 'utopian theme' of rebuilding after catastrophe. Later readers stress its questions about what civilization needs to survive: Lionel Shriver notes that 'advanced civilisation depends on numbers', and Noel Perrin that Joey's death decides whether the new society will be literate. James Sallis (2003) calls it 'a kind of antihistory'. Its attitude is elegiac rather than despairing: human culture is lost, but nature and a simpler humanity endure.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stewart, George R\"", "url": "https://sf-encyclopedia.com/entry/stewart_george_r" },
+    { "label": "Wikipedia, Earth Abides", "url": "https://en.wikipedia.org/wiki/Earth_Abides", "note": "Plot, themes and reception by Miller, Derleth, Shriver, Perrin and Sallis; influence on Stephen King." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Earth_Abides_1949_small.jpg",
+    "edition": "Random House, New York, 1949, cover by H. Lawrence Hoffman",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Cover of the 1949 Random House first edition'; a local non-free file (fair use), not on Commons. Its fair-use rationale names Houghton Mifflin as publisher while the description says Random House; Random House is right (SFE, Wikipedia). The SFE bibliography also credits the jacket to H Lawrence Hoffman. No image of the novel was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Stand (Stephen King, 1978)",
+      "corpusId": "the-stand",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Stephen King acknowledged its influence on The Stand",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Stewart, George R\"", "url": "https://sf-encyclopedia.com/entry/stewart_george_r", "note": "Wikipedia agrees: 'Stephen King has stated that Earth Abides was an inspiration for his post-apocalyptic novel The Stand.'" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and award agree in the SFE, Wikipedia and sfadb. Wikipedia says the novel was nominated for the Prometheus Hall of Fame before 2002, but its source is a nominees list, not a finalist list, so no award item is recorded. Its place in the 1987 and 1998 Locus all-time polls is a reference list, left out. Wikipedia also reports that Jimi Hendrix's 'Third Stone from the Sun' is said to be inspired by it and that the novel influenced the game The Last of Us (2013); these are not literary works and are not recorded as leads. The title and Ish's last thought come from Ecclesiastes 1:4, noted here rather than as a lead."
+}

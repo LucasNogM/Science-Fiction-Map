@@ -1,0 +1,52 @@
+{
+  "id": "blue-mars",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by HarperCollins, London, in 1996 (an export issue is dated 4 April 1996), with a jacket by Peter Elson; the US edition followed from Bantam Spectra, New York, in mid-1996, with a cover by Don Dixon.",
+  "firstEdition": { "publisher": "HarperCollins", "place": "London", "year": 1996 },
+  "authors": [
+    { "id": "kim-stanley-robinson", "name": "Kim Stanley Robinson", "nameOriginal": null, "born": 1952, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1997, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1997, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1997, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1997, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "Listed by sfadb as nominee." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1997, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "2nd place." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1997, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "2nd place." },
+    { "award": "Prix Ozone", "category": "Foreign SF Novel", "year": 1998, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Seiun Award", "category": "Foreign Long Fiction", "year": 2018, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "Listed by sfadb as nominee, for the Japanese translation." }
+  ],
+  "synopsis": "The novel follows closely on Green Mars and covers the century after the second revolution, as liquid water returns to the warming planet. Mars is free, but divided: the Reds, with Ann Clayborne, want to halt terraforming, while the Greens press on, and the question is how far to cut the ties with Earth. Nadia Cherneshevsky and Art Randolph lead a constitutional congress that creates a global government of largely autonomous cities, with an environmental court that gives the Reds a voice and an economy mixing capitalism, socialism and conservation; Nadia becomes the first president. On Earth, the collapse of the Antarctic ice floods the coasts and humbles the metanational corporations; Nirgal and members of the First Hundred visit the home planet, and Mars agrees to take a yearly quota of immigrants. Humanity spreads through the solar system, to a city on rails on Mercury and hollowed asteroids, and a starship leaves for another star. The longevity treatment begins to fail: memory decays and a sudden 'quick decline' kills Michel. Sax develops a memory treatment, reconciles with Ann and has her revived from a coma against her will. When anti-immigration factions provoke a crisis with Earth, Ann, Sax and Maya rally the Martians to keep the planet open, and the conflict is defused.",
+  "readings": "The SFE says the Mars trilogy, after its long debate on the ethics of terraforming, 'comes down on the side of planetary transformation' 'with suitable cognitive caution', in line with Robinson's belief that 'humane Utopias can be created out of the increasingly disaster-prone real world'. Wikipedia calls the trilogy 'ultimately more utopian than dystopian' and notes Blue Mars's study of the 'psychological effects of ultra-longevity': forgetfulness and 'existential boredom'. The Complete Review finds that despite grim scenarios 'the spirit of the trilogy is still an extremely optimistic one', though near-immortal characters push it toward fantasy; Edward James (Times Literary Supplement) judged that the trilogy 'establishes him as the pre-eminent contemporary practitioner of science fiction'. Fredric Jameson's essay re-reads the trilogy's realism through Darko Suvin's definition of utopia. The attitude is hopeful and utopian: democratic self-government and ecological compromise succeed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Robinson, Kim Stanley\"", "url": "https://sf-encyclopedia.com/entry/robinson_kim_stanley" },
+    { "label": "Wikipedia (en), \"Mars trilogy\"", "url": "https://en.wikipedia.org/wiki/Mars_trilogy", "note": "The title Blue Mars (novel) redirects here; plot of Blue Mars, themes and infobox." },
+    { "label": "The Complete Review, \"Blue Mars\"", "url": "https://complete-review.com/reviews/robinsks/bluemars.htm", "note": "Review with excerpts from Ian Watson (Daily Telegraph), Gerald Jonas (New York Times Book Review) and Edward James (Times Literary Supplement), 1996." },
+    { "label": "Project MUSE, review of William J. Burling (ed.), Kim Stanley Robinson Maps the Unimaginable: Critical Essays", "url": "https://muse.jhu.edu/article/500565", "note": "Pointer to Jameson's essay 'If I Find One Good City I Will Spare the Man: Realism and Utopia in Kim Stanley Robinson's Mars Trilogy'." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Green Mars (Kim Stanley Robinson, 1993)",
+      "corpusId": "green-mars",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "It follows closely in time from the end of Green Mars and has a much wider scope than the previous two books, covering an entire century after the second revolution.",
+      "source": { "label": "Wikipedia (en), \"Mars trilogy\"", "url": "https://en.wikipedia.org/wiki/Mars_trilogy" }
+    },
+    {
+      "work": "Red Star (Alexander Bogdanov, 1908)",
+      "corpusId": "red-star",
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "possibly named in homage to the Russian polymath and science fiction writer Alexander Bogdanov ... it is later revealed in Blue Mars that Arkady is a descendant of Alexander",
+      "source": { "label": "Wikipedia (en), \"Mars trilogy\"", "url": "https://en.wikipedia.org/wiki/Mars_trilogy", "note": "The homage is to the author rather than to Red Star itself; the article's 'See also' adds that Red Star is 'Referenced as an inspiration for the Mars Trilogy'. A trilogy-level lead, also recorded for red-mars." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author and format agree in the SFE (HarperCollins, London, 1996, hb/Peter Elson) and the Wikipedia infobox (1996). The infobox gives Spectra, April 1996, 609 pages, ISBN 0-553-10144-7, cover by Don Dixon, as for Red Mars apparently conflating editions: bookseller and catalogue records give a HarperCollins export issue released 4 April 1996 (ISBN 0-246-13883-1 for the London hardcover) and date the Spectra hardcover July 1996, and the TLS reviewed the book on 3 May 1996, so HarperCollins, London is taken as the first edition. Robinson's country is US (born Waukegan, Illinois), although the corpus country of the work is GB, the place of first publication. sfadb also lists the 1997 James Tiptree Jr. Award long list, which is not a shortlist and is left out. Cover: no image of any Blue Mars edition on Wikimedia Commons, and the English Wikipedia title redirects to the Mars trilogy article, whose only cover image is a montage of the 2009 Harper Voyager covers of all three volumes (File:Mars_trilogy.jpg), so coverCandidate is null. The Martians (1999), stories 'set in the same fictional universe', is not recorded as a lead because the source does not relate it to Blue Mars in particular."
+}

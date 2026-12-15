@@ -1,0 +1,301 @@
+{
+  "list": "recheck-01",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "a-true-story",
+      "changed": true,
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "satirizes",
+          "description": {
+            "en": "A whirlwind lifts the narrator's ship out of the ocean beyond the Pillars of Heracles and carries it to the Moon, a voyage into space told as one more lie in a tale that announces itself as a lie."
+          }
+        },
+        {
+          "code": "future-war",
+          "mode": "satirizes",
+          "description": {
+            "en": "Endymion, king of the Moon, and Phaethon, king of the Sun, go to war over the colonization of the Morning Star with armies of bizarre hybrid creatures, until the Sun's forces win by cutting the Moon off from sunlight and both sides make peace."
+          }
+        },
+        {
+          "code": "alien-worlds",
+          "mode": "satirizes",
+          "description": {
+            "en": "The Moon and the Sun are inhabited worlds with their own kings, armies and creatures, such as the civilized three-headed vultures that take charge of the travellers, and the narrator describes how life on the Moon differs from life on Earth."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3,
+          "note": {
+            "en": "The tale parodies the literary 'liars' of the past: its preface mocks Iambulus, Homer and Ctesias for supposing no one would notice their lies, and on the Island of the Blessed the narrator meets Homer and sees Herodotus and Ctesias punished for writing books full of lies."
+          }
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 2,
+          "note": {
+            "en": "The narrator declares at the outset that everything he will tell is a lie and then relates the impossible in a historian's sober manner, so the whole tale turns on whether a traveller's account can be believed at all."
+          }
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 1,
+          "note": {
+            "en": "The voyage past the Pillars of Heracles leads from marvel to marvel, a river of wine, the Moon, a whale two hundred miles long, a sea of milk and an island of cheese, each offered for laughter more than for wonder."
+          }
+        },
+        {
+          "code": "war-violence",
+          "weight": 1,
+          "note": {
+            "en": "The Moon and the Sun fight a pitched war with armies of hybrid creatures before agreeing to a peace, and inside the whale the travellers fight the fish-people and defeat them."
+          }
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1,
+          "note": {
+            "en": "The war between Moon and Sun breaks out when Phaethon, out of jealousy, thwarts Endymion's colonization of the Morning Star, a dispute Greg Grewell reads as a war over territorial and colonization rights."
+          }
+        }
+      ],
+      "reason": "Added reality-illusion at weight 2: the widened code now covers lies, hoaxes and whether travellers' tales can be believed, which is the frame of the whole tale (its tension is truth against lies); weight 3 was also arguable, but rule 5 gives the lower value, since art-culture at 3 already carries the parody of literary liars. alien-worlds and art-culture were widened but are already coded, and no new code applies."
+    },
+    {
+      "id": "from-the-earth-to-the-moon",
+      "changed": true,
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "develops",
+          "description": {
+            "en": "The Baltimore Gun Club casts a giant cannon, the Columbiad, in a pit in Florida to fire a hollow projectile at the Moon, and three men ride inside it, cushioned with water against the shock of the shot."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3,
+          "note": {
+            "en": "The voyage is worked out as an engineering problem, from the Cambridge Observatory's figures to the casting of the Columbiad in a 900-foot pit and the giant telescope built in the Rocky Mountains to follow the shot, an enterprise in Verne's optimism about Progress."
+          }
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2,
+          "note": {
+            "en": "Michel Ardan's offer to ride inside the projectile turns a scientific shot into a voyage of exploration, in which the gunner gives way to the explorer who risks his life for knowledge."
+          }
+        },
+        {
+          "code": "war-violence",
+          "weight": 2,
+          "note": {
+            "en": "The Gun Club's artillerists, left idle by the end of the Civil War, turn their guns from war to science, and the novel mocks their militarism, from Barbicane's rivalry with the armour-plate maker Nicholl to the duel Ardan stops."
+          }
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 1,
+          "note": {
+            "en": "A worldwide subscription pays for the shot, Ardan's telegram and speeches win over the American crowds, and an immense crowd gathers in Florida to watch the firing."
+          }
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1,
+          "note": {
+            "en": "Verne casts the Americans as a nation of born mechanicians and gunners, reports the worldwide subscription nation by nation as a comedy of national characters, and lets the crowds of all nations drawn to the shot set progress against national rivalry."
+          }
+        }
+      ],
+      "reason": "Added nation-nationalism at weight 1: the novel satirizes the Americans' supposed national character and turns the subscription and the crowds into a comedy of nations, which the new code covers as satire of a nation's character and national rivalry. organized-science was considered and rejected, since the Gun Club's enterprise is the space-travel novum itself (rule 3); technology-progress, widened, is already at 3."
+    },
+    {
+      "id": "the-time-machine",
+      "changed": false,
+      "reason": "The widened evolution-transcendence (degeneration) and technology-progress are already coded at 3 and 2, the split of humanity into Eloi and Morlocks stays under biological-alteration, which covers the divergent evolution of humanity, and none of the new codes is engaged."
+    },
+    {
+      "id": "o-presidente-negro",
+      "changed": false,
+      "reason": "The secret sterilization by the Omega rays is a targeted eugenic policy, which social-engineering already covers, not the species-wide sterility now under biological-alteration; technology-progress and state-power, both widened, are already coded, and no new code is engaged as defined."
+    },
+    {
+      "id": "the-invention-of-morel",
+      "changed": false,
+      "reason": "reality-illusion, widened to unreliable accounts, is already coded at 2 for the narrator's doubts about his own perception, Morel's machine is a single invention rather than organized science, and no other new or widened code applies."
+    },
+    {
+      "id": "i-am-legend",
+      "changed": true,
+      "novum": [
+        {
+          "code": "pandemic",
+          "mode": "originates",
+          "description": {
+            "en": "A bacterial plague spread by dust storms has turned humanity into vampires, and Neville, working with library books and a microscope, explains garlic, sunlight and the stake through the bacillus, the germ theory of vampirism that later writers took up."
+          }
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops",
+          "description": {
+            "en": "The infection remakes human bodies: most of the infected become mindless vampires, while others keep their minds and, holding the disease in check with medicine, become a new kind of human."
+          }
+        },
+        {
+          "code": "post-collapse",
+          "mode": "subverts",
+          "description": {
+            "en": "Neville plays the last survivor, scavenging by day and fortifying his house by night, but the man who should carry the old civilization forward becomes, for the society rising after him, the monster of its legends."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "alienation",
+          "weight": 3,
+          "note": {
+            "en": "For three years Neville lives alone behind his barricades, drinking and remembering his dead wife and daughter, and he befriends and loses a stray dog, in a novel critics read as a study of loneliness."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 3,
+          "note": {
+            "en": "Neville hunts the vampires as monsters, among them his former neighbour Ben Cortman, until Ruth's people capture him and he sees in their dread that to the new race he is the monster."
+          }
+        },
+        {
+          "code": "survival",
+          "weight": 2,
+          "note": {
+            "en": "By day he scavenges, repairs his defences and stakes the sleeping vampires; by night he holds out in the fortified house against the creatures besieging it."
+          }
+        },
+        {
+          "code": "art-culture",
+          "weight": 2,
+          "note": {
+            "en": "Neville reads Stoker's Dracula and tests garlic, the cross, sunlight and the stake under his microscope, turning the vampire legend into the symptoms of a bacillus, and at the end he grasps that he has himself become a legend, the monster of the new society's tales."
+          }
+        },
+        {
+          "code": "mortality",
+          "weight": 1,
+          "note": {
+            "en": "The deaths of his wife and daughter return in flashbacks, and the novel ends with Neville in a cell, holding the suicide pills Ruth has given him."
+          }
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 1,
+          "note": {
+            "en": "The infected who live with the disease are building a new society that will inherit the world, leaving Neville, the last of the old humanity, to become its legend."
+          }
+        }
+      ],
+      "reason": "Added art-culture at weight 2: the code now includes myth and legend and their retelling through a speculative frame, which is what Neville's scientific rationalizing of the vampire legend and the novel's title and ending do. evolution-transcendence and biological-alteration, both widened, are already coded at fitting weights, and no new code applies; the record now has six questions, the limit."
+    },
+    {
+      "id": "a-wrinkle-in-time",
+      "changed": true,
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "develops",
+          "description": {
+            "en": "'Tessering' wrinkles space and time through a fifth dimension, carrying Meg, Charles Wallace and Calvin across the universe in moments, and the tesseract is what Mr Murry was working on when he vanished."
+          }
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional",
+          "description": {
+            "en": "On Camazotz, a planet the Black Thing has conquered, everyone lives in identical, rhythmic conformity under IT, a disembodied brain that rules every mind."
+          }
+        },
+        {
+          "code": "psi-powers",
+          "mode": "conventional",
+          "description": {
+            "en": "IT controls the minds of Camazotz's people and hypnotizes Charles Wallace, a small boy who can himself sense what his family is thinking."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3,
+          "note": {
+            "en": "Camazotz, where everyone moves in identical rhythm under IT's control, sets individuality against enforced sameness, which critics have read as an image of a communist state or of suburban conformity."
+          }
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2,
+          "note": {
+            "en": "The journey is a search for a missing father, and it is Meg's love for her brother that frees Charles Wallace from IT."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "Critics read the struggle of light against darkness, and the three Mrs W's who guide it, in Christian terms, and the book has been challenged both as too religious and as hostile to Christianity."
+          }
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2,
+          "note": {
+            "en": "The guides show the children the Black Thing, a darkness spreading across the cosmos, so that the search for one father becomes part of a struggle between light and darkness at the scale of the universe."
+          }
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2,
+          "note": {
+            "en": "Meg, a thirteen-year-old misfit in trouble at school, is given her own faults as a gift by Mrs Whatsit and grows into the one who must go back alone to save her brother, on a planet where children bounce balls in unison and a boy who misses the beat is punished."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 1,
+          "note": {
+            "en": "Meg, an awkward misfit at school, is healed on the planet Ixchel by a gentle, eyeless creature she comes to call Aunt Beast."
+          }
+        }
+      ],
+      "reason": "Added childhood-youth at weight 2: Meg's coming of age, from awkward misfit to her brother's rescuer, is a developed thread of this novel for young readers that 1.0 could not code; family-reproduction stays for the search for the father and the love between siblings. psi-powers stays, since IT is a single brain controlling separate minds rather than a mind made of many, so collective-minds does not apply; freedom-control, widened, is already at 3. The record now has six questions, the limit."
+    },
+    {
+      "id": "slaughterhouse-five",
+      "changed": false,
+      "reason": "The subtitle's 'Children's Crusade' and the mockery of war heroics touch childhood-youth and heroism-leadership only as part of the war-violence question already central, reality-illusion (widened) is already coded for Billy's doubtful account, and adding a new code would break the six-question limit by displacing an entry no weaker than it."
+    },
+    {
+      "id": "kindred",
+      "changed": false,
+      "reason": "Dana's influence on Rufus's upbringing touches childhood-youth only secondarily, and adding it would break the six-question limit by displacing one of the existing weight-2 entries, all better founded; embodiment and freedom-control, both widened, are already coded, and no other change applies."
+    },
+    {
+      "id": "story-of-your-life",
+      "changed": false,
+      "reason": "Louise's foreknowledge stays under psi-powers as precognition, since no minds merge, the daughter's childhood is shown as the mother's experience and stays under family-reproduction, and no other new or widened code changes the coding."
+    },
+    {
+      "id": "the-ministry-for-the-future",
+      "changed": false,
+      "reason": "collective-response and good-society, both widened, are already central at weight 3, the Ministry is a political institution rather than organized science, and no new code is engaged strongly enough to displace one of the six existing questions."
+    }
+  ]
+}

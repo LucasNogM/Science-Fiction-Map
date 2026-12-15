@@ -1,0 +1,49 @@
+{
+  "id": "universe",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science-Fiction, May 1941, under Heinlein's own name; its sequel 'Common Sense' followed in the October 1941 issue. Dell issued 'Universe' alone as a ten-cent paperback in 1951, and the two novellas were joined, lightly revised, as the fix-up Orphans of the Sky (Gollancz, London, 1963; Putnam, New York, 1964).",
+  "firstEdition": { "publisher": "Dell Publishing Company", "place": "New York", "year": 1951 },
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The Vanguard, the first ship sent towards Proxima Centauri, was crippled by a mutiny generations ago, and its descendants have forgotten that they live aboard a ship. For the Crew the Ship is the whole universe; its old records are read as scripture by a priestly caste of Scientists, deformed babies are killed, and mutant 'muties' hold the upper, lighter levels. Hugh Hoyland, a curious young man apprenticed to the Scientists, is captured on a mutie hunt, escapes being eaten, and becomes the servant of the two-headed mutie chief Joe-Jim Gregory. Joe-Jim takes him to the abandoned Control Room, where Hugh sees the stars and, studying books the Crew no longer has, grasps that the Ship is a vessel moving through space towards a destination. Back below, he tries to win converts to finishing the voyage, but his old patron, the Chief Engineer Bill Ertz, has him arrested and condemned to death as insane or as a mutant missed at birth. Hugh gets his friend Alan Mahoney to bring Joe-Jim's gang to rescue him, and the story ends as he shows the captured Bill and Alan the Control Room and its view of the stars.",
+  "readings": "The SFE calls it the 'altogether more famous' early generation-starship story and a 'classic' of the form: a crew that has forgotten it is on a ship sinks into a 'rigidly stratified and superstitious social organization' until an intelligent hero finds the truth in a 'traumatic Conceptual Breakthrough', making such stories 'paradigmatic' for that theme. Damon Knight (1956) wrote that 'Nobody has ever improved on Universe'; Algis Budrys (1966) called it Heinlein's 'impeccable statement of this theme'. H. Bruce Franklin (1980) read it as 'a classic presentation' of 'the impenetrable limits environment places around consciousness', comparing it with Flatland and Borges, though he dismissed the sequel. Aldiss, by the SFE's account, loved the idea but thought it 'crudely developed'. The story sides with reason against a degraded, dogmatic society, and ends with knowledge breaking through rather than with the voyage resumed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Generation Starships\"", "url": "https://sf-encyclopedia.com/entry/generation_starships" },
+    { "label": "Wikipedia, Orphans of the Sky", "url": "https://en.wikipedia.org/wiki/Orphans_of_the_Sky", "note": "Plot of Part I ('Universe'); reception by Damon Knight (1956), Avram Davidson (1964), Algis Budrys (1966) and H. Bruce Franklin (1980)." },
+    { "label": "Wikipedia (it), Universo (romanzo)", "url": "https://it.wikipedia.org/wiki/Universo_(romanzo)", "note": "Publication history; caption of the May 1941 cover." }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:ASF-1941-05.jpg",
+    "edition": "Astounding Science-Fiction, May 1941 (Street & Smith, New York), cover credited to Hubert Rogers",
+    "isFirstEdition": false,
+    "notes": "This is the issue in which the story first appeared, used as infobox image by the Italian and Russian Wikipedia articles (the Italian caption: the issue 'dove originariamente apparve il racconto Universe'); it is not stated to illustrate the story, and the same issue carried 'Solution Unsatisfactory'. Tagged PD-US-not-renewed on Commons, no deletion request; the Commons summary credits Hubert Rogers while the upload record says the creator is unknown. The protocol's first choice, the 1951 Dell ten-cent paperback (the first book edition), was not found on Commons, whose Heinlein book-cover category has no Universe file; English Wikipedia's infobox shows the later fix-up Orphans of the Sky (Putnam, 1964)."
+  },
+  "relationLeads": [
+    {
+      "work": "Non-Stop (Brian W. Aldiss, 1958)",
+      "corpusId": "non-stop",
+      "type": "response",
+      "direction": "later",
+      "quote": "Brian W Aldiss, who loved the idea but thought it crudely developed by Heinlein, devoted his first novel, Non-Stop (1956 Science Fantasy #17; exp 1958; cut vt Starship 1959), to a very successful reworking of the same theme.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Generation Starships\"", "url": "https://sf-encyclopedia.com/entry/generation_starships", "note": "The quote joins three verbatim fragments returned separately, with link markup removed." }
+    },
+    {
+      "work": "Time Enough for Love (Robert A. Heinlein, 1973)",
+      "corpusId": "time-enough-for-love",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In Heinlein's 1973 novel Time Enough for Love, the Vanguard is briefly mentioned as the sister ship of New Frontiers…",
+      "source": { "label": "Wikipedia, Orphans of the Sky", "url": "https://en.wikipedia.org/wiki/Orphans_of_the_Sky", "note": "The article goes on to say that the Vanguard was found with its crew dead and that Hugh's descendants flourish on a planet dubbed 'Pitcairn Island'; a brief mention, and the novel is excluded from the corpus." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, magazine and the 1951 Dell book agree in the SFE, English and Italian Wikipedia. The record is the 1941 novella 'Universe' alone; the sequel 'Common Sense' and the 1963 fix-up Orphans of the Sky are separate texts, so the synopsis stops at the end of 'Universe'. No award: sfadb lists none, and no Retro Hugos were given for 1941 works; the SFWA Hall of Fame selection is a reference list. Not recorded as leads: Wilcox's 'The Voyage that Lasted 600 Years' (1940) precedes it in the SFE but is not said to have influenced it; Harrison's Captive Universe, Simak and Leiber are listed as similar stories; Budrys (1966) said that James White's The Watch Below was the first to improve on Heinlein's statement of the theme, which a reviewer may want as a 'response' lead."
+}

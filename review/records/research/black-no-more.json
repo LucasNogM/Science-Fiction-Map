@@ -1,0 +1,30 @@
+{
+  "id": "black-no-more",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by the Macaulay Company, New York, in 1931 (early in the year, according to Jane Kuenz as cited by Wikipedia), under the title Black No More: Being an Account of the Strange and Wonderful Workings of Science in the Land of the Free, A.D. 1933-1940.",
+  "firstEdition": { "publisher": "Macaulay", "place": "New York", "year": 1931 },
+  "authors": [
+    { "id": "george-s-schuyler", "name": "George S. Schuyler", "nameOriginal": null, "born": 1895, "died": 1977, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Harlem on New Year's Eve, Max Disher is snubbed by a white Southern woman, Helen. A Black physician, Dr. Crookman, invents Black-No-More, a treatment that makes Black people white, and Max is his first patient. As Black Americans flock to the clinics, Harlem's businesses and race leaders lose their footing and the South loses its cheap labour. As Matthew Fisher, Max joins Reverend Givens's white-supremacist Knights of Nordica in Atlanta, marries Givens's daughter Helen, who accepts him when their child is born dark, and rises in politics. On election eve, a genealogical survey commissioned by the Anglo-Saxon leader Snobbcraft reveals that most Americans, its sponsors included, have Black ancestry; Snobbcraft and the statistician Buggerie, fleeing, are lynched in Mississippi. Finally, treated whites prove paler than others, and darker skin becomes fashionable.",
+  "readings": "The SFE calls it a satire that 'scathingly mocks any understanding of race as being defined by anything more significant than external circumstances', stresses 'the devastating effect on the South when its cheap Black labour disappears', and judges it 'acutely anticipative of a later consensus' on race in America.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Schuyler, George S\"", "url": "https://sf-encyclopedia.com/entry/schuyler_george_s" },
+    { "label": "Wikipedia (en), \"Black No More\"", "url": "https://en.wikipedia.org/wiki/Black_No_More" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Black_No_More.jpg",
+    "edition": "Edition not identified on the file page",
+    "isFirstEdition": false,
+    "notes": "Local non-free file on English Wikipedia (200 x 307 px, uploaded 2011), with blank publisher and artist fields and no edition or year. Marked not first edition because nothing shows it is the 1931 Macaulay jacket; it should be checked by eye. Commons was not found to hold a cover; a 1931 US book is still under US copyright until 2027 unless not renewed."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on Macaulay, New York, 1931, and on the subtitle. SFADB has no award records for Schuyler. Wikipedia's plot summary is internally inconsistent about who is lynched (it names Snobbcraft and Buggerie fleeing, then Givens and Snobbcraft unmasking); the synopsis follows the first statement. SFE adds that the hero, 'now white', becomes a leading member of a Ku Klux Klan-like body."
+}

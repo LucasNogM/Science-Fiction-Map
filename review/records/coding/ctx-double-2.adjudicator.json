@@ -1,0 +1,189 @@
+{
+  "coder": "ctx-double-2 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-long-tomorrow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The constitutional ban on cities is coded inside post-collapse ('new societies among the ruins'), not as a separate alternative-society. Novum -1 rather than the usual catastrophe -2: the war is distant and the book ends by accepting Bartorstown's nuclear power. Horizon +1 follows the SFE's cautiously hopeful verdict on recovering knowledge, at the cost of Len's faith and home."
+    },
+    {
+      "id": "now-wait-for-last-year",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "empathy", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "JJ-180 is coded once, as time-travel; its use as an addictive weapon is not double-coded as social-engineering, and Molinari's parallel-world selves are left uncoded. Novum between -1 and -2 (the drug is mostly a threat but also yields the knowledge of the futures and the cure): the conservative -1. Horizon +1 for Eric's choice to stay with the irreversibly damaged Kathy; 0 is the alternative reading given the occupation ahead."
+    },
+    {
+      "id": "the-iron-dream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "post-collapse", "mode": "satirizes" },
+        { "code": "genetic-engineering", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Stance is the book's, not 'Hitler's': the inner novel presents Heldon as triumph, but the frame and the SFE's reading make it satire of fascist heroic sf, so society -2. Novum -1: the alternate-history frame is a neutral device, while the satirized tropes (genetic purity, sterilization and cloned SS) are treated as dangerous fantasy. Gate 1 kept in, though a satire boundary is arguable since the speculation largely serves the satire."
+    },
+    {
+      "id": "the-many-colored-land",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy boundary agreed: psychic torcs and Celtic myth over a time-portal and alien frame. art-culture records the aliens as the source of Celtic legend. The sources give the climax (Lowlives and Firvulag destroy Finiah) but not the closing scene, and the book is a first volume, so horizon stays 0; society -1 for the Tanu's enslavement of humans, though the Milieu left behind is benign."
+    },
+    {
+      "id": "the-mountains-of-mourning",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "identity", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The research file lacks the ending; the Reactor reread of the Vorkosigan Saga supplies it: the grandmother, Ma Mattulich, killed the baby for being a 'mutie', and Miles commutes her death sentence, giving Harra control of her property and life, while galactic medicine for birth defects is what he means to bring to the hills. Horizon +1 rests on that. Gate 1 kept in although the SFE files it as a murder mystery: Barrayar's mutant fear and backwardness carry the story, not the puzzle."
+    },
+    {
+      "id": "green-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society -1 for the metanat-dominated Mars and Earth (security forces, Sax's torture); the underground's experiments and the Dorsa Brevia agreement point to a better order but are not yet the world shown. Novum +1 as the SFE says the cast cautiously sides with planetary transformation against the Reds. Horizon +1: independence with few deaths, at the cost of drowned Burroughs and a flooded Earth."
+    },
+    {
+      "id": "the-moon-and-the-sun",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "alternate-history", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other' agreed: a historical romance (the SFE calls it fantasy) whose one speculative element, an intelligent sea people studied by natural philosophy, is naturalistic rather than magical. Society -1 for Louis XIV's court (absolutism, a woman bled for 'hysteria', papal censure). Horizon +1: Sherzad is freed and the lovers rewarded, at the cost of exile and the dissected male."
+    },
+    {
+      "id": "children-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society 0 because the book sets a rising, cooperative spider civilization (with its own subjugation of males) against a decaying, violent human ark; neither dominates the frame. Horizon between +1 and +2: the species settle together through the empathy virus, but the humans are changed without consent and many have died, so the conservative +1."
+    },
+    {
+      "id": "a-prayer-for-the-crown-shy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Dex's restlessness and the book's answer that rest need not be earned are about personal purpose and what a life needs, which no question code covers; coded under good-society, the nearest. Proposed code 'purpose-meaning': what gives an individual life purpose or vocation, and whether it must be earned. It would exclude humanity's cosmic place (cosmic-meaning) and loss of connection in technological life (alienation)."
+      ],
+      "notes": "The ending is known only in outline: the Strange Horizons review says the pair end 'no closer to their destination, and that is entirely the point', after Mosscap breaks down, accepts its end and Dex seeks a repair (hence mortality and embodiment). Horizon +1 rests on that open but hopeful close; set 0 if a fuller account of the ending is required. Society +2 because Panga is offered as a model."
+    }
+  ]
+}

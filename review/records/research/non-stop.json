@@ -1,0 +1,42 @@
+{
+  "id": "non-stop",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Faber and Faber, London, in 1958 (hardcover, jacket by Peter Curl and Berthold Wolpe), Aldiss's first sf novel. It expands his story 'Non-Stop' from Science Fantasy #17 (1956). A cut US edition followed as Starship (Criterion, New York, 1959).",
+  "firstEdition": { "publisher": "Faber and Faber", "place": "London", "year": 1958 },
+  "authors": [
+    { "id": "brian-w-aldiss", "name": "Brian W. Aldiss", "nameOriginal": null, "born": 1925, "died": 2017, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award (retrospective)", "category": "Best Novel of 1958", "year": 2008, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Brian W. Aldiss", "url": "https://www.sfadb.com/Brian_W_Aldiss" }, "note": "A retrospective award given by the British Science Fiction Association in 2008 for the best novel of 1958." }
+  ],
+  "synopsis": "Roy Complain lives in a small, degenerate tribe in a world of corridors choked with plant growth, where curiosity is discouraged and the past is half forgotten. When his wife is carried off, the tribe's priest, Marapper, persuades him to join a secret journey through unmapped passages: Marapper believes they live aboard a moving ship and that whoever reaches its control room will command it. On the way they meet other tribes and the legendary Giants, who capture Complain and let him go. They reach the more advanced Forwards, who know the truth: this is a generation ship returning from a colony at Procyon, whose crew was struck by a plague from an alien amino acid in the colony's water; in the 'Catastrophe' the ship's purpose was forgotten, twenty-three generations ago. Complain and the officer Vyann, whom he comes to love, work out that the voyage should have taken only six generations and fear the ship is lost in space. The control room proves wrecked. Then the truth emerges: the ship has been parked in orbit beyond Earth's atmosphere for years; the Giants are ordinary Earth people trying to help, and the Outsiders are Earth observers. A last skirmish sets off the ship's emergency break-up, and its people face a new beginning on Earth.",
+  "readings": "The SFE calls it 'a brilliant treatment' of the Generation Starship theme and of Conceptual Breakthrough: a society trapped in a closed world must break through to the truth of where it is, and the final revelation reverses everything its people believed. Aldiss said the novel was 'directly attributable to Heinlein': Heinlein's 'Common Sense' 'seemed to me such a good story, but bereft of any human feelings', so he imagined a ship whose people had been confined for generations, and gave them emotional depth. Floyd C. Gale found the 'shock ending' abrupt and too unresolved. Reviewers note that the tribe's faith is a degraded psychoanalysis drawn from Freud and Jung. The novel is sceptical about received belief and authority, sombre in its picture of degeneration, and ends on a guarded hope of return.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Aldiss, Brian W\"", "url": "https://sf-encyclopedia.com/entry/aldiss_brian_w" },
+    { "label": "Wikipedia, Non-Stop (novel)", "url": "https://en.wikipedia.org/wiki/Non-Stop_(novel)" },
+    { "label": "marzaat.com, \"Yes, That's Why Aldiss Wrote Non-Stop\" (quoting Aldiss in Locus, August 2000)", "url": "https://marzaat.com/2014/07/17/yes-thats-why-aldiss-wrote-non-stop/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:NonStop.jpg",
+    "edition": "Faber and Faber, London, 1958 (jacket by Peter Curl)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 260 x 389 px), described as '1st edition', source an AbeBooks listing; the article's infobox credits the cover to Peter Curl, and the SFE credits the Faber jacket to Peter Curl and Berthold Wolpe. The file page now carries the name 'Non-Stop (Brian Aldiss novel - cover art).jpg'. Not on Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Common Sense (Robert A. Heinlein, 1941)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "His 'Common Sense' seemed to me such a good story, but bereft of any human feelings.",
+      "source": { "label": "Brian Aldiss, interview in Locus, August 2000, quoted on marzaat.com", "url": "https://marzaat.com/2014/07/17/yes-thats-why-aldiss-wrote-non-stop/", "note": "Aldiss also says the novel is 'directly attributable to Heinlein'. 'Common Sense' (Astounding, October 1941) is the sequel to 'Universe' (Astounding, May 1941; corpus id universe), and the two make up Orphans of the Sky (1963); a reviewer may prefer to point the lead at universe. The Locus page itself refused access (HTTP 403)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE (London: Faber, 1958) and Wikipedia. The magazine story of 1956 is a shorter, earlier work; under the protocol's rule on expansions the novel is dated 1958. The SFE gives no month for Science Fantasy #17. Aldiss's 1959 Hugo nomination as best new author is a career award, left out. Fredric Jameson's essay on the novel in Science Fiction Studies (1973) could not be fetched. The synopsis follows Wikipedia; the remark on the tribe's Freudian faith comes from Duncan Lawie's Slashdot review, seen only in a search summary."
+}

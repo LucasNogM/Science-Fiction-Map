@@ -1,0 +1,73 @@
+{
+  "id": "norstrilia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written as one novel, it first appeared split in two: the first half as \"The Boy Who Bought Old Earth\" (Galaxy, April 1964), revised as the Pyramid paperback The Planet Buyer (New York, 1964), and the second as \"The Store of Heart's Desire\" (If, May 1964), revised as The Underpeople (Pyramid, 1968). The complete text was first published as Norstrilia by Ballantine Books, New York, in 1975, after the author's death; NESFA Press issued a revised text in 1994/1995.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "cordwainer-smith", "name": "Cordwainer Smith", "nameOriginal": null, "born": 1913, "died": 1966, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Hugo Award",
+      "category": "Novel",
+      "year": 1965,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Cordwainer Smith\"", "url": "https://www.sfadb.com/Cordwainer_Smith" },
+      "note": "The nomination went to The Planet Buyer (1964), the first half of the novel; sfadb files it under Norstrilia, and Wikipedia credits it to The Planet Buyer. A reviewer should decide whether it counts for the complete 1975 text."
+    },
+    {
+      "award": "Jupiter Award",
+      "category": "Novel",
+      "year": 1975,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, Jupiter Awards 1975", "url": "https://www.sfadb.com/Jupiter_Awards_1975" },
+      "note": "Nominee for the Ballantine Del Rey edition; sfadb gives the eligibility year as 1974."
+    },
+    {
+      "award": "Seiun Award",
+      "category": "Foreign Novel",
+      "year": 1988,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Cordwainer Smith\"", "url": "https://www.sfadb.com/Cordwainer_Smith" }
+    }
+  ],
+  "synopsis": "Some fifteen thousand years ahead, Old North Australia, Norstrilia, is a dry, rustic planet made the richest in the galaxy by stroon, a longevity drug drawn from diseased giant sheep; to stay simple it kills those who fail its tests of fitness. Rod McBan, heir to the Station of Doom, has unreliable telepathy but survives the Garden of Death. When his embittered former friend, the official called the Onseck, plots his death, Rod follows a forbidden old computer left by an ancestor, corners the stroon market overnight and buys Old Earth itself. Hunted for his fortune, he is shipped to Earth, surgically disguised as a cat-man and paired with the cat-woman C'mell, one of the animal-derived underpeople who serve humanity without rights. Their secret leader, the bird-man E'telekeli, grants Rod and C'mell a lifetime together in a short shared dream, since they cannot marry. In return for most of Rod's money, which will fund the underpeople's cause, E'telekeli and Lord Jestocost repair his telepathy and supply a cure for the Onseck, and Rod goes home to Norstrilia.",
+  "readings": "The SFE calls Norstrilia Smith's 'only genuine sf novel', set in the Instrumentality of Mankind, where stroon keeps Earth's oligarchy in power and the underpeople, animals uplifted into human form and bred into servitude, press a struggle that Smith narrates with 'oceanic sentiment' and never resolves; it notes his attempt to bring a Chinese narrative manner into sf. Alan Brown (Reactor) reads the book as closer to fairy tale and myth than hard SF, set in a far from utopian order of hereditary elites, police surveillance and enslaved underpeople, and dealing with choice, obligation, prejudice, slavery and what makes a person without moralizing; he finds the ending heartwarming, then 'absolutely heartbreaking'. Algis Budrys, reviewing The Planet Buyer in Galaxy, praised Smith's inventiveness and likened his stories to the tesserae of a mosaic.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Smith, Cordwainer\"", "url": "https://sf-encyclopedia.com/entry/smith_cordwainer" },
+    { "label": "Wikipedia, \"Norstrilia\"", "url": "https://en.wikipedia.org/wiki/Norstrilia" },
+    { "label": "Alan Brown, \"Oops, I Just Bought a Planet: Norstrilia by Cordwainer Smith\", Reactor", "url": "https://reactormag.com/oops-i-just-bought-a-planet-norstrilia-by-cordwainer-smith/" },
+    { "label": "Tom Feller, \"Norstrilia by Cordwainer Smith\", EBSCO Research Starters (2019)", "url": "https://ebsco.com/research-starters/literature-and-writing/norstrilia-cordwainer-smith" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Norstrilia.jpg",
+    "edition": "Ballantine Books, New York, 1975 (first complete edition, paperback; cover art by Gray Morrow)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. Nothing found on Wikimedia Commons. The file page itself names neither edition nor artist; the identification rests on the Wikipedia infobox caption (first full-text edition, cover by Gray Morrow, showing C'mell, E'Telekeli and Rod McBan) and the SFE checklist ('Ballantine Books, 1975 ... Gray Morrow'). The infobox ISBN (0-575-04235-4) is a Gollancz one and does not match the image, so the caption deserves a check against the image."
+  },
+  "relationLeads": [
+    {
+      "work": "The Ballad of Lost C'Mell (Cordwainer Smith, 1962)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "[...] in part a sequel to Smith's 1962 short story \"The Ballad of Lost C'Mell\", which features some of the same characters and settings.",
+      "source": { "label": "Wikipedia, \"Norstrilia\"", "url": "https://en.wikipedia.org/wiki/Norstrilia", "note": "Quote joined from the fragments the fetch returned; the opening words of the sentence were not returned." }
+    },
+    {
+      "work": "Journey to the West (Wu Cheng'en, 1592)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[...] heavily influenced by the classic Chinese novel Journey to the West.",
+      "source": { "label": "Wikipedia, \"Norstrilia\"", "url": "https://en.wikipedia.org/wiki/Norstrilia", "note": "Tagged 'citation needed' in the article; the SFE speaks only generally of Smith's attempt to 'translate a Chinese narrative and structural style into his sf writing', without naming this work." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year (complete text 1975), author, title and format agree in the SFE checklist (New York: Ballantine Books, 1975) and Wikipedia. As a novel published in two halves before its complete form, its earliest part is the Galaxy story of April 1964 (a firstPartYear of 1964 if the record uses one). The ending is only partly verified: the sources read confirm the shared dream, the bargain with E'telekeli and Jestocost and Rod's return to Norstrilia, but none details the final pages (Brown says only that they turn 'heartbreaking'), so the synopsis stops at his return. The Locus 1976 poll placed it 9th, below the cut of five, so it is left out. Cordwainer Smith is the pen name of Paul Myron Anthony Linebarger (Baltimore, 11 July 1913 to 6 August 1966)."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "life-and-times-of-michael-k",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a novel, Life & Times of Michael K, in 1983; Wikipedia gives the Ravan Press, Johannesburg, edition of 1983 as the first edition, and the SFE (as quoted by the screening) cites the London edition of Secker and Warburg, also 1983.",
+  "firstEdition": { "publisher": "Ravan Press", "place": "Johannesburg", "year": 1983 },
+  "authors": [
+    { "id": "j-m-coetzee", "name": "J. M. Coetzee", "nameOriginal": null, "born": 1940, "died": null, "country": "ZA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Booker Prize", "category": "Fiction", "year": 1983, "result": "winner", "source": { "label": "Wikipedia, Life & Times of Michael K", "url": "https://en.wikipedia.org/wiki/Life_%26_Times_of_Michael_K" }, "note": "Also stated in Wikipedia, J. M. Coetzee. Not covered by the SFADB, whose Coetzee page lists only a 1983 Philip K. Dick finalist place for Waiting for the Barbarians." }
+  ],
+  "synopsis": "As civil war divides South Africa, Michael K, a gardener with a cleft lip raised in institutions, sets out from Cape Town to take his sick mother to her birthplace, Prince Albert, in a makeshift cart. She dies on the way and he carries her ashes on. Put to forced labour, he reaches an abandoned farm and lives off the land, then starves in the mountains, escapes a labour camp and returns to tend a hidden garden as guerrillas pass. Soldiers find him delirious; in a Cape Town camp he refuses food and slips away. He ends in his mother's old room, imagining water drawn from the earth with a spoon: that is how 'one can live'.",
+  "readings": "Wikipedia's themes section (uncited) reads the novel as a meditation on human worth and freedom under a state at war: K, who believes a man 'must live so that he leaves no trace', answers confinement with passive resistance, refusing food, and his 'CM' label ties the fable to apartheid. It closes not on defeat but on a minimal image of how 'one can live'.",
+  "contentSources": [
+    { "label": "Wikipedia, Life & Times of Michael K", "url": "https://en.wikipedia.org/wiki/Life_%26_Times_of_Michael_K" },
+    { "label": "Wikipedia, J. M. Coetzee", "url": "https://en.wikipedia.org/wiki/J._M._Coetzee", "note": "Used in place of the SFE entry, which could not be reached (connection reset on every attempt)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Coetzee_Life%26TimesOfMichaelK(1st_edition).jpg",
+    "edition": "Ravan Press, Johannesburg, 1983",
+    "isFirstEdition": true,
+    "notes": "Non-free cover on English Wikipedia (fair use), described as the Ravan Press Johannesburg 1983 first edition; cover artist Marcus Wilson-Smith. Not on Commons, which hosts free files only. If the Secker and Warburg London edition proves to be the earlier one, this is the first South African edition instead."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry 'Coetzee, J M' could not be read (connection reset on every attempt); the author's Wikipedia page stood in for it. Doubt on the first edition: Wikipedia names Ravan Press, Johannesburg, 1983 (and its cover caption calls it the 'first South African edition'), while the screening's SFE note cites Secker and Warburg, London, 1983; the sources read do not say which came first. Coetzee has been an Australian citizen since 2006; country kept as ZA, the country he is chiefly associated with."
+}

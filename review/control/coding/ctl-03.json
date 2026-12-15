@@ -1,0 +1,344 @@
+{
+  "coder": "ctl-03",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "three to conquer|russell",
+      "title": "Three to Conquer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Three to Conquer\"", "url": "https://en.wikipedia.org/wiki/Three_to_Conquer" },
+        { "label": "SFE, entry \"Russell, Eric Frank\"", "url": "https://sf-encyclopedia.com/entry/russell_eric_frank" }
+      ],
+      "notes": "Parasitic-alien takeover thriller in the Puppet Masters line with a lone telepath hunter; horizon stays 0 because neither page gives the ending and a search for a plot summary or review found none."
+    },
+    {
+      "key": "rogue dragon|davidson",
+      "title": "Rogue Dragon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "deep-time", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Davidson, Avram\"", "url": "https://sf-encyclopedia.com/entry/davidson_avram" },
+        { "label": "Worlds Without End, \"Rogue Dragon\" (no Wikipedia article exists)", "url": "https://worldswithoutend.com/novel.asp?id=835" }
+      ],
+      "notes": "Far-future tourist Earth where off-world aristocrats hunt dragons the alien Kar-Chee left behind, amid a revolt against the star-world rulers; the dragons are alien beasts, not magic, so in; horizon stays 0 because a search found only catalogue blurbs and the one full-text page refused access."
+    },
+    {
+      "key": "year of the quiet sun|tucker",
+      "title": "The Year of the Quiet Sun",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Year of the Quiet Sun\"", "url": "https://en.wikipedia.org/wiki/The_Year_of_the_Quiet_Sun" }
+      ],
+      "notes": "Foreknowledge from the time-travel project steers the president into war and racial civil war; novum −1 rather than −2 since the device is a tool whose misuse dooms the nation, and horizon −1 since survivors remain though Chaney is stranded and feared."
+    },
+    {
+      "key": "inferno|niven",
+      "title": "Inferno",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Dante's Hell as a real supernatural afterlife; the hero's high-tech 'Infernoland' theory is refuted",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Inferno (Niven and Pournelle novel)\"", "url": "https://en.wikipedia.org/wiki/Inferno_(Niven_and_Pournelle_novel)" }
+      ],
+      "notes": "Considered supernatural-frame boundary, but the scientific explanation is only a rationalization the novel overturns, so no novum stands."
+    },
+    {
+      "key": "mockingbird|tevis",
+      "title": "Mockingbird",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mockingbird (Tevis novel)\"", "url": "https://en.wikipedia.org/wiki/Mockingbird_(Tevis_novel)" }
+      ],
+      "notes": "Novum −1 rather than −2: the drug-and-TV pacification is a threat, but the android Spofforth is a sympathetic, death-seeking figure."
+    },
+    {
+      "key": "remaking of sigmund freud|malzberg",
+      "title": "The Remaking of Sigmund Freud",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "alien-contact", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Malzberg, Barry N\" (no Wikipedia article exists)", "url": "https://sf-encyclopedia.com/entry/malzberg_barry_n" }
+      ],
+      "notes": "Freud technologically reincarnated fails Emily Dickinson and unravels before aliens he cannot reach; artificial-life is the nearest code for the reincarnation (mind-uploading the alternative), and horizon −1 rests on that breakdown since the pages give no fuller ending."
+    },
+    {
+      "key": "tehanu|guin",
+      "title": "Tehanu: The Last Book of Earthsea",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Earthsea secondary world with magic and dragons",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Tehanu\"", "url": "https://en.wikipedia.org/wiki/Tehanu" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "holy fire|sterling",
+      "title": "Holy Fire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Holy Fire (novel)\"", "url": "https://en.wikipedia.org/wiki/Holy_Fire_(novel)" },
+        { "label": "SFE, entry \"Sterling, Bruce\"", "url": "https://sf-encyclopedia.com/entry/sterling_bruce" },
+        { "label": "Kirkus Reviews, \"Holy Fire\"", "url": "https://www.kirkusreviews.com/book-reviews/bruce-sterling/holy-fire/" }
+      ],
+      "notes": "A 90-something medical economist rejuvenated into 'Maya' joins Prague's bohemia in a 2095 of free necessities run by rejuvenated 'post-humans'; society 0 between the benign and the gerontocratic readings, and horizon stays 0 because neither the review nor a search gave the ending."
+    },
+    {
+      "key": "calculating god|sawyer",
+      "title": "Calculating God",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Calculating God\"", "url": "https://en.wikipedia.org/wiki/Calculating_God" }
+      ],
+      "notes": "Friendly first contact turned into a science-versus-faith debate ending in evidence of a designing intelligence; horizon +1 because the cosmos is saved and renewed while the narrator is dying; critics split on whether the book endorses intelligent design."
+    },
+    {
+      "key": "light music|goonan",
+      "title": "Light Music",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [
+        "nanotechnology: molecular machines that remake bodies, matter and cities (here 'bionan'); no code covers nanotech as such, so biological-alteration is the nearest for its effect on humans"
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Kathleen Ann Goonan\" (no article for the novel; SFE refused connections)", "url": "https://en.wikipedia.org/wiki/Kathleen_Ann_Goonan" },
+        { "label": "Kirkus Reviews, \"Light Music\"", "url": "https://www.kirkusreviews.com/book-reviews/kathleen-ann-goonan/light-music/" },
+        { "label": "Infinity Plus, review of \"Light Music\"", "url": "https://infinityplus.co.uk/nonfiction/lightmusic.htm" }
+      ],
+      "notes": "The sentient Crescent City readies to fly to the source of the Signal toward humanity's next evolutionary stage; the reviews give that resolution's direction, not its details, so horizon +1 rather than +2."
+    },
+    {
+      "key": "accidental time machine|haldeman",
+      "title": "The Accidental Time Machine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Accidental Time Machine\"", "url": "https://en.wikipedia.org/wiki/The_Accidental_Time_Machine" }
+      ],
+      "notes": "Forward-only leaps through a technophobic theocracy and a complacent AI-run future, warning how readily people submit to authority; ends with the couple settled in 1898, founding the line that leads to Marsh."
+    },
+    {
+      "key": "native star|hobson",
+      "title": "The Native Star",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: 1876 America with witches, warlocks and commercial magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Native Star\"", "url": "https://en.wikipedia.org/wiki/The_Native_Star" }
+      ],
+      "notes": "Steampunk touches (a biomechanical flying machine) are ornamental next to the magic."
+    },
+    {
+      "key": "warbound|correia",
+      "title": "Warbound",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate 1930s where magical abilities appeared in 1849",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Larry Correia\" (Grimnoir Chronicles; no article for the novel)", "url": "https://en.wikipedia.org/wiki/Larry_Correia" }
+      ],
+      "notes": "Third Grimnoir Chronicles book; the page reads the series as alternate-history fantasy and gives the powers no scientific frame."
+    },
+    {
+      "key": "six wakes|lafferty",
+      "title": "Six Wakes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Six Wakes\"", "url": "https://en.wikipedia.org/wiki/Six_Wakes" },
+        { "label": "SFE, entry \"Lafferty, Mur\"", "url": "https://sf-encyclopedia.com/entry/lafferty_mur" },
+        { "label": "Lightspeed, review column (February 2017)", "url": "https://www.lightspeedmagazine.com/?p=18600" },
+        { "label": "Reactor, review of \"Six Wakes\"", "url": "https://reactormag.com/six-wakes-mur-lafferty-the-best-locked-room-mystery-in-space-youll-read-all-year/" }
+      ],
+      "notes": "Locked-room mystery among re-cloned convict crew on a colony ship; kept in rather than mystery boundary because the cloning premise is what the mystery turns on; horizon stays 0 since no page read gives the ending (Lightspeed only calls it 'too neat')."
+    },
+    {
+      "key": "master of djinn|clark",
+      "title": "A Master of Djinn",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate 1912 Cairo where a mystic's portal brought back magic and djinn",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Master of Djinn\"", "url": "https://en.wikipedia.org/wiki/A_Master_of_Djinn" }
+      ],
+      "notes": "Steampunk machinery is present but the marvels are supernatural, with no scientific frame for the portal."
+    },
+    {
+      "key": "sorceress comes to call|kingfisher",
+      "title": "A Sorceress Comes to Call",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Gothic fairy-tale retelling with sorcery, body possession and ghosts",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Sorceress Comes to Call\"", "url": "https://en.wikipedia.org/wiki/A_Sorceress_Comes_to_Call" }
+      ],
+      "notes": ""
+    }
+  ]
+}

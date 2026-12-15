@@ -1,0 +1,198 @@
+{
+  "coder": "ctx-27 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-twenty-second-century",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Caste has no code: race-racism names racial hierarchies and inequality-class names class division and exploitation, but neither mentions hereditary status orders such as caste, which Indian utopias like this one set out to abolish. Proposal: widen inequality-class to include caste and other hereditary status hierarchies (coded here as inequality-class)."
+      ],
+      "notes": "Ending unknown: no source says whether Vishvabandhu returns to his own time, so horizon is kept at 0, although a utopia offered as attainable would otherwise suggest +2. The long sleep is the conventional Bellamy device; the society develops the utopia in Indian terms (no religion or caste, national ownership, one common language, science at its peak), Bahl's blend of Gandhian nationalism, Buddhism and communism."
+    },
+    {
+      "id": "bonku-babus-friend",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "human-nature", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No code fits the story's main concern, dignity and self-respect against humiliation and bullying: empathy, human-nature and otherness each catch only part of it. Proposal: add a question code such as 'dignity-humiliation' (self-respect, humiliation and the standing of the weak in a group), or widen empathy to include cruelty and humiliation."
+      ],
+      "notes": "Ang is a benevolent visitor of the familiar kind (alien-contact, conventional; his telepathy is part of the same element). The kindly alien who respects Bonku is set against his mocking neighbours, hence otherness, empathy and humankind judged from a non-human vantage. Novum +1 and horizon +1 are the conservative choices; +2 is defensible for the clear personal triumph at the end."
+    },
+    {
+      "id": "patalghar",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The synopsis follows the 2003 film, and no source summarizes the novel, so its ending is unconfirmed and horizon is kept at 0 (+1 if it ends as the film does, with the machine recovered and Vik taken home). Scientific-responsibility for Aghor's sleep machine hidden from a thief and a gang, a choice to withhold an invention; central weight held with low confidence. Gate 1 kept in, but the SFE says Shirshendu's kalpabigyan often mixes the supernatural with fantasy: if the novel has ghosts, science-fantasy is the likelier kind."
+    },
+    {
+      "id": "philippine-speculative-fiction",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "art-culture", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "An anthology whose stories share no speculative element, and whose contents the sources give only as titles, cannot be coded honestly with the novum codes. Proposal: add a protocol rule, or a placeholder novum such as 'mixed-speculative', for mixed anthologies of the fantastic, instead of forcing the nearest code."
+      ],
+      "notes": "The sources give only titles for volume 1; the stories readers single out (Alfar's 'The Kite of Stars', Khavn's 'The Family That Eats Soil', Lee's 'Instructions on How to Disappear') read as fantasy or fable, and Ocampo's sf, science-fantasy and steampunk examples come from later volumes. Alien-worlds (invented secondary worlds) is a low-confidence placeholder, and the questions come from the editors' manifesto (identity, nationhood, a literature of wonder). Kept as a boundary case of the 'other' kind, a mixed anthology in which sf is one strand; a reviewer may judge volume 1 out."
+    },
+    {
+      "id": "a-voyage-to-the-moon-tucker",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "organized-science", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in: the SFE calls it 'true sf' with much scientific speculation, so the Archipelago satire does not make it a boundary case. Space-travel develops for lunarium, the first antigravitic metal, and the sealed copper vessel with stored air; Morosofia's customs and its theorizing doctors and philosophers are satirized, while Okalbia, with voluntary birth control, is a straight utopia. Society 0 balances absurd Morosofia against utopian Okalbia; horizon 0 for Atterley's return, disbelieved and resolved never to travel again."
+    },
+    {
+      "id": "the-lifted-veil",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in, with the SFE: the prescience and telepathy follow an illness, and Meunier's revival of the dead maid is a scientific blood transfusion (artificial-life, reanimation); the Victorian horror reading (Helms, Ewing) makes a horror boundary arguable. Novum -1: the powers are an unwanted gift that disgusts and isolates Latimer rather than a menace to others. Horizon -2: he dies alone, as he foresaw."
+    },
+    {
+      "id": "caesars-column",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society develops the plutocratic future New York as a dystopian reply to Bellamy; future-war for the Brotherhood's uprising with airships and dynamite bullets. Race-racism 1 records the debated anti-Semitic depiction of the oligarchs (Pollack, Saxton). Horizon -1: New York ends in a bloodbath and flames, and only the escape of the two couples to Uganda leaves a faint hope."
+    },
+    {
+      "id": "when-the-sleeper-wakes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society subverts: Wells turns the sleeper-wakes device of utopian fiction into a class-divided dystopian megacity (develops is arguable); the long sleep itself is the conventional vehicle. Heroism-leadership for the cult of the Sleeper and Ostrog's betrayed revolution; media-consumerism for the babble machines and pleasure cities. Horizon 0: Graham crashes attacking Ostrog's aeroplane, and the sources leave the revolt and his fate unresolved."
+    },
+    {
+      "id": "the-food-of-the-gods",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration for Herakleophorbia, a food that enlarges body and mind, breeding giant vermin and a race of forty-foot giants. Novum +1: the careless farm unleashes giant wasps and rats, but the book sides with the giants and with growth, Wells's 'change of scale in human affairs'. Society -1 for the fearful little people and Caterham's repression; horizon 0 because the giants' struggle is left in the balance (SFE)."
+    },
+    {
+      "id": "in-the-days-of-the-comet",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "human-nature", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "New-physics for the comet whose green vapour remakes human personality: a cosmic event that transforms rather than destroys, so not natural-catastrophe; biological-alteration was considered for the change of minds but would code the same element twice. Society +1 rather than +2: the post-Change utopia is offered as a model but only sketched, after a long picture of the wretched class order and the drift to war. Love-desire for Leadford's jealousy and the scandalous ending of 'lovers in a world of lovers'."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "coder": "ctx-43 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "natural-histories",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by what recurs: a catalogue of inventions sold by NATCA's salesman Simpson and devised by experimenters (organized-science), with the Torec sensation player and the Versamina pain-to-pleasure drug (social-engineering) and the Mimete duplicator and the designing of Man (artificial-life) singled out. The tone is ironic throughout, so satirizes could be argued for the main mode; develops kept because the sources read stress the ethical questions. Horizon 0 (conservative): several stories end badly for their inventors or users (Versamina, Torec), but the collection gives no overall forecast."
+    },
+    {
+      "id": "tales-of-the-floating-castle",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary kept as other: a Meiji political adventure novel in the Verne manner whose only speculative element is the new-type warships carrying a private war against Dutch and British colonial forces; future-war coded for the warships and the imagined war (extraordinary-invention would be the alternative, not both), conventional because the sources show no reworking of the idea. The colonial question cuts two ways: the SFE stresses liberation of south-east Asian kingdoms from white rule, while Zhou Yanjun's abstract (Bunka kōshō 8, 2018) frames the young idealists' aim as enlarging Japan's territory, in the mood of southward expansion. The ending and last chapters are not in any source read, so horizon is 0."
+    },
+    {
+      "id": "minus-zero",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops rather than conventional: the closed loop between the 1945 air raid, 1963 and 1932 is praised for the solidity of its construction ('the pinnacle of time SF'), though some Naoki judges found the premise not new. History-civilization for the detailed prewar Tokyo the hero lives in while waiting for the war he knows is coming. The outcome rests only on a search summary of the SFE (the hero marrying his own daughter, the basis for family-reproduction), unverified, so horizon is kept at 0; the time machine is a neutral device."
+    },
+    {
+      "id": "what-the-maid-saw",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Telepathy turned from the superman convention into a probe of ordinary households, hence develops (conventional is the cautious alternative). The hidden thoughts Nanase hears expose the rifts and ugliness inside families: society 0 because the households are ordinary and the decay private, though -1 could be argued; the power is a lens, neither threat nor promise. The ending (she leaves service at twenty, her story continuing in the trilogy) is open."
+    },
+    {
+      "id": "kirikirijin",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary satire agreed: the independent village, with its dialect as national language, gold standard and parliament in a bus, serves a comic satire of Japan and its central state. The brain-death transplants are one of the village's cards, not a separate novum (transplant medicine existed; it was the law in Japan that forbade it), so no biological-alteration code. Kirikiri is shown as a sympathetic, self-sufficient alternative to Japan (society +1, though the self-caricature Odashima notes could argue 0), and its collapse on the second day gives horizon -1; how it collapses is not in the sources."
+    },
+    {
+      "id": "tokyo-blackout",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the impenetrable 30-km cloud, a vast object of unknown makers judged at the end to be probably an automated alien observation probe; alien-contact is secondary, since the makers never appear. Developed as a 'simulation novel' of what losing the capital, government and media does to Japan, with the governors' provisional authority (collective-response) and US and Soviet pressure on a leaderless country (nation-nationalism). The cloud is a threat that cuts off the capital and fires on aircraft, but an indifferent observer rather than an invader: novum -1. It vanishes and the crisis passes, but the fate of those inside is not in the sources: horizon 0, +1 arguable."
+    },
+    {
+      "id": "the-lion-that-eats-the-crescent-moon",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "collective-minds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary fabulation agreed: a pilgrimage fable built on Buddhist and Hindu cosmology that borrows the multiverse (the SFE's term) and the merging of two men across time into one being, Ashvin (collective-minds, secondary). Identity is central because the quest ends with Ashvin learning what he himself is; cosmic-meaning kept at 2 (conservative) though the Mount Sumeru cosmology could make it central; evolution-transcendence is tentative, resting on the spiral and the nautilus fossil. The ending is known only as that self-knowledge, without its content, so horizon 0."
+    },
+    {
+      "id": "venus-city",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "simulated-reality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from Taillandier (Arts 7:60, 2018), which gives the full plot: in a near-future Pax Japonica, xenophobic toward migrants from a collapsed West, office worker Sakiko enters the virtual district Venus City as a Caucasian young man while her white American boss is forced in as a doll-like Japanese girl; they defeat a plot to make users take the virtual district for reality, whose leader proves to be the materialized wish of its ten million users. Its reversal of cyberpunk's techno-Orientalist gender and racial roles could support subverts for the main mode; Posadas reads the ending as restoring the status quo, so novum 0 (the city both frees and abuses) and horizon 0; society -1 for the anti-immigrant, isolationist hegemon."
+    },
+    {
+      "id": "the-empire-of-corpses",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "alternate-history", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Frankenstein's reanimation turned into the industrial base of a nineteenth century that diverged from ours (alternate-history in the steampunk-pastiche manner, conventional); the analytical engine that learns corpse language and starts turning all life into corpses is the third element. Central is whether souls and will belong to humans alone (The One's thesis that will is an illusion made by a parasitic bacterium; Watson losing his will, Friday gaining one). Society -1 for an imperial order run on corpse labour and secret agencies; novum -1 because the technique threatens all life before Hadaly stops it; horizon 0, as the close trades Watson's will for Friday's."
+    },
+    {
+      "id": "ideal-village",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "environmental-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A dream-framed communist utopia of Korea in 2023 (no money, no formal government, no illness), partly modelled on Bellamy's Looking Backward, hence conventional; environmental-engineering for the electrification that frees the country from pollution, with electric cars. Inequality-class rests on Park's 'anti-capitalist' reading and labor-automation on the title of Eom and Mo's study of its labour issues (not read). The colonial ban is reception only, so colonialism-empire is not coded. Society and novum +2 for a utopia offered as a model; the dreamer, the course of the story and its ending are not in any source read, so horizon is 0."
+    }
+  ]
+}

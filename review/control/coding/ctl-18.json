@@ -1,0 +1,341 @@
+{
+  "coder": "ctl-18",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "dune world|herbert",
+      "title": "Dune World",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dune (novel)\"", "url": "https://en.wikipedia.org/wiki/Dune_(novel)" },
+        { "label": "SFE, entry \"Herbert, Frank\"", "url": "https://sf-encyclopedia.com/entry/herbert_frank" }
+      ],
+      "notes": "The 1963-1964 Analog serial that became Book One of Dune (the fall of House Atreides and Paul and Jessica's flight to the Fremen); it stops mid-story with revenge and Paul's foreseen jihad still ahead, so the horizon stays at 0."
+    },
+    {
+      "key": "past master|lafferty",
+      "title": "Past Master",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Past Master (novel)\"", "url": "https://en.wikipedia.org/wiki/Past_Master_(novel)" },
+        { "label": "SFE, entry \"Lafferty, R A\"", "url": "https://sf-encyclopedia.com/entry/lafferty_r_a" }
+      ],
+      "notes": "Thomas More, taken from 1535 to the hollow colony utopia of Astrobe, is martyred again and the Dream collapses into a freer, imperfect world ('We hope'); the hollow utopia is kept at -1 rather than -2 since SFE says it is drawn 'without the normal derision', and its Lafferty marvels (Ouden, the reviving Adam) were weighed against a science-fantasy boundary but the frame is time travel to a colony world."
+    },
+    {
+      "key": "time enough for love|heinlein",
+      "title": "Time Enough for Love",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Time Enough for Love\"", "url": "https://en.wikipedia.org/wiki/Time_Enough_for_Love" }
+      ],
+      "notes": "The 2,000-year-old Lazarus Long, weary of life, is kept going by telling tales and recovers his zest; he travels back to 1916, is fatally wounded in France and rescued at the last moment by his later-life family, read as hopeful; society kept at 0 since the frontier worlds are a setting more than a model."
+    },
+    {
+      "key": "sword of the demon|lupoff",
+      "title": "Sword of the Demon",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Japanese-myth world of gods, demons and an enchanted sword",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Lupoff, Richard A\"", "url": "https://sf-encyclopedia.com/entry/lupoff_richard_a" },
+        { "label": "EBSCO Research Starters, \"Sword of the Demon by Richard A. Lupoff\"", "url": "https://www.ebsco.com/research-starters/literature-and-writing/sword-demon-richard-lupoff" }
+      ],
+      "notes": "No Wikipedia article exists; SFE calls it 'based and styled on Japanese mythology' and EBSCO classes it 'Fantasy: magical world', with no speculative frame."
+    },
+    {
+      "key": "moreta|mccaffrey",
+      "title": "Moreta: Dragonlady of Pern",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "pandemic", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Moreta: Dragonlady of Pern\"", "url": "https://en.wikipedia.org/wiki/Moreta:_Dragonlady_of_Pern" }
+      ],
+      "notes": "Boundary as the corpus screening found: Pern's telepathic, teleporting and time-jumping dragons read as fantasy over a colony-world frame; a plague is beaten by quarantine, serum and a vaccination drive, but Moreta and her dragon die going between, so hopeful at a cost."
+    },
+    {
+      "key": "fire in the sun|effinger",
+      "title": "A Fire in the Sun",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Fire in the Sun\"", "url": "https://en.wikipedia.org/wiki/A_Fire_in_the_Sun" },
+        { "label": "Steven H. Silver, review of \"A Fire in the Sun\"", "url": "https://stevenhsilver.com/fire.html" }
+      ],
+      "notes": "Cyberpunk in a decadent 23rd-century Muslim city of plug-in personality modules, where Marid Audran, now Friedlander Bey's man in a corrupt police, hunts an organ-taking killer and searches for his roots; SFE refused connections (429) and neither the stub nor the review gives the ending, so the horizon stays at 0."
+    },
+    {
+      "key": "brittle innings|bishop",
+      "title": "Brittle Innings",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Brittle Innings\"", "url": "https://en.wikipedia.org/wiki/Brittle_Innings" },
+        { "label": "SFE, entry \"Bishop, Michael\"", "url": "https://sf-encyclopedia.com/entry/bishop_michael" },
+        { "label": "Baseball Continuum, review of \"Brittle Innings\"", "url": "https://baseballcontinuum.com/2013/10/23/bizarre-baseball-culture-book-review-brittle-innings/" }
+      ],
+      "notes": "A mute teenage ballplayer in the segregated wartime South rooms with Frankenstein's creature, alive 150 years later; kept in because SFE reads it as a 'Gothic SF frame' sequel to Frankenstein (it won the Locus fantasy award), and no page read gives the ending, so the horizon stays at 0."
+    },
+    {
+      "key": "death of the necromancer|wells",
+      "title": "The Death of the Necromancer",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world (Ile-Rien) with sorcery and necromancy",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Death of the Necromancer\"", "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Necromancer" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "quantum rose|asaro",
+      "title": "The Quantum Rose",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Quantum Rose\"", "url": "https://en.wikipedia.org/wiki/The_Quantum_Rose" },
+        { "label": "SFE, entry \"Asaro, Catherine\"", "url": "https://sf-encyclopedia.com/entry/asaro_catherine" },
+        { "label": "SFFaudio, review of \"The Quantum Rose\"", "url": "https://www.sffaudio.com/?p=270" }
+      ],
+      "notes": "A Beauty and the Beast romance on poor and occupied lost colonies of the Skolian space opera, built as an allegory of quantum scattering theory; the romance resolves at midpoint but no page read says how the nonviolent campaign against the occupation of Lyshriol ends, so the horizon stays at 0."
+    },
+    {
+      "key": "learning the world|macleod",
+      "title": "Learning the World",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Learning the World\"", "url": "https://en.wikipedia.org/wiki/Learning_the_World" },
+        { "label": "Strange Horizons, \"Two Views: Learning the World by Ken MacLeod\"", "url": "https://strangehorizons.com/non-fiction/reviews/two-views-learning-the-world-by-ken-macleod/" }
+      ],
+      "notes": "First contact told from both sides, a factional generation ship eager to colonise and a winged people with a slave caste who are 'merely us'; SFE refused connections (429) and neither page gives how contact resolves, so the horizon stays at 0."
+    },
+    {
+      "key": "finch|vandermeer",
+      "title": "Finch",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Finch (novel)\"", "url": "https://en.wikipedia.org/wiki/Finch_(novel)" },
+        { "label": "Strange Horizons, review of \"Finch\"", "url": "https://strangehorizons.com/non-fiction/reviews/finch-by-jeff-vandermeer/" }
+      ],
+      "notes": "New Weird noir in the secondary-world city of Ambergris, ruled by fungal gray caps through spore surveillance, memory bulbs and drug mushrooms; Wikipedia files it as fantasy, but its marvels are biotech rather than magic, hence weird not out; the review gives no outcome beyond a mystery that 'will change Ambergris forever', so the horizon stays at 0."
+    },
+    {
+      "key": "ironskin|connolly",
+      "title": "Ironskin",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: fey curse in an alternate England after a war with the fey",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Tina Connolly\"", "url": "https://en.wikipedia.org/wiki/Tina_Connolly" },
+        { "label": "Tor Publishing Group, \"Ironskin\"", "url": "https://torpublishinggroup.com/?p=6493" }
+      ],
+      "notes": "No Wikipedia article or SFE entry on the novel; the description comes from search results (Tor, Fantasy Literature): a Jane Eyre variant where an iron mask holds back a fey curse."
+    },
+    {
+      "key": "borderline|baker",
+      "title": "Borderline",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: urban fantasy of the Fey and their human echoes",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Borderline (novel)\"", "url": "https://en.wikipedia.org/wiki/Borderline_(novel)" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "middlegame|mcguire",
+      "title": "Middlegame",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alchemists make twins who embody cosmic doctrines of language and mathematics",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Middlegame\"", "url": "https://en.wikipedia.org/wiki/Middlegame" }
+      ],
+      "notes": "Wikipedia calls it 'science fantasy/horror', but its marvels, the time resets included, flow from alchemy and an embodied cosmic Doctrine, not a speculative frame; it won the Locus fantasy award."
+    },
+    {
+      "key": "translation state|leckie",
+      "title": "Translation State",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Translation State\"", "url": "https://en.wikipedia.org/wiki/Translation_State" }
+      ],
+      "notes": "Presger Translators, built by aliens from dissected humans, and an adoptee who descends from one face a treaty hearing on who is legally human; both are ruled human and choose to merge as one being in two bodies, read as hopeful at a cost (+1 rather than +2)."
+    }
+  ]
+}

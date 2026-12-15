@@ -1,0 +1,33 @@
+{
+  "id": "the-wanderer",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a paperback original by Ballantine Books, New York, in 1964 (cover by Richard Powers), without prior magazine or hardcover publication. The first hardcover editions followed in the UK (Dennis Dobson, 1967) and the US (Walker, 1969).",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1964 },
+  "authors": [
+    { "id": "fritz-leiber", "name": "Fritz Leiber", "nameOriginal": null, "born": 1910, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1965, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Fritz Leiber", "url": "https://www.sfadb.com/Fritz_Leiber" } }
+  ],
+  "synopsis": "A few years after 1964, at the end of a total lunar eclipse, a strange planet slips out of hyperspace next to the Moon; marked in purple and gold, it is soon called the Wanderer. Within days it swallows the Moon, and its tides bring tsunamis, earthquakes and eruptions that kill vast numbers on Earth, while flying saucers appear to ease the damage. The story moves among many viewpoints, from saucer enthusiasts stranded in California to astronaut Don Merriam on the Moon. Paul Hagbolt is carried aboard a saucer with his girlfriend's cat and meets Tigerishka, a huge telepathic feline who first despises him as a 'monkey' and later becomes his lover. She explains that her immortal, planet-building people are rebels fleeing their civilization's police and have stopped to refuel on the Moon's matter. A grey rival world, the Stranger, arrives; Paul and Don, rescued from the shattered Moon, testify at the Wanderer's trial, which goes badly. Tigerishka sets the two men down near Earth in Don's ship and keeps the cat; in a final battle both planets disappear. Earth is left without its Moon, and Don's ship lands.",
+  "readings": "The SFE entry calls the novel Leiber's 'most ambitious sf work', a long catastrophe novel whose 'mosaic narrative technique', showing events through many viewpoints, anticipated the disaster technothrillers of the 1970s and after. Contemporary reviews divided over that structure: P. Schuyler Miller (Analog, 1964) valued its mood over its plot and predicted it would become a classic, while Avram Davidson (F&SF, 1964) thought its impact scattered 'like buckshot'. Stuart Carter (Infinity Plus, 2000) found the planet 'apparently indifferent' to the death it causes and compared Leiber's universe to Stapledon's 'in its scale and apparent pessimism', the closing pages leaving 'an Earth at once insignificant and oddly blessed'. The attitude is awed rather than despairing: humanity is small before an indifferent cosmos, yet survives. James Nicoll (2017) judged it a promising premise that falls short.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Leiber, Fritz\"", "url": "https://sf-encyclopedia.com/entry/leiber_fritz", "note": "Bibliography: New York: Ballantine Books, 1964, pb, cover Richard Powers; 'most ambitious sf work'; mosaic narrative technique; Leiber born 1910, died 1992." },
+    { "label": "Wikipedia (en), \"The Wanderer (Leiber novel)\"", "url": "https://en.wikipedia.org/wiki/The_Wanderer_(Leiber_novel)", "note": "Plot; publication history; reviews by Miller (Analog, November 1964), Davidson (F&SF, August 1964) and Nicoll (2017)." },
+    { "label": "Stuart Carter, review of The Wanderer, Infinity Plus, 26 August 2000", "url": "https://infinityplus.co.uk/nonfiction/wanderer.htm" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Wanderer1st.jpg",
+    "edition": "Ballantine Books, New York, 1964, paperback original (cover by Richard Powers)",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, used in the infobox with the caption 'Cover of first edition (paperback)'; the file page credits no artist (SFE credits the cover to Richard Powers). Nothing on Wikimedia Commons. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Ballantine Books, 1964) and Wikipedia (Ballantine, 1964, paperback); a Hugo run-through found by search dates publication to February 1964. Carter's comparison with Olaf Stapledon is a comparison of scale and mood, not a stated relation, so it is not recorded as a lead. The scholarly literature on this novel is thin; the readings rest on SFE and reviews."
+}

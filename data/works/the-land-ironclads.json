@@ -1,0 +1,101 @@
+{
+  "id": "the-land-ironclads",
+  "titles": {
+    "main": "The Land Ironclads",
+    "pt": "Os encouraçados sobre a terra",
+    "es": "Los acorazados terrestres"
+  },
+  "authors": [
+    "h-g-wells"
+  ],
+  "year": 1903,
+  "format": "short-story",
+  "language": "en",
+  "country": "GB",
+  "traditions": [
+    "anglophone"
+  ],
+  "movements": [
+    "future-war-fiction"
+  ],
+  "venue": "magazine",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 0,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 2,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "SFE counts it among Wells's \"three of his most famous\" stories for anticipating \"the devastating effect of tanks\", thirteen years early; Wells later claimed a share in the tank's invention (The Wellsian). In print since 1903 through The Short Stories of H. G. Wells (1927). No list names the story. Innovation, reach and tradition standing at 2.",
+      "es": "La SFE lo cuenta entre los “tres más famosos” cuentos de Wells por anticipar “el efecto devastador de los tanques”, con trece años de antelación; Wells reclamó más tarde una parte en la invención del tanque (The Wellsian). Impreso sin interrupción desde 1903, también en The Short Stories of H. G. Wells (1927). Ninguna lista nombra el cuento. Innovación, alcance y posición en su tradición en 2.",
+      "esFrom": "a7eb32c2",
+      "pt": "A SFE o conta entre “três de seus mais famosos” contos de Wells, por antecipar “o efeito devastador dos tanques”, treze anos antes; Wells mais tarde reivindicou uma parte na invenção do tanque (The Wellsian). Em catálogo desde 1903, por meio de The Short Stories of H. G. Wells (1927). Nenhuma lista menciona o conto. Inovação, alcance e posição na tradição em 2.",
+      "ptFrom": "a7eb32c2"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"",
+        "url": "https://sf-encyclopedia.com/entry/wells_h_g"
+      },
+      {
+        "label": "The Wellsian, article on Wells and the tank",
+        "url": "https://thewellsian.awh.durham.ac.uk/ojs/index.php/Wellsian/article/view/21/18"
+      },
+      {
+        "label": "SFADB, H. G. Wells citations",
+        "url": "https://www.sfadb.com/H_G_Wells_Citations",
+        "note": "No citation for the story itself."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "future-war",
+      "mode": "develops",
+      "description": {
+        "en": "The engineers of an army of townsmen build land ironclads, huge steam-driven armoured machines on pedrail wheels with riflemen in cabins, which cross the trenches at dawn and, thirteen of them, capture a whole army of horsemen and riflemen while losing only one.",
+        "es": "Los ingenieros de un ejército de gente de ciudad construyen acorazados terrestres, enormes máquinas blindadas movidas por vapor, sobre ruedas pedrail y con fusileros en cabinas, que cruzan las trincheras al amanecer y, siendo solo trece, capturan a todo un ejército de jinetes y fusileros perdiendo únicamente uno.",
+        "esFrom": "74e23c3f",
+        "pt": "Os engenheiros de um exército de homens da cidade constroem encouraçados terrestres, enormes máquinas blindadas movidas a vapor, sobre rodas pedrail, com atiradores em cabines, que atravessam as trincheiras ao amanhecer e, em número de treze, capturam um exército inteiro de cavaleiros e atiradores, perdendo apenas um.",
+        "ptFrom": "74e23c3f"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "war-violence",
+      "weight": 3
+    },
+    {
+      "code": "technology-progress",
+      "weight": 2
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": 0,
+    "horizon": 0,
+    "ambivalent": false,
+    "note": {
+      "en": "The two unnamed armies are not examined as societies (0). The land ironclads are shown as a decisive tool of war, neither celebrated nor dreaded, while the captured correspondent grudgingly finds their young engineers 'not altogether degraded below the level of a man' (0); the story stops with the battle won, so the horizon stays open (0).",
+      "es": "Los dos ejércitos sin nombre no se examinan como sociedades (0). Los acorazados terrestres se muestran como un instrumento decisivo de guerra, ni celebrado ni temido, mientras que el corresponsal capturado admite a regañadientes que sus jóvenes ingenieros no están “del todo degradados por debajo del nivel de un hombre” (0); el cuento se detiene con la batalla ganada, de modo que el horizonte queda abierto (0).",
+      "esFrom": "22451c16",
+      "pt": "Os dois exércitos sem nome não são examinados como sociedades (0). Os encouraçados terrestres aparecem como um instrumento decisivo de guerra, nem celebrado nem temido, enquanto o correspondente capturado admite a contragosto que seus jovens engenheiros “não estão de todo degradados abaixo do nível de um homem” (0); o conto para com a batalha vencida, de modo que o horizonte fica em aberto (0).",
+      "ptFrom": "22451c16"
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt"
+    ],
+    "note": "The SFE entry \"Wells, H G\" could not be read (every fetch of sf-encyclopedia.com failed with a connection reset); identity rests on the Wikipedia article and the batch's screening notes. No cover of The Strand Magazine, December 1903, was found on Wikimedia Commons. The Wikipedia infobox image, https://commons.wikimedia.org/wiki/File:HG_Wells_Land_Ironclads_1904.jpg, is an interior illustration of the story dated 1904 (categorised also as 1903, artist unnamed, public domain in the US), not a cover; the Victorian Web credits the Strand illustrations to Claude Shepperson. Wikipedia also cites a 1909 item titled \"The Land Ironclads\" whose nature (separate edition or reprint) is unclear; the first collection was not established with certainty, so firstEdition is null as for any story. Too early for any award."
+  }
+}

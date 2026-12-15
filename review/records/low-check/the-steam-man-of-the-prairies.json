@@ -1,0 +1,33 @@
+{
+  "id": "the-steam-man-of-the-prairies",
+  "conflicts": [
+    {
+      "field": "titles.first",
+      "corpus": "The Huge Hunter; or, The Steam Man of the Prairies",
+      "decision": "change",
+      "value": null,
+      "reason": "The Edward T. LeBlanc Memorial Dime Novel Bibliography records the first edition (Irwin P. Beadle's American Novels no. 45, August 1868) as 'The Steam Man of the Prairies', with 'The Huge Hunter; or, ...' first appearing in Frank Starr's American Novels no. 14 (1869) and later reprints, and the SFE entry itself, read in full, gives 'The Steam Man of the Prairies (August 1868 Irwin P Beadle's American Novels)' with 'The Huge Hunter, or the Steam Man of the Prairies' as a variant title; the work first appeared under its main title, so titles.first should be omitted.",
+      "sources": [
+        {
+          "label": "Edward T. LeBlanc Memorial Dime Novel Bibliography, edition record: Irwin P. Beadle's American Novels no. 45, August 1868, 'The Steam Man of the Prairies'",
+          "url": "https://dimenovels.org/Edition/89173"
+        },
+        {
+          "label": "Edward T. LeBlanc Memorial Dime Novel Bibliography, item record listing all eight editions (1868 to 2003) and the alternate titles",
+          "url": "https://dimenovels.org/Item/20232"
+        },
+        {
+          "label": "Edward T. LeBlanc Memorial Dime Novel Bibliography, series record: Irwin P. Beadle's American Novels (1865-1868), no. 45 'The Steam Man of the Prairies'",
+          "url": "https://dimenovels.org/Series/453"
+        },
+        {
+          "label": "SFE, 'Ellis, Edward S' (full entry: text and bibliography)",
+          "url": "https://sf-encyclopedia.com/entry/ellis_edward_s"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main"],
+  "confidence": "high",
+  "note": "The first title was in doubt: the corpus had 'The Huge Hunter; or, The Steam Man of the Prairies', taken from a search excerpt of the SFE, while Wikipedia gave the August 1868 first printing as 'The Steam Man of the Prairies'. The LeBlanc Dime Novel Bibliography and the full SFE entry both record the 1868 American Novels no. 45 edition as 'The Steam Man of the Prairies', with 'The Huge Hunter' as the title of the 1869 and later reprints, so titles.first should be removed. The series is catalogued under several imprints (Irwin P. Beadle, American Novel Publishing Co., American News Company), which explains the SFE's 'American Novels Publishing Co.'."
+}

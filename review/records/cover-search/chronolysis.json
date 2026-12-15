@@ -1,0 +1,13 @@
+{
+  "id": "chronolysis",
+  "coverCandidate": null,
+  "searched": [
+    { "label": "Open Library search \"temps incertain jeury\" (three works, no covers)", "url": "https://openlibrary.org/search.json?q=temps+incertain+jeury&fields=key,title,author_name,first_publish_year,cover_i,edition_count&limit=10" },
+    { "label": "Web search, noosfere \"Le Temps incertain\" Jeury Ailleurs et Demain 1973 couverture", "url": null },
+    { "label": "Web search on noosfere.org, \"Le Temps incertain\" Jeury Laffont 1973", "url": null },
+    { "label": "nooSFere, editions of the work (HTTP 403)", "url": "https://www.noosfere.org/livres/editionslivre.asp?numlivre=-321001" },
+    { "label": "nooSFere, book page (HTTP 403)", "url": "https://www.noosfere.org/icarus/livres/niourf.asp?numlivre=-321001" },
+    { "label": "AbeBooks.fr search (empty page)", "url": "https://www.abebooks.fr/servlet/SearchResults?an=jeury&tn=temps%20incertain&yrh=1974" }
+  ],
+  "notes": "No image found: nooSFere, which lists the Laffont first edition of May 1973 (Ailleurs et Demain) with its cover, refuses automated access (HTTP 403), and Open Library has no cover."
+}

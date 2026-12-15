@@ -1,0 +1,208 @@
+{
+  "coder": "rel-19 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-angel-of-the-revolution",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The airship Ariel is the future-war weapon itself, so extraordinary-invention is not added; alternative-society for the Pax Aeronautica world federation the war founds. Novum +1 rather than +2: air power in the Brotherhood's hands is a promise, but the war shows it devastating Europe; critics split on whether its politics are socialist (Moorcock) or chauvinist (Suvin), which nation-nationalism and race-racism record."
+    },
+    {
+      "id": "the-first-men-in-the-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Cavorite is the means of the voyage, so it falls under space-travel, not extraordinary-invention; alternative-society for the hyperorganized Selenite state ('the first alien dystopia'), labor-automation for Wells's stated burlesque of specialisation, with workers shaped for one function and drugged when idle. Ambivalent: the satire cuts both ways, against the specialised state and against the greedy, warlike humanity the Grand Lunar judges."
+    },
+    {
+      "id": "the-house-on-the-borderland",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with the weird boundary: the Sea of Sleep and the dead beloved read as spiritual, while the house between realities and the vision of the solar system's death are cosmic, not magical. Novum -1 rather than -2: the swine-things and the infection threaten, but the time vision is sublime rather than hostile; horizon -2 for the narrator's doom and the end of the solar system."
+    },
+    {
+      "id": "ralph-124c-41",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "organized-science leads because the novel is a catalogue of anticipated inventions in a society remade by science; environmental-engineering for weather control and broadcast power (the codebook's own example); artificial-life for Alice's revival from death. Society +2 since the year 2660 is offered as a model with no visible costs."
+    },
+    {
+      "id": "herland",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "biological-alteration for parthenogenesis (humans whose biology differs in sex); social-engineering for Herland's negative eugenics, discussed by critics (Egan), the unmapped plateau being only a frame. Horizon +1 rather than +2: Herland stands as proof that society can be better, but Ourland is left unreformed and Terry unrepentant."
+    },
+    {
+      "id": "the-colour-out-of-space",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alien-contact subverts because Lovecraft set out to replace pulp sf's all-too-human aliens with one whose mind and motives cannot be known; alien-invasion was weighed but the colour feeds rather than conquers. new-physics for the meteorite and colour that defy analysis. Horizon -1: the contamination lingers in the well and under the coming reservoir."
+    },
+    {
+      "id": "the-skylark-of-space",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Element X's copper drive is the means of the voyage, so it falls under space-travel; the mode could be read as originates for interstellar space opera (Ashley's 'seminal space opera'), but space travel itself long predates it. alien-worlds for the Osnome planetary romance; corporate-power for DuQuesne and World Steel. Horizon +1 since DuQuesne escapes to threaten again."
+    },
+    {
+      "id": "odd-john",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": -1, "ambivalent": true },
+      "proposals": [],
+      "notes": "biological-alteration for the natural mutant superman; the supernormals stay individuals in telepathic contact, so psi-powers rather than collective-minds; alternative-society for the island colony. Ambivalent, as the subtitle 'Between Jest and Earnest' signals: the book shares the supermen's contempt for human folly yet shows their murders and eugenic experiments and ends their utopia; society 0 between admired colony and despised ordinary world."
+    },
+    {
+      "id": "galactic-patrol",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "interstellar-civilization leads for the galactic Civilization and its Patrol, the frame space opera took up; future-war could equally lead, since the plot is the war with Boskone; psi-powers for the Lens and Kinnison's second-stage mental powers. race-racism for the SFE's point on Smith's schema of good and evil species; novum +1 rather than +2, since the enthusiasm is for a total war."
+    },
+    {
+      "id": "the-roads-must-roll",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "labor-automation", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers transportation as a speculative element (moving roadways, new vehicles and transit systems that reshape where and how people live; the SFE's 'Transportation'). extraordinary-invention is the nearest here; a 'transportation' code would also serve works whose novum is infrastructure rather than a single machine."
+      ],
+      "notes": "extraordinary-invention for the rolling roads, as no specific code covers transport; develops because moving ways already appear in Wells's When the Sleeper Wakes. alternative-society for the roadtown order run by a quasi-military engineering corps; labor-automation for the technicians' strike and the 'functionalism' doctrine. Horizon +1: the revolt is crushed, but the story ends on 'eternal vigilance', and Panshin reads the problem as only postponed."
+    }
+  ]
+}

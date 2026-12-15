@@ -1,0 +1,47 @@
+{
+  "id": "a-princess-of-mars",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized as 'Under the Moons of Mars' in The All-Story, February to July 1912, under the byline Norman Bean (Burroughs meant 'Normal Bean'; a typesetter altered it). Published as a book, A Princess of Mars, by A. C. McClurg & Co., Chicago, on 10 October 1917, with illustrations by Frank E. Schoonover and a chapter the magazine had dropped restored.",
+  "firstEdition": { "publisher": "A. C. McClurg & Co.", "place": "Chicago", "year": 1917 },
+  "authors": [
+    { "id": "edgar-rice-burroughs", "name": "Edgar Rice Burroughs", "nameOriginal": null, "born": 1875, "died": 1950, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Framed as the manuscript of 'Uncle Jack', John Carter, who in 1886 had himself entombed in a vault that opens only from inside. A Confederate veteran prospecting in Arizona, Carter flees Apaches who killed his partner, hides in a cave, and is drawn out of his body to Mars, which its people call Barsoom. Captured by the green, four-armed Tharks, he wins rank through the strength Mars's low gravity gives him and befriends the warrior Tars Tarkas, the gentle Sola and the beast Woola. When the Tharks capture Dejah Thoris, princess of the red Martian city of Helium, Carter falls in love with her and helps her escape. Separated from her, he infiltrates Zodanga, whose prince she has agreed to marry to save Helium; Tars Tarkas becomes chief of Thark, and Carter leads the green hordes to sack Zodanga and relieve Helium, then marries Dejah Thoris. After nine happy years, with their egg waiting to hatch, the atmosphere plant that keeps Mars breathable fails. Carter opens its doors with a telepathic code for the one engineer who can restart it, collapses, and wakes in the Arizona cave, not knowing whether Barsoom was saved.",
+  "readings": "The SFE says the Barsoom sequence 'established that planet as a venue for dream-like and interminable Planetary Romance sagas', mixing Western, sf and fantasy conventions; Burroughs's appeal 'has nothing to do with conventional sf virtues', Barsoom is 'inconsistent and scientifically implausible', and Carter 'incontrovertibly travels there by magical means'. It notes the racial and sexual coding: Carter fights 'green, yellow and black breeds without the law' and wins a red-skinned princess. Wikipedia, drawing on Patrick B. Sharp, reads Barsoom as a 'Martian Wild West', its green Martians modelled on stereotypes of Native Americans and its frontier a nostalgic 'lost world of freedom and noble savagery'; Richard Slotkin connects the decline of Mars's white race to frontier nostalgia; James P. Hogan stresses a code of honour above race and politics; Gary Westfahl stresses its ties to fantasy and sword-and-sorcery. The book is an enthusiastic, nostalgic adventure that celebrates martial virtue.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Burroughs, Edgar Rice\"", "url": "https://sf-encyclopedia.com/entry/burroughs_edgar_rice" },
+    { "label": "Wikipedia (en), \"A Princess of Mars\"", "url": "https://en.wikipedia.org/wiki/A_Princess_of_Mars" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Princess_of_Mars_large.jpg",
+    "edition": "A. C. McClurg & Co., Chicago, 1917",
+    "isFirstEdition": true,
+    "notes": "Cover art by Frank E. Schoonover for the 1917 McClurg first edition (the page does not say whether binding or dust jacket), photographed from Flickr; 675 x 1013 px. Licensed PD-Art (PD-US-expired) only: Schoonover died in 1972, so the image may not be public domain outside the United States. Used in the English Wikipedia infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "Lieut. Gullivar Jones: His Vacation (Edwin Lester Arnold, 1905)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...took some inspiration from the 1905 novel Lieut. Gullivar Jones: His Vacation...",
+      "source": { "label": "Wikipedia (en), \"A Princess of Mars\"", "url": "https://en.wikipedia.org/wiki/A_Princess_of_Mars", "note": "Fragment; Richard Lupoff argues it is possible that Burroughs drew on Arnold's novel. Lupoff also suggested that John Carter has strong similarities to Arnold's Phra the Phoenician (1890), a similarity claim not recorded as a lead. A hedged claim." }
+    },
+    {
+      "work": "The Martian Chronicles (Ray Bradbury, 1950)",
+      "corpusId": "the-martian-chronicles",
+      "type": "influence",
+      "direction": "later",
+      "quote": "...they were an inspiration for his The Martian Chronicles (1950).",
+      "source": { "label": "Wikipedia (en), \"A Princess of Mars\"", "url": "https://en.wikipedia.org/wiki/A_Princess_of_Mars", "note": "Said of Burroughs's Mars tales as a whole, of which Bradbury was a fan. The SFE names Bradbury among the writers who 'owe a debt to Burroughs'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on the All-Story serial (February to July 1912) as 'Under the Moons of Mars' by Norman Bean and on the McClurg book of 1917 (Wikipedia: 10 October 1917; SFE: Chicago). SFADB records a 1966 Hugo nomination for Best All-Time Series for 'Barsoom', a series award not counted for this work; nothing for the novel itself. The SFE's influence remarks (more imitators than any other sf writer; debts of Brackett, Bradbury, Moorcock and above all Farmer; homages by Terry Bisson and Hitoshi Yoshioka) concern Burroughs's work generally and name no work derived from this novel, so no further leads were recorded. Wikipedia also cites James Cameron on Avatar (2009) and the chain Burroughs to Flash Gordon to Star Wars; films, not recorded."
+}

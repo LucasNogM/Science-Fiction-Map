@@ -1,0 +1,2673 @@
+{
+  "version": "2.0",
+  "groups": [
+    {
+      "id": "minds-machines",
+      "family": "novum",
+      "label": {
+        "en": "Minds and machines",
+        "es": "Mentes y máquinas",
+        "esFrom": "5f9de865",
+        "pt": "Mentes e máquinas",
+        "ptFrom": "5f9de865"
+      }
+    },
+    {
+      "id": "life-body",
+      "family": "novum",
+      "label": {
+        "en": "Life and the body",
+        "es": "La vida y el cuerpo",
+        "esFrom": "08a19acb",
+        "pt": "A vida e o corpo",
+        "ptFrom": "08a19acb"
+      }
+    },
+    {
+      "id": "space-contact",
+      "family": "novum",
+      "label": {
+        "en": "Space and contact",
+        "es": "Espacio y contacto",
+        "esFrom": "25963141",
+        "pt": "Espaço e contato",
+        "ptFrom": "25963141"
+      }
+    },
+    {
+      "id": "time-reality",
+      "family": "novum",
+      "label": {
+        "en": "Time, reality and physics",
+        "es": "Tiempo, realidad y física",
+        "esFrom": "cbea9ca0",
+        "pt": "Tempo, realidade e física",
+        "ptFrom": "cbea9ca0"
+      }
+    },
+    {
+      "id": "social-orders",
+      "family": "novum",
+      "label": {
+        "en": "Social orders and conflict",
+        "es": "Órdenes sociales y conflicto",
+        "esFrom": "6967b26e",
+        "pt": "Ordens sociais e conflito",
+        "ptFrom": "6967b26e"
+      }
+    },
+    {
+      "id": "catastrophe",
+      "family": "novum",
+      "label": {
+        "en": "Catastrophe and collapse",
+        "es": "Catástrofe y colapso",
+        "esFrom": "3c6f1067",
+        "pt": "Catástrofe e colapso",
+        "ptFrom": "3c6f1067"
+      }
+    },
+    {
+      "id": "other-novum",
+      "family": "novum",
+      "label": {
+        "en": "Other speculative elements",
+        "es": "Otros elementos especulativos",
+        "esFrom": "f1628d18",
+        "pt": "Outros elementos especulativos",
+        "ptFrom": "f1628d18"
+      }
+    },
+    {
+      "id": "self-mind",
+      "family": "question",
+      "label": {
+        "en": "Self and mind",
+        "es": "El yo y la mente",
+        "esFrom": "7e01b83a",
+        "pt": "O eu e a mente",
+        "ptFrom": "7e01b83a"
+      }
+    },
+    {
+      "id": "encounter",
+      "family": "question",
+      "label": {
+        "en": "Encounter and otherness",
+        "es": "Encuentro y alteridad",
+        "esFrom": "0c343f91",
+        "pt": "Encontro e alteridade",
+        "ptFrom": "0c343f91"
+      }
+    },
+    {
+      "id": "power",
+      "family": "question",
+      "label": {
+        "en": "Power and society",
+        "es": "Poder y sociedad",
+        "esFrom": "17591df2",
+        "pt": "Poder e sociedade",
+        "ptFrom": "17591df2"
+      }
+    },
+    {
+      "id": "belonging",
+      "family": "question",
+      "label": {
+        "en": "Identity and belonging",
+        "es": "Identidad y pertenencia",
+        "esFrom": "3a80d56b",
+        "pt": "Identidade e pertencimento",
+        "ptFrom": "3a80d56b"
+      }
+    },
+    {
+      "id": "knowledge",
+      "family": "question",
+      "label": {
+        "en": "Knowledge, culture and progress",
+        "es": "Conocimiento, cultura y progreso",
+        "esFrom": "f26cd893",
+        "pt": "Conhecimento, cultura e progresso",
+        "ptFrom": "f26cd893"
+      }
+    },
+    {
+      "id": "world",
+      "family": "question",
+      "label": {
+        "en": "World, survival and the long view",
+        "es": "El mundo, la supervivencia y el largo plazo",
+        "esFrom": "e992c409",
+        "pt": "O mundo, a sobrevivência e o longo prazo",
+        "ptFrom": "e992c409"
+      }
+    }
+  ],
+  "codes": [
+    {
+      "id": "artificial-intelligence",
+      "family": "novum",
+      "group": "minds-machines",
+      "label": {
+        "en": "Artificial intelligence",
+        "es": "Inteligencia artificial",
+        "esFrom": "35ceef95",
+        "pt": "Inteligência artificial",
+        "ptFrom": "35ceef95"
+      },
+      "definition": {
+        "en": "A non-biological mind: a computer, program or network that thinks, decides or is aware of itself.",
+        "es": "Una mente no biológica: una computadora, un programa o una red que piensa, decide o tiene conciencia de sí.",
+        "esFrom": "5f1911cd",
+        "pt": "Uma mente não biológica: um computador, programa ou rede que pensa, decide ou tem consciência de si.",
+        "ptFrom": "5f1911cd"
+      },
+      "includes": {
+        "en": "Disembodied AIs, ship minds, intelligences that emerge from networks.",
+        "es": "IA incorpóreas, mentes de nave, inteligencias que surgen de las redes.",
+        "esFrom": "fbf82f6b",
+        "pt": "IAs sem corpo, mentes de naves, inteligências que emergem de redes.",
+        "ptFrom": "fbf82f6b"
+      },
+      "excludes": {
+        "en": "Artificial beings whose body is the point (use robots-androids); automation with no mind behind it.",
+        "es": "Seres artificiales cuyo cuerpo es lo que importa (usar robots-androids); automatización sin una mente detrás.",
+        "esFrom": "c46de590",
+        "pt": "Seres artificiais cujo corpo é o que importa (usar robots-androids); automação sem uma mente por trás.",
+        "ptFrom": "c46de590"
+      },
+      "examples": [
+        "2001: A Space Odyssey (Arthur C. Clarke, 1968)",
+        "Neuromancer (William Gibson, 1984)"
+      ]
+    },
+    {
+      "id": "robots-androids",
+      "family": "novum",
+      "group": "minds-machines",
+      "label": {
+        "en": "Robots and androids",
+        "es": "Robots y androides",
+        "esFrom": "ad25afa3",
+        "pt": "Robôs e androides",
+        "ptFrom": "ad25afa3"
+      },
+      "definition": {
+        "en": "Artificial beings built to act in the physical world, often in human form.",
+        "es": "Seres artificiales construidos para actuar en el mundo físico, a menudo con forma humana.",
+        "esFrom": "25a24438",
+        "pt": "Seres artificiais construídos para agir no mundo físico, muitas vezes em forma humana.",
+        "ptFrom": "25a24438"
+      },
+      "includes": {
+        "en": "Robots, androids, automatons and replicants, whatever they are made of (the robots of R.U.R. are synthetic organic matter).",
+        "es": "Robots, androides, autómatas y replicantes, sea cual sea la materia de que estén hechos —los robots de R.U.R. (Robots Universales Rossum) son de materia orgánica sintética—.",
+        "esFrom": "988f1c07",
+        "pt": "Robôs, androides, autômatos e replicantes, seja qual for a matéria de que são feitos (os robôs de R.U.R. são de matéria orgânica sintética).",
+        "ptFrom": "988f1c07"
+      },
+      "excludes": {
+        "en": "Living beings created in a laboratory (use artificial-life); humans fitted with machines (use cyborgs-body-modification).",
+        "es": "Seres vivos creados en un laboratorio (usar artificial-life); humanos provistos de máquinas (usar cyborgs-body-modification).",
+        "esFrom": "6268aea2",
+        "pt": "Seres vivos criados em laboratório (usar artificial-life); humanos equipados com máquinas (usar cyborgs-body-modification).",
+        "ptFrom": "6268aea2"
+      },
+      "examples": [
+        "R.U.R. (Karel Čapek, 1920)",
+        "I, Robot (Isaac Asimov, 1950)"
+      ]
+    },
+    {
+      "id": "networks-cyberspace",
+      "family": "novum",
+      "group": "minds-machines",
+      "label": {
+        "en": "Networks and cyberspace",
+        "es": "Redes y ciberespacio",
+        "esFrom": "7c5d70e0",
+        "pt": "Redes e ciberespaço",
+        "ptFrom": "7c5d70e0"
+      },
+      "definition": {
+        "en": "Computer networks or information spaces that people inhabit, navigate or are shaped by.",
+        "es": "Redes informáticas o espacios de información que las personas habitan, recorren o por los que son moldeadas.",
+        "esFrom": "fbf459e2",
+        "pt": "Redes de computadores ou espaços de informação que as pessoas habitam, percorrem ou pelos quais são moldadas.",
+        "ptFrom": "fbf459e2"
+      },
+      "includes": {
+        "en": "Cyberspace, metaverses, pervasive computing, machine-mediated communication, hacking.",
+        "es": "Ciberespacio, metaversos, computación ubicua, comunicación mediada por máquinas, hackeo.",
+        "esFrom": "d7ede0f0",
+        "pt": "Ciberespaço, metaversos, computação pervasiva, comunicação mediada por máquinas, hacking.",
+        "ptFrom": "d7ede0f0"
+      },
+      "excludes": {
+        "en": "Worlds that are simulations indistinguishable from reality (use simulated-reality).",
+        "es": "Mundos que son simulaciones indistinguibles de la realidad (usar simulated-reality).",
+        "esFrom": "ab5ae904",
+        "pt": "Mundos que são simulações indistinguíveis da realidade (usar simulated-reality).",
+        "ptFrom": "ab5ae904"
+      },
+      "examples": [
+        "The Machine Stops (E. M. Forster, 1909)",
+        "Snow Crash (Neal Stephenson, 1992)"
+      ]
+    },
+    {
+      "id": "simulated-reality",
+      "family": "novum",
+      "group": "minds-machines",
+      "label": {
+        "en": "Simulated reality",
+        "es": "Realidad simulada",
+        "esFrom": "4767c6fd",
+        "pt": "Realidade simulada",
+        "ptFrom": "4767c6fd"
+      },
+      "definition": {
+        "en": "The world the characters experience is, or may be, artificial: a simulation, an illusion, a constructed reality.",
+        "es": "El mundo que experimentan los personajes es, o puede ser, artificial: una simulación, una ilusión, una realidad construida.",
+        "esFrom": "8f41f6c8",
+        "pt": "O mundo que os personagens vivenciam é, ou pode ser, artificial: uma simulação, uma ilusão, uma realidade construída.",
+        "ptFrom": "8f41f6c8"
+      },
+      "includes": {
+        "en": "Simulations mistaken for reality, nested realities, reality breaking down.",
+        "es": "Simulaciones tomadas por la realidad, realidades anidadas, la realidad que se desmorona.",
+        "esFrom": "ab2f6262",
+        "pt": "Simulações tomadas pela realidade, realidades aninhadas, a realidade que se desfaz.",
+        "ptFrom": "ab2f6262"
+      },
+      "excludes": {
+        "en": "Network spaces entered knowingly (use networks-cyberspace); hallucinations with nothing at stake about what is real.",
+        "es": "Espacios de red en los que se entra a sabiendas (usar networks-cyberspace); alucinaciones en las que no está en juego qué es real.",
+        "esFrom": "293fe82f",
+        "pt": "Espaços de rede em que se entra conscientemente (usar networks-cyberspace); alucinações em que nada está em jogo quanto ao que é real.",
+        "ptFrom": "293fe82f"
+      },
+      "examples": [
+        "Simulacron-3 (Daniel F. Galouye, 1964)",
+        "Ubik (Philip K. Dick, 1969)"
+      ]
+    },
+    {
+      "id": "mind-uploading",
+      "family": "novum",
+      "group": "minds-machines",
+      "label": {
+        "en": "Mind uploading and transfer",
+        "es": "Volcado y transferencia de la mente",
+        "esFrom": "9bb3979d",
+        "pt": "Upload e transferência da mente",
+        "ptFrom": "9bb3979d"
+      },
+      "definition": {
+        "en": "A mind is copied, moved or stored outside its original body.",
+        "es": "Una mente se copia, se traslada o se almacena fuera de su cuerpo original.",
+        "esFrom": "4b3c4c30",
+        "pt": "Uma mente é copiada, transferida ou armazenada fora de seu corpo original.",
+        "ptFrom": "4b3c4c30"
+      },
+      "includes": {
+        "en": "Uploads, backups and new bodies, technological body swaps, digital afterlives.",
+        "es": "Volcados, copias de seguridad y cuerpos nuevos, intercambios tecnológicos de cuerpos, vidas digitales después de la muerte.",
+        "esFrom": "b549827a",
+        "pt": "Uploads, cópias de segurança e corpos novos, trocas de corpo tecnológicas, vidas digitais após a morte.",
+        "ptFrom": "b549827a"
+      },
+      "excludes": {
+        "en": "Contact between minds (use psi-powers).",
+        "es": "Contacto entre mentes (usar psi-powers).",
+        "esFrom": "b4ef7df8",
+        "pt": "Contato entre mentes (usar psi-powers).",
+        "ptFrom": "b4ef7df8"
+      },
+      "examples": [
+        "Permutation City (Greg Egan, 1994)",
+        "Altered Carbon (Richard K. Morgan, 2002)"
+      ]
+    },
+    {
+      "id": "collective-minds",
+      "family": "novum",
+      "group": "minds-machines",
+      "label": {
+        "en": "Collective minds",
+        "es": "Mentes colectivas",
+        "esFrom": "f343cc2f",
+        "pt": "Mentes coletivas",
+        "ptFrom": "f343cc2f"
+      },
+      "definition": {
+        "en": "Minds made of many: group minds, hive minds, individuals merged into one awareness, by any means.",
+        "es": "Mentes hechas de muchos: mentes grupales, mentes colmena, individuos fundidos en una sola conciencia, por cualquier medio.",
+        "esFrom": "661836ec",
+        "pt": "Mentes feitas de muitos: mentes grupais, mentes-colmeia, indivíduos fundidos numa só consciência, por qualquer meio.",
+        "ptFrom": "661836ec"
+      },
+      "includes": {
+        "en": "Telepathic communion, hive species, planetary or cosmic minds formed by joining many.",
+        "es": "Comunión telepática, especies colmena, mentes planetarias o cósmicas formadas por la unión de muchos.",
+        "esFrom": "255285c9",
+        "pt": "Comunhão telepática, espécies-colmeia, mentes planetárias ou cósmicas formadas pela união de muitos.",
+        "ptFrom": "255285c9"
+      },
+      "excludes": {
+        "en": "Telepathy between individuals who stay separate (use psi-powers); a single machine mind (use artificial-intelligence).",
+        "es": "Telepatía entre individuos que siguen separados (usar psi-powers); una sola mente de máquina (usar artificial-intelligence).",
+        "esFrom": "17473e86",
+        "pt": "Telepatia entre indivíduos que continuam separados (usar psi-powers); uma única mente de máquina (usar artificial-intelligence).",
+        "ptFrom": "17473e86"
+      },
+      "examples": [
+        "Star Maker (Olaf Stapledon, 1937)",
+        "Childhood's End (Arthur C. Clarke, 1953)"
+      ]
+    },
+    {
+      "id": "artificial-life",
+      "family": "novum",
+      "group": "life-body",
+      "label": {
+        "en": "Artificial life",
+        "es": "Vida artificial",
+        "esFrom": "88d58837",
+        "pt": "Vida artificial",
+        "ptFrom": "88d58837"
+      },
+      "definition": {
+        "en": "Living beings created, assembled or brought back to life by science.",
+        "es": "Seres vivos creados, ensamblados o devueltos a la vida por la ciencia.",
+        "esFrom": "21de3d72",
+        "pt": "Seres vivos criados, montados ou trazidos de volta à vida pela ciência.",
+        "ptFrom": "21de3d72"
+      },
+      "includes": {
+        "en": "Reanimation, synthetic organisms, laboratory creatures, organs or bodies kept alive artificially.",
+        "es": "Reanimación, organismos sintéticos, criaturas de laboratorio, órganos o cuerpos mantenidos con vida artificialmente.",
+        "esFrom": "a547c460",
+        "pt": "Reanimação, organismos sintéticos, criaturas de laboratório, órgãos ou corpos mantidos vivos artificialmente.",
+        "ptFrom": "a547c460"
+      },
+      "excludes": {
+        "en": "Changes to existing species (use genetic-engineering or biological-alteration).",
+        "es": "Cambios en especies existentes (usar genetic-engineering o biological-alteration).",
+        "esFrom": "26f9069e",
+        "pt": "Mudanças em espécies existentes (usar genetic-engineering ou biological-alteration).",
+        "ptFrom": "26f9069e"
+      },
+      "examples": [
+        "Frankenstein (Mary Shelley, 1818)",
+        "Professor Dowell's Head (Alexander Belyaev, 1925)"
+      ]
+    },
+    {
+      "id": "genetic-engineering",
+      "family": "novum",
+      "group": "life-body",
+      "label": {
+        "en": "Genetic and reproductive engineering",
+        "es": "Ingeniería genética y reproductiva",
+        "esFrom": "e59686cf",
+        "pt": "Engenharia genética e reprodutiva",
+        "ptFrom": "e59686cf"
+      },
+      "definition": {
+        "en": "Deliberate design of heredity or reproduction: engineered organisms, designer humans, cloning, artificial gestation.",
+        "es": "Diseño deliberado de la herencia o de la reproducción: organismos creados por ingeniería, humanos de diseño, clonación, gestación artificial.",
+        "esFrom": "dee0ea45",
+        "pt": "Projeto deliberado da hereditariedade ou da reprodução: organismos criados por engenharia, humanos sob medida, clonagem, gestação artificial.",
+        "ptFrom": "dee0ea45"
+      },
+      "includes": {
+        "en": "Cloning, de-extinction, gene-edited species, selective breeding programmes, engineered plagues when the engineering is the point.",
+        "es": "Clonación, desextinción, especies editadas genéticamente, programas de cría selectiva, plagas creadas por ingeniería cuando la ingeniería es lo que importa.",
+        "esFrom": "c31fefab",
+        "pt": "Clonagem, desextinção, espécies editadas geneticamente, programas de reprodução seletiva, pestes criadas por engenharia quando a engenharia é o que importa.",
+        "ptFrom": "c31fefab"
+      },
+      "excludes": {
+        "en": "Changes to an individual body after birth (use biological-alteration).",
+        "es": "Cambios en el cuerpo de un individuo después del nacimiento (usar biological-alteration).",
+        "esFrom": "d93c3637",
+        "pt": "Mudanças no corpo de um indivíduo depois do nascimento (usar biological-alteration).",
+        "ptFrom": "d93c3637"
+      },
+      "examples": [
+        "Brave New World (Aldous Huxley, 1932)",
+        "Oryx and Crake (Margaret Atwood, 2003)"
+      ]
+    },
+    {
+      "id": "biological-alteration",
+      "family": "novum",
+      "group": "life-body",
+      "label": {
+        "en": "Biological alteration",
+        "es": "Alteración biológica",
+        "esFrom": "7b33888e",
+        "pt": "Alteração biológica",
+        "ptFrom": "7b33888e"
+      },
+      "definition": {
+        "en": "Existing bodies or species changed by science or by nature: mutation, enhancement, uplift, surgical transformation.",
+        "es": "Cuerpos o especies existentes cambiados por la ciencia o por la naturaleza: mutación, mejora, elevación, transformación quirúrgica.",
+        "esFrom": "94bc5bb4",
+        "pt": "Corpos ou espécies existentes mudados pela ciência ou pela natureza: mutação, aprimoramento, elevação, transformação cirúrgica.",
+        "ptFrom": "94bc5bb4"
+      },
+      "includes": {
+        "en": "Intelligence enhancement, uplifted animals, mutant humans, humans whose biology differs from ours (in sex, for instance), the divergent evolution of humanity, drugs that remake the body or mind; organ and limb transplants; species-wide sterility or a collapse of fertility.",
+        "es": "Mejora de la inteligencia, animales elevados, humanos mutantes, humanos cuya biología difiere de la nuestra (en el sexo, por ejemplo), la evolución divergente de la humanidad, drogas que rehacen el cuerpo o la mente; trasplantes de órganos y extremidades; esterilidad de toda la especie o un colapso de la fertilidad.",
+        "esFrom": "e80adcd7",
+        "pt": "Aprimoramento da inteligência, animais elevados, humanos mutantes, humanos cuja biologia difere da nossa (no sexo, por exemplo), a evolução divergente da humanidade, drogas que refazem o corpo ou a mente; transplantes de órgãos e membros; esterilidade em toda a espécie ou um colapso da fertilidade.",
+        "ptFrom": "e80adcd7"
+      },
+      "excludes": {
+        "en": "Designed heredity (use genetic-engineering); machine parts (use cyborgs-body-modification); devices that shape mood or emotion (use social-engineering).",
+        "es": "Herencia diseñada (usar genetic-engineering); piezas de máquina (usar cyborgs-body-modification); dispositivos que moldean el estado de ánimo o la emoción (usar social-engineering).",
+        "esFrom": "5575e795",
+        "pt": "Hereditariedade projetada (usar genetic-engineering); peças de máquina (usar cyborgs-body-modification); dispositivos que moldam o humor ou a emoção (usar social-engineering).",
+        "ptFrom": "5575e795"
+      },
+      "examples": [
+        "The Island of Doctor Moreau (H. G. Wells, 1896)",
+        "Flowers for Algernon (Daniel Keyes, 1959)"
+      ]
+    },
+    {
+      "id": "cyborgs-body-modification",
+      "family": "novum",
+      "group": "life-body",
+      "label": {
+        "en": "Cyborgs and body modification",
+        "es": "Cíborgs y modificación corporal",
+        "esFrom": "346eb422",
+        "pt": "Ciborgues e modificação corporal",
+        "ptFrom": "346eb422"
+      },
+      "definition": {
+        "en": "Human bodies merged with machines or radically rebuilt by technology.",
+        "es": "Cuerpos humanos fusionados con máquinas o reconstruidos radicalmente por la tecnología.",
+        "esFrom": "57b5f1fe",
+        "pt": "Corpos humanos fundidos com máquinas ou radicalmente reconstruídos pela tecnologia.",
+        "ptFrom": "57b5f1fe"
+      },
+      "includes": {
+        "en": "Implants, prosthetics, cyborgs, bodies redesigned for other environments.",
+        "es": "Implantes, prótesis, cíborgs, cuerpos rediseñados para otros entornos.",
+        "esFrom": "9a58a6e9",
+        "pt": "Implantes, próteses, ciborgues, corpos reprojetados para outros ambientes.",
+        "ptFrom": "9a58a6e9"
+      },
+      "examples": [
+        "The Ship Who Sang (Anne McCaffrey, 1969)",
+        "Man Plus (Frederik Pohl, 1976)"
+      ],
+      "excludes": {
+        "en": "Transplants of living organs or limbs (use biological-alteration).",
+        "es": "Trasplantes de órganos o extremidades vivos (usar biological-alteration).",
+        "esFrom": "cc2abf53",
+        "pt": "Transplantes de órgãos ou membros vivos (usar biological-alteration).",
+        "ptFrom": "cc2abf53"
+      }
+    },
+    {
+      "id": "longevity-immortality",
+      "family": "novum",
+      "group": "life-body",
+      "label": {
+        "en": "Longevity and immortality",
+        "es": "Longevidad e inmortalidad",
+        "esFrom": "d4595d4c",
+        "pt": "Longevidade e imortalidade",
+        "ptFrom": "d4595d4c"
+      },
+      "definition": {
+        "en": "Lifespans radically extended, or death overcome.",
+        "es": "La duración de la vida prolongada radicalmente, o la muerte superada.",
+        "esFrom": "26f027ca",
+        "pt": "A duração da vida radicalmente prolongada, ou a morte superada.",
+        "ptFrom": "26f027ca"
+      },
+      "includes": {
+        "en": "Life-extension treatments, rejuvenation, ageless people.",
+        "es": "Tratamientos para prolongar la vida, rejuvenecimiento, personas que no envejecen.",
+        "esFrom": "1d06a100",
+        "pt": "Tratamentos de prolongamento da vida, rejuvenescimento, pessoas que não envelhecem.",
+        "ptFrom": "1d06a100"
+      },
+      "excludes": {
+        "en": "Survival through copies of the mind (use mind-uploading).",
+        "es": "Supervivencia por medio de copias de la mente (usar mind-uploading).",
+        "esFrom": "8fe97dbe",
+        "pt": "Sobrevivência por meio de cópias da mente (usar mind-uploading).",
+        "ptFrom": "8fe97dbe"
+      },
+      "examples": [
+        "Methuselah's Children (Robert A. Heinlein, 1941)",
+        "Holy Fire (Bruce Sterling, 1996)"
+      ]
+    },
+    {
+      "id": "terrestrial-intelligence",
+      "family": "novum",
+      "group": "life-body",
+      "label": {
+        "en": "Non-human intelligence of Earth",
+        "es": "Inteligencia no humana de la Tierra",
+        "esFrom": "b9cc40aa",
+        "pt": "Inteligência não humana da Terra",
+        "ptFrom": "b9cc40aa"
+      },
+      "definition": {
+        "en": "Intelligent species or beings native to Earth, neither arriving from elsewhere nor made or altered by science.",
+        "es": "Especies o seres inteligentes nativos de la Tierra, que ni llegan de otra parte ni son creados o alterados por la ciencia.",
+        "esFrom": "c6f945d2",
+        "pt": "Espécies ou seres inteligentes nativos da Terra, que não chegam de outro lugar nem são feitos ou alterados pela ciência.",
+        "ptFrom": "c6f945d2"
+      },
+      "includes": {
+        "en": "Intelligent animals, surviving or hidden species that think, a non-human people sharing the planet with humans.",
+        "es": "Animales inteligentes, especies supervivientes u ocultas que piensan, un pueblo no humano que comparte el planeta con los humanos.",
+        "esFrom": "f8c05f88",
+        "pt": "Animais inteligentes, espécies sobreviventes ou ocultas que pensam, um povo não humano que divide o planeta com os humanos.",
+        "ptFrom": "f8c05f88"
+      },
+      "excludes": {
+        "en": "Uplifted or engineered animals (use biological-alteration or genetic-engineering); beings from other worlds (use alien-contact or alien-invasion).",
+        "es": "Animales elevados o creados por ingeniería (usar biological-alteration o genetic-engineering); seres de otros mundos (usar alien-contact o alien-invasion).",
+        "esFrom": "1fe32f30",
+        "pt": "Animais elevados ou criados por engenharia (usar biological-alteration ou genetic-engineering); seres de outros mundos (usar alien-contact ou alien-invasion).",
+        "ptFrom": "1fe32f30"
+      },
+      "examples": [
+        "War with the Newts (Karel Čapek, 1935)",
+        "Gulliver's Travels (Jonathan Swift, 1726)"
+      ]
+    },
+    {
+      "id": "space-travel",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Space travel",
+        "es": "Viaje espacial",
+        "esFrom": "aeaf6e71",
+        "pt": "Viagem espacial",
+        "ptFrom": "aeaf6e71"
+      },
+      "definition": {
+        "en": "Journeys beyond Earth, by rocket, spaceship or any other means, as a central element.",
+        "es": "Viajes más allá de la Tierra, en cohete, en nave espacial o por cualquier otro medio, como elemento central.",
+        "esFrom": "d948ed8b",
+        "pt": "Viagens para além da Terra, de foguete, nave espacial ou qualquer outro meio, como elemento central.",
+        "ptFrom": "d948ed8b"
+      },
+      "includes": {
+        "en": "Voyages to the Moon and planets, interstellar flight, relativistic travel.",
+        "es": "Viajes a la Luna y a los planetas, vuelo interestelar, viaje relativista.",
+        "esFrom": "16303f21",
+        "pt": "Viagens à Lua e aos planetas, voo interestelar, viagem relativística.",
+        "ptFrom": "16303f21"
+      },
+      "excludes": {
+        "en": "Space as a mere backdrop for another novum (code that novum instead).",
+        "es": "El espacio como mero telón de fondo de otro novum (codificar ese novum en su lugar).",
+        "esFrom": "4f995966",
+        "pt": "O espaço como mero pano de fundo para outro novum (codificar esse novum em seu lugar).",
+        "ptFrom": "4f995966"
+      },
+      "examples": [
+        "From the Earth to the Moon (Jules Verne, 1865)",
+        "Tau Zero (Poul Anderson, 1970)"
+      ]
+    },
+    {
+      "id": "space-colonization",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Space colonization",
+        "es": "Colonización espacial",
+        "esFrom": "c3bbda43",
+        "pt": "Colonização espacial",
+        "ptFrom": "c3bbda43"
+      },
+      "definition": {
+        "en": "Humans settling other worlds, orbital habitats or generation ships.",
+        "es": "Humanos que se establecen en otros mundos, hábitats orbitales o naves generacionales.",
+        "esFrom": "2a30ffa9",
+        "pt": "Humanos que se estabelecem em outros mundos, habitats orbitais ou naves geracionais.",
+        "ptFrom": "2a30ffa9"
+      },
+      "includes": {
+        "en": "Colonies, terraforming, generation ships, life on Mars or in the asteroids.",
+        "es": "Colonias, terraformación, naves generacionales, la vida en Marte o en los asteroides.",
+        "esFrom": "c337f17d",
+        "pt": "Colônias, terraformação, naves geracionais, vida em Marte ou nos asteroides.",
+        "ptFrom": "c337f17d"
+      },
+      "examples": [
+        "The Martian Chronicles (Ray Bradbury, 1950)",
+        "Red Mars (Kim Stanley Robinson, 1992)"
+      ]
+    },
+    {
+      "id": "alien-contact",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Alien contact",
+        "es": "Contacto alienígena",
+        "esFrom": "81fa6c33",
+        "pt": "Contato alienígena",
+        "ptFrom": "81fa6c33"
+      },
+      "definition": {
+        "en": "Encounter with non-human intelligence, where understanding, communication or coexistence is at stake.",
+        "es": "Encuentro con una inteligencia no humana, en el que están en juego la comprensión, la comunicación o la convivencia.",
+        "esFrom": "8132666c",
+        "pt": "Encontro com uma inteligência não humana, em que estão em jogo o entendimento, a comunicação ou a convivência.",
+        "ptFrom": "8132666c"
+      },
+      "includes": {
+        "en": "First contact, alien visitors, life among aliens, signals from elsewhere.",
+        "es": "Primer contacto, visitantes alienígenas, la vida entre alienígenas, señales venidas de otra parte.",
+        "esFrom": "4fe3978e",
+        "pt": "Primeiro contato, visitantes alienígenas, vida entre alienígenas, sinais vindos de outro lugar.",
+        "ptFrom": "4fe3978e"
+      },
+      "excludes": {
+        "en": "Arrivals framed as conquest and war (use alien-invasion); intelligent species native to Earth (use terrestrial-intelligence).",
+        "es": "Llegadas presentadas como conquista y guerra (usar alien-invasion); especies inteligentes nativas de la Tierra (usar terrestrial-intelligence).",
+        "esFrom": "79a15372",
+        "pt": "Chegadas apresentadas como conquista e guerra (usar alien-invasion); espécies inteligentes nativas da Terra (usar terrestrial-intelligence).",
+        "ptFrom": "79a15372"
+      },
+      "examples": [
+        "Solaris (Stanisław Lem, 1961)",
+        "Story of Your Life (Ted Chiang, 1998)"
+      ]
+    },
+    {
+      "id": "alien-invasion",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Alien invasion",
+        "es": "Invasión alienígena",
+        "esFrom": "16cdfe42",
+        "pt": "Invasão alienígena",
+        "ptFrom": "16cdfe42"
+      },
+      "definition": {
+        "en": "Non-human beings arriving to conquer, replace or destroy.",
+        "es": "Seres no humanos que llegan para conquistar, sustituir o destruir.",
+        "esFrom": "931e2042",
+        "pt": "Seres não humanos que chegam para conquistar, substituir ou destruir.",
+        "ptFrom": "931e2042"
+      },
+      "includes": {
+        "en": "Open invasion, infiltration, replacement of humans.",
+        "es": "Invasión abierta, infiltración, sustitución de humanos.",
+        "esFrom": "24f9cb64",
+        "pt": "Invasão aberta, infiltração, substituição de humanos.",
+        "ptFrom": "24f9cb64"
+      },
+      "examples": [
+        "The War of the Worlds (H. G. Wells, 1897)",
+        "The Puppet Masters (Robert A. Heinlein, 1951)"
+      ],
+      "excludes": {
+        "en": "Intelligent species native to Earth (use terrestrial-intelligence).",
+        "es": "Especies inteligentes nativas de la Tierra (usar terrestrial-intelligence).",
+        "esFrom": "2e1b6ef5",
+        "pt": "Espécies inteligentes nativas da Terra (usar terrestrial-intelligence).",
+        "ptFrom": "2e1b6ef5"
+      }
+    },
+    {
+      "id": "interstellar-civilization",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Interstellar civilization",
+        "es": "Civilización interestelar",
+        "esFrom": "a1461bda",
+        "pt": "Civilização interestelar",
+        "ptFrom": "a1461bda"
+      },
+      "definition": {
+        "en": "Societies that span many worlds, as the frame of the story.",
+        "es": "Sociedades que abarcan muchos mundos, como marco del relato.",
+        "esFrom": "2d2d6094",
+        "pt": "Sociedades que se estendem por muitos mundos, como moldura da história.",
+        "ptFrom": "2d2d6094"
+      },
+      "includes": {
+        "en": "Galactic empires, federations, interstellar trade and politics.",
+        "es": "Imperios galácticos, federaciones, comercio y política interestelares.",
+        "esFrom": "a5b081c6",
+        "pt": "Impérios galácticos, federações, comércio e política interestelares.",
+        "ptFrom": "a5b081c6"
+      },
+      "examples": [
+        "Foundation (Isaac Asimov, 1951)",
+        "Consider Phlebas (Iain M. Banks, 1987)"
+      ]
+    },
+    {
+      "id": "artifacts-megastructures",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Artifacts and megastructures",
+        "es": "Artefactos y megaestructuras",
+        "esFrom": "0bfbe6d5",
+        "pt": "Artefatos e megaestruturas",
+        "ptFrom": "0bfbe6d5"
+      },
+      "definition": {
+        "en": "Vast constructed objects, or the traces of unknown or vanished makers, alien or not.",
+        "es": "Vastos objetos construidos, o las huellas de creadores desconocidos o desaparecidos, alienígenas o no.",
+        "esFrom": "d19921bc",
+        "pt": "Imensos objetos construídos, ou os vestígios de criadores desconhecidos ou desaparecidos, alienígenas ou não.",
+        "ptFrom": "d19921bc"
+      },
+      "includes": {
+        "en": "Megastructures, derelict ships, relics of lost civilizations, zones left behind by visitors.",
+        "es": "Megaestructuras, naves abandonadas, reliquias de civilizaciones perdidas, zonas dejadas atrás por visitantes.",
+        "esFrom": "b9c6977c",
+        "pt": "Megaestruturas, naves abandonadas, relíquias de civilizações perdidas, zonas deixadas para trás por visitantes.",
+        "ptFrom": "b9c6977c"
+      },
+      "examples": [
+        "Ringworld (Larry Niven, 1970)",
+        "Rendezvous with Rama (Arthur C. Clarke, 1973)"
+      ]
+    },
+    {
+      "id": "alien-worlds",
+      "family": "novum",
+      "group": "space-contact",
+      "label": {
+        "en": "Alien worlds",
+        "es": "Mundos alienígenas",
+        "esFrom": "2611013b",
+        "pt": "Mundos alienígenas",
+        "ptFrom": "2611013b"
+      },
+      "definition": {
+        "en": "Imagined planets, their environments and their life, explored as objects of speculation.",
+        "es": "Planetas imaginados, sus entornos y su vida, explorados como objetos de especulación.",
+        "esFrom": "47a753e4",
+        "pt": "Planetas imaginados, seus ambientes e sua vida, explorados como objetos de especulação.",
+        "ptFrom": "47a753e4"
+      },
+      "includes": {
+        "en": "Planetary romance, xenobiology, the ecology of another world; invented secondary worlds with no place in our space or time, explored as objects of speculation with their species and ecology.",
+        "es": "Romance planetario, xenobiología, la ecología de otro mundo; mundos secundarios inventados, sin lugar en nuestro espacio ni en nuestro tiempo, explorados como objetos de especulación con sus especies y su ecología.",
+        "esFrom": "69352854",
+        "pt": "Romance planetário, xenobiologia, a ecologia de outro mundo; mundos secundários inventados, sem lugar em nosso espaço ou tempo, explorados como objetos de especulação com suas espécies e sua ecologia.",
+        "ptFrom": "69352854"
+      },
+      "excludes": {
+        "en": "Encounters with an alien intelligence (use alien-contact; code both when both matter).",
+        "es": "Encuentros con una inteligencia alienígena (usar alien-contact; codificar ambos cuando ambos importen).",
+        "esFrom": "2811d438",
+        "pt": "Encontros com uma inteligência alienígena (usar alien-contact; codificar os dois quando ambos importam).",
+        "ptFrom": "2811d438"
+      },
+      "examples": [
+        "Somnium (Johannes Kepler, 1634)",
+        "Mission of Gravity (Hal Clement, 1953)"
+      ]
+    },
+    {
+      "id": "time-travel",
+      "family": "novum",
+      "group": "time-reality",
+      "label": {
+        "en": "Time travel",
+        "es": "Viaje en el tiempo",
+        "esFrom": "1dd04482",
+        "pt": "Viagem no tempo",
+        "ptFrom": "1dd04482"
+      },
+      "definition": {
+        "en": "Movement through time, or communication across it.",
+        "es": "Movimiento a través del tiempo, o comunicación a través de él.",
+        "esFrom": "4f1ca91a",
+        "pt": "Movimento pelo tempo, ou comunicação através dele.",
+        "ptFrom": "4f1ca91a"
+      },
+      "includes": {
+        "en": "Time machines, involuntary displacement in time, messages to the past, time loops, devices that show the future or the past; the long sleep or suspended animation that carries a sleeper into the future.",
+        "es": "Máquinas del tiempo, desplazamientos involuntarios en el tiempo, mensajes al pasado, bucles temporales, dispositivos que muestran el futuro o el pasado; el largo sueño o la animación suspendida que lleva a un durmiente al futuro.",
+        "esFrom": "971eea42",
+        "pt": "Máquinas do tempo, deslocamento involuntário no tempo, mensagens ao passado, laços temporais, dispositivos que mostram o futuro ou o passado; o longo sono ou a animação suspensa que leva quem dorme ao futuro.",
+        "ptFrom": "971eea42"
+      },
+      "examples": [
+        "The Time Machine (H. G. Wells, 1895)",
+        "Kindred (Octavia E. Butler, 1979)"
+      ]
+    },
+    {
+      "id": "alternate-history",
+      "family": "novum",
+      "group": "time-reality",
+      "label": {
+        "en": "Alternate history",
+        "es": "Historia alternativa",
+        "esFrom": "67cf00b6",
+        "pt": "História alternativa",
+        "ptFrom": "67cf00b6"
+      },
+      "definition": {
+        "en": "History that diverged from ours at some point of change.",
+        "es": "Una historia que divergió de la nuestra en algún punto de cambio.",
+        "esFrom": "b3466828",
+        "pt": "Uma história que divergiu da nossa em algum ponto de mudança.",
+        "ptFrom": "b3466828"
+      },
+      "examples": [
+        "The Man in the High Castle (Philip K. Dick, 1962)",
+        "The Years of Rice and Salt (Kim Stanley Robinson, 2002)"
+      ],
+      "includes": {
+        "en": "Counterfactual versions of a historical period even without a stated point of divergence, when no crossing between worlds is involved.",
+        "es": "Versiones contrafácticas de un periodo histórico, aun sin un punto de divergencia explícito, cuando no hay ningún cruce entre mundos.",
+        "esFrom": "639375db",
+        "pt": "Versões contrafactuais de um período histórico, mesmo sem um ponto de divergência declarado, quando não há passagem entre mundos.",
+        "ptFrom": "639375db"
+      }
+    },
+    {
+      "id": "parallel-worlds",
+      "family": "novum",
+      "group": "time-reality",
+      "label": {
+        "en": "Parallel worlds and dimensions",
+        "es": "Mundos paralelos y dimensiones",
+        "esFrom": "60b0479a",
+        "pt": "Mundos paralelos e dimensões",
+        "ptFrom": "60b0479a"
+      },
+      "definition": {
+        "en": "Other universes, dimensions or versions of reality that coexist with ours.",
+        "es": "Otros universos, dimensiones o versiones de la realidad que coexisten con la nuestra.",
+        "esFrom": "a2422d7e",
+        "pt": "Outros universos, dimensões ou versões da realidade que coexistem com a nossa.",
+        "ptFrom": "a2422d7e"
+      },
+      "includes": {
+        "en": "Multiverses, higher dimensions, crossings between worlds.",
+        "es": "Multiversos, dimensiones superiores, cruces entre mundos.",
+        "esFrom": "dc21c0a3",
+        "pt": "Multiversos, dimensões superiores, passagens entre mundos.",
+        "ptFrom": "dc21c0a3"
+      },
+      "excludes": {
+        "en": "A single divergent history with no crossing (use alternate-history).",
+        "es": "Una sola historia divergente, sin cruce (usar alternate-history).",
+        "esFrom": "9dd5982b",
+        "pt": "Uma única história divergente, sem passagem (usar alternate-history).",
+        "ptFrom": "9dd5982b"
+      },
+      "examples": [
+        "Flatland (Edwin A. Abbott, 1884)",
+        "The Space Between Worlds (Micaiah Johnson, 2020)"
+      ]
+    },
+    {
+      "id": "deep-time",
+      "family": "novum",
+      "group": "time-reality",
+      "label": {
+        "en": "Deep time and the far future",
+        "es": "Tiempo profundo y futuro lejano",
+        "esFrom": "714aeec5",
+        "pt": "Tempo profundo e futuro distante",
+        "ptFrom": "714aeec5"
+      },
+      "definition": {
+        "en": "Settings in the very far future or across vast spans of time.",
+        "es": "Ambientaciones en un futuro muy lejano o a lo largo de vastos lapsos de tiempo.",
+        "esFrom": "8baaad1f",
+        "pt": "Ambientações num futuro muito distante ou ao longo de vastos intervalos de tempo.",
+        "ptFrom": "8baaad1f"
+      },
+      "includes": {
+        "en": "Dying earths, the end of humanity or of the universe, histories spanning millions of years.",
+        "es": "Tierras moribundas, el fin de la humanidad o del universo, historias que abarcan millones de años.",
+        "esFrom": "16f5887a",
+        "pt": "Terras moribundas, o fim da humanidade ou do universo, histórias que abarcam milhões de anos.",
+        "ptFrom": "16f5887a"
+      },
+      "examples": [
+        "Last and First Men (Olaf Stapledon, 1930)",
+        "The Dying Earth (Jack Vance, 1950)"
+      ]
+    },
+    {
+      "id": "new-physics",
+      "family": "novum",
+      "group": "time-reality",
+      "label": {
+        "en": "New physics and cosmic phenomena",
+        "es": "Nueva física y fenómenos cósmicos",
+        "esFrom": "a559a782",
+        "pt": "Nova física e fenômenos cósmicos",
+        "ptFrom": "a559a782"
+      },
+      "definition": {
+        "en": "Invented or extreme physics, astronomical events or cosmic scenarios that drive the story.",
+        "es": "Física inventada o extrema, acontecimientos astronómicos o escenarios cósmicos que impulsan el relato.",
+        "esFrom": "91200b27",
+        "pt": "Física inventada ou extrema, eventos astronômicos ou cenários cósmicos que movem a história.",
+        "ptFrom": "91200b27"
+      },
+      "includes": {
+        "en": "Altered physical laws, impossible materials, extreme planets and stars.",
+        "es": "Leyes físicas alteradas, materiales imposibles, planetas y estrellas extremos.",
+        "esFrom": "34eb2c73",
+        "pt": "Leis físicas alteradas, materiais impossíveis, planetas e estrelas extremos.",
+        "ptFrom": "34eb2c73"
+      },
+      "excludes": {
+        "en": "Cosmic events whose role is to destroy (use natural-catastrophe).",
+        "es": "Acontecimientos cósmicos cuyo papel es destruir (usar natural-catastrophe).",
+        "esFrom": "6ce0a1b2",
+        "pt": "Eventos cósmicos cujo papel é destruir (usar natural-catastrophe).",
+        "ptFrom": "6ce0a1b2"
+      },
+      "examples": [
+        "Nightfall (Isaac Asimov, 1941)",
+        "The Three-Body Problem (Liu Cixin, 2006)"
+      ]
+    },
+    {
+      "id": "alternative-society",
+      "family": "novum",
+      "group": "social-orders",
+      "label": {
+        "en": "Alternative society",
+        "es": "Sociedad alternativa",
+        "esFrom": "c6eb93a5",
+        "pt": "Sociedade alternativa",
+        "ptFrom": "c6eb93a5"
+      },
+      "definition": {
+        "en": "An imagined social, political or economic order presented as the world of the story.",
+        "es": "Un orden social, político o económico imaginado, presentado como el mundo del relato.",
+        "esFrom": "a0460e8c",
+        "pt": "Uma ordem social, política ou econômica imaginada, apresentada como o mundo da história.",
+        "ptFrom": "a0460e8c"
+      },
+      "includes": {
+        "en": "Utopias, dystopias, future states, societies built on one changed rule, invented cultures as thought experiments.",
+        "es": "Utopías, distopías, Estados futuros, sociedades construidas sobre una sola regla cambiada, culturas inventadas como experimentos mentales.",
+        "esFrom": "ba0c3bb1",
+        "pt": "Utopias, distopias, Estados futuros, sociedades construídas sobre uma única regra alterada, culturas inventadas como experimentos mentais.",
+        "ptFrom": "ba0c3bb1"
+      },
+      "examples": [
+        "Looking Backward (Edward Bellamy, 1888)",
+        "Nineteen Eighty-Four (George Orwell, 1949)"
+      ]
+    },
+    {
+      "id": "social-engineering",
+      "family": "novum",
+      "group": "social-orders",
+      "label": {
+        "en": "Social engineering",
+        "es": "Ingeniería social",
+        "esFrom": "524f9f3c",
+        "pt": "Engenharia social",
+        "ptFrom": "524f9f3c"
+      },
+      "definition": {
+        "en": "Technologies or sciences for predicting, shaping or controlling people and societies.",
+        "es": "Tecnologías o ciencias para predecir, moldear o controlar a las personas y las sociedades.",
+        "esFrom": "4228680c",
+        "pt": "Tecnologias ou ciências para prever, moldar ou controlar pessoas e sociedades.",
+        "ptFrom": "4228680c"
+      },
+      "includes": {
+        "en": "Surveillance, conditioning, mind control, eugenic policy, engineered drugs, sciences that forecast and steer history (such as psychohistory); technologies that shape emotion and mood, imposed or chosen.",
+        "es": "Vigilancia, condicionamiento, control mental, política eugenésica, drogas diseñadas, ciencias que pronostican y dirigen la historia (como la psicohistoria); tecnologías que moldean la emoción y el estado de ánimo, impuestas o elegidas.",
+        "esFrom": "49d47b48",
+        "pt": "Vigilância, condicionamento, controle da mente, política eugênica, drogas projetadas, ciências que preveem e conduzem a história (como a psico-história); tecnologias que moldam a emoção e o humor, impostas ou escolhidas.",
+        "ptFrom": "49d47b48"
+      },
+      "excludes": {
+        "en": "The society itself (use alternative-society; code both when both matter).",
+        "es": "La sociedad misma (usar alternative-society; codificar ambos cuando ambos importen).",
+        "esFrom": "0c982380",
+        "pt": "A própria sociedade (usar alternative-society; codificar os dois quando ambos importam).",
+        "ptFrom": "0c982380"
+      },
+      "examples": [
+        "We (Yevgeny Zamyatin, 1924)",
+        "A Clockwork Orange (Anthony Burgess, 1962)"
+      ]
+    },
+    {
+      "id": "future-war",
+      "family": "novum",
+      "group": "social-orders",
+      "label": {
+        "en": "Future war",
+        "es": "Guerra futura",
+        "esFrom": "d0a85882",
+        "pt": "Guerra futura",
+        "ptFrom": "d0a85882"
+      },
+      "definition": {
+        "en": "The war of the future and its weapons as a central speculative element.",
+        "es": "La guerra del futuro y sus armas como elemento especulativo central.",
+        "esFrom": "0b498cc1",
+        "pt": "A guerra do futuro e suas armas como elemento especulativo central.",
+        "ptFrom": "0b498cc1"
+      },
+      "includes": {
+        "en": "Super-weapons, future wars between nations, interstellar war.",
+        "es": "Superarmas, guerras futuras entre naciones, guerra interestelar.",
+        "esFrom": "863f7914",
+        "pt": "Superarmas, guerras futuras entre nações, guerra interestelar.",
+        "ptFrom": "863f7914"
+      },
+      "excludes": {
+        "en": "Nuclear war and its aftermath (use nuclear-catastrophe); alien conquest (use alien-invasion).",
+        "es": "La guerra nuclear y sus secuelas (usar nuclear-catastrophe); la conquista alienígena (usar alien-invasion).",
+        "esFrom": "e903902b",
+        "pt": "Guerra nuclear e suas consequências (usar nuclear-catastrophe); conquista alienígena (usar alien-invasion).",
+        "ptFrom": "e903902b"
+      },
+      "examples": [
+        "The War in the Air (H. G. Wells, 1908)",
+        "The Forever War (Joe Haldeman, 1974)"
+      ]
+    },
+    {
+      "id": "natural-catastrophe",
+      "family": "novum",
+      "group": "catastrophe",
+      "label": {
+        "en": "Natural and cosmic catastrophe",
+        "es": "Catástrofe natural y cósmica",
+        "esFrom": "788359ca",
+        "pt": "Catástrofe natural e cósmica",
+        "ptFrom": "788359ca"
+      },
+      "definition": {
+        "en": "Disaster from nature or the cosmos.",
+        "es": "Desastre procedente de la naturaleza o del cosmos.",
+        "esFrom": "a1ff9a4b",
+        "pt": "Desastre vindo da natureza ou do cosmo.",
+        "ptFrom": "a1ff9a4b"
+      },
+      "includes": {
+        "en": "Comets, floods, poison clouds, a changing sun, new ice ages.",
+        "es": "Cometas, inundaciones, nubes venenosas, un sol que cambia, nuevas glaciaciones.",
+        "esFrom": "3c51d86c",
+        "pt": "Cometas, inundações, nuvens venenosas, um sol que muda, novas eras glaciais.",
+        "ptFrom": "3c51d86c"
+      },
+      "excludes": {
+        "en": "Disasters caused by human technology (use nuclear-catastrophe, climate-change or ecological-crisis); disease (use pandemic).",
+        "es": "Desastres causados por la tecnología humana (usar nuclear-catastrophe, climate-change o ecological-crisis); la enfermedad (usar pandemic).",
+        "esFrom": "cdc8494a",
+        "pt": "Desastres causados pela tecnologia humana (usar nuclear-catastrophe, climate-change ou ecological-crisis); doença (usar pandemic).",
+        "ptFrom": "cdc8494a"
+      },
+      "examples": [
+        "The Purple Cloud (M. P. Shiel, 1901)",
+        "The Drowned World (J. G. Ballard, 1962)"
+      ]
+    },
+    {
+      "id": "nuclear-catastrophe",
+      "family": "novum",
+      "group": "catastrophe",
+      "label": {
+        "en": "Nuclear catastrophe",
+        "es": "Catástrofe nuclear",
+        "esFrom": "07d0f758",
+        "pt": "Catástrofe nuclear",
+        "ptFrom": "07d0f758"
+      },
+      "definition": {
+        "en": "Atomic war, weapons or accidents, and their aftermath.",
+        "es": "Guerra, armas o accidentes atómicos, y sus secuelas.",
+        "esFrom": "2063b7b8",
+        "pt": "Guerra, armas ou acidentes atômicos, e suas consequências.",
+        "ptFrom": "2063b7b8"
+      },
+      "examples": [
+        "On the Beach (Nevil Shute, 1957)",
+        "A Canticle for Leibowitz (Walter M. Miller Jr., 1959)"
+      ]
+    },
+    {
+      "id": "climate-change",
+      "family": "novum",
+      "group": "catastrophe",
+      "label": {
+        "en": "Climate change",
+        "es": "Cambio climático",
+        "esFrom": "521f4b91",
+        "pt": "Mudança climática",
+        "ptFrom": "521f4b91"
+      },
+      "definition": {
+        "en": "Human-caused change in the planet's climate, and its consequences.",
+        "es": "Cambio de origen humano en el clima del planeta, y sus consecuencias.",
+        "esFrom": "e3e36207",
+        "pt": "Mudança no clima do planeta causada pelo ser humano, e suas consequências.",
+        "ptFrom": "e3e36207"
+      },
+      "excludes": {
+        "en": "Climate changed by natural causes (use natural-catastrophe).",
+        "es": "Clima alterado por causas naturales (usar natural-catastrophe).",
+        "esFrom": "47b3724d",
+        "pt": "Clima alterado por causas naturais (usar natural-catastrophe).",
+        "ptFrom": "47b3724d"
+      },
+      "examples": [
+        "The Water Knife (Paolo Bacigalupi, 2015)",
+        "The Ministry for the Future (Kim Stanley Robinson, 2020)"
+      ],
+      "includes": {
+        "en": "The responses to it as well: mitigation, adaptation, geoengineering, climate politics.",
+        "es": "También las respuestas a él: mitigación, adaptación, geoingeniería, política climática.",
+        "esFrom": "fe8c275e",
+        "pt": "Também as respostas a ela: mitigação, adaptação, geoengenharia, política climática.",
+        "ptFrom": "fe8c275e"
+      }
+    },
+    {
+      "id": "ecological-crisis",
+      "family": "novum",
+      "group": "catastrophe",
+      "label": {
+        "en": "Ecological crisis",
+        "es": "Crisis ecológica",
+        "esFrom": "3a00d1e4",
+        "pt": "Crise ecológica",
+        "ptFrom": "3a00d1e4"
+      },
+      "definition": {
+        "en": "Human damage to the environment other than climate change.",
+        "es": "Daño causado por el ser humano al medio ambiente, aparte del cambio climático.",
+        "esFrom": "63c6ba4b",
+        "pt": "Danos causados pelo ser humano ao meio ambiente, exceto a mudança climática.",
+        "ptFrom": "63c6ba4b"
+      },
+      "includes": {
+        "en": "Pollution, overpopulation, exhausted resources, mass extinction.",
+        "es": "Contaminación, superpoblación, recursos agotados, extinción masiva.",
+        "esFrom": "10b84c53",
+        "pt": "Poluição, superpopulação, recursos esgotados, extinção em massa.",
+        "ptFrom": "10b84c53"
+      },
+      "examples": [
+        "Make Room! Make Room! (Harry Harrison, 1966)",
+        "The Sheep Look Up (John Brunner, 1972)"
+      ]
+    },
+    {
+      "id": "pandemic",
+      "family": "novum",
+      "group": "catastrophe",
+      "label": {
+        "en": "Pandemic",
+        "es": "Pandemia",
+        "esFrom": "98d06eef",
+        "pt": "Pandemia",
+        "ptFrom": "98d06eef"
+      },
+      "definition": {
+        "en": "Disease spreading through a population, natural or engineered.",
+        "es": "Enfermedad que se propaga por una población, natural o creada por ingeniería.",
+        "esFrom": "5204b740",
+        "pt": "Doença que se espalha por uma população, natural ou criada por engenharia.",
+        "ptFrom": "5204b740"
+      },
+      "examples": [
+        "The Last Man (Mary Shelley, 1826)",
+        "Station Eleven (Emily St. John Mandel, 2014)"
+      ]
+    },
+    {
+      "id": "post-collapse",
+      "family": "novum",
+      "group": "catastrophe",
+      "label": {
+        "en": "After the collapse",
+        "es": "Después del colapso",
+        "esFrom": "e04fdd47",
+        "pt": "Depois do colapso",
+        "ptFrom": "e04fdd47"
+      },
+      "definition": {
+        "en": "Life after the fall of civilization, whatever caused it.",
+        "es": "La vida después de la caída de la civilización, sea cual sea su causa.",
+        "esFrom": "45734291",
+        "pt": "A vida depois da queda da civilização, seja qual for a causa.",
+        "ptFrom": "45734291"
+      },
+      "includes": {
+        "en": "Survival, rebuilding, new societies among the ruins. Code the cause as well when the work shows it.",
+        "es": "Supervivencia, reconstrucción, nuevas sociedades entre las ruinas. Codificar también la causa cuando la obra la muestre.",
+        "esFrom": "1cb7e67d",
+        "pt": "Sobrevivência, reconstrução, novas sociedades entre as ruínas. Codificar também a causa quando a obra a mostra.",
+        "ptFrom": "1cb7e67d"
+      },
+      "examples": [
+        "Earth Abides (George R. Stewart, 1949)",
+        "The Road (Cormac McCarthy, 2006)"
+      ]
+    },
+    {
+      "id": "psi-powers",
+      "family": "novum",
+      "group": "other-novum",
+      "label": {
+        "en": "Psychic powers",
+        "es": "Poderes psíquicos",
+        "esFrom": "9f7a1067",
+        "pt": "Poderes psíquicos",
+        "ptFrom": "9f7a1067"
+      },
+      "definition": {
+        "en": "Mental or innate powers presented as natural or scientific.",
+        "es": "Poderes mentales o innatos presentados como naturales o científicos.",
+        "esFrom": "3191ca7c",
+        "pt": "Poderes mentais ou inatos apresentados como naturais ou científicos.",
+        "ptFrom": "3191ca7c"
+      },
+      "includes": {
+        "en": "Telepathy, precognition, telekinesis, inborn powers over matter or energy.",
+        "es": "Telepatía, precognición, telequinesis, poderes innatos sobre la materia o la energía.",
+        "esFrom": "4c1e504b",
+        "pt": "Telepatia, precognição, telecinese, poderes inatos sobre a matéria ou a energia.",
+        "ptFrom": "4c1e504b"
+      },
+      "examples": [
+        "Slan (A. E. van Vogt, 1940)",
+        "The Midwich Cuckoos (John Wyndham, 1957)"
+      ],
+      "excludes": {
+        "en": "Minds merged into one (use collective-minds).",
+        "es": "Mentes fundidas en una sola (usar collective-minds).",
+        "esFrom": "81ddb73e",
+        "pt": "Mentes fundidas numa só (usar collective-minds).",
+        "ptFrom": "81ddb73e"
+      }
+    },
+    {
+      "id": "unexplored-earth",
+      "family": "novum",
+      "group": "other-novum",
+      "label": {
+        "en": "Unexplored Earth",
+        "es": "Tierra inexplorada",
+        "esFrom": "17fbddfa",
+        "pt": "Terra inexplorada",
+        "ptFrom": "17fbddfa"
+      },
+      "definition": {
+        "en": "Uncharted or hidden regions of the Earth, explored as speculative territory.",
+        "es": "Regiones de la Tierra no cartografiadas u ocultas, exploradas como territorio especulativo.",
+        "esFrom": "1addac5f",
+        "pt": "Regiões da Terra não mapeadas ou ocultas, exploradas como território especulativo.",
+        "ptFrom": "1addac5f"
+      },
+      "includes": {
+        "en": "Ocean depths, polar wastes, the interior of the Earth, lost lands, hidden civilizations, surviving prehistoric worlds.",
+        "es": "Profundidades oceánicas, desiertos polares, el interior de la Tierra, tierras perdidas, civilizaciones ocultas, mundos prehistóricos supervivientes.",
+        "esFrom": "b8448ca6",
+        "pt": "Profundezas do oceano, ermos polares, o interior da Terra, terras perdidas, civilizações ocultas, mundos pré-históricos sobreviventes.",
+        "ptFrom": "b8448ca6"
+      },
+      "examples": [
+        "Journey to the Center of the Earth (Jules Verne, 1864)",
+        "The Lost World (Arthur Conan Doyle, 1912)"
+      ]
+    },
+    {
+      "id": "environmental-engineering",
+      "family": "novum",
+      "group": "other-novum",
+      "label": {
+        "en": "Environmental engineering",
+        "es": "Ingeniería ambiental",
+        "esFrom": "b6198ac0",
+        "pt": "Engenharia ambiental",
+        "ptFrom": "b6198ac0"
+      },
+      "definition": {
+        "en": "Technologies that harness energy or reshape the environment and weather on purpose.",
+        "es": "Tecnologías que aprovechan la energía o transforman a propósito el medio ambiente y el tiempo atmosférico.",
+        "esFrom": "b206b224",
+        "pt": "Tecnologias que aproveitam a energia ou remodelam de propósito o meio ambiente e as condições meteorológicas.",
+        "ptFrom": "b206b224"
+      },
+      "includes": {
+        "en": "Solar and other new energy, weather control, large-scale engineering of the Earth itself.",
+        "es": "Energía solar y otras energías nuevas, control meteorológico, ingeniería a gran escala de la Tierra misma.",
+        "esFrom": "5628322b",
+        "pt": "Energia solar e outras energias novas, controle meteorológico, engenharia em grande escala da própria Terra.",
+        "ptFrom": "5628322b"
+      },
+      "excludes": {
+        "en": "Remaking other worlds (use space-colonization); responses to climate change (use climate-change).",
+        "es": "Rehacer otros mundos (usar space-colonization); respuestas al cambio climático (usar climate-change).",
+        "esFrom": "b10b32dc",
+        "pt": "Refazer outros mundos (usar space-colonization); respostas à mudança climática (usar climate-change).",
+        "ptFrom": "b10b32dc"
+      },
+      "examples": [
+        "Sultana's Dream (Rokeya Sakhawat Hossain, 1905)",
+        "Ralph 124C 41+ (Hugo Gernsback, 1911)"
+      ]
+    },
+    {
+      "id": "extraordinary-invention",
+      "family": "novum",
+      "group": "other-novum",
+      "label": {
+        "en": "Extraordinary invention",
+        "es": "Invención extraordinaria",
+        "esFrom": "9c3c8078",
+        "pt": "Invenção extraordinária",
+        "ptFrom": "9c3c8078"
+      },
+      "definition": {
+        "en": "A single remarkable invention that drives the story.",
+        "es": "Una sola invención notable que impulsa el relato.",
+        "esFrom": "f19a14db",
+        "pt": "Uma única invenção notável que move a história.",
+        "ptFrom": "f19a14db"
+      },
+      "includes": {
+        "en": "Invisibility, flying machines or submarines ahead of their time, death rays.",
+        "es": "Invisibilidad, máquinas voladoras o submarinos adelantados a su tiempo, rayos de la muerte.",
+        "esFrom": "6f523c79",
+        "pt": "Invisibilidade, máquinas voadoras ou submarinos à frente de seu tempo, raios da morte.",
+        "ptFrom": "6f523c79"
+      },
+      "excludes": {
+        "en": "Use only for an invention no specific code covers. It may sit next to codes for other speculative elements of the work, never as a second code for the same element; Science as an institution or a programme of many inventions (use organized-science).",
+        "es": "Usar solo para una invención que ningún código específico cubra. Puede figurar junto a códigos de otros elementos especulativos de la obra, nunca como segundo código para el mismo elemento; la ciencia como institución o un programa de muchas invenciones (usar organized-science).",
+        "esFrom": "0d64827b",
+        "pt": "Usar só para uma invenção que nenhum código específico cobre. Pode estar ao lado de códigos para outros elementos especulativos da obra, nunca como segundo código para o mesmo elemento; a ciência como instituição ou um programa de muitas invenções (usar organized-science).",
+        "ptFrom": "0d64827b"
+      },
+      "examples": [
+        "Robur the Conqueror (Jules Verne, 1886)",
+        "The Invisible Man (H. G. Wells, 1897)"
+      ]
+    },
+    {
+      "id": "organized-science",
+      "family": "novum",
+      "group": "other-novum",
+      "label": {
+        "en": "Organized science",
+        "es": "Ciencia organizada",
+        "esFrom": "66ec11d3",
+        "pt": "Ciência organizada",
+        "ptFrom": "66ec11d3"
+      },
+      "definition": {
+        "en": "Science itself imagined as the speculative element: research institutions, programmes of discovery and invention, and the scientists who run them, when the work invents them rather than merely using them as background.",
+        "es": "La ciencia misma imaginada como el elemento especulativo: instituciones de investigación, programas de descubrimiento e invención, y los científicos que los dirigen, cuando la obra los inventa en lugar de limitarse a usarlos como trasfondo.",
+        "esFrom": "86cf4030",
+        "pt": "A própria ciência imaginada como o elemento especulativo: instituições de pesquisa, programas de descoberta e invenção, e os cientistas que os dirigem, quando a obra os inventa em vez de apenas usá-los como pano de fundo.",
+        "ptFrom": "86cf4030"
+      },
+      "includes": {
+        "en": "Academies and colleges of research, catalogues of anticipated inventions, the projector or mad scientist as a type, a society remade by science as a whole.",
+        "es": "Academias y colegios de investigación, catálogos de invenciones anticipadas, el proyectista o el científico loco como tipo, una sociedad rehecha por la ciencia en su conjunto.",
+        "esFrom": "a60f51ee",
+        "pt": "Academias e colégios de pesquisa, catálogos de invenções antecipadas, o projetista ou o cientista louco como tipo, uma sociedade refeita pela ciência como um todo.",
+        "ptFrom": "a60f51ee"
+      },
+      "excludes": {
+        "en": "A single invention that drives the story (use extraordinary-invention or the specific code); the ethics of research (use the question scientific-responsibility).",
+        "es": "Una sola invención que impulsa el relato (usar extraordinary-invention o el código específico); la ética de la investigación (usar la cuestión scientific-responsibility).",
+        "esFrom": "89df5880",
+        "pt": "Uma única invenção que move a história (usar extraordinary-invention ou o código específico); a ética da pesquisa (usar a questão scientific-responsibility).",
+        "ptFrom": "89df5880"
+      },
+      "examples": [
+        "New Atlantis (Francis Bacon, 1626)",
+        "Gulliver's Travels (Jonathan Swift, 1726)"
+      ]
+    },
+    {
+      "id": "identity",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Identity",
+        "es": "Identidad",
+        "esFrom": "999f23fc",
+        "pt": "Identidade",
+        "ptFrom": "999f23fc"
+      },
+      "definition": {
+        "en": "What makes someone a particular self, and the same self over time.",
+        "es": "Lo que hace de alguien un yo particular, y el mismo yo a lo largo del tiempo.",
+        "esFrom": "39cdffc7",
+        "pt": "O que faz de alguém um eu particular, e o mesmo eu ao longo do tempo.",
+        "ptFrom": "39cdffc7"
+      },
+      "includes": {
+        "en": "Doubles, divided selves, continuity of the self, multiple bodies or copies.",
+        "es": "Dobles, yoes divididos, la continuidad del yo, múltiples cuerpos o copias.",
+        "esFrom": "6253af84",
+        "pt": "Duplos, eus divididos, a continuidade do eu, múltiplos corpos ou cópias.",
+        "ptFrom": "6253af84"
+      },
+      "examples": [
+        "Strange Case of Dr Jekyll and Mr Hyde (Robert Louis Stevenson, 1886)",
+        "Ancillary Justice (Ann Leckie, 2013)"
+      ],
+      "excludes": {
+        "en": "Collective belonging to a nation, people or faith (use nation-nationalism, displacement-exile, race-racism or religion-faith); the nature of humankind (use human-nature).",
+        "es": "La pertenencia colectiva a una nación, un pueblo o una fe (usar nation-nationalism, displacement-exile, race-racism o religion-faith); la naturaleza del género humano (usar human-nature).",
+        "esFrom": "8e77770c",
+        "pt": "O pertencimento coletivo a uma nação, um povo ou uma fé (usar nation-nationalism, displacement-exile, race-racism ou religion-faith); a natureza da humanidade (usar human-nature).",
+        "ptFrom": "8e77770c"
+      }
+    },
+    {
+      "id": "consciousness",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Consciousness",
+        "es": "Conciencia",
+        "esFrom": "eeaa51da",
+        "pt": "Consciência",
+        "ptFrom": "eeaa51da"
+      },
+      "definition": {
+        "en": "What awareness is, and who or what has it.",
+        "es": "Qué es la conciencia, y quién o qué la tiene.",
+        "esFrom": "f8702bdd",
+        "pt": "O que é a consciência, e quem ou o que a tem.",
+        "ptFrom": "f8702bdd"
+      },
+      "examples": [
+        "Blindsight (Peter Watts, 2006)",
+        "Klara and the Sun (Kazuo Ishiguro, 2021)"
+      ]
+    },
+    {
+      "id": "memory",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Memory",
+        "es": "Memoria",
+        "esFrom": "c3963aed",
+        "pt": "Memória",
+        "ptFrom": "c3963aed"
+      },
+      "definition": {
+        "en": "How memory makes and unmakes people and societies.",
+        "es": "Cómo la memoria hace y deshace a las personas y las sociedades.",
+        "esFrom": "be7cbd4b",
+        "pt": "Como a memória faz e desfaz pessoas e sociedades.",
+        "ptFrom": "be7cbd4b"
+      },
+      "includes": {
+        "en": "Erased or implanted memories, collective memory, remembrance and forgetting.",
+        "es": "Recuerdos borrados o implantados, la memoria colectiva, la rememoración y el olvido.",
+        "esFrom": "a0205d47",
+        "pt": "Memórias apagadas ou implantadas, memória coletiva, a lembrança e o esquecimento.",
+        "ptFrom": "a0205d47"
+      },
+      "examples": [
+        "We Can Remember It for You Wholesale (Philip K. Dick, 1966)",
+        "The Giver (Lois Lowry, 1993)"
+      ]
+    },
+    {
+      "id": "mortality",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Mortality",
+        "es": "Mortalidad",
+        "esFrom": "a8c4c502",
+        "pt": "Mortalidade",
+        "ptFrom": "a8c4c502"
+      },
+      "definition": {
+        "en": "Death, finitude, and what to make of them.",
+        "es": "La muerte, la finitud, y qué pensar de ellas.",
+        "esFrom": "6542c054",
+        "pt": "A morte, a finitude, e o que pensar delas.",
+        "ptFrom": "6542c054"
+      },
+      "examples": [
+        "The Last Man (Mary Shelley, 1826)",
+        "Never Let Me Go (Kazuo Ishiguro, 2005)"
+      ]
+    },
+    {
+      "id": "embodiment",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Embodiment",
+        "es": "Corporeidad",
+        "esFrom": "5b095b5b",
+        "pt": "Corporeidade",
+        "ptFrom": "5b095b5b"
+      },
+      "definition": {
+        "en": "Living in a body: bodily autonomy, disability, transformation, the body as a site of control.",
+        "es": "Vivir en un cuerpo: la autonomía corporal, la discapacidad, la transformación, el cuerpo como lugar de control.",
+        "esFrom": "a617c089",
+        "pt": "Viver num corpo: a autonomia corporal, a deficiência, a transformação, o corpo como lugar de controle.",
+        "ptFrom": "a617c089"
+      },
+      "examples": [
+        "The Ship Who Sang (Anne McCaffrey, 1969)",
+        "Dawn (Octavia E. Butler, 1987)"
+      ],
+      "includes": {
+        "en": "Physical and cognitive or intellectual disability alike.",
+        "es": "Tanto la discapacidad física como la cognitiva o intelectual.",
+        "esFrom": "81f831d7",
+        "pt": "Tanto a deficiência física quanto a cognitiva ou intelectual.",
+        "ptFrom": "81f831d7"
+      }
+    },
+    {
+      "id": "personhood",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Personhood",
+        "es": "Condición de persona",
+        "esFrom": "1f35e543",
+        "pt": "Condição de pessoa",
+        "ptFrom": "1f35e543"
+      },
+      "definition": {
+        "en": "Where the line between human and non-human runs, and who counts as a person.",
+        "es": "Por dónde pasa la línea entre lo humano y lo no humano, y quién cuenta como persona.",
+        "esFrom": "a2946f7b",
+        "pt": "Por onde passa a linha entre o humano e o não humano, e quem conta como pessoa.",
+        "ptFrom": "a2946f7b"
+      },
+      "examples": [
+        "Frankenstein (Mary Shelley, 1818)",
+        "Do Androids Dream of Electric Sheep? (Philip K. Dick, 1968)"
+      ],
+      "excludes": {
+        "en": "The nature and worth of humankind as such (use human-nature).",
+        "es": "La naturaleza y el valor del género humano como tal (usar human-nature).",
+        "esFrom": "4e0a5977",
+        "pt": "A natureza e o valor da humanidade em si (usar human-nature).",
+        "ptFrom": "4e0a5977"
+      }
+    },
+    {
+      "id": "human-nature",
+      "family": "question",
+      "group": "self-mind",
+      "label": {
+        "en": "Human nature",
+        "es": "Naturaleza humana",
+        "esFrom": "d0333125",
+        "pt": "Natureza humana",
+        "ptFrom": "d0333125"
+      },
+      "definition": {
+        "en": "What humans are by nature: rational, corrupt or perfectible; the beast within, and good and evil in the species.",
+        "es": "Qué son los seres humanos por naturaleza: racionales, corruptos o perfectibles; la bestia interior, y el bien y el mal en la especie.",
+        "esFrom": "df1c1a03",
+        "pt": "O que os humanos são por natureza: racionais, corruptos ou perfectíveis; a fera interior, e o bem e o mal na espécie.",
+        "ptFrom": "df1c1a03"
+      },
+      "includes": {
+        "en": "Misanthropy and human pride, moral evil, the morally divided self, humankind judged from a non-human vantage.",
+        "es": "La misantropía y el orgullo humano, el mal moral, el yo moralmente dividido, el género humano juzgado desde una perspectiva no humana.",
+        "esFrom": "a6b40467",
+        "pt": "A misantropia e o orgulho humano, o mal moral, o eu moralmente dividido, a humanidade julgada de um ponto de vista não humano.",
+        "ptFrom": "a6b40467"
+      },
+      "excludes": {
+        "en": "Who counts as a person (use personhood); what makes a particular self (use identity).",
+        "es": "Quién cuenta como persona (usar personhood); qué hace de alguien un yo particular (usar identity).",
+        "esFrom": "8ca2f886",
+        "pt": "Quem conta como pessoa (usar personhood); o que faz um eu particular (usar identity).",
+        "ptFrom": "8ca2f886"
+      },
+      "examples": [
+        "Gulliver's Travels (Jonathan Swift, 1726)",
+        "Strange Case of Dr Jekyll and Mr Hyde (Robert Louis Stevenson, 1886)"
+      ]
+    },
+    {
+      "id": "otherness",
+      "family": "question",
+      "group": "encounter",
+      "label": {
+        "en": "Otherness",
+        "es": "Alteridad",
+        "esFrom": "0fb15b9b",
+        "pt": "Alteridade",
+        "ptFrom": "0fb15b9b"
+      },
+      "definition": {
+        "en": "Facing the radically different: fear, prejudice, understanding or kinship.",
+        "es": "Enfrentarse a lo radicalmente diferente: miedo, prejuicio, comprensión o afinidad.",
+        "esFrom": "4007c972",
+        "pt": "Encarar o radicalmente diferente: medo, preconceito, compreensão ou afinidade.",
+        "ptFrom": "4007c972"
+      },
+      "examples": [
+        "Solaris (Stanisław Lem, 1961)",
+        "The Left Hand of Darkness (Ursula K. Le Guin, 1969)"
+      ]
+    },
+    {
+      "id": "language-communication",
+      "family": "question",
+      "group": "encounter",
+      "label": {
+        "en": "Language and communication",
+        "es": "Lenguaje y comunicación",
+        "esFrom": "09f4f236",
+        "pt": "Linguagem e comunicação",
+        "ptFrom": "09f4f236"
+      },
+      "definition": {
+        "en": "How language shapes thought, and whether different minds can communicate at all.",
+        "es": "Cómo el lenguaje moldea el pensamiento, y si mentes diferentes pueden siquiera comunicarse.",
+        "esFrom": "c507a009",
+        "pt": "Como a linguagem molda o pensamento, e se mentes diferentes podem se comunicar de algum modo.",
+        "ptFrom": "c507a009"
+      },
+      "examples": [
+        "Babel-17 (Samuel R. Delany, 1966)",
+        "Story of Your Life (Ted Chiang, 1998)"
+      ]
+    },
+    {
+      "id": "empathy",
+      "family": "question",
+      "group": "encounter",
+      "label": {
+        "en": "Empathy",
+        "es": "Empatía",
+        "esFrom": "0c54faa4",
+        "pt": "Empatia",
+        "ptFrom": "0c54faa4"
+      },
+      "definition": {
+        "en": "The capacity to feel for others, its limits, and what tests it.",
+        "es": "La capacidad de compadecerse de los demás, sus límites, y lo que la pone a prueba.",
+        "esFrom": "e528fafd",
+        "pt": "A capacidade de se compadecer dos outros, seus limites, e o que a põe à prova.",
+        "ptFrom": "e528fafd"
+      },
+      "examples": [
+        "Do Androids Dream of Electric Sheep? (Philip K. Dick, 1968)",
+        "Speaker for the Dead (Orson Scott Card, 1986)"
+      ]
+    },
+    {
+      "id": "state-power",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "State power",
+        "es": "Poder del Estado",
+        "esFrom": "0f7ad5cf",
+        "pt": "Poder do Estado",
+        "ptFrom": "0f7ad5cf"
+      },
+      "definition": {
+        "en": "Concentrated political power and its abuse.",
+        "es": "El poder político concentrado y su abuso.",
+        "esFrom": "2a931e06",
+        "pt": "O poder político concentrado e seu abuso.",
+        "ptFrom": "2a931e06"
+      },
+      "includes": {
+        "en": "Totalitarianism, authoritarian states, theocracies, police states; bureaucracy and administrative indifference to individuals.",
+        "es": "Totalitarismo, Estados autoritarios, teocracias, Estados policiales; la burocracia y la indiferencia administrativa hacia los individuos.",
+        "esFrom": "3837e234",
+        "pt": "Totalitarismo, Estados autoritários, teocracias, Estados policiais; a burocracia e a indiferença administrativa aos indivíduos.",
+        "ptFrom": "3837e234"
+      },
+      "examples": [
+        "Nineteen Eighty-Four (George Orwell, 1949)",
+        "The Handmaid's Tale (Margaret Atwood, 1985)"
+      ]
+    },
+    {
+      "id": "freedom-control",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Freedom and control",
+        "es": "Libertad y control",
+        "esFrom": "d8192cf0",
+        "pt": "Liberdade e controle",
+        "ptFrom": "d8192cf0"
+      },
+      "definition": {
+        "en": "The freedom of the individual against conditioning, surveillance, censorship or social pressure.",
+        "es": "La libertad del individuo frente al condicionamiento, la vigilancia, la censura o la presión social.",
+        "esFrom": "0afcf0ac",
+        "pt": "A liberdade do indivíduo contra o condicionamento, a vigilância, a censura ou a pressão social.",
+        "ptFrom": "0afcf0ac"
+      },
+      "excludes": {
+        "en": "The structure of the state itself (use state-power; code both when both matter).",
+        "es": "La estructura del Estado mismo (usar state-power; codificar ambos cuando ambos importen).",
+        "esFrom": "2cda9620",
+        "pt": "A estrutura do próprio Estado (usar state-power; codificar os dois quando ambos importam).",
+        "ptFrom": "2cda9620"
+      },
+      "examples": [
+        "Fahrenheit 451 (Ray Bradbury, 1953)",
+        "A Clockwork Orange (Anthony Burgess, 1962)"
+      ],
+      "includes": {
+        "en": "Totalizing ideologies and systems of thought that reorder how people see the world.",
+        "es": "Ideologías y sistemas de pensamiento totalizadores que reordenan el modo en que las personas ven el mundo.",
+        "esFrom": "96c99ec5",
+        "pt": "Ideologias e sistemas de pensamento totalizantes que reordenam o modo como as pessoas veem o mundo.",
+        "ptFrom": "96c99ec5"
+      }
+    },
+    {
+      "id": "resistance-revolution",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Resistance and revolution",
+        "es": "Resistencia y revolución",
+        "esFrom": "3ae96886",
+        "pt": "Resistência e revolução",
+        "ptFrom": "3ae96886"
+      },
+      "definition": {
+        "en": "Rebellion and revolution, and how change against power happens.",
+        "es": "La rebelión y la revolución, y cómo se produce el cambio contra el poder.",
+        "esFrom": "3df043bb",
+        "pt": "A rebelião e a revolução, e como acontece a mudança contra o poder.",
+        "ptFrom": "3df043bb"
+      },
+      "examples": [
+        "The Iron Heel (Jack London, 1908)",
+        "The Star Fraction (Ken MacLeod, 1995)"
+      ]
+    },
+    {
+      "id": "inequality-class",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Inequality and class",
+        "es": "Desigualdad y clase",
+        "esFrom": "8f8345bb",
+        "pt": "Desigualdade e classe",
+        "ptFrom": "8f8345bb"
+      },
+      "definition": {
+        "en": "Class division, exploitation, and unequal access to the future.",
+        "es": "La división de clases, la explotación, y el acceso desigual al futuro.",
+        "esFrom": "79f1ad16",
+        "pt": "A divisão de classes, a exploração, e o acesso desigual ao futuro.",
+        "ptFrom": "79f1ad16"
+      },
+      "examples": [
+        "The Time Machine (H. G. Wells, 1895)",
+        "High-Rise (J. G. Ballard, 1975)"
+      ]
+    },
+    {
+      "id": "corporate-power",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Corporate power",
+        "es": "Poder corporativo",
+        "esFrom": "284d49ab",
+        "pt": "Poder corporativo",
+        "ptFrom": "284d49ab"
+      },
+      "definition": {
+        "en": "Markets, corporations and commodification as the forces that rule lives.",
+        "es": "Mercados, corporaciones y mercantilización como las fuerzas que rigen las vidas.",
+        "esFrom": "7a984518",
+        "pt": "Mercados, corporações e mercantilização como as forças que regem as vidas.",
+        "ptFrom": "7a984518"
+      },
+      "examples": [
+        "The Space Merchants (Frederik Pohl and C. M. Kornbluth, 1952)",
+        "Neuromancer (William Gibson, 1984)"
+      ]
+    },
+    {
+      "id": "colonialism-empire",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Colonialism and empire",
+        "es": "Colonialismo e imperio",
+        "esFrom": "cb6ae08b",
+        "pt": "Colonialismo e império",
+        "ptFrom": "cb6ae08b"
+      },
+      "definition": {
+        "en": "Conquest, empire and colonial domination, of other peoples or of other worlds.",
+        "es": "La conquista, el imperio y la dominación colonial, de otros pueblos o de otros mundos.",
+        "esFrom": "d438eb7a",
+        "pt": "A conquista, o império e a dominação colonial, de outros povos ou de outros mundos.",
+        "ptFrom": "d438eb7a"
+      },
+      "examples": [
+        "Dune (Frank Herbert, 1965)",
+        "The Word for World Is Forest (Ursula K. Le Guin, 1972)"
+      ]
+    },
+    {
+      "id": "war-violence",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "War and violence",
+        "es": "Guerra y violencia",
+        "esFrom": "0387a8bc",
+        "pt": "Guerra e violência",
+        "ptFrom": "0387a8bc"
+      },
+      "definition": {
+        "en": "War, militarism, and the ethics of violence.",
+        "es": "La guerra, el militarismo, y la ética de la violencia.",
+        "esFrom": "cd9e2f61",
+        "pt": "A guerra, o militarismo, e a ética da violência.",
+        "ptFrom": "cd9e2f61"
+      },
+      "examples": [
+        "Starship Troopers (Robert A. Heinlein, 1959)",
+        "The Forever War (Joe Haldeman, 1974)"
+      ]
+    },
+    {
+      "id": "justice-vengeance",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Justice and vengeance",
+        "es": "Justicia y venganza",
+        "esFrom": "47b9fcdc",
+        "pt": "Justiça e vingança",
+        "ptFrom": "47b9fcdc"
+      },
+      "definition": {
+        "en": "Crime, guilt, punishment and revenge: who is to blame, and what justice demands.",
+        "es": "El crimen, la culpa, el castigo y la venganza: quién tiene la culpa, y qué exige la justicia.",
+        "esFrom": "d74700fa",
+        "pt": "Crime, culpa, punição e vingança: quem é o culpado, e o que a justiça exige.",
+        "ptFrom": "d74700fa"
+      },
+      "examples": [
+        "The Stars My Destination (Alfred Bester, 1956)",
+        "Frankenstein in Baghdad (Ahmed Saadawi, 2013)"
+      ]
+    },
+    {
+      "id": "media-consumerism",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Media and consumerism",
+        "es": "Medios y consumismo",
+        "esFrom": "68404210",
+        "pt": "Mídia e consumismo",
+        "ptFrom": "68404210"
+      },
+      "definition": {
+        "en": "Mass media, spectacle, advertising and consumer culture.",
+        "es": "Los medios de comunicación de masas, el espectáculo, la publicidad y la cultura de consumo.",
+        "esFrom": "59e10eff",
+        "pt": "A mídia de massa, o espetáculo, a publicidade e a cultura de consumo.",
+        "ptFrom": "59e10eff"
+      },
+      "examples": [
+        "Feed (M. T. Anderson, 2002)",
+        "The Hunger Games (Suzanne Collins, 2008)"
+      ],
+      "includes": {
+        "en": "Philistinism: petty-bourgeois taste, mores and conformity.",
+        "es": "El filisteísmo: el gusto, las costumbres y el conformismo pequeñoburgueses.",
+        "esFrom": "8f60d2dc",
+        "pt": "O filistinismo: o gosto, os costumes e o conformismo pequeno-burgueses.",
+        "ptFrom": "8f60d2dc"
+      }
+    },
+    {
+      "id": "good-society",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "The good society",
+        "es": "La buena sociedad",
+        "esFrom": "90cb6326",
+        "pt": "A boa sociedade",
+        "ptFrom": "90cb6326"
+      },
+      "definition": {
+        "en": "What a good society would be: utopian designs, their costs, and their critics.",
+        "es": "Lo que sería una buena sociedad: los proyectos utópicos, su precio y sus críticos.",
+        "esFrom": "e896d4ce",
+        "pt": "O que seria uma boa sociedade: projetos utópicos, seus custos, e seus críticos.",
+        "ptFrom": "e896d4ce"
+      },
+      "examples": [
+        "Herland (Charlotte Perkins Gilman, 1915)",
+        "The Dispossessed (Ursula K. Le Guin, 1974)"
+      ],
+      "includes": {
+        "en": "The city and its architecture as the form of a social order.",
+        "es": "La ciudad y su arquitectura como forma de un orden social.",
+        "esFrom": "eb7ccd10",
+        "pt": "A cidade e sua arquitetura como a forma de uma ordem social.",
+        "ptFrom": "eb7ccd10"
+      }
+    },
+    {
+      "id": "collective-response",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Collective response",
+        "es": "Respuesta colectiva",
+        "esFrom": "cccbe5fc",
+        "pt": "Resposta coletiva",
+        "ptFrom": "cccbe5fc"
+      },
+      "definition": {
+        "en": "How societies organize and govern a collective response to a crisis: institutions, cooperation, policy.",
+        "es": "Cómo las sociedades organizan y gestionan una respuesta colectiva a una crisis: instituciones, cooperación, políticas públicas.",
+        "esFrom": "82d51109",
+        "pt": "Como as sociedades organizam e gerem uma resposta coletiva a uma crise: instituições, cooperação, políticas públicas.",
+        "ptFrom": "82d51109"
+      },
+      "excludes": {
+        "en": "The abuse of concentrated power (use state-power); designs for an ideal society (use good-society).",
+        "es": "El abuso del poder concentrado (usar state-power); los proyectos de una sociedad ideal (usar good-society).",
+        "esFrom": "5421946a",
+        "pt": "O abuso do poder concentrado (usar state-power); projetos de uma sociedade ideal (usar good-society).",
+        "ptFrom": "5421946a"
+      },
+      "examples": [
+        "Japan Sinks (Sakyō Komatsu, 1973)",
+        "The Ministry for the Future (Kim Stanley Robinson, 2020)"
+      ],
+      "includes": {
+        "en": "Public trust in science and expertise, when a warning contradicts what people see.",
+        "es": "La confianza pública en la ciencia y en el saber experto, cuando una advertencia contradice lo que la gente ve.",
+        "esFrom": "11ee8d35",
+        "pt": "A confiança pública na ciência e no conhecimento especializado, quando um alerta contradiz o que as pessoas veem.",
+        "ptFrom": "11ee8d35"
+      }
+    },
+    {
+      "id": "alienation",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Alienation",
+        "es": "Alienación",
+        "esFrom": "24afb1bf",
+        "pt": "Alienação",
+        "ptFrom": "24afb1bf"
+      },
+      "definition": {
+        "en": "Isolation, and the loss of connection or meaning in modern and technological life.",
+        "es": "El aislamiento, y la pérdida de vínculos o de sentido en la vida moderna y tecnológica.",
+        "esFrom": "91e6b530",
+        "pt": "O isolamento, e a perda de vínculos ou de sentido na vida moderna e tecnológica.",
+        "ptFrom": "91e6b530"
+      },
+      "examples": [
+        "The Machine Stops (E. M. Forster, 1909)",
+        "The Drowned World (J. G. Ballard, 1962)"
+      ]
+    },
+    {
+      "id": "labor-automation",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Labour and automation",
+        "es": "Trabajo y automatización",
+        "esFrom": "6e0b96f3",
+        "pt": "Trabalho e automação",
+        "ptFrom": "6e0b96f3"
+      },
+      "definition": {
+        "en": "Work and labour, and what becomes of them and of workers when machines do the work.",
+        "es": "El trabajo y la labor, y lo que ocurre con ellos y con los trabajadores cuando las máquinas hacen el trabajo.",
+        "esFrom": "dcdd5f0c",
+        "pt": "O trabalho e o labor, e o que acontece com eles e com os trabalhadores quando as máquinas fazem o trabalho.",
+        "ptFrom": "dcdd5f0c"
+      },
+      "examples": [
+        "R.U.R. (Karel Čapek, 1920)",
+        "Player Piano (Kurt Vonnegut, 1952)"
+      ]
+    },
+    {
+      "id": "heroism-leadership",
+      "family": "question",
+      "group": "power",
+      "label": {
+        "en": "Heroism and leadership",
+        "es": "Heroísmo y liderazgo",
+        "esFrom": "c5085427",
+        "pt": "Heroísmo e liderança",
+        "ptFrom": "c5085427"
+      },
+      "definition": {
+        "en": "Heroes, messiahs and charismatic leaders, and what following them costs.",
+        "es": "Héroes, mesías y líderes carismáticos, y lo que cuesta seguirlos.",
+        "esFrom": "9b5624fe",
+        "pt": "Heróis, messias e líderes carismáticos, e o que custa segui-los.",
+        "ptFrom": "9b5624fe"
+      },
+      "includes": {
+        "en": "The cult of the hero, messianic figures, the responsibility of leaders and of their followers.",
+        "es": "El culto al héroe, las figuras mesiánicas, la responsabilidad de los líderes y de sus seguidores.",
+        "esFrom": "738842b9",
+        "pt": "O culto do herói, figuras messiânicas, a responsabilidade dos líderes e de seus seguidores.",
+        "ptFrom": "738842b9"
+      },
+      "excludes": {
+        "en": "The power of a state as such (use state-power); faith and religious institutions (use religion-faith; code both when both matter).",
+        "es": "El poder de un Estado como tal (usar state-power); la fe y las instituciones religiosas (usar religion-faith; codificar ambos cuando ambos importen).",
+        "esFrom": "2c8aa5f9",
+        "pt": "O poder de um Estado em si (usar state-power); a fé e as instituições religiosas (usar religion-faith; codificar os dois quando ambos importam).",
+        "ptFrom": "2c8aa5f9"
+      },
+      "examples": [
+        "Dune Messiah (Frank Herbert, 1969)",
+        "Lord of Light (Roger Zelazny, 1967)"
+      ]
+    },
+    {
+      "id": "gender-sexuality",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Gender and sexuality",
+        "es": "Género y sexualidad",
+        "esFrom": "5f6cf027",
+        "pt": "Gênero e sexualidade",
+        "ptFrom": "5f6cf027"
+      },
+      "definition": {
+        "en": "Gender roles and sexuality, and how they are constructed.",
+        "es": "Los roles de género y la sexualidad, y cómo se construyen.",
+        "esFrom": "14a5f38c",
+        "pt": "Os papéis de gênero e a sexualidade, e como são construídos.",
+        "ptFrom": "14a5f38c"
+      },
+      "examples": [
+        "The Left Hand of Darkness (Ursula K. Le Guin, 1969)",
+        "The Female Man (Joanna Russ, 1975)"
+      ]
+    },
+    {
+      "id": "race-racism",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Race and racism",
+        "es": "Raza y racismo",
+        "esFrom": "762d03ff",
+        "pt": "Raça e racismo",
+        "ptFrom": "762d03ff"
+      },
+      "definition": {
+        "en": "Race, racism and racial hierarchies, including allegories of them.",
+        "es": "La raza, el racismo y las jerarquías raciales, incluidas sus alegorías.",
+        "esFrom": "7ea0eb87",
+        "pt": "Raça, racismo e hierarquias raciais, inclusive suas alegorias.",
+        "ptFrom": "7ea0eb87"
+      },
+      "includes": {
+        "en": "Works that criticise racial hierarchies and works that endorse them: the code records the question, not the work's answer.",
+        "es": "Obras que critican las jerarquías raciales y obras que las respaldan: el código registra la cuestión, no la respuesta de la obra.",
+        "esFrom": "84422377",
+        "pt": "Obras que criticam as hierarquias raciais e obras que as endossam: o código registra a questão, não a resposta da obra.",
+        "ptFrom": "84422377"
+      },
+      "examples": [
+        "O Presidente Negro (Monteiro Lobato, 1926)",
+        "Kindred (Octavia E. Butler, 1979)"
+      ]
+    },
+    {
+      "id": "religion-faith",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Religion and faith",
+        "es": "Religión y fe",
+        "esFrom": "4d8f3f1f",
+        "pt": "Religião e fé",
+        "ptFrom": "4d8f3f1f"
+      },
+      "definition": {
+        "en": "Faith, religion, the sacred, and religious institutions.",
+        "es": "La fe, la religión, lo sagrado y las instituciones religiosas.",
+        "esFrom": "ab087d3d",
+        "pt": "A fé, a religião, o sagrado, e as instituições religiosas.",
+        "ptFrom": "ab087d3d"
+      },
+      "examples": [
+        "A Canticle for Leibowitz (Walter M. Miller Jr., 1959)",
+        "The Sparrow (Mary Doria Russell, 1996)"
+      ]
+    },
+    {
+      "id": "family-reproduction",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Family and reproduction",
+        "es": "Familia y reproducción",
+        "esFrom": "b29b8168",
+        "pt": "Família e reprodução",
+        "ptFrom": "b29b8168"
+      },
+      "definition": {
+        "en": "Parenthood, reproduction, kinship and the family.",
+        "es": "La parentalidad, la reproducción, el parentesco y la familia.",
+        "esFrom": "46acdae9",
+        "pt": "A parentalidade, a reprodução, o parentesco e a família.",
+        "ptFrom": "46acdae9"
+      },
+      "examples": [
+        "The Handmaid's Tale (Margaret Atwood, 1985)",
+        "The Children of Men (P. D. James, 1992)"
+      ],
+      "excludes": {
+        "en": "Childhood and coming of age as such (use childhood-youth).",
+        "es": "La infancia y la maduración como tales (usar childhood-youth).",
+        "esFrom": "16966b25",
+        "pt": "A infância e o amadurecimento em si (usar childhood-youth).",
+        "ptFrom": "16966b25"
+      }
+    },
+    {
+      "id": "love-desire",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Love and desire",
+        "es": "Amor y deseo",
+        "esFrom": "6c53759b",
+        "pt": "Amor e desejo",
+        "ptFrom": "6c53759b"
+      },
+      "definition": {
+        "en": "Romantic love, desire and intimacy, and what the speculative premise does to them.",
+        "es": "El amor romántico, el deseo y la intimidad, y lo que la premisa especulativa hace con ellos.",
+        "esFrom": "023c83b4",
+        "pt": "O amor romântico, o desejo e a intimidade, e o que a premissa especulativa faz com eles.",
+        "ptFrom": "023c83b4"
+      },
+      "examples": [
+        "The Invention of Morel (Adolfo Bioy Casares, 1940)",
+        "Solaris (Stanisław Lem, 1961)"
+      ]
+    },
+    {
+      "id": "displacement-exile",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Displacement and exile",
+        "es": "Desplazamiento y exilio",
+        "esFrom": "e00602e1",
+        "pt": "Deslocamento e exílio",
+        "ptFrom": "e00602e1"
+      },
+      "definition": {
+        "en": "Homeland, exile, migration, refugees and diaspora: belonging to a place, and losing it.",
+        "es": "La tierra natal, el exilio, la migración, los refugiados y la diáspora: pertenecer a un lugar, y perderlo.",
+        "esFrom": "fe178652",
+        "pt": "A terra natal, o exílio, a migração, os refugiados e a diáspora: pertencer a um lugar, e perdê-lo.",
+        "ptFrom": "fe178652"
+      },
+      "examples": [
+        "Aniara (Harry Martinson, 1956)",
+        "Japan Sinks (Sakyō Komatsu, 1973)"
+      ]
+    },
+    {
+      "id": "nation-nationalism",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Nation and nationalism",
+        "es": "Nación y nacionalismo",
+        "esFrom": "c8dc8360",
+        "pt": "Nação e nacionalismo",
+        "ptFrom": "c8dc8360"
+      },
+      "definition": {
+        "en": "Nationhood, national character and national rivalry: patriotism, nationalism and national decline.",
+        "es": "La condición de nación, el carácter nacional y la rivalidad entre naciones: el patriotismo, el nacionalismo y el declive nacional.",
+        "esFrom": "24b809e4",
+        "pt": "A condição de nação, o caráter nacional e a rivalidade entre nações: patriotismo, nacionalismo e declínio nacional.",
+        "ptFrom": "24b809e4"
+      },
+      "includes": {
+        "en": "Invasion fears and national unpreparedness, national self-criticism, satire of a nation's supposed character.",
+        "es": "El miedo a la invasión y la falta de preparación nacional, la autocrítica nacional, la sátira del supuesto carácter de una nación.",
+        "esFrom": "44be9313",
+        "pt": "O medo de invasão e o despreparo nacional, a autocrítica nacional, a sátira do suposto caráter de uma nação.",
+        "ptFrom": "44be9313"
+      },
+      "excludes": {
+        "en": "Conquest and rule of other peoples (use colonialism-empire); the war itself (use war-violence; code both when both matter).",
+        "es": "La conquista y el dominio de otros pueblos (usar colonialism-empire); la guerra misma (usar war-violence; codificar ambos cuando ambos importen).",
+        "esFrom": "d88145d9",
+        "pt": "A conquista e o domínio de outros povos (usar colonialism-empire); a própria guerra (usar war-violence; codificar os dois quando ambos importam).",
+        "ptFrom": "d88145d9"
+      },
+      "examples": [
+        "The Battle of Dorking (George Tomkyns Chesney, 1871)",
+        "Cat Country (Lao She, 1932)"
+      ]
+    },
+    {
+      "id": "childhood-youth",
+      "family": "question",
+      "group": "belonging",
+      "label": {
+        "en": "Childhood and youth",
+        "es": "Infancia y juventud",
+        "esFrom": "bd665691",
+        "pt": "Infância e juventude",
+        "ptFrom": "bd665691"
+      },
+      "definition": {
+        "en": "Childhood, adolescence and coming of age, and what the speculative premise does to them.",
+        "es": "La infancia, la adolescencia y la maduración, y lo que la premisa especulativa hace con ellas.",
+        "esFrom": "76ba04df",
+        "pt": "A infância, a adolescência e o amadurecimento, e o que a premissa especulativa faz com eles.",
+        "ptFrom": "76ba04df"
+      },
+      "includes": {
+        "en": "Education and upbringing, the use and exploitation of children, the passage to adulthood.",
+        "es": "La educación y la crianza, el uso y la explotación de los niños, el paso a la edad adulta.",
+        "esFrom": "11474352",
+        "pt": "A educação e a criação, o uso e a exploração de crianças, a passagem à vida adulta.",
+        "ptFrom": "11474352"
+      },
+      "excludes": {
+        "en": "Parenthood, kinship and the family as such (use family-reproduction).",
+        "es": "La parentalidad, el parentesco y la familia como tales (usar family-reproduction).",
+        "esFrom": "b5406bbd",
+        "pt": "A parentalidade, o parentesco e a família em si (usar family-reproduction).",
+        "ptFrom": "b5406bbd"
+      },
+      "examples": [
+        "Ender's Game (Orson Scott Card, 1985)",
+        "The Hunger Games (Suzanne Collins, 2008)"
+      ]
+    },
+    {
+      "id": "scientific-responsibility",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Scientific responsibility",
+        "es": "Responsabilidad científica",
+        "esFrom": "c5b1ead7",
+        "pt": "Responsabilidade científica",
+        "ptFrom": "c5b1ead7"
+      },
+      "definition": {
+        "en": "The ethics of research and invention: what makers and scientists owe for what their work does.",
+        "es": "La ética de la investigación y de la invención: lo que los creadores y los científicos deben por lo que hace su trabajo.",
+        "esFrom": "ce262511",
+        "pt": "A ética da pesquisa e da invenção: o que criadores e cientistas devem pelo que seu trabalho faz.",
+        "ptFrom": "ce262511"
+      },
+      "examples": [
+        "Frankenstein (Mary Shelley, 1818)",
+        "Cat's Cradle (Kurt Vonnegut, 1963)"
+      ],
+      "includes": {
+        "en": "Creators facing what their research or invention has done; experiments on living beings; the choice to pursue or withhold a discovery; the safeguards and rules built into created beings, and how they fail (machine ethics).",
+        "es": "Creadores frente a lo que ha hecho su investigación o su invención; experimentos con seres vivos; la elección entre llevar adelante un descubrimiento o retenerlo; las salvaguardas y reglas incorporadas a los seres creados, y cómo fallan (la ética de las máquinas).",
+        "esFrom": "eb0d7e1a",
+        "pt": "Criadores diante do que sua pesquisa ou invenção fez; experimentos com seres vivos; a escolha entre levar adiante ou reter uma descoberta; as salvaguardas e regras embutidas em seres criados, e como falham (a ética das máquinas).",
+        "ptFrom": "eb0d7e1a"
+      },
+      "excludes": {
+        "en": "General faith in or fear of technology (use technology-progress); science misused by states or markets (use state-power or corporate-power).",
+        "es": "La fe en la tecnología o el miedo a ella en general (usar technology-progress); la ciencia mal utilizada por Estados o mercados (usar state-power o corporate-power).",
+        "esFrom": "1edfc5cd",
+        "pt": "A fé na tecnologia ou o medo dela, de modo geral (usar technology-progress); a ciência usada indevidamente por Estados ou mercados (usar state-power ou corporate-power).",
+        "ptFrom": "1edfc5cd"
+      }
+    },
+    {
+      "id": "limits-of-knowledge",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Limits of knowledge",
+        "es": "Límites del conocimiento",
+        "esFrom": "ca4dd13b",
+        "pt": "Limites do conhecimento",
+        "ptFrom": "ca4dd13b"
+      },
+      "definition": {
+        "en": "What cannot be known or understood: an unknowable universe, the failures of science.",
+        "es": "Lo que no puede conocerse ni comprenderse: un universo incognoscible, los fracasos de la ciencia.",
+        "esFrom": "46c4eab9",
+        "pt": "O que não se pode conhecer nem compreender: um universo incognoscível, as falhas da ciência.",
+        "ptFrom": "46c4eab9"
+      },
+      "examples": [
+        "Solaris (Stanisław Lem, 1961)",
+        "Roadside Picnic (Arkady and Boris Strugatsky, 1972)"
+      ]
+    },
+    {
+      "id": "reality-illusion",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Reality and illusion",
+        "es": "Realidad e ilusión",
+        "esFrom": "02d81b36",
+        "pt": "Realidade e ilusão",
+        "ptFrom": "02d81b36"
+      },
+      "definition": {
+        "en": "What is real, and how anyone can tell: illusion, simulation, unreliable perception.",
+        "es": "Qué es real, y cómo puede saberse: ilusión, simulación, percepción poco fiable.",
+        "esFrom": "173fe318",
+        "pt": "O que é real, e como alguém pode saber: ilusão, simulação, percepção não confiável.",
+        "ptFrom": "173fe318"
+      },
+      "examples": [
+        "The Invention of Morel (Adolfo Bioy Casares, 1940)",
+        "Ubik (Philip K. Dick, 1969)"
+      ],
+      "includes": {
+        "en": "Lies, hoaxes and unreliable accounts: whether testimony and travellers' tales can be believed.",
+        "es": "Mentiras, engaños y relatos poco fiables: si puede creerse en los testimonios y en las historias de viajeros.",
+        "esFrom": "61885bd8",
+        "pt": "Mentiras, embustes e relatos não confiáveis: se é possível crer em testemunhos e em histórias de viajantes.",
+        "ptFrom": "61885bd8"
+      }
+    },
+    {
+      "id": "technology-progress",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Technology and progress",
+        "es": "Tecnología y progreso",
+        "esFrom": "d65cf77b",
+        "pt": "Tecnologia e progresso",
+        "ptFrom": "d65cf77b"
+      },
+      "definition": {
+        "en": "Faith in progress and its critique: whether technology, science or social and moral reform make human life better.",
+        "es": "La fe en el progreso y su crítica: si la tecnología, la ciencia o la reforma social y moral mejoran la vida humana.",
+        "esFrom": "71682b1a",
+        "pt": "A fé no progresso e sua crítica: se a tecnologia, a ciência ou a reforma social e moral tornam a vida humana melhor.",
+        "ptFrom": "71682b1a"
+      },
+      "examples": [
+        "The Machine Stops (E. M. Forster, 1909)",
+        "Ralph 124C 41+ (Hugo Gernsback, 1911)"
+      ],
+      "includes": {
+        "en": "The idea of progress in general, technological, moral or social.",
+        "es": "La idea de progreso en general, tecnológico, moral o social.",
+        "esFrom": "de937546",
+        "pt": "A ideia de progresso em geral, tecnológico, moral ou social.",
+        "ptFrom": "de937546"
+      }
+    },
+    {
+      "id": "determinism-free-will",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Determinism and free will",
+        "es": "Determinismo y libre albedrío",
+        "esFrom": "f6859395",
+        "pt": "Determinismo e livre-arbítrio",
+        "ptFrom": "f6859395"
+      },
+      "definition": {
+        "en": "Fate, prediction and choice: whether the future can be known, or changed.",
+        "es": "El destino, la predicción y la elección: si el futuro puede conocerse, o cambiarse.",
+        "esFrom": "2305777a",
+        "pt": "Destino, previsão e escolha: se o futuro pode ser conhecido, ou mudado.",
+        "ptFrom": "2305777a"
+      },
+      "examples": [
+        "Foundation (Isaac Asimov, 1951)",
+        "The Minority Report (Philip K. Dick, 1956)"
+      ]
+    },
+    {
+      "id": "cosmic-meaning",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Cosmic meaning",
+        "es": "Sentido cósmico",
+        "esFrom": "b4cb4d99",
+        "pt": "Sentido cósmico",
+        "ptFrom": "b4cb4d99"
+      },
+      "definition": {
+        "en": "Humanity's place and meaning in a vast or indifferent universe.",
+        "es": "El lugar y el sentido de la humanidad en un universo vasto o indiferente.",
+        "esFrom": "41a5f90d",
+        "pt": "O lugar e o sentido da humanidade num universo vasto ou indiferente.",
+        "ptFrom": "41a5f90d"
+      },
+      "examples": [
+        "Star Maker (Olaf Stapledon, 1937)",
+        "The Nine Billion Names of God (Arthur C. Clarke, 1953)"
+      ]
+    },
+    {
+      "id": "discovery-wonder",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Discovery and wonder",
+        "es": "Descubrimiento y asombro",
+        "esFrom": "f8a6ca16",
+        "pt": "Descoberta e maravilhamento",
+        "ptFrom": "f8a6ca16"
+      },
+      "definition": {
+        "en": "The pursuit and the wonder of discovery: exploration, and scientific inquiry for its own sake.",
+        "es": "La búsqueda y el asombro del descubrimiento: la exploración, y la investigación científica como fin en sí misma.",
+        "esFrom": "e1601d18",
+        "pt": "A busca e o maravilhamento da descoberta: a exploração, e a investigação científica como fim em si mesma.",
+        "ptFrom": "e1601d18"
+      },
+      "excludes": {
+        "en": "What cannot be known (use limits-of-knowledge).",
+        "es": "Lo que no puede conocerse (usar limits-of-knowledge).",
+        "esFrom": "d9c18195",
+        "pt": "O que não se pode conhecer (usar limits-of-knowledge).",
+        "ptFrom": "d9c18195"
+      },
+      "examples": [
+        "Twenty Thousand Leagues Under the Seas (Jules Verne, 1869)",
+        "Rendezvous with Rama (Arthur C. Clarke, 1973)"
+      ]
+    },
+    {
+      "id": "art-culture",
+      "family": "question",
+      "group": "knowledge",
+      "label": {
+        "en": "Art and culture",
+        "es": "Arte y cultura",
+        "esFrom": "d3e686e2",
+        "pt": "Arte e cultura",
+        "ptFrom": "d3e686e2"
+      },
+      "definition": {
+        "en": "Art, storytelling and culture: what stories, books and art do, and what becomes of them.",
+        "es": "El arte, la narración y la cultura: lo que hacen las historias, los libros y el arte, y qué es de ellos.",
+        "esFrom": "62793ccd",
+        "pt": "A arte, a narração de histórias e a cultura: o que as histórias, os livros e a arte fazem, e o que acontece com eles.",
+        "ptFrom": "62793ccd"
+      },
+      "examples": [
+        "Fahrenheit 451 (Ray Bradbury, 1953)",
+        "Station Eleven (Emily St. John Mandel, 2014)"
+      ],
+      "includes": {
+        "en": "Authorship, storytelling about stories, metafiction, the survival or destruction of art and books; myth and legend, and their retelling through a speculative frame.",
+        "es": "La autoría, la narración de historias sobre historias, la metaficción, la supervivencia o la destrucción del arte y de los libros; el mito y la leyenda, y su recreación a través de un marco especulativo.",
+        "esFrom": "d9841061",
+        "pt": "A autoria, a narração de histórias sobre histórias, a metaficção, a sobrevivência ou a destruição da arte e dos livros; o mito e a lenda, e sua recontagem por meio de uma moldura especulativa.",
+        "ptFrom": "d9841061"
+      }
+    },
+    {
+      "id": "ecology-nature",
+      "family": "question",
+      "group": "world",
+      "label": {
+        "en": "Ecology and nature",
+        "es": "Ecología y naturaleza",
+        "esFrom": "1dbc039f",
+        "pt": "Ecologia e natureza",
+        "ptFrom": "1dbc039f"
+      },
+      "definition": {
+        "en": "Humanity's relationship with nature and ecosystems.",
+        "es": "La relación de la humanidad con la naturaleza y los ecosistemas.",
+        "esFrom": "74b55384",
+        "pt": "A relação da humanidade com a natureza e os ecossistemas.",
+        "ptFrom": "74b55384"
+      },
+      "examples": [
+        "Dune (Frank Herbert, 1965)",
+        "Annihilation (Jeff VanderMeer, 2014)"
+      ]
+    },
+    {
+      "id": "survival",
+      "family": "question",
+      "group": "world",
+      "label": {
+        "en": "Survival",
+        "es": "Supervivencia",
+        "esFrom": "8302496d",
+        "pt": "Sobrevivência",
+        "ptFrom": "8302496d"
+      },
+      "definition": {
+        "en": "Staying alive against hostile environments, scarcity or catastrophe.",
+        "es": "Mantenerse con vida frente a entornos hostiles, la escasez o la catástrofe.",
+        "esFrom": "832487db",
+        "pt": "Manter-se vivo diante de ambientes hostis, da escassez ou da catástrofe.",
+        "ptFrom": "832487db"
+      },
+      "examples": [
+        "The Cold Equations (Tom Godwin, 1954)",
+        "The Martian (Andy Weir, 2011)"
+      ]
+    },
+    {
+      "id": "evolution-transcendence",
+      "family": "question",
+      "group": "world",
+      "label": {
+        "en": "Evolution and transcendence",
+        "es": "Evolución y trascendencia",
+        "esFrom": "5f0bda9b",
+        "pt": "Evolução e transcendência",
+        "ptFrom": "5f0bda9b"
+      },
+      "definition": {
+        "en": "The evolution of humanity or of life, past or future: origins and survivals, degeneration, successors, transcendence, the posthuman.",
+        "es": "La evolución de la humanidad o de la vida, pasada o futura: orígenes y supervivencias, degeneración, sucesores, trascendencia, lo posthumano.",
+        "esFrom": "05611486",
+        "pt": "A evolução da humanidade ou da vida, passada ou futura: origens e sobrevivências, degeneração, sucessores, transcendência, o pós-humano.",
+        "ptFrom": "05611486"
+      },
+      "examples": [
+        "Last and First Men (Olaf Stapledon, 1930)",
+        "Childhood's End (Arthur C. Clarke, 1953)"
+      ],
+      "includes": {
+        "en": "Humanity's evolutionary past and the antiquity of life, surviving prehistoric species and missing links, reversion and degeneration.",
+        "es": "El pasado evolutivo de la humanidad y la antigüedad de la vida, especies prehistóricas supervivientes y eslabones perdidos, la reversión y la degeneración.",
+        "esFrom": "83818dc8",
+        "pt": "O passado evolutivo da humanidade e a antiguidade da vida, espécies pré-históricas sobreviventes e elos perdidos, a reversão e a degeneração.",
+        "ptFrom": "83818dc8"
+      }
+    },
+    {
+      "id": "history-civilization",
+      "family": "question",
+      "group": "world",
+      "label": {
+        "en": "History and civilization",
+        "es": "Historia y civilización",
+        "esFrom": "e6b89854",
+        "pt": "História e civilização",
+        "ptFrom": "e6b89854"
+      },
+      "definition": {
+        "en": "The course of history, and the rise and fall of civilizations.",
+        "es": "El curso de la historia, y el auge y la caída de las civilizaciones.",
+        "esFrom": "57cd14f4",
+        "pt": "O curso da história, e a ascensão e a queda das civilizações.",
+        "ptFrom": "57cd14f4"
+      },
+      "examples": [
+        "Foundation (Isaac Asimov, 1951)",
+        "A Canticle for Leibowitz (Walter M. Miller Jr., 1959)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "coder": "ctl-07",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "brain twister|garrett",
+      "title": "That Sweet Little Old Lady",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [{ "code": "psi-powers", "mode": "satirizes" }],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [
+        "sanity-madness (question): what counts as sane and who decides, here telepaths judged insane because telepathy erodes the self; coded here as identity"
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Mark Phillips (author)\"", "url": "https://en.wikipedia.org/wiki/Mark_Phillips_(author)" },
+        { "label": "SFE, entry \"Phillips, Mark\"", "url": "https://www.sf-encyclopedia.com/entry/phillips_mark" },
+        { "label": "Project Gutenberg, text of \"Brain Twister\" (ending)", "url": "https://www.gutenberg.org/cache/epub/22332/pg22332-images.html" }
+      ],
+      "notes": "Comic psi spy caper in which the FBI hunts a telepathic spy with the help of telepaths who are all insane (the old lady believes she is Elizabeth I); the spy is caught and the Queen protected, with dark notes, so the horizon is +1 rather than +2."
+    },
+    {
+      "key": "star fox|anderson",
+      "title": "The Star Fox",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Star Fox\"", "url": "https://en.wikipedia.org/wiki/The_Star_Fox" },
+        { "label": "SFE, entry \"Anderson, Poul\"", "url": "https://www.sf-encyclopedia.com/entry/anderson_poul" },
+        { "label": "James Davis Nicoll, review \"Back to your caves and your dust!\"", "url": "https://jamesdavisnicoll.com/review/back-to-your-caves-and-your-dust" }
+      ],
+      "notes": "Cold War-flavoured privateer war against the Aleriona, who seized a human colony, with libertarian scorn for a pacifist Federation; no page read gives the outcome beyond a 'tragic final conflict', so horizon kept at 0."
+    },
+    {
+      "key": "half past human|bass",
+      "title": "Half Past Human",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Half Past Human\"", "url": "https://en.wikipedia.org/wiki/Half_Past_Human" },
+        { "label": "SFE, entry \"Bass, T J\"", "url": "https://sf-encyclopedia.com/entry/bass_t_j" }
+      ],
+      "notes": "Overpopulated Earth of bred four-toed Nebish in computer-run Hives; SFE says the starship mind Olga succeeds in seeding the stars with five-toed humans while the Hive goes on, hence a hopeful horizon at a cost."
+    },
+    {
+      "key": "ragtime|doctorow",
+      "title": "Ragtime",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "historical novel: no speculative element",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Ragtime (novel)\"", "url": "https://en.wikipedia.org/wiki/Ragtime_(novel)" }
+      ],
+      "notes": "Historiographic metafiction mixing real and invented people in New York 1902-1915; no counterfactual history."
+    },
+    {
+      "key": "project pope|simak",
+      "title": "Project Pope",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Project Pope\"", "url": "https://en.wikipedia.org/wiki/Project_Pope" }
+      ],
+      "notes": "Robots on a rim world build an infallible computer Pope fed by psychic Listeners; faith versus reason ends with the false 'heaven' exposed as a research station and the search reinstated."
+    },
+    {
+      "key": "marooned in realtime|vinge",
+      "title": "Marooned in Realtime",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "deep-time", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [
+        "technological-singularity (novum): humanity transcending through accelerating technology, the disappearance the survivors try to explain; coded here as evolution-transcendence on the question side and post-collapse on the novum side"
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Marooned in Realtime\"", "url": "https://en.wikipedia.org/wiki/Marooned_in_Realtime" }
+      ],
+      "notes": "Murder mystery among stasis-bobble survivors of humanity's vanishing (possibly a Singularity), kept in rather than a mystery boundary because the novum drives the plot; ends with humanity's revival made possible after heavy losses."
+    },
+    {
+      "key": "orbital resonance|barnes",
+      "title": "Orbital Resonance",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Orbital Resonance (novel)\"", "url": "https://en.wikipedia.org/wiki/Orbital_Resonance_(novel)" },
+        { "label": "SFE, entry \"Barnes, John\"", "url": "https://www.sf-encyclopedia.com/entry/barnes_john" },
+        { "label": "Jo Walton, \"Growing up in a space dystopia\", Reactor", "url": "https://reactormag.com/growing-up-in-a-space-dystopia-john-barness-orbital-resonance/" }
+      ],
+      "notes": "Children on an asteroid habitat are engineered into cooperative corporate citizens so humanity survives Earth's plague and war; the narrator ends content with having been steered, a cheerful finish Walton reads as a stealth dystopia, so society -1 and horizon +1 record the work's own framing."
+    },
+    {
+      "key": "slow river|griffith",
+      "title": "Slow River",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Slow River\"", "url": "https://en.wikipedia.org/wiki/Slow_River" },
+        { "label": "SFE, entry \"Griffith, Nicola\"", "url": "https://www.sf-encyclopedia.com/entry/griffith_nicola" },
+        { "label": "Steven H. Silver, review of \"Slow River\"", "url": "https://stevenhsilver.com/griffith.html" }
+      ],
+      "notes": "Grim near-future Britain where the abused heir of a dynasty of engineered waste-treating bacteria rebuilds herself at a water plant; no page tells the final confrontation, but the last timeline shows her putting a life together, so horizon +1."
+    },
+    {
+      "key": "infinity beach|mcdevitt",
+      "title": "Infinity Beach",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Infinity Beach\"", "url": "https://en.wikipedia.org/wiki/Infinity_Beach" },
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://www.sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Kirkus Reviews, \"Infinity Beach\"", "url": "https://www.kirkusreviews.com/book-reviews/jack-mcdevitt/infinity-beach/" }
+      ],
+      "notes": "First-contact mystery in a spacefaring humanity that has never found aliens, as Kim Brandywine uncovers a faked log and an alien the survey ship brought back; no page read (Rambles and Kirkus reviews included) gives the ending, so horizon kept at 0."
+    },
+    {
+      "key": "odyssey|mcdevitt",
+      "title": "Odyssey",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Odyssey (novel)\"", "url": "https://en.wikipedia.org/wiki/Odyssey_(novel)" },
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://www.sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Steven H. Silver, review of \"Odyssey\"", "url": "https://stevenhsilver.com/odyssey.html" }
+      ],
+      "notes": "Academy novel in which a pilot chases the mysterious moonriders while big business and a shortsighted government threaten space exploration; no page read gives the ending (Silver says only that the main events are wrapped up), so horizon kept at 0."
+    },
+    {
+      "key": "singularity sky|stross",
+      "title": "Singularity Sky",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [
+        "technological-singularity (novum): posthuman intelligences (the Eschaton, the Festival) whose arrival makes scarcity and the old order obsolete; coded here as artificial-intelligence"
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Singularity Sky\"", "url": "https://en.wikipedia.org/wiki/Singularity_Sky" }
+      ],
+      "notes": "Satirical space opera in which the posthuman Festival floods a repressive neo-Victorian colony with free information and cornucopia machines; ends split between a restored imperial order and a transformed community, society kept at -1 rather than -2 because the dystopia is satirized."
+    },
+    {
+      "key": "deadline|grant",
+      "title": "Deadline",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Deadline (Grant novel)\"", "url": "https://en.wikipedia.org/wiki/Deadline_(Grant_novel)" }
+      ],
+      "notes": "Zombie-virus thriller kept in rather than a horror boundary because its engineered-virus epidemiology and CDC conspiracy carry it; ends with a nation locked down by a new outbreak and only Shaun's apparent immunity as hope, and society kept at -1 rather than -2."
+    },
+    {
+      "key": "dark between the stars|anderson",
+      "title": "The Dark Between the Stars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Saga of Shadows\"", "url": "https://en.wikipedia.org/wiki/The_Dark_Between_the_Stars" },
+        { "label": "SFE, entry \"Anderson, Kevin J\"", "url": "https://www.sf-encyclopedia.com/entry/anderson_kevin_j" },
+        { "label": "Amazing Stories, review \"The Dark Between the Stars\"", "url": "https://amazingstories.com/2017/03/the-dark-between-the-stars/" }
+      ],
+      "notes": "Space opera (SFE) in which the shadowy Shana Rei and vengeful Klikiss robots threaten a human-Ildiran peace; one reviewer calls it fantasy in space, but its elemental beings are framed as alien life, so in; no page read gives the ending of this first volume, so horizon kept at 0."
+    },
+    {
+      "key": "poppy war|kuang",
+      "title": "The Poppy War",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with shamanic powers granted by gods",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Poppy War\"", "url": "https://en.wikipedia.org/wiki/The_Poppy_War" }
+      ],
+      "notes": "Grimdark high fantasy modelled on twentieth-century China; its powers come from shamanism and gods, with no scientific frame."
+    },
+    {
+      "key": "babel|kuang",
+      "title": "Babel",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate 1830s Britain whose power rests on magic silver-working",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Babel, or the Necessity of Violence\"", "url": "https://en.wikipedia.org/wiki/Babel,_or_the_Necessity_of_Violence" }
+      ],
+      "notes": "The history diverges only through a translation-based magic system, so it is fantasy rather than alternate history in the protocol's sense; its Locus win was in the fantasy category."
+    },
+    {
+      "key": "incandescent|tesh",
+      "title": "The Incandescent",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: magic and demons at a contemporary boarding school",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Emily Tesh\"", "url": "https://en.wikipedia.org/wiki/Emily_Tesh" }
+      ],
+      "notes": "The protagonist is the school's Director of Magic dealing with her students' demonic mistakes; described as a fantasy novel, with no scientific frame."
+    }
+  ]
+}

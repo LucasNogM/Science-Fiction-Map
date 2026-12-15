@@ -1,0 +1,37 @@
+{
+  "id": "make-room-make-room",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "country",
+        "corpus": "US",
+        "found": "GB",
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Harrison, Harry\"", "url": "https://sf-encyclopedia.com/entry/harrison_harry", "note": "The SFE notes the novel 'appeared (simultaneously?) August-October 1966 SF Impulse', the British magazine formerly Science Fantasy; Wikipedia dates the Doubleday edition 2 November 1966. If the August 1966 Impulse instalment came first, the work was first published in the UK. The SFE itself is unsure of the order, so this is a lead, not a settled correction." }
+      }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in the British magazine SF Impulse (formerly Science Fantasy), August to October 1966, under the same title; the SFE marks the serial as possibly simultaneous with the book. Doubleday, Garden City, New York, published the first book edition in 1966 (2 November, per Wikipedia; 216 pages); the first UK edition was a Penguin paperback in 1967.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1966 },
+  "authors": [
+    { "id": "harry-harrison", "name": "Harry Harrison", "nameOriginal": null, "born": 1925, "died": 2012, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1999 New York holds 35 million people short of water, food and room; detective Andy Rusch shares half a room with Sol, an old engineer. After a food riot, Billy Chung breaks into the flat of the racketeer Big Mike O'Brien and kills him by accident. Pressed to solve the case, Andy falls for Mike's mistress Shirl, who moves in with him. Sol joins a march for a birth-control bill, is hurt in a riot and dies. Andy finds Billy, who lunges with a knife, and shoots him dead; demoted, he comes home to find Shirl gone. On New Year's Eve a Times Square screen boasts of the country's 'biggest year ever': 344 million citizens.",
+  "readings": "The SFE calls it 'a serious - indeed, impassioned - novel of Overpopulation', a soberly told, well-constructed picture of a hideously crowded New York in 1999, and with the Eden books and his early adventures Harrison's most notable work; much of its substance, it adds, was lost in the film Soylent Green.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Harrison, Harry\"", "url": "https://sf-encyclopedia.com/entry/harrison_harry" },
+    { "label": "Wikipedia, Make Room! Make Room!", "url": "https://en.wikipedia.org/wiki/Make_Room!_Make_Room!" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Make_Room!_Make_Room!.jpg",
+    "edition": "Penguin Books, Harmondsworth, 1967 (illustration by Alan Aldridge)",
+    "isFirstEdition": false,
+    "notes": "Non-free English Wikipedia file (fair use, 250 x 398 px), the infobox image, captioned as the 1967 Penguin UK paperback reissue; scanned by the uploader from his own copy. No image of the Doubleday 1966 first edition (jacket artist uncredited in the SFE) was found on Commons or in the infobox. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and form agree in the SFE and Wikipedia. The open question is the order of first appearance: the SFE dates the SF Impulse serial August-October 1966 with '(simultaneously?)', and Wikipedia gives the Doubleday book as 2 November 1966; if the serial came first, venue is magazine (as recorded here) and the country of first publication is GB (see corrections). The novel has no award of its own: the 1974 Nebula for dramatic presentation on Harrison's sfadb page went to the film Soylent Green, and is left out."
+}

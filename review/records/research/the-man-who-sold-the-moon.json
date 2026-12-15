@@ -1,0 +1,50 @@
+{
+  "id": "the-man-who-sold-the-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1949 and first published in 1950 as the title novella of Heinlein's Future History collection The Man Who Sold the Moon (Shasta Publishers, Chicago), with no earlier magazine appearance. A separate chapbook edition of the story followed from The Malian Press, Sydney, in 1952.",
+  "firstEdition": { "publisher": "Shasta Publishers", "place": "Chicago", "year": 1950 },
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novella", "year": 2001, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" }, "note": "1951 Retro Hugo, presented in 2001." }
+  ],
+  "synopsis": "In Heinlein's Future History, the financier Delos D. Harriman, 'the last of the Robber Barons', is obsessed with reaching the Moon first and owning it. An atomic accident has destroyed the only spaceship and chemical rockets seem near their limits, but Harriman finds partners, among them George Strong, and raises money by any means. He plays rival soft-drink makers against each other with the threat of advertising painted on the Moon, sells lunar land, crater names and postal covers to be cancelled on the Moon, collects schoolchildren's donations for a plaque, and spreads rumours of lunar diamonds he means to plant and then disown. To keep the Moon out of government hands, he argues that land rights reach upward forever, so that every nation it passes over has a claim, until the United Nations gives his company control. He nearly ruins himself and strains his marriage. The rocket Pioneer, flown by Leslie LeCroix, lands on the Moon and returns; the planted gems are exposed, but LeCroix privately shows Harriman real lunar diamonds. With the venture now paying, a colony ship is readied, but the directors forbid Harriman to fly as too valuable to risk, and he watches it leave without him, looking 'as Moses must have looked' at the promised land.",
+  "readings": "The SFE's Economics entry places the novella, which 'concerns the struggle to finance the first Moon voyage', in Heinlein's economic fiction, whose 'uncompromising libertarianism' with 'echoes of Social Darwinism' set a precedent followed by Poul Anderson and Jerry Pournelle and stands in sharp contrast with Pohl's satire of commerce. The story celebrates the visionary capitalist who reaches space where governments will not: Harriman lies, bribes and manipulates for a goal the story treats as worth it, and Wikipedia, comparing a later hero to him, calls the type 'obsessive and morally neutral'. Its ending gives the triumph a personal cost, as Harriman is shut out of the frontier he opened. Fred Brooks's The Mythical Man-Month (1975) used Harriman's exchange with his chief engineer as a model of the producer and the technical director, and David Bowie took a song title from it (Wikipedia).",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Economics\"", "url": "https://sf-encyclopedia.com/entry/economics" },
+    { "label": "Wikipedia, The Man Who Sold the Moon", "url": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon", "note": "Plot, relation to 'Requiem', Brooks, Bowie, Haldeman and Foster." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Man_Who_Sold_the_Moon_Shasta_Ed.jpg",
+    "edition": "Shasta Publishers, Chicago, 1950 (the collection in which the novella first appeared)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Front cover of the Shasta First Edition hardcover collection'; a local non-free file (fair use), not on Commons. The artist is not named on the file page. No image of the book was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Requiem (Robert A. Heinlein, 1940)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "A part of his Future History and prequel to 'Requiem'",
+      "source": { "label": "Wikipedia, The Man Who Sold the Moon", "url": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon", "note": "'Requiem' (1940) shows Harriman as an old man; the novella, written later, tells his earlier life." }
+    },
+    {
+      "work": "A Time to Live (Joe Haldeman, 1977)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Joe Haldeman's 1977 short story 'A Time to Live' was an homage to The Man Who Sold the Moon",
+      "source": { "label": "Wikipedia, The Man Who Sold the Moon", "url": "https://en.wikipedia.org/wiki/The_Man_Who_Sold_the_Moon" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, format and first appearance agree in the SFE (Shasta, Chicago, 1950) and Wikipedia ('written in 1949 and published in 1950'); sfadb gives the Retro Hugo. Doubt for the reviewer on firstEdition: the novella first appeared in a book, the Shasta collection, which is recorded here; its first edition as a book of its own is the 1952 Malian Press chapbook (Sydney) listed in the SFE bibliography. The collection has its own corpus line (the-man-who-sold-the-moon-collection, excluded). Wikipedia also says the novella 'inspired David Bowie's 1970 song The Man Who Sold the World, in both its title and its central themes'; a song is not a literary work, so it is not recorded as a lead. Wikipedia notes only resemblances, not stated relations, for Alan Dean Foster's The Man Who Used the Universe, Ben Bova's Millennium and the film Destination Moon."
+}

@@ -1,0 +1,209 @@
+{
+  "coder": "ctx-05 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "le-meraviglie-del-duemila",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "subverts" },
+        { "code": "time-travel", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the catalogue of anticipated inventions in a world remade by electricity and radium (organized-science, 'a society remade by science as a whole'); the century-long sleep is the conventional sleeper device and the society of 2003 (war abolished, anarchists deported to a polar colony, overpopulation) is a third element. Mode 'subverts' because the wonder-tour ends with the electrified air driving the visitors mad (Pozzo's anti-utopia, de Turris and Tozzi on distrust of progress); a reviewer could read the bulk of the tour as 'conventional'. Society -1 rather than -2: war is abolished, but dissidents are deported and separated from their children. Novum -1 rather than -2: most of the book admires the marvels, and the threat emerges at the end. Horizon -1: the visitors end 'broken and lost in madness', but the world of 2003 goes on."
+    },
+    {
+      "id": "t-zero",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "deep-time", "mode": "satirizes" },
+        { "code": "new-physics", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "The 'Priscilla' tales speculate about cell biology (mitosis, meiosis, the passing on of genes) told from inside a dividing cell; no novum code covers the biology of life itself as a speculative element when nothing is engineered or altered. Coded only through the questions; a reviewer may consider whether deep-time should include the history of life told from within, or whether a code for evolutionary or biological speculation is missing."
+      ],
+      "notes": "Coded by what recurs (rule 6), in line with Cosmicomics: Qfwfq's cosmic and evolutionary memories (deep-time) and fantasticated scientific postulates such as the Moon's soft matter falling on Earth (new-physics), both played as comic fable. The deductive tales (Zeno's paradox, Dantès reasoning out the perfect prison, the traffic-jam pursuit, the night driver) carry no novum of their own and show in determinism-free-will. Love-desire is central because Calvino called 'Priscilla' 'a long love story' and love drives tales in all three parts; determinism-free-will is the other candidate for weight 3 and was kept at 2. Art-culture 1 for the Monte Cristo tale's play with Dumas's novel. Stance follows the SFE: playful, neither alarmed nor utopian."
+    },
+    {
+      "id": "a-record-of-nonchalant",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The 29th-century city thirty storeys above and below ground, with people in coffin-like capsules fed on gas, is the main novum; overpopulation (ecological-crisis) drives it and the propaganda schemes; the boy's transformation into a rose is a bodily alteration. Coded from the SFE summary only: the sources say nothing of tone, and the title ('nonchalant') may signal irony, so the novum axis is kept at -1 rather than -2 and the mode at 'develops' rather than 'satirizes'. Horizon -1: the boy sees the surface briefly before his flowerpot is dropped; the sources do not say whether he dies."
+    },
+    {
+      "id": "the-girl-who-leapt-through-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Technology that erases or implants memories (Kazuo plants false memories of himself and erases Kazuko's) has no novum code; it falls between social-engineering and mind-uploading. A 'memory technology' novum, or an inclusion note under social-engineering, would let such works be coded; here it shows only in the question memory."
+      ],
+      "notes": "Mode 'develops' rather than 'originates': the work gave the Japanese juvenile time-leap story the form later adaptations followed, but time travel itself is old. Memory is central because the visitor from 2660 plants false memories and erases hers, and she keeps waiting for someone she cannot remember. Horizon 0 rather than +1: the promise that he will return as someone else is bittersweet and open."
+    },
+    {
+      "id": "nanase-again",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The persecuted-espers premise follows the Slan pattern, but the book develops it through several variant forms of ESP (SFE) and a bleak end; 'subverts' is arguable, since the espers are exterminated rather than triumphing. Time-travel is secondary (the woman who moves through time, 'Nanase toki o noboru'). Horizon -2 rests on the research file's ending (the espers hunted down one by one and Nanase killed in the last story), which the file says comes from the book, not from the pages read; if that ending is not confirmed, the horizon should fall to 0."
+    },
+    {
+      "id": "sayonara-jupiter",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Engineering a planet other than Earth for a purpose other than settlement (here, blowing up Jupiter to deflect a black hole) has no clear code: environmental-engineering excludes other worlds and sends them to space-colonization, which covers settlement and terraforming. An 'astroengineering' inclusion under environmental-engineering (engineering of any celestial body, Earth or not) would fit this and similar works."
+      ],
+      "notes": "Main novum: the Jupiter Solar project to ignite Jupiter as a small sun so the outer Solar System can be settled (space-colonization, develops; the SFE notes it preceded Clarke's 2010). The black hole heading for the Sun is a cosmic catastrophe; detonating Jupiter is the response. The synopsis follows the 1984 film, which adapts the same screenplay; the novel's fate for Honda and Maria is not known. Novum +1 rather than +2: the scheme is heroic, but the Jupiter Church's nature worship gives the loss of Jupiter a voice. Horizon +1: the Solar System is saved at the cost of Jupiter."
+    },
+    {
+      "id": "yukikaze",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum: the fighter Yukikaze as a machine intelligence growing apart from its pilot, until it ejects him and moves itself into a new airframe. The JAM invasion is developed rather than conventional: the enemy is unknowable and may be machines that treat living things as parasites (SFE), so the war may not be about humans at all; 'subverts' is arguable. Evolution-transcendence 1 for Booker's question whether the war needs humans at all. Society 0: the Faery Air Force is callous, but the work does not examine society as such. Novum -1: the machine's autonomy is unsettling rather than a plain threat. Horizon 0: the war goes on and Rei survives, injured."
+    },
+    {
+      "id": "hybrid-child",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Sample B#3 is called a cyborg but is a designed biomechanical weapon, not a human body fitted with machines: it falls between robots-androids (artificial beings, whatever they are made of), artificial-life (laboratory creatures) and cyborgs-body-modification (human bodies merged with machines). An inclusion note saying where designed organic-machine beings go would settle such cases."
+      ],
+      "notes": "Coded robots-androids, not cyborgs-body-modification, because the shape-shifting 'immortal cyborg' is a built military being, not a modified human (rule 2: the word 'cyborg' does not decide the code). Artificial-intelligence covers the dead daughter's AI avatar Jonah, the war-damaged caregiving AI Milagros and the machine empire. Family-reproduction is central following Hill's reading of the mother-daughter bond and 'maternal mastery'; freedom-control for the clash of military and maternal control, gender-sexuality for 'female monstrosity and emancipation'. Horizon 0: the ending is a 'final, ambiguous but total, unification' through love, not detailed in the sources."
+    },
+    {
+      "id": "mardock-scramble",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Balot remade as a cyborg under the Scramble-09 emergency ordinance uses the cyberpunk convention; Œufcoque, an AI construct that becomes any tool or weapon and lives only as long as he is useful, is the developed element. Shell's murders stored as digital memories and reinserted show in the question memory (see the memory-technology proposal under ctx-05's the-girl-who-leapt-through-time). War-violence 2 for the ethics of using a living weapon (Mimura Mie on weapons and their use). Society -1 rather than -2: the SFE calls the setting a dystopia, but corruption rather than a totalizing order is shown. Horizon +1 rests on the ending as the third film adapts the third volume (Shell disabled, his memories restored, Boiled killed); no source read gives the novel's last pages."
+    },
+    {
+      "id": "the-emissary",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum: the inverted bodies (the old over a hundred who do not die, frail children with weak bones who change sex and die young, read by Iwata-Weickgenannt and Bolatbekkyzy as an inversion of evolution). The cause is an unspecified man-made catastrophe with pollution implied (ecological-crisis; not coded nuclear, since the text never names it). The sealed, privatized Japan that bans foreign words is treated ironically ('a subtle dig at the futility of isolationism', SFE), hence 'satirizes'. Society -1 rather than -2 because critics disagree: Kirkus calls it dystopian, John Self 'no dystopian novel, as satirical as it is tragic'. Novum -1: the frail children are drawn with tenderness, not horror. Horizon -1: ties to the future are cut, with a faint possibility in the emissaries; Mumei's fall into the strait is left open."
+    }
+  ]
+}

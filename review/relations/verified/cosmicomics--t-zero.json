@@ -1,0 +1,26 @@
+{
+  "pair": "cosmicomics--t-zero",
+  "decision": "keep",
+  "relation": {
+    "source": "cosmicomics",
+    "target": "t-zero",
+    "type": "continuation",
+    "evidence": "documented",
+    "strength": 2,
+    "description": "t zero continues Cosmicomics: its first section brings back the narrator Qfwfq for four more cosmicomic tales, before moving on to 'Priscilla' and the 'deductive' stories. The SFE calls the two 'linked volumes'; Italian Wikipedia lists t zero as following Le cosmicomiche in the Cosmicomiche series.",
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Calvino, Italo\"",
+        "url": "https://sf-encyclopedia.com/entry/calvino_italo",
+        "note": "'Most of these cosmicomics appear in two linked volumes': Le Cosmicomiche (1965) and Ti con zero (1967), both 'coll of linked stories'; The Complete Cosmicomics (2009) is an 'omni of the above two'."
+      },
+      {
+        "label": "Wikipedia (it), \"Ti con zero\"",
+        "url": "https://it.wikipedia.org/wiki/Ti_con_zero",
+        "note": "'I racconti in essa presenti hanno forti legami con quelli de Le cosmicomiche'; 'La prima sezione di Ti con zero è quella che più direttamente si ricollega a Le cosmicomiche: anche qui il protagonista dei quattro racconti ... è Qfwfq.' Infobox: 'Serie: Cosmicomiche', 'Preceduto da: Le cosmicomiche'."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "Same author. The two may form a series: Italian Wikipedia records a 'Cosmicomiche' series (Le cosmicomiche, Ti con zero, La memoria del mondo e altre storie cosmicomiche), which the corpus does not; if a series record is created, this relation should give way to series order. Only the first of t zero's three sections is a direct continuation, hence strength 2 rather than 3."
+}

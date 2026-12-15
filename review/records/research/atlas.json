@@ -1,0 +1,28 @@
+{
+  "id": "atlas",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      { "field": "year", "corpus": 1997, "found": 1996, "source": { "label": "Wikipedia (en), \"Dung Kai-cheung\"", "url": "https://en.wikipedia.org/wiki/Dung_Kai-cheung" }, "note": "Weak: the year comes from an unsourced works list in an article flagged for missing citations. The SFE gives the first edition as Taipei: Unitas, 1997, published in Taiwan to coincide with the handover of Hong Kong, which supports the corpus value." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in Taiwan as Dituji: Yi ge Xiangxiang de Chengshi de Kaoguxue (地圖集：一個想像的城市的考古學) by Unitas, Taipei, in 1997, the year of the Hong Kong handover. A revised edition followed from Linking Publishing, Taipei, in 2011; the English translation by Dung Kai-cheung, Anders Hansson and Bonnie S. McDougall, made from that revision, appeared as Atlas: The Archaeology of an Imaginary City (Columbia University Press, New York, 2012).",
+  "firstEdition": { "publisher": "Unitas", "place": "Taipei", "year": 1997 },
+  "authors": [
+    { "id": "dung-kai-cheung", "name": "Dung Kai-cheung", "nameOriginal": "董啟章", "born": 1967, "died": null, "country": "HK", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Science Fiction & Fantasy Translation Award", "category": "Long Form", "year": 2013, "result": "winner", "source": { "label": "Wikipedia (en), \"Dung Kai-cheung\"", "url": "https://en.wikipedia.org/wiki/Dung_Kai-cheung" }, "note": "Wikipedia lists it as 'Best Translated Work Award - Science Fiction & Fantasy Translation Awards (2013) for Atlas'. The SFADB has no award records for Dung. The category is the award's long-form category, as on the award's own 2013 winners page cited by the screening (https://www.fantastic-arts.org/2013/winners-of-the-2013-sff-translation-awards/), not re-read here. The award went to the translation (Dung, Hansson and McDougall)." }
+  ],
+  "synopsis": "Atlas has no plot in the usual sense: it is a record compiled in the future by scholars trying to reconstruct a vanished city called Victoria, a city much like Hong Kong, from the maps and documents that survive of it. In short entries on theories of mapping, on the city's history, its streets and its signs, the compilers retrace the place from its colonial founding onward, following how it was charted, named and renamed by the empire that shaped it, and how outside commentators and its own inhabitants saw it. The reconstruction never becomes whole: the material the archaeologists work from proves to be incomplete and often inaccurate shards of Hong Kong, and the city stays imaginary.",
+  "readings": "The SFE reads Atlas as a dry, relentless lampoon of pedantic scholars, clueless outside commentators and materially minded locals who do not notice they appear on other people's maps, in a work saturated with fabulation and shaped by the Oulipo. It portrays Hong Kong as an 'invented' city, made chiefly by European empire yet stubbornly Asian.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dung Kai-cheung\"", "url": "https://sf-encyclopedia.com/entry/dung_kai-cheung", "note": "Born Hong Kong 1967; Taipei: Unitas, 1997; revised Linking 2011; Columbia 2012 translation by Dung, Hansson and McDougall; future record of the vanished city of Victoria; lampoon; Oulipo." },
+    { "label": "Wikipedia (en), \"Dung Kai-cheung\"", "url": "https://en.wikipedia.org/wiki/Dung_Kai-cheung", "note": "Victoria as a fictional city like Hong Kong, tied to its colonial history; 2013 SF&F Translation Award. Article flagged for missing sources." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "There is no Wikipedia article on the work in English (404); the author's English article was read instead, and it has no infobox image. A Wikimedia Commons search for 董啟章 地圖集 found nothing, so no cover. The year rests on the SFE (Unitas, Taipei, 1997); Wikipedia's 1996 is unsourced. The SFADB page for Dung Kai-cheung says 'No Awards Records' (page dated 2020). Country TW agrees with the Taipei first edition; the author is chiefly associated with Hong Kong (HK). The synopsis's description of the entries (mapping theory, history, streets, signs) is general; the sources give no chapter-level plot, and the book has no narrative ending beyond the failure of the reconstruction."
+}

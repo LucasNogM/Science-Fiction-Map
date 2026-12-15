@@ -1,0 +1,32 @@
+{
+  "id": "the-fat-years",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book in 2009, as 盛世：中國，2013年, by Oxford University Press in Hong Kong and by Rye Field Publishing (麥田) in Taiwan, the Taiwanese edition titled 'Prosperous Age: China in the year 2013'; it has never been published in mainland China. Michael S. Duke's English translation, The Fat Years, followed in July 2011 (Transworld/Doubleday).",
+  "firstEdition": { "publisher": "Oxford University Press", "place": "Hong Kong", "year": 2009 },
+  "authors": [
+    { "id": "chan-koonchung", "name": "Chan Koonchung", "nameOriginal": "陳冠中", "born": 1952, "died": null, "country": "HK", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Jan Michalski Prize for Literature", "category": "Literature", "year": 2013, "result": "finalist", "source": { "label": "Wikipedia, \"The Fat Years\"", "url": "https://en.wikipedia.org/wiki/The_Fat_Years" } }
+  ],
+  "synopsis": "In 2013 China enjoys a prosperous golden age while the West languishes after a second financial crash. Lao Chen, a contented Hong Kong-born writer in Beijing, learns that his old friend Fang Caodi is searching for a missing month, February 2011, erased from records and from almost everyone's memory. Lao's former love Little Xi, a lawyer turned internet activist, also remembers fragments. With the young Zhang Dou they kidnap the Politburo member He Dongsheng, who explains that the Party let a week of chaos run before crushing it, so that it seemed indispensable, and keeps people content with a dose of MDMA in the drinking water. Failing to win him over to liberal democracy, the four release him and part at dawn.",
+  "readings": "English Wikipedia, which offers no critical analysis, classes it as a dystopian novel, banned and never published in mainland China; it cites BBC News's headline calling it Chan's 'dystopian vision of China in 2013', and David Der-wei Wang's chapter 'Red Legacies in Fiction' (2016) for its setting.",
+  "contentSources": [
+    { "label": "Wikipedia, \"The Fat Years\"", "url": "https://en.wikipedia.org/wiki/The_Fat_Years" },
+    { "label": "Wikipedia, \"Chan Koonchung\"", "url": "https://en.wikipedia.org/wiki/Chan_Koonchung", "note": "Read in place of the SFE entry, which could not be reached (connection reset on every attempt)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Fat_Years.jpg",
+    "edition": "Not identified on the file page (publisher, language and year not stated)",
+    "isFirstEdition": false,
+    "notes": "Non-free file local to English Wikipedia (fair use, so license 'citation'), the infobox image of the English article, with no stated source. It was uploaded on 2 September 2011, two months after the English edition, and nothing shows that it is the Hong Kong Oxford University Press edition of 2009; marked as not the first edition until a reviewer checks the image. No Commons file was found in the pages read."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entries ('Chan Koonchung', 'China') could not be fetched (connection reset on every attempt), and SFADB has no page for the author (HTTP 404); the author's data come from English Wikipedia: born 1952 in Shanghai, he grew up and made his career in Hong Kong, holds Canadian citizenship and lives in Beijing. Country HK follows the corpus and his Hong Kong career; CN would be the birthplace. Which of the two 2009 editions (Oxford University Press, Hong Kong; Rye Field, Taiwan) came first is not stated; the infobox gives Hong Kong, 2009. The English Wikipedia infobox wrongly names Transworld as publisher, which is the English publisher."
+}

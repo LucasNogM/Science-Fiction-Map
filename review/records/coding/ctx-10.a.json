@@ -1,0 +1,196 @@
+{
+  "coder": "ctx-10 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "gray-lensman",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the escalating super-science war (the negasphere, a planet crushed between two planets); the Galactic Patrol frame is established by the fourth volume, so conventional, while Kinnison's Lens-based mental powers grow here. Civilization is the good side but not examined (society 0); the SFE's charges of a racist breeding schema and dictatorial heroes concern the series and are not coded here. Victory and a planned marriage give +1, not +2, since Boskone's survival is left open."
+    },
+    {
+      "id": "final-blackout",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Decades of nuclear, biological and conventional war are coded future-war (nuclear war is one weapon among several, so not nuclear-catastrophe); the plague that empties England is left inside post-collapse. The war is pure ruin (novum -2), but the Lieutenant's dictatorship is presented as efficient and honourable, so the ruined world gets -1 rather than -2, and his sacrificial death leaving England in his officers' hands gives +1. The SFE judges that the book veers close to the fascism it disavows; the stance follows the work's own favourable view of its strongman."
+    },
+    {
+      "id": "the-incomplete-enchanter",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [{ "code": "parallel-worlds", "mode": "develops" }],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Symbolic logic carries the mind into worlds of Norse myth and Spenser, where each world's assumptions decide what works (matches fail, spells succeed): parallel-worlds, with art-culture central for the retelling of myth and literature and reality-illusion for worlds whose laws follow their premises. Mode develops, not satirizes: the comedy targets the hero, not the idea. Comic happy ending with Belphebe's consent to marry: +1."
+    },
+    {
+      "id": "arena",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "An interstellar war between two species (the Outsiders are an enemy, not described as invaders, so not alien-invasion) is settled by single combat staged by an Entity that wants the surviving species to be able to evolve toward it (evolution-transcendence 1). The Roller's hatred defeats every peace offer, so the alien is a threat but the war is the main danger (novum -1). Humanity is saved at the price of the enemy's annihilation, which the story does not question: +1."
+    },
+    {
+      "id": "the-world-of-null-a",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "General Semantics as a discipline that remakes minds and a whole society is coded social-engineering; the government-less null-A Venus would also take alternative-society, left out to keep three codes, with its utopian side carried by good-society. Gosseyn's spare bodies are mind-uploading (backups and new bodies); his extra brain follows van Vogt's own psi-supermen, hence conventional. The book promotes null-A thinking as the way forward and lets the Venusians win by it (novum +2); Earth's conspiracies keep society at +1."
+    },
+    {
+      "id": "with-folded-hands",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "subverts" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode subverts: the robot built to serve and guard men from harm, the reassuring convention of the safeguarded robot, becomes the instrument of total control ('the perfect machine would prove to be perfectly destructive'); originates is arguable for the benevolent-tyranny robot later works took up. Surgery that makes resisters content is coded social-engineering. The failed attempt, Sledge's erased memory and Underhill's idle hands give -2 on every axis."
+    },
+    {
+      "id": "the-humanoids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The humanoid order that bans risk and drugs or reconditions the discontented is a dystopia (society -2). Williamson meant the ending as tragic, seen from a brainwashed viewpoint, but reviewers read it otherwise and he later called it 'ambiguous and unsatisfactory'; with Jane leaving to find worlds for humans and humanoids, the novum and horizon are -1 rather than -2. Not marked ambivalent: the ambiguity was not intended."
+    },
+    {
+      "id": "the-little-black-bag",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers future medicine (healing devices, surgery, cures) when the medicine itself is the speculation; the SFE files this story under Medicine. extraordinary-invention was used as the last resort. A code for medical technology, or a widening of biological-alteration to healing, would fit works like this one."
+      ],
+      "notes": "The self-operating medical bag is the main element (extraordinary-invention, for want of a medicine code); the time machine only delivers it. The future of 2450, where most people have dwindled in intelligence under a bright minority, is coded biological-alteration (divergent evolution of humanity) and gives society -1. The bag heals; greed misuses it (novum 0); Full's murder and Angie's ironic death give -1."
+    },
+    {
+      "id": "the-puppet-masters",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alien-invasion", "mode": "develops" }],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Parasites that ride hosts and take over their minds: a covert invasion, read by the SFE as a prime example of 1950s Paranoia; freedom-control is central for the loss of self and the bare-backed vigilance it forces. The disbelieved early warnings and the national mobilization are coded collective-response. The Venus fever used against the slugs is a plot device, not coded pandemic. Earth is freed at heavy cost and the war is carried to Titan: +1."
+    },
+    {
+      "id": "foundation-and-empire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Psychohistory is first confirmed (Riose's defeat is inevitable) and then tested by the Mule, a mutant whose emotional control it could not foresee: develops rather than subverts, since the series keeps the plan (the Second Foundation). The dying Empire and the complacent Foundation give society -1; the plan is benign and the Mule's power a threat, so novum 0. Terminus falls but Bayta keeps the Second Foundation hidden: horizon 0, between bleak and open."
+    }
+  ]
+}

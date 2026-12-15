@@ -1,0 +1,53 @@
+{
+  "work": "rur",
+  "relations": [
+    {
+      "source": "rur",
+      "target": "i-robot",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Asimov's robot stories answer the robot-revolt plot that R.U.R. made standard: his Three Laws are built to rule out the uprising and extinction the play stages, and he named the fear it embodied the 'Frankenstein complex'. Wikipedia's R.U.R. article and Asimov's own remarks on the play say so.",
+      "sources": [
+        {
+          "label": "Wikipedia: R.U.R.",
+          "url": "https://en.wikipedia.org/wiki/R.U.R.",
+          "note": "Asimov's 'Laws of Robotics' are 'specifically and explicitly designed to prevent the kind of situation depicted in R.U.R.' (sentence placed next to a quoted remark by Asimov on the play)."
+        },
+        {
+          "label": "SFE: Frankenstein Monster",
+          "url": "https://sf-encyclopedia.com/entry/frankenstein_monster",
+          "note": "Seen in search results, not fetched: Asimov coined the 'Frankenstein complex' in 'Little Lost Robot' (1947), the dread of mechanical men that his robot fiction sets out to dispel."
+        }
+      ]
+    },
+    {
+      "source": "rur",
+      "target": "war-with-the-newts",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Čapek returned to R.U.R.'s theme of an exploited artificial or subject labour force that rises against its masters, now with enslaved newts living in the South Pacific where Rossum's robots were made. Adam Roberts says the novel takes 'a different approach to the same theme'; SFE links the two through slavery.",
+      "sources": [
+        {
+          "label": "Wikipedia: R.U.R.",
+          "url": "https://en.wikipedia.org/wiki/R.U.R.",
+          "note": "Citing Adam Roberts (The History of Science Fiction, 2011): Čapek 'took a different approach to the same theme in his 1936 novel War with the Newts'."
+        },
+        {
+          "label": "SFE: Čapek, Karel",
+          "url": "https://sf-encyclopedia.com/entry/capek_karel",
+          "note": "The newts live in the South Pacific, 'where Rossum's robots also lived', and 'are immediately enslaved (again see Slavery)', pointing back to the play."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia: R.U.R.", "url": "https://en.wikipedia.org/wiki/R.U.R." },
+    { "label": "SFE: R.U.R. (HTTP 404, no such entry)", "url": "https://sf-encyclopedia.com/entry/rur" },
+    { "label": "SFE: Čapek, Karel", "url": "https://sf-encyclopedia.com/entry/capek_karel" },
+    { "label": "Search: Asimov reaction against R.U.R., Frankenstein complex, Three Laws", "url": "https://blog.worldswithoutend.com/?p=3287" },
+    { "label": "Wikipedia: Frankenstein complex", "url": "https://en.wikipedia.org/wiki/Frankenstein_complex" }
+  ],
+  "notes": "The Wikipedia sentence on Asimov's Three Laws is uncited, and the Wikipedia article on the Frankenstein complex does not mention R.U.R.; the response is nonetheless widely attested in Asimov's essays (for example his introductions to The Rest of the Robots and Robot Visions), which were not fetched. SFE calls Čapek's robots 'homunculi updated' but names no literary source. Wikipedia lists The Steam Man of the Prairies (1868, in the index) under 'See also' without claiming influence. Works outside the index linked to R.U.R.: Paul Selver, One, Two, Three (1926), a satire by the play's translator about staging it; L. Frank Baum's Tik-Tok of Oz (1907), listed only as an earlier mechanical man; Eando Binder's Adam Link stories (1939-), named in a blog as Asimov's other target; Peter Brown's The Wild Robot series (2016-2023), whose robot Roz(zum) nods to the play; Howard Chaykin's Time2 graphic novels, with a Rossum's Universal Robots corporation; the novel Iron Riot (1929), source of the film Loss of Sensation, which Wikipedia ties to R.U.R. only through the film. A possible lead not checked within the limits: whether Thea von Harbou's Metropolis (1925) drew on R.U.R."
+}

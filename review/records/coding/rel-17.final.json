@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "genocidal-organ",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "language-communication",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept inequality-class (A, B); dropped justice-vengeance (A); kept human-nature (B, C); dropped colonialism-empire (C)"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ashes-ashes",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as Ravage by Éditions Denoël, Paris, in 1943, Barjavel's first science fiction novel. Several sources say it was also serialized in the collaborationist weekly Je suis partout, but none found gives the dates, so whether the serial preceded the book (and began in 1942) is unconfirmed; a Brussels edition by La Toison d'or also appeared in 1943.",
+  "firstEdition": { "publisher": "Éditions Denoël", "place": "Paris", "year": 1943 },
+  "authors": [
+    { "id": "rene-barjavel", "name": "René Barjavel", "nameOriginal": null, "born": 1911, "died": 1985, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Paris, 2052: a city of 25 million that depends entirely on electricity and machines. François Deschamps, a young man from Provence, meets his childhood friend Blanche, an aspiring singer; Jérôme Seita, head of the broadcaster Radio-300, wants her, has François's examination failed, cuts off his supplies and wins her. While war breaks out between a South American empire and the United States of the North, electricity suddenly vanishes across Europe: transport, lifts, doors, water and fire services stop, and Paris falls into madness, fire, looting and cholera. François rescues Blanche and leads a small band out of the burning city on foot, through a France of ruins, bandits and death, to his native village in Provence. There he imposes a hard communal order, repels raiders and rebuilds a farming life without machines; the electrical storms never return. Decades later, as the Patriarch, he rules a wide agrarian territory where polygamy has become the rule. When the young blacksmith Denis shows him a motor-driven machine he has built, the centenarian François threatens him, and Denis kills him; the wise Paul assures continuity.",
+  "readings": "The SFE reads it as a book in which 'the corrupting effects of Technology are described scathingly', and notes that it is widely taught in French schools. The French Wikipedia calls it a dystopia expressing pessimism about scientific and technical progress, which also satirizes the French state and the futurism of its day, and traces its critique of the machine age to René Guénon. Written under the Occupation, its return to the land under a 'Patriarch' has been read as echoing Vichy ideology, and its flight from Paris as recalling the exodus of 1940 (a reading the article leaves unattributed). Quentin Meillassoux cites it as a rare case of 'fiction hors-science', where a natural law simply fails. Its attitude to technology is alarmed; the agrarian rebirth is offered as a hopeful but austere restart, closed by the return of the machine.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Barjavel, René\"", "url": "https://sf-encyclopedia.com/entry/barjavel_rene" },
+    { "label": "Wikipedia (fr), Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)" },
+    { "label": "Wikipedia (en), Ashes, Ashes", "url": "https://en.wikipedia.org/wiki/Ashes,_Ashes" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:René_Barjavel_-_Ravage_(1943)_-_first_edition.jpg",
+    "edition": "Éditions Denoël, Paris, 1943",
+    "isFirstEdition": true,
+    "notes": "Commons file (599 x 999 px) described as 'Couverture du roman de René Barjavel, Ravage, éditions Denoël, 1943 (première édition)', sourced from NooSFere, used in the English Wikipedia infobox. Commons tags it public domain as an anonymous work; that tag is doubtful for a 1943 French cover, so treat it as a citation image. The French Wikipedia infobox uses a different file, File:René_Barjavel_-_Ravage_(1943).jpg, the La Toison d'or (Brussels, 'La Porte ouverte') edition of 1943."
+  },
+  "relationLeads": [
+    {
+      "work": "Future Times Three (René Barjavel, 1943)",
+      "corpusId": "future-times-three",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Dans Le Voyageur imprudent, suite de Ravage publiée la même année",
+      "source": { "label": "Wikipedia (fr), Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)", "note": "The SFE says Le voyageur imprudent is 'partly set in the same future world as the previous novel'." }
+    },
+    {
+      "work": "When the Sleeper Wakes (H. G. Wells, 1899)",
+      "corpusId": "when-the-sleeper-wakes",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[the future cities] rappelle Wells dont Barjavel était un grand lecteur",
+      "source": { "label": "Wikipedia (fr), Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)", "note": "The article calls the resemblances between Ravage's future cities and those of Quand le dormeur s'éveillera and Histoire des temps à venir 'évidentes'; it states resemblance and Barjavel's reading of Wells rather than a direct claim of borrowing." }
+    },
+    {
+      "work": "The Shape of Things to Come (H. G. Wells, 1933)",
+      "corpusId": "the-shape-of-things-to-come",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[the future cities] rappelle Wells dont Barjavel était un grand lecteur",
+      "source": { "label": "Wikipedia (fr), Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)", "note": "Same passage as the previous lead; the French title given is Histoire des temps à venir." }
+    },
+    {
+      "work": "La Crise du monde moderne (René Guénon, 1927)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Barjavel était également lecteur de René Guénon et l'influence de La Crise du monde moderne est patente",
+      "source": { "label": "Wikipedia (fr), Ravage (roman)", "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)", "note": "A non-fiction essay; the influence concerns the novel's critique of technical progress." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year 1943, author, titles and Denoël as publisher agree in the SFE and the French and English Wikipedias. Two doubts for a reviewer: (1) a serialization in Je suis partout is reported (a Wikipedia mirror of the French Barjavel article, a scholarly article on ResearchGate, a French blog, a summary site that dates it to 1943), but the current French Wikipedia article on Barjavel names only Le Voyageur imprudent (24 September 1943 to 14 January 1944) as serialized there, and no source found dates a serial of Ravage; if it ran in late 1942, year would become 1942. (2) A photo caption in the French Barjavel article calls the La Toison d'or (Brussels) 1943 edition the 'édition originale', while the Ravage article lists Denoël first and the SFE gives only Denoël; Denoël kept as first edition. sfadb has no award records for Barjavel. Author: born Nyons, 24 January 1911; died Paris, 24 November 1985 (SFE). The English Wikipedia lists five French reference works citing it as a classic; those are reference lists, not awards. Later criticism (French Wikipedia) also discusses the patriarchy and polygamy of the final part. Not recorded as leads: Wikipedia lists Merle's Malevil and the series Revolution only as related articles, and the French article links the meat factories to Alexis Carrel's scientific work and the rebuilt Paris to Le Corbusier's Plan Voisin."
+}

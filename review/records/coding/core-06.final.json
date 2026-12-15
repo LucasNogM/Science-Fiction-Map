@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "the-handmaids-tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": ""
+    }
+  ]
+}

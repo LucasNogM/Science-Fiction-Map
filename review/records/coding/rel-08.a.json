@@ -1,0 +1,213 @@
+{
+  "coder": "rel-08 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-three-stigmata-of-palmer-eldritch",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Simulated-reality for the Chew-Z worlds that cannot be told from waking life; social-engineering for the engineered drugs themselves (Can-D sold as escape to the colonists, Chew-Z as Eldritch's instrument of possession); space-colonization for the drafted Martian hovel colonies. Religion-faith is central through Chew-Z as a parody of communion, Eldritch as a God-substitute and absolute evil, and Anne Hawthorne's Christianity. Horizon -1: Bulero vows to fight, but the stigmata spread and no escape is certain."
+    },
+    {
+      "id": "repent-harlequin",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society for the dystopia built on one changed rule (lateness is a crime paid for in minutes of life); social-engineering for the cardioplates that let the Ticktockman stop hearts and for Marm's reconditioning, explicitly modelled on Winston Smith's. The playful tone satirizes the society, not the dystopia idea, so the mode is 'develops'. Horizon -1 rather than 0: the Harlequin is broken and recants, and only the Ticktockman's three minutes' lateness leaves a faint crack in the system."
+    },
+    {
+      "id": "this-immortal",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The nuclear war (the Three Days) that caused the collapse is shown in the radioactive Hot Spots and mutated wildlife, so nuclear-catastrophe would also apply, but it is left out under the three-code limit in favour of the Vegans and Conrad's agelessness. Colonialism-empire is central: Earth is owned by alien tourists and the Returnists want it back. Art-culture carries the covert retelling of Herakles's Labours and Greek myth (Pan, the kallikantzaros), which Zelazny leaves unresolved; this mythic ambiguity is a mild science-fantasy doubt, but nothing is framed as magic, so Gate 1 stays in."
+    },
+    {
+      "id": "the-crystal-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "New-physics rather than natural-catastrophe: the crystallization of time is an altered physical law whose role is less to destroy than to arrest and transfigure (it preserves the life it encases, and characters walk into it willingly); a reviewer reading it as the last of Ballard's disaster novels might prefer natural-catastrophe with mode 'subverts'. Mortality is central (immortality in crystal against death, the lepers, the love-death of Suzanne). Ambivalent: the end of time is both feared and embraced, as Sanders goes back upriver; criticism splits between metaphysical pessimism and posthumanist utopia."
+    },
+    {
+      "id": "lord-of-light",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy agreed: Zelazny wrote it to be read as either sf or fantasy. Mind-uploading for the transfer of minds into new bodies that makes the gods immortal and lets the Masters of Karma judge rebirth; alternative-society for the technological Hindu theocracy; psi-powers for the gods' Aspects and Attributes. Society between -1 and -2 (the gods suppress invention and punish dissent with bad rebirths, but the world below is not shown as a totalizing dystopia); the conservative -1 is chosen. Novum 0: the technology is a tool, tyrannical when monopolized and liberating when shared (Accelerationism)."
+    },
+    {
+      "id": "the-past-through-tomorrow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers a future history as such: a mapped chronology of the coming centuries that links many stories (Heinlein's chart, later Anderson's and Niven's). deep-time is for vast spans, alternative-society for a single order; here the Future History is coded through what recurs (space-colonization, alternative-society, longevity-immortality) and the question history-civilization. A code or an inclusion note such as 'future history: a chronicle of the near and middle future across works' would let collections like this be coded by their frame."
+      ],
+      "notes": "Coded by what recurs (rule 6): the opening and settling of the solar system runs through most of the 21 stories (space-travel to the Moon is folded into space-colonization under the three-code limit); alternative-society for the theocracy of 'If This Goes On—' and the Covenant of 'Coventry'; longevity-immortality for Methuselah's Children, the longest piece. Religion, through Scudder's theocracy, is carried by state-power. Novum and horizon between +1 and +2 (an engineering-minded, broadly optimistic expansion, with costs shown in 'Requiem', 'The Long Watch' and 'Logic of Empire'); the conservative +1 is chosen."
+    },
+    {
+      "id": "2001-a-space-odyssey",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-contact first (unseen Forerunners who kick-start and then transform humanity), artificial-intelligence for HAL 9000, artifacts-megastructures for the monoliths and the Star Gate; space-travel is left as the frame of the contact. Scientific-responsibility carries the machine-ethics question the novel spells out: HAL breaks down under the conflict between his programming and the order to deceive the crew. Novum +1: awe at the alien design, tempered by HAL as a warning about the machines humanity builds. Horizon between +1 and +2 (Bowman reborn as the Star-Child, after the deaths of the crew); the conservative +1 is chosen."
+    },
+    {
+      "id": "rite-of-passage",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Space-colonization for the asteroid Ships and the colony worlds; alternative-society for the Ship's stratified 'adult' quasidemocracy. War-violence carries the destruction of Tintera, which the novel condemns, and colonialism-empire the Ships' dominance over the 'Mudeater' colonies they trade knowledge with sparingly; good-society would also fit the critique of the Ship's order. Horizon +1: Tintera is destroyed, but Mia and Jimmy hope to change their society as adults."
+    },
+    {
+      "id": "a-boy-and-his-dog",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Post-collapse with its cause, World War IV (nuclear-catastrophe); genetic-engineering for Blood, whose telepathy, per Wikipedia, comes from the same genetic engineering that stops him foraging for himself. Human-nature carries the Hobbesian war of all against all on the surface (Crow and Erlich); freedom-control the conformist Leviathan of Topeka under its Better Business Bureau; gender-sexuality the treatment of women that divides critics. Horizon -2: nothing suggests the world will be rebuilt, and the last line turns on the killing of Quilla June."
+    },
+    {
+      "id": "ubik",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Ubik's half-life (a cryonic suspension that keeps the recently dead conscious and able to talk for a time) has no clear code: mind-uploading covers digital afterlives but needs the mind copied or moved out of the body, artificial-life covers bodies kept alive artificially, longevity-immortality covers death overcome. It is coded longevity-immortality. An inclusion note placing technological afterlives that stay in the body (suspended consciousness, preserved brains) in one code would remove the doubt."
+      ],
+      "notes": "Simulated-reality first (the codebook's own example): the regressing world of the dead team. Psi-powers for the telepaths, precogs and anti-psi 'inertials' of the prudence firms; the mode could be 'develops' (psi as a commercial industry), kept 'conventional' because it frames rather than drives the novel. Media-consumerism carries the ironic advertisements opening each chapter, with salvation sold as a spray. Novum -1 (the half-life world is horrifying and predatory, but Ubik rescues Joe); horizon 0, since the final coins leave what is real undecided."
+    }
+  ]
+}

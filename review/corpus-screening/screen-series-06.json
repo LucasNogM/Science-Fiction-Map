@@ -1,0 +1,596 @@
+{
+  "batch": "series-06",
+  "entries": [
+    {
+      "candidate": "jurassic-park-series | Jurassic Park | Michael Crichton | position 2: The Lost World (1995)",
+      "id": "the-lost-world-crichton",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only reach scores 2 (the 1997 Spielberg film). No award or finalist place, and no canonical list: Essential SF names it outside its bold core, which does not count; the SFE calls it 'an inferior sequel' and gives it no standing of its own.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Lost World",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "O Mundo Perdido"
+      },
+      "authors": [
+        {
+          "name": "Michael Crichton",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1942,
+          "died": 2008,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1995,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "jurassic-park-series",
+        "title": "Jurassic Park",
+        "position": 2
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 0,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Knopf, September 1995: Ian Malcolm joins an expedition to Isla Sorna, InGen's 'Site B', where the dinosaurs breed wild. A number-one New York Times bestseller, filmed by Spielberg as The Lost World: Jurassic Park (1997). No award or finalist place, and no canonical list (Essential SF names it outside its bold core). SFE: 'An inferior sequel'.",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Michael Crichton",
+          "url": "https://www.sfadb.com/Michael_Crichton",
+          "note": "No award or nomination for The Lost World; the Crichton citations page (https://www.sfadb.com/Michael_Crichton_Citations) gives one citation, Essential SF 2005, and the list's own page (https://www.sfadb.com/Cowie_EssentialSF) has only Doyle's The Lost World among its bold core titles."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Crichton, Michael\"",
+          "url": "https://sf-encyclopedia.com/entry/crichton_michael",
+          "note": "'An inferior sequel, The Lost World (1995) was filmed as The Lost World: Jurassic Park (1997) also directed by Steven Spielberg'; bibliography: New York: Alfred A Knopf, 1995 [Jurassic Park]."
+        },
+        {
+          "label": "Wikipedia (pointer): The Lost World (Crichton novel)",
+          "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Crichton_novel)",
+          "note": "Knopf, 20 September 1995, 393 pp.; first printing 1.7 million; eight weeks at number one on the New York Times list; the 1997 film 'loosely based' on the novel."
+        },
+        {
+          "label": "Skoob, O Mundo Perdido (Jurassic Park #2)",
+          "url": "https://www.skoob.com.br/livro/3234ED588805",
+          "note": "Brazilian editions: Aleph, 2016 (ISBN 9788576573050) and 2021; earlier Rocco edition, 1996-97 (ISBN 8532506321)."
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Series jurassic-park-series has two volumes, both by Crichton: 1 Jurassic Park (1990), 2 The Lost World (1995); the omnibus Michael Crichton's Jurassic World (1997) is not a volume, and the later films are not novels of the series. The id adds the surname to tell it apart from Conan Doyle's the-lost-world, already in the corpus. Reviewer: reach is held at 2 on the widely released 1997 film; a reviewer who reads that film, a global box-office hit within the Jurassic Park franchise, as a landmark adaptation could raise reach to 3, which would admit the volume. Held at 2 because the film is loosely based and the novel's presence derives from the first volume. Format novel from its 393 pages, not a word count."
+    },
+    {
+      "candidate": "zones-of-thought | Zones of Thought | Vernor Vinge | position 3: The Children of the Sky (2011)",
+      "id": "the-children-of-the-sky",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no score reaches 2. Fourth in the 2012 Locus poll and a Prometheus nomination (a specialist award), no win; no canonical list names it; the SFE finds it 'inconclusive' and gives it no standing.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Children of the Sky",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Vernor Vinge",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1944,
+          "died": 2024,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2011,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "zones-of-thought",
+        "title": "Zones of Thought",
+        "position": 3
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Tor, October 2011, Vinge's last novel: ten years after A Fire Upon the Deep, Ravna and the human children rescued in the first novel try to prepare the Tines for the Blight amid a factional struggle among the children. Fourth in the 2012 Locus poll and a Prometheus nominee, no win; no canonical list. SFE: 'more intimate', it 'seemed inconclusive'.",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Vernor Vinge",
+          "url": "https://www.sfadb.com/Vernor_Vinge",
+          "note": "Locus Awards 2012, sf novel, 4th place; Prometheus Awards 2012, novel, nomination."
+        },
+        {
+          "label": "Science Fiction Awards Database, Vernor Vinge citations",
+          "url": "https://www.sfadb.com/Vernor_Vinge_Citations",
+          "note": "No citation for The Children of the Sky; not among the bold core titles of https://www.sfadb.com/Cowie_EssentialSF."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Vinge, Vernor\"",
+          "url": "https://sf-encyclopedia.com/entry/vinge_vernor",
+          "note": "'A third volume, the more intimate The Children of the Sky (2011), set a decade after the first volume, seemed inconclusive'; bibliography: New York: Tor, 2011 [Zones of Thought]."
+        },
+        {
+          "label": "Wikipedia (pointer): The Children of the Sky",
+          "url": "https://en.wikipedia.org/wiki/The_Children_of_the_Sky",
+          "note": "Tor, October 2011, 448 pp.; a sequel to A Fire Upon the Deep, set ten years after it; articles in French (Les Enfants du ciel), Russian, Ukrainian, Romanian and Chinese Wikipedia."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Series zones-of-thought has three volumes, all by Vinge, numbered by publication so as to keep the positions already in the corpus: 1 A Fire Upon the Deep (1992), 2 A Deepness in the Sky (1999, a prequel set some 30,000 years earlier, sharing Pham Nuwen), 3 The Children of the Sky (2011, the direct sequel to the first volume). The novella \"The Blabber\" (1988) shares an early form of the setting but not the characters, so it is not a volume. No further volume appeared before Vinge's death in 2024. Reach 1 is provisional: the other-language Wikipedia articles point to French, Russian, Ukrainian, Romanian and Chinese editions, not checked; if five are confirmed reach becomes 2, still a single 2, so the exclusion stands. No Brazilian edition was searched for; the corpus records none for A Fire Upon the Deep either. Format novel from its 448 pages."
+    },
+    {
+      "candidate": "mars-trilogy | Mars trilogy | Kim Stanley Robinson | position 4: The Martians (1999)",
+      "id": "the-martians",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim scores 2 (the 2000 Locus Award for best collection). Four translations found (French, Spanish, Russian, Italian), so reach is 1; no canonical list, and the SFE gives it no standing beyond filling 'the interstices' of the trilogy.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Martians",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Kim Stanley Robinson",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1952,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1999,
+      "bookYear": null,
+      "firstPartYear": 1982,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "mars-trilogy",
+        "title": "Mars trilogy",
+        "position": 4
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "HarperCollins/Voyager and Bantam Spectra, 1999: stories, documents and poems set in the gaps and alternate paths of the Mars trilogy, among them the 1985 novella \"Green Mars\" and a Martian constitution. Won the 2000 Locus Award for best collection; no canonical list (Essential SF outside its core). Translated into French (2000), Spanish (2003), Russian (2018) and Italian (2020).",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Kim Stanley Robinson",
+          "url": "https://www.sfadb.com/Kim_Stanley_Robinson",
+          "note": "Locus Awards 2000, collection, winner. Stories inside it: \"A Martian Romance\" (Locus novelette 6th), \"Arthur Sternbach Brings the Curveball to Mars\" (Locus short story 5th), \"Sexual Dimorphism\" (Locus 9th; Tiptree short list), not counted for the book."
+        },
+        {
+          "label": "Science Fiction Awards Database, Kim Stanley Robinson citations",
+          "url": "https://www.sfadb.com/Kim_Stanley_Robinson_Citations",
+          "note": "One citation, Essential SF 2005; the list's own page (https://www.sfadb.com/Cowie_EssentialSF) has no Robinson title but Blue Mars, Green Mars, The Wild Shore and The Years of Rice and Salt in its bold core."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Robinson, Kim Stanley\"",
+          "url": "https://sf-encyclopedia.com/entry/robinson_kim_stanley",
+          "note": "'The Martians (coll 1999) assembles tales that fit into the interstices of the larger enterprise'; bibliography: London: HarperCollins, 1999 [coll: Mars], without the 'central trilogy' tag of the three novels."
+        },
+        {
+          "label": "Translations (pointers): Quarante-Deux, Lecturalia, FantLab, Italian Wikipedia",
+          "url": "https://fantlab.ru/work18144",
+          "note": "Les Martiens, tr. Dominique Haas, Presses de la Cité, 2000 (quarante-deux.org); Los marcianos, Minotauro, 2003, ISBN 9788445073476 (lecturalia.com/libro/17738/los-marcianos); Марсиане, 2018 (FantLab); I Marziani, Fanucci, 2020 (it.wikipedia.org/wiki/Kim_Stanley_Robinson)."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Series question for the reviewer: the series' volumes are the three novels, 1 Red Mars (1992), 2 Green Mars (1993), 3 Blue Mars (1996), all already screened. The Martians is a companion collection with the trilogy's characters (Michel, Maya, Coyote, Sax), partly in alternate versions where the First Hundred came to explore rather than settle; the SFE files it under the Mars label but not as part of the 'central trilogy'. It is screened here as position 4 so that it gets a decision; a reviewer may treat it as a standalone work instead, with the same scores. The novella \"Green Mars\" (1985), which the SFE calls 'otherwise unconnected to the trilogy itself', and Icehenge (1984) are not volumes. Close to the line: a fifth translation would give reach 2 and inclusion. None was found: the German Heyne Mars series lists only the three novels, and the Polish Prószyński editions (1998) cover only the trilogy; Japanese and Chinese editions were not checked. firstPartYear 1982 from \"Exploring Fossil Canyon\" (Universe 12), per Wikipedia. Country GB from the SFE's first listing (London: HarperCollins/Voyager); Wikipedia gives a US Spectra edition of April 1999, while Publishers Weekly reviewed the Spectra edition in August 1999, so the order is not settled. No Brazilian edition was searched for; the corpus records none for Red Mars."
+    },
+    {
+      "candidate": "the-giver-quartet | The Giver Quartet | Lois Lowry | position 2: Gathering Blue (2000)",
+      "id": "gathering-blue",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no score reaches 2. No genre or major literary award and no finalist place; its only listing is an unstarred entry in Anatomy of Wonder, which does not count; no adaptation, and the SFE gives it no standing of its own.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Gathering Blue",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "A Escolhida"
+      },
+      "authors": [
+        {
+          "name": "Lois Lowry",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1937,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2000,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "the-giver-quartet",
+        "title": "The Giver Quartet",
+        "position": 2
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 0,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Houghton Mifflin, September 2000: in a harsh village of the future, the lame orphan Kira is spared for her gift of embroidery and set to restore the robe that records the community's history. A New York Times children's bestseller; no award, only an unstarred Anatomy of Wonder entry, no adaptation. Brazilian edition: A Escolhida (Arqueiro, 2014).",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Lois Lowry",
+          "url": "https://www.sfadb.com/Lois_Lowry",
+          "note": "No award or nomination for Gathering Blue. The citations page (https://www.sfadb.com/Lois_Lowry_Citations) gives Anatomy of Wonder 5th edition, 2004, but the starred best-books page (https://www.sfadb.com/Barron_Anatomy_5) has only The Giver."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Lowry, Lois\"",
+          "url": "https://sf-encyclopedia.com/entry/lowry_lois",
+          "note": "'casts a similarly gifted protagonist from another enclave into a similar tumult'; the first three tales 'set in Pocket Universe enclaves in what may be a planetary Ruined Earth venue'; bibliography: Boston: Houghton Mifflin/Walter Lorraine Books, 2000 [Giver]."
+        },
+        {
+          "label": "Wikipedia (pointer): Gathering Blue",
+          "url": "https://en.wikipedia.org/wiki/Gathering_Blue",
+          "note": "25 September 2000, 241 pp.; New York Times children's list, October 2000; gifts presented as talents; articles in Hungarian, Italian and Korean Wikipedia. TeachingBooks (https://school.teachingbooks.net/tb.cgi?tid=2591) gives 47,893 words."
+        },
+        {
+          "label": "Skoob, A Escolhida (O Doador de Memórias #2)",
+          "url": "https://www.skoob.com.br/livro/413715ED469794",
+          "note": "Arqueiro, 2014, 192 pp., ISBN 9788580413472."
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Series the-giver-quartet has four volumes, all by Lowry: 1 The Giver (1993), 2 Gathering Blue (2000), 3 Messenger (2004), 4 Son (2012); the omnibus The Giver Quartet (2014) is not a volume. Gathering Blue opens with new characters in the shared future, but Kira and Matty return in Messenger, where Jonas leads the Village, and Son brings back Jonas, Gabe and Kira, so the four form one narrative sequence. Gate 1 in: the gifts are talents, not supernatural powers, inside the Ruined Earth frame the SFE describes. Reach 1 is provisional: Brazil is confirmed and the Hungarian, Italian and Korean Wikipedia articles point to editions there; five confirmed languages would give reach 2, still a single 2. The ALA Selected Audiobooks for Young Adults listing (2001) honours the recording, not counted."
+    },
+    {
+      "candidate": "the-giver-quartet | The Giver Quartet | Lois Lowry | position 3: Messenger (2004)",
+      "id": "messenger-lowry",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no score reaches 2. No award (a state children's award nomination only), no canonical list, no adaptation, and no history that gives it standing of its own.",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": {
+        "main": "Messenger",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "O Mensageiro"
+      },
+      "authors": [
+        {
+          "name": "Lois Lowry",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1937,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2004,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "the-giver-quartet",
+        "title": "The Giver Quartet",
+        "position": 3
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 0,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Houghton Mifflin, April 2004, a novella of some 37,000 words: Matty, now living in the Village Jonas leads, discovers a healing gift and crosses the darkening Forest to bring Kira back as the Village closes itself to strangers. No award (one state children's award nomination), no canonical list, no adaptation. Brazilian edition: O Mensageiro (Arqueiro, 2016).",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Lois Lowry",
+          "url": "https://www.sfadb.com/Lois_Lowry",
+          "note": "No award or nomination for Messenger, and no citation on https://www.sfadb.com/Lois_Lowry_Citations."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Lowry, Lois\"",
+          "url": "https://sf-encyclopedia.com/entry/lowry_lois",
+          "note": "'Messenger (2004), set a few years later, a minor character from the previous books lays his spirit on this underworld and the tortured forests of the planet, healingly'; bibliography: Boston: Houghton Mifflin/Walter Lorraine Books, 2004 [Giver]."
+        },
+        {
+          "label": "Wikipedia (pointer): Messenger (novel)",
+          "url": "https://en.wikipedia.org/wiki/Messenger_(novel)",
+          "note": "26 April 2004, Houghton Mifflin, 169 pp.; Matty's 'supernatural \"gift\"' of healing; 2008 Young Hoosier Book Award nomination. TeachingBooks (https://school.teachingbooks.net/tb.cgi?tid=4500) gives 36,627 words."
+        },
+        {
+          "label": "Skoob, O Mensageiro (O Doador de Memórias #3)",
+          "url": "https://www.skoob.com.br/book/580396",
+          "note": "Arqueiro, 2016, 160 pp., ISBN 9788580415674."
+        }
+      ],
+      "corrections": null,
+      "confidence": "high",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Third volume of series the-giver-quartet. Boundary (science-fantasy): the future Ruined Earth frame of the quartet holds, but Matty's healing is a supernatural gift and the Forest and the Trade Mart act as malign, uncanny forces. Format novella from the TeachingBooks count of 36,627 words, below the 40,000-word line; the Young Hoosier nomination is a regional award, below acclaim 1. Reach 1: Brazil confirmed, an Italian Wikipedia article points to an Italian edition; other translations not checked."
+    },
+    {
+      "candidate": "the-giver-quartet | The Giver Quartet | Lois Lowry | position 4: Son (2012)",
+      "id": "son-lowry",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no score reaches 2. No award or finalist place (twentieth in the 2013 Locus young-adult poll, below the finalists), no canonical list, no adaptation, and no history that gives it standing of its own.",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": {
+        "main": "Son",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Lois Lowry",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1937,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 2012,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "the-giver-quartet",
+        "title": "The Giver Quartet",
+        "position": 4
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 0,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Houghton Mifflin, October 2012: Claire, a Birthmother in The Giver's community, loses her son Gabe, escapes to a seaside village and trades her youth to the evil Trademaster to reach him, joining the quartet's threads. Twentieth in the 2013 Locus young-adult poll, below the finalists; no award, no canonical list, no adaptation; no Brazilian edition found.",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Lois Lowry",
+          "url": "https://www.sfadb.com/Lois_Lowry",
+          "note": "Locus Awards 2013, young adult book, 20th place; no other record, and no citation on https://www.sfadb.com/Lois_Lowry_Citations."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Lowry, Lois\"",
+          "url": "https://sf-encyclopedia.com/entry/lowry_lois",
+          "note": "'in Son (2012), the original protagonist is able to begin a new life in a protected seaside Keep through the discovery of her son'; bibliography: Boston: Houghton Mifflin Books for Children, 2012 [Giver]."
+        },
+        {
+          "label": "Wikipedia (pointer): Son (novel)",
+          "url": "https://en.wikipedia.org/wiki/Son_(novel)",
+          "note": "2 October 2012, 393 pp.; the Trademaster 'an evil entity' who 'feeds off his victims' suffering'; Claire 'turned into an old woman'; starred reviews in Kirkus and Booklist. The publisher it gives (HarperCollins) conflicts with the SFE; the SFE's Houghton Mifflin is kept."
+        },
+        {
+          "label": "Touché Livros, Filho (pointer)",
+          "url": "https://www.touchelivros.com.br/filho-3/",
+          "note": "A Portuguese-language edition titled Filho, 2017, 416 pp., ISBN 9789895019274: the 989 prefix is Portugal's, so it is not a Brazilian edition."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Fourth and last volume of series the-giver-quartet. Boundary (science-fantasy): the first part is set in The Giver's community, a science-fictional frame, but the Trademaster is a supernatural entity and Claire's bargain magical. The id follows the English title; it is short but unambiguous in the corpus. Acclaim 0: a Locus poll place of twentieth is below the finalist slate; a reviewer who counts every Locus placing as a finalist place would give 1, with no change to the decision. Two searches found no Brazilian edition (Arqueiro published volumes 1 to 3), only the Portuguese one, so titles.pt is not marked verified. Format novel from its 393 pages."
+    },
+    {
+      "candidate": "ilium-olympos | Ilium | Dan Simmons | position 2: Olympos (2005)",
+      "id": "olympos",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only reach scores 2. Second in the 2006 Locus poll and a 2008 Seiun nomination as a translated novel, no win; no canonical list (Essential SF's core names Ilium only); the SFE discusses only the sequence as a whole.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Olympos",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Dan Simmons",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1948,
+          "died": 2026,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 2005,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "ilium-olympos",
+        "title": "Ilium",
+        "position": 2
+      },
+      "relevance": {
+        "influence": 0,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 0,
+        "traditionStanding": 1
+      },
+      "justification": "Gollancz and Eos, June 2005, the close of the Ilium diptych: Greeks and Trojans turn on the posthuman gods while Earth's old-style humans face the voynix and Setebos. Second in the 2006 Locus poll and a 2008 Seiun nominee as a translated novel, no win; no canonical list. Translated into French (2006), Japanese and other languages.",
+      "sources": [
+        {
+          "label": "Science Fiction Awards Database, Dan Simmons",
+          "url": "https://www.sfadb.com/Dan_Simmons",
+          "note": "Locus Awards 2006, sf novel, 2nd place; Seiun Awards 2008, translated long form, nomination; SF Site Readers Poll 2006, 9th place (tie)."
+        },
+        {
+          "label": "Science Fiction Awards Database, Dan Simmons citations",
+          "url": "https://www.sfadb.com/Dan_Simmons_Citations",
+          "note": "No citation for Olympos; Ilium is the only volume in the bold core of https://www.sfadb.com/Cowie_EssentialSF."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Simmons, Dan\"",
+          "url": "https://sf-encyclopedia.com/entry/simmons_dan",
+          "note": "'the Ilium sequence comprising Ilium (2003) and Olympos (2005)'; bibliography: Olympos (London: Orion/Gollancz, 2005) [Ilium]; Simmons born 4 April 1948, died 21 February 2026."
+        },
+        {
+          "label": "French Wikipedia (pointer): Ilium/Olympos",
+          "url": "https://fr.wikipedia.org/wiki/Olympos_(roman)",
+          "note": "Original edition Gollancz, June 2005; French translation by Jean-Daniel Brèque, Robert Laffont (Ailleurs et Demain), May 2006, Pocket 2008. English Wikipedia (https://en.wikipedia.org/wiki/Olympos_(novel)) gives Eos, 28 June 2005, 690 pp."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Series ilium-olympos has two volumes, both by Simmons: 1 Ilium (2003), 2 Olympos (2005); the novella \"Muse of Fire\" (2007) carries no Ilium label in the SFE and is not a volume. Reach 2 rests on the French edition and the Japanese one implied by the Seiun nomination, plus Italian, Romanian and Bulgarian Wikipedia articles that point to editions there, not checked one by one; at reach 1 the decision would not change. Country GB from the SFE and French Wikipedia, which give Gollancz (London), June 2005, as the first edition; English Wikipedia gives Eos (New York), 28 June 2005; not settled, and a reviewer may prefer US. A search found no Brazilian edition, and the corpus records none for Ilium. Author's death year from the SFE; the corpus author record has no death date yet. Format novel from its 690 pages."
+    }
+  ]
+}

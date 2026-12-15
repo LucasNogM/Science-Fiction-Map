@@ -1,0 +1,31 @@
+{
+  "id": "the-newest-voyage",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Published in 1784 in the journal Sobesednik lyubiteley rossiyskogo slova (The Interlocutor of Lovers of the Russian Word), across its parts XIII to XVI, as Новейшее путешествие, сочинённое в городе Белёве (The Newest Voyage, Composed in the Town of Belyov).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "vasily-lyovshin", "name": "Vasily Lyovshin", "nameOriginal": "Василий Алексеевич Лёвшин", "born": 1746, "died": 1826, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Narsim builds a flying machine from a wooden crate and eight eagle wings and flies to the Moon; halfway the air gives out and the ether begins. On the Moon he finds forests, cities and villages, and the inhabitants take him for Kvalboko, one of their own who had gone to Earth. He learns that the Moon has no monarchs but is governed by elders, and that its people live by farming and herding in equality, guided only by natural law, without written laws. The real Kvalboko then returns and describes the horrors he met on Earth, including prison in Istanbul for his faith. The closing section praises Catherine II's Russia and her legislation.",
+  "readings": "Y. A. Rostovtseva (Litera, 2014) reads the utopia against Catherine II's lawmaking: the Moon is an ideal city with a rudimentary political order and no written laws, likened to a golden age, while the closing section praises Catherine's Russia and places the empress's prudent legislation at its centre.",
+  "contentSources": [
+    { "label": "Wikipedia (ru), \"Лёвшин, Василий Алексеевич\"", "url": "https://ru.wikipedia.org/wiki/Лёвшин,_Василий_Алексеевич" },
+    { "label": "Rostovtseva, \"Reception of Ekaterina the Second's Laws in V. Levshin's Utopia 'Newest Travel or Written in the City of Belev'\", Litera, 2014, no. 2 (abstract)", "url": "https://en.nbpublish.com/fil/contents_2014_2.html" },
+    { "label": "Wikipedia, \"Vasily Lyovshin\"", "url": "https://en.wikipedia.org/wiki/Vasily_Lyovshin" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Собеседник_любителей_Российского_слова._Часть_14._(1784).pdf",
+    "edition": "Sobesednik lyubiteley rossiyskogo slova, part XIV, 1784",
+    "isFirstEdition": false,
+    "notes": "Commons has a scan of part XIV (1784), whose first page is the journal's title page; part XIV carried an instalment of the work, but the first instalment was in part XIII, which Commons does not hold (its category has only parts VI and XIV). Use only if part XIII cannot be found."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE (sf-encyclopedia.com) refused every connection during this research (ECONNRESET), so its Russia entry was not read, and the SFADB was not checked (no awards plausible for a 1784 work). The magazine venue rests on one source, Rostovtseva's abstract (a search summary of the Great Russian Encyclopedia entry, not read directly, agrees). Format not confirmed: English Wikipedia calls it a 'utopian novel', the corpus a short story, and the four-part serial's length is not given; reviewer may check. Russian Wikipedia calls it the first Russian description of a flight to the Moon and gives the author's dates as 6 (17) August or 17 July 1746, Smolensk, to 29 July (10 August) 1826, Temryan, Tula Governorate. No book edition of its own is named in the sources read, so firstEdition is null."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lord-of-light",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Doubleday and Company, Garden City, New York, in 1967, with a jacket by Howard Bernstein. Two chapters appeared the same year as novelettes in The Magazine of Fantasy and Science Fiction: \"Dawn\" (April 1967) and \"Death and the Executioner\" (June 1967).",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1967 },
+  "authors": [
+    { "id": "roger-zelazny", "name": "Roger Zelazny", "nameOriginal": null, "born": 1937, "died": 1995, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1968, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Roger Zelazny", "url": "https://www.sfadb.com/Roger_Zelazny" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1968, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Roger Zelazny", "url": "https://www.sfadb.com/Roger_Zelazny" } }
+  ],
+  "synopsis": "On a far planet, the surviving crew of the colony ship Star of India use its technology (transfer of minds into new bodies, and mental 'Aspects' that give them powers) to rule the colonists' descendants as the gods of the Hindu pantheon. From their Heaven they control reincarnation through the Masters of Karma, punish dissent with bad rebirths, and suppress every invention that could free their subjects. Sam, one of the original crew and the last 'Accelerationist', who wants technology shared, rebels: he raids the Masters of Karma, preaches as the Buddha to erode the faith, frees and allies with the planet's native energy beings, the Rakasha, and leads the war at Keenset, which the gods win at great cost. His mind is then beamed into the planet's magnetic ring, from which his allies Yama and Tak bring him back, as the opening chapter tells. Returning from nirvana, Sam joins Yama, Ratri, Kubera and the new Brahma, once Kali, against Nirriti, a former Christian chaplain whose zombie armies are destroying the cities. Nirriti is defeated and dies blessed by Sam, Heaven's power is broken, and Sam departs for an unknown destination as myths grow around him.",
+  "readings": "SFE (John Clute) calls it Zelazny's 'most sustained single tale', 'richly conceived and plotted, exhilarating throughout': where crew members have made themselves gods on the Hindu model, 'the Buddha – in the shape of the protagonist Sam – must follow', and his liberation of the planet's mortals 'takes on aspects of both Prometheus and Coyote the Trickster'; Sam may seem another of Zelazny's slangy, over-loved immortals, but the book's effect is 'liberating, wise, lucid'. Zelazny said he wrote it to be read as either science fiction or fantasy. AM Gautam (Scroll.in, 2025) reads it as political rather than mythological: rulers who monopolize technology decide who is reborn rich or poor, Sam's Buddhism mirrors its historical rise against Brahmin ritual, and the hunted 'demons' allude to the demonizing of indigenous peoples. The attitude is liberatory and hopeful.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Zelazny, Roger\"", "url": "https://sf-encyclopedia.com/entry/zelazny_roger" },
+    { "label": "Wikipedia (en), \"Lord of Light\"", "url": "https://en.wikipedia.org/wiki/Lord_of_Light", "note": "Plot; F&SF excerpts; science fantasy label and Zelazny's remark; film project and the 'Canadian Caper'." },
+    { "label": "AM Gautam, \"Myth, machines and revolution in ancient India: Roger Zelazny's 1967 novel Lord of Light\", Scroll.in, 25 May 2025", "url": "https://scroll.in/article/1081366/myth-machines-and-revolution-in-ancient-india-roger-zelaznys-1967-novel-lord-of-light" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:LordofLight(Zelazny).jpg",
+    "edition": "Doubleday and Company, Garden City, New York, 1967, hardcover, jacket by Howard Bernstein",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, described as a 'Low res scan of first edition book cover' and captioned 'Cover of first edition (hardcover)'; licence would be 'citation'. The jacket artist comes from SFE and the Wikipedia infobox, not the file page. No cover image was found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Creatures of Light and Darkness (Roger Zelazny, 1969)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "[Creatures of Light and Darkness] specifically repeats some of the effects of Lord of Light, [in a bleak galactic setting with] warring Ancient Egyptian deities.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Zelazny, Roger\"", "url": "https://sf-encyclopedia.com/entry/zelazny_roger", "note": "Same author; a later novel reworking the same device with the Egyptian pantheon. Only the quoted phrases are verbatim." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (Garden City, New York: Doubleday and Company, 1967, jacket Howard Bernstein) and Wikipedia (Doubleday, 1967) agree. The F&SF excerpts appeared in April and June 1967; the book's month was not found, so it is not certain that it followed them, but year 1967 holds either way. Gate 1 boundary (science fantasy) is consistent with Zelazny's remark that the book can be read as either. The unmade film script and Jack Kirby's designs served as the CIA's cover in the 1980 'Canadian Caper' (basis of the film Argo); not a literary relation. Wikipedia states that characters are 'loosely based' on Hindu and Buddhist figures and that Sam is inspired by Siddhartha Gautama; these are religious sources, not works, and are not recorded as leads."
+}

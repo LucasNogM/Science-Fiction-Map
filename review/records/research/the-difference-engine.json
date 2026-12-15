@@ -1,0 +1,55 @@
+{
+  "id": "the-difference-engine",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Victor Gollancz, London, in September 1990 (ISBN 0-575-04762-3), with a jacket by Ian Miller. The first chapter also appeared as \"The Angel of Goliad\" in Interzone 40 (October 1990); the first US edition was Bantam Spectra, New York, 1991.",
+  "firstEdition": { "publisher": "Victor Gollancz", "place": "London", "year": 1990 },
+  "authors": [
+    { "id": "william-gibson", "name": "William Gibson", "nameOriginal": null, "born": 1948, "died": null, "country": "CA", "gender": "man" },
+    { "id": "bruce-sterling", "name": "Bruce Sterling", "nameOriginal": null, "born": 1954, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award", "category": "Novel", "year": 1991, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Best SF Novel", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" }, "note": "Second place; sfadb gives no category." },
+    { "award": "Prix Aurora", "category": "Long-Form Work in English", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } }
+  ],
+  "synopsis": "In an 1855 Britain where Charles Babbage's calculating Engines were perfected decades earlier, Lord Byron's Industrial Radical party rules a meritocratic empire run on data. Sybil Gerard, a prostitute whose Luddite father was hanged, is drawn by the adventurer Mick Radley into intrigue around the exiled Texan president Sam Houston; Radley is murdered and she flees. The palaeontologist Edward Mallory rescues Ada Byron, the Engines' great mathematician, from a man and a woman at the Derby, and she leaves with him a case of punch cards that the pair, the Luddite agitator Captain Swing and Florence Bartlett, want back. Threatened, slandered and attacked, Mallory hides the cards in a dinosaur skull. During the Great Stink, when pollution chokes London and the mob rises, he and the police officer Fraser break Swing's revolt. Laurence Oliphant of the secret service later secures the cards, learns that running them made a French Engine fail, and uses Sybil's testimony against Charles Egremont, the politician who betrayed her father. In closing documents Ada lectures in Paris, and in London in 1991 a vast Engine, whose program descends from the cards, simulates the city and becomes aware of itself.",
+  "readings": "SFE reads the novel as recursive SF and steampunk in which Gibson's bleakness comes 'unmistakably to the fore': Babbage's and Lovelace's triumph yields a grim, dirty London ruled by numbers and cold logic, where 'huge masonical edifices house the new totalitarian bureaucracy' and a self-aware AI is emerging; it finds the book 'congested as a tale' but its effect 'very considerable'. Herbert Sussman reads it as a reworking of Disraeli's Sybil, and Brian McHale as part of postmodern fiction's new way of 'doing' history. Patrick Jagoda argues that its 'alternative genealogy' lets us examine 'the evolution of control systems'. Greg Costikyan (Reason, 1991) took its thesis to be that computing can serve control as well as liberty, but found that vast, costly Engines tilt the case toward control. The stance is dystopian, wary of the information order it imagines.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gibson, William\"", "url": "https://sf-encyclopedia.com/entry/gibson_william", "note": "The corpus screening also quotes SFE's \"Steampunk\" entry: 'one of the strongest Steampunk works to date', a Dickensian London watched over by an AI grown from Babbage's engine." },
+    { "label": "Wikipedia (en), \"The Difference Engine\"", "url": "https://en.wikipedia.org/wiki/The_Difference_Engine", "note": "Plot by iteration; critical section citing Sussman (1994), Clayton (2003) and McHale (1992). The ending (the 1991 Engine whose program descends from the cards and speaks of itself as 'I') is confirmed by German Wikipedia, \"Die Differenzmaschine\", https://de.wikipedia.org/wiki/Die_Differenzmaschine." },
+    { "label": "Patrick Jagoda, \"Clacking Control Societies: Steampunk, History, and the Difference Engine of Escape\", Neo-Victorian Studies 3:1 (2010)", "url": "https://neovictorianstudies.com/article/view/250", "note": "Abstract only; the PDF could not be read." },
+    { "label": "Greg Costikyan, \"Computers in Steam and Brass\", Reason (November 1991)", "url": "https://reason.com/1991/11/01/computers-in-steam-and-brass/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheDifferenceEngine(1stEd).jpg",
+    "edition": "Victor Gollancz, London, 1990 (hardcover, jacket art by Ian Miller)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), a low-resolution AbeBooks scan; the infobox captions it 'Cover of first edition (hardcover)' and the file page identifies the 1990 Gollancz hardcover. The artist is not named on Wikipedia; SFE's bibliography credits the hardcover to Ian Miller. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Sybil, or The Two Nations (Benjamin Disraeli, 1845)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "a cyberpunk/steampunk rewrite of Benjamin Disraeli's 1845 novel Sybil, or The Two Nations",
+      "source": { "label": "Uchronia: The Alternate History List, \"The Difference Engine\"", "url": "https://www.uchronia.com/label/gibsdiffer.html", "note": "SFE (Gibson entry): 'Benjamin Disraeli and characters from his work appear throughout'; Jagoda's abstract says the novel 're-imagines Victorian texts and historical events, including Benjamin Disraeli's Sybil (1845)'; Wikipedia cites Herbert Sussman (1994) for the same reading." }
+    },
+    {
+      "work": "The Chaos Engine (The Bitmap Brothers, 1993)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The 1993 video game The Chaos Engine (released as Soldiers of Fortune in the USA) was based on The Difference Engine.",
+      "source": { "label": "Wikipedia (en), \"The Difference Engine\"", "url": "https://en.wikipedia.org/wiki/The_Difference_Engine", "note": "A video game, not a literary work. The article also says the novel 'is regarded as having helped to establish that genre's conventions' (steampunk), a claim it tags as not verified." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (London: Victor Gollancz, 1990), sfadb, Uchronia and the English and French Wikipedias (September 1990); the English infobox gives the country as 'United States', which conflicts with its own categories and with every other source. sfadb's Gibson and Sterling pages list the same six results; Locus poll places (8th in 1991, 20th in 1992) are left out under the places-1-to-5 rule. Wikipedia dates the BSFA and Nebula nominations 1990 and 1991, the years they are named after; sfadb's presentation years are used. Gibson's country follows the corpus's other records (CA): SFE gives him as born in Conway, South Carolina, living in Canada since 1968. The sources disagree on minor plot points (English Wikipedia has Fraser arrest Swing, German Wikipedia has Mallory kill him; English Wikipedia says the cards made the French Engine fail, German that the Modus predicts betting results), so the synopsis stays general on both."
+}

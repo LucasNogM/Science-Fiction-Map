@@ -1,0 +1,106 @@
+{
+  "id": "homes-artificials",
+  "titles": {
+    "main": "Homes artificials"
+  },
+  "authors": [
+    "frederic-pujula-i-valles"
+  ],
+  "year": 1912,
+  "format": "novel",
+  "language": "ca",
+  "country": "ES",
+  "traditions": [
+    "iberian"
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 0,
+    "acclaim": 0,
+    "reach": 0,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Catalan sources call it 'considered the first work of science-fiction in Catalan', but the SFE 'Catalan SF' entry lists it 'among others' after Folch i Torres's El gegant dels aires (1911): contested first, historical role 1. SFE 'Spain' names Pujulà among 'the most important authors' of pre-Civil War speculation: tradition standing 2. Reissued once (Pleniluni, 1986).",
+      "es": "Fuentes catalanas dicen que está “considerada la primera obra de ciencia ficción en catalán”, pero la entrada “Catalan SF” de la SFE la cita “entre otras” después de El gegant dels aires (1911), de Folch i Torres: primacía disputada, papel histórico 1. La entrada “Spain” de la SFE nombra a Pujulà entre “los autores más importantes” de la ficción especulativa anterior a la Guerra Civil: posición en su tradición 2. Reeditada una vez (Pleniluni, 1986).",
+      "esFrom": "d5d10e04",
+      "pt": "Fontes catalãs o descrevem como “considerado a primeira obra de ficção científica em catalão”, mas o verbete “Catalan SF” da SFE o inclui “entre outros” depois de El gegant dels aires (1911), de Folch i Torres: primazia contestada, papel histórico 1. O verbete “Spain” da SFE inclui Pujulà entre “os autores mais importantes” da especulação anterior à Guerra de Secessão: posição na tradição 2. Reeditado uma vez (Pleniluni, 1986).",
+      "ptFrom": "d5d10e04"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Catalan SF\"",
+        "url": "https://sf-encyclopedia.com/entry/catalan_sf",
+        "note": "Lists it with El gegant dels aires (1911) and later novels; names no first"
+      },
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Spain\"",
+        "url": "https://sf-encyclopedia.com/entry/spain"
+      },
+      {
+        "label": "AELC (escriptors.cat), \"Frederic Pujulà\"",
+        "url": "https://www.escriptors.cat/autors/pujulaf/frederic-pujula-english",
+        "note": "'considered the first work of science-fiction in Catalan'"
+      },
+      {
+        "label": "Gran Enciclopèdia Catalana, \"Frederic Pujulà i Vallès\"",
+        "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/frederic-pujula-i-valles",
+        "note": "Only 'una aproximació al gènere de la ciència-ficció'"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "artificial-life",
+      "mode": "develops",
+      "description": {
+        "en": "Doctor Pericard, a scientist who wants to free humankind from the vices its laws have entrenched, creates in the laboratory a group of individualized artificial men, hominids made by science rather than mechanical automata, to be the seeds of a new and perfect society.",
+        "es": "El doctor Pericard, un científico que quiere liberar al género humano de los vicios que sus leyes han arraigado, crea en el laboratorio un grupo de hombres artificiales individualizados, homínidos hechos por la ciencia y no autómatas mecánicos, para que sean la semilla de una sociedad nueva y perfecta.",
+        "esFrom": "0f5cecd2",
+        "pt": "O doutor Pericard, um cientista que quer libertar a humanidade dos vícios que suas leis enraizaram, cria em laboratório um grupo de homens artificiais individualizados, hominídeos feitos pela ciência, e não autômatos mecânicos, para serem as sementes de uma sociedade nova e perfeita.",
+        "ptFrom": "0f5cecd2"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "human-nature",
+      "weight": 3
+    },
+    {
+      "code": "good-society",
+      "weight": 2
+    },
+    {
+      "code": "scientific-responsibility",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": -1,
+    "novum": 0,
+    "horizon": 0,
+    "ambivalent": false,
+    "note": {
+      "en": "The humankind Pericard sets out to remake keeps repeating its errors through what he calls atavism, vices fixed by its laws, and the city he strips of its clothing with one of his inventions drifts back under the laws (-1). The sources describe the making of the artificial men but not how the book judges them, and none gives the ending, so the attitude to the novum stays neutral (0) and the horizon undecided (0).",
+      "es": "El género humano que Pericard se propone rehacer repite una y otra vez sus errores por lo que él llama atavismo, vicios fijados por sus leyes, y la ciudad a la que deja sin ropa con uno de sus inventos vuelve poco a poco a someterse a las leyes (-1). Las fuentes describen la fabricación de los hombres artificiales, pero no cómo los juzga el libro, y ninguna da el final, así que la actitud ante el novum se queda en neutra (0) y el horizonte sin decidir (0).",
+      "esFrom": "98de8721",
+      "pt": "A humanidade que Pericard se propõe a refazer continua repetindo seus erros pelo que ele chama de atavismo, vícios fixados por suas leis, e a cidade que ele despe de suas roupas com uma de suas invenções volta aos poucos ao domínio das leis (-1). As fontes descrevem a criação dos homens artificiais, mas não como o livro os julga, e nenhuma dá o final, por isso a atitude diante do novum fica neutra (0) e o horizonte, indefinido (0).",
+      "ptFrom": "98de8721"
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format"
+    ],
+    "note": "Synopsis incomplete: neither source gives a plot or an ending, which the coders need; Antoni Munné-Jordà's anthology Narracions de ciència-ficció (Edicions 62, 1985), cited by Viquipèdia, and the AELC page cited by the screening may help. The SFE has no entry for Pujulà (404) and the Science Fiction Awards Database has no page (404); there is no Viquipèdia article for the novel (404), so the author's article was used. Author dates: 12 November 1877, Palamós - 14 February 1963, Barjamon (Var), France (Viquipèdia); the SFE 'Catalan SF' entry was read as giving '1877-1893', which cannot be right since he published in 1912, probably a typo in the entry or a misreading. Country ES: a Catalan writer and Esperantist who died in exile in France. Format: the SFE and Viquipèdia call it a novel, though Viquipèdia's bibliography files it under 'Narracions'; length not checked. The SFE notes it derives 'from a previous short story, 1904', which may matter if the story is also in the corpus. First edition publisher and place not found (the 1986 Pleniluni reissue has ISBN 84-85752-22-8). Cover: no file on Wikimedia Commons ('Homes artificials' returns nothing); the Viquipèdia infobox has only the author's portrait. Reviewer (normalized): firstEdition set to null because the publisher was not found (known: 1912)."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "a-connecticut-yankee-in-king-arthurs-court",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "titles.first",
+        "corpus": null,
+        "found": "A Yankee at the Court of King Arthur",
+        "source": {
+          "label": "The Encyclopedia of Science Fiction, entry \"Twain, Mark\"",
+          "url": "https://sf-encyclopedia.com/entry/twain_mark",
+          "note": "The London edition (Chatto and Windus, 1889) under this title came out, by Twain's instructions, four days before the New York edition. English Wikipedia agrees: 'It was first published in England by Chatto & Windus under the title A Yankee at the Court of King Arthur in December 1889.' The protocol's 'first' title applies when the work first appeared under another title; reviewers should decide whether a copyright-securing British issue days ahead of the American one should count."
+        }
+      },
+      {
+        "field": "country",
+        "corpus": "US",
+        "found": "GB",
+        "source": {
+          "label": "The Encyclopedia of Science Fiction, entry \"Twain, Mark\"",
+          "url": "https://sf-encyclopedia.com/entry/twain_mark",
+          "note": "Same finding: first publication in London, four days before New York. Under the protocol (country = where first published), the value would be GB, as the corpus already does in the reverse case of Dr Jekyll and Mr Hyde (US, New York edition days before London). The novel was written for the American market and the British priority was a copyright tactic, so the reviewer may prefer to keep US."
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book in December 1889: Chatto & Windus, London, issued it as A Yankee at the Court of King Arthur four days before Charles L. Webster & Co., New York, published it as A Connecticut Yankee in King Arthur's Court, illustrated by Dan Beard.",
+  "firstEdition": { "publisher": "Chatto & Windus", "place": "London", "year": 1889 },
+  "authors": [
+    { "id": "mark-twain", "name": "Mark Twain", "nameOriginal": null, "born": 1835, "died": 1910, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "At Warwick Castle a stranger gives the narrator a manuscript. Hank Morgan, superintendent of a Hartford arms factory, was knocked out with a crowbar and woke in sixth-century England. Sentenced to burn, he saved himself by 'causing' a solar eclipse he knew was due, became Arthur's minister, 'the Boss', and humiliated Merlin by blowing up his tower. He secretly builds factories, schools, newspapers and telegraphs; rides on a quest with the damsel Sandy to free 'princesses' who prove to be pigs; and travels incognito with Arthur among the peasants until both are sold as slaves, to be rescued by Lancelot's knights on bicycles. He kills challenging knights with revolvers, reveals his hidden civilization, marries Sandy and has a daughter. While he is abroad, Lancelot's affair with Guinevere brings war, Arthur dies, and the Church's Interdict turns the nation against him. Proclaiming a republic, Hank and fifty-two boys hold Merlin's Cave with dynamite, electric fences and Gatling guns and wipe out the army of knights, but are trapped by the dead; Merlin puts Hank to sleep for thirteen centuries. Back in the nineteenth century, he dies raving for Sandy and his lost world.",
+  "readings": "The SFE calls it 'a very early genuine time-travel story' that 'certainly established the pattern' of American sf in which one man more or less single-handedly changes a whole world; its hero is 'Promethean', in thrall to 'the march of invention', and its 'destructive ending' shares the gloomy, quasi-Darwinist outlook of Twain's late work. William Dean Howells praised it as 'an object-lesson in democracy'; George Orwell called it 'a deliberate flattery of all that is worst and most vulgar in American life', faulting its assumption that Hank's inventions are plainly superior. Readers note its satire of feudal power, the established Church, superstition, slavery and Walter Scott's romanticism, and its unease about capitalism and industrial violence; British readers took it as an attack on their aristocratic institutions. Its attitude moves from comic enthusiasm for Yankee progress to catastrophe.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Twain, Mark\"", "url": "https://sf-encyclopedia.com/entry/twain_mark" },
+    { "label": "Wikipedia (en), \"A Connecticut Yankee in King Arthur's Court\"", "url": "https://en.wikipedia.org/wiki/A_Connecticut_Yankee_in_King_Arthur%27s_Court" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:A_Yankee_in_the_Court_of_King_Arthur_book_cover_1889.jpg",
+    "edition": "Chatto & Windus, London, 1889",
+    "isFirstEdition": true,
+    "notes": "Red cloth cover of the London edition (title on the book: A Yankee at the Court of King Arthur), Beinecke Library, Yale; Public Domain Mark, credited on Commons to Dan Beard (died 1941). It is the first edition if the London issue's four-day priority (SFE) is accepted. If the reviewer keeps the American edition as first, the Webster frontispiece by Dan Beard is https://commons.wikimedia.org/wiki/File:Connecticut_Yankee4_new.jpg (restored original drawing, used in the English Wikipedia infobox), and an 1889 scan of the whole Webster book is on Commons as '1889. A Connecticut Yankee in King Arthur's Court.djvu'. For a pre-1900 book the protocol prefers a title page or frontispiece; the London cover was chosen because it is decorated and matches the first edition."
+  },
+  "relationLeads": [
+    {
+      "work": "Professor Baffin's Adventures (Max Adeler [Charles Heber Clark], 1880)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Yet another American novel that could have served as a more direct inspiration to Twain was The Fortunate Island (1882) by Charles Heber Clark.",
+      "source": { "label": "Wikipedia (en), \"A Connecticut Yankee in King Arthur's Court\"", "url": "https://en.wikipedia.org/wiki/A_Connecticut_Yankee_in_King_Arthur%27s_Court", "note": "The SFE entry \"Twain, Mark\" likewise says Max Adeler's 'Professor Baffin's Adventures' (1880) 'seems to have inspired' the novel. Max Adeler was Charles Heber Clark's pen name; that the 1880 story and The Fortunate Island (1882) are the same tale is likely but was not confirmed." }
+    },
+    {
+      "work": "Le Morte d'Arthur (Thomas Malory, 1485)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Many passages are quoted directly from Sir Thomas Malory's Le Morte d'Arthur",
+      "source": { "label": "Wikipedia (en), \"A Connecticut Yankee in King Arthur's Court\"", "url": "https://en.wikipedia.org/wiki/A_Connecticut_Yankee_in_King_Arthur%27s_Court", "note": "Twain read Malory at George Washington Cable's urging in 1884. Not a science fiction work." }
+    },
+    {
+      "work": "Lest Darkness Fall (L. Sprague de Camp, 1939)",
+      "corpusId": "lest-darkness-fall",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Several works considered classics of science fiction clearly follow on this pattern set by Twain, such as L. Sprague de Camp's Lest Darkness Fall and Poul Anderson's 'The Man Who Came Early'.",
+      "source": { "label": "Wikipedia (en), \"A Connecticut Yankee in King Arthur's Court\"", "url": "https://en.wikipedia.org/wiki/A_Connecticut_Yankee_in_King_Arthur%27s_Court", "note": "The SFE cites Lest Darkness Fall as 'a classic Genre SF example' of the pattern the novel 'certainly established'." }
+    },
+    {
+      "work": "The Man Who Came Early (Poul Anderson, 1956)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Several works considered classics of science fiction clearly follow on this pattern set by Twain, such as L. Sprague de Camp's Lest Darkness Fall and Poul Anderson's 'The Man Who Came Early'.",
+      "source": { "label": "Wikipedia (en), \"A Connecticut Yankee in King Arthur's Court\"", "url": "https://en.wikipedia.org/wiki/A_Connecticut_Yankee_in_King_Arthur%27s_Court" }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, authors, title and format agree across SFE and English Wikipedia (1889 novel; Webster, New York; Chatto & Windus, London). The conflict is over which edition came first: SFE says the London edition appeared four days before the New York one, by Twain's instructions, and Wikipedia's text says it was first published in England in December 1889, while its infobox gives only Webster, United States; hence the two corrections and medium confidence. SFE calls the novel 'Twain's best and most influential work of sf'. It also names Enrique Gaspar's El anacronópete (1887; corpus id the-time-ship) as an earlier time-travel story Twain would not have seen, so no lead was recorded. SFADB has no award records for Twain."
+}

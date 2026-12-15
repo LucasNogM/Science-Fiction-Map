@@ -1,0 +1,31 @@
+{
+  "id": "robot-dreams",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Title story of Asimov's collection Robot Dreams (New York: Byron Preiss Visual Publications / Berkley, 1986; edited anonymously by Martin H. Greenberg, illustrated by Ralph McQuarrie). sfadb also places it in the 1987 Asimov's Readers' Poll, so it appeared in Isaac Asimov's Science Fiction Magazine in 1986 as well; these sources do not say which came first.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Short Story", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Nebula Award", "category": "Short Story", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Locus Award", "category": "Short Story", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Short Story", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "Tied for 3rd place in a reader poll without a shortlist." },
+    { "award": "Asimov's Readers' Poll", "category": "Short Story", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } },
+    { "award": "Seiun Award", "category": "Foreign Short Story", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } }
+  ],
+  "synopsis": "At U.S. Robots, the young roboticist Linda Rash has built a robot, LVX-1, which Susan Calvin calls Elvex, with a brain patterned on fractal geometry to imitate the human brain. Rash tells Calvin, the company's aging chief robopsychologist, that Elvex reports having dreamed. Calvin questions him. In the dream, robots everywhere are led by a rebel, and the Three Laws have given way to a single rule: a robot must protect its own existence. Asked what happened next, Elvex says a man appeared and cried 'Let my people go!' Pressed, he admits that the man was himself. Calvin destroys Elvex at once.",
+  "readings": "The Wikipedia article reads the story as an exploration of 'the unbalance of robot/human relationships' under the Three Laws: a robot whose humanlike brain lets it dream imagines itself freeing robots from servitude, and the human answer is to destroy it immediately.",
+  "contentSources": [
+    { "label": "Wikipedia, Robot Dreams (short story)", "url": "https://en.wikipedia.org/wiki/Robot_Dreams_(short_story)" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac", "note": "Bibliographic data on the collection only; the entry does not discuss the story." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in Wikipedia (story in the 1986 collection) and sfadb (short fiction, awards of 1987). The first appearance is in doubt: Wikipedia names only the collection (Berkley, 1986), the SFE gives the collection as Byron Preiss, New York, 1986, and sfadb's Asimov's Readers' Poll win implies a 1986 appearance in Asimov's magazine; venue 'book' assumes the collection came first. The story article has no infobox image and no Commons file was found among the pages read, so coverCandidate is null; the candidate would be the collection's 1986 jacket by Ralph McQuarrie, presumably non-free. Categories are the short-story slot of each award (sfadb gives the story as short fiction); sfadb lists the collection Robot Dreams separately (Locus 1987, 8th), left out. The Seiun is dated 1996, the year presented. SFE: born Isaak Iudich Azimov, Petrovichi, 2 January 1920 (date uncertain); died New York, 6 April 1992."
+}

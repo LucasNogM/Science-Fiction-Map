@@ -1,0 +1,258 @@
+{
+  "id": "jurassic-park",
+  "titles": {
+    "main": "Jurassic Park",
+    "pt": "Jurassic Park",
+    "es": "Parque Jurásico"
+  },
+  "authors": [
+    "michael-crichton"
+  ],
+  "year": 1990,
+  "format": "novel",
+  "language": "en",
+  "country": "US",
+  "traditions": [
+    "anglophone"
+  ],
+  "subgenres": [
+    {
+      "id": "hard-sf",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Jurassic Park (novel)",
+        "url": "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)",
+        "note": "categories \"Hard science fiction\", \"Hard science fiction novels\""
+      }
+    }
+  ],
+  "series": {
+    "id": "jurassic-park-series",
+    "position": 1
+  },
+  "venue": "book",
+  "relevance": {
+    "influence": 2,
+    "acclaim": 2,
+    "reach": 3,
+    "historicalRole": 1,
+    "representativeness": 2,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Techno-thriller of dinosaurs cloned from fossil DNA for an island theme park; SFE credits it with arguing the risks of secret, hasty, profit-driven genetic engineering. No genre awards, but sfadb lists 10 reference-list citations, among them the Cambridge Companion, Anatomy of Wonder and Locus's 2012 poll. Spielberg's 1993 film and its sequels made it a global franchise.",
+      "es": "Tecnothriller de dinosaurios clonados a partir de ADN fósil para un parque temático en una isla; la SFE le atribuye el mérito de exponer los riesgos de una ingeniería genética secreta, apresurada y movida por el lucro. Sin premios del género, pero la sfadb recoge 10 citas en listas de referencia, entre ellas el Cambridge Companion, Anatomy of Wonder y la encuesta Locus de 2012. La película de Spielberg de 1993 y sus secuelas la convirtieron en una franquicia mundial.",
+      "esFrom": "dfbb4e50",
+      "pt": "Romance de suspense tecnológico sobre dinossauros clonados a partir de DNA fóssil para um parque temático numa ilha; a SFE vê nele um argumento sobre os riscos de uma engenharia genética secreta, apressada e movida pelo lucro. Nenhum prêmio do gênero, mas o sfadb registra 10 citações em listas de referência, entre elas o Cambridge Companion, Anatomy of Wonder e a enquete da Locus de 2012. O filme de Spielberg de 1993 e suas sequências fizeram dele uma franquia global.",
+      "ptFrom": "dfbb4e50"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Crichton, Michael\"",
+        "url": "https://sf-encyclopedia.com/entry/crichton_michael",
+        "note": "Knopf, New York, 1990; genetic-engineering theme; 1993 film and sequels; The Lost World (1995) an inferior sequel."
+      },
+      {
+        "label": "sfadb, Michael Crichton citations",
+        "url": "https://www.sfadb.com/Michael_Crichton_Citations",
+        "note": "10 citations: Cambridge Companion 2003, Anatomy of Wonder 2004, Essential SF 2005, Greenwood 2005, Locus Online 2012, PBS Great American Read 2018, among others."
+      },
+      {
+        "label": "Skoob: Jurassic Park (Aleph, 2015)",
+        "url": "https://www.skoob.com.br/livro/1012ED509963-jurassic-park",
+        "note": "Brazilian edition, ISBN 9788576572152, 528 pages. Earlier Brazilian edition: O Parque dos Dinossauros (Best Seller, 1991; Círculo do Livro, 1993), skoob.com.br/book/1347."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "genetic-engineering",
+      "mode": "develops",
+      "description": {
+        "en": "InGen has cloned dinosaurs from DNA in the blood of insects preserved in amber, filling its gaps with frog and other DNA and making the animals supposedly all female, to stock an island theme park.",
+        "es": "InGen ha clonado dinosaurios a partir del ADN de la sangre de insectos conservados en ámbar, ha rellenado sus lagunas con ADN de rana y de otras especies y ha hecho que los animales sean, en teoría, todos hembras, para poblar un parque temático en una isla.",
+        "esFrom": "66138145",
+        "pt": "A InGen clonou dinossauros a partir do DNA contido no sangue de insetos preservados em âmbar, preenchendo suas lacunas com DNA de rã e de outras fontes e fazendo com que todos os animais fossem, supostamente, fêmeas, para povoar um parque temático numa ilha.",
+        "ptFrom": "66138145"
+      }
+    }
+  ],
+  "extrapolation": {
+    "en": "Because a company can clone extinct animals from ancient DNA, a billionaire builds a park of living dinosaurs on Isla Nublar to profit from them. The animals, which his scientists only partly understand, breed despite being made female and break out as soon as the systems that hold them fail.",
+    "es": "Como una empresa puede clonar animales extintos a partir de ADN antiguo, un multimillonario construye en Isla Nublar un parque de dinosaurios vivos para lucrarse con ellos. Los animales, que sus científicos solo entienden en parte, se reproducen pese a haber sido creados hembras y escapan en cuanto fallan los sistemas que los contienen.",
+    "esFrom": "b4b0a760",
+    "pt": "Como uma empresa consegue clonar animais extintos a partir de DNA antigo, um bilionário constrói na Isla Nublar um parque de dinossauros vivos para lucrar com eles. Os animais, que seus cientistas só entendem em parte, se reproduzem apesar de terem sido feitos fêmeas e escapam assim que os sistemas que os contêm falham.",
+    "ptFrom": "b4b0a760"
+  },
+  "tension": {
+    "poles": [
+      {
+        "en": "Control",
+        "es": "Control",
+        "esFrom": "32d7e820",
+        "pt": "Controle",
+        "ptFrom": "32d7e820"
+      },
+      {
+        "en": "Chaos",
+        "es": "Caos",
+        "esFrom": "7a85303a",
+        "pt": "Caos",
+        "ptFrom": "7a85303a"
+      }
+    ],
+    "description": {
+      "en": "Hammond and his engineers trust the park's systems to keep the animals in check, while Malcolm, the chaos mathematician, predicts the system's collapse, and a storm and one act of sabotage prove him right.",
+      "es": "Hammond y sus ingenieros confían en que los sistemas del parque mantengan a raya a los animales, mientras Malcolm, el matemático del caos, predice el derrumbe del sistema, y una tormenta y un solo acto de sabotaje le dan la razón.",
+      "esFrom": "84ab0aa1",
+      "pt": "Hammond e seus engenheiros confiam nos sistemas do parque para manter os animais sob controle, enquanto Malcolm, o matemático do caos, prevê o colapso do sistema, e uma tempestade e um único ato de sabotagem lhe dão razão.",
+      "ptFrom": "84ab0aa1"
+    }
+  },
+  "questions": [
+    {
+      "code": "scientific-responsibility",
+      "weight": 3,
+      "note": {
+        "en": "Hammond and his geneticist Wu create animals they do not fully understand, and the scientists brought to inspect the park find that the creatures are breeding beyond their makers' control.",
+        "es": "Hammond y su genetista Wu crean animales que no comprenden del todo, y los científicos llevados a inspeccionar el parque descubren que las criaturas se reproducen fuera del control de sus creadores.",
+        "esFrom": "2de014db",
+        "pt": "Hammond e seu geneticista, Wu, criam animais que não entendem por completo, e os cientistas trazidos para inspecionar o parque descobrem que as criaturas estão se reproduzindo fora do controle de seus criadores.",
+        "ptFrom": "2de014db"
+      }
+    },
+    {
+      "code": "corporate-power",
+      "weight": 2,
+      "note": {
+        "en": "InGen's research is done in secret, in haste and for profit, Hammond invites the experts to reassure his investors, and Nedry shuts down security to smuggle embryos to the rival firm Biosyn.",
+        "es": "La investigación de InGen se hace en secreto, con prisa y por lucro, Hammond invita a los expertos para tranquilizar a sus inversores, y Nedry desactiva la seguridad para sacar embriones de contrabando hacia la empresa rival Biosyn.",
+        "esFrom": "02df6987",
+        "pt": "A pesquisa da InGen é feita em segredo, às pressas e pelo lucro, Hammond convida os especialistas para tranquilizar seus investidores, e Nedry desliga a segurança para contrabandear embriões para a empresa rival Biosyn.",
+        "ptFrom": "02df6987"
+      }
+    },
+    {
+      "code": "technology-progress",
+      "weight": 2,
+      "note": {
+        "en": "The park's automated systems promise control of every animal, but when Nedry shuts them down the tyrannosaur and the Velociraptors escape and kill.",
+        "es": "Los sistemas automatizados del parque prometen controlar a cada animal, pero cuando Nedry los desactiva el tiranosaurio y los velociraptores escapan y matan.",
+        "esFrom": "e1f3214f",
+        "pt": "Os sistemas automatizados do parque prometem o controle de cada animal, mas, quando Nedry os desliga, o tiranossauro e os velocirraptores escapam e matam.",
+        "ptFrom": "e1f3214f"
+      }
+    },
+    {
+      "code": "limits-of-knowledge",
+      "weight": 2,
+      "note": {
+        "en": "Malcolm's chaos theory predicts that a system as complex as the park cannot be controlled, and its makers turn out not to understand what they have made.",
+        "es": "La teoría del caos de Malcolm predice que un sistema tan complejo como el parque no puede controlarse, y sus creadores resultan no entender lo que han hecho.",
+        "esFrom": "cb8954c7",
+        "pt": "A teoria do caos de Malcolm prevê que um sistema tão complexo quanto o parque não pode ser controlado, e seus criadores se revelam incapazes de entender o que fizeram.",
+        "ptFrom": "cb8954c7"
+      }
+    },
+    {
+      "code": "survival",
+      "weight": 2,
+      "note": {
+        "en": "Grant leads Hammond's grandchildren Tim and Lex across the park with the tyrannosaur loose, while the raptors hunt down the staff.",
+        "es": "Grant guía a través del parque a Tim y Lex, los nietos de Hammond, con el tiranosaurio suelto, mientras los raptores dan caza al personal.",
+        "esFrom": "74d63dcb",
+        "pt": "Grant conduz os netos de Hammond, Tim e Lex, através do parque com o tiranossauro à solta, enquanto os raptores caçam os funcionários.",
+        "ptFrom": "74d63dcb"
+      }
+    },
+    {
+      "code": "ecology-nature",
+      "weight": 1,
+      "note": {
+        "en": "The park is a man-made ecosystem whose animals breed and spread beyond their designers' plans, and the novel ends with unidentified animals moving through the mainland jungle.",
+        "es": "El parque es un ecosistema hecho por el hombre cuyos animales se reproducen y se extienden más allá de los planes de sus diseñadores, y la novela termina con animales no identificados desplazándose por la selva del continente.",
+        "esFrom": "003fead9",
+        "pt": "O parque é um ecossistema feito pelo homem cujos animais se reproduzem e se espalham além dos planos de seus projetistas, e o romance termina com animais não identificados se deslocando pela selva do continente.",
+        "ptFrom": "003fead9"
+      }
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": -2,
+    "horizon": -1,
+    "ambivalent": false,
+    "note": {
+      "en": "The world outside the park is ordinary and the novel does not examine it (0). Cloning is shown above all as a threat, research done 'in secret, and in haste, and for profit' that its makers cannot control (-2), and though the island is napalmed, unidentified animals are moving through the mainland jungle at the end (-1).",
+      "es": "El mundo fuera del parque es corriente y la novela no lo examina (0). La clonación se muestra ante todo como una amenaza, una investigación hecha “en secreto, y con prisa, y por lucro” que sus creadores no pueden controlar (-2), y aunque la isla es arrasada con napalm, al final hay animales no identificados desplazándose por la selva del continente (-1).",
+      "esFrom": "8e49e7f2",
+      "pt": "O mundo fora do parque é comum e o romance não o examina (0). A clonagem é mostrada sobretudo como ameaça, uma pesquisa feita “em segredo, e às pressas, e pelo lucro” que seus criadores não conseguem controlar (-2), e, embora a ilha seja bombardeada com napalm, no final animais não identificados se deslocam pela selva do continente (-1).",
+      "ptFrom": "8e49e7f2"
+    }
+  },
+  "texts": {
+    "premise": {
+      "en": "In 1989, strange animal attacks in Costa Rica are traced to small dinosaurs. The billionaire John Hammond, whose company has cloned dinosaurs from DNA in insects preserved in amber, brings the paleontologist Alan Grant, the mathematician Ian Malcolm, a lawyer and his grandchildren to preview Jurassic Park, his island theme park, and reassure his investors.",
+      "es": "En 1989, unos extraños ataques de animales en Costa Rica se atribuyen a pequeños dinosaurios. El multimillonario John Hammond, cuya empresa ha clonado dinosaurios a partir del ADN de insectos conservados en ámbar, lleva a sus nietos, al paleontólogo Alan Grant, al matemático Ian Malcolm y a un abogado a una visita previa a Parque Jurásico, su parque temático en una isla, para tranquilizar a sus inversores.",
+      "esFrom": "2ed8a280",
+      "pt": "Em 1989, estranhos ataques de animais na Costa Rica são atribuídos a pequenos dinossauros. O bilionário John Hammond, cuja empresa clonou dinossauros a partir do DNA de insetos preservados em âmbar, leva o paleontólogo Alan Grant, o matemático Ian Malcolm, um advogado e os próprios netos para conhecer antes da abertura o Jurassic Park, seu parque temático numa ilha, e tranquilizar seus investidores.",
+      "ptFrom": "2ed8a280"
+    },
+    "discussion": {
+      "en": "The novel tests a theme park of cloned animals against Malcolm's chaos theory: a system this complex, built in secret, in haste and for profit, cannot be controlled. As the animals breed and escape, it asks what scientists owe for creatures they make without understanding them, and what happens when commercial biotechnology outruns its makers.",
+      "es": "La novela pone a prueba un parque temático de animales clonados frente a la teoría del caos de Malcolm: un sistema tan complejo, construido en secreto, con prisa y por lucro, no puede controlarse. A medida que los animales se reproducen y escapan, se pregunta de qué deben responder los científicos por las criaturas que crean sin entenderlas, y qué ocurre cuando la biotecnología comercial deja atrás a sus creadores.",
+      "esFrom": "c9225b6d",
+      "pt": "O romance confronta um parque temático de animais clonados com a teoria do caos de Malcolm: um sistema tão complexo, construído em segredo, às pressas e pelo lucro, não pode ser controlado. À medida que os animais se reproduzem e escapam, pergunta o que os cientistas devem pelas criaturas que fazem sem entendê-las e o que acontece quando a biotecnologia comercial deixa seus criadores para trás.",
+      "ptFrom": "c9225b6d"
+    },
+    "significance": {
+      "en": "It carried the cloning of dinosaurs from ancient DNA, an existing science fiction theme, into a techno-thriller that SFE credits with arguing the risks of genetic engineering done 'in secret, and in haste, and for profit'. Steven Spielberg's 1993 film and its sequels turned it into a global franchise.",
+      "es": "Llevó la clonación de dinosaurios a partir de ADN antiguo, un tema que ya existía en la ciencia ficción, a un tecnothriller al que la SFE atribuye el mérito de exponer los riesgos de una ingeniería genética hecha “en secreto, y con prisa, y por lucro”. La película de Steven Spielberg de 1993 y sus secuelas la convirtieron en una franquicia mundial.",
+      "esFrom": "47495bd2",
+      "pt": "Levou a clonagem de dinossauros a partir de DNA antigo, um tema já existente na ficção científica, para um romance de suspense tecnológico em que a SFE vê um argumento sobre os riscos da engenharia genética feita “em segredo, e às pressas, e pelo lucro”. O filme de Steven Spielberg de 1993 e suas sequências o transformaram numa franquia global.",
+      "ptFrom": "47495bd2"
+    },
+    "significanceSpoiler": false
+  },
+  "awards": [
+    {
+      "award": "BILBY Award (Books I Love Best Yearly, Children's Book Council of Australia, Queensland Branch)",
+      "category": "Secondary (listed as Older Readers)",
+      "year": 1996,
+      "result": "winner"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "Alfred A. Knopf",
+      "place": {
+        "en": "New York",
+        "es": "Nueva York",
+        "esFrom": "815eca97",
+        "pt": "Nova York",
+        "ptFrom": "815eca97"
+      },
+      "year": 1990
+    },
+    "firstEdition": true,
+    "license": "citation",
+    "source": {
+      "label": "en.wikipedia.org, \"Jurassic Park (book cover).jpg\"",
+      "url": "https://en.wikipedia.org/wiki/File:Jurassic_Park_(book_cover).jpg"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "Year, author, title, format and publisher agree in SFE (Knopf, New York, 1990) and Wikipedia; the month is uncertain (Wikipedia October 1990, Kirkus release date 7 November 1990). Awards left out: sfadb lists 9th place in the 1991 Locus poll (SF novel), below the places-1-to-5 rule, and a 1994 Bram Stoker nomination in 'other media' credited to Crichton with David Koepp, which is for the 1993 film screenplay, not the novel. Resemblances not recorded as leads because no source states a relation: Katharine Metcalf Roof's 'A Million Years After' (Weird Tales, 1930), noted by Dale Speirs; Harry Adam Knight's Carnosaur (1984), a Wikipedia 'See also' and an earlier case in SFE's Dinosaurs entry; Crichton's film Westworld (1973), whose likeness first made him avoid the park idea; SFE's comparison with Robert Wells's The Parasaurians (1969). The first Brazilian edition was titled O Parque dos Dinossauros (Best Seller, 1991); the corpus pt title Jurassic Park is the Aleph edition (2015). SFE rate-limited the second visit; its facts here come from the first."
+  }
+}

@@ -1,0 +1,30 @@
+# Dependencies and package manager cache
+web/node_modules/
+web/.pnpm-store/
+
+# Build output and local test artifacts
+web/dist/
+web/coverage/
+web/test-results/
+web/playwright-report/
+web/blob-report/
+web/.vite/
+web/.vitest/
+
+# Local-only settings and archived files
+.claude/settings.local.json
+.old/
+/.snapshots/
+/ROADMAP.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp

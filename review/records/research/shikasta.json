@@ -1,0 +1,38 @@
+{
+  "id": "shikasta",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "country",
+        "corpus": "GB",
+        "found": "US",
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Lessing, Doris\"", "url": "https://sf-encyclopedia.com/entry/lessing_doris" },
+        "note": "The SFE bibliography gives the first edition as Alfred A. Knopf, New York, 1979; the Wikipedia infobox dates the Knopf edition October 1979 and the Jonathan Cape (London) edition November 1979, though the Wikipedia body text dates the Knopf edition December 1980. If the US edition came first, country would be US."
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "First published in 1979 as a hardback novel under the full title Re: Colonised Planet 5, Shikasta, the first volume of Canopus in Argos: Archives, by Alfred A. Knopf, New York (October 1979, per the Wikipedia infobox) and by Jonathan Cape, London (November 1979).",
+  "firstEdition": { "publisher": "Alfred A. Knopf", "place": "New York", "year": 1979 },
+  "authors": [
+    { "id": "doris-lessing", "name": "Doris Lessing", "nameOriginal": null, "born": 1919, "died": 2013, "country": "GB", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "Presented as documents from the archives of Canopus, a benign galactic empire, the novel tells how Canopus colonised the planet Rohanda and, through a 'Lock' of cosmic currents, led its people into a golden age. A cosmic realignment breaks the Lock; cut off from the 'substance-of-we-feeling', the people fall into a 'Degenerative Disease' of selfishness, exploited by the evil Shammat, and the planet is renamed Shikasta, 'the stricken'. Canopus sends emissaries; Johor is born on Shikasta, which is Earth, as George Sherban in the twentieth century, takes part in a trial of Europeans for colonial crimes and shelters chosen survivors. A Third World War kills most of humanity; Shammat destroys itself, the Lock is restored, and the survivors build a harmonious new world.",
+  "readings": "The SFE (John Clute) reads the Canopus sequence, in which Shikasta is Earth, as dramas of the soul in a space-operatic frame, driven 'towards literal union with universal principles (or God)' and exegetical of Sufi precepts. It notes 'a piety not normally associated with sf' and a tendency to treat worlds as parables, but finds its perspectives at times 'illuminating'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lessing, Doris\"", "url": "https://sf-encyclopedia.com/entry/lessing_doris" },
+    { "label": "Wikipedia, \"Shikasta\"", "url": "https://en.wikipedia.org/wiki/Shikasta" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Lessing_Shikasta.jpg",
+    "edition": "Alfred A. Knopf, New York, 1979",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia, captioned 'US first edition cover (Alfred A. Knopf)'; cover by Paul Gamarello (Wikipedia and SFE). It is the first edition only if the Knopf edition preceded Cape's (see the country correction); otherwise the Jonathan Cape cover would be the one to seek. Not on Commons (copyrighted cover)."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year 1979, authorship and format agree in the SFE and Wikipedia. In doubt: which edition came first. The SFE lists only the Knopf (New York) edition and the Wikipedia infobox puts it a month before Cape's, which contradicts the corpus country GB; the Wikipedia body dates the Knopf edition December 1980. sfadb has no award for the work (only a 1982 Ditmar nomination for The Sirian Experiments). Author born Kermanshah, Persia, 22 October 1919; died London, 17 November 2013; country GB as the country she is chiefly associated with (lived in Southern Rhodesia 1925-1949)."
+}

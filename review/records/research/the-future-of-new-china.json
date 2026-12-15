@@ -1,0 +1,65 @@
+{
+  "id": "the-future-of-new-china",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized from 1902 in Xin Xiaoshuo (新小說, 'New Fiction'), the fiction magazine Liang founded that year in Japanese exile as a companion to his Xinmin Congbao (published in Yokohama), labelled a 'political novel'; five chapters appeared before the serial stopped, unfinished.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "liang-qichao", "name": "Liang Qichao", "nameOriginal": "梁啟超", "born": 1873, "died": 1929, "country": "CN", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the year 2513 of the Confucian era (1962), China celebrates fifty years of reform with an exposition in Shanghai and a peace conference that recognizes it as the world's leading nation; foreigners learn Chinese to get ahead. Before an audience of students from many countries, Kong Hongdao (Kong Juemin), a seventy-second-generation descendant of Confucius, lectures on 'China's History These Sixty Years Past', tracing the rise of the Constitutional Party, which united reformers and revolutionaries, and the six stages by which China rose to world power. Most of the lecture reproduces, word for word, a debate between the party's founders, Huang Keqiang and Li Qubing, two Guangdong scholars educated at Oxford who, travelling home after the failed Hundred Days' Reform and meeting European contempt for the Chinese, argue whether China needs constitutional reform under the monarchy (Huang) or a revolution abolishing the Qing (Li). From the fourth chapter the lecture gives way to narration of their journey, and the text breaks off in the fifth chapter, mid-flashback, before the road to the new China is told. The planned sequels were never written.",
+  "readings": "Leo Ou-fan Lee credits it with introducing 'the concept of futurity into the Chinese context', and it is widely called the first Chinese science fiction (Emily Xueni Jin, Sixth Tone), though for Liang new people, not new technology, were the protagonists. David Der-wei Wang calls most of it 'an instructional political treatise where the virtues of various modes of government are lucidly debated', and reads its unfinished state as Liang's difficulty with a new temporal paradigm, noting its nationalist undertones; John Fitzgerald notes Liang's own apology for its rambling mix of history and fiction, and C. T. Hsia (Xia Zhiqing) sees his inspiration drying up from the fourth chapter. The SFE describes the planned trilogy, with sequels on an unreformed China and on returning students. Its vision is a hopeful, nationalist utopia of reform.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Liang Qichao\"", "url": "https://sf-encyclopedia.com/entry/liang_qichao" },
+    { "label": "Wikipedia (zh), 新中國未來記", "url": "https://zh.wikipedia.org/wiki/新中国未来记" },
+    { "label": "Wikipedia (en), The Future of New China", "url": "https://en.wikipedia.org/wiki/The_Future_of_New_China" },
+    { "label": "Emily Xueni Jin, \"How Liang Qichao Rewrote China's Future\", Sixth Tone, 6 April 2023", "url": "https://www.sixthtone.com/news/1012660/how-liang-qichao-rewrote-china%E2%80%99s-future" }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:新小說創刊號封面.jpg",
+    "edition": "Xin Xiaoshuo, vol. 1, no. 1, Japan (Yokohama), 1902",
+    "isFirstEdition": true,
+    "notes": "Commons file, 764 x 1,266 px, cover of the first issue of Xin Xiaoshuo (credited to 新小說雜誌社), public domain, extracted from the Commons scan File:新小說.第1卷第1號.pdf; used in the Chinese Wikipedia article on the magazine. No separate book edition was found, so the magazine of the first instalment is the candidate. A reviewer should confirm in the 218-page scan that the novel's opening chapters are in this first issue (a 1999 essay seen only as a search excerpt implies it began there, alongside 世界末日記)."
+  },
+  "relationLeads": [
+    {
+      "work": "Looking Backward: 2000-1887 (Edward Bellamy, 1888)",
+      "corpusId": "looking-backward",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "... was influenced by the 1888 American novel Looking Backward and the 1886 Japanese novel Setchubai",
+      "source": { "label": "Wikipedia (en), The Future of New China", "url": "https://en.wikipedia.org/wiki/The_Future_of_New_China", "note": "The SFE agrees: Liang was 'inspired by the work of Edward Bellamy and the Japanese author Tetchō Suehiro'; the Chinese Wikipedia says the form was clearly influenced by 《百年一覺》 and 《雪中梅》." }
+    },
+    {
+      "work": "Setchūbai (Suehiro Tetchō, 1886)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "... was influenced by the 1888 American novel Looking Backward and the 1886 Japanese novel Setchubai",
+      "source": { "label": "Wikipedia (en), The Future of New China", "url": "https://en.wikipedia.org/wiki/The_Future_of_New_China", "note": "Author from the SFE ('Tetchō Suehiro') and the Chinese Wikipedia (末廣鐵腸《雪中梅》)." }
+    },
+    {
+      "work": "Xin Zhongguo (Lu Shi'e, 1910)",
+      "corpusId": "new-china",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Several works had been inspired by this novel, including Xin Zhongguo, a 1910 novel by Lu Shi'e",
+      "source": { "label": "Wikipedia (en), The Future of New China", "url": "https://en.wikipedia.org/wiki/The_Future_of_New_China", "note": "In the corpus index as excluded. The SFE also says the novel 'would inspire' Lu Shi'e and Biheguan Zhuren." }
+    },
+    {
+      "work": "Xin Jiyuan / New Era (Biheguan Zhuren, 1908)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "... and New Era, a 1908 novel by Bigehuan zhuren",
+      "source": { "label": "Wikipedia (en), The Future of New China", "url": "https://en.wikipedia.org/wiki/The_Future_of_New_China", "note": "Continuation of the previous sentence; the Chinese Wikipedia names it 碧荷館主人《新紀元》." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year 1902 and the venue Xin Xiaoshuo agree in the SFE, both Wikipedias and Sixth Tone; the 1962 frame is in the SFE, en.wikipedia and Sixth Tone (the Chinese Wikipedia writes 西历2062年, an apparent slip, since 2513 years after Confucius's birth is 1962). Place: a German-language study in the journal Asien (seen as a search excerpt) says Xin Xiaoshuo and Xinmin Congbao both began while Liang was in exile in Japan, and the English Wikipedia places Xinmin Congbao in Yokohama, which supports the corpus country JP; no source read names Yokohama for Xin Xiaoshuo itself. Format: the English article on Liang calls it a 'novella' once and a 'novel' once; the five chapters may fall under 40,000 words, worth checking against the novel label. No separate first book edition was found: the SFE lists a 1997 reprint (Chunfeng Wenyi Chubanshe, Shenyang, vol. 5 of a series of rare late-Qing novels), and earlier book reprints in Liang's collected works may exist, so firstEdition is left null. Author's birth date differs: 22 March 1873 (SFE) and 23 February 1873 (en.wikipedia), the year agreeing. The issue numbers and dates of the five instalments were not found."
+}

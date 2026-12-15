@@ -1,0 +1,88 @@
+{
+  "id": "a-modern-utopia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in the Fortnightly Review from October 1904 to April 1905, under the title A Modern Utopia. The book was published by Chapman and Hall, London, in April 1905, with illustrations by Edmund J. Sullivan.",
+  "firstEdition": { "publisher": "Chapman and Hall", "place": "London", "year": 1905 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Two walkers in the Swiss Alps, the narrator (the 'Owner of the Voice') and a botanist, step on the slopes of Piz Lucendro into a planet beyond Sirius that duplicates Earth, with the same people but a different history. Over eleven chapters they learn how it works: a World State owns all land, speaks one language, measures money in energy, has almost abolished physical labour, allows free movement, sends incorrigibles to islands of exile, and keeps every person in a central index of thumbprints near Paris. The index shows that each visitor has a double. In London the narrator meets his, a member of the samurai, a voluntary order bound by a strict Rule that governs the world, and learns of its classes and its eugenic marriage laws. The botanist, obsessed with an unhappy love affair on Earth, meets the double of the woman he loved; his violent outburst bursts the vision, and both men are back in noisy Edwardian London. Among newspaper sellers and destitute women the botanist calls this reality and the narrator a nightmare. He admits his Utopia has ended 'in dust and doubt', yet trusts that a world state will come through successive generations.",
+  "readings": "The SFE calls the book a 'quasi-novel' and its world-ruling samurai the 'earliest dramatic presentation' of the elite behind Wells's 'open conspiracy'; it notes that the society's ranking of people into 'the Poietic, the Kinetic, the Dull and the Base' by 'Eugenic principles' may repel modern readers. Wikipedia presents the book's own aim, a 'kinetic and not static' world state that solves 'the problem of combining progress with political stability'. W. Warren Wagar counted it among the 'landmarks in that extraordinarily difficult genre'; William Beveridge said it had affected him more than any other book; Vincent Brome said it 'released hundreds of young people into sexual adventure'. Critics fault its rule by an elite: Marie-Louise Berneri found 'Wells's conception of freedom' 'a very narrow one', Michael Sherborne 'an undemocratic one-party state'. The book is hopeful but self-doubting, ending in 'Bathos'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia" },
+    { "label": "Project Gutenberg, A Modern Utopia (text)", "url": "https://www.gutenberg.org/cache/epub/6424/pg6424.txt", "note": "Read for the last chapter: the return to London and the closing argument." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:A_Modern_Utopia_cover.jpg",
+    "edition": "Chapman and Hall, London, 1905",
+    "isFirstEdition": true,
+    "notes": "The English Wikipedia infobox image, captioned 'Cover of the first edition'; taken from an L. W. Currey listing. Very low resolution (200 x 325 px; the uploader reduced it from 382 x 620 px for copyright reasons, although it is now tagged PD-1923). A better scan may be needed."
+  },
+  "relationLeads": [
+    {
+      "work": "The Republic (Plato, c. 375 BC)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "A Modern Utopia, quite as much as that of More, derives frankly from the Republic.",
+      "source": { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia", "note": "Quoting Wells's Experiment in Autobiography, which adds 'the basal notion of the Samurai, marks my debt to Plato'." }
+    },
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "A Modern Utopia, quite as much as that of More, derives frankly from the Republic.",
+      "source": { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia", "note": "Weak: Wells names More's book as the model of a utopia derived from Plato, and Wikipedia says the book often compares itself with earlier utopias." }
+    },
+    {
+      "work": "Bushido: The Soul of Japan (Nitobe Inazo, 1900)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The notion of a samurai order was suggested to him by Nitobe Inazo's Bushido (1900).",
+      "source": { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia", "note": "Non-fiction." }
+    },
+    {
+      "work": "The Machine Stops (E. M. Forster, 1909)",
+      "corpusId": "the-machine-stops",
+      "type": "response",
+      "direction": "later",
+      "quote": "E. M. Forster satirised what he regarded as the book's unhealthy conformism in his science-fiction story 'The Machine Stops', first published only four years later, in 1909.",
+      "source": { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia" }
+    },
+    {
+      "work": "Brave New World (Aldous Huxley, 1932)",
+      "corpusId": "brave-new-world",
+      "type": "subversion",
+      "direction": "later",
+      "quote": "This concept of 'islands of exile' was later taken up by Aldus Huxley in Brave New World – but with a reversed value judgement.",
+      "source": { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia", "note": "Wells exiles 'incorrigible reactionaries', Huxley creative rebels. The article misspells Aldous." }
+    },
+    {
+      "work": "Men Like Gods (H. G. Wells, 1923)",
+      "corpusId": "men-like-gods",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "a kind of dramatized continuation of the themes of",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g", "note": "Fragment, said of Men Like Gods in relation to A Modern Utopia: a thematic, not narrative, continuation. The corpus index marks Men Like Gods excluded." }
+    },
+    {
+      "work": "The Shape of Things to Come (H. G. Wells, 1933)",
+      "corpusId": "the-shape-of-things-to-come",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Indeed, The Shape of Things to Come takes up many themes of the earlier book, also depicting a self-appointed elite conducting massive social engineering and remaking of the world.",
+      "source": { "label": "Wikipedia (en), \"A Modern Utopia\"", "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and Wikipedia agree on the Fortnightly Review serial (October 1904 to April 1905) and the Chapman and Hall book of 1905 (Wikipedia: April 1905). The SFE adds that the samurai idea returns in The Open Conspiracy (1928, non-fiction). Wikipedia's reception section also records that several real Samurai societies were formed by readers, and quotes Joseph Conrad's objection that Wells did not 'take sufficient account of human imbecility'. SFADB has no award for the work."
+}

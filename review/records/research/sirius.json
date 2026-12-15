@@ -1,0 +1,32 @@
+{
+  "id": "sirius",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book by Secker and Warburg, London, in 1944, as Sirius: A Fantasy of Love and Discord.",
+  "firstEdition": { "publisher": "Secker and Warburg", "place": "London", "year": 1944 },
+  "authors": [
+    { "id": "olaf-stapledon", "name": "Olaf Stapledon", "nameOriginal": null, "born": 1886, "died": 1950, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2020, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Olaf Stapledon", "url": "https://www.sfadb.com/Olaf_Stapledon" }, "note": "The 1945 Retro Hugo, presented in 2020." }
+  ],
+  "synopsis": "In North Wales, Thomas Trelone uses hormones to give a sheepdog, Sirius, human intelligence, and raises him with his daughter Plaxy, born at the same time. Sirius learns to speak and is torn between his human mind and his animal impulses; disillusioned with humanity, he seeks spiritual truth and sings in church. The Second World War kills Thomas and his wife. Sirius and Plaxy run a farm, but neighbours spread rumours of bestiality, and Plaxy is conscripted into service. Left alone, Sirius turns wild, kills two farmers, and is hunted. Plaxy finds him and brings back his human mind, but a farmer shoots him; dying, he tells her their life together was worth it.",
+  "readings": "The SFE reads Sirius as 'even more focused on the nature of contemporary life': 'The dog, with its natural limitations, is a paradigm of our own limited capacity', while its superior gifts are 'another reminder of human inadequacy'. Like Odd John, faced with 'the violence of normals and their incomprehension', he dies, 'this time directly at the hands of humans'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stapledon, Olaf\"", "url": "https://sf-encyclopedia.com/entry/stapledon_olaf", "note": "London: Secker and Warburg, 1944; reading of the book and its ending." },
+    { "label": "Wikipedia, Sirius (novel)", "url": "https://en.wikipedia.org/wiki/Sirius_(novel)", "note": "Plot, ending included." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Sirius_book_cover.jpg",
+    "edition": "Secker and Warburg, London, 1944",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use, 271 x 367 px), the article's infobox image, captioned 'First edition cover'; the file page itself only says 'Published by Secker & Warburg', with no year, from the uploader's own copy, so the first edition rests on the caption. Artist not named (the SFE marks the hardback 'uncredited'). No file on Wikimedia Commons (its Stapledon category holds only Last and First Men, Star Maker and Latter-Day Psalms)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE (London: Secker and Warburg, 1944) and Wikipedia (Secker & Warburg, 1944). The Retro Hugo is dated 2020, the year of presentation; sfadb's 2018 Retro Hugo nomination is for Darkness and the Light, another work. Small doubt on the cover's edition (see coverCandidate notes)."
+}

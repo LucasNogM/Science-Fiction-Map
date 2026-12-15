@@ -1,0 +1,43 @@
+{
+  "id": "the-science-fiction-hall-of-fame-volume-one",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday, Garden City, New York, in 1970, as The Science Fiction Hall of Fame, Volume One, subtitled 'The Greatest Science Fiction Stories of All Time' and edited by Robert Silverberg (jacket credited to Sagebrush); Avon paperback 1971, Gollancz (London) 1971, Sphere in two volumes 1972.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1970 },
+  "authors": [
+    { "id": "robert-silverberg", "name": "Robert Silverberg", "nameOriginal": null, "born": 1935, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Anthology/Collection", "year": 1971, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert Silverberg", "url": "https://www.sfadb.com/Robert_Silverberg" } }
+  ],
+  "synopsis": "Silverberg's introduction explains how the book was made: members of the Science Fiction Writers of America voted on the best short fiction, up to 15,000 words, published before the Nebula Awards began. The fifteen leading stories are included, with one story per author, so Fredric Brown's 'Arena' replaced Arthur C. Clarke's 'The Star', and Silverberg chose eleven more from the next fifteen. The twenty-six stories run in order of publication. They open with Stanley G. Weinbaum's 'A Martian Odyssey' (1934) and pass through the Astounding stories of the Campbell era, among them 'Twilight', 'Helen O'Loy', 'The Roads Must Roll', 'Microcosmic God', 'Nightfall', 'The Weapon Shop', 'Mimsy Were the Borogoves', 'First Contact' and 'That Only a Mother'. The 1950s follow, with Cordwainer Smith's 'Scanners Live in Vain', Bradbury's 'Mars Is Heaven!', Kornbluth's 'The Little Black Bag', Leiber's 'Coming Attraction', Blish's 'Surface Tension', Clarke's 'The Nine Billion Names of God', Bixby's 'It's a Good Life', Godwin's 'The Cold Equations' and Bester's 'Fondly Fahrenheit'. The book closes with Daniel Keyes's 'Flowers for Algernon' (1959) and Roger Zelazny's 'A Rose for Ecclesiastes' (1963).",
+  "readings": "Reviewers took it as a canon. Algis Budrys, in Galaxy, found the choice of stories inexact but concluded that 'the book is as advertised - a basic one-volume library of the short science fiction story', adding that 'you should also leave space beside it'; Lester del Rey said it 'even lives up to its subtitle', the claim to hold 'The Greatest Science-Fiction Stories of All Time'. Theodore Sturgeon, in National Review, praised a collection 'so remarkable, so profoundly enjoyable', nostalgic for old readers and an ideal introduction for new ones, and Library Journal told libraries to replace their uneven collections with this 'creme de la creme'. Its attitude is celebratory: a peer vote of the writers fixes the classic magazine story, eleven of its twenty-six from Astounding, as the field's heritage.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Silverberg, Robert\"", "url": "https://sf-encyclopedia.com/entry/silverberg_robert", "note": "Bibliographic only for this book: Doubleday, Garden City, 1970; Sphere split edition, 1972." },
+    { "label": "Wikipedia (en), \"The Science Fiction Hall of Fame, Volume One, 1929-1964\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_One,_1929%E2%80%931964", "note": "Selection method, contents, Budrys (Galaxy, December 1970) and del Rey." },
+    { "label": "The Science Fiction Awards Database, \"Science Fiction Hall of Fame Volume One\"", "url": "https://sfadb.com/SFHallofFameVol1", "note": "Contents with first appearances." },
+    { "label": "Macmillan, The Science Fiction Hall of Fame, Volume One 1929-1964 (Tor edition)", "url": "https://academic.macmillan.com/academictrade/9780765305374/thesciencefictionhalloffamevolumeone19291964", "note": "Review excerpts: Publishers Weekly, Newark Sunday News, Library Journal, Theodore Sturgeon (National Review)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Science_Fiction_Hall_of_Fame,_Volume_One,_1929%E2%80%931964.jpg",
+    "edition": "Doubleday, Garden City, New York, 1970, hardcover (jacket credited to Sagebrush by SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as '1st edition' and captioned 'First edition' in the infobox; source an AbeBooks listing, artist not named on the file page. Commons has nothing for the book (a search returns only photographs of the Seattle museum)."
+  },
+  "relationLeads": [
+    {
+      "work": "The Science Fiction Hall of Fame, Volume Two (Ben Bova, 1973)",
+      "corpusId": "the-science-fiction-hall-of-fame-volume-two",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1973, it was followed by The Science Fiction Hall of Fame, Volume Two: The Greatest Science Fiction Novellas of All Time.",
+      "source": { "label": "Wikipedia (en), \"The Science Fiction Hall of Fame, Volume One, 1929-1964\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_One,_1929%E2%80%931964", "note": "A companion volume of novellas, chosen the same way and edited by Ben Bova (editor from the corpus index); excluded from the corpus. The corpus has no series record for the Hall of Fame volumes." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, editor, publisher and format agree in SFE, sfadb and Wikipedia (Doubleday, 1970). The '1929-1964' in the Wikipedia title belongs to later editions; sfadb notes that the printed title lacks the opening 'The'. The Locus 1972 reprint anthology poll placed the Avon edition 10th, below the places recorded. The line 'a basic one-volume library of the short science fiction story' is attributed to Budrys in Galaxy by Wikipedia and to Kirkus on the Macmillan page. Silverberg's 1999 induction into the Science Fiction Hall of Fame honours his career and is not this book's award; no death date was found for Silverberg (SFE gives '1935-')."
+}

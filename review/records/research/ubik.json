@@ -1,0 +1,39 @@
+{
+  "id": "ubik",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1966 and first published as a hardcover novel by Doubleday and Company, Garden City, New York, in 1969, with a jacket designed by Peter Rauch. No earlier magazine publication.",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1969 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1992, when telepaths and precogs are common and the dead can be kept in 'half-life' and consulted, the indebted technician Joe Chip works for Glen Runciter's prudence firm, whose 'inertials' cancel psychic powers. The tycoon Stanton Mick hires the firm to guard his lunar base; Runciter brings eleven inertials, among them the newcomer Pat Conley, who can change the past. The job is a trap set by the rival Ray Hollis: a bomb seems to kill only Runciter, who cannot be revived in half-life. Then the survivors' world decays: cigarettes crumble, objects regress to older forms, reality slides back to 1939, Runciter's face appears on coins, and the team die one by one, withered and cold. Messages from Runciter say that they are the dead ones, and advertise Ubik, a spray that halts decay. Joe accuses Pat, who leaves him to die; Runciter, alive outside, appears and sprays him with Ubik. Jory, a half-lifer who devours others to prolong himself, claims to have made this world. Runciter's wife Ella gives Joe a voucher for a lifetime of Ubik. Ubik proclaims itself creator of the universe, and Runciter finds coins bearing Joe's face.",
+  "readings": "The SFE entry places the novel among Dick's last two 'untroubled' works of genius: it creates a subjective world inhabited by people killed in an accident and kept in a kind of consciousness, and 'any final determination of what is real in the book is made superbly problematical'; the sense of a shrinking world intensifies. Peter Fitting ties its pairing of God and Devil, life and death to the devouring half-lifer, and reads the ironic advertisements that open each chapter as Dick's attempt to 'desacralize' Ubik into a commodity. Tessa Dick calls Ubik 'a metaphor for God' and the coin ending a sign that nothing called reality is certain; Lev Grossman, in Time, called it 'a deeply unsettling existential horror story'. The attitude is unsettling and ironic: salvation arrives as a consumer product, and no reality is secure.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia (en), \"Ubik\"", "url": "https://en.wikipedia.org/wiki/Ubik", "note": "Plot; Fitting (1975), Tessa Dick, Lev Grossman (Time); adaptations." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Ubik_(1969)_front_cover,_first_edition.jpg",
+    "edition": "Doubleday and Company, Garden City, New York, 1969, hardcover (jacket design by Peter Rauch)",
+    "isFirstEdition": true,
+    "notes": "On Wikimedia Commons, used in the English Wikipedia infobox ('Cover of first edition (hardcover)'). Sourced from Heritage Auctions; tagged public domain in the US because the jacket was published without a copyright notice, with a warning that it may be protected in countries that do not apply the rule of the shorter term. It is a crop of File:Ubik (1969) dust jacket, first edition.jpg. SFE also credits the jacket to Peter Rauch."
+  },
+  "relationLeads": [
+    {
+      "work": "What the Dead Men Say (Philip K. Dick, 1964)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "This work expands upon characters and concepts previously introduced in the vignette 'What the Dead Men Say'.",
+      "source": { "label": "Wikipedia (en), \"Ubik\"", "url": "https://en.wikipedia.org/wiki/Ubik", "note": "Same author; 'rewriting' stands for the expansion of the story's half-life premise. The story's year (1964) was not checked here." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Garden City, New York: Doubleday and Company, 1969) and Wikipedia (Doubleday, 1969). sfadb lists no award for the novel. Time's 2005 All-Time 100 Novels list and the Locus polls are reference lists and are left out. Dick's 1974 screenplay (published 1985 as Ubik: The Screenplay) and the 1998 video game are adaptations, not recorded as relations."
+}

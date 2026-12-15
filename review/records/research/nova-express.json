@@ -1,0 +1,32 @@
+{
+  "id": "nova-express",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel by Grove Press, New York, on 9 November 1964, with a jacket by Roy Kuhlman; the third book of the Nova (Cut-Up) Trilogy after The Soft Machine and The Ticket That Exploded. Neither source mentions earlier magazine publication of its parts. A restored text edited by Oliver Harris followed in 2014.",
+  "firstEdition": { "publisher": "Grove Press", "place": "New York", "year": 1964 },
+  "authors": [
+    { "id": "william-s-burroughs", "name": "William S. Burroughs", "nameOriginal": null, "born": 1914, "died": 1997, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1966, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William S. Burroughs", "url": "https://www.sfadb.com/William_S_Burroughs" } }
+  ],
+  "synopsis": "Nova Express has no conventional plot: written with the 'fold-in' variant of the cut-up method, it splices fragments of other texts into a montage of scenes, and closes the Nova (Cut-Up) Trilogy that Burroughs saw as a sequel to Naked Lunch. Its villains, the Nova Mob, 'galactic gangsters' such as Sammy the Butcher and Green Tony, are viruses that invade human bodies, produce language and have taken over the planet through words and images; they stand for society, culture and the state. Inspector Lee and the Nova Police fight them on humanity's behalf, though, like apomorphine, the police are meant to vanish once their work is done. The sources read do not describe how the book ends.",
+  "readings": "For the SFE entry on Burroughs, the book puts many sf metaphors into 'luridly exemplary perspective', with space-flight imagery and 'biomorphic horror'; across these novels Burroughs is preoccupied with the misuse of power, addiction standing for lives governed by a 'carnivalesque media' that extends the 'surveillance state'. The attitude is alarmed and combative: writing as a weapon against control.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Burroughs, William S\"", "url": "https://sf-encyclopedia.com/entry/burroughs_william_s", "note": "Dates and places of the author; Grove Press 1964 edition with Roy Kuhlman; the Nova Mob as galactic gangsters; themes." },
+    { "label": "Wikipedia (en), \"Nova Express\"", "url": "https://en.wikipedia.org/wiki/Nova_Express", "note": "Publication date 9 November 1964; fold-in method; Nova Mob, Nova Police and Inspector Lee; Mottram, Merril, Murphy, Harris. No plot section." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:NovaExpress.jpg",
+    "edition": "Grove Press, New York, 1964, hardcover, jacket by Roy Kuhlman (as captioned in the infobox)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia; licence would be 'citation'. The infobox caption says 'First edition', but the file page's summary calls it a '1965 edition, copyright Grove Press' scanned from an AbeBooks listing, with an upload note 'replace by 1st edition (h/b)', so it may be a later printing or the paperback; a reviewer should check. Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Synopsis is incomplete: none of the three sources gives a plot summary or the ending, and the light-record rule stops the search there; the coders may need another source for the outcome. The Nebula nomination is for the 1965 award year (Wikipedia: 'nominated ... in 1965'), presented in 1966."
+}

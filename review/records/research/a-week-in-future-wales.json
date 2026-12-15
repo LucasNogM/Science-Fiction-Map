@@ -1,0 +1,41 @@
+{
+  "id": "a-week-in-future-wales",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by the nationalist party Plaid Cymru in 1957; the only review allowed at the time was E. Tegla Davies's in the party's magazine Y Ddraig Goch (October 1957). Reissued in a learners' edition by Gwasg Gomer, Llandysul (1993), and for its 50th anniversary (2007); English translation by Stephen Morris, A Week in Future Wales (Cambria Futura, March 2021).",
+  "firstEdition": { "publisher": "Plaid Cymru", "place": null, "year": 1957 },
+  "authors": [
+    { "id": "islwyn-ffowc-elis", "name": "Islwyn Ffowc Elis", "nameOriginal": null, "born": 1924, "died": 2004, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the 1950s Ifan Powel, a young Welshman opposed to nationalism, agrees to take part in Dr Heinkel's time-travel experiment and is sent to Cardiff in 2033. Staying with the family of Dr Llywarch, who shows him round the country for five days, he finds a self-governing, prosperous and peaceful Wales where everyone speaks Welsh and English, most firms are worker co-operatives and Welsh culture flourishes, and he falls in love with Llywarch's daughter Mair, an actress. Back in his own time he pines for her and persuades Heinkel, despite his warning that the future is not fixed, to send him again. This time he finds 'Western England': the Welsh language is dead and Welsh identity all but erased, the land is given over to forestry and English holiday homes, the cities suffer unemployment, gambling and gangs, and England is ruled as an authoritarian state. In two days he meets the Old Woman of Bala, sees the language die before his eyes and finds Mair, now Maria, who does not know him. Returned to the present, he learns from Heinkel that both futures are possible and that the Welsh people will choose between them, and he resolves to work for the first.",
+  "readings": "Long dismissed by scholars, and called mere political propaganda by Elis himself, the novel was reassessed from the 1990s by Johan Schimanski, Kate Crockett, Gareth Llŷr Evans, Chris Pak and Miriam Elin Jones as a landmark of Welsh-language sf that reveals much about the nationalist tradition (Welsh Wikipedia). Evans (TaPRA, 2019) reads it as a political manifesto in the shape of a genre story, setting a socialist utopia where Welsh culture thrives against a fascist dystopia that absorbs Wales into 'Western England', and looks at its national theatre as a space for imagining the future together. Cheryl Morgan (Salon Futura, 2026) finds it a weak novel but a fascinating picture of a 1957 Welshman's utopia, co-operative, Christian and temperate, written amid anger at the drowning of the Tryweryn valley. The attitude is hopeful but conditional: the good future must be chosen, and the alternative is a nation's death.",
+  "contentSources": [
+    { "label": "Wikipedia (cy), \"Wythnos yng Nghymru Fydd\"", "url": "https://cy.wikipedia.org/wiki/Wythnos_yng_Nghymru_Fydd", "note": "Full plot with ending, reception history, influences, editions; no SFE entry could be read (the SFE returned HTTP 429)." },
+    { "label": "Wikipedia (en), \"Wythnos yng Nghymru Fydd\"", "url": "https://en.wikipedia.org/wiki/Wythnos_yng_Nghymru_Fydd", "note": "Plot, opera, translation, bibliography of studies." },
+    { "label": "Gareth Evans, \"'Collective temporal distortions': Queering Wythnos yng Nghymru Fydd\", paper abstract, TaPRA 2019", "url": "https://tapra2019.sched.com/speaker/gareth_evans.76uashw" },
+    { "label": "Cheryl Morgan, \"Wythnos yng Nghymru Fydd\", Salon Futura 79, 29 April 2026", "url": "https://www.salonfutura.net/2026/04/wythnos-yng-nghymru-fydd/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:WythnosYngNghymruFydd.jpg",
+    "edition": "Plaid Cymru, 1957",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 241 x 360 px, from an eBay listing), described as the '1st edition' and captioned 'First edition' in the infobox. Nothing on Commons. License: citation."
+  },
+  "relationLeads": [
+    {
+      "work": "Old-New Land (Theodor Herzl, 1902)",
+      "corpusId": "altneuland",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Ysbrydolwyd y stori gan lwyddiant llyfr Altneuland gan Theodor Herzl oedd yn cyflwyno agenda Seioniaeth [...] (The story was inspired by the success of Theodor Herzl's book Altneuland, which presented the agenda of Zionism)",
+      "source": { "label": "Wikipedia (cy), \"Wythnos yng Nghymru Fydd\"", "url": "https://cy.wikipedia.org/wiki/Wythnos_yng_Nghymru_Fydd", "note": "The claim is tagged as needing a source in the article; the rest of the sentence (founding a Jewish settlement in Palestine) is paraphrased." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the English and Welsh Wikipedias, the English Wikipedia author article and Morgan's review. English titles: A Week in Future Wales (2021 translation, used by the corpus) and 'A Week in the Wales of the Future' (English Wikipedia gloss). The place of the first edition is not stated in any source read (Plaid Cymru's headquarters were then in Cardiff, unconfirmed), so it is left null. The Welsh Wikipedia says it is probably the first Welsh-language adult sf novel to appear as a book, an anonymous 1905 novel by T. Gwynn Jones having appeared in book form only in 2024; the Evans abstract calls it the only sf novel in the Welsh-language canon. The Welsh article also suggests Wells, Verne and E. Tegla Davies's children's novel Rhys Llwyd y Lleuad (1925), all named in Elis's essays 'Mynd i'r Lleuad', 'could have' inspired him: a hedged suggestion, not recorded as a lead. Morgan says the dystopia's 'Purple Shirt' gangs are 'clearly based on Oswald Mosley's Black Shirts', a historical model, not a work. The SFE could not be reached (HTTP 429) for an entry on Elis or Wales. Adaptations: opera by Gareth Glyn and Mererid Hopwood (2017); stage version by Mared Llywelyn announced by Theatr Frân Wen for autumn 2026."
+}

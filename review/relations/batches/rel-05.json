@@ -1,0 +1,417 @@
+{
+  "batch": "rel-05",
+  "pairs": [
+    {
+      "pair": "news-from-nowhere--the-angel-of-the-revolution",
+      "source": {
+        "id": "news-from-nowhere",
+        "title": "News from Nowhere; or, An Epoch of Rest",
+        "year": 1890,
+        "authors": [
+          "William Morris"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-angel-of-the-revolution",
+        "title": "The Angel of the Revolution: A Tale of the Coming Terror",
+        "year": 1893,
+        "authors": [
+          "George Griffith"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-angel-of-the-revolution",
+          "type": "influence",
+          "quote": "A lurid mix of Jules Verne's futuristic air warfare fantasies and the utopian visions of News from Nowhere...",
+          "source": {
+            "label": "Wikipedia (en), \"The Angel of the Revolution\"",
+            "url": "https://en.wikipedia.org/wiki/The_Angel_of_the_Revolution",
+            "note": "Lead, uncited."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "news-from-nowhere--the-time-machine",
+      "source": {
+        "id": "news-from-nowhere",
+        "title": "News from Nowhere; or, An Epoch of Rest",
+        "year": 1890,
+        "authors": [
+          "William Morris"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-time-machine",
+        "title": "The Time Machine",
+        "year": 1895,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "news-from-nowhere",
+          "type": "response",
+          "quote": "except in the negative sense that H G Wells's The Time Machine (1895) can be seen as a counterblast",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Morris, William\"",
+            "url": "https://sf-encyclopedia.com/entry/morris_william",
+            "note": "Said of the book's influence on later utopias, which the SFE otherwise judges negligible."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-angel-of-the-revolution--the-war-in-the-air",
+      "source": {
+        "id": "the-angel-of-the-revolution",
+        "title": "The Angel of the Revolution: A Tale of the Coming Terror",
+        "year": 1893,
+        "authors": [
+          "George Griffith"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-war-in-the-air",
+        "title": "The War in the Air",
+        "year": 1908,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-angel-of-the-revolution",
+          "type": "influence",
+          "quote": "...a precursor of H. G. Wells' future The War in the Air...",
+          "source": {
+            "label": "Wikipedia (en), \"The Angel of the Revolution\"",
+            "url": "https://en.wikipedia.org/wiki/The_Angel_of_the_Revolution",
+            "note": "Lead, uncited; 'precursor' is a weak claim. The George Griffith article adds that Wells 'is widely believed by scholars on Griffith to have been influenced by' Griffith's works (Moskowitz, Harris-Fain, Ellis, Wood), and that Steven Mollmann (Science Fiction Studies, 2015) compares the two novels as 'revolutionary sf'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-time-machine--ilium",
+      "source": {
+        "id": "the-time-machine",
+        "title": "The Time Machine",
+        "year": 1895,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "ilium",
+        "title": "Ilium",
+        "year": 2003,
+        "authors": [
+          "Dan Simmons"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "ilium",
+          "type": "influence",
+          "quote": "The two other story arcs (which link up later) take their cues from The Tempest (and more than a touch of The Time Machine)",
+          "source": {
+            "label": "Kirkus Reviews, review of Ilium",
+            "url": "https://www.kirkusreviews.com/book-reviews/dan-simmons/ilium/",
+            "note": "Quote cut short: the source's sentence goes on to say these arcs draw on those works rather than on the Iliad."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-time-machine--the-claw-of-the-conciliator",
+      "source": {
+        "id": "the-time-machine",
+        "title": "The Time Machine",
+        "year": 1895,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-claw-of-the-conciliator",
+        "title": "The Claw of the Conciliator",
+        "year": 1981,
+        "authors": [
+          "Gene Wolfe"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-claw-of-the-conciliator",
+          "type": "homage",
+          "quote": "the scene where Severian meets the glowing man-apes mirroring the Time Traveler's confrontation with the Morlocks",
+          "source": {
+            "label": "Wikipedia (en), \"The Book of the New Sun\"",
+            "url": "https://en.wikipedia.org/wiki/The_Book_of_the_New_Sun",
+            "note": "The man-ape scene is in this volume. The article adds a contrast: Severian reaches the man-apes' humanity through the Claw, 'while in The Time Machine the Time Traveler intimidates the Morlocks with his fire'. Type could also be read as response."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-island-of-doctor-moreau--amphibian-man",
+      "source": {
+        "id": "the-island-of-doctor-moreau",
+        "title": "The Island of Doctor Moreau",
+        "year": 1896,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "amphibian-man",
+        "title": "Amphibian Man",
+        "original": "Человек-амфибия",
+        "year": 1928,
+        "authors": [
+          "Alexander Belyaev"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "amphibian-man",
+          "type": "influence",
+          "quote": "introduces a horrific gallery of surgically modified creatures, inspired by H.G. Wells's Thee Island of Doctor Moreau",
+          "source": {
+            "label": "Alesja Serada, \"The Obligatory Underwater Level\", Corpus Mundi, 2021",
+            "url": "https://cyberleninka.ru/article/n/the-obligatory-underwater-level-posthuman-genealogy-of-amphibian-human-in-media",
+            "note": "'Thee' is a typo in the source. The SFE says more generally that Belyaev's work was shaped by Wells and Verne."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-island-of-doctor-moreau--doctor-lerne",
+      "source": {
+        "id": "the-island-of-doctor-moreau",
+        "title": "The Island of Doctor Moreau",
+        "year": 1896,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "doctor-lerne",
+        "title": "Doctor Lerne, Sub-God",
+        "original": "Le Docteur Lerne, sous-dieu",
+        "year": 1908,
+        "authors": [
+          "Maurice Renard"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-island-of-doctor-moreau",
+          "type": "influence",
+          "quote": "...was inspired by The Island of Doctor Moreau.",
+          "source": {
+            "label": "Wikipedia (en), \"The Island of Doctor Moreau\"",
+            "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau",
+            "note": "Fragment of the sentence on Renard's Le Docteur Lerne, sous-dieu."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-island-of-doctor-moreau--the-invention-of-morel",
+      "source": {
+        "id": "the-island-of-doctor-moreau",
+        "title": "The Island of Doctor Moreau",
+        "year": 1896,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-invention-of-morel",
+        "title": "The Invention of Morel",
+        "original": "La invención de Morel",
+        "year": 1940,
+        "authors": [
+          "Adolfo Bioy Casares"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-island-of-doctor-moreau",
+          "type": "influence",
+          "quote": "...a reinterpretation of the novel's themes.",
+          "source": {
+            "label": "Wikipedia (en), \"The Island of Doctor Moreau\"",
+            "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau",
+            "note": "Fragment. 'Reinterpretation of the themes' could also be coded as response; the reviewer should choose."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-invisible-man--the-glamour",
+      "source": {
+        "id": "the-invisible-man",
+        "title": "The Invisible Man",
+        "year": 1897,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-glamour",
+        "title": "The Glamour",
+        "year": 1984,
+        "authors": [
+          "Christopher Priest"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-glamour",
+          "type": "response",
+          "quote": "The Glamour relates in the same skewed way to H.G. Wells's The Invisible Man.",
+          "source": {
+            "label": "David Langford, review of The Glamour, White Dwarf 60 (December 1984), quoted on Christopher Priest's website",
+            "url": "https://christopher-priest.co.uk/?p=205",
+            "note": "Clause quoted from a longer sentence comparing it with The Affirmation's oblique relation to parallel worlds; 'response' is a loose fit for 'relates in the same skewed way'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-war-of-the-worlds--aelita",
+      "source": {
+        "id": "the-war-of-the-worlds",
+        "title": "The War of the Worlds",
+        "year": 1897,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "aelita",
+        "title": "Aelita",
+        "original": "Аэлита",
+        "year": 1922,
+        "authors": [
+          "Aleksey Tolstoy"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "aelita",
+          "type": "influence",
+          "quote": "Ещё Юрий Тынянов обращал внимание на заимствования из «Войны миров» Уэллса, и явные параллели с марсианскими романами Э. Берроуза.",
+          "source": {
+            "label": "Википедия (ru), \"Аэлита (роман)\"",
+            "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)",
+            "note": "Attributed to Yury Tynyanov; the article reads the Martian cry 'улла' as an allusion to Wells."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-war-of-the-worlds--edisons-conquest-of-mars",
+      "source": {
+        "id": "the-war-of-the-worlds",
+        "title": "The War of the Worlds",
+        "year": 1897,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "edisons-conquest-of-mars",
+        "title": "Edison's Conquest of Mars",
+        "year": 1898,
+        "authors": [
+          "Garrett P. Serviss"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-war-of-the-worlds",
+          "type": "continuation",
+          "quote": "...an unauthorised sequel to The War of the Worlds...",
+          "source": {
+            "label": "Wikipedia (en), \"The War of the Worlds\"",
+            "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds",
+            "note": "Serialized in the Boston Post in 1898; the article adds that it is strictly a sequel to Fighters from Mars, 'a revised and unauthorised reprint of The War of the Worlds'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-war-of-the-worlds--the-day-of-the-triffids",
+      "source": {
+        "id": "the-war-of-the-worlds",
+        "title": "The War of the Worlds",
+        "year": 1897,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-day-of-the-triffids",
+        "title": "The Day of the Triffids",
+        "year": 1951,
+        "authors": [
+          "John Wyndham"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-day-of-the-triffids",
+          "type": "influence",
+          "quote": "Wyndham frequently acknowledged the influence of H. G. Wells' The War of the Worlds (1897) on The Day of the Triffids.",
+          "source": {
+            "label": "Wikipedia, The Day of the Triffids",
+            "url": "https://en.wikipedia.org/wiki/The_Day_of_the_Triffids",
+            "note": "Robert M. Philmus 'called it derivative of better books by H. G. Wells', without naming them."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

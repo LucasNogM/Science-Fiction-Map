@@ -1,0 +1,298 @@
+{
+  "batch": "rel-13",
+  "pairs": [
+    {
+      "pair": "burning-chrome--neuromancer",
+      "source": {
+        "id": "burning-chrome",
+        "title": "Burning Chrome",
+        "year": 1982,
+        "authors": [
+          "William Gibson"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "neuromancer",
+        "title": "Neuromancer",
+        "year": 1984,
+        "authors": [
+          "William Gibson"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "burning-chrome",
+          "type": "influence",
+          "quote": "The story was one of Gibson's first Sprawl-set works and functioned as a conceptual prototype for Gibson's Sprawl trilogy of novels.",
+          "source": {
+            "label": "Wikipedia (en), \"Burning Chrome\", citing David Wills, Prosthesis (1995), p. 83",
+            "url": "https://en.wikipedia.org/wiki/Burning_Chrome",
+            "note": "The article adds: 'Bobby Quine is mentioned in Neuromancer as one of the mentors of the protagonist.' The quote is the fetched paraphrase of the article's sentence; check its exact wording."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-anubis-gates--perdido-street-station",
+      "source": {
+        "id": "the-anubis-gates",
+        "title": "The Anubis Gates",
+        "year": 1983,
+        "authors": [
+          "Tim Powers"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "perdido-street-station",
+        "title": "Perdido Street Station",
+        "year": 2000,
+        "authors": [
+          "China Miéville"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "perdido-street-station",
+          "type": "influence",
+          "quote": "The character of New Crobuzon was influenced by the depiction of London in Tim Powers's The Anubis Gates",
+          "source": {
+            "label": "Wikipedia (en), \"Perdido Street Station\"",
+            "url": "https://en.wikipedia.org/wiki/Perdido_Street_Station"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-jaguar-hunter--life-during-wartime",
+      "source": {
+        "id": "the-jaguar-hunter",
+        "title": "The Jaguar Hunter",
+        "year": 1987,
+        "authors": [
+          "Lucius Shepard"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "life-during-wartime",
+        "title": "Life During Wartime",
+        "year": 1987,
+        "authors": [
+          "Lucius Shepard"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-jaguar-hunter",
+          "type": "continuation",
+          "quote": "[R&R] later became part of the 1987 novel Life During Wartime.",
+          "source": {
+            "label": "Wikipedia (en), \"Lucius Shepard\"",
+            "url": "https://en.wikipedia.org/wiki/Lucius_Shepard",
+            "note": "The relation is through the collection's novella 'R & R' (corpus id r-and-r, excluded); SFE says 'R&R' 'shapes the first part of the book'. The novel incorporates the novella and continues its story; 'rewriting' may fit as well."
+          }
+        }
+      ],
+      "flags": [
+        "same year: check which came first"
+      ]
+    },
+    {
+      "pair": "doomsday-book--to-say-nothing-of-the-dog",
+      "source": {
+        "id": "doomsday-book",
+        "title": "Doomsday Book",
+        "year": 1992,
+        "authors": [
+          "Connie Willis"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "to-say-nothing-of-the-dog",
+        "title": "To Say Nothing of the Dog",
+        "year": 1997,
+        "authors": [
+          "Connie Willis"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "doomsday-book",
+          "type": "continuation",
+          "quote": "The novel is the first in a series about Oxford time-traveling historians, which includes To Say Nothing of the Dog (1998) and Blackout/All Clear (2010).",
+          "source": {
+            "label": "Wikipedia (en), \"Doomsday Book (novel)\"",
+            "url": "https://en.wikipedia.org/wiki/Doomsday_Book_(novel)"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "snow-crash--the-diamond-age",
+      "source": {
+        "id": "snow-crash",
+        "title": "Snow Crash",
+        "year": 1992,
+        "authors": [
+          "Neal Stephenson"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-diamond-age",
+        "title": "The Diamond Age",
+        "year": 1995,
+        "authors": [
+          "Neal Stephenson"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "snow-crash",
+          "type": "influence",
+          "quote": "Snow Crash takes place under anarcho-capitalism, a theme Stephenson carries over to his next novel The Diamond Age.",
+          "source": {
+            "label": "Wikipedia (en), \"Snow Crash\"",
+            "url": "https://en.wikipedia.org/wiki/Snow_Crash",
+            "note": "The article also says the concept of distributed republics 'was reused by Stephenson in The Diamond Age'; SFE contrasts the later novel's 'calmer, more thoughtful depiction' with Snow Crash's 'explosive rendering of Cyberpunk'."
+          }
+        },
+        {
+          "reportedBy": "the-diamond-age",
+          "type": "influence",
+          "quote": "Snow Crash takes place under anarcho-capitalism, a theme Stephenson carries over to his next novel The Diamond Age.",
+          "source": {
+            "label": "Wikipedia (en), \"Snow Crash\"",
+            "url": "https://en.wikipedia.org/wiki/Snow_Crash",
+            "note": "The Diamond Age article adds that the head teacher Miss Matheson 'is found to be the skateboard Kourier YT from Snow Crash'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "perdido-street-station--the-scar",
+      "source": {
+        "id": "perdido-street-station",
+        "title": "Perdido Street Station",
+        "year": 2000,
+        "authors": [
+          "China Miéville"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-scar",
+        "title": "The Scar",
+        "year": 2002,
+        "authors": [
+          "China Miéville"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "perdido-street-station",
+          "type": "continuation",
+          "quote": "Followed by: The Scar",
+          "source": {
+            "label": "Wikipedia (en), \"Perdido Street Station\"",
+            "url": "https://en.wikipedia.org/wiki/Perdido_Street_Station",
+            "note": "Infobox. The SFE lists both as volumes of the New Crobuzon sequence; the corpus records Perdido Street Station with no series, since the books share a world rather than a story."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "genocidal-organ--harmony",
+      "source": {
+        "id": "genocidal-organ",
+        "title": "Genocidal Organ",
+        "original": "虐殺器官",
+        "year": 2007,
+        "authors": [
+          "Project Itoh"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "harmony",
+        "title": "Harmony",
+        "original": "ハーモニー",
+        "year": 2008,
+        "authors": [
+          "Project Itoh"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "genocidal-organ",
+          "type": "continuation",
+          "quote": "本作品の延長線上にある世界を描いた、伊藤計劃の第二長編小説 (Itoh's second novel, depicting a world on the extension of this work)",
+          "source": {
+            "label": "Wikipedia (ja), \"虐殺器官\", section \"関連項目\"",
+            "url": "https://ja.wikipedia.org/wiki/%E8%99%90%E6%AE%BA%E5%99%A8%E5%AE%98",
+            "note": "Matches the reverse lead in the Harmony record; a shared world implied, not a direct sequel."
+          }
+        },
+        {
+          "reportedBy": "harmony",
+          "type": "continuation",
+          "quote": "本作の前史と思われる世界を描いた、伊藤計劃の第一長編小説 (Itoh's first novel, depicting a world thought to be the prehistory of this work)",
+          "source": {
+            "label": "Wikipedia (ja), \"ハーモニー (小説)\", section \"関連項目\"",
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC_(%E5%B0%8F%E8%AA%AC)",
+            "note": "The same article notes that Harmony's augmented-reality device is equivalent to the 'alterna' of Genocidal Organ, and quotes Ōmori: '筋立ては『虐殺器官』と重なり'. A shared world implied, not a direct sequel."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-martian--project-hail-mary",
+      "source": {
+        "id": "the-martian",
+        "title": "The Martian",
+        "year": 2009,
+        "authors": [
+          "Andy Weir"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "project-hail-mary",
+        "title": "Project Hail Mary",
+        "year": 2021,
+        "authors": [
+          "Andy Weir"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "project-hail-mary",
+          "type": "influence",
+          "quote": "Weir's third novel, Project Hail Mary (2021), filmed as Project Hail Mary (2026) directed by Phil Lord and Christopher Miller, returns however to the homebody carceral heroics of his first",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Weir, Andy\"",
+            "url": "https://sf-encyclopedia.com/entry/weir_andy"
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

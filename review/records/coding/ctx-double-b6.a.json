@@ -1,0 +1,923 @@
+{
+  "coder": "ctx-double (block 6) a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "one-extinguished-star",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        {
+          "code": "artifacts-megastructures",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "environmental-engineering",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "human-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Agree with boundary/supernatural-frame: the spirit of Laplace carries the narrator through space and the book ends on whether it was a dream, while the speculation (the remains of an extinct, ethically superior civilization that controlled its climate and used solar energy, lectures on stellar evolution and Darwin) is scientific. The cosmic voyage itself is not coded as space-travel because spirit guidance carries it. Society +1 rather than +2: the vanished civilization is a model but is known only through ruins and a librarian's praise; horizon 0 for the open dream frame."
+    },
+    {
+      "id": "i-burn-paris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "pandemic",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "resistance-revolution",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "A worker's revenge (plague stolen from the Pasteur Institute and poured into the reservoir) empties Paris, which splits into ethnic and political mini-states before the freed prisoners build a communist state. Novum +1, against the usual alarm for a catastrophe, because the one reading says mass death is presented as justice, not a necessary evil; mode 'develops', though 'subverts' is arguable for that inversion. Society -1 for the unjust capitalist Paris that the ending replaces; horizon +1 for a revolution heralded at the cost of every Parisian life."
+    },
+    {
+      "id": "the-mysterious-island",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "organized-science",
+          "mode": "develops"
+        },
+        {
+          "code": "extraordinary-invention",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "The scientific Robinsonade (castaways rebuilding industrial technology from nothing by applied knowledge) has no code of its own; organized-science, read as 'a programme of discovery and invention and the scientist who runs it', is the nearest, but its definition could name the rebuilding of technology by a stranded group explicitly."
+      ],
+      "notes": "Organized-science codes Cyrus Smith's programme of rebuilding fire, iron, explosives and the telegraph; extraordinary-invention is the Nautilus, carried over from Vingt mille lieues. Novum +1 rather than +2 because the work marks a limit to science at the eruption, where 'toute leur science' can do nothing; horizon +1 since the island is lost but the colonists are rescued and found a colony in Iowa."
+    },
+    {
+      "id": "grime",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "networks-cyberspace",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Social-engineering codes the basic income tied to a morally judging surveillance and scoring system; alternative-society the near-future Britain where women's and minorities' rights are curtailed; networks-cyberspace the hacker community the four join. Horizon -1: their revenge proves needless, and a change of government integrates them into society only to leave them isolated from one another."
+    },
+    {
+      "id": "natural-histories",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "organized-science",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "artificial-life",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        },
+        {
+          "code": "human-nature",
+          "weight": 1
+        },
+        {
+          "code": "art-culture",
+          "weight": 1
+        },
+        {
+          "code": "memory",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Collection coded by what recurs: a catalogue of inventions sold by NATCA's salesman Simpson and devised by experimenters (organized-science), with the Torec sensation player and the Versamina pain-to-pleasure drug (social-engineering) and the Mimete duplicator and the designing of Man (artificial-life) singled out. The tone is ironic throughout, so satirizes could be argued for the main mode; develops kept because the sources read stress the ethical questions. Horizon 0 (conservative): several stories end badly for their inventors or users (Versamina, Torec), but the collection gives no overall forecast."
+    },
+    {
+      "id": "virtue-and-vice-in-the-middle-time",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Boundary other kept: the reverse of a frame-narrative case, a 1970s Aarhus crime-and-love melodrama on the Monte Cristo pattern written by Ato Vari, a novelist of the far future, in an orderly society without literature (alternative-society, sketched only). Deep-time develops for that far-future vantage, which turns the present into a historical 'Middle Time' (Lex.dk: a contemporary, future and historical novel at once). Art-culture is central for a novel about writing a novel where literature no longer exists; justice-vengeance for the wrongly convicted man. No source read gives the ending of either strand, so stance is 0 throughout."
+    },
+    {
+      "id": "ukiut-300-ngornerat",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Coded from the setting only: no source read (Thomsen's abstract, Danish Wikipedia, Lex) gives the crime plot or the ending, so horizon stays 0 and justice-vengeance rests on the one line that it is a crime novel. Society and novum at +1 rather than +2 (Thomsen reads the modernised, Denmark-moulded Greenland of 2021 as wholeheartedly embraced, but the full text was not read); mode conventional because the anniversary-future utopia frame was established by 1931."
+    },
+    {
+      "id": "the-land-ironclads",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "future-war",
+          "mode": "originates"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1
+        },
+        {
+          "code": "human-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Mode originates: the steam-driven armoured land ironclads crossing trenches gave mechanised armoured warfare the form later read as the tank's prophecy (the SFE's 'three of his most famous' stories); armoured land machines in Robida's war fiction precede it, so develops is the alternative. The story sets the outdoor men's martial virtue against the townsmen engineers' technical intelligence, which wins (technology-progress central); nation-nationalism 1 for the Boer War reading, human-nature 1 for the closing judgement that the engineers are 'not altogether degraded below the level of a man'. Stance neutral: the machines are shown as decisive with grudging irony, neither promise nor alarm, and the outcome is one battle."
+    },
+    {
+      "id": "anthem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "identity",
+          "weight": 3
+        },
+        {
+          "code": "language-communication",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Develops rather than conventional: the collectivist dystopia follows We, but the abolition of the word 'I' turns it into an erasure of the self through language, which is why identity is central with freedom-control. Post-collapse for the SFE's Post-Holocaust frame, a backdrop of regression in which electricity must be rediscovered (hence technology-progress). Horizon +1 rather than +2: the ending is exultant, but only the couple has escaped and the collective still stands."
+    },
+    {
+      "id": "the-weapon-shops-of-isher",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "time-travel",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Alternative-society is the Isher empire balanced by the inviolable Weapon Shops, which sell defensive arms and run a parallel justice under 'The right to buy weapons is the right to be free'; time-travel develops into McAllister's temporal pendulum, swinging ever further. War-violence for the ethics of armed self-defence, corporate-power at 1 for the finance-bound empire Cayle breaks. Society -1 for a rotten imperial order checked by the Shops; novum +1 rather than +2 because the Shops are offered as the guarantee of freedom but within a balance, not as a utopia; horizon +1 for the thwarted Empress, though McAllister's and Fara's fates are left open in the source."
+    },
+    {
+      "id": "the-chrysalids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "otherness",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Mutation after the Tribulation, with telepathy as an evolved human trait; the Tribulation is implied to be nuclear but the characters do not know it, so nuclear-catastrophe is not coded. Society -2: Waknuk's fundamentalism sterilizes and banishes every deviant, and that is the book's subject. Novum +1 and horizon +1: the telepaths are rescued by Sealand, at the cost of friends tortured or left behind; critics dispute the Sealand woman's claim that the old kind must give way, which clashes with the book's plea for tolerance, but this is a critical disagreement, not a deliberately sustained ambivalence."
+    },
+    {
+      "id": "neutron-star",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "new-physics",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "discovery-wonder",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        },
+        {
+          "code": "otherness",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "A hard-sf puzzle: the unknown force near neutron star BVS-1 turns out to be tidal, and Shaeffer survives by reasoning it out. Mode develops rather than originates: Bly and Gunn credit it as the first sf story with a neutron star, but extreme gravity as a story puzzle was established (Mission of Gravity). The Puppeteers' ignorance of tides, which reveals their moonless homeworld, is the alien-contact element; General Products' hull warranty and the extortion carry corporate-power. Novum +1 rather than +2: physics is a puzzle to enjoy but nearly kills the pilot."
+    },
+    {
+      "id": "where-late-the-sweet-birds-sang",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "identity",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 3
+        },
+        {
+          "code": "art-culture",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Cloning leads; ecological-crisis is coded as the shown cause of the collapse (pollution, with epidemics and war). The clone groups' shared, conformist sensibility verges on collective-minds, left uncoded since the sources describe close-knit groups rather than a merged mind. Art-culture records the clones' loss of creativity. Horizon +1 rather than +2: the naturally born community thrives, but only after the clones die out and Mark takes the fertile women by force."
+    },
+    {
+      "id": "wild-seed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "longevity-immortality",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "family-reproduction",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Doro's body-stealing and Anyanwu's shapeshifting and healing are coded psi-powers (inborn powers, which some readers take as fantasy; I keep Gate 1 in); genetic-engineering is Doro's selective breeding programme. The SFE's reflections on 'family romance', 'Sex and Feminism' and 'Slavery itself' map to the questions; freedom-control (Doro's domination of Anyanwu) could be read as a second central question. Horizon +1: Doro accepts Anyanwu as a partner, after centuries of coercion."
+    },
+    {
+      "id": "the-player-of-games",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "develops"
+        },
+        {
+          "code": "artificial-intelligence",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "alternative-society covers both the Empire of Azad, a society built on one game, and the Culture it is measured against; interstellar-civilization for the Culture's interventions through Special Circumstances; artificial-intelligence for the drones and Minds that manipulate Gurgeh. freedom-control for the game as a totalizing system that reorders how players see the world, and for Gurgeh used as a pawn. Society +1 codes the Culture, the work's frame and model, with its costs shown in the blackmail and manipulation; Azad, where most of the book is set, would be -2. Horizon +1: the brutal empire collapses, by the Culture's design."
+    },
+    {
+      "id": "distress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "new-physics",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "new-physics for the Theory of Everything and the SFE's 'unusual view of the anthropic principle' (the Keystone who creates the universe); alternative-society for Stateless, the anarchist island; genetic-engineering for the engineered-microbe island and the biotech patents behind the boycott and the militia (the SFE's 'Frankenscience' excesses, also scientific-responsibility). gender-sexuality 1 for Egan's new genders (Tiptree longlist). Society +1 codes Stateless, the 'quasi-Utopia' at the centre, with the patent-ruled world outside worse. Horizon +1: the theory is completed and Worth finds all minds together are the Keystone, at the cost of Mosala's death and the island sunk."
+    },
+    {
+      "id": "market-forces",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "corporate-power",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "human-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Novum: a 2049 Britain where corporate competition is literal violence, executives duel in cars for contracts and firms invest in foreign wars and coups for a share of the winners' GDP. Mode develops rather than satirizes: the extrapolation is satirical in intent but grim, not comic. Horizon -2 rather than -1: Chris refuses the UN's offer of escape, kills his friend, becomes a partner and dictates to a client state, so the system absorbs him; war-violence held at 2, though the ethics of violence runs through the whole book."
+    },
+    {
+      "id": "ready-player-one",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "conventional"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "media-consumerism",
+          "weight": 3
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "networks-cyberspace as conventional: the OASIS is a metaverse in the line of Snow Crash, distinctive for its 1980s pop-culture quest rather than for rethinking the idea; ecological-crisis (energy crisis, depleted resources) is backdrop. media-consumerism central for the nostalgia that reception splits over (celebration or 'nostalgic juvenilia'). Novum +1: the OASIS is a wonderland the book celebrates, tempered by Wade's final turn to the real world; horizon +1, IOI defeated while the real world stays in crisis."
+    },
+    {
+      "id": "the-mountain-in-the-sea",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "terrestrial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "robots-androids",
+          "mode": "develops"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "consciousness",
+          "weight": 3
+        },
+        {
+          "code": "language-communication",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The octopuses evolved language and culture on their own, so terrestrial-intelligence rather than alien-contact, though the SFE reads the book as a first-contact novel; the android with an artificial mind is coded robots-androids, and the poached, overfished reserve ecological-crisis (the climate damage stays background). Society -1 for a climate-damaged, corporate-run near future with illegal fishing ships; novum +1 because the octopus mind is approached with respect and wonder, the failure lying with humans. The sources give the ending only as first contact plus a saddened realisation that humanity is poor at it, which points both ways, so the horizon stays at 0."
+    }
+  ]
+}

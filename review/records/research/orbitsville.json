@@ -1,0 +1,52 @@
+{
+  "id": "orbitsville",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in three parts in Galaxy Science Fiction (New York), June, July and August 1974, under the same title; first published as a book by Victor Gollancz, London, in 1975.",
+  "firstEdition": { "publisher": "Victor Gollancz", "place": "London", "year": 1975 },
+  "authors": [
+    { "id": "bob-shaw", "name": "Bob Shaw", "nameOriginal": null, "born": 1931, "died": 1996, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award", "category": "Novel", "year": 1976, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Bob Shaw", "url": "https://www.sfadb.com/Bob_Shaw" }, "note": "Award for 1975, presented in 1976; Wikipedia's navbox lists it under 1975." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1976, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bob Shaw", "url": "https://www.sfadb.com/Bob_Shaw" }, "note": "Third place." }
+  ],
+  "synopsis": "Vance Garamond, a starship captain for Starflight, the company that monopolizes interstellar travel, fails to stop the young son of its vindictive president, Elizabeth Lindstrom, from falling to his death. He flees with his wife and son and, following old charts, finds a star enclosed in a vast alien Dyson sphere with a single entrance ringed by wrecked alien fleets; inside lies a habitable surface hundreds of millions of times that of Earth. Lindstrom claims the sphere for Starflight, to be settled slowly and at a high price, and has Garamond's ship sabotaged. He crash-lands deep inside Orbitsville; his wife, believing him dead, accepts Lindstrom's hospitality, unaware that Lindstrom means to kill the boy. Garamond and his crew build aircraft from the wreck, travel for almost a year and find a second entrance; he saves his family from Lindstrom just in time, and she is deposed. Her successors open the sphere, and humanity pours in to farm. Garamond's warning comes true: with endless room, people lose the wish to travel, spaceflight stops, and the sphere becomes humanity's last resting place.",
+  "readings": "The SFE calls it 'the fine first volume' of a trilogy and, after Other Days, Other Eyes, perhaps Shaw's 'greatest inspiration': 'an exciting story of political intrigue and exploration' around a Dyson sphere, set beside Niven's Ringworld and Clarke's Rendezvous with Rama. Duncan Lawie (Slashdot, 2000) praised its 'sense of wonder with an enlightened investigation of the effects of discovery', 'an excellent example of the New Wave approach to classic science fiction'. James Nicoll (2017) credits Shaw with asking why anyone would build such a structure where others resort to 'handwaving', and notes that the gloomy answer is not to give everyone 'a swell home'. The book is ambivalent about its wonder: a paradise of limitless room that ends human striving and spaceflight.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Shaw, Bob\"", "url": "https://sf-encyclopedia.com/entry/shaw_bob" },
+    { "label": "Wikipedia (de), \"Orbitsville\"", "url": "https://de.wikipedia.org/wiki/Orbitsville", "note": "Full plot with the ending." },
+    { "label": "James Nicoll Reviews, \"Another Mile of Silence\"", "url": "https://jamesdavisnicoll.com/review/another-mile-of-silence", "note": "Review of 12 November 2017; set-up of the plot and the builders' motive." },
+    { "label": "Duncan Lawie, review of Orbitsville, Slashdot, 30 May 2000", "url": "https://news.slashdot.org/story/00/05/30/1648213/orbitsville" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Orbitsville.jpg",
+    "edition": "Victor Gollancz, London, 1975, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as '1st edition' and captioned in the infobox 'Cover of the first edition, published by Gollancz'; taken from an AbeBooks listing, artist not named. No Commons file found. The Galaxy issues of June-August 1974 are earlier, but the protocol takes the first book edition for serialized novels."
+  },
+  "relationLeads": [
+    {
+      "work": "Orbitsville Departure (Bob Shaw, 1983)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Shaw wrote two sequels [...]",
+      "source": { "label": "Wikipedia (en), \"Orbitsville\"", "url": "https://en.wikipedia.org/wiki/Orbitsville", "note": "The sequels named are Orbitsville Departure (1983) and Orbitsville Judgement (1990); SFE agrees. The corpus records no series for Orbitsville." }
+    },
+    {
+      "work": "Orbitsville Judgement (Bob Shaw, 1990)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Shaw wrote two sequels [...]",
+      "source": { "label": "Wikipedia (en), \"Orbitsville\"", "url": "https://en.wikipedia.org/wiki/Orbitsville" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The Galaxy serial (June, July and August 1974) is given by English Wikipedia and by Fantlab (https://fantlab.ru/work22552); SFE lists only the book (London: Victor Gollancz, 1975). The corpus country US fits the Galaxy serial; the author is from Belfast (born Robert Shaw, 31 December 1931; died Stockton Heath, Warrington, 11 February 1996, per SFE), so his country is GB. The ending comes from German Wikipedia only, which calls Garamond's wife Alice, where Nicoll's review calls her Aileen; the synopsis leaves her unnamed. The size of the inner surface varies by source (625 million Earths by area, five billion by land area, per Nicoll; 'billions' per SFE). The comparison with Ringworld and Rendezvous with Rama in SFE and Slashdot is a comparison, not a stated influence, so not recorded as a lead."
+}

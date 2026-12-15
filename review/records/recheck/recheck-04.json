@@ -1,0 +1,363 @@
+{
+  "list": "recheck-04",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "somnium",
+      "changed": false,
+      "reason": "None of the changes applies: Levania is the real Moon and already coded alien-worlds, Duracotus's training at Tycho Brahe's real observatory is background rather than invented organized-science, and the dream frame never puts the reliability of the account in question (reality-illusion)."
+    },
+    {
+      "id": "the-battle-of-dorking",
+      "changed": true,
+      "novum": [
+        {
+          "code": "future-war",
+          "mode": "originates",
+          "description": {
+            "en": "A great continental power, never named but German-speaking, sinks the British fleet in minutes with secret 'fatal engines', torpedoes, and lands an army near Worthing that breaks Britain's ill-trained volunteers on the ridge above Dorking and takes London."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3,
+          "note": {
+            "en": "Most of the story is the campaign seen by a volunteer: the fleet sunk by torpedoes, the landing near Worthing, the stand on the ridge above Dorking and the retreat to Surbiton, where the narrator finds his friend Travers dying and his godson killed."
+          }
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 3,
+          "note": {
+            "en": "The story is a patriotic warning against national complacency, in which the old volunteer recounts with shame how a rich nation that trusted its navy and the Channel failed to prepare for invasion and fell from power to a better-prepared rival."
+          }
+        },
+        {
+          "code": "collective-response",
+          "weight": 2,
+          "note": {
+            "en": "The narrator blames the defeat on a nation that let army reform founder in party quarrels, left its volunteers untrained and ill-supplied, and went to war on a wave of public anger without the means to fight it."
+          }
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2,
+          "note": {
+            "en": "Told fifty years on, the story is a history of national decline, in which a rich and complacent power falls to defeat and lasting poverty, written in the shadow of the Prussian victories of 1870-71."
+          }
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1,
+          "note": {
+            "en": "Troops and ships scattered across the Empire leave Britain undefended, and in the peace the victors take Gibraltar and Malta, Canada and the West Indies pass to the United States, and India and Australia are lost."
+          }
+        },
+        {
+          "code": "displacement-exile",
+          "weight": 1,
+          "note": {
+            "en": "The old narrator tells his story to grandchildren who are about to emigrate from an impoverished Britain."
+          }
+        }
+      ],
+      "reason": "Added nation-nationalism at weight 3: invasion fear, national unpreparedness and national self-criticism are what the work is fundamentally about (its tension is complacency against preparedness, and the codebook cites it as the code's example), making two questions at weight 3 with war-violence. collective-response is kept at 2 because the failure of institutions and policy it records (army reform lost in party quarrels, untrained and ill-supplied volunteers) still fits that code on its own; six questions, at the limit."
+    },
+    {
+      "id": "sultanas-dream",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "Ladyland is a country ruled by a Queen and run by women, where men are kept in seclusion in the mardana, crime has disappeared and the working day lasts two hours."
+          }
+        },
+        {
+          "code": "environmental-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "Women scientists at Ladyland's two universities draw water from the atmosphere with a captive balloon, which puts an end to rain and storms, and collect and store sun-heat for cooking, for heating and, in war, as a weapon."
+          }
+        },
+        {
+          "code": "organized-science",
+          "mode": "develops",
+          "description": {
+            "en": "Ladyland owes its power to science as an institution: the Queen's decree founds universities for women, whose rival Lady Principals and their students invent one device after another and remake the whole country on research."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "gender-sexuality",
+          "weight": 3,
+          "note": {
+            "en": "The story inverts purdah: men are shut indoors, mind the babies and cook, while women govern, study and work in the open, and Sara answers each argument for male superiority."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 3,
+          "note": {
+            "en": "Ladyland is offered as a model: sin and crime have ended, work takes two hours a day, and the Queen pursues knowledge rather than conquest and wants to turn the whole country into one grand garden."
+          }
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2,
+          "note": {
+            "en": "Every improvement in Ladyland comes from science: smokeless cooking by solar heat, water drawn from the air, fields tilled by electricity and flying cars that cause no accidents."
+          }
+        },
+        {
+          "code": "war-violence",
+          "weight": 1,
+          "note": {
+            "en": "When a neighbouring king invades and the men's armies are beaten, the women drive his army off with concentrated sunlight, and no one invades again."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1,
+          "note": {
+            "en": "Ladyland's religion is based on love and truth: liars are banished rather than killed, and far more relatives count as sacred kin than in Sultana's world."
+          }
+        }
+      ],
+      "reason": "Added organized-science (develops) as the third novum: the women's universities founded by the Queen and the competing Lady Principals are invented research institutions that drive the plot, producing a programme of many inventions and a society remade by science; environmental-engineering stays as the specific code for the water and sun-heat devices. Questions unchanged."
+    },
+    {
+      "id": "brave-new-world",
+      "changed": false,
+      "reason": "The widened codes the novel touches are already coded (social-engineering for soma, freedom-control, media-consumerism, good-society), and childhood-youth (the conditioning of infants) and human-nature would enter at most at weight 1 in a list already full of six, where they are no stronger than the weight-1 entries they would displace."
+    },
+    {
+      "id": "nineteen-eighty-four",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "Britain, renamed Airstrip One, is a province of Oceania, a one-party superstate permanently at war, ruled by the Party in the name of Big Brother."
+          }
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "The Party controls minds through two-way telescreens, the Thought Police, the daily rewriting of records, ritual hate sessions and Newspeak, a language designed to make dissent unthinkable."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3,
+          "note": {
+            "en": "The Party's total rule, and O'Brien's account of a power sought purely for its own sake, are the core of the novel."
+          }
+        },
+        {
+          "code": "freedom-control",
+          "weight": 3,
+          "note": {
+            "en": "Telescreens, informers and the crime of thought leave no room for a private self, which Winston tries to keep alive in his diary."
+          }
+        },
+        {
+          "code": "memory",
+          "weight": 2,
+          "note": {
+            "en": "Winston's job at the Ministry of Truth is to rewrite the past, and the Party's control of memory is its control of the present."
+          }
+        },
+        {
+          "code": "language-communication",
+          "weight": 2,
+          "note": {
+            "en": "Newspeak, explained in the novel's appendix, is designed to narrow thought by narrowing vocabulary."
+          }
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2,
+          "note": {
+            "en": "Winston and Julia seek out the Brotherhood, a resistance movement that may be an invention of the Party itself."
+          }
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 2,
+          "note": {
+            "en": "The Party's lies and falsified records leave Winston unable to know whether the war, the Brotherhood or even the year are what he is told, and O'Brien's torture aims to make him believe that two and two make five."
+          }
+        }
+      ],
+      "reason": "Added reality-illusion at weight 2, now that the code covers lies and unreliable accounts: the Party's systematic lies, doublethink and O'Brien's demand that Winston reject the evidence of his senses are treated substantially; to stay within six questions the weakest entry, love-desire (weight 1), was dropped. human-nature (O'Brien's claim that men are infinitely malleable) would enter only at weight 1 and was not added."
+    },
+    {
+      "id": "andromeda",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "A future Earth united as a classless communist society, where people choose and change their work freely and collective life is run by councils of specialists."
+          }
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops",
+          "description": {
+            "en": "The Great Ring, a radio network through which Earth and other civilizations of the galaxy exchange science and culture across distances that take centuries to cross."
+          }
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional",
+          "description": {
+            "en": "Slower-than-light starships such as the Tantra carry expeditions to nearby stars on voyages that last years."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3,
+          "note": {
+            "en": "The novel is above all a detailed portrait of a communist utopia: its education, work, art, medicine and ethics."
+          }
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2,
+          "note": {
+            "en": "Science and technology drive the future society, from the Great Ring to the experiment with null-space."
+          }
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2,
+          "note": {
+            "en": "Characters look back on the age of a divided world as humanity's dark past, and the dead planet Zirda shows a civilization destroyed by its own careless experiments."
+          }
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2,
+          "note": {
+            "en": "The landing on the planet of the iron star, the alien disc-ship found there and the signals of the Great Ring are told as adventures of discovery."
+          }
+        },
+        {
+          "code": "love-desire",
+          "weight": 1,
+          "note": {
+            "en": "Love stories, such as Dar Veter's with the historian Veda Kong, run through the novel but stay secondary to its ideas."
+          }
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 1,
+          "note": {
+            "en": "Children are raised from the age of one by the society's schools rather than by their families, and at seventeen they pass into adult life through the Labours of Hercules, a collective upbringing critics count among Yefremov's most contested ideas."
+          }
+        }
+      ],
+      "reason": "Added childhood-youth at weight 1: the collective upbringing of children apart from their families and the Labours of Hercules as the passage to adulthood are a distinct, much-debated part of the utopia's portrait (checked on ru.wikipedia), though not a driver of the plot. The widened technology-progress stays at 2 (rule 5), and organized-science was not added because the councils of specialists are already part of the alternative-society entry."
+    },
+    {
+      "id": "planet-of-the-apes",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "On Soror, a planet of the star Betelgeuse, gorillas, orangutans and chimpanzees run a civilization much like the reader's, with guns, jeeps, laboratories and academies, while humans live as mute animals that are hunted, caged and used in experiments."
+          }
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional",
+          "description": {
+            "en": "A ship travelling close to the speed of light carries three explorers from Earth to Betelgeuse in two years of their own time, while centuries pass at home."
+          }
+        },
+        {
+          "code": "organized-science",
+          "mode": "satirizes",
+          "description": {
+            "en": "The apes' scientific establishment, from the orangutans' academy that repeats received doctrine to the chimpanzees' laboratories and their scientific congress, is drawn as a satire of human science as an institution."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "personhood",
+          "weight": 3,
+          "note": {
+            "en": "Caged as an animal, Ulysse must prove to the apes that he can think and speak, and the novel turns on where the line between human and beast is drawn."
+          }
+        },
+        {
+          "code": "human-nature",
+          "weight": 2,
+          "note": {
+            "en": "Through apes that mirror human institutions and the discovery that Soror's humans sank through mental idleness, the novel satirizes human pride and asks whether humanity's supremacy rests on any merit of its own."
+          }
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2,
+          "note": {
+            "en": "The apes turn out to be humanity's successors on Soror, having risen by imitation while their former masters sank into mental laziness."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 2,
+          "note": {
+            "en": "The apes view humans with the curiosity and contempt that humans show animals, and Ulysse's sympathies are divided between the mute Nova and the chimpanzee scientist Zira."
+          }
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2,
+          "note": {
+            "en": "Ape scientists condition captive humans and experiment on their brains, a mirror of human experiments on animals."
+          }
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2,
+          "note": {
+            "en": "Cornélius's excavation of a buried human city and the memories drawn from a human test subject reveal how a human civilization fell and an ape one replaced it."
+          }
+        }
+      ],
+      "reason": "Added human-nature at weight 2 (the Voltairean satire of human pride, humankind judged from a non-human vantage; 2 rather than 3 by rule 5), keeping personhood at 3 since the proof that Ulysse is a person still fits that code on its own; added organized-science (satirizes) for the apes' academy and laboratories, satirized much as Swift satirizes the Academy of Lagado. terrestrial-intelligence does not apply because the apes are on Soror, and evolution-transcendence, now covering degeneration, stays at 2."
+    },
+    {
+      "id": "roadside-picnic",
+      "changed": false,
+      "reason": "None of the changes applies as defined: the institute that studies the Zone is background to limits-of-knowledge rather than invented organized-science, Monkey's mutation belongs to family-reproduction (parenthood) rather than childhood-youth, and the remarks on human reason in Pilman's dialogue are too slight for human-nature."
+    },
+    {
+      "id": "startide-rising",
+      "changed": false,
+      "reason": "terrestrial-intelligence does not apply because the dolphins and chimpanzee are uplifted (biological-alteration stays) and the Kiqui are native to Kithrup, not Earth; the widened evolution-transcendence is already coded, and the mutiny and command crisis are too slight for heroism-leadership in a list already full."
+    },
+    {
+      "id": "passage-willis",
+      "changed": false,
+      "reason": "extraordinary-invention still fits a single invention (the drug that induces near-death experiences and the scans of it) rather than a programme of organized-science; the widened reality-illusion already covers Mandrake's leading questions at weight 1, which rule 5 keeps; the hospital's bureaucracy is satire of an institution, not state-power."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grass",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardback by Doubleday Foundation, New York, in 1989, with a cover by Oscar Chichoni; the first volume of the loosely linked Arbai (Marjorie Westriding) trilogy.",
+  "firstEdition": { "publisher": "Doubleday Foundation", "place": "New York", "year": 1989 },
+  "authors": [
+    { "id": "sheri-s-tepper", "name": "Sheri S. Tepper", "nameOriginal": null, "born": 1929, "died": 2016, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Best Novel", "year": 1990, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Sheri S. Tepper", "url": "https://www.sfadb.com/Sheri_S_Tepper" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1990, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Sheri S. Tepper", "url": "https://www.sfadb.com/Sheri_S_Tepper" }, "note": "3rd place in the reader poll." }
+  ],
+  "synopsis": "A plague without cure is spreading through human space, ruled by the repressive theocracy Sanctity. Grass, a prairie world whose aristocrats are obsessed with a ritual hunt on native mounts, the Hippae, is the only planet it has spared. Sanctity sends the Westriding-Yrarier family, chosen for their horsemanship and rank, to learn why; Marjorie Westriding Yrarier leads the covert inquiry at a heavy personal cost. She finds that the savage Hippae and the gentle, cultured foxen are two forms of one species, and that the Hippae, who once destroyed an earlier alien people with this disease, mean to destroy humanity the same way. The scheme comes out only when the Hippae's acts drive the humans into open war against them.",
+  "readings": "SFE calls Grass 'the vivid ecological mystery' that opens a loosely linked trilogy set after a galaxy-wide pandemic, whose antagonists are those who harm nature, religious fundamentalists and men in general; describing the books by their villains, it adds, 'somewhat distorts the ease and glow of these books' telling'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Tepper, Sheri S\"", "url": "https://sf-encyclopedia.com/entry/tepper_sheri_s" },
+    { "label": "Wikipedia (en), \"Grass (Tepper novel)\"", "url": "https://en.wikipedia.org/wiki/Grass_(Tepper_novel)", "note": "Setup and reception (Gerald Jonas, Beswick, Gomel, Gwyneth Jones); the article gives no ending." },
+    { "label": "Kirkus Reviews, \"Grass\" (1989)", "url": "https://www.kirkusreviews.com/book-reviews/sheri-s-tepper-3/grass", "note": "Used only for the late plot (the two forms of one species, the Hippae's plague scheme, the war), because Wikipedia stops at the setup. Verdict: 'Imaginative and well worked out, but overstuffed, poorly peopled, and too long by half.'" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Grass-sheri-tepper.jpg",
+    "edition": "A later edition, probably the Gollancz SF Masterworks paperback (the infobox gives ISBN 978-1-85798-798-0), cover by Chris Moore",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia; the file page names Chris Moore/Artist Partners as artist but no publisher or year. SFE credits the 1989 Doubleday Foundation hardback cover to Oscar Chichoni, so this is not the first edition. A Commons search found no cover."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year and publisher agree in SFE (Doubleday Foundation, New York, 1989) and Wikipedia (Doubleday, 1989). The three light-record pages give no ending: Wikipedia stops at the setup, so one extra page (the Kirkus review) was read for the later plot; even so, the final resolution (whether a cure is found, Marjorie's fate) is not given, and the synopsis stops at the open war. A coder should treat the outlook as unconfirmed. SFE gives Tepper's dates as 16 July 1929 to 22 October 2016."
+}

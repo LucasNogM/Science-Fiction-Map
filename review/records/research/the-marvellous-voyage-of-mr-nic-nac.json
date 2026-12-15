@@ -1,0 +1,31 @@
+{
+  "id": "the-marvellous-voyage-of-mr-nic-nac",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized in the Buenos Aires newspaper El Nacional in twelve weekly instalments from November 1875 to February 1876, under the full title Viaje maravilloso del señor Nic-Nac al planeta Marte, en el que se refieren las prodigiosas aventuras de este señor... Its quick success led to a book edition from the same paper's press.",
+  "firstEdition": { "publisher": "El Nacional", "place": "Buenos Aires", "year": 1876 },
+  "authors": [
+    { "id": "eduardo-ladislao-holmberg", "name": "Eduardo Ladislao Holmberg", "nameOriginal": null, "born": 1852, "died": 1937, "country": "AR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A newspaper frame reports that Nic-Nac has been confined to an asylum for claiming he visited Mars. Guided by the spiritualist Seele, he fasts until his soul leaves his body; a doctor who tries to save him dies of fright and joins him. On Mars, whose geography mirrors Earth's, they reach Theosophopolis, split between gloomy Theopolis and radiant Sophopolis. The Doctor marries a Sophopolite woman in a spiritual union; Nic-Nac and Seele visit the Academy and the satirized capital of the country Aureliana. Returning, they find war: Theopolitans have abducted the bride, a vengeful madman immolates himself to burn Theopolis, and the Great Priest evaporates the friends. Nic-Nac's spirit returns to Earth; the editor protests his confinement.",
+  "readings": "Spanish Wikipedia, following Pablo Crash Solomonoff's study, reads it as a 'spiritualist fantasy' that mixes journalism, oratory and scientific discourse into a fantastic voyage and satirical utopia: through the Martians it mocks Argentine politics, religious hypocrisy and academic life, with Aureliana standing for Argentina and Theosophopolis for Córdoba, and an implied plea for national unity.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Argentina\"", "url": "https://sf-encyclopedia.com/entry/argentina" },
+    { "label": "Spanish Wikipedia, \"Viaje maravilloso del señor Nic-Nac\"", "url": "https://es.wikipedia.org/wiki/Viaje_maravilloso_del_se%C3%B1or_Nic-Nac" },
+    { "label": "Wikimedia Commons, scan of the first edition (Academia Argentina de Letras)", "url": "https://commons.wikimedia.org/wiki/File:Viaje_maravilloso_del_Se%C3%B1or_Nic-Nac_-_Eduardo_L_Holmberg.pdf" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Viaje_maravilloso_del_Se%C3%B1or_Nic-Nac_-_Eduardo_L_Holmberg.pdf",
+    "edition": "Imprenta de El Nacional, Buenos Aires, 1875 or 1876",
+    "isFirstEdition": true,
+    "notes": "A 191-page PDF scan of the whole book from the collection of the Academia Argentina de Letras, public domain. Spanish Wikipedia's infobox shows page 1 and captions it 'Portada de la primera edición'; a still image would have to be extracted from that page. The Commons metadata dates the edition 1875, Spanish Wikipedia dates the book March 1876."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE has no entry for Holmberg (the slug holmberg_eduardo_ladislao returns 404); its Argentina entry calls him 'Edward L Holmberg (1852-1937)' and spells the title 'Nic Nac'. The date of the first book edition is uncertain: Spanish Wikipedia says March 1876, while the Commons file of the first edition carries 1875 (and Wikipedia says the book appeared before the serial ended in February 1876). The serial's exact instalment dates are not given. No SFADB page was consulted, as the work predates all genre awards."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "the-collected-stories-of-philip-k-dick",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published posthumously by Underwood-Miller (Los Angeles, per SFE) in 1987 as a five-volume set not sold separately: Beyond Lies the Wub, Second Variety, The Father-Thing, The Days of Perky Pat and The Little Black Box, introduced by Roger Zelazny, Norman Spinrad, John Brunner, James Tiptree Jr and Thomas M. Disch. Most of the stories had first appeared in magazines from the early 1950s onward.",
+  "firstEdition": { "publisher": "Underwood-Miller", "place": "Los Angeles", "year": 1987 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Collection", "year": 1988, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" }, "note": "3rd place in the reader poll, for 'The Collected Stories of Philip K. Dick, Vols I-V' (Underwood-Miller)." },
+    { "award": "Galaxy Award (China)", "category": "Best Imported Book", "year": 2017, "result": "winner", "source": { "label": "Wikipedia (zh), 银河奖作品列表", "url": "https://zh.wikipedia.org/wiki/银河奖作品列表" }, "note": "29th Galaxy Award, 最佳引进图书奖, to volume 1 of the Chinese edition, 《记忆裂痕：菲利普·迪克短篇小说全集1》, translated by Yu Juanjuan, Sichuan Science and Technology Press. The Chinese 'complete short stories' may not reproduce the Underwood-Miller volume division." },
+    { "award": "Galaxy Award (China)", "category": "Best Imported Book", "year": 2018, "result": "winner", "source": { "label": "Wikipedia (zh), 银河奖作品列表", "url": "https://zh.wikipedia.org/wiki/银河奖作品列表" }, "note": "30th Galaxy Award, 最佳引进图书奖, to volume 4 of the Chinese edition, 《少数派报告：菲利普·迪克短篇小说全集IV》, translated by Hao Xiuyu, Sichuan Science and Technology Press." }
+  ],
+  "synopsis": "A collection, not a single story: 118 short stories, all of Dick's short fiction then known, in five volumes running broadly from his first sales of the early 1950s to his last stories of 1980-81, each volume closing with notes on the stories. The first three and a half volumes cover the prolific early years: 'Beyond Lies the Wub', 'The Variable Man', 'Paycheck' and 'The King of the Elves' (volume I); 'Second Variety', with its self-replicating killer machines, 'Adjustment Team', 'Human Is' and 'Impostor', whose hero learns he is the android bomb he is accused of being (volume II); 'The Father-Thing', 'The Golden Man', 'Upon the Dull Earth' and 'Foster, You're Dead' (volume III). Volume IV gathers 'Autofac', 'The Minority Report', in which a precrime chief is predicted to commit murder, 'The Mold of Yancy' and 'The Days of Perky Pat'. Volume V holds the stories of the 1960s and 1970s: 'We Can Remember It for You Wholesale', 'Faith of Our Fathers', 'The Electric Ant', whose hero discovers he is a machine and cuts his reality tape, 'A Little Something for Us Tempunauts', 'The Pre-Persons' and 'Rautavaara's Case'. Five stories are left out, three of them because they grew into novels.",
+  "readings": "The SFE entry calls the set 'definitive' and notes that most of the short fiction was written within a decade of the start of Dick's career: 'ironic and idiosyncratic short stories' in which the early Dick 'often lost control of his material in ideative mazes' but, when he found the tale within his grasp, 'was brilliantly inventive', reaching 'imaginative realms which no other writer of sf had reached'. The theme that runs through all his work is the clash between levels of reality, 'a world of appearances imposed upon characters', together with paranoia about manipulations of consensual reality and sympathy for 'small, ordinary people trapped in difficult existential circumstances'. SFE calls him 'the funniest sf writer of his time, and perhaps the most terrifying'. The stories are mostly alarmed about simulacra, war machines and state or corporate control of perception, with an ironic rather than hopeful horizon.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia (en), \"The Collected Stories of Philip K. Dick\"", "url": "https://en.wikipedia.org/wiki/The_Collected_Stories_of_Philip_K._Dick", "note": "Edition details (limited and trade states), introductions, full contents of the five volumes and the five stories left out." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Collected_stories_of_philip_k_dick.jpg",
+    "edition": "Underwood-Miller, Los Angeles, 1987 (one of the limited-edition states)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned in the article 'One of the limited edition releases'; the file page does not say which volume, state or slipcase is shown and names no artist. The Underwood-Miller set of 1987 is the first edition. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Underwood/Miller, Los Angeles, 1987, five volumes) and Wikipedia (Underwood-Miller, 1987); Wikipedia gives no place, so Los Angeles rests on SFE alone. The Galaxy Award entries are prizes to volumes of the Chinese translation (best imported book), not to the English set; a reviewer should decide whether they count as the work's awards. The set contains several stories that have their own corpus records (\"Second Variety\", \"The Minority Report\", \"We Can Remember It for You Wholesale\"); containment is not a relation type, so no lead is recorded. The synopsis's one-line descriptions of individual stories follow common knowledge of those stories rather than the two sources, which list titles only."
+}

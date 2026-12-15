@@ -1,0 +1,189 @@
+{
+  "id": "anthem",
+  "titles": {
+    "main": "Anthem",
+    "pt": "Cântico",
+    "es": "Himno"
+  },
+  "authors": [
+    "ayn-rand"
+  ],
+  "year": 1938,
+  "format": "novella",
+  "language": "en",
+  "country": "GB",
+  "traditions": [
+    "anglophone"
+  ],
+  "subgenres": [
+    {
+      "id": "dystopia",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Anthem (novella)",
+        "url": "https://en.wikipedia.org/wiki/Anthem_(novella)",
+        "note": "\"a dystopian fiction novella\"; Category: Dystopian novels"
+      }
+    },
+    {
+      "id": "apocalyptic",
+      "evidence": "inferred",
+      "reason": "The collectivist tyranny rules a world sunk into a new Dark Age after the fall of the 'Unmentionable Times', whose ruins and lost technology the hero rediscovers (Wikipedia files it under 'Works about societal collapse')."
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 1,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 2,
+    "innovation": 1,
+    "traditionStanding": 1,
+    "justification": {
+      "en": "Retro Hugo novella finalist (2014), Prometheus Hall of Fame (counts 1), Anatomy of Wonder alone: acclaim 1. Over 3.5 million copies, stagings (1991, 2013), graphic novels, and Rush's 2112: reach 2. SFE 'Dystopias' cites it as an example of 'anti-socialist dystopias', with Le Queux and Hazlitt: representativeness 2.",
+      "es": "Finalista del Retro Hugo a la mejor novela corta (2014), Prometheus Hall of Fame (cuenta como 1), solo Anatomy of Wonder: reconocimiento 1. Más de 3,5 millones de ejemplares, puestas en escena (1991, 2013), novelas gráficas y 2112, de Rush: alcance 2. La entrada “Dystopias” de la SFE la cita como ejemplo de “distopías antisocialistas”, junto con Le Queux y Hazlitt: representatividad 2.",
+      "esFrom": "a9ab16be",
+      "pt": "Finalista do Retro Hugo de melhor novela (2014), Prometheus Hall of Fame (conta 1), apenas Anatomy of Wonder: reconhecimento 1. Mais de 3,5 milhões de exemplares, montagens teatrais (1991, 2013), romances gráficos e 2112, do Rush: alcance 2. O verbete “Dystopias” da SFE o cita como exemplo de “distopias antissocialistas”, com Le Queux e Hazlitt: representatividade 2.",
+      "ptFrom": "a9ab16be"
+    },
+    "sources": [
+      {
+        "label": "SFADB, Ayn Rand",
+        "url": "https://www.sfadb.com/Ayn_Rand",
+        "note": "Retro Hugo 2014 novella nomination; Prometheus Hall of Fame 1987"
+      },
+      {
+        "label": "Classics of Science Fiction citation database (csfquery)",
+        "url": "https://csfquery.com/SearchResult?person=&title=Anthem&yrbegin=1930&yrend=1950&mincite=1&category=book&13=Search",
+        "note": "cites Anatomy of Wonder 3rd ed."
+      },
+      {
+        "label": "Wikipedia, \"Anthem (novella)\"",
+        "url": "https://en.wikipedia.org/wiki/Anthem_(novella)"
+      },
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Dystopias\"",
+        "url": "https://sf-encyclopedia.com/entry/dystopias",
+        "note": "Listed among examples of anti-socialist dystopias."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "alternative-society",
+      "mode": "develops",
+      "description": {
+        "en": "A future collectivist society has abolished individuality: people bear names like Equality 7-2521, the word 'I' is unknown, and the World Council of Scholars condemns a discovery made alone and wants it destroyed.",
+        "es": "Una sociedad colectivista del futuro ha abolido la individualidad: las personas llevan nombres como Igualdad 7-2521, la palabra “yo” es desconocida, y el Consejo Mundial de Eruditos condena un descubrimiento hecho en solitario y quiere destruirlo.",
+        "esFrom": "b40f8e41",
+        "pt": "Uma sociedade coletivista do futuro aboliu a individualidade: as pessoas têm nomes como Igualdade 7-2521, a palavra “eu” é desconhecida, e o Conselho Mundial dos Eruditos condena uma descoberta feita a sós e quer destruí-la.",
+        "ptFrom": "b40f8e41"
+      }
+    },
+    {
+      "code": "post-collapse",
+      "mode": "conventional",
+      "description": {
+        "en": "In the SFE's reading the collectivist order grew up after a catastrophic war, in a world that has lost the electricity Equality rediscovers, while a house of the distant past in the mountains still holds the book in which he finds the word 'I'.",
+        "es": "Según la lectura de la SFE, el orden colectivista surgió después de una guerra catastrófica, en un mundo que ha perdido la electricidad que Igualdad redescubre, mientras que una casa del pasado lejano, en las montañas, aún guarda el libro en el que él encuentra la palabra “yo”.",
+        "esFrom": "7b5b764e",
+        "pt": "Na leitura da SFE, a ordem coletivista surgiu depois de uma guerra catastrófica, num mundo que perdeu a eletricidade que Igualdade redescobre, enquanto uma casa do passado distante, nas montanhas, ainda guarda o livro em que ele encontra a palavra “eu”.",
+        "ptFrom": "7b5b764e"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "freedom-control",
+      "weight": 3
+    },
+    {
+      "code": "identity",
+      "weight": 2
+    },
+    {
+      "code": "state-power",
+      "weight": 2
+    },
+    {
+      "code": "language-communication",
+      "weight": 2
+    },
+    {
+      "code": "technology-progress",
+      "weight": 2
+    },
+    {
+      "code": "love-desire",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": -2,
+    "novum": -2,
+    "horizon": 1,
+    "ambivalent": false,
+    "note": {
+      "en": "The collectivist society that stamps out the very notion of the self is a systematic dystopia (-2), presented as the threat the novel exists to oppose (-2). The hero escapes with Liberty, reclaims the word 'I', takes the name Prometheus and, with a child on the way, plans a future that will restore the individual, a hope won at the cost of exile (+1).",
+      "es": "La sociedad colectivista que aplasta la noción misma del yo es una distopía sistemática (-2), presentada como la amenaza a la que la novela existe para oponerse (-2). El héroe escapa con Libertad, recupera la palabra “yo”, adopta el nombre de Prometeo y, con un hijo en camino, planea un futuro que restaurará al individuo, una esperanza ganada al precio del exilio (+1).",
+      "esFrom": "482b5008",
+      "pt": "A sociedade coletivista que extingue a própria noção do eu é uma distopia sistemática (-2), apresentada como a ameaça que o romance existe para combater (-2). O herói foge com Liberdade, recupera a palavra “eu”, adota o nome de Prometeu e, com um filho a caminho, planeja um futuro que restaurará o indivíduo, uma esperança conquistada ao preço do exílio (+1).",
+      "ptFrom": "482b5008"
+    }
+  },
+  "awards": [
+    {
+      "award": "Prometheus Award",
+      "category": "Hall of Fame",
+      "year": 1987,
+      "result": "winner"
+    },
+    {
+      "award": "Retro Hugo Award",
+      "category": "Novella",
+      "year": 2014,
+      "result": "finalist"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "Cassell",
+      "place": {
+        "en": "London",
+        "es": "Londres",
+        "esFrom": "ecc0e7dc",
+        "pt": "Londres",
+        "ptFrom": "ecc0e7dc"
+      },
+      "year": 1938
+    },
+    "firstEdition": true,
+    "license": "public-domain",
+    "source": {
+      "label": "commons.wikimedia.org, \"Anthem book cover.jpg\"",
+      "url": "https://commons.wikimedia.org/wiki/File:Anthem_book_cover.jpg"
+    },
+    "credit": {
+      "en": "The original uploader was GrahamHardy at English Wikipedia.",
+      "es": "Subido originalmente por GrahamHardy en la Wikipedia en inglés.",
+      "esFrom": "e6192b62",
+      "pt": "Enviado originalmente por GrahamHardy na Wikipédia em inglês.",
+      "ptFrom": "e6192b62"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "The SFE and Wikipedia agree on Cassell, London, 1938. They differ on the 1946 Pamphleteers text: the SFE calls it a 'cut version', Wikipedia says Rand reworked it; Wikipedia also calls a 1953 Caxton Press edition the 'first U.S. edition', against its own 1946 date. The SFE's birth name is 'Alyssa Zinovievna Rozenbaum' (St Petersburg, 1905; died New York, 1982); nameOriginal is left null, as in the Atlas Shrugged record, because she published under the Latin-script name. Country US for Rand, as in that record, though the work was first published in Britain. The last sentence of readings is a gloss on the SFE's classing of the book, not the SFE's words. Not recorded in a light record: Wikipedia's comparison with Zamyatin's We (influence speculated, little evidence) and Silverberg's A Time of Changes (1971)."
+  }
+}

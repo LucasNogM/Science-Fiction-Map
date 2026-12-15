@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-shockwave-rider",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "originates"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped technology-progress (A); kept good-society (A, C); kept alienation (B, C); dropped inequality-class (B)"
+    }
+  ]
+}

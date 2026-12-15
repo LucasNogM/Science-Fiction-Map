@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Science Fiction Map · logo options</title>
+<style>
+  @font-face { font-family: Poppins; font-weight: 400; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/poppins-400.woff"); }
+  @font-face { font-family: Poppins; font-weight: 700; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/poppins-700.woff"); }
+  @font-face { font-family: Barlow; font-weight: 700; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/barlow-semi-condensed-700.woff"); }
+  @font-face { font-family: Literata; font-weight: 400 600; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/literata-400-600.woff"); }
+  @font-face { font-family: Literata; font-style: italic; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/literata-400i.woff"); }
+  :root { --ground: #121a23; --ground2: #18212c; --ground3: #1f2a36; --bar: #07090c; --ink: #e8edf2; --ink2: #b3bfcb; --ink3: #8d9aa8; --paper: #ece3d0; --accent: #5ec4c0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1920px; background: var(--ground); color: var(--ink); font: 14px/1.4 Poppins, sans-serif; padding: 40px; }
+  header { display: flex; align-items: baseline; gap: 24px; margin-bottom: 28px; }
+  header h1 { font: 400 26px/1 Poppins; letter-spacing: 0.24em; text-transform: uppercase; }
+  header h1 b { font-weight: 700; }
+  header p { font: 15px/1.4 Poppins; color: var(--ink3); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .tile { background: var(--ground2); border: 1px solid rgba(232, 237, 242, 0.14); border-radius: 8px; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; height: 340px; }
+  .lab { padding: 16px 20px 0; }
+  .lab b { font: 700 14px/1 Barlow, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); }
+  .lab b i { font-style: normal; color: var(--accent); margin-right: 8px; }
+  .lab p { font-size: 12.5px; color: var(--ink3); margin-top: 6px; line-height: 1.35; }
+  .stage { display: flex; align-items: center; justify-content: center; gap: 36px; }
+  .favs { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+  .favs span { display: grid; place-items: center; background: var(--bar); border-radius: 4px; }
+  .bar { background: var(--bar); height: 52px; display: flex; align-items: center; gap: 12px; padding: 0 20px; }
+  .bar .wm { font: 400 12px/1 Poppins; letter-spacing: 0.3em; text-transform: uppercase; white-space: nowrap; }
+  .bar .wm b { font-weight: 700; }
+  svg { display: block; overflow: visible; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Science fiction <b>map</b></h1>
+  <p>Logo options: each mark large, beside the name as the header would carry it, and as a favicon at 32 and 16 px.</p>
+</header>
+<div class="grid" id="grid"></div>
+<script>
+const INK = "#e8edf2", PAPER = "#ece3d0", TEAL = "#5ec4c0", G2 = "#18212c", G3 = "#1f2a36", BAR = "#07090c";
+const GROUPS = ["#3d8fe0", "#2bb98f", "#e69f00", "#d88fc0", "#e8603c", "#f0e442", "#c4cad0"];
+const r1 = (v) => Math.round(v * 10) / 10;
+const pol = (cx, cy, r, a) => [r1(cx + r * Math.cos(a)), r1(cy + r * Math.sin(a))];
+const star = (cx, cy, R, r, n = 5, rot = -Math.PI / 2) => {
+  const p = [];
+  for (let i = 0; i < 2 * n; i++) p.push(pol(cx, cy, i % 2 ? r : R, rot + (i * Math.PI) / n).join(","));
+  return `<polygon points="${p.join(" ")}" fill="${PAPER}"/>`;
+};
+// A ringed planet: the back of the ring, the planet, then the front of the ring over it.
+const ringed = (cx, cy, pr, rx, ry, rot, planet, ring, w, dots = []) => `
+  <g transform="rotate(${rot} ${cx} ${cy})">
+    <path d="M${cx - rx} ${cy}A${rx} ${ry} 0 0 1 ${cx + rx} ${cy}" fill="none" stroke="${ring}" stroke-width="${w}" opacity=".55"/>
+  </g>
+  <circle cx="${cx}" cy="${cy}" r="${pr}" fill="${planet}"/>
+  <g transform="rotate(${rot} ${cx} ${cy})">
+    <path d="M${cx + rx} ${cy}A${rx} ${ry} 0 0 1 ${cx - rx} ${cy}" fill="none" stroke="${ring}" stroke-width="${w}" stroke-linecap="round"/>
+    ${dots.map(([t, c]) => `<circle cx="${r1(cx + rx * Math.cos(t))}" cy="${r1(cy + ry * Math.sin(t))}" r="4.2" fill="${c}" stroke="${G2}" stroke-width="1.5"/>`).join("")}
+  </g>`;
+
+const MARKS = [
+  ["Constellation", "The works as stars, their relations as the lines of a constellation; the novum is the bright one.", () => {
+    const P = [[16, 72], [33, 47], [52, 60], [66, 28], [86, 40], [76, 78]];
+    const L = [[0, 1], [1, 2], [2, 3], [3, 4], [2, 5]];
+    return L.map(([a, b]) => `<line x1="${P[a][0]}" y1="${P[a][1]}" x2="${P[b][0]}" y2="${P[b][1]}" stroke="${INK}" stroke-opacity=".55" stroke-width="2.2"/>`).join("") +
+      P.map(([x, y], i) => (i === 3 ? `<circle cx="${x}" cy="${y}" r="13" fill="none" stroke="${PAPER}" stroke-opacity=".35" stroke-width="2"/><circle cx="${x}" cy="${y}" r="7.5" fill="${PAPER}"/>` : `<circle cx="${x}" cy="${y}" r="4.5" fill="${INK}"/>`)).join("");
+  }],
+  ["Arc", "The timeline in one stroke: works on their years, two of them joined by the arc of a relation.", () =>
+    `<path d="M8 82H92" stroke="${INK}" stroke-opacity=".45" stroke-width="2.2"/>` +
+    [[18, 72], [42, 74], [56, 68], [82, 72], [48, 62], [64, 76]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.6" fill="${INK}" fill-opacity=".75"/>`).join("") +
+    `<path d="M28 66Q50 -2 72 60" fill="none" stroke="${PAPER}" stroke-width="3.4" stroke-linecap="round"/><circle cx="28" cy="66" r="6.5" fill="${PAPER}"/><circle cx="72" cy="60" r="6.5" fill="${PAPER}"/>`],
+  ["Ringed planet", "A planet whose ring is the timeline, the works on it in the colours of their ideas.", () =>
+    ringed(50, 50, 21, 44, 13, -18, PAPER, INK, 3, [[0.35, GROUPS[0]], [0.95, GROUPS[2]], [1.6, GROUPS[4]], [2.3, GROUPS[1]], [2.85, GROUPS[3]]])],
+  ["Pin", "A map's pin whose head is a ringed world: a place on a map of other worlds.", () =>
+    `<path d="M50 94C35 70 22 58 22 40A28 28 0 1 1 78 40C78 58 65 70 50 94Z" fill="${PAPER}"/>` +
+    ringed(50, 40, 10, 21, 6.5, -20, "#121a23", "#121a23", 3)],
+  ["River", "The theme river as a world: the seven novum groups in bands, stacked across a sphere.", () => {
+    let s = `<defs><clipPath id="rv"><circle cx="50" cy="50" r="42"/></clipPath></defs><g clip-path="url(#rv)">`;
+    const edge = (k) => Array.from({ length: 21 }, (_, i) => { const x = i * 5; return [x, 6 + k * 13 + 4.5 * Math.sin((x / 100) * 2 * Math.PI + k * 0.9)]; });
+    for (let k = 0; k < 7; k++) {
+      const a = edge(k), b = edge(k + 1).reverse();
+      s += `<path d="M${a.map((p) => p.map(r1).join(" ")).join("L")}L${b.map((p) => p.map(r1).join(" ")).join("L")}Z" fill="${GROUPS[k]}"/>`;
+    }
+    return s + `</g><circle cx="50" cy="50" r="42" fill="none" stroke="${G2}" stroke-width="2"/>`;
+  }],
+  ["Compass nova", "A compass rose that is also a nova: the novum as the point the map is drawn from.", () =>
+    `<circle cx="50" cy="50" r="33" fill="none" stroke="${TEAL}" stroke-width="2" stroke-dasharray="1.5 5" stroke-linecap="round"/>` +
+    `<g transform="rotate(45 50 50)"><polygon points="50,24 54,46 76,50 54,54 50,76 46,54 24,50 46,46" fill="${INK}" fill-opacity=".5"/></g>` +
+    `<polygon points="50,6 56,44 94,50 56,56 50,94 44,56 6,50 44,44" fill="${PAPER}"/><circle cx="50" cy="50" r="5" fill="${G2}"/>`],
+  ["Folded map", "A folded map with a dotted route across it to a star: the way through the genre.", () =>
+    `<polygon points="10,24 37,15 37,79 10,88" fill="${G3}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>` +
+    `<polygon points="37,15 63,24 63,88 37,79" fill="#2a3746" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>` +
+    `<polygon points="63,24 90,15 90,79 63,88" fill="${G3}" stroke="${INK}" stroke-width="2.2" stroke-linejoin="round"/>` +
+    `<path d="M19 72C30 62 40 68 47 54S64 38 76 34" fill="none" stroke="${PAPER}" stroke-width="3" stroke-dasharray="0.5 6" stroke-linecap="round"/><circle cx="19" cy="72" r="3.5" fill="${INK}"/>` +
+    star(78, 33, 10, 4.2)],
+  ["Contours", "A world drawn as a topographic map, its contour lines closing on one point.", () =>
+    `<defs><clipPath id="ct"><circle cx="50" cy="50" r="42"/></clipPath></defs><g clip-path="url(#ct)" fill="none" stroke="${INK}" stroke-width="2" stroke-opacity=".7">` +
+    [[9, 6], [18, 13], [28, 21], [39, 30], [51, 40], [64, 51]].map(([rx, ry], i) => `<ellipse cx="${60 - i * 1.5}" cy="${40 + i * 1.2}" rx="${rx}" ry="${ry}" transform="rotate(${-25 + i * 4} 60 40)"/>`).join("") +
+    `</g><circle cx="50" cy="50" r="42" fill="none" stroke="${INK}" stroke-width="2.6"/><circle cx="60" cy="40" r="3.6" fill="${PAPER}"/>`],
+  ["Galaxy", "The corpus as a spiral galaxy: the works as stars, the oldest at the core.", () => {
+    let s = "";
+    for (const arm of [0, Math.PI]) for (let i = 0; i < 26; i++) {
+      const a = arm + i * 0.36, r = 5 + i * 1.6;
+      const [x, y] = [50 + r * Math.cos(a), 50 + r * Math.sin(a) * 0.8];
+      s += `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(1.4 + i * 0.09)}" fill="${INK}" fill-opacity="${r1(1 - i * 0.025)}"/>`;
+    }
+    return s + `<circle cx="50" cy="50" r="7" fill="${PAPER}"/>`;
+  }],
+  ["Monogram", "SF in the serif of the page's texts, crossed by an orbit.", () =>
+    `<circle cx="50" cy="50" r="42" fill="none" stroke="${INK}" stroke-width="2.4"/>` +
+    `<text x="50" y="63" text-anchor="middle" font-family="Literata" font-style="italic" font-weight="400" font-size="40" fill="${PAPER}">SF</text>` +
+    `<ellipse cx="50" cy="50" rx="50" ry="13" transform="rotate(-24 50 50)" fill="none" stroke="${TEAL}" stroke-width="2.2"/>`],
+  ["M of works", "The M of map traced through five works, each in the colour of its idea.", () => {
+    const P = [[14, 78], [30, 24], [50, 60], [70, 24], [86, 78]];
+    return `<polyline points="${P.map((p) => p.join(",")).join(" ")}" fill="none" stroke="${INK}" stroke-width="3.2" stroke-linejoin="round" stroke-opacity=".8"/>` + P.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="7" fill="${GROUPS[i]}" stroke="${G2}" stroke-width="2"/>`).join("");
+  }],
+  ["Matrix", "The gaps' triangle of pairs as a staircase, one meeting lit.", () => {
+    let s = "";
+    for (let i = 0; i < 5; i++) for (let j = 0; j <= i; j++) {
+      const on = i === 4 && j === 2;
+      s += `<rect x="${10 + j * 16.5}" y="${10 + i * 16.5}" width="14" height="14" rx="2" fill="${on ? PAPER : INK}" fill-opacity="${on ? 1 : [0.25, 0.6, 0.15, 0.42][(i + j) % 4]}"/>`;
+    }
+    return s;
+  }],
+  ["Novum", "The novum as a burst: rays of every length in the colours of the seven groups.", () => {
+    let s = "";
+    const L = [30, 18, 26, 14, 34, 20, 24, 16, 30, 13, 22, 28, 17, 25];
+    L.forEach((l, i) => {
+      const a = (i / L.length) * 2 * Math.PI - Math.PI / 2;
+      const [x1, y1] = pol(50, 50, 13, a), [x2, y2] = pol(50, 50, 13 + l, a);
+      s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${GROUPS[i % 7]}" stroke-width="4.2" stroke-linecap="round"/>`;
+    });
+    return s + `<circle cx="50" cy="50" r="8" fill="${PAPER}"/>`;
+  }],
+  ["Orbits", "Three orbits and a lineage across them: an idea carried from one work to the next.", () => {
+    const D = [[13, -0.9], [26, -0.55], [39, -0.25]].map(([r, a]) => pol(50, 54, r, a));
+    return [13, 26, 39].map((r) => `<circle cx="50" cy="54" r="${r}" fill="none" stroke="${INK}" stroke-opacity=".4" stroke-width="1.8"/>`).join("") +
+      `<path d="M50 54L${D.map((p) => p.join(" ")).join("L")}" fill="none" stroke="${PAPER}" stroke-width="2.4"/>` +
+      `<circle cx="50" cy="54" r="6" fill="${INK}"/>` + D.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${4 + i}" fill="${PAPER}"/>`).join("");
+  }],
+  ["Gravity well", "A warped grid falling to a point: what pulls the genre's ideas together.", () =>
+    Array.from({ length: 6 }, (_, k) => `<ellipse cx="50" cy="${24 + k * 9.5}" rx="${44 - k * 7.6}" ry="${11 - k * 1.5}" fill="none" stroke="${INK}" stroke-opacity="${r1(0.85 - k * 0.1)}" stroke-width="2"/>`).join("") +
+    `<path d="M6 24C20 40 40 60 50 80M94 24C80 40 60 60 50 80" fill="none" stroke="${INK}" stroke-opacity=".3" stroke-width="1.6"/><circle cx="50" cy="80" r="5" fill="${PAPER}"/>`],
+  ["Open book", "An open book with a star rising from it: literature first, then the speculation.", () =>
+    `<path d="M50 84C40 77 24 76 10 80V38C24 34 40 35 50 42Z" fill="${G3}" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>` +
+    `<path d="M50 84C60 77 76 76 90 80V38C76 34 60 35 50 42Z" fill="${G3}" stroke="${INK}" stroke-width="2.4" stroke-linejoin="round"/>` +
+    `<path d="M18 50C28 47 38 48 44 51M18 60C28 57 38 58 44 61M56 51C62 48 72 47 82 50M56 61C62 58 72 57 82 60" stroke="${INK}" stroke-opacity=".45" stroke-width="1.6" fill="none"/>` +
+    `<polygon points="50,4 54,16 66,20 54,24 50,36 46,24 34,20 46,16" fill="${PAPER}"/>`],
+];
+
+const svg = (inner, size) => `<svg width="${size}" height="${size}" viewBox="0 0 100 100">${inner}</svg>`;
+const grid = document.getElementById("grid");
+MARKS.forEach(([name, why, draw], i) => {
+  const inner = draw();
+  const n = String(i + 1).padStart(2, "0");
+  grid.insertAdjacentHTML("beforeend", `
+    <div class="tile">
+      <div class="lab"><b><i>${n}</i>${name}</b><p>${why}</p></div>
+      <div class="stage">
+        ${svg(inner, 132)}
+        <div class="favs"><span style="width:44px;height:44px">${svg(inner, 32)}</span><span style="width:26px;height:26px">${svg(inner, 16)}</span></div>
+      </div>
+      <div class="bar">${svg(inner, 28)}<span class="wm">Science fiction <b>map</b></span></div>
+    </div>`);
+});
+document.body.dataset.ready = "1";
+</script>
+</body>
+</html>

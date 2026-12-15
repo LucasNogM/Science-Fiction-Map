@@ -1,0 +1,42 @@
+{
+  "id": "double-star",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in three parts in Astounding Science Fiction, February to April 1956, under the same title. Doubleday published the book later in 1956.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1956 },
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1956, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" } }
+  ],
+  "synopsis": "In a future Solar System with colonies on the Moon, Mars, Venus and Jupiter's moons, governed by a parliamentary empire under a constitutional monarch, the out-of-work actor Lawrence Smith, 'The Great Lorenzo', is hired by a spaceman for an impersonation. Only on the way to Mars does he learn that he is to play John Joseph Bonforte, leader of the Expansionist coalition, whose politics he despises: Bonforte has been kidnapped by his opponents, and his absence would wreck a Martian ceremony that is to adopt him into a nest. Lorenzo carries off the ceremony; Bonforte is recovered but left drugged and ill, so the act continues. When the government falls, Lorenzo, helped by Bonforte's staff and his 'Farley file' of acquaintances, becomes acting Prime Minister and campaigns on Bonforte's cause, including citizenship and votes for the Martians, losing his own prejudice against them as he grows into the role. Bonforte dies on the night of the election victory, and Lorenzo takes his place for good. A coda twenty-five years later shows him still Prime Minister, married to Bonforte's secretary Penny, having lived out Bonforte's ideals.",
+  "readings": "The SFE calls it 'probably his best adult novel of the 1950s', the story of 'a failed actor who impersonates a galactic politician', and files it under Identity and Ruritania, naming it one of the 'clear reworkings of the plot of The Prisoner of Zenda'. James Blish thought Lorenzo 'the only first-person narrator Heinlein has created who is a living, completely independent human being'; Floyd C. Gale praised Heinlein's skill with 'one of the oldest plots in any literature', while Anthony Boucher found only 'an agreeably entertaining light novel'. The book treats a role assumed out of necessity as transforming the self, and is optimistic about representative politics: a vain, bigoted actor becomes a statesman, and the extension of rights to the Martians is presented as right and achievable.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ruritania\"", "url": "https://sf-encyclopedia.com/entry/ruritania" },
+    { "label": "Wikipedia, Double Star", "url": "https://en.wikipedia.org/wiki/Double_Star" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Double_Star_(1956)_front_cover,_first_edition.jpg",
+    "edition": "Doubleday, Garden City, New York, 1956 (dust jacket by Mel Hunter)",
+    "isFirstEdition": true,
+    "notes": "Commons file, public domain in the US (jacket published without a copyright notice), 959 x 1194 px; a crop of the full dust-jacket file on Commons, sourced from a Heritage Auctions listing. Shown in the Wikipedia infobox as 'First edition cover'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Prisoner of Zenda (Anthony Hope, 1894)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Robert A Heinlein's Double Star ... are clear reworkings of the plot of The Prisoner of Zenda",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Ruritania\"", "url": "https://sf-encyclopedia.com/entry/ruritania", "note": "The same sentence names Edmond Hamilton's The Star Kings; Wikipedia lists The Prisoner of Zenda only under 'See also'. Not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Serial (Astounding, February-April 1956) and the Doubleday 1956 edition agree in the SFE and Wikipedia. sfadb dates the Hugo 1956, the year of the New York Worldcon that presented it; the Wikipedia fetch mentioned a 1957 presentation, which looks like an error. The Library of America (2012) selection and other canonical lists are reference lists, not awards. The Martian adoption ceremony as the reason for the impersonation follows the novel as commonly summarized; Wikipedia's summary says only that rivals seized Bonforte and his staff needed a stand-in."
+}

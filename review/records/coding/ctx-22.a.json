@@ -1,0 +1,201 @@
+{
+  "coder": "ctx-22 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "atlas",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with the fabulation boundary: an Oulipian fable whose only science-fictional device is the frame of future scholars reconstructing the vanished city of Victoria from surviving maps and documents; artifacts-megastructures (relics of a vanished city) is the nearest code, and the mode is satirizes because the SFE reads the book as a lampoon of the pedantic reconstructors and outside commentators. Society kept at 0 rather than -1 (colonial Hong Kong is lampooned, not shown as a broken order); there is no narrative ending beyond the failure of the reconstruction, so horizon 0, though the vanishing of the city could support -1."
+    },
+    {
+      "id": "morning-star-of-lingao",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Time travel is a wormhole device, but the work, called an 'encyclopedia of time travel', works out in exhaustive technical detail how moderns would industrialize the late Ming, hence develops; the divergent history of the Aosong regime is the second code. Society and novum at +1 rather than +2: the readings call it an enthusiastic Industrial Party fantasy of modernization, but the elders' privileges over natives and bought women are visible (Huo Ju's critique of the 'maid revolution'). The novel is unfinished and has no ending, so horizon 0."
+    },
+    {
+      "id": "subway",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources are thin: the SFE gives only a Kafkaesque dystopia of the Beijing metro, a showpiece of modernity turned into a site of ruin where China futilely chases the West; reader comments mention a passenger who vanishes after the last train, a train that never stops, tunnels and mutated creatures, and a critic links the cycle to human degeneration and Social Darwinism, which is the basis for biological-alteration and evolution-transcendence. Society -2 follows the SFE's 'dystopia'; novum kept at -1 because the individual stories could not be checked; the ending of the cycle is not given in any source, so horizon 0 although the SFE calls Han's work decidedly pessimistic."
+    },
+    {
+      "id": "the-southern-land-known",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Australians are a hermaphrodite people (biological-alteration includes humans whose biology differs in sex) living a rational utopia in the unknown southern continent; human-nature because they judge single-sexed humanity as incomplete. Society +1: better than Europe in reason, property and peace, with visible costs in its flat faith, its contempt for humans and its merciless massacre of the Fondins; the book could be read as an ambiguous utopia, but I did not mark it ambivalent. Horizon 0: Sadeur is banished and dies in Europe, the utopia neither falls nor spreads."
+    },
+    {
+      "id": "uchronie",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than originates: the work named the genre ('uchronie') but Geoffroy's Napoléon apocryphe (1836) already gave alternate history its form, and the corpus scores innovation 2. Determinism-free-will rests on Renouvier's philosophy as a critique of determinism that makes human will the cause of progress (Montpellier university leaflet seen in a search excerpt; the SFE speaks instead of uchronia as a secular tool for examining the past). Society, novum and horizon +1: Christianity is kept at bay and Europe reaches a relative secular peace by the 1500s, with setbacks, and the SFE says readers came away sensing that utopia was conceivable; the closing pages and the book's frame were not described by any source read."
+    },
+    {
+      "id": "the-twentieth-century",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "networks-cyberspace", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A comic panorama of 1950s France; the téléphonoscope, which brings news and theatre into the home, is coded networks-cyberspace (machine-mediated communication), develops because du Maurier's 1878 'telephonoscope' cartoon came first. Society 0: the future France is mocked for its foibles, not shown as oppressive; novum +1 since the SFE calls this Robida's most upbeat portrayal of technology. Horizon +1 rests on an ending reconstructed from chapter titles (marriage plot, honeymoon, the building of a sixth continent); ecology-nature at 1 rests only on the screening's mention of pollution."
+    },
+    {
+      "id": "omega-the-last-days-of-the-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum at -1, not the usual -2 for a catastrophe: the comet is survived and the Sun's death is presented, in a work as much essay as story, as an inevitable natural end contemplated calmly. Society +1 for the far-future utopia of the second part, with the twenty-fifth-century society ordinary. Horizon -1: the Earth freezes and humanity ends, with a faint possibility in the epilogue that looks beyond the death of the planet; the last scenes are not confirmed by the sources read."
+    },
+    {
+      "id": "the-eternal-adam",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Evolution-transcendence for the frame's debate on whether humanity descends from one ancestor and for the survivors' reversion to barbarism; technology-progress because their knowledge proves useless and progress is never kept. Horizon -1 rather than -2 under the conservative rule: the fr Wikipedia calls the story very pessimistic and civilization is caught in endless fall, but it is also reborn, as the zartog's own civilization shows."
+    },
+    {
+      "id": "future-times-three",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Time travel develops: the SFE says it may be the first novel to pose the grandfather paradox, but hedges and notes the pulps had played with it. The year-100,000 humanity split into specialized insect-like forms is coded biological-alteration (divergent evolution of humanity). Society -1 for the glimpsed futures (the devastation of Ravage, the insect society) against an ordinary present; novum and horizon -1 for a 'rather pessimistic' tale whose hero erases himself by killing his ancestor."
+    },
+    {
+      "id": "malevil",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The explosion, 'probably atomic', is the cause and is not dwelt on (conventional); the novel is about rebuilding a community under Emmanuel, who as abbot uses religion to hold it together, against Fulbert's false priesthood and Vilmain's band. Society 0: the post-catastrophe world has tyrannies and raiders, but the community at the centre is neither dystopia nor utopia. Horizon +1: Emmanuel dies and Colin turns tyrant, but Thomas carries on and the SFE stresses the earth bearing fruit again."
+    }
+  ]
+}

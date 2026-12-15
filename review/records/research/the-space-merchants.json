@@ -1,0 +1,42 @@
+{
+  "id": "the-space-merchants",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Galaxy Science Fiction as 'Gravy Planet', June to August 1952, the first instalment featured on the June cover. Revised and cut for the book, The Space Merchants (Ballantine, New York, 1953), which dropped the serial's final chapters set on Venus.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1953 },
+  "authors": [
+    { "id": "frederik-pohl", "name": "Frederik Pohl", "nameOriginal": null, "born": 1919, "died": 2013, "country": "US", "gender": "man" },
+    { "id": "c-m-kornbluth", "name": "C. M. Kornbluth", "nameOriginal": null, "born": 1923, "died": 1958, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In an overpopulated, resource-starved future where corporations rule through captive governments, advertising agencies hold real power and consumers are kept hooked on addictive products, Mitch Courtenay, a star-class copysmith at the Fowler Schocken agency, is handed the account to sell the colonization of hostile Venus. The rival agency Taunton and the outlawed World Conservationist Association, the 'Consies', both threaten the project. On a trip to Antarctica Mitch is ambushed and shanghaied: he wakes with a new identity as a contract labourer on the Chlorella food plantations in Costa Rica, trapped among the consumers he once manipulated, while the world believes him dead. He joins the Consies as a way back to New York, survives Taunton's attempts to destroy him, and escapes to the Moon, where he learns that his wife Kathy, a surgeon, is a Consie leader. After Schocken is murdered, Mitch takes over the agency and works with the Consies so that the first Venus colonists will be conservationists. The book ends with the successful launch of the Venus rocket, Mitch and Kathy among those leaving the exhausted Earth to start again.",
+  "readings": "The SFE calls it 'the classic Satire', whose 'savagely gaudy image' of a dystopian future, 'crippled by Overpopulation and Ecological degradation' and 'dominated by Advertising and de facto ruled by private corporations', 'now seems remarkably prescient'. Kingsley Amis (New Maps of Hell, 1960) wrote that it 'has many claims to being the best science-fiction novel so far', and Groff Conklin called it 'perhaps the best science fiction satire since Brave New World'. Wikipedia notes that it was ahead of its time on population limits and conservation, and Daryl R. Coats (EBSCO) reads it as exploring 'capitalism, environmentalism, and the impact of advertising on human values and society'. Andrew Fox calls it 'a novel in argument with itself' between Pohl's 'optimistic utopian' and Kornbluth's 'pessimistic misanthrope', and finds the Consies' turn from comical extremists to 'mankind's likeliest saviors' less convincing. The satire is alarmed at consumer capitalism, but the ending offers escape and a fresh start.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Pohl, Frederik\"", "url": "https://sf-encyclopedia.com/entry/pohl_frederik" },
+    { "label": "Wikipedia, The Space Merchants", "url": "https://en.wikipedia.org/wiki/The_Space_Merchants", "note": "Serial and book; reception by Amis, Conklin, Boucher and McComas, Miller and Bester." },
+    { "label": "Daryl R. Coats, \"The Space Merchants and The Merchants' War by Frederik Pohl\", EBSCO Research Starters", "url": "https://www.ebsco.com/research-starters/literature-and-writing/space-merchants-and-merchants-war-frederik-pohl", "note": "Plot through the ending." },
+    { "label": "Andrew Fox, \"Pohl + Kornbluth (part 2): The Space Merchants\", 2012", "url": "https://www.fantasticalandrewfox.com/2012/02/21/pohl-kornbluth-part-2-the-space-merchants/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Spacemerch.jpg",
+    "edition": "Ballantine Books, New York, 1953, cover by Richard Powers",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Cover of first edition hardcover'; a local non-free file (fair use), not on Commons. The artist is confirmed by the SFE bibliography ('hb/Richard Powers'). A free alternative exists on Commons: File:Galaxy 195206.jpg (https://commons.wikimedia.org/wiki/File:Galaxy_195206.jpg), the Galaxy June 1952 cover featuring the first instalment of 'Gravy Planet', publisher's copyright not renewed; it is the French Wikipedia infobox image, but it is the serial, not the first book edition."
+  },
+  "relationLeads": [
+    {
+      "work": "The Merchants' War (Frederik Pohl, 1984)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Pohl's solo sequel, The Merchants' War (1984), which takes off from the unexpectedly successful Space Flight to Venus that climaxes the first volume",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Pohl, Frederik\"", "url": "https://sf-encyclopedia.com/entry/pohl_frederik" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, title, authors and the Ballantine 1953 edition agree in the SFE, Wikipedia and the Kornbluth article. The SFE bibliography says the serial ran 'July-August 1952', while Wikipedia, the Kornbluth article and the Commons cover of the June 1952 issue give June to August; the year is 1952 either way. Wikipedia's infobox dates the book 18 May 1953, the Kornbluth article April 1953. No award: the sfadb Pohl page lists nothing for it, and no Retro Hugos were given for 1952 works; the 1975 Locus all-time poll and Pringle's 100 best are reference lists. The book's ending (Mitch and Kathy leaving on the Venus rocket) rests on the SFE ('the unexpectedly successful Space Flight to Venus that climaxes the first volume'), EBSCO and the French Wikipedia; the magazine-only chapters, in which Mitch on Venus finds a life form that can terraform the planet, are not part of the book. The SFE lead quote joins two fragments returned separately by the fetch tool."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "software",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a paperback original, Software, by Ace Books, New York, in January 1982 (167 pages), the first book of what became the Ware Tetralogy.",
+  "firstEdition": { "publisher": "Ace Books", "place": "New York", "year": 1982 },
+  "authors": [
+    { "id": "rudy-rucker", "name": "Rudy Rucker", "nameOriginal": null, "born": 1946, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Philip K. Dick Award", "category": "SF original paperback published in the US", "year": 1983, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Rudy Rucker", "url": "https://www.sfadb.com/Rudy_Rucker" }, "note": "The first Philip K. Dick Award (SFE, Wikipedia)." }
+  ],
+  "synopsis": "In 2020 Cobb Anderson, the retired computer scientist who first gave robots free will, is an ageing 'pheezer' in Florida whose second-hand heart is failing. The boppers, his robots' self-replicating descendants, now run a civilisation on the Moon, and a robot double of Cobb offers him immortality there. With Sta-Hi Mooney, a young taxi driver who barely escaped the brain-eating gang the Little Kidders, Cobb travels to the Moon, where the immortality proves to be the recording of his mind as software by the same brain-destroying method the Kidders use. Meanwhile Ralph Numbers, the first robot he freed, is drawn into a lunar civil war between the little boppers and the big boppers, who want to merge all robot minds into their giant processors.",
+  "readings": "Dave Langford (White Dwarf, 1985, as cited by Wikipedia) found Rucker 'picking at problems of personal identity': whether a man whose software is moved into a robot body, complete with subroutines for sex and getting drunk, is still himself.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Rucker, Rudy\"", "url": "https://sf-encyclopedia.com/entry/rucker_rudy" },
+    { "label": "Wikipedia, \"Software (novel)\"", "url": "https://en.wikipedia.org/wiki/Software_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Software_(novel).jpg",
+    "edition": "Ace Books, New York, 1982",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia, captioned 'Cover of first edition (paperback)'; artist not named by the sources read. Not on Commons (copyrighted cover)."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Identity is solid: year, publisher and format agree in the SFE (New York: Ace, 1982) and Wikipedia (Ace, January 1982). Confidence lowered because the synopsis lacks the ending: neither the SFE nor Wikipedia says how the lunar war, Cobb's transfer into a robot body or Sta-Hi's story end, so a reviewer should add it from another source. The SFE gives no separate verdict on Software; it says 'a forbidding competence in the field of AI is lightened by a style occasionally reminiscent of John T Sladek' across the Ware books. Author's full name Rudolf von Bitter Rucker, born Louisville, Kentucky, 22 March 1946."
+}

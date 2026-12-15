@@ -1,0 +1,50 @@
+{
+  "id": "childhoods-end",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Ballantine Books, New York, in August 1953, in paperback and hardcover at once, the paperback being the primary edition (cover art by Richard Powers). It much expands Clarke's story 'Guardian Angel' (Famous Fantastic Mysteries, April 1950, with an ending rewritten by James Blish; Clarke's own version in New Worlds, winter 1950), which became Part I. Clarke replaced the opening chapter for the Pan edition of 1990.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1953 },
+  "authors": [
+    { "id": "arthur-c-clarke", "name": "Arthur C. Clarke", "nameOriginal": null, "born": 1917, "died": 2008, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" }, "note": "The 1954 Retro Hugo, presented in 2004." },
+    { "award": "Geffen Award", "category": "Translated SF book", "year": 2005, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" }, "note": "sfadb lists it under the category 'sf book'; the Israeli Geffen Award for translated books went to the Hebrew translation." }
+  ],
+  "synopsis": "As the United States and the Soviet Union race for space, vast alien ships appear over the world's cities. The unseen Overlords take charge of human affairs through their Supervisor, Karellen, who speaks only to the UN Secretary-General Stormgren and promises that they will show themselves in fifty years. War, want and cruelty end; when the Overlords finally appear, they look like the devils of human legend. A golden age of peace follows, but creativity and science wither. At a party where an Overlord is studying books on the paranormal, a Ouija board gives the astrophysicist Jan Rodricks the catalogue number of the Overlords' home star, and he stows away on one of their ships. Generations later, children, beginning with the Greggsons', develop clairvoyant and telekinetic powers. Karellen reveals that the Overlords serve the Overmind, a cosmic intelligence, as a 'bridge species' that cannot transcend itself but guides others to it: the children are merging into a group mind, and the human race as it was is ending. No more children are born, and many parents die, some by their own hand. Jan returns to find himself the last man; he stays behind to report as the children, drawing on the planet's energy, dissolve the Earth and join the Overmind, while Karellen's departing ship turns away from the sun.",
+  "readings": "The SFE ranks it with Against the Fall of Night as the books 'still considered by many critics to be his finest': humankind's last children reach Transcendence 'under the tutelage of satanic-seeming aliens', 'eventually to fuse with a cosmic overmind', a fate denied their parents and their tutors. It gives the link between faith and evolutionary ascent its 'most potent literary expression', makes Stapledon's evolutionary perspective 'more palatable and humanly moving', and 'comes close to bringing the tradition of the UK Scientific Romance to its natural climax'. Wikipedia notes that the Overlords' 'apparent utopia' costs humanity its identity and culture, and that the theme of 'transcendent evolution' recurs in the Space Odyssey books. Basil Davenport placed Clarke among writers who use sf as 'the vehicle of philosophic ideas'; Boucher and McComas found it 'an awkward and imperfect book', Aldiss and Wingrove its idea 'rather banal' yet of 'undeniable effect'. Its attitude is elegiac and ambivalent: transcendence is also extinction.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c" },
+    { "label": "Wikipedia, Childhood's End", "url": "https://en.wikipedia.org/wiki/Childhood%27s_End" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ChildhoodsEnd(1stEd).jpg",
+    "edition": "Ballantine Books, New York, 1953 (hardcover dust jacket, art by Richard M. Powers)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 256 x 391 px), described as the '1953 Ballantine Books first edition hardcover', in the category of covers by Richard M. Powers; source an Etsy listing (earlier version from AbeBooks). Not on Commons. The paperback, issued at the same time, was the primary edition; its Powers cover may be the same art. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Mightiest Machine (John W. Campbell, 1934)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Clarke's portrayal of the Overlords as devils was influenced by John W. Campbell's depiction of the devilish Teff-Hellani species in The Mightiest Machine, first serialized in Astounding Stories in 1934",
+      "source": { "label": "Wikipedia, Childhood's End", "url": "https://en.wikipedia.org/wiki/Childhood%27s_End", "note": "Joined from two verbatim fragments returned separately." }
+    },
+    {
+      "work": "Guardian Angel (Arthur C. Clarke, 1950)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "and Childhood's End (April 1950 Famous Fantastic Mysteries as \"Guardian Angel\"; much exp 1953; rev 1990)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c", "note": "The earlier story expanded into the novel; Wikipedia: 'a short story that would eventually become Part I of Childhood's End'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher and year agree in the SFE (Ballantine, New York, 1953) and Wikipedia (Ballantine, August 1953). Wikipedia's infobox gives the country as the United Kingdom, but both sources place the first edition in New York, as the corpus does (US). Its Locus all-time poll places (second in 1975, third in 1987, eighth in 1998, 14th in 2012) are reference lists, left out of awards. The Geffen Award went to the Hebrew translation; whether it counts as the work's is a reviewer's call. Not recorded as leads, because no single earlier work is named: the SFE says the book, like The City and the Stars, makes 'more palatable and humanly moving the evolutionary perspective of Olaf Stapledon, whose works Clarke greatly admired' (corpus works last-and-first-men and star-maker may be what is meant), and Wikipedia's further reading lists Elizabeth Anne Hull, 'On His Shoulders: Shaw's Influence On Clarke's Childhood's End' (1997), without naming a Shaw work (back-to-methuselah is in the corpus)."
+}

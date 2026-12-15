@@ -1,0 +1,30 @@
+{
+  "id": "lesabendio",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book, Lesabéndio. Ein Asteroïden-Roman, by Georg Müller Verlag, Munich, in 1913, with illustrations by Alfred Kubin. English translation by Christina Svendsen (Wakefield Press, 2012); French by Raphaël Koenig (Vies Parallèles, 2016).",
+  "firstEdition": { "publisher": "Georg Müller", "place": "Munich", "year": 1913 },
+  "authors": [
+    { "id": "paul-scheerbart", "name": "Paul Scheerbart", "nameOriginal": null, "born": 1863, "died": 1915, "country": "DE", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "On the asteroid Pallas live slender, elastic beings who can reshape their bodies, anchor themselves on a suction foot, fly on wings fixed to their backs and see through telescopic eyes. One of them, Lesabéndio, called Lesa, is troubled by a cobweb-like cloud that hides what lies above them, and resolves to build a tower tall enough to rise beyond it. He enlists Pallasian craftsmen, each gifted in a different way, and the story of the construction becomes a portrait of daily life on Pallas. When Lesa at last climbs above the cloud and reveals the cosmos to his people, the change reaches every Pallasian: their consciousness begins to work differently.",
+  "readings": "Reviewing the 2012 translation in Leonardo (2014), John F. Barber called the novel 'ecological before ecology was a discipline, and science fiction before it was a literary genre', readable as 'a political parable about the dangers and necessities of conflict'; Erik Morse (Los Angeles Review of Books, 2013) found in it the question of Being as a technology of environment.",
+  "contentSources": [
+    { "label": "Wikipedia (en), \"Lesabéndio\"", "url": "https://en.wikipedia.org/wiki/Lesab%C3%A9ndio" },
+    { "label": "Wikipedia (fr), \"Lesabéndio\"", "url": "https://fr.wikipedia.org/wiki/Lesab%C3%A9ndio", "note": "Munich as place; Benjamin read an illustrated copy given by Scholem in April 1917; French translation; used in place of the SFE entry, which was unreachable." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Paul_Scheerbart,_Lesab%C3%A9ndio._Ein_Astero%C3%AFden-Roman_(1913,_Georg_M%C3%BCller).jpg",
+    "edition": "Georg Müller, Munich, 1913",
+    "isFirstEdition": true,
+    "notes": "Commons file captioned 'Cover of Lesabéndio. Ein Asteroïden-Roman' (category 1913 book covers), taken from the Internet Archive scan lesabndioeinaste00sche; public domain (PD Mark). Used in the en and fr Wikipedia infoboxes. The cover artist is not named; Kubin illustrated the book."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Record marked 'light'. The SFE entry (sf-encyclopedia.com/entry/scheerbart_paul) could not be reached: every request in this session failed with a connection reset; the sfadb was not consulted, as the author died before any sf award existed; there is no de Wikipedia article on the novel (404). Identity and first edition rest on the en and fr Wikipedia articles, which agree with the screening's Wakefield Press note; the author's dates 1863-1915 come from that Wakefield Press page as recorded in the batch, not from a page read here. The ending is described only as far as Lesa's climb above the cloud and the change of consciousness it brings; what then becomes of Lesa and of Pallas is not said. fr Wikipedia credits the Leonardo review to John F. Barber in its text but cites a Kindler's Literatur Lexikon entry by Dieter Barber for it; en Wikipedia names John F. Barber."
+}

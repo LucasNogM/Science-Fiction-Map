@@ -1,0 +1,35 @@
+{
+  "id": "the-anomaly",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Gallimard, Paris, in its Collection Blanche on 20 August 2020, as L'Anomalie; Adriana Hunter's English translation, The Anomaly, followed from Other Press, New York, in 2021.",
+  "firstEdition": { "publisher": "Gallimard", "place": "Paris", "year": 2020 },
+  "authors": [
+    { "id": "herve-le-tellier", "name": "Hervé Le Tellier", "nameOriginal": null, "born": 1957, "died": null, "country": "FR", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Prix Goncourt", "category": "Novel", "year": 2020, "result": "winner", "source": { "label": "Wikipedia (fr), \"L'Anomalie\"", "url": "https://fr.wikipedia.org/wiki/L%27Anomalie" }, "note": "Announced 30 November 2020." },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2023, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Hervé Le Tellier", "url": "https://www.sfadb.com/Herve_Le_Tellier" }, "note": "Shortlisted for the English translation (UK edition)." },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2023, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Hervé Le Tellier", "url": "https://www.sfadb.com/Herve_Le_Tellier" }, "note": "Nominee for the Japanese translation." }
+  ],
+  "synopsis": "On 10 March 2021 Air France flight 006 from Paris passes through a huge storm and lands in New York. Its passengers resume their lives; one, the writer Victor Miesel, writes a novel called L'Anomalie and kills himself, and the book makes him famous. On 24 June an identical plane with identical passengers, for whom no time has passed, emerges from the storm. American agencies hold it under Protocol 42, and scientists come to read the duplication as support for the hypothesis that the world is a simulation. Governments make it public, and each double meets its original, some pairs sharing their lives peacefully, others painfully, while fear spreads. In October another copy of the flight appears and fighter jets destroy it; the text itself then vanishes line by line, ending in a calligram.",
+  "readings": "For John Clute (SFE) this is Le Tellier's work of chief sf interest: his Oulipian devices give way to a narrative 'more directly elucidative of sf topoi', with duplicated travellers closer to doppelgängers than clones, hints of time paradox, and the suspicion that both groups are manipulated in a virtual reality where 'Secret Masters' run an experiment.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Le Tellier, Hervé\"", "url": "https://sf-encyclopedia.com/entry/le_tellier_herve" },
+    { "label": "Wikipedia (fr), \"L'Anomalie\"", "url": "https://fr.wikipedia.org/wiki/L%27Anomalie" },
+    { "label": "Wikipedia, \"The Anomaly (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Anomaly_(novel)", "note": "Read for the plot and ending, which the French article does not give." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:L%27anomalie_(Herv%C3%A9_Le_Tellier).jpg",
+    "edition": "Gallimard, Paris, 2020 (Collection Blanche)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned '2020 Gallimard \"Collection Blanche\" edition'; probably a non-free local file. The French article has no cover image."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Wikipedia also says the novel was on the selections of five other French prizes in 2020 (Renaudot, Médicis, Décembre, Prix du roman Fnac, Prix Wepler); the stage reached (first list or final list) is not stated, so they are not recorded as finalist. A reviewer may want to check. Light-record rule exceeded by one page: the French Wikipedia article gives no plot, so the English article was read for the ending."
+}

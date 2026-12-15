@@ -1,0 +1,203 @@
+{
+  "coder": "rel-01 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "zoo-city",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No code fits an unexplained affliction given a scientific name that binds a person to another organism and marks them publicly (Acquired Aposymbiotic Familiarism, the 'Zoo Plague'). Coded as the nearest, biological-alteration (an acquired condition changing people 'by nature'), with psi-powers for the shavi gift it brings. Proposal: widen biological-alteration to include acquired conditions or symbioses that bind or mark people, or add a code for stigmatizing afflictions."
+      ],
+      "notes": "Novum attitude sits between 0 and -1: the familiar is a stigma and carries the threat of the Undertow, but also a companion and a gift; the conservative 0 was chosen. The world is an alternate present in which animalling exists; alternate-history was not coded because the animalling is the only divergence."
+    },
+    {
+      "id": "o-doutor-benignus",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The lost world in the interior turns out to be a servant's hoax, which could support 'subverts' for unexplored-earth; most of the novel is a Vernian expedition with science popularization, so 'conventional' was kept. The being from the Sun appears in a dream (a search excerpt confirms), so alien-contact was not coded; the inhabited Sun and Mars are Flammarion-style plurality of worlds (alien-worlds). Novum and horizon at +1 rather than +2 because the quest's object is false, though the work is enthusiastic about science as a national project."
+    },
+    {
+      "id": "and-still-the-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The heat and drought follow from the desertified Amazon; ecological-crisis was preferred to climate-change because the work frames them as deforestation and local ruin rather than a planetary climate shift, though a reviewer may add climate-change. Horizon -1: the sprout and the smell of rain are an unconfirmed, faint hope."
+    },
+    {
+      "id": "the-makropulos-affair",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Good-society for the third-act debate on who should have the elixir (for everyone, for an elite of the strong); scientific-responsibility for the physician's test on his daughter and the final choice to destroy the formula. Horizon +1 rather than 0: Čapek's preface presents a normal span as 'good enough' and he rejected charges of pessimism, though the SFE calls Emilia's death ambivalently conceived."
+    },
+    {
+      "id": "his-masters-voice",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "'Subverts' because the novel turns the convention of the decoded alien message (including Lem's own The Astronauts) against itself: the signal resists decoding and the theories mirror their authors; 'develops' is the alternative. The Frog Eggs weapon episode is coded through scientific-responsibility and war-violence rather than as a separate novum."
+    },
+    {
+      "id": "the-future-of-new-china",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode: within the Chinese tradition it introduced futurity (a case for 'originates'), but it adapts the Looking Backward retrospective-lecture form, so 'develops'. The utopian 1962 frame is offered as a model, but the unfinished text is mostly a debate set in the present (reform versus revolution); the stance follows the frame."
+    },
+    {
+      "id": "the-dark-forest",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "originates" },
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-contact is listed first for the dark forest cosmic sociology, the idea the novel named and the genre and Fermi-paradox debate took up ('originates', though similar ideas predate it in Brin and Bear); the Trisolaran fleet is coded alien-invasion. Horizon +1: Earth is saved by deterrence, a peace resting on the threat of mutual destruction."
+    },
+    {
+      "id": "niels-klim",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "unexplored-earth", "mode": "develops" },
+        { "code": "terrestrial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "human-nature", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Unexplored-earth 'develops' rather than 'originates': one of the first fictional uses of Halley's hollow Earth, but subterranean voyages predate it. Society +1 for Potu, the wise tree-people's utopia set against Europe, with other lands absurd mirrors; 0 is arguable. Human-nature is central because humankind (Klim's European pride) is judged from a non-human vantage."
+    },
+    {
+      "id": "the-discovery-of-the-austral-continent-by-a-flying-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "terrestrial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Terrestrial-intelligence for the half-human, half-animal island peoples, set in a proto-evolutionary Great Chain of Being; the eugenics critics find prefigured (SFE, Loty) is not described as a breeding programme in the sources read, so genetic-engineering was not coded. Society +2 because Megapatagonia is offered as a model and adopted, despite the hereditary monopoly of flight that critics point out."
+    },
+    {
+      "id": "five-weeks-in-a-balloon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Unexplored-earth for the crossing of the parts of central Africa uncharted by Europeans between Burton and Speke's and Barth's routes. Horizon +1 rather than +2: a triumphant return, but at the cost of the balloon and near-deaths."
+    }
+  ]
+}

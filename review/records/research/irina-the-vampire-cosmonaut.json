@@ -1,0 +1,32 @@
+{
+  "id": "irina-the-vampire-cosmonaut",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Volume 1 was published on 20 December 2016 by Shogakukan in its Gagaga Bunko light-novel imprint, illustrated by Karei, from a concept the author pitched to an editor; the story ran to seven volumes, the last on 19 October 2021. English translation by Seven Seas (Airship), June 2022 to January 2024.",
+  "firstEdition": { "publisher": "Shogakukan (Gagaga Bunko)", "place": "Tokyo", "year": 2016 },
+  "authors": [
+    { "id": "keisuke-makino", "name": "Keisuke Makino", "nameOriginal": "牧野圭祐", "born": null, "died": null, "country": "JP", "gender": "unknown" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Japanese Long Fiction", "year": 2022, "result": "winner", "note": "53rd Seiun Award (第53回星雲賞 日本長編部門), shared that year with Fujii Taiyō's Man Kind. Given to 月とライカと吸血姫 as a whole after its seventh volume (2021), not to volume 1; the corpus record has no series and covers the title.", "source": { "label": "Wikipedia (ja), \"月とライカと吸血姫\"", "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%A8%E3%83%A9%E3%82%A4%E3%82%AB%E3%81%A8%E5%90%B8%E8%A1%80%E5%A7%AB" } }
+  ],
+  "synopsis": "In an alternate Cold War, the Union of Zirnitra races its rival Arnack into space. Before risking a human, it secretly trains a vampire girl, Irina Luminesk, as a test subject to be disposed of afterwards. The cosmonaut candidate Lev Leps, made her handler and told to treat her as an experiment, grows attached, shields her from sabotage and promises to get her to space. Irina reaches orbit and survives a wayward re-entry, only to be confined in a laboratory while Lev becomes the official first man in space. In his national speech Lev reveals that she was the true first cosmonaut; the leadership turns this into propaganda against prejudice toward vampires, and Irina declares her dream of reaching the Moon with him.",
+  "readings": "The English Wikipedia cites no criticism; its account of the ending is hopeful, if wary of power: prejudice against vampires is officially condemned, Lev resents being used as a political pawn, and an epilogue shows human and vampire astronauts of both rival nations living together peacefully on an orbital station.",
+  "contentSources": [
+    { "label": "Wikipedia (ja), \"月とライカと吸血姫\"", "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%A8%E3%83%A9%E3%82%A4%E3%82%AB%E3%81%A8%E5%90%B8%E8%A1%80%E5%A7%AB", "note": "Volume dates, premise of the Republic arc (volumes 1-2), Seiun Award, Kono Light Novel ga Sugoi! 2018 placing." },
+    { "label": "Wikipedia (en), \"Irina: The Vampire Cosmonaut\"", "url": "https://en.wikipedia.org/wiki/Irina:_The_Vampire_Cosmonaut", "note": "Plot taken from the episode summaries of the 2021 anime, which adapts the Republic arc." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Tsuki_to_Laika_to_Nosferatu_light_novel_volume_1_cover.jpg",
+    "edition": "Shogakukan (Gagaga Bunko), Tokyo, 2016",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 264 x 377 px, from Anime News Network's image server), captioned 'First light novel volume cover, featuring Irina Luminesk'; cover art by Karei. The file page names Gagaga Bunko volume 1 but no year; check on the image that it is the Japanese cover. The Japanese Wikipedia infobox and Commons have only the series logo (File:Tsuki to Laika to Nosferatu Logo.png). License: citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, titles, imprint and volume dates agree in both Wikipedias. No SFE entry was read and the sfadb has no page for Makino (Keisuke_Makino gives 404); the author's birth year and gender are not stated in either Wikipedia, so they stay null and 'unknown'. Neither Wikipedia gives a plot by volume: the synopsis follows the anime, which adapts the Republic arc (volumes 1-2), and the later volumes (3-7, up to 2021) are not covered by any source read. The 4th place in Kono Light Novel ga Sugoi! 2018 (bunko) is a guidebook ranking, not an award, and is left out."
+}

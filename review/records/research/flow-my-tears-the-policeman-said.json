@@ -1,0 +1,53 @@
+{
+  "id": "flow-my-tears-the-policeman-said",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday, Garden City, New York, in 1974, as Flow My Tears, the Policeman Said (jacket credited to One Plus One); SFE dates its writing to 1970-1973.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1974 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" }, "note": "Third place in the Locus poll." }
+  ],
+  "synopsis": "In 1988, after a second civil war, the United States is a police state where anyone without identity papers risks a forced-labour camp. Jason Taverner, a genetically engineered 'Six' and the star of a television variety show, wakes in a shabby hotel to find that no record of him exists and no one knows him. He buys forged papers from Kathy Nelson, a forger who informs for the police, and comes to the notice of police general Felix Buckman. Buckman's sister and lover Alys, a fan of Taverner, takes him home; after a bad drug session he finds her skeletal remains in the bathroom and flees, and soon the world recognises him again. A coroner explains that Alys had taken KR-3, an experimental drug that pulled Taverner into a version of reality in which he did not exist. To cover his incest, Buckman frames Taverner for her death; then, broken by grief, he stops at an all-night fuel station and embraces a black stranger. An epilogue tells how Taverner is cleared, Buckman is murdered after exposing the police apparatus, KR-3 is abandoned and the labour camps close.",
+  "readings": "The SFE judges that it 'mainly retreads old ground', though A Scanner Darkly would intensify its 'analysis of Drug states'. Samuel J. Umland stresses 'the fragility of identity' in 'a grim police state', with Buckman, the policeman of the title, drawing both contempt and sympathy. Gerald Jonas (New York Times) praised how Dick 'explores the psychological ramifications of this nightmare' but thought the closing explanation 'a major flaw'; the director Bill Raymond called it 'a novel about grief'. Dick later read its message as 'a warning to the powerful: You will shortly be judged and condemned', and linked the final scene to the Acts of the Apostles. The attitude is dystopian but compassionate: grief and an act of love break through the police order, and the epilogue lets the state wither.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia (en), \"Flow My Tears, the Policeman Said\"", "url": "https://en.wikipedia.org/wiki/Flow_My_Tears,_the_Policeman_Said", "note": "Plot and epilogue; title; Jonas, Raymond and Dick's own reading; the Acts 8 parallel." },
+    { "label": "Samuel J. Umland, \"Flow My Tears, the Policeman Said by Philip K. Dick\", EBSCO Research Starters (2019)", "url": "https://ebsco.com/research-starters/literature-and-writing/flow-my-tears-policeman-said-philip-k-dick" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:FlowMyTearsThePolicemanSaid(1stEd).jpg",
+    "edition": "Doubleday, Garden City, New York, 1974, hardcover (jacket credited to One Plus One by SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the Doubleday 1974 hardcover first edition and captioned 'Cover of first edition (hardcover)'. Nothing on Commons was found for the title."
+  },
+  "relationLeads": [
+    {
+      "work": "Flow, my tears (John Dowland, 1600)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "The title is a reference to \"Flow, my tears\", an ayre by the 16th-century composer John Dowland, setting to music a poem by an anonymous author (possibly Dowland himself).",
+      "source": { "label": "Wikipedia (en), \"Flow My Tears, the Policeman Said\"", "url": "https://en.wikipedia.org/wiki/Flow_My_Tears,_the_Policeman_Said", "note": "A song, not prose fiction; the article adds that each main part of the novel opens with lines from it. The year 1600 (Dowland's Second Booke of Songs) is not given by the source." }
+    },
+    {
+      "work": "VALIS (Philip K. Dick, 1981)",
+      "corpusId": "valis",
+      "type": "homage",
+      "direction": "later",
+      "quote": "The novel is parodied as The Android Cried Me a River in Dick's later novel VALIS.",
+      "source": { "label": "Wikipedia (en), \"Flow My Tears, the Policeman Said\"", "url": "https://en.wikipedia.org/wiki/Flow_My_Tears,_the_Policeman_Said", "note": "The source says 'parodied'; the type is a reviewer's call between homage and subversion." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE, Wikipedia and sfadb (Doubleday, 1974). SFE dates the writing to 1970-1973, a possible writtenYear. Wikipedia's reference list dates the Campbell award 1974 in one citation, but its text and sfadb give 1975. SFE also says A Scanner Darkly 'intensifies' this novel's analysis of drug states; that is a comparison, not recorded as a lead. Films and songs that quote the novel (Southland Tales, Waking Life, Gary Numan, Human League) are not recorded."
+}

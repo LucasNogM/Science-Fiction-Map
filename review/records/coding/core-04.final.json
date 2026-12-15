@@ -1,0 +1,51 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "a-canticle-for-leibowitz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "nuclear-catastrophe",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped biological-alteration (A); dropped state-power (A); dropped memory (B); dropped art-culture (C)"
+    }
+  ]
+}

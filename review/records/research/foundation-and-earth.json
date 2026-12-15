@@ -1,0 +1,32 @@
+{
+  "id": "foundation-and-earth",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardback by Doubleday in October 1986 (Wikipedia gives 3 October), with a cover by Alan Wallerstein; the fifth Foundation novel and the sequel to Foundation's Edge (1982).",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1986 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "SF Novel", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "5th place in the reader poll." }
+  ],
+  "synopsis": "Trevize, still unsure of his choice of Galaxia, a galaxy-wide collective mind, as humanity's future, sets out with Pelorat and Bliss of Gaia to find the legendary Earth. On Comporellon they are jailed, then bargain for the coordinates of three Spacer worlds. Aurora is deserted and overrun by feral dogs; on Solaria the Solarians try to kill them, and they rescue the child Fallom; Melpomenia yields the coordinates of all fifty Spacer worlds, which point to Earth. Earth proves radioactive and lifeless, but on the Moon they find the robot R. Daneel Olivaw, who has secretly guided humanity since Elijah Baley's time and plans to merge with Fallom's mind to see Galaxia through. Trevize confirms his choice, uneasy under Fallom's alien gaze.",
+  "readings": "SFE places the novel in Asimov's 'post-Retcon' fusion of the Robot and Foundation sequences, in which the Empire and Seldon's plan turn out to be the work of robots obeying a Zeroth Law that protects humanity as a whole. Of these late novels it notes the 'undue relaxedness of the new style', the 'logorrheic talking-head protagonists' and a 'memorial sense'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia (en), \"Foundation and Earth\"", "url": "https://en.wikipedia.org/wiki/Foundation_and_Earth", "note": "Plot, including the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Foundation_and_Earth_(book_cover).jpg",
+    "edition": "Doubleday, 1986, first edition hardback, cover by Alan Wallerstein",
+    "isFirstEdition": true,
+    "notes": "File in the English Wikipedia infobox, captioned 'First edition cover', with Alan Wallerstein credited; SFE credits the 1986 Doubleday hardback cover to Alan Wallerstein too. Presumably non-free; the file page was not opened. A Commons search found no cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia. SFE gives the place as Garden City, New York; Wikipedia gives only the United States. The corpus pt title (Fundação e Terra) was not checked: none of the three pages gives the Brazilian edition."
+}

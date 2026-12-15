@@ -1,0 +1,49 @@
+{
+  "id": "hard-to-be-a-god",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in July 1964 in the authors' collection «Далёкая Радуга» (Far Rainbow), Moscow, Molodaya Gvardiya, 100,000 copies, where it fills pages 137-327, with an afterword by Rafail Nudelman and illustrations by I. Ogurtsov; no earlier magazine printing is recorded. Written June-October 1963 under the working titles «Седьмое небо» and «Наблюдатель».",
+  "firstEdition": { "publisher": "Molodaya Gvardiya", "place": "Moscow", "year": 1964 },
+  "authors": [
+    { "id": "arkady-strugatsky", "name": "Arkady Strugatsky", "nameOriginal": "Аркадий Натанович Стругацкий", "born": 1925, "died": 1991, "country": "RU", "gender": "man" },
+    { "id": "boris-strugatsky", "name": "Boris Strugatsky", "nameOriginal": "Борис Натанович Стругацкий", "born": 1933, "died": 2012, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "On a twenty-second-century Earth three children play at William Tell; Anton walks down an abandoned road past a no-entry sign and finds a skeleton chained to a machine gun. Some twenty years later Anton is an observer from Earth's Institute of Experimental History on a planet at a medieval stage, living as the nobleman Don Rumata of Estor at the court of Arkanar, forbidden to kill or to intervene openly. The king's new minister, the former clerk Don Reba, sets his Grey Stormtroopers on anyone literate; Rumata smuggles scholars to safety, but the physician Budakh vanishes. Reba poisons the king, has the prince killed and, with the troops of the Holy Order, makes himself bishop and master of a theocratic dictatorship. Rumata's debates with Budakh and with the rebel Arata about whether a god should help humanity lead nowhere. When Reba's men storm Rumata's house and kill Kira, the girl he loves, with a crossbow bolt, Rumata draws his swords and cuts his way to the palace, leaving a trail of dead. Earth gasses the city and takes him home, where he lives silently; in the epilogue Anka sees his hands red, but it is only strawberry juice.",
+  "readings": "The SFE calls it the brothers' 'paradigmatic early work', marrying the historical novel and sf: the darkness of history shows more directly in a feudal world, the observer learns his intervention could only 'stun the world into a numbing dictatorship', yet the world left alone holds 'premonitions of fascism and Stalinism'. Dmitry Kuzmin reads the Grey Stormtroopers as mediocrity in power and Reba as its 'genius'; Soviet critics in 1966 (Nemtsov, Frantsev) attacked it as ideologically wrong, Ivan Yefremov defended it, and later readers took it as a covert attack on Soviet dictatorship. Vsevolod Revich read it as a warning against forcing the pace of history. Theodore Sturgeon praised its craft. The attitude is anguished and dark about history and power, but humanist: it asks whether a superior civilization may intervene, and leaves the question open.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Strugatski, Arkady\"", "url": "https://sf-encyclopedia.com/entry/strugatski_arkady" },
+    { "label": "Википедия (ru), \"Трудно быть богом\"", "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%83%D0%B4%D0%BD%D0%BE_%D0%B1%D1%8B%D1%82%D1%8C_%D0%B1%D0%BE%D0%B3%D0%BE%D0%BC", "note": "Writing history, first publication in Далёкая Радуга (1964), plot, reception (Nemtsov, Frantsev, Yefremov, Revich, Kuzmin, Sturgeon)." },
+    { "label": "Wikipedia (en), \"Hard to Be a God\"", "url": "https://en.wikipedia.org/wiki/Hard_to_Be_a_God", "note": "Translations (Ackerman 1973, Bormashenko 2014); Sturgeon; Davydov on progressorship." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%A2%D1%80%D1%83%D0%B4%D0%BD%D0%BE_%D0%B1%D1%8B%D1%82%D1%8C_%D0%B1%D0%BE%D0%B3%D0%BE%D0%BC.jpg",
+    "edition": "Molodaya Gvardiya, Moscow, 1964 (collection Далёкая Радуга), title page of the novella drawn by Igor Ogurtsov",
+    "isFirstEdition": true,
+    "notes": "Local non-free file on the Russian Wikipedia (fair use), captioned 'Титульный лист первого издания, художник И. А. Огурцов'; it shows the novella's own title page inside the 1964 collection, not the collection's cover. License would be 'citation'. The English Wikipedia infobox uses a non-free cover of the 1973 Seabury English edition. No free image was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Three Musketeers (Alexandre Dumas, 1844)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "the concept behind Hard to Be a God started as a 'fun adventure story in the spirit of The Three Musketeers'",
+      "source": { "label": "Wikipedia (en), \"Hard to Be a God\"", "url": "https://en.wikipedia.org/wiki/Hard_to_Be_a_God", "note": "Attributed to Boris Strugatsky. The Russian Wikipedia quotes Arkady's plan of 10 March 1963: 'Это можно написать весело и интересно, как «Три мушкетёра»', and the critic's remark that Baron Pampa recalls Dumas's Porthos." }
+    },
+    {
+      "work": "I Will Return in a Thousand Years (Isai Davydov, 1969)",
+      "corpusId": "i-will-return-in-a-thousand-years",
+      "type": "influence",
+      "direction": "later",
+      "quote": "took the idea of progressorship, the core of his novel I Will Return in a Thousand Years [...] from Strugatsky's Hard to Be a God.",
+      "source": { "label": "Wikipedia (en), \"Hard to Be a God\"", "url": "https://en.wikipedia.org/wiki/Hard_to_Be_a_God", "note": "Davydov's own statement, as reported; the year 1969 is from the corpus index. Boris Strugatsky held that there are no progressors in this novel ('В ТББ нет прогрессоров'), the concept appearing in the Noon universe a century later (Prisoners of Power)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, authors, title and the Molodaya Gvardiya 1964 collection agree in the SFE bibliography and the Russian Wikipedia; the SFE prose once dates the collection 1974, an internal slip. The work is a povest' in Russian usage (some 190 pages of the 336-page collection); 'novel' as in the corpus. English: Wendayne Ackerman from the German, Seabury, New York, 1973; Olena Bormashenko, Chicago Review Press, 2014. Not recorded as leads: the Russian Wikipedia says the Rumata-Budakh and Rumata-Arata debates 'перекликаются' (echo) Morris's A Dream of John Ball and Dostoevsky's Grand Inquisitor, compares Arkanar with Mérimée's Chronicle of the Reign of Charles IX, and cites epigraphs from Feuchtwanger and Hemingway. Arkady's play «Без оружия» (1989) and the films of 1989 (Fleischmann) and 2013 (German) are adaptations. The 1967 MSU poll that ranked it first is a reader poll without a shortlist and is left out. Strugatsky dates: SFE (Arkady born Batumi 1925, died Moscow 1991; Boris born Leningrad 1933, died St Petersburg 2012)."
+}

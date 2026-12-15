@@ -1,0 +1,189 @@
+{
+  "coder": "core-03 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "last-and-first-men",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "originates" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "genetic-engineering for the designed species (Fourth, Fifth and Ninth Men; SFE 'engineered humans', Wikipedia 'anticipation of genetic engineering'); originates is arguable, since Blish's pantropy descends from the Neptunian design, but develops is the conservative choice. space-colonization for the terraforming of Venus and the move to Neptune; biological-alteration (divergent natural evolution) and psi-powers (the Last Men's group mind, see the collective-mind proposal under star-maker) were left out for want of room. Society 0 because eighteen societies range from decadent to near-utopian; novum 0 because engineering yields both the Last Men and disasters (the Fourth Men, the extermination of the Venusians); horizon -1, extinction with only a seed of life sent out, though the Last Men's stoic affirmation could support 0. colonialism-empire rests on the Venusian genocide and Lewis's objection; otherness on the Martian war of mutual incomprehension."
+    },
+    {
+      "id": "a-martian-odyssey",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "originates" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "alien-contact originates on the reception (Webster's 'first really alien aliens', Bester's 'entire vogue', Asimov's 'exploding grenade'): Tweel gave the genre the intelligent, sympathetic but non-human-thinking alien, though friendly Martians existed before (Lasswitz), so develops is a fallback. alien-worlds for the Martian ecology the SFE says 'broke new ground'. language-communication at 2 rather than 3: Jarvis never cracks Tweel's language, but the story's emphasis is the alien mind as such. Horizon 0 rather than +1: a happy rescue, but understanding of Tweel stays undecided."
+    },
+    {
+      "id": "war-with-the-newts",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "alien-invasion", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No novum code clearly covers a non-human intelligent species native to Earth (Čapek's newts, a surviving prehistoric salamander that learns human ways without biological change). alien-contact was used because its definition speaks of 'non-human intelligence', and alien-invasion for the newts' conquest of the coasts, though the newts are neither alien nor arriving from elsewhere; biological-alteration ('uplifted animals') does not fit because nothing changes their bodies. Proposal: state in alien-contact and alien-invasion that they include intelligent non-human species of Earth, or add a novum code for intelligent animals and other terrestrial non-human minds."
+      ],
+      "notes": "Gate 1 in, not a satire boundary case: the satire rides a coherent speculative frame (the newts' discovery, trade, education and rise), like Planet of the Apes. Mode satirizes for both codes: newspaper clippings, learned papers and conferences treat the premise ironically. Two central questions: the colonial slave trade in newts and their lebensraum conquest (colonialism-empire), and the Salamander Syndicate and industry that keep selling them explosives to the end (corporate-power); war-violence and race-racism carry Suvin's anti-militarist and anti-fascist reading. Society -1 rather than -2: a satirical portrait of 1930s capitalism and nationalism, not a totalizing order. Novum -2 by analogy with R.U.R., though the satire puts the blame on humans. Horizon -1: the author's alter ego foresees the newts destroying each other and humans returning."
+    },
+    {
+      "id": "star-maker",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code covers collective or group minds: telepathic communion of individuals into world minds, a galactic mind and a cosmic spirit (Star Maker's central speculation), and also the Last Men's group mind and the Martian cloud mind (last-and-first-men) and the Overmind (childhoods-end). psi-powers was used as the nearest code, but group minds can also be biological or technological (hive minds). Proposal: add a novum code for collective minds (group minds, hive minds, minds that merge into one, by any means), or widen psi-powers's includes to telepathic group minds."
+      ],
+      "notes": "deep-time develops: Last and First Men originated the long history; Star Maker extends it to the whole cosmos and a sequence of created universes (parallel-worlds was considered for the Star Maker's other cosmoi). alien-contact rather than alien-worlds because the narrator lives inside alien minds (Bvalltu) and the point is understanding them, though the xenobiology also matters. The Dyson sphere passage would justify artifacts-megastructures with mode originates, but it is a few sentences, so it was not coded; the reviewer may weigh its genre importance. Novum +1: communion and 'progressive unity' are presented as the good, the Star Maker's pitilessness accepted in awe. Horizon 0 rather than +1: the epilogue's 'two lights' resolve on community but contemplate 'the possible defeat of our half-waking world'."
+    },
+    {
+      "id": "who-goes-there",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary horror confirmed: a horror story whose threat is biological and is beaten by a scientific test. alien-invasion for infiltration and replacement by an imitating alien; originates is arguable (the impostor alien before The Puppet Masters and Body Snatchers), but precursors exist and develops is the conservative choice. identity central for the doubles and the question of who is still himself; scientific-responsibility at 1 for Blair's thawing of the creature and the men's choice to keep it from the world. Horizon +1: discipline and reasoned testing contain the threat at the cost of fourteen men."
+    },
+    {
+      "id": "nightfall",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "new-physics for the six-sun world and its rare eclipse (the codebook's own example); natural-catastrophe for the cyclical collapse the eclipse triggers, whose destructive agent is the revelation of the stars. history-civilization at 2 rather than 3: the cyclical burnings frame the mystery, while the core is the shock of cosmic scale (the Emerson line). memory for the Cultists' scripture as the only collective memory of past cycles; collective-response for the scientists' Hideout and the public's disbelief. Novum -1 rather than -2: the stars are both terror and Sense of Wonder. Horizon -1 rather than -2: the ending is fatalistic (the research reads it so), but the Hideout leaves a faint possibility."
+    },
+    {
+      "id": "i-robot",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No question code covers machine ethics: whether rules can make an artificial mind safe and good, and how they fail (the Three Laws and their loopholes, the subject of nearly every story here and of a whole later tradition). scientific-responsibility was used as the nearest code, though its definition speaks of what makers owe rather than of the ethics designed into the made being. Proposal: widen scientific-responsibility's includes to 'safeguards and rules built into created beings', or add a question code for machine ethics."
+      ],
+      "notes": "robots-androids develops, as in the protocol's own example (robots bound by laws); artificial-intelligence for the positronic Brain and the Machines that run the world economy in 'The Evitable Conflict'. technology-progress central: the book answers the Frankenstein fear of the hostile robot. freedom-control for the Machines' quiet sidelining of the anti-Machine Society and Byerley's fear of lost human say; determinism-free-will (Calvin: humanity never controlled its future) is the alternative reading. religion-faith for Cutie's cult in 'Reason'. Novum +1 rather than +2 and horizon +1: machine management ends war and want, at a cost to human autonomy that the last story leaves standing."
+    },
+    {
+      "id": "the-dying-earth",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "originates" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy confirmed: magic is the operating principle, though Pandelume teaches it as mathematics over forgotten science. deep-time originates because the SFE says Vance gave the far-future subgenre its name and 'definitive shape' (Wells, Hodgson and Clark Ashton Smith came before, so develops is a fallback). artificial-life for Turjan's and Pandelume's vat-made beings (T'sais, T'sain), coded at the nearest code despite the magical frame. history-civilization central for a civilization decayed into ruins and lost lore, kept in the Museum of Man; religion-faith for Ampridatvir's sects and the demon Blikdak. Society -1 for the decadent, cruel 'deadly maze'; horizon -1 for the dying sun with Guyal's faint hope of younger worlds."
+    },
+    {
+      "id": "childhoods-end",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Gate 1 in: the paranormal (the Ouija episode, the children's powers) is framed as evolution, not magic. alien-contact for the Overlords' benevolent takeover, not framed as conquest; psi-powers for the children's clairvoyance, telekinesis and merger into the Overmind (biological-alteration, divergent evolution, is the alternative; see the collective-mind proposal under star-maker); alternative-society for the Golden Age utopia in which creativity and science wither. The order puts the Overlords first because they drive two thirds of the book; psi-powers could lead. Ambivalent true: the work deliberately presents the ending as both fulfilment (Jan's report, the Overlords' envy) and the extinction of humanity (SFE, Wikipedia: utopia costs identity; 'transcendence is also extinction'), so horizon is 0. family-reproduction for the parents' loss of their children."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "the-world-as-it-shall-be",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in Paris in 1846 by W. Coquebert as Le Monde tel qu'il sera, an illustrated volume with drawings by Bertall, Octave Penguilly L'Haridon and Prosper Saint-Germain; no earlier serialization is reported.",
+  "firstEdition": { "publisher": "W. Coquebert", "place": "Paris", "year": 1846 },
+  "authors": [
+    { "id": "emile-souvestre", "name": "Émile Souvestre", "nameOriginal": null, "born": 1806, "died": 1854, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the 1840s the young Parisian couple Maurice and Marthe wonder whether their ideals will ever come true. Marthe calls on the guardian spirit of the age, and John Progrès arrives on an English locomotive and puts them to sleep. They wake in the year 3000, on Tahiti, in a world of steam travel and apparent plenty that proves a dystopia: children reared in greenhouses, roles assigned by phrenology, corporations ruling the state, scarcity manufactured. Grieving for a world enslaved to machines and self-interest, they fall asleep again and dream that God looses the elements upon it; as it falls into ruin, a voice promises that humanity will be reborn for people of good will.",
+  "readings": "The SFE (John Clute) reads the seeming utopia as a complexly satirical portrait of what turns out to be a dystopia, a world of seeming plenty governed by artificial scarcity and crude but total eugenics; light in touch, like its illustrations, it is 'a modest presage of Aldous Huxley's Brave New World'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Souvestre, Émile\"", "url": "https://sf-encyclopedia.com/entry/souvestre_emile" },
+    { "label": "Wikipedia (fr), \"Le Monde tel qu'il sera\"", "url": "https://fr.wikipedia.org/wiki/Le_Monde_tel_qu%27il_sera", "note": "Opening of the plot (Maurice, Marthe, John Progrès); Natacha Vas-Deyres (2013) on the first French dystopia; Noémie Boeglin (2017) on the mockery of Fourierist and Saint-Simonian egalitarianism." },
+    { "label": "Project Gutenberg, Le monde tel qu'il sera (text of the 1859 Michel Lévy edition)", "url": "https://www.gutenberg.org/ebooks/60891", "note": "Read only for the ending, which neither SFE nor French Wikipedia gives." }
+  ],
+  "coverCandidate": {
+    "kind": "frontispiece",
+    "filePage": "https://commons.wikimedia.org/wiki/File:D009_-_Frontispice.png",
+    "edition": "Le Monde tel qu'il sera, W. Coquebert, Paris, 1846",
+    "isFirstEdition": true,
+    "notes": "Wikimedia Commons file described as the frontispiece of the 1846 edition, extracted from File:Souvestre - Le Monde tel qu’il sera, 1846.djvu (category 'Le Monde tel qu’il sera'), which also holds the title page if that is preferred. The French Wikipedia infobox uses another plate from the same edition, File:D018_-_John_Progrès.png (John Progrès on his locomotive, by Penguilly L'Haridon)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in SFE and French Wikipedia; English title from SFE (tr. Margaret Clarke, Wesleyan, 2004). The ending was taken from the novel's own text (Project Gutenberg, final pages), beyond the three-page limit, because neither SFE nor French Wikipedia gives it: the closing destruction is a dream-vision, and the text does not show the couple waking. French Wikipedia dates the opening to 1840 (here 'the 1840s'). SFADB has no page for Souvestre (404). SFE gives birth in Morlaix, 15 April 1806, and death in Paris, 5 July 1854."
+}

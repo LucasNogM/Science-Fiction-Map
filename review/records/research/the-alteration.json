@@ -1,0 +1,33 @@
+{
+  "id": "the-alteration",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel by Jonathan Cape, London, in 1976 (208 pages); the first US edition, from Viking, followed.",
+  "firstEdition": { "publisher": "Jonathan Cape", "place": "London", "year": 1976 },
+  "authors": [
+    { "id": "kingsley-amis", "name": "Kingsley Amis", "nameOriginal": null, "born": 1922, "died": 1995, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1977, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kingsley Amis", "url": "https://www.sfadb.com/Kingsley_Amis" }, "note": "sfadb cites the Viking (US) edition; the SFE also records the win, 'for best sf novel in 1977'." }
+  ],
+  "synopsis": "In 1976, in a world where the Reformation never happened and the Catholic Church rules Europe, ten-year-old Hubert Anvil sings in the choir of the basilica at Coverley, England's ecclesiastical capital. His voice is judged too precious to lose, and the Church, up to the Pope, decides he must be castrated; his father and teachers consent. Hubert, who would rather compose than sing, runs away with the help of school friends and the American ambassador, hoping to reach the freer republic of New England. At the last moment a cruel turn of nature settles the matter against him. Fifteen years later Hubert is the greatest religious singer of his age, and grieves for what he has lost.",
+  "readings": "Wikipedia's account reads the novel as a portrait of clerical absolutism: a Holy Office likened to the KGB and Gestapo, science a 'dirty word', great artists bent to the Church's service. Through Hubert's threatened castration, Amis, who held that true art celebrates human sexuality, sets art against repression; the book is hostile to that authority.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Amis, Kingsley\"", "url": "https://sf-encyclopedia.com/entry/amis_kingsley", "note": "Born London, 16 April 1922; died London, 22 October 1995. London: Jonathan Cape, 1976, hardback cover by Tom Adams; Campbell Memorial Award 1977; allusions to Keith Roberts's Pavane." },
+    { "label": "Wikipedia (en), \"The Alteration\"", "url": "https://en.wikipedia.org/wiki/The_Alteration", "note": "Jonathan Cape, 1976, 208 pp.; premise, world-building and 1991 coda; themes; no reception section, several unsourced claims." },
+    { "label": "EBSCO Research Starters, \"The Alteration\" (Kingsley Amis)", "url": "https://ebsco.com/research-starters/history/alteration-kingsley-amis", "note": "Used only for the ending, which neither the SFE nor Wikipedia gives: the escape with school friends and the American ambassador, 'a cruel turn of nature that settles the matter', and Hubert some fifteen years later as 'the greatest religious singer of his age'." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheAlteration(1stEd).jpg",
+    "edition": "Jonathan Cape, London, 1976, hardcover, cover by Tom Adams",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, described as the '1976 Jonathan Cape first edition hardcover' and captioned 'Cover of first edition (hardcover)' in the infobox; source an AbeBooks photo. The artist comes from the SFE and the Wikipedia infobox. A Wikimedia Commons search found no cover. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title, format and first edition agree in the SFE (London: Jonathan Cape, 1976) and Wikipedia (Jonathan Cape, 1976, 208 pp.). A fourth page (EBSCO) was read because neither light-record source gives the ending; the cause of the 'cruel turn of nature' is not named there, so the synopsis does not name it either. The Wikipedia article is tagged for missing citations. The in-world counterfactual novels ('Galliard', an alternate The Man in the High Castle) and the allusion to Pavane were not recorded as relation leads, per the light-record rule."
+}

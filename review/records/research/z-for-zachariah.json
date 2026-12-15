@@ -1,0 +1,77 @@
+{
+  "id": "z-for-zachariah",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main",
+      "format"
+    ],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published posthumously in 1975, completed from the author's notes by his wife Sally M. Conly and daughter Jane Leslie Conly; SFE lists the hardcover from Victor Gollancz, London, 1975. A serial version ran in the British girls' magazine Jackie soon after publication.",
+  "firstEdition": {
+    "publisher": "Atheneum",
+    "place": "New York",
+    "year": 1975
+  },
+  "authors": [
+    {
+      "id": "robert-c-o-brien",
+      "name": "Robert C. O'Brien",
+      "nameOriginal": null,
+      "born": 1918,
+      "died": 1973,
+      "country": "US",
+      "gender": "man"
+    }
+  ],
+  "awards": [
+    {
+      "award": "Edgar Award",
+      "category": "Best Juvenile Mystery",
+      "year": 1976,
+      "result": "winner",
+      "source": {
+        "label": "Wikipedia (en), \"Z for Zachariah\"",
+        "url": "https://en.wikipedia.org/wiki/Z_for_Zachariah"
+      },
+      "note": "The article's sentence opens 'In 1976' and covers both this award and the Jane Addams runner-up place."
+    },
+    {
+      "award": "Jane Addams Children's Book Award",
+      "category": "Children's book",
+      "year": 1976,
+      "result": "finalist",
+      "source": {
+        "label": "Wikipedia (en), \"Z for Zachariah\"",
+        "url": "https://en.wikipedia.org/wiki/Z_for_Zachariah"
+      },
+      "note": "Runner-up."
+    }
+  ],
+  "synopsis": "After a nuclear war, sixteen-year-old Ann Burden, keeping a diary, believes she is the last person alive in a valley spared by the fallout, where she runs her family's farm alone. A year later a man in a radiation suit arrives: John Loomis, a chemist. He bathes in a poisoned stream and falls ill; Ann nurses him and dreams of a future together, but his delirium reveals that he shot a colleague to keep the suit. Recovered, he takes control, tries to rape her, locks up the stores, shoots her in the ankle and hunts her with her own dog. Ann steals the suit, leaves him the valley and walks out into the dead land, hoping to find other survivors.",
+  "readings": "The SFE entry calls it 'a Post-Holocaust novel of considerable sensitivity' and 'a fine book, morally complex, and not simply a story of good versus evil; the girl's victory is ambiguous'. A lone girl chooses freedom over a man who would rebuild the world under his control; the outlook is grave, its hope tentative.",
+  "contentSources": [
+    {
+      "label": "The Encyclopedia of Science Fiction, entry \"O'Brien, Robert C\"",
+      "url": "https://sf-encyclopedia.com/entry/obrien_robert_c"
+    },
+    {
+      "label": "Wikipedia (en), \"Z for Zachariah\"",
+      "url": "https://en.wikipedia.org/wiki/Z_for_Zachariah",
+      "note": "Plot and ending; awards; contemporary reviews (Ackroyd in The Spectator, The Junior Bookshelf, TLS, 1975)."
+    }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ZforZachariah.png",
+    "edition": "Not named on the file page; uploaded as the first edition (1975)",
+    "isFirstEdition": true,
+    "notes": "Non-free file in the English Wikipedia infobox, captioned 'First edition'; the 2022 upload's summary says 'preferred 1st edition' and cites Goodreads. The file page names no publisher or year, so whether it shows the Gollancz or the US Atheneum jacket is unknown; the infobox's cover artist (Larry Rostant) and paperback ISBN belong to a later (2007) edition and look stale. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "The year was in doubt between 1975 (corpus, SFE, sfadb) and 1974 (Wikipedia), and the first edition between Gollancz (London, per the SFE) and Atheneum (New York). Kirkus dates the Atheneum edition to 18 February 1975 and the US copyright catalogue registers the book in January-June 1975, while the Gollancz edition followed later in 1975; so year stays 1975, country stays US, and firstEdition should become Atheneum, New York, 1975. The 1974 date seen in some library records most likely comes from the copyright notice."
+}

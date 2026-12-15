@@ -1,0 +1,335 @@
+{
+  "coder": "ctl-16",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "sword of aldones|bradley",
+      "title": "The Sword of Aldones",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Sword of Aldones\"", "url": "https://en.wikipedia.org/wiki/The_Sword_of_Aldones" }
+      ],
+      "notes": "Darkover's telepathic matrix science reads as magic (a possessing energy being, a god-weapon), hence science-fantasy; Sharra is destroyed and Regis turns towards the Terran Empire while Lew leaves with his daughter, read as hopeful at a cost."
+    },
+    {
+      "key": "goblin reservation|simak",
+      "title": "The Goblin Reservation",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Goblin Reservation\"", "url": "https://en.wikipedia.org/wiki/The_Goblin_Reservation" },
+        { "label": "SFE, entry \"Simak, Clifford D\"", "url": "https://sf-encyclopedia.com/entry/simak_clifford_d" }
+      ],
+      "notes": "SFE calls it a whimsical 'Wisconsin-valley fantasy', but goblins, trolls and banshees are studied as real species beside time travel, teleportation and aliens, so boundary rather than out; the sale collapses and the dragon goes free, horizon kept at +1 rather than +2."
+    },
+    {
+      "key": "people of the wind|anderson",
+      "title": "The People of the Wind",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The People of the Wind\"", "url": "https://en.wikipedia.org/wiki/The_People_of_the_Wind" },
+        { "label": "Ian Sales, review of The People of the Wind (It Doesn't Have To Be Right...)", "url": "https://iansales.com/tag/poul-anderson/" }
+      ],
+      "notes": "Ending from a blog review (SFE refused connections): Avalon's last-ditch plan defeats the Terran invaders and the mixed human-Ythrian world escapes the Empire, read as hopeful at the cost of the war."
+    },
+    {
+      "key": "lucifer s hammer|niven",
+      "title": "Lucifer's Hammer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Lucifer's Hammer\"", "url": "https://en.wikipedia.org/wiki/Lucifer%27s_Hammer" }
+      ],
+      "notes": "The Stronghold destroys the anti-technology New Brotherhood to save a nuclear plant and begins rebuilding; strongly pro-technology, but horizon kept at +1 given the billions dead and Jellison's death."
+    },
+    {
+      "key": "lyonesse|vance",
+      "title": "Lyonesse",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: legendary Elder Isles before King Arthur, with wizards, fairies and changelings",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Lyonesse Trilogy\"", "url": "https://en.wikipedia.org/wiki/Lyonesse_Trilogy" }
+      ],
+      "notes": "The alternate world Tanjecterly and the inter-dimensional war are magical (the Green Pearl), with no scientific frame."
+    },
+    {
+      "key": "red prophet|card",
+      "title": "Red Prophet",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate frontier America where folk magic and 'knacks' work",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Red Prophet\"", "url": "https://en.wikipedia.org/wiki/Red_Prophet" }
+      ],
+      "notes": "Alvin Maker book two; the alternate history only frames a world of magical gifts and sacred sites, and it won the Locus Award for Best Fantasy Novel."
+    },
+    {
+      "key": "virtual light|gibson",
+      "title": "Virtual Light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Virtual Light\"", "url": "https://en.wikipedia.org/wiki/Virtual_Light" }
+      ],
+      "notes": "Near-future privatized California with the squatted Bay Bridge as an interstitial community (good-society via the city as social form); hackers turn the surveillance net against the conspirators, but the redevelopment scheme is left open, so +1."
+    },
+    {
+      "key": "children of god|russell",
+      "title": "Children of God",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Children of God (novel)\"", "url": "https://en.wikipedia.org/wiki/Children_of_God_(novel)" }
+      ],
+      "notes": "The Runa uprising ends Jana'ata predation but nearly exterminates them; a valley of coexistence and Isaac's genome music as a sign of God leave the outcome open, so 0 rather than +1."
+    },
+    {
+      "key": "eternity s end|carver",
+      "title": "Eternity's End",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Carver, Jeffrey A\"", "url": "https://sf-encyclopedia.com/entry/carver_jeffrey_a" },
+        { "label": "Goodreads, \"Eternity's End\" (description and reader reviews)", "url": "https://www.goodreads.com/book/show/364903" }
+      ],
+      "notes": "Star Rigger space opera: a rigger framed for treason returns to pirate space with the Narseil to free the ghost ship Impris from the Flux; reviews describe a satisfying, tied-up ending but no source gave it in detail, so +1 is a cautious reading."
+    },
+    {
+      "key": "feast for crows|martin",
+      "title": "A Feast for Crows",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world (Westeros) with magic, sorcery and dragons",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Feast for Crows\"", "url": "https://en.wikipedia.org/wiki/A_Feast_for_Crows" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "zoe s tale|scalzi",
+      "title": "Zoe's Tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Zoe's Tale\"", "url": "https://en.wikipedia.org/wiki/Zoe%27s_Tale" }
+      ],
+      "notes": "The Last Colony retold by the teenage Zoe, revered as a demigod by the Obin her father made conscious; Roanoke survives, the Colonial Union's plan to sacrifice it is exposed and the family leaves, read as hopeful at the cost of Enzo's death."
+    },
+    {
+      "key": "drowning girl|kiernan",
+      "title": "The Drowning Girl",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "dark fantasy: a possibly supernatural siren or ghost seen through an unreliable schizophrenic narrator, with no scientific frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Drowning Girl\"", "url": "https://en.wikipedia.org/wiki/The_Drowning_Girl" }
+      ],
+      "notes": "The infobox also lists science fiction, but the article names no science-fictional element; it won the Bram Stoker Award and a shared Tiptree Award."
+    },
+    {
+      "key": "uprooted|novik",
+      "title": "Uprooted",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: folklore-inspired secondary world with wizards, witches and a magical Wood",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Uprooted (novel)\"", "url": "https://en.wikipedia.org/wiki/Uprooted_(novel)" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "light brigade|hurley",
+      "title": "The Light Brigade",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Light Brigade (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Light_Brigade_(novel)" },
+        { "label": "SFE, entry \"Hurley, Kameron\"", "url": "https://sf-encyclopedia.com/entry/hurley_kameron" },
+        { "label": "Elitist Book Reviews, \"Review: The Light Brigade\"", "url": "https://elitistbookreviews.com/?p=16224" }
+      ],
+      "notes": "No source gave the ending in detail (reviews say it wraps up 'nicely but not necessarily happily' and ends 'in illumination'), so the horizon stays at 0; the light-drop war machine is read as wariness (-1) rather than alarm."
+    },
+    {
+      "key": "starter villain|scalzi",
+      "title": "Starter Villain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Starter Villain\"", "url": "https://en.wikipedia.org/wiki/Starter_Villain" }
+      ],
+      "notes": "Comic send-up of supervillain fiction with uplifted spy cats and striking dolphins as the novum and billionaire villainy as the satirical target; Charlie breaks up the Convocation and leaves villainy for his tavern, a happy ending kept at +1 rather than +2."
+    }
+  ]
+}

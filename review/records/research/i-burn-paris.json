@@ -1,0 +1,32 @@
+{
+  "id": "i-burn-paris",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      { "field": "language", "corpus": "pl", "found": "fr", "source": { "label": "Wikipedia (pl), \"Palę Paryż\"", "url": "https://pl.wikipedia.org/wiki/Pal%C4%99_Pary%C5%BC" }, "note": "The pl Wikipedia gives French as the original language ('Je brûle Paris') and credits the Polish text of 1929 to the author as translator. The en Wikipedia ('Bruno Jasieński') calls the 1929 Warsaw text 'the original Polish text', which supports the corpus. Unresolved; the corpus value is kept." }
+    ]
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized in French as Je brûle Paris in the communist daily L'Humanité, Paris, in 1928, with the help of Jasieński's friend Tomasz Dąbal, to whom it is dedicated. A French book edition by Flammarion (1928, per the pl Wikipedia infobox) and the Polish edition Palę Paryż (Towarzystwo Wydawnicze \"Rój\", Warsaw, 1929, foreword by Juliusz Kaden-Bandrowski) followed; Russian and German translations soon after.",
+  "firstEdition": { "publisher": "Ernest Flammarion", "place": "Paris", "year": 1928 },
+  "authors": [
+    { "id": "bruno-jasienski", "name": "Bruno Jasieński", "nameOriginal": null, "born": 1901, "died": 1938, "country": "PL", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Pierre loses his factory job and his girlfriend Jeanette and is jailed for vagrancy among unemployed workers arrested for protesting. Released, he gets a job at the Pasteur Institute, steals two test tubes of plague and empties them into the reservoir that supplies Paris, in revenge on Jeanette and the rich. The epidemic breaks out on the anniversary of the Revolution and a cordon seals the city, which splits into warring mini-states: Chinese, Jews, capitalists, monarchists and a Soviet Republic of Belleville. Within six weeks the plague kills every Parisian except the prisoners. Freed, they build a communist state and, as French troops attack Soviet Ukraine, broadcast an appeal to workers and peasants that heralds a French proletarian revolution.",
+  "readings": "The pl Wikipedia reads it as an apocalyptic, catastrophist novel in which plague stands for revolution and mass death is presented as justice, not a necessary evil; communists objected that the catastrophe springs from a private love grievance, not class conflict. Written partly as an answer to Paul Morand's Je brûle Moscou, it ends in a communist utopia built on ruins.",
+  "contentSources": [
+    { "label": "Wikipedia (pl), \"Palę Paryż\"", "url": "https://pl.wikipedia.org/wiki/Pal%C4%99_Pary%C5%BC", "note": "Serial in L'Humanité (1928), Flammarion and Rój editions, plot with ending, scandal and expulsion, Soviet print runs, reading as apocalyptic and catastrophist, communist objections, Morand's Je brûle Moscou." },
+    { "label": "Wikipedia (en), \"Bruno Jasieński\"", "url": "https://en.wikipedia.org/wiki/Bruno_Jasie%C5%84ski", "note": "Author's dates and places; the 1929 Warsaw text as 'the original Polish text'; deportation from France in 1929." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Pal%C4%99_Pary%C5%BC_1931.jpg",
+    "edition": "Towarzystwo Wydawnicze \"Rój\", Warsaw (first Polish edition; the file is dated 1931)",
+    "isFirstEdition": true,
+    "notes": "Wikimedia Commons, public domain (PD, Public Domain Mark 1.0); a photograph of the cover, credited to Towarzystwo Wydawnicze 'Rój'; used in the pl Wikipedia infobox with the caption 'Okładka pierwszego polskiego wydania'. Doubts: the file is dated 1931 while the pl Wikipedia text dates the first Polish edition to 1929, so it may be a later Rój printing or a misdated file; and if French is the original language (see the correction), the first edition in the original language would be the French one, of which no image was found."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, titles and format agree in the pl Wikipedia and the en Wikipedia author article; the SFE ('Jasieński, Bruno') refused every connection during this research and the SFADB has no page for him (404). The French book edition (Flammarion, 1928) rests on the pl Wikipedia infobox only, which gives 'Francja' as the place; the en Wikipedia does not mention a French book edition, so firstEdition needs checking (the Polish edition, Rój, Warsaw, 1929, is the alternative). The original language is disputed (see the correction). Jasieński, born Wiktor Zysman, 17 July 1901 in Klimontów, was executed at Kommunarka near Moscow on 17 September 1938. The novel was the main reason for his deportation from France in 1929; the Soviet translation was printed in 140,000 copies (pl Wikipedia) or 130,000 (en Wikipedia)."
+}

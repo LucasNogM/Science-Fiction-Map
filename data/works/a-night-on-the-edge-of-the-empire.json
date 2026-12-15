@@ -1,0 +1,94 @@
+{
+  "id": "a-night-on-the-edge-of-the-empire",
+  "titles": {
+    "main": "Uma Noite na Periferia do Império",
+    "en": "A Night on the Edge of the Empire"
+  },
+  "authors": [
+    "joao-barreiros"
+  ],
+  "year": 1996,
+  "format": "short-story",
+  "language": "pt",
+  "country": "PT",
+  "traditions": [
+    "iberian"
+  ],
+  "venue": "other",
+  "relevance": {
+    "influence": 0,
+    "acclaim": 0,
+    "reach": 1,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Barreiros's 1996 story, chosen as Portugal's entry in the Morrows' The SFWA European Hall of Fame (Tor, 2007). The SFE's Portugal entry calls that selection 'undoubtedly a milestone in the history of the genre in Portugal', while noting it was 'not the first time' a Portuguese story appeared abroad. No award; one translation (English).",
+      "es": "Cuento de Barreiros de 1996, elegido como la representación de Portugal en The SFWA European Hall of Fame de los Morrow (Tor, 2007). La entrada sobre Portugal de la SFE llama a esa selección “sin duda un hito en la historia del género en Portugal”, aunque señala que “no era la primera vez” que un cuento portugués aparecía en el extranjero. Sin premios; una traducción (al inglés).",
+      "esFrom": "d4af1d02",
+      "pt": "Conto de Barreiros de 1996, escolhido para representar Portugal em The SFWA European Hall of Fame, dos Morrow (Tor, 2007). O verbete Portugal da SFE chama essa escolha de “sem dúvida um marco na história do gênero em Portugal”, embora observe que “não foi a primeira vez” que um conto português saiu no exterior. Nenhum prêmio; uma tradução (inglês).",
+      "ptFrom": "d4af1d02"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Portugal\"",
+        "url": "https://sf-encyclopedia.com/entry/portugal"
+      },
+      {
+        "label": "Wikipedia (en), \"João Barreiros\"",
+        "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Barreiros",
+        "note": "Nova awards were for other stories (1992, 1994)"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "alien-contact",
+      "mode": "satirizes",
+      "description": {
+        "en": "VibrantSong, an alien ambassador who looks like an oversized peacock, comes to Earth to find a site for its diplomatic mission with a mammalian Chriptic, a companion that gives it capacities its species lacks, and the humans it meets keep misreading the bond between the two, with results that run from comic to tragic.",
+        "es": "VibrantSong, un embajador alienígena con aspecto de pavo real descomunal, llega a la Tierra para buscar sede para su misión diplomática junto con un Chriptic, un compañero mamífero que le aporta capacidades de las que carece su especie, y los humanos que encuentra malinterpretan una y otra vez el vínculo entre ambos, con consecuencias que van de lo cómico a lo trágico.",
+        "esFrom": "ed41ade4",
+        "pt": "VibrantSong, um embaixador alienígena com aparência de pavão gigante, vem à Terra procurar uma sede para sua missão diplomática acompanhado de um Chriptic mamífero, companheiro que lhe dá capacidades que faltam à sua espécie, e os humanos que encontra interpretam mal, uma vez após outra, o vínculo entre os dois, com resultados que vão do cômico ao trágico.",
+        "ptFrom": "ed41ade4"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "otherness",
+      "weight": 3
+    },
+    {
+      "code": "language-communication",
+      "weight": 2
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": 0,
+    "horizon": 0,
+    "ambivalent": false,
+    "note": {
+      "en": "Earth is an ordinary world, examined mainly through the gaps between human cultures that the misunderstandings expose (0). The alien visit is an occasion for comedy and misreading, neither threat nor promise (0); the story ends abruptly and the sources do not say how, so the horizon stays open (0).",
+      "es": "La Tierra es un mundo corriente, examinado sobre todo a través de las distancias entre culturas humanas que los malentendidos dejan al descubierto (0). La visita alienígena es ocasión de comedia y de interpretaciones erróneas, sin ser amenaza ni promesa (0); el cuento termina de forma abrupta y las fuentes no dicen cómo, así que el horizonte queda abierto (0).",
+      "esFrom": "d4dc7dd4",
+      "pt": "A Terra é um mundo comum, examinado sobretudo pelas distâncias entre as culturas humanas que os mal-entendidos expõem (0). A visita alienígena é ocasião para comédia e equívocos, nem ameaça nem promessa (0); o conto termina abruptamente e as fontes não dizem como, de modo que o horizonte fica aberto (0).",
+      "ptFrom": "d4dc7dd4"
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "authors",
+      "titles.main",
+      "titles.en",
+      "titles.pt",
+      "year",
+      "format"
+    ],
+    "note": "SFE has no entry for Barreiros (barreiros_joao 404) and the Science Fiction Awards Database has no page for him; the English Wikipedia article on Barreiros (born 31 July 1952, living) does not describe the story. The 1996 date rests on SFE alone, and the Portuguese venue was not found (the Bibliowiki bibliography returned an error; the archived E-nigma text could not be fetched), so venue is null and the cover is null. The synopsis lacks the ending, which no source read gives: a reviewer should read the text before coding the outlook. SFE gives the English title as 'A Night on the Edge of Empire'; the Tor anthology's listing has 'A Night on the Edge of the Empire', as in the corpus. The SFE Portugal entry (by Luís Filipe Silva) calls the selection 'undoubtedly a milestone in the history of the genre in Portugal'. Reviewer (normalized): venue was null; set to \"other\" because the first venue was not found."
+  }
+}

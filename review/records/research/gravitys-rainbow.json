@@ -1,0 +1,44 @@
+{
+  "id": "gravitys-rainbow",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel by the Viking Press, New York, on 14 March 1973 (760 pages), with a jacket designed by Marc Getter; no earlier serial is recorded.",
+  "firstEdition": { "publisher": "The Viking Press", "place": "New York", "year": 1973 },
+  "authors": [
+    { "id": "thomas-pynchon", "name": "Thomas Pynchon", "nameOriginal": null, "born": 1937, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "National Book Award", "category": "Fiction", "year": 1974, "result": "winner", "source": { "label": "Wikipedia (en), \"Gravity's Rainbow\"", "url": "https://en.wikipedia.org/wiki/Gravity%27s_Rainbow" }, "note": "Shared with Isaac Bashevis Singer's A Crown of Feathers and Other Stories; the comedian Irwin Corey accepted on Pynchon's behalf." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1974, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Thomas Pynchon", "url": "https://www.sfadb.com/Thomas_Pynchon" } },
+    { "award": "Jupiter Award", "category": "Novel", "year": 1974, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Thomas Pynchon", "url": "https://www.sfadb.com/Thomas_Pynchon" } },
+    { "award": "William Dean Howells Medal", "category": "Fiction", "year": 1975, "result": "winner", "source": { "label": "Wikipedia (en), \"William Dean Howells Medal\"", "url": "https://en.wikipedia.org/wiki/William_Dean_Howells_Medal" }, "note": "Medal of the American Academy of Arts and Letters for the most distinguished American novel of the preceding five years; Pynchon declined it." }
+  ],
+  "synopsis": "In London in the winter of 1944-45, as V-2 rockets fall, the map that the American lieutenant Tyrone Slothrop keeps of his sexual encounters turns out to anticipate where the rockets will strike. At 'The White Visitation', a psychological-warfare unit, the behaviourist Edward Pointsman seeks a conditioned cause while the statistician Roger Mexico sees only chance; it emerges that the infant Slothrop was conditioned by Dr Laszlo Jamf, inventor of the plastic Imipolex G, part of the S-Gerät, a secret device fitted to a rocket numbered 00000. Sent to the Riviera, Slothrop learns of the 00000 and escapes into the Zone, the ruins of defeated Germany, where he hunts it among the Herero rocket troops of the Schwarzkommando, Soviet agents and the SS officer Weissmann, called Blicero, while others hunt him. His identity slowly scatters until he can no longer be found. The Schwarzkommando assemble a rocket of their own; Blicero, in the war's last months, launched the 00000 with his young lover Gottfried sealed inside it. The novel ends in a Los Angeles cinema around 1973, as the film breaks and a rocket hangs overhead, frozen in its last moment of descent.",
+  "readings": "The SFE finds its sf in the protagonist's power to 'predict (and perhaps to attract) V-2 attacks', set within a West sliding into 'Technology-tormented chaos'; the book 'offers no repose for an easy reading', its 'gonzo accumulation' of images provoking paranoia. Richard Locke called grandiose paranoia its 'operative emotion'; Edward Mendelson made it his model of the 'encyclopedic' narrative; Tony Tanner called it 'one of the great historical novels of our time and arguably the most important literary text since Ulysses', and Sascha Pöhlmann notes it is 'often considered as the postmodern novel'. Steven Weisenburger links its epigraphs to 'themes of anticipated redemption and blurring of the sacred and secular'. Its attitude to the rocket, the war machine and the cartels behind them is dark, paranoid and satirical, relieved by anarchic comedy.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Pynchon, Thomas\"", "url": "https://sf-encyclopedia.com/entry/pynchon_thomas" },
+    { "label": "Wikipedia (en), \"Gravity's Rainbow\"", "url": "https://en.wikipedia.org/wiki/Gravity%27s_Rainbow", "note": "Plot, ending, awards, Pulitzer controversy; critics Mendelson, Locke, Tanner, Poirier, Weisenburger, Pöhlmann." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Gravity%27s_Rainbow_(1973_1st_ed_cover).jpg",
+    "edition": "The Viking Press, New York, 1973 (jacket design by Marc Getter)",
+    "isFirstEdition": true,
+    "notes": "Wikimedia Commons, tagged public domain in the US (PD-US-no notice: the jacket carried no copyright notice), scanned from a Heritage Auctions listing; used as the infobox image of the English Wikipedia article, captioned 'First edition cover design'. Commons warns it may still be protected in countries that do not apply the rule of the shorter term."
+  },
+  "relationLeads": [
+    {
+      "work": "V. (Thomas Pynchon, 1963)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Some early reviewers even suggested that Gravity's Rainbow was a sequel to Pynchon's first novel, playing on the term \"V-2\". [...] Weismann (aka Blicero) and the story of the Herero genocide appeared in the chapter \"Mondaugen's Story\" in V.",
+      "source": { "label": "Wikipedia (en), \"Gravity's Rainbow\"", "url": "https://en.wikipedia.org/wiki/Gravity%27s_Rainbow", "note": "Shared characters and history, and a reviewers' suggestion of a sequel; the article does not itself call it one. Reviewer to judge the type." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: The Viking Press, 1973) and Wikipedia (Viking Press, 14 March 1973). The Pulitzer jury chose it in 1974, but the Pulitzer board overruled the jury and gave no fiction prize that year; it is not recorded, since the Pulitzer did not name finalists then. The Locus 1974 poll placed it 12th, below the places 1 to 5 recorded. Pynchon was born in Glen Cove, New York, on 8 May 1937 (SFE) and is living. Wikipedia also lists later works in other media that drew on the novel (Laurie Anderson's song 'Gravity's Angel', 1984; Zak Smith's drawings for every page; references in films such as Interstellar); not recorded as leads, being outside literature. The Brazilian title (O Arco-Íris da Gravidade, Companhia das Letras, 1998) comes from the batch and was not rechecked."
+}

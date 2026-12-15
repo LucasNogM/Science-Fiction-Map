@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "beetle-in-the-anthill",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "limits-of-knowledge",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 1
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "dropped artifacts-megastructures (A); kept determinism-free-will (B, C)"
+    }
+  ]
+}

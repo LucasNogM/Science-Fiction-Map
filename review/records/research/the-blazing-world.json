@@ -1,0 +1,55 @@
+{
+  "id": "the-blazing-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Printed in London in 1666 by Anne (Anna) Maxwell as \"The Description of a New World, Called The Blazing-World\", mostly bound as the fourth part of Cavendish's Observations upon Experimental Philosophy (with a three-page preface), and also issued separately with a two-page preface. Reissued in 1668.",
+  "firstEdition": { "publisher": "A. Maxwell", "place": "London", "year": 1666 },
+  "authors": [
+    { "id": "margaret-cavendish", "name": "Margaret Cavendish", "nameOriginal": null, "born": 1623, "died": 1673, "country": "GB", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "A young lady of the kingdom of ESFI is abducted by a merchant who loves her; storms drive his ship to the North Pole, where the crew freeze to death and she passes alone into another world joined to ours. Its inhabitants are hybrid creatures, bear-men, fox-men, bird-men, fish-men, who take her to their emperor; he marries her and gives her absolute power. As Empress she founds societies of learned beasts and questions them on astronomy, chemistry, microscopy and logic, praising some and dissolving others, and establishes a new religion. Wishing to write a Cabbala, she asks spirits for a scribe and they send the soul of the Duchess of Newcastle; the two become friends, visit England together, and the Duchess pleads her husband's cause before Fortune. Learning that her native land is at war, the Empress crosses back with submarines and fire-stones, routs the enemies of ESFI, which takes her for an angel, and makes its king absolute master of the seas. Back home she restores the Blazing World's peace, giving up the new religion she had imposed, and Cavendish's epilogue compares her creation of worlds with the conquests of Alexander and Caesar.",
+  "readings": "The SFE calls it an 'important Proto SF text' and Cavendish a founder of feminist sf, reading its learned societies of beast-men as satire of the Royal Society's 'logic-dicing' specialists and of Hooke's Micrographia, which in her view described appearances without reaching causes. Steven Propp calls it 'the only known work of utopian fiction by a woman in the 17th century' and 'proto-science fiction', mixed with romance and autobiography; Dale Spender a forerunner of science fiction. Marina Leslie sees Cavendish using utopia to explore 'female nature and authority'; Nicole Pohl finds a 'truly emancipatory poetic space' in its 'hermaphroditic' form; Lisa Walters reads it as a critique of Hobbes's view of power. Its attitude is confident and celebratory of the imagination and of a woman's sovereign mind, sceptical of instrument-based experimental science, and royalist in its ideal of absolute, harmonious rule.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Cavendish, Margaret\"", "url": "https://sf-encyclopedia.com/entry/cavendish_margaret" },
+    { "label": "Wikipedia (en), \"The Blazing World\"", "url": "https://en.wikipedia.org/wiki/The_Blazing_World", "note": "Plot in three parts, critics (Spender, Propp, Leslie, Pohl, Walters, Martin), later echoes." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Cavendish-Blazing.jpg",
+    "edition": "A. Maxwell, London, 1668 (reissue)",
+    "isFirstEdition": false,
+    "notes": "Title page of the 1668 reissue ('1666; rpt. 1668' on the file page), from the University of Michigan EEBO-TCP featured page; public domain (PD-old, PD Mark). Used in the English Wikipedia infobox. No image of the 1666 title page (separate issue or Observations upon Experimental Philosophy, 1666) was found on Commons. Commons also has File:The_Blazing_World.png (dated 1668, from a Project Gutenberg / Internet Archive copy), not confirmed as a title page."
+  },
+  "relationLeads": [
+    {
+      "work": "Micrographia (Robert Hooke, 1665)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "originally published as a conjoined text along with Cavendish's Observations on Experimental Philosophy, which was a direct response to scientist Robert Hooke's Micrographia which was published only a year before.",
+      "source": { "label": "Wikipedia (en), \"The Blazing World\"", "url": "https://en.wikipedia.org/wiki/The_Blazing_World", "note": "Micrographia is non-fiction, and the sentence names Observations as the direct response. The SFE entry likewise says the Blazing World responds to Cavendish's reading of Micrographia as the blueprint of the Royal Society's empiricism, and the Empress's interrogation of the microscope-wielding bird-men is the satire on it." }
+    },
+    {
+      "work": "The League of Extraordinary Gentlemen (Alan Moore and Kevin O'Neill, 1999)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "In Alan Moore's graphic novels chronicling the adventures of The League of Extraordinary Gentlemen, the Blazing World was identified as the self-same idyllic realm from which the extra-dimensional traveller Christian [...] had come in the late 1680s.",
+      "source": { "label": "Wikipedia (en), \"The Blazing World\"", "url": "https://en.wikipedia.org/wiki/The_Blazing_World", "note": "The Blazing World appears in the series' later volumes (Black Dossier, Century); the 1999 date is the series' start." }
+    },
+    {
+      "work": "The Blazing World (Siri Hustvedt, 2014)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Hustvedt has Burden refer to Margaret Cavendish as a rich source of inspiration at many occasions.",
+      "source": { "label": "Wikipedia (en), \"The Blazing World\"", "url": "https://en.wikipedia.org/wiki/The_Blazing_World", "note": "The SFE calls Hustvedt's novel non-fantastic and says its protagonist 'comes close to channelling Cavendish'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (London: Anna Maxwell, 1666) and the English Wikipedia; the printer is Anne or Anna Maxwell. The SFE notes the separate 1666 issue and the issue bound into Observations, and Lisa Walters's essay 'How Many Parts does Margaret Cavendish's Blazing World Have?' (2022) on the difference. Birth year: the SFE gives 1623 or 1624 (St John's Abbey, Colchester), most sources 1623; died 15 December 1673 at Welbeck. Format: 'novella' was not checked against a word count, which a reviewer may want to measure since the text is of middling length. titles.en is not applicable (English original). Also stated in the English Wikipedia but not recorded as a lead: China Miéville's Un Lun Dun (2007) mentions a library book 'A London Guide for the Blazing Worlders'. Jason Pearl calls it 'a revision to the lunar voyage' without naming a work; Catherine Gimelli Martin contrasts it with More's Utopia (corpus id utopia) but claims no influence. No awards (pre-genre)."
+}

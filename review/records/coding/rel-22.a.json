@@ -1,0 +1,193 @@
+{
+  "coder": "rel-22 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-wanderer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "natural-catastrophe covers 'disaster from nature or the cosmos' and excludes only human technology; a disaster caused by an indifferent alien artifact (here a planet-ship that destroys the Moon) sits between natural-catastrophe and alien-invasion. Clarify that cosmic disasters with an alien but non-hostile cause belong to natural-catastrophe."
+      ],
+      "notes": "The Wanderer is a constructed, travelling planet (artifacts-megastructures), but the novel is mostly the tidal disaster on Earth, coded natural-catastrophe; 'develops' for the mosaic disaster novel the SFE says anticipated the disaster thrillers. Novum -1 rather than the usual alarm for catastrophes: the planet is awesome and indifferent, and its people ease the damage. Horizon 0 between 0 and +1: Earth survives, 'insignificant and oddly blessed', with vast losses."
+    },
+    {
+      "id": "the-moon-is-a-harsh-mistress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "future-war records the catapult turned into a weapon and the bombardment of Earth with rocks; Loonie society (line marriages, near-anarchy) is folded into space-colonization rather than coded alternative-society. Society 0 between two readings: the Authority's penal colony is exploitative (-1), while Loonie society is presented as admirable. Horizon +1: independence is won, but Prof dies and Mike is lost."
+    },
+    {
+      "id": "babel-17",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers an invented language as the speculative element (a Whorfian language that remakes its speakers' thought). Babel-17 is coded social-engineering (mind control) as the nearest; a code such as 'constructed-language' (invented languages, linguistic weapons, xenolinguistics) would also fit The Languages of Pao, Embassytown and 'Story of Your Life'."
+      ],
+      "notes": "Mode 'develops': Vance's The Languages of Pao (1958) used language as social engineering earlier. identity at 2 rather than 3 for the language without 'I' and the Butcher's recovered self; gender-sexuality for the triple marriage (Stallings). Novum 0: the language is a weapon that becomes, corrected as Babel-18, a bridge."
+    },
+    {
+      "id": "we-can-remember-it-for-you-wholesale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code covers memory implantation and erasure. It is coded social-engineering here (Rekal's chosen implants, the government's wiping and thought monitoring); simulated-reality was the alternative. A code for memory manipulation (implanted, erased or edited memories) would separate it from mind control and from simulated worlds."
+      ],
+      "notes": "alien-invasion 'satirizes' records the punchline: tiny aliens who will not invade Earth while Quail lives. Mode 'develops' for the implants rather than 'originates', since earlier memory-tampering stories exist, though this story fixed the commercial implanted-memory premise. Society 0 between 0 and -1 (a state that erases and kills its agents is visible but hardly examined); horizon 0 for the whimsical ending."
+    },
+    {
+      "id": "the-heat-death-of-the-universe",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "deep-time", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 doubt: nothing departs from empirical reality; entropy and the heat death are real science applied to a housewife's day. Kept as boundary 'other' because the science structures the story rather than decorating it and the field claims it (SFE, New Worlds, Tiptree shortlist); Ketterer's strict reading would put it out. deep-time ('the end of the universe') is subverted by being brought into one kitchen. Horizon -1, not -2, following Papke: the eggs fall but do not break."
+    },
+    {
+      "id": "the-third-policeman",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "organized-science", "mode": "satirizes" },
+        { "code": "cyborgs-body-modification", "mode": "satirizes" },
+        { "code": "parallel-worlds", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 doubt: the frame is a posthumous hell, a supernatural premise; supernatural-frame is an alternative kind, and a strict reading could exclude it. organized-science is de Selby, the crank savant of the footnotes; cyborgs-body-modification is the policemen's atomic theory of men turning into bicycles (the SFE's 'Cyborg leakage of identity'); parallel-worlds is the Pocket Universe with its Eternity, which proves to be hell. justice-vengeance at 2 for a murderer's guilt and endless punishment."
+    },
+    {
+      "id": "dragonflight",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The lost colony (space-colonization) and the Thread falling from the Red Star (natural-catastrophe) were left out for the three-code limit. collective-response records the holders who, after four quiet centuries, no longer believe the Weyr's warning; memory records the forgotten knowledge recovered from old ballads and records. Novum and horizon are +1 rather than +2 by the conservative rule, though the book is openly romantic about the dragons."
+    },
+    {
+      "id": "stand-on-zanzibar",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "ecological-crisis is the overpopulation; social-engineering covers the eugenic laws, mass tranquillizers, Hogan's programming and GT's plan to spread the Beninian trait. Society -1 by the conservative rule, though the SFE calls it a 'panoramic Dystopian vision' (-2): the world is crowded and cracking, not a totalizing order. Horizon +1 for the SFE's 'meliorist logic'; the novel's last pages were not covered by the sources read."
+    },
+    {
+      "id": "the-andromeda-strain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "organized-science", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "pandemic is the nearest code for an outbreak that is contained after killing one town; organized-science is the invented Wildfire programme and its laboratory, central to the book. scientific-responsibility for the germ-warfare satellite that brought the organism; technology-progress for the safeguarded systems that fail. Horizon 0: disaster is averted by seconds, but the organism drifts on and a spacecraft burns up."
+    }
+  ]
+}

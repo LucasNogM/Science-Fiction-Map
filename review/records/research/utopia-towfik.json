@@ -1,0 +1,40 @@
+{
+  "id": "utopia-towfik",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 2008,
+        "found": 2006,
+        "source": { "label": "Arabic Wikipedia, \"يوتوبيا (رواية)\"", "url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%88%D8%A8%D9%8A%D8%A7_(%D8%B1%D9%88%D8%A7%D9%8A%D8%A9)", "note": "'وقد صدرت الرواية مسلسلة من 6 أجزاء في جريدة الدستور المصرية في عام 2006 ولكن في الرواية تم إضافة المزيد من الأحداث بها' (the novel appeared as a six-part serial in the Egyptian newspaper Al-Dustour in 2006, and more events were added in the book). Uncited; repeated in English Wikipedia, 'Utopia (Tawfik novel)'. The 2008 Merit book is an expanded version, so whether the serial counts as the work's first publication is for the reviewer." }
+      }
+    ]
+  },
+  "venue": "newspaper",
+  "firstPublication": "According to Wikipedia (uncited), a shorter version ran as a six-part serial in the Egyptian daily Al-Dustour in 2006; the novel, with events added, was published as a book, Yūtūbiyā, by Merit Publishing House in 2008. Chip Rossetti's English translation, Utopia, followed from Bloomsbury Qatar Foundation Publishing in 2011.",
+  "firstEdition": { "publisher": "Merit Publishing House (Dar Merit)", "place": null, "year": 2008 },
+  "authors": [
+    { "id": "ahmed-khaled-towfik", "name": "Ahmed Khaled Towfik", "nameOriginal": "أحمد خالد توفيق", "born": 1962, "died": 2018, "country": "EG", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Science Fiction & Fantasy Translation Awards", "category": "Long Form", "year": 2012, "result": "finalist", "source": { "label": "ArabLit, \"Towfik's 'Utopia' Finalist for 2012 SF&F Translation Awards\"", "url": "https://arablit.org/2012/05/29/towfiks-utopia-finalist-for-2012-sff-translation-awards/" }, "note": "For the English translation by Chip Rossetti (Bloomsbury Qatar); winners announced at Finncon, July 2012. The SFADB has no page for the author under either spelling (Towfik, Tawfik)." }
+  ],
+  "synopsis": "In 2023 Egypt is split in two: Utopia, a walled North Coast enclave of the very rich guarded by US Marines, and the slums of the impoverished 'Others'. A past social explosion destroyed the middle class but left the wealthy in place. Alaa, the bored son of a tycoon, lives on drugs such as phlogiston and seeks the newest thrill of his class: hunting a poor man for sport and keeping a body part as a trophy. Disguised as servants, he and his girlfriend Germinal cross into Shubra; discovered, they are rescued from a drug-crazed mob by Gaber, an educated slum dweller who hides them with his sister Safiya and promises to lead them home. In the end the Others revolt.",
+  "readings": "Yasmine El Rashidi (Bidoun, 2011) reads Utopia as a vision of Egypt's class divide written before the 2011 uprising and resonating as an anticipation of it: a glimpse of where Egypt might have gone without the revolution, and might still go. She finds its imagined fractured future its real strength, though the prose reads like a quick book for teens.",
+  "contentSources": [
+    { "label": "Wikipedia, Utopia (Tawfik novel)", "url": "https://en.wikipedia.org/wiki/Utopia_(Tawfik_novel)" },
+    { "label": "Arabic Wikipedia, \"يوتوبيا (رواية)\"", "url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%88%D8%AA%D9%88%D8%A8%D9%8A%D8%A7_(%D8%B1%D9%88%D8%A7%D9%8A%D8%A9)" },
+    { "label": "Yasmine El Rashidi, review of Utopia, Bidoun 26 (Fall 2011)", "url": "https://bidoun.org/articles/ahmed-khaled-towfik-utopia", "note": "Read in place of the SFE entry, which could not be reached, and the SFADB, which has no page for the author." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ar.wikipedia.org/wiki/%D9%85%D9%84%D9%81:Youtobia.jpg",
+    "edition": "Merit Publishing House, 2008",
+    "isFirstEdition": true,
+    "notes": "Non-free cover on Arabic Wikipedia (fair use), 'غلاف رواية يوتوبيا', producer given as Dar Merit; no edition or year stated, but the earliest version was uploaded on 18 March 2008, the year of the first book edition, so it is very likely the first Merit edition. The English Wikipedia infobox file (File:Utopia_(Tawfik_novel).jpg) is sourced from a Goodreads page of the Bloomsbury English edition and is not the original. Not on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE could not be reached (connection reset on every attempt) and the SFADB has no page for the author. Year: the 2006 Al-Dustour serial is stated by Wikipedia without a citation; see corrections. Author's dates (10 June 1962 to 2 April 2018) from the screening's Wikipedia pointer, not re-read. The sources read do not say how the hunt plot resolves: the Bidoun review says only that 'the Others do eventually revolt'. Unverified recollection for the reviewer to check: Alaa kills Gaber at the end and takes part of his body as a trophy. Place of the Merit edition (Cairo) not stated by the sources read."
+}

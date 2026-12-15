@@ -1,0 +1,43 @@
+{
+  "id": "schismatrix",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Arbor House, New York, in June 1985 (288 pages), with a cover by Ron Walotsky. It is Sterling's only novel set in his Shaper/Mechanist universe, whose stories had appeared in magazines from 1982; Ace Books later combined it with five of them as Schismatrix Plus (New York, 1996).",
+  "firstEdition": { "publisher": "Arbor House", "place": "New York", "year": 1985 },
+  "authors": [
+    { "id": "bruce-sterling", "name": "Bruce Sterling", "nameOriginal": null, "born": 1954, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" }, "note": "Wikipedia dates it as the 1985 Nebula, the year of eligibility; presented in 1986." },
+    { "award": "BSFA Award", "category": "Novel", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" }, "note": "Wikipedia gives 1986." },
+    { "award": "Xatafi-Cyberdark Award", "category": "Foreign Book", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" }, "note": "Spanish award; for the Spanish translation." }
+  ],
+  "synopsis": "In a solar system of orbiting habitats, split between the gene-engineering Shapers and the prosthetic Mechanists, Abelard Lindsay, a Mechanist-born lunar aristocrat trained as a Shaper diplomat, joins his friend Philip Constantine and the Preservationist Vera Kelland in a revolt against their republic's life-extended rulers. Kelland kills herself in a suicide pact that Lindsay abandons, and he is exiled, beginning a lifelong feud with Constantine. On a pirate habitat he builds a theatre company and a bank with the Shaper courtesan Kitsune; among asteroid miners he falls in love with the Shaper diplomat Nora Mavrides as war breaks out. Alien traders, the Investors, impose a commercial peace, Constantine seizes power among the Shapers, and Lindsay spends decades building Czarina-Kluster, a state outside both factions. When Constantine drives Nora to suicide, the two duel in an alien device that leaves both catatonic. Revived, Lindsay joins the post-humanist Lifesiders, who smuggle life from Earth to seed Europa's ocean and remake themselves for it. Reconciled, Constantine kills himself. At Europa Lindsay cannot undergo the change, and instead accepts the Presence, an alien being, becoming a bodiless explorer of the universe.",
+  "readings": "The SFE calls Schismatrix 'a one-volume Future History of the interplanetary expansion and transformation of the human race', written with 'a hard-edged and highly detailed realism closely informed by scientific speculation and extrapolation', and 'a homage to Olaf Stapledon', told by a historian outside time in the tradition of the scientific romance; its world is 'a spacefaring mainly Posthuman civilization'. Wikipedia reads the Shaper-Mechanist rivalry as a cold war of espionage and economics, with Preservationists who see technology eroding the human essence, and notes that Sterling only hints at the tenets of the post-humanism Lindsay embraces. Dave Langford praised it as 'excellent sense-of-wonder stuff'. Its stance is exhilarated rather than alarmed: humanity splinters into many forms, and the book treats that divergence as evolution and opportunity, ending in transcendence.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sterling, Bruce\"", "url": "https://sf-encyclopedia.com/entry/sterling_bruce", "note": "Arbor House, New York, 1985; the Shaper/Mechanist stories; Stapledon homage; critical description." },
+    { "label": "Wikipedia (en), \"Schismatrix\"", "url": "https://en.wikipedia.org/wiki/Schismatrix", "note": "Plot with ending, publication month, cover artist, themes, reviews (Langford, Dunham, Caparula, Iglauer)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Schismatrix(1stEd).jpg",
+    "edition": "Arbor House, New York, 1985, hardcover, cover by Ron Walotsky",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the '1985 Arbor House first edition hardcover' with cover art by Ron Walotsky, captioned 'Cover of first edition (hardcover)' in the infobox. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Future histories of Olaf Stapledon (Olaf Stapledon; no single work named)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "Schismatrix is a homage to Olaf Stapledon.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Sterling, Bruce\"", "url": "https://sf-encyclopedia.com/entry/sterling_bruce", "note": "The SFE names the author, not a work; it ties the homage to the narrating historian outside time and place, in the scientific-romance tradition. Last and First Men (last-and-first-men) and Star Maker (star-maker) are in the corpus, but the source does not name either." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (Arbor House, New York, 1985) and Wikipedia (Arbor House, June 1985). The Locus 1986 poll placed it 18th, and Schismatrix Plus 15th among collections in 1997; both are outside the places recorded. Wikipedia dates Schismatrix Plus 1995 in one place and 1996 in another; the SFE gives Ace Books, New York, 1996. The five Shaper/Mechanist stories ('Swarm', 'Spider Rose', 'Cicada Queen', 'Sunken Gardens', 'Twenty Evocations', 1982-84) share the setting; Wikipedia says 'Cicada Queen' introduces Wellspring, whose background the novel expands, but none of them is in the corpus. The SFE says Peter Watts's Blindsight (2006) 'expands upon this topos', referring to the hive mind of 'Swarm', not to the novel."
+}

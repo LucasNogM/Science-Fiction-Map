@@ -1,0 +1,33 @@
+{
+  "id": "burning-chrome-1986",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback collection, Burning Chrome, by Arbor House, New York, in April 1986, gathering ten stories first printed between 1977 and 1985 (seven solo, three written with John Shirley, Bruce Sterling and Michael Swanwick), most of them in Omni.",
+  "firstEdition": { "publisher": "Arbor House", "place": "New York", "year": 1986 },
+  "authors": [
+    { "id": "william-gibson", "name": "William Gibson", "nameOriginal": null, "born": 1948, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Collection", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" }, "note": "2nd place in the Locus poll." }
+  ],
+  "synopsis": "Ten stories, three of them set in the Sprawl that Neuromancer later used: \"Johnny Mnemonic\", \"The Gernsback Continuum\", \"Fragments of a Hologram Rose\", \"The Belonging Kind\" (with John Shirley), \"Hinterlands\", \"Red Star, Winter Orbit\" (with Bruce Sterling), \"New Rose Hotel\", \"The Winter Market\", \"Dogfight\" (with Michael Swanwick) and, last, the title story. In it the hardware man Automatic Jack and the console cowboy Bobby Quine use a stolen Russian military icebreaker to burn through the black ice of Chrome, a mob-connected brothel keeper, and drain her accounts. But Rikki, whom Jack loves and Bobby treats only as his luck, has been working in Chrome's House of Blue Lights to pay for new eyes; she leaves for Chiba City and never returns.",
+  "readings": "Wikipedia notes that three stories share the Sprawl setting and that many of their ideas return in the Sprawl trilogy. Dave Langford (White Dwarf, 1986) called them 'strong, punchy tales' in Gibson's 'technosleaze' manner, some 'obvious precursors of the novels'; J. Michael Caparula found the book 'harsh, gritty, complex, visionary'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gibson, William\"", "url": "https://sf-encyclopedia.com/entry/gibson_william", "note": "Burning Chrome (New York: Arbor House, 1986); its tales set 'in the Neuromancer universe', early examples of cyberpunk." },
+    { "label": "Wikipedia (en), \"Burning Chrome (short story collection)\"", "url": "https://en.wikipedia.org/wiki/Burning_Chrome_(short_story_collection)", "note": "Contents with first publications; Langford and Caparula reviews." },
+    { "label": "Wikipedia (en), \"Burning Chrome\" (the story)", "url": "https://en.wikipedia.org/wiki/Burning_Chrome", "note": "Plot of the title story, taken from the existing research file burning-chrome.json, not fetched again." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:William_Gibson_-_Burning_Chrome.jpg",
+    "edition": "First paperback edition (publisher not named on the file page)",
+    "isFirstEdition": false,
+    "notes": "Infobox image of the English Wikipedia article; the file page describes it as the 'Cover of paperback first edition', not the Arbor House hardback of 1986. Non-free file on the English Wikipedia (license `citation`). Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Arbor House, New York, 1986 agrees in SFE and Wikipedia (April 1986). The Locus 1987 collection poll placed it 2nd, recorded as finalist. The title story has its own record (burning-chrome); its awards are not repeated here. Author country CA follows the existing Gibson research files (SFE: 'US-born author, in Canada since 1968'). The ISBN on Wikipedia belongs to a 2003 HarperCollins edition."
+}

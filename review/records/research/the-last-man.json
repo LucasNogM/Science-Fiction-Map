@@ -1,0 +1,39 @@
+{
+  "id": "the-last-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a three-volume novel by Henry Colburn, London, on 23 January 1826, credited on the title page only to 'the author of Frankenstein'; a second printing reproduced the text, a Galignani edition appeared in Paris the same year and a pirated Philadelphia edition (Carey, Lea and Blanchard) in 1833. It was not reprinted again until 1965.",
+  "firstEdition": { "publisher": "Henry Colburn", "place": "London", "year": 1826 },
+  "authors": [
+    { "id": "mary-shelley", "name": "Mary Shelley", "nameOriginal": null, "born": 1797, "died": 1851, "country": "GB", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "In an introduction the author claims to have found, in 1818, prophetic leaves in the Cumaean Sibyl's cave near Naples and to have edited them. They tell the story of Lionel Verney, a shepherd boy civilized by his friendship with Adrian, son of England's last king, in a late-twenty-first-century England that has become a republic. The brilliant soldier Lord Raymond marries Lionel's sister Perdita, becomes Lord Protector, then leaves to fight for the Greeks and dies entering a deserted Constantinople; Perdita drowns herself. A plague spreading from the East reaches Europe and the Americas while floods and a black sun spread terror. In England Adrian keeps order through the plague summers and peacefully turns back a band of armed American survivors, but Lionel's wife Idris dies, and the dwindling survivors cross to France, where a false prophet's sect divides them. They wander south through Switzerland and Italy until only Lionel, Adrian, Lionel's niece Clara and his son Evelyn remain; Evelyn dies of typhus, and a storm sinks the boat carrying Adrian and Clara to Greece. Alone, Lionel walks to an empty Rome, waits a year for other survivors, and in 2100 sets out in a boat with a sheepdog to search the world.",
+  "readings": "The SFE calls it 'almost certainly the first significant tale to portray plagues' as a planetary event, a roman à clef in which Byron is Lord Raymond and Percy Shelley 'the clean-souled idealist Adrian', more dramatic than Grainville's Le Dernier Homme, whose last man occupies the world as a whole and which 'served as a model for much subsequent work'. Hugh Luke (1965) read its lone survivor as a vision of the individual as 'essentially isolated and therefore ultimately tragic'; Morton Paley and Kari Lokke see it questioning the Romantic political ideals of Shelley's circle, Lokke calling it 'a profound and prophetic challenge to Western humanism'. Eileen Hunt Botting reads it as a political study of how pandemics expose the decay of democratic institutions. Contemporary reviewers found it morbid. The attitude is elegiac and deeply pessimistic: neither politics, love nor science saves humanity.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Shelley, Mary Wollstonecraft\"", "url": "https://sf-encyclopedia.com/entry/shelley_mary_wollstonecraft" },
+    { "label": "Wikipedia (en), \"The Last Man (Mary Shelley novel)\"", "url": "https://en.wikipedia.org/wiki/The_Last_Man_(Mary_Shelley_novel)", "note": "Publication date, plot by volume, reception (Luke, Lokke, Botting, Murphy, Barr) and Grainville as source of the title." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Last_Man_1st_edition.jpg",
+    "edition": "Henry Colburn, London, 1826",
+    "isFirstEdition": true,
+    "notes": "Commons title page of the 1826 first edition, from the Internet Archive item 'lastman01shell' (probably volume 1), public domain; used in the English Wikipedia infobox ('First edition title page'). The file page lists Colburn in its metadata but names no volume or place; Colburn issued a second printing in 1826, which the scan does not rule out."
+  },
+  "relationLeads": [
+    {
+      "work": "The Last Man (Jean-Baptiste Cousin de Grainville, 1805)",
+      "corpusId": "the-last-man-grainville",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "It appears that Shelley found inspiration for the title of her novel in",
+      "source": { "label": "Wikipedia (en), \"The Last Man (Mary Shelley novel)\"", "url": "https://en.wikipedia.org/wiki/The_Last_Man_(Mary_Shelley_novel)", "note": "The sentence goes on to name Grainville's Le Dernier Homme (1805), translated in 1806 as Omegarus and Syderia. The SFE contrasts the two, calling Shelley's 'significantly more dramatic', without stating influence." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1826, Colburn, three volumes and the anonymous attribution agree in the SFE and the English Wikipedia. No English title differs from the main title. The SFE notes a 'Slingshot Ending' as in Frankenstein; its remark that Frankenstein came 'six years earlier' is an internal slip. The SFE lists 1965 (University of Nebraska Press, ed. Hugh J. Luke, spelled 'Lake' in the summary received) and 1996 (Broadview, ed. Anne McWhir) as the main modern editions. The English Wikipedia also lists Byron's 'Darkness' (1816) and Thomas Campbell's 'The Last Man' (1824) among earlier last-man works, without stating influence; not recorded as leads. Mary Shelley born London 30 August 1797, died London 1 February 1851 (SFE)."
+}

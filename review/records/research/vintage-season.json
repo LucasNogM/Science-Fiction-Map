@@ -1,0 +1,36 @@
+{
+  "id": "vintage-season",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science Fiction, September 1946, under the joint pseudonym Lawrence O'Donnell used by C. L. Moore and Henry Kuttner. After many anthology reprints, among them The Science Fiction Hall of Fame, Volume Two A (1973), it appeared as one half of a 1990 Tor Double with Robert Silverberg's sequel 'In Another Country'.",
+  "firstEdition": { "publisher": "Tor Books", "place": "New York", "year": 1990 },
+  "authors": [
+    { "id": "c-l-moore", "name": "C. L. Moore", "nameOriginal": null, "born": 1911, "died": 1987, "country": "US", "gender": "woman" },
+    { "id": "henry-kuttner", "name": "Henry Kuttner", "nameOriginal": null, "born": 1915, "died": 1958, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Oliver Wilson has agreed to sell his old house for three times its value if the buyers can have it in May, but three strangers, Omerie, Klia and Kleph, have rented it for that month and will not leave. Beautiful, poised and oddly foreign, they enjoy small luxuries and a 'symphonia', a sensory recording that turns historical disasters into art. Oliver, though engaged to Sue, is drawn to Kleph and pieces together the truth: they are tourists from the future, who visit history's finest seasons, such as an autumn in medieval Canterbury. More visitors arrive at the end of May, and a meteorite strikes the city and sets it ablaze; the tourists had come to watch from the house, which they knew would survive. As the others leave for Charlemagne's coronation, the composer Cenbe tells Oliver that they could prevent such disasters but will not, since changing the past would erase their own world. Oliver writes a warning that no one will read: the meteorite has brought a plague, the Blue Death, which kills him and multitudes, and in the future Cenbe's new symphonia, built around Oliver's anguished face, is a triumph.",
+  "readings": "The SFE calls it 'the classic Vintage Season', a story of 'time-travelling tourists' who 'delectate the Disaster' of a meteor strike that will cause a deadly plague, notes the 'passionate sexual emotions' a visitor arouses in the hero as 'an early representation in sf of the human dream that Exogamy and Paradise are somehow linked', and praises a style 'carefully controlled' and 'combined with an earnest emotionality which was underappreciated at the time'. James Gunn called it 'perhaps the ultimate expression of Catherine L. Moore's art'; Damon Knight, 'hauntingly memorable'. Ray Davis (A Personal Anthology) stresses that it is told from the side of 'the year-rounders rather than the summer people'. Its outlook is bleak: the future treats past suffering as aesthetic spectacle and will not intervene, and the ending is fatal for the hero, though humanity survives the plague.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Moore, C L\"", "url": "https://sf-encyclopedia.com/entry/moore_c_l" },
+    { "label": "Wikipedia, Vintage Season", "url": "https://en.wikipedia.org/wiki/Vintage_Season", "note": "Plot, authorship (Knight, Asimov, Magill), reception (Gunn, Moskowitz, Stover, del Rey) and derivative works." },
+    { "label": "Wikipedia (fr), Saison de grand cru", "url": "https://fr.wikipedia.org/wiki/Saison_de_grand_cru", "note": "Ending and publication history." },
+    { "label": "A Personal Anthology, entry on 'Vintage Season' (Ray Davis, guest editor)", "url": "https://apersonalanthology.com/tag/cl-moore/" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "In Another Country (Robert Silverberg, 1989)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Robert Silverberg wrote a story about the aftermath, \"In Another Country\", which was published in Isaac Asimov's Science Fiction Magazine in 1989 and reprinted with Vintage Season as a Tor Double in 1990.",
+      "source": { "label": "Wikipedia, Vintage Season", "url": "https://en.wikipedia.org/wiki/Vintage_Season", "note": "The SFE likewise lists the 1990 double 'with a sequel, In Another Country by Robert Silverberg'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, magazine and pseudonym agree in the SFE, English and French Wikipedia. Authorship: the corpus credits both writers, as Wikipedia does, but the SFE groups the story with works that 'seem essentially Moore's', and Damon Knight called it 'almost entirely' hers. firstEdition: the SFE lists the 1990 double as a 'chap dos', its notation for a book publication of the work itself, and Wikipedia names it a Tor Double; Tor's place (New York) is supplied from general knowledge, and a reviewer may decide whether one half of a dos counts as a book of its own. No cover: Commons has no Astounding issue of 1946 (its Astounding year categories skip from 1941 to 1947), and the English, French and Spanish articles have no infobox image; the Tor Double cover was not found on any Wikimedia site. No award: sfadb lists none, and no Retro Hugos were given for 1946 works; its first place in Locus's 1999 all-time novella poll is a reference list. Not recorded as leads: Wikipedia's note that Silverberg 'had also taken up the theme of time-travel-as-tourism' in Up the Line (1969), which does not say he drew on this story, and the film Timescape (1992)."
+}

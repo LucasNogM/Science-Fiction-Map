@@ -1,0 +1,58 @@
+{
+  "id": "dragons-egg",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1980 by Ballantine Books under its Del Rey imprint, New York, in hardcover (cover by Darrell K. Sweet) and paperback.",
+  "firstEdition": { "publisher": "Ballantine Books / Del Rey", "place": "New York", "year": 1980 },
+  "authors": [
+    { "id": "robert-l-forward", "name": "Robert L. Forward", "nameOriginal": null, "born": 1932, "died": 2002, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "First Novel", "year": 1981, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert L. Forward", "url": "https://www.sfadb.com/Robert_L_Forward" } },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1983, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert L. Forward", "url": "https://www.sfadb.com/Robert_L_Forward" } }
+  ],
+  "synopsis": "Half a million years ago a supernova fifty light-years from Earth left behind a neutron star twenty kilometres across, with a surface gravity 67 billion times Earth's; its radiation also touched the forebears of humankind. As the crust cools, a nuclear chemistry gives rise to life, and to the cheela: flattened beings the size of a sesame seed, with the mass of a human, living a million times faster than people do. In May 2050 a human expedition arrives to study the star. Over what is for the humans a few days, the cheela pass through clans, farming, migrations and religion, worshipping the ship's light as a god; tracking its satellites gives them writing and astronomy. They build a vast signal the humans notice, and the two species begin to talk by laser. The humans send their library; within hours the cheela master its science, deduce that one supernova shaped both races and learn to manipulate gravity, surpassing their 'Slow Ones' and visiting their ship. Judging that handing over their technology would stunt human growth, the cheela leave knowledge hidden in places hard to reach and say farewell on 21 June 2050.",
+  "readings": "The SFE entry praises its \"most intriguing venue\" and \"immensely enjoyable\" cheela, and notes that the speed of their history produces \"a dramatic inversion\" of the awe at deep time that sf usually inspires. John Clute found that it \"generates a sense of wonder that is positively joyous\", calling it \"a romance of science\". Greg Costikyan called it \"the epitome of what 'hard' science fiction is all about\", and Lambourne, Shallis and Shortland an \"excellent example of hard science fiction\", resting on its research; Robert Lambourne treats Forward as the successor of Hal Clement. Chris Aylott judged the humans drab and the ideas foremost. The attitude is enthusiastic: physics is a source of wonder, contact is peaceful, and the more advanced species chooses generosity and restraint.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Forward, Robert L\"", "url": "https://sf-encyclopedia.com/entry/forward_robert_l" },
+    { "label": "Wikipedia (en), \"Dragon's Egg\"", "url": "https://en.wikipedia.org/wiki/Dragon%27s_Egg", "note": "Plot including the ending; reception (Clute, Aylott, Costikyan, Lambourne et al., Shostak, Pierce); Drake as inspiration; sequel." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:DragonsEgg.jpg",
+    "edition": "Ballantine Books / Del Rey, New York, 1980 (cover by Darrell K. Sweet)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), labelled '1st edition' and captioned 'First edition cover'; the file page does not say whether it shows the hardcover or the paperback, both of 1980 with Sweet's art. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Mission of Gravity (Hal Clement, 1953)",
+      "corpusId": "mission-of-gravity",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Bob Forward writes in the tradition of Hal Clement's Mission of Gravity and carries it a giant step (how else?) forward.",
+      "source": { "label": "Wikipedia (en), \"Dragon's Egg\"", "url": "https://en.wikipedia.org/wiki/Dragon%27s_Egg", "note": "Isaac Asimov's cover blurb, as quoted by Wikipedia. The article adds: 'Robert Lambourne regards Forward, especially in Dragon's Egg, as the successor of Hal Clement, whose Mission of Gravity exemplifies the most strongly science-based science fiction.' Forward also recalled discussing high-gravity life with Clement." }
+    },
+    {
+      "work": "Frank Drake's proposal of life on neutron stars (Frank Drake, 1973)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Writer Robert L. Forward described being inspired by astronomer Frank Drake's suggestion in 1973 that intelligent life could inhabit neutron stars.",
+      "source": { "label": "Wikipedia (en), \"Dragon's Egg\"", "url": "https://en.wikipedia.org/wiki/Dragon%27s_Egg", "note": "A scientific suggestion, not a literary work." }
+    },
+    {
+      "work": "Starquake (Robert L. Forward, 1985)",
+      "corpusId": "starquake",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1985, Forward published Starquake, a sequel to Dragon's Egg.",
+      "source": { "label": "Wikipedia (en), \"Dragon's Egg\"", "url": "https://en.wikipedia.org/wiki/Dragon%27s_Egg", "note": "SFE also lists Starquake as the sequel." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (Ballantine/Del Rey, New York, 1980). The Wikipedia infobox names Del Rey, its publication table Ballantine Books: Del Rey is Ballantine's sf imprint. The Locus 1981 sf-novel poll placed it fourteenth, below the top-five threshold, so only the first-novel win is recorded. sfadb also lists Forward's article \"A Taste of Dragon's Egg\" (Analog readers' poll 1981, second place), a separate non-fiction piece, left out."
+}

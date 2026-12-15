@@ -1,0 +1,30 @@
+{
+  "id": "the-star-wells",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in The Graphic (London), in its Christmas Number of December 1897. First collected in Tales of Space and Time (Doubleday & McClure, New York, 1899), and later in The Country of the Blind and Other Stories (Thomas Nelson and Sons, 1911).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Around 1900 astronomers notice Neptune's motion becoming erratic; a glowing body from outer space strikes it, and the two fuse into a blazing new star that falls inward toward the Sun. As it grows nightly brighter, scientists reassure the public, but one mathematician, reckoning with Jupiter's pull, predicts it will strike or graze the Earth. It passes close: its heat melts ice and snow, its pull raises tides, earthquakes, eruptions and storms, islands are swept away and millions die, until, deflected by the Moon, it swings past. Survivors resettle toward the poles of a changed, hotter world, while Martian astronomers, watching, note how little damage the Earth seems to have suffered.",
+  "readings": "The Wikipedia article, without naming a critic, treats it as the story that began the sub-genre of a world or sun striking, or nearly striking, the Earth, later followed by When Worlds Collide and Lucifer's Hammer, and reads the mathematician's defiance of the coming end as \"a clear statement of 19th century scientific rationalism\".",
+  "contentSources": [
+    { "label": "Wikipedia, \"The Star (Wells short story)\"", "url": "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)" },
+    { "label": "Wikipedia, \"Tales of Space and Time\"", "url": "https://en.wikipedia.org/wiki/Tales_of_Space_and_Time", "note": "First appearance in The Graphic, December 1897; first collection Doubleday & McClure, 1899." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Wells_TalesSpaceTime(1st_edition).jpg",
+    "edition": "Tales of Space and Time, Doubleday & McClure, New York, 1899",
+    "isFirstEdition": false,
+    "notes": "Not the first appearance: the story first appeared in The Graphic, Christmas Number, December 1897, and no image of that issue was found on Wikimedia Commons. This is the first-edition cover of the first collection to include it, a low-resolution file on the English Wikipedia tagged non-free (fair use), although an 1899 cover is likely public domain. The story's own Wikipedia article has no infobox image."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entries \"Wells, H G\" and \"Disaster\" could not be read (every fetch of sf-encyclopedia.com failed with a connection reset); identity rests on Wikipedia (the story's article and the collection's) and the batch's screening notes. The story's article gives only the year 1897 and The Graphic; the December 1897 date is from the Tales of Space and Time article. Too early for any award; the SFADB citations name the collection, not the story (batch note)."
+}

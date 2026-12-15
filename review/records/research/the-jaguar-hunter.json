@@ -1,0 +1,44 @@
+{
+  "id": "the-jaguar-hunter",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Arkham House, Sauk City, Wisconsin, in May 1987, Shepard's first book with the house: a hardcover of 3,194 copies (a second printing of 1,508 followed that year), with a foreword by Michael Bishop and a dust jacket by J. K. Potter. It gathers eleven stories first published in 1984 to 1986 in F&SF, Isaac Asimov's Science Fiction Magazine and Universe 14.",
+  "firstEdition": { "publisher": "Arkham House", "place": "Sauk City, Wisconsin", "year": 1987 },
+  "authors": [
+    { "id": "lucius-shepard", "name": "Lucius Shepard", "nameOriginal": null, "born": 1943, "died": 2014, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "World Fantasy Award", "category": "Collection", "year": 1988, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" } },
+    { "award": "Locus Award", "category": "Collection", "year": 1988, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" } }
+  ],
+  "synopsis": "Eleven stories with a foreword by Michael Bishop. In the title story Esteban, a Honduran hunter whose wife has run them into debt with the merchant Onofrio by buying a television, agrees to kill a black jaguar that is holding up building work at Barrio Carolina, although his father taught him never to hunt the sacred black jaguars. The jaguar is Miranda, a woman who can take animal form and who tells him the gods have opened a door from the barrio into a better world. They become lovers, and when armed men come to hunt her, Esteban kills them and follows her into the sea, toward the door to the other world. 'Salvador' and the Nebula-winning novella 'R & R' are science fiction of a near-future, high-tech American jungle war in Central America; 'Black Coral' follows an American living on an island off Honduras; 'The Night of White Bhairab' is a ghost story set in Nepal; 'How the Wind Spoke at Madaket' is set on Nantucket; and in 'The Man Who Painted the Dragon Griaule' a young painter, Meric Cattanay, proposes to kill a vast dormant dragon by covering it, over decades, with poisonous paint.",
+  "readings": "SFE says Shepard's works are best perceived glowing through the coils of fantastika, notes the often suggested influence of the Latin American magic-realist tradition, finds Joseph Conrad the writer he most resembles, and likens the entangling intricacies of the Griaule story to García Márquez's Macondo; R & R, it says, shapes a novel that stages a Vietnam War in the Western Hemisphere. The Wikipedia article on Shepard reads the early Central American stories, the title story among them, as explorations of cultural clash, beside clearly science-fictional tales of near-future jungle war. In the title story the clash is tradition against modernization, debt, television and construction against the sacred jaguar, resolved by escape into another world. Orson Scott Card called Shepard 'the best new short-fiction writer of the eighties'; Neil Barron called the book one of the finest collections of fantasy and science fiction of the 1980s.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Shepard, Lucius\"", "url": "https://sf-encyclopedia.com/entry/shepard_lucius" },
+    { "label": "Wikipedia (en), \"The Jaguar Hunter\"", "url": "https://en.wikipedia.org/wiki/The_Jaguar_Hunter", "note": "Publication details and contents; quotes Orson Scott Card (F&SF, November 1987) and Neil Barron (Anatomy of Wonder, 5th ed., 2004)." },
+    { "label": "Wikipedia (en), \"Lucius Shepard\"", "url": "https://en.wikipedia.org/wiki/Lucius_Shepard", "note": "Themes of the Central American stories; 'Black Coral' and the jungle-war stories." },
+    { "label": "Writing Atlas, \"The Jaguar Hunter\" by Lucius Shepard", "url": "https://writingatlas.com/story/lucius-shepard-the-jaguar-hunter", "note": "Plot of the title story to its ending; tradition against modernization." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Jaguar_hunter.jpg",
+    "edition": "Arkham House, Sauk City, Wisconsin, 1987 (dust jacket by J. K. Potter)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), a capture of the physical dust jacket from an AbeBooks listing, described as the 'dust-jacket illustration by Jeffrey K. Potter'. The file page names no edition, but Wikipedia credits Potter with the Arkham House first edition; later editions (Paladin 1988, Bantam 1989, Four Walls Eight Windows 2001) had other covers, though this was not checked. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Life During Wartime (Lucius Shepard, 1987)",
+      "corpusId": "life-during-wartime",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "[R&R] later became part of the 1987 novel Life During Wartime.",
+      "source": { "label": "Wikipedia (en), \"Lucius Shepard\"", "url": "https://en.wikipedia.org/wiki/Lucius_Shepard", "note": "The relation is through the collection's novella 'R & R' (corpus id r-and-r, excluded); SFE says 'R&R' 'shapes the first part of the book'. The novel incorporates the novella and continues its story; 'rewriting' may fit as well." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Arkham House, 1987, and the eleven stories agree in sfadb, SFE and Wikipedia. The stories' own awards (the Nebula for 'R & R', the nominations for the title story and others) are not the collection's and are left out. Later editions changed the contents: the Bantam reprint drops 'R & R'; the British Paladin edition (1988) drops it and adds three stories; the 2001 reissue adds one. Only part of the eleven stories is described in the synopsis, from the sources read."
+}

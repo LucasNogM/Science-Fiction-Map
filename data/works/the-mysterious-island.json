@@ -1,0 +1,161 @@
+{
+  "id": "the-mysterious-island",
+  "titles": {
+    "main": "L'Île mystérieuse",
+    "en": "The Mysterious Island",
+    "pt": "A ilha misteriosa",
+    "es": "La isla misteriosa"
+  },
+  "authors": [
+    "jules-verne"
+  ],
+  "year": 1874,
+  "format": "novel",
+  "language": "fr",
+  "country": "FR",
+  "traditions": [
+    "francophone"
+  ],
+  "subgenres": [
+    {
+      "id": "extraordinary-voyage",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: The Mysterious Island",
+        "url": "https://en.wikipedia.org/wiki/The_Mysterious_Island",
+        "note": "infobox series \"The Extraordinary Voyages\"; genre \"Adventure novel, Science fiction\"; categories \"Science fiction adventure novels\", \"Robinsonades\""
+      }
+    }
+  ],
+  "venue": "magazine",
+  "relevance": {
+    "influence": 2,
+    "acclaim": 1,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 2,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Serialized 1874-75 as a sequel to Vingt mille lieues: Union balloonists stranded on a Pacific island rebuild industrial technology from nothing, aided in secret by Captain Nemo and the Nautilus. SFE calls it a long, engaging Robinsonade, less rich in SF imagery; it is the standard scientific Robinsonade, widely translated and repeatedly filmed (Harryhausen's 1961 film among others).",
+      "es": "Publicada por entregas en 1874-1875 como continuación de Veinte mil leguas de viaje submarino: unos aeronautas de la Unión varados en una isla del Pacífico reconstruyen desde cero la técnica industrial, ayudados en secreto por el capitán Nemo y el Nautilus. La SFE la llama una robinsonada larga y atractiva, menos rica en imágenes de CF; es la robinsonada científica canónica, muy traducida y llevada al cine muchas veces (entre otras, en la película de Harryhausen de 1961).",
+      "esFrom": "aa14ff99",
+      "pt": "Publicado em folhetim em 1874-75 como continuação de Vinte mil léguas submarinas: balonistas da União, isolados numa ilha do Pacífico, reconstroem do nada a tecnologia industrial, ajudados em segredo pelo capitão Nemo e pelo Nautilus. A SFE o chama de uma robinsonada longa e envolvente, menos rica em imagens de FC; é a robinsonada científica canônica, e foi amplamente traduzido e filmado várias vezes (entre outros, o filme de Harryhausen de 1961).",
+      "ptFrom": "aa14ff99"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"",
+        "url": "https://sf-encyclopedia.com/entry/verne_jules",
+        "note": "Serial 1874-75, book in three volumes 1874-75; 'a long, engaging Robinsonade' with Nemo as Mysterious Stranger."
+      },
+      {
+        "label": "Wikipedia (pointer): Jules Verne bibliography",
+        "url": "https://en.wikipedia.org/wiki/Jules_Verne_bibliography",
+        "note": "Serial and book 1874-75."
+      },
+      {
+        "label": "Skoob, A Ilha Misteriosa (Classicos Zahar, 2015)",
+        "url": "https://www.skoob.com.br/book/516460",
+        "note": "Brazilian annotated edition, 552 pages; Rocco also issued Clarice Lispector's adaptation."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "organized-science",
+      "mode": "develops",
+      "description": {
+        "en": "Led by the engineer Cyrus Smith, five castaways on an uninhabited Pacific island rebuild from nothing fire, pottery, iron, explosives and a telegraph, a whole programme of applied science.",
+        "es": "Guiados por el ingeniero Ciro Smith, cinco náufragos en una isla deshabitada del Pacífico reconstruyen desde cero el fuego, la alfarería, el hierro, los explosivos y un telégrafo, todo un programa de ciencia aplicada.",
+        "esFrom": "08b16e13",
+        "pt": "Liderados pelo engenheiro Cyrus Smith, cinco náufragos numa ilha deserta do Pacífico reconstroem do nada o fogo, a cerâmica, o ferro, os explosivos e um telégrafo, todo um programa de ciência aplicada.",
+        "ptFrom": "08b16e13"
+      }
+    },
+    {
+      "code": "extraordinary-invention",
+      "mode": "conventional",
+      "description": {
+        "en": "Captain Nemo, the unseen protector who helps the colonists at critical moments, proves to be dying aboard his submarine, the Nautilus, which becomes his tomb.",
+        "es": "El capitán Nemo, el protector invisible que ayuda a los colonos en los momentos críticos, resulta estar muriéndose a bordo de su submarino, el Nautilus, que se convierte en su tumba.",
+        "esFrom": "ff13223f",
+        "pt": "O capitão Nemo, o protetor invisível que ajuda os colonos em momentos críticos, revela-se moribundo a bordo de seu submarino, o Nautilus, que se torna seu túmulo.",
+        "ptFrom": "ff13223f"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "technology-progress",
+      "weight": 3
+    },
+    {
+      "code": "survival",
+      "weight": 3
+    },
+    {
+      "code": "human-nature",
+      "weight": 2
+    },
+    {
+      "code": "discovery-wonder",
+      "weight": 2
+    },
+    {
+      "code": "justice-vengeance",
+      "weight": 1
+    },
+    {
+      "code": "colonialism-empire",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": 1,
+    "horizon": 1,
+    "ambivalent": false,
+    "note": {
+      "en": "The novel examines no society beyond the castaways' small colony (0). Applied science is what lets them remake their world and is shown with favour, though the eruption marks its limit, where 'toute leur science, toute leur intelligence ne pouvait rien' (+1); the island is destroyed, but the rescued colonists found a new colony in Iowa with Nemo's jewels (+1).",
+      "es": "La novela no examina ninguna sociedad más allá de la pequeña colonia de los náufragos (0). La ciencia aplicada es lo que les permite rehacer su mundo y se muestra con favor, aunque la erupción marca su límite, allí donde “toda su ciencia, toda su inteligencia, nada podían” (+1); la isla queda destruida, pero los colonos rescatados fundan una nueva colonia en Iowa con las joyas de Nemo (+1).",
+      "esFrom": "e353cdfb",
+      "pt": "O romance não examina nenhuma sociedade além da pequena colônia dos náufragos (0). A ciência aplicada é o que lhes permite refazer seu mundo e é mostrada com simpatia, embora a erupção marque seu limite, quando “toda a sua ciência, toda a sua inteligência nada podia” (+1); a ilha é destruída, mas os colonos resgatados fundam uma nova colônia em Iowa com as joias de Nemo (+1).",
+      "ptFrom": "e353cdfb"
+    }
+  },
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "J. Hetzel",
+      "place": {
+        "en": "Paris",
+        "es": "París",
+        "esFrom": "5dd272b4",
+        "pt": "Paris",
+        "ptFrom": "5dd272b4"
+      },
+      "year": 1874
+    },
+    "firstEdition": true,
+    "license": "public-domain",
+    "source": {
+      "label": "commons.wikimedia.org, \"L'ile mysterieuse 1874 (151897609).jpg\"",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27ile_mysterieuse_1874_(151897609).jpg"
+    }
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "titles.en",
+      "format",
+      "cover"
+    ],
+    "note": "The SFE entry 'Verne, Jules' could not be fetched (connection reset on every attempt). The year 1874 holds in both Wikipedias, but the serial's dates conflict (French Wikipedia 1 January 1874 to 15 December 1875 in the Magasin d'éducation et de récréation; English Wikipedia August 1874 to September 1875, venue not named). Both Wikipedias date the French book to November 1875 (the illustrated grand in-8, 22 November 1875 in French Wikipedia); firstEdition.year 1874 follows the screening's SFE note (book in three volumes, 1874-75) and the Hetzel [1874] imprint in the Polish catalogue, and should be checked. English Wikipedia says Sampson Low's English edition (September 1875) predates the French book. Verne's draft, rejected by Hetzel, was titled 'Shipwrecked Family: Marooned with Uncle Robinson' (translated by Sidney Kravitz, 2011). A crossover sequel to Vingt mille lieues sous les mers and Les Enfants du capitaine Grant."
+  }
+}

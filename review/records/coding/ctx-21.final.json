@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "insatiability",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 1
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept heroism-leadership (A, B); kept nation-nationalism (A, C); kept alienation (B, C); dropped nation-nationalism (over the limit of 6)"
+    }
+  ]
+}

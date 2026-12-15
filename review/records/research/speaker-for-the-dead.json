@@ -1,0 +1,37 @@
+{
+  "id": "speaker-for-the-dead",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardback by Tor, New York, in March 1986, with a cover by John Harris, as the second Ender novel; a revised edition with a new introduction followed from Tor in 1991.",
+  "firstEdition": { "publisher": "Tor", "place": "New York", "year": 1986 },
+  "authors": [
+    { "id": "orson-scott-card", "name": "Orson Scott Card", "nameOriginal": null, "born": 1951, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Best Novel", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "Hugo Award", "category": "Best Novel", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" }, "note": "3rd place." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "Kurd Laßwitz Preis", "category": "Foreign Novel", "year": 1989, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } }
+  ],
+  "synopsis": "Three thousand years after the xenocide of the Formics, Ender, kept young by near-light travel, has written The Hive Queen under the name Speaker for the Dead and carries the last dormant queen with him. On Lusitania, a Brazilian Catholic colony fenced off from the sentient pequeninos, the xenologers Pipo and Libo are found ritually cut open. Called to speak the dead, Ender uncovers the biologist Novinha's family secrets and the truth Pipo had grasped: the Descolada virus links every native life form, and dead pequeninos become trees. The colony defies Congress, which has ordered it disbanded, and Ender performs the rite that gives the pequenino Human his 'third life'. He marries Novinha and settles the Hive Queen on Lusitania.",
+  "readings": "SFE reads the novel as Ender's atonement for xenocide: as Speaker he tells the truth of a life at its end, helping a community heal, while the pequeninos' biology, whose 'unravelling is fascinatingly prolonged', is slowly understood. By the end Ender takes on a messianic role; SFE counts the Ender saga among 'the very few serious moral tales set among the stars'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Card, Orson Scott\"", "url": "https://sf-encyclopedia.com/entry/card_orson_scott" },
+    { "label": "Wikipedia (en), \"Speaker for the Dead\"", "url": "https://en.wikipedia.org/wiki/Speaker_for_the_Dead", "note": "Plot, including the ending; publication March 1986." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Speaker_dead_cover.jpg",
+    "edition": "Tor, New York, 1986, first edition hardback, cover by John Harris",
+    "isFirstEdition": true,
+    "notes": "File in the English Wikipedia infobox, captioned 'Cover of first edition (hardcover)', with John Harris credited; SFE credits the 1986 Tor hardback cover to John Harris too. Presumably non-free; the file page was not opened. A Commons search found no cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Tor, New York, 1986) and Wikipedia (Tor, March 1986). Wikipedia dates the Nebula 1986, the year the award is named for; sfadb gives 1987, the year of presentation, used here. SFE notes that Ender's Game and this novel each won both Hugo and Nebula, the first time one writer won both in consecutive years. The Campbell Memorial 3rd place and the SF Chronicle poll come from sfadb only. The corpus pt title (Orador dos Mortos) was not checked: none of the three pages gives the Brazilian edition."
+}

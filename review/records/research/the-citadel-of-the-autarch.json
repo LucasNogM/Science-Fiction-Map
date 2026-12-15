@@ -1,0 +1,38 @@
+{
+  "id": "the-citadel-of-the-autarch",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardback by Simon and Schuster under its Timescape Books imprint, New York, in 1983 (the book is dated 1982), with cover art by Don Maitz, as the fourth and last volume of The Book of the New Sun.",
+  "firstEdition": { "publisher": "Simon and Schuster / Timescape Books", "place": "New York", "year": 1983 },
+  "authors": [
+    { "id": "gene-wolfe", "name": "Gene Wolfe", "nameOriginal": null, "born": 1931, "died": 2019, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1984, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1984, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "Wikipedia gives 1983, the year of eligibility." },
+    { "award": "BSFA Award", "category": "Novel", "year": 1984, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Locus Award", "category": "Fantasy Novel", "year": 1983, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "2nd place in the Locus poll." },
+    { "award": "Balrog Award", "category": "Novel", "year": 1983, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1984, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "2nd place in the readers' poll." },
+    { "award": "Prix Apollo", "category": "Novel", "year": 1985, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "French award, given for the French translation; the sfadb names no category." }
+  ],
+  "synopsis": "Recovering from fever in the north, Severian revives a dead soldier with the Claw and stays at a Pelerine camp, where he judges a storytelling contest among the wounded. Drawn into the war against the Ascians, he is nearly killed and is rescued by the androgynous Autarch, whom he had met at the House Absolute. Their flier is shot down, and Vodalus's men hand them to the Ascians; there, as the dying Autarch asked, Severian takes the alzabo drug and eats his flesh, absorbing the minds of all past Autarchs. Warned by an alien envoy that he will face a test deciding whether humanity regains the stars, he returns to Nessus as Autarch, resolved to bring the New Sun.",
+  "readings": "The SFE reads the close as 'a memorable Slingshot Ending': Severian, recognized by the ruler as 'his appointed heir', absorbs the Autarchs' memories and vows to bring the New Sun, 'both White Hole and Revelation'. Here 'sf and Catholicism breed together', and his life becomes 'a secular rendering of the parousia'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wolfe, Gene\"", "url": "https://sf-encyclopedia.com/entry/wolfe_gene", "note": "First edition (Simon and Schuster/Timescape Books, New York, 1983, 'dated 1982', hb, cover by Don Maitz), author's dates (born New York 7 May 1931, died Peoria 14 April 2019), reading of the ending." },
+    { "label": "Wikipedia (en), \"The Citadel of the Autarch\"", "url": "https://en.wikipedia.org/wiki/The_Citadel_of_the_Autarch", "note": "Plot, The Urth of the New Sun as a coda, reviews by Dave Langford and Dave Pringle." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheCitadelOfTheAutarch.jpg",
+    "edition": "Simon and Schuster / Timescape Books, New York, 1983, hardback, cover art by Don Maitz",
+    "isFirstEdition": true,
+    "notes": "English Wikipedia infobox, captioned 'First edition', with Don Maitz as cover artist; the SFE credits the first edition's cover to Don Maitz. Local, presumably non-free file (citation use); the file page was not opened. Commons not searched separately."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Simon and Schuster/Timescape Books, New York, 1983) and Wikipedia (1983, 317 pp); the sfadb lists Timescape. The SFE notes the book is 'dated 1982', and the sfadb places it in the 1983 Locus poll, which covered 1982 books, so it seems to have reached shops late in 1982; the corpus year 1983 follows the SFE and Wikipedia and is left as is. The 17th place in the 1984 Locus sf poll is below the top five and is not recorded. The Brazilian title A Cidadela do Autarca comes from the batch and was not rechecked."
+}

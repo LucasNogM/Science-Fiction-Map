@@ -1,0 +1,427 @@
+{
+  "batch": "rel-06",
+  "pairs": [
+    {
+      "pair": "when-the-sleeper-wakes--ashes-ashes",
+      "source": {
+        "id": "when-the-sleeper-wakes",
+        "title": "When the Sleeper Wakes",
+        "year": 1899,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "ashes-ashes",
+        "title": "Ashes, Ashes",
+        "original": "Ravage",
+        "year": 1943,
+        "authors": [
+          "René Barjavel"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "ashes-ashes",
+          "type": "influence",
+          "quote": "[the future cities] rappelle Wells dont Barjavel était un grand lecteur",
+          "source": {
+            "label": "Wikipedia (fr), Ravage (roman)",
+            "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)",
+            "note": "The article calls the resemblances between Ravage's future cities and those of Quand le dormeur s'éveillera and Histoire des temps à venir 'évidentes'; it states resemblance and Barjavel's reading of Wells rather than a direct claim of borrowing."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-first-men-in-the-moon--a-deepness-in-the-sky",
+      "source": {
+        "id": "the-first-men-in-the-moon",
+        "title": "The First Men in the Moon",
+        "year": 1900,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "a-deepness-in-the-sky",
+        "title": "A Deepness in the Sky",
+        "year": 1999,
+        "authors": [
+          "Vernor Vinge"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-first-men-in-the-moon",
+          "type": "homage",
+          "quote": "Vernor Vinge's A Deepness in the Sky has an antigravity material of the same name.",
+          "source": {
+            "label": "Wikipedia (en), \"The First Men in the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon",
+            "note": "Paraphrased fragment from the list of later uses of cavorite; the article only states the shared name, so the homage reading is weak."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-first-men-in-the-moon--cat-country",
+      "source": {
+        "id": "the-first-men-in-the-moon",
+        "title": "The First Men in the Moon",
+        "year": 1900,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "cat-country",
+        "title": "Cat Country",
+        "original": "貓城記",
+        "year": 1932,
+        "authors": [
+          "Lao She"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "cat-country",
+          "type": "influence",
+          "quote": "While the setting on Mars, the acknowledged influence of H. G. Wells' The First Men in the Moon and the dystopian content have led to Cat Country being classified as science fiction",
+          "source": {
+            "label": "Wikipedia (en), \"Cat Country\"",
+            "url": "https://en.wikipedia.org/wiki/Cat_Country"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-first-men-in-the-moon--out-of-the-silent-planet",
+      "source": {
+        "id": "the-first-men-in-the-moon",
+        "title": "The First Men in the Moon",
+        "year": 1900,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "out-of-the-silent-planet",
+        "title": "Out of the Silent Planet",
+        "year": 1938,
+        "authors": [
+          "C. S. Lewis"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-first-men-in-the-moon",
+          "type": "response",
+          "quote": "The influence of Wells's book is especially visible in Out of the Silent Planet...",
+          "source": {
+            "label": "Wikipedia (en), \"The First Men in the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon",
+            "note": "Lewis described his science fiction as 'inspired by and written as an antithesis to those of H. G. Wells'; in his novel 'the businessman-scientist pair are the villains of the piece', and Weston holds views 'diametrically opposite to Cavor's'. Lewis called Wells's novel 'the best of the sort I have read' in a letter to Roger Lancelyn Green."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-purple-cloud--at-the-mountains-of-madness",
+      "source": {
+        "id": "the-purple-cloud",
+        "title": "The Purple Cloud",
+        "year": 1901,
+        "authors": [
+          "M. P. Shiel"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "at-the-mountains-of-madness",
+        "title": "At the Mountains of Madness",
+        "year": 1936,
+        "authors": [
+          "H. P. Lovecraft"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "at-the-mountains-of-madness",
+          "type": "influence",
+          "quote": "Some details of the story may also have been taken from M. P. Shiel's 1901 Arctic exploration novel The Purple Cloud, which was republished in 1930.",
+          "source": {
+            "label": "Wikipedia (en), \"At the Mountains of Madness\"",
+            "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "altneuland--a-week-in-future-wales",
+      "source": {
+        "id": "altneuland",
+        "title": "Old-New Land",
+        "original": "Altneuland",
+        "year": 1902,
+        "authors": [
+          "Theodor Herzl"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "a-week-in-future-wales",
+        "title": "A Week in Future Wales",
+        "original": "Wythnos yng Nghymru Fydd",
+        "year": 1957,
+        "authors": [
+          "Islwyn Ffowc Elis"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-week-in-future-wales",
+          "type": "influence",
+          "quote": "Ysbrydolwyd y stori gan lwyddiant llyfr Altneuland gan Theodor Herzl oedd yn cyflwyno agenda Seioniaeth [...] (The story was inspired by the success of Theodor Herzl's book Altneuland, which presented the agenda of Zionism)",
+          "source": {
+            "label": "Wikipedia (cy), \"Wythnos yng Nghymru Fydd\"",
+            "url": "https://cy.wikipedia.org/wiki/Wythnos_yng_Nghymru_Fydd",
+            "note": "The claim is tagged as needing a source in the article; the rest of the sentence (founding a Jewish settlement in Palestine) is paraphrased."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-modern-utopia--brave-new-world",
+      "source": {
+        "id": "a-modern-utopia",
+        "title": "A Modern Utopia",
+        "year": 1904,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "brave-new-world",
+        "title": "Brave New World",
+        "year": 1932,
+        "authors": [
+          "Aldous Huxley"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-modern-utopia",
+          "type": "subversion",
+          "quote": "This concept of 'islands of exile' was later taken up by Aldus Huxley in Brave New World – but with a reversed value judgement.",
+          "source": {
+            "label": "Wikipedia (en), \"A Modern Utopia\"",
+            "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia",
+            "note": "Wells exiles 'incorrigible reactionaries', Huxley creative rebels. The article misspells Aldous."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-modern-utopia--the-machine-stops",
+      "source": {
+        "id": "a-modern-utopia",
+        "title": "A Modern Utopia",
+        "year": 1904,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-machine-stops",
+        "title": "The Machine Stops",
+        "year": 1909,
+        "authors": [
+          "E. M. Forster"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-modern-utopia",
+          "type": "response",
+          "quote": "E. M. Forster satirised what he regarded as the book's unhealthy conformism in his science-fiction story 'The Machine Stops', first published only four years later, in 1909.",
+          "source": {
+            "label": "Wikipedia (en), \"A Modern Utopia\"",
+            "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-modern-utopia--the-shape-of-things-to-come",
+      "source": {
+        "id": "a-modern-utopia",
+        "title": "A Modern Utopia",
+        "year": 1904,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-shape-of-things-to-come",
+        "title": "The Shape of Things to Come",
+        "year": 1933,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-modern-utopia",
+          "type": "influence",
+          "quote": "Indeed, The Shape of Things to Come takes up many themes of the earlier book, also depicting a self-appointed elite conducting massive social engineering and remaking of the world.",
+          "source": {
+            "label": "Wikipedia (en), \"A Modern Utopia\"",
+            "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-universal-library--the-library-of-babel",
+      "source": {
+        "id": "the-universal-library",
+        "title": "The Universal Library",
+        "original": "Die Universalbibliothek",
+        "year": 1904,
+        "authors": [
+          "Kurd Lasswitz"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-library-of-babel",
+        "title": "The Library of Babel",
+        "original": "La biblioteca de Babel",
+        "year": 1941,
+        "authors": [
+          "Jorge Luis Borges"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-library-of-babel",
+          "type": "influence",
+          "quote": "The story repeats the theme of Borges' 1939 essay \"The Total Library\" (\"La biblioteca total\"), which in turn acknowledges the earlier development of this theme by Kurd Lasswitz in his 1901 story \"The Universal Library\" (\"Die Universalbibliothek\").",
+          "source": {
+            "label": "Wikipedia (en), \"The Library of Babel\"",
+            "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+            "note": "The sentence was returned in fragments and is reassembled here; the article dates Lasswitz's story 1901 in the text and 1904 in its notes (the corpus has 1904). The Spanish article also names Lasswitz (1904), Carroll's Sylvie and Bruno and Theodor Wolff among the precursors Borges lists in the essay."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "red-star--blue-mars",
+      "source": {
+        "id": "red-star",
+        "title": "Red Star",
+        "original": "Красная звезда",
+        "year": 1908,
+        "authors": [
+          "Alexander Bogdanov"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "blue-mars",
+        "title": "Blue Mars",
+        "year": 1996,
+        "authors": [
+          "Kim Stanley Robinson"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "blue-mars",
+          "type": "homage",
+          "quote": "possibly named in homage to the Russian polymath and science fiction writer Alexander Bogdanov ... it is later revealed in Blue Mars that Arkady is a descendant of Alexander",
+          "source": {
+            "label": "Wikipedia (en), \"Mars trilogy\"",
+            "url": "https://en.wikipedia.org/wiki/Mars_trilogy",
+            "note": "The homage is to the author rather than to Red Star itself; the article's 'See also' adds that Red Star is 'Referenced as an inspiration for the Mars Trilogy'. A trilogy-level lead, also recorded for red-mars."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "red-star--red-mars",
+      "source": {
+        "id": "red-star",
+        "title": "Red Star",
+        "original": "Красная звезда",
+        "year": 1908,
+        "authors": [
+          "Alexander Bogdanov"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "red-mars",
+        "title": "Red Mars",
+        "year": 1992,
+        "authors": [
+          "Kim Stanley Robinson"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "red-mars",
+          "type": "influence",
+          "quote": "Referenced as an inspiration for the Mars Trilogy.",
+          "source": {
+            "label": "Wikipedia (en), \"Mars trilogy\"",
+            "url": "https://en.wikipedia.org/wiki/Mars_trilogy",
+            "note": "From the 'See also' entry for Red Star; it concerns the trilogy as a whole. The article also says the character Arkady Bogdanov is 'possibly named in homage' to Alexander Bogdanov."
+          }
+        },
+        {
+          "reportedBy": "red-star",
+          "type": "homage",
+          "quote": "Red Star was influential on American writer Kim Stanley Robinson. His character Arkady Bogdanov, from his Mars Trilogy, is supposed to be a descendant of Alexander Bogdanov.",
+          "source": {
+            "label": "Wikipedia (en), \"Red Star (novel)\", section \"Cultural influences\"",
+            "url": "https://en.wikipedia.org/wiki/Red_Star_(novel)",
+            "note": "The SFE says Robinson acknowledged Red Star's influence on Red Mars (1992) by naming a lead character Arkady Bogdanov. Influence or homage: the naming is a homage, the source also says 'influential'."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

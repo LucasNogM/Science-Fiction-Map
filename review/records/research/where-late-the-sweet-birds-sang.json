@@ -1,0 +1,36 @@
+{
+  "id": "where-late-the-sweet-birds-sang",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Its first part, the novella 'Where Late the Sweet Birds Sang', appeared in Damon Knight's original anthology Orbit 15 (1974); the expanded novel, in three novella-length parts, was published by Harper & Row, New York, in 1976 (207 pages).",
+  "firstEdition": { "publisher": "Harper & Row", "place": "New York", "year": 1976 },
+  "authors": [
+    { "id": "kate-wilhelm", "name": "Kate Wilhelm", "nameOriginal": null, "born": 1928, "died": 2018, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1977, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kate Wilhelm", "url": "https://www.sfadb.com/Kate_Wilhelm" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1977, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kate Wilhelm", "url": "https://www.sfadb.com/Kate_Wilhelm" } },
+    { "award": "Jupiter Award", "category": "Novel", "year": 1977, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kate Wilhelm", "url": "https://www.sfadb.com/Kate_Wilhelm" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1977, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kate Wilhelm", "url": "https://www.sfadb.com/Kate_Wilhelm" }, "note": "Nebula for works of 1976, presented in 1977." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1977, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kate Wilhelm", "url": "https://www.sfadb.com/Kate_Wilhelm" }, "note": "Third place in the jury's ranking." }
+  ],
+  "synopsis": "As pollution, epidemics and war bring civilisation down, a large, educated family builds an isolated community near the Shenandoah River in Virginia. Finding themselves sterile, its scientists, among them David, begin cloning, hoping later generations will recover fertility. The clones, raised in close-knit groups of four to ten, reject sexual reproduction and take over. Molly, separated from her group on an expedition to the ruined cities, grows into an individual; she is exiled and secretly bears a son, Mark, by Ben. Mark, the community's only naturally born person, sees the clones losing creativity and forcibly leads fertile women and children away. Returning twenty years later, he finds the clones have died out, while his own community, born the conventional way, thrives.",
+  "readings": "The SFE sees the novel carrying Wilhelm's preoccupation with clones, 'people-copies', into a Ruined Earth Appalachia, where a cloned society formed to outlast the collapse develops along dangerously narrow lines; it calls each of the three parts 'individually superb'. Its view of the clone society is cautionary, and its ending favours individuality.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wilhelm, Kate\"", "url": "https://sf-encyclopedia.com/entry/wilhelm_kate", "note": "Katie Gertrude Meredith Wilhelm Knight, born Toledo, Ohio, 8 June 1928; died Eugene, Oregon, 8 March 2018. Opening section in Orbit 15 (1974); New York: Harper and Row, 1976, hardback with an M. C. Escher image; Hugo and Jupiter." },
+    { "label": "Wikipedia (en), \"Where Late the Sweet Birds Sang\"", "url": "https://en.wikipedia.org/wiki/Where_Late_the_Sweet_Birds_Sang", "note": "Harper & Row, 1976, 207 pp.; plot including the ending; awards." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Wherelate.jpg",
+    "edition": "Harper & Row, New York, 1976, hardcover, with an image by M. C. Escher",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia; the file page names M. C. Escher as artist and Harper & Row as publisher but no edition; the infobox captions it 'Cover of first edition (hardcover)', and the SFE says the hardback used an Escher image. A Wikimedia Commons search found no cover. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title, format and first edition agree in the SFE (Orbit 15, 1974; New York: Harper and Row, 1976) and Wikipedia (Harper & Row, 1976). The 1974 Orbit novella is the novel's first part; under the protocol's expansion rule the novel keeps 1976, and firstPartYear would be 1974. The Orbit 15 novella placed 11th in the 1975 Locus poll (left out, below 5th). Wikipedia does not name the family, so the synopsis does not either."
+}

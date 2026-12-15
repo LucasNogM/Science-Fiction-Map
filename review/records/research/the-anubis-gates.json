@@ -1,0 +1,87 @@
+{
+  "id": "the-anubis-gates",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Ace Books, New York, in 1983, with cover art by Don Brautigam (credited as 'Don Brautigan'). A revised text appeared in hardback from Chatto & Windus, London, in 1984.",
+  "firstEdition": { "publisher": "Ace Books", "place": "New York", "year": 1983 },
+  "authors": [
+    { "id": "tim-powers", "name": "Tim Powers", "nameOriginal": null, "born": 1952, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Philip K. Dick Award", "category": "Paperback Original", "year": 1984, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" }, "note": "The award has a single category, for original paperbacks. Wikipedia's text calls it the 1983 award, the year of eligibility; the SFE and sfadb give 1984." },
+    { "award": "Locus Award", "category": "Fantasy Novel", "year": 1984, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" }, "note": "2nd place in the Locus poll." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1984, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" }, "note": "For the UK edition; Wikipedia gives 1985." },
+    { "award": "Prix Apollo", "category": "Novel", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" }, "note": "French award with a single category; for the French translation. sfadb names no category." },
+    { "award": "Readercon Award", "category": "Reprint", "year": 1990, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" }, "note": "A small-press award for a reissued edition." },
+    { "award": "Geffen Award", "category": "Fantasy Book", "year": 2001, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Tim Powers", "url": "https://www.sfadb.com/Tim_Powers" }, "note": "Israeli award; for the Hebrew translation." }
+  ],
+  "synopsis": "A botched 1802 attempt by Egyptian sorcerers to summon their old gods against Britain has left gaps in time. In 1983 the dying millionaire J. Cochran Darrow uses them to take a party to hear Coleridge lecture in London in 1810, guided by Brendan Doyle, a scholar of the obscure poet William Ashbless. The gypsy sorcerer Dr Romany kidnaps Doyle, who is stranded in the past. He joins a guild of beggars, befriends Jacky, and is hunted by the clown Horrabin and by Dog-Face Joe, a mad body-switching sorcerer, from whom the stranded Darrow wants a healthy body. In a new body, Doyle realizes that he is Ashbless; he writes down the poems he remembers and uses his knowledge of Ashbless's life to foil the sorcerers, following Romany into 1684 and to Egypt, where he kills their Master. Jacky kills Darrow and Joe; the last sorcerer is devoured in the underworld while Doyle, renewed on Ra's boat, returns, learns that Jacky is a woman and marries her. Decades later he meets his appointed death, kills the double sent to fill it, and sails toward an unknown future.",
+  "readings": "The SFE calls it 'a central example of Steampunk' in which 'Fantasy, sf, horror and historical fiction all marry here with an ease which seems entirely natural': its Egyptian magic is described 'in terms of the precise techniques necessary to operate it', its London underworld is 'patently derived from the work of Charles Dickens', and Doyle's merging with Ashbless makes it a story of identity; it 'may be the easiest of all Powers's books to admire'. Wikipedia's reviewers praise it as entertainment: Dave Langford found that 'Profound it isn't' but it offers 'terrific entertainment', and Chris Henderson called it 'a solid mainstream fantasy novel'. Built on a closed time loop, it treats history as fixed, yet the hero uses that fixity to win; its mood is exuberant and grotesque rather than fearful.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Powers, Tim\"", "url": "https://sf-encyclopedia.com/entry/powers_tim", "note": "Ace Books, New York, 1983, art by Don Brautigam; Chatto & Windus 1984 revision; critical judgement; later Anubis Gates stories." },
+    { "label": "Wikipedia (en), \"The Anubis Gates\"", "url": "https://en.wikipedia.org/wiki/The_Anubis_Gates", "note": "Plot with ending, reviews, influences (Mayhew, Dickens) and later works it inspired." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheAnubisGates(1stEd).jpg",
+    "edition": "Ace Books, New York, 1983, paperback original, cover art by Don Brautigam",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the '1983 Ace Books first edition paperback' and captioned 'Cover of first edition (paperback)' in the infobox. The file page names no artist; the SFE credits Don Brautigam (misprinted as Brautigan). No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "London Labour and the London Poor (Henry Mayhew, 1851)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The novel was influenced by Mayhew's London Labour and the London Poor and, to a lesser degree, the works of Charles Dickens.",
+      "source": { "label": "Wikipedia (en), \"The Anubis Gates\"", "url": "https://en.wikipedia.org/wiki/The_Anubis_Gates", "note": "A non-fiction survey of London's poor." }
+    },
+    {
+      "work": "Works of Charles Dickens (Charles Dickens; no single work named)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "in terms patently derived from the work of Charles Dickens",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Powers, Tim\"", "url": "https://sf-encyclopedia.com/entry/powers_tim", "note": "Said of the novel's London underworld; Wikipedia also names 'the works of Charles Dickens' as a lesser influence." }
+    },
+    {
+      "work": "Nobody's Home: An Anubis Gates Story (Tim Powers, 2014)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "serve as the first volume of the Anubis Gates sequence",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Powers, Tim\"", "url": "https://sf-encyclopedia.com/entry/powers_tim", "note": "The SFE says the novel later came to serve as the first volume of a sequence joined by this novella and The Properties of Rooftop Air (2020), which centres on Horrabin." }
+    },
+    {
+      "work": "The Properties of Rooftop Air (Tim Powers, 2020)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "serve as the first volume of the Anubis Gates sequence",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Powers, Tim\"", "url": "https://sf-encyclopedia.com/entry/powers_tim", "note": "Focused on 'the demoniacal London gang-leader Horrabin'." }
+    },
+    {
+      "work": "All-Consuming Fire (Andy Lane, 1994)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Andy Lane has stated his Doctor Who novel, All-Consuming Fire, was '[his] attempt to emulate' Powers' Anubis Gates.",
+      "source": { "label": "Wikipedia (en), \"The Anubis Gates\"", "url": "https://en.wikipedia.org/wiki/The_Anubis_Gates" }
+    },
+    {
+      "work": "El Ministerio del Tiempo (Javier Olivares and Pablo Olivares, 2015)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Javier Olivares has stated that the novel was … El Ministerio del Tiempo, which he co-created.",
+      "source": { "label": "Wikipedia (en), \"The Anubis Gates\"", "url": "https://en.wikipedia.org/wiki/The_Anubis_Gates", "note": "Spanish television series. The fetch tool elided the middle of the sentence, which describes the novel as one of the main inspirations for the show." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (Ace Books, New York, 1983) and Wikipedia (Ace Books, 1983). The corpus records no series, but the SFE says the novel later came to serve as the first volume of an 'Anubis Gates sequence' of two shorter works (2014, 2020); The Stress of Her Regard (1989) is only 'loosely linked'. Lord Byron appears in this novel and recurs in The Stress of Her Regard. The Locus all-time fantasy polls (1998, 2012) and Fantasy Masterworks are reference lists, not awards, and are left out."
+}

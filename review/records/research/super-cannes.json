@@ -1,0 +1,33 @@
+{
+  "id": "super-cannes",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel by Flamingo, an imprint of HarperCollins, London, in 2000; the Italian translation followed from Feltrinelli, Milan, the same year.",
+  "firstEdition": { "publisher": "Flamingo", "place": "London", "year": 2000 },
+  "authors": [
+    { "id": "j-g-ballard", "name": "J. G. Ballard", "nameOriginal": null, "born": 1930, "died": 2009, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Premio Italia", "category": "International Novel", "year": 2001, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, J. G. Ballard", "url": "https://www.sfadb.com/J_G_Ballard" }, "note": "3rd place." }
+  ],
+  "synopsis": "Paul Sinclair, a grounded pilot, moves with his wife Jane, a paediatrician, to Eden-Olympia, a gated business park above Cannes, where she replaces Dr David Greenwood, who shot several colleagues and then, supposedly, himself. Investigating, Paul finds that the park's overworked executives are kept healthy by the psychiatrist Wilder Penrose's prescription of controlled psychopathy: night raids of beatings, drugs, sex and child prostitution. A security guard, Frank Halder, admits that Greenwood surrendered and was shot, and Paul learns that his rampage was a plan to destroy the worst of this circle. Jane slides into heroin and the circle; the corrupt security chief Zander is killed, and Greenwood's former lover Frances is murdered to frame Paul. Sending Jane to London, Paul arms himself to repeat Greenwood's act before the media.",
+  "readings": "The SFE pairs it with Cocaine Nights as a vision of the 'spiritually frozen Mediterranean littoral', where 'post-twentieth-century hedonists and global-corporation apparatchiks cohabit', its protagonist a detective 'prising loose crimes it does them little good to uncover'. Its imagery has 'become static, but by no means uncharged': an alarmed, satirical view of the corporate enclave.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ballard, J G\"", "url": "https://sf-encyclopedia.com/entry/ballard_j_g" },
+    { "label": "Wikipedia (en), \"Super-Cannes\"", "url": "https://en.wikipedia.org/wiki/Super-Cannes" },
+    { "label": "Wikipedia (it), \"Super-Cannes\"", "url": "https://it.wikipedia.org/wiki/Super-Cannes", "note": "Read for the ending, which the English article does not give." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Super_Cannes_cover.jpg",
+    "edition": "Flamingo, London, 2000, hardback",
+    "isFirstEdition": true,
+    "notes": "File in the lead image of the English Wikipedia article, captioned 'First edition (publ. Flamingo, UK)'; probably a non-free file local to English Wikipedia, so a citation cover. A Commons search for 'Super-Cannes' found only photographs of the Cannes district."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (London: Flamingo, 2000) and Wikipedia (Flamingo, UK, 2000). The English Wikipedia plot stops before the ending, so the Italian article was read as a fourth page for it; it says Greenwood killed nine people and three hostages, and that the novel ends on Paul's plan, not its outcome. The English article calls the book Ballard's third 'closed society' novel after High-Rise and Running Wild, and a 'companion piece' to Cocaine Nights (Claude Lalumière)."
+}

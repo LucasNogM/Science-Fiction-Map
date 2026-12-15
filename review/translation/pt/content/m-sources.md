@@ -1,0 +1,49 @@
+## Fontes
+
+- **O campo**
+  - Darko Suvin, para o novum.
+- **Obras de referência**
+  - The Encyclopedia of Science Fiction, para a crítica, a história e os subgêneros.
+  - A ISFDB, nomeada para a bibliografia.
+  - A Locus Science Fiction Awards Database, para os prêmios.
+  - A Science Fiction Awards Database, para os prêmios.
+  - Os sites dos próprios prêmios.
+  - Catálogos de bibliotecas nacionais e editoras, para as edições brasileiras.
+  - A Wikipédia, como indicação das fontes acima.
+  - *Billion Year Spree*, de Aldiss, uma história do gênero.
+  - A história do gênero de Roberts.
+  - A história do gênero de Luckhurst.
+  - Histórias de cada tradição, citadas pelo nome.
+- **Listas de referência canônicas**
+  - *Science Fiction: The 100 Best Novels*, de Pringle.
+  - Sua continuação, de Broderick e Di Filippo.
+  - Os SF Masterworks.
+  - As enquetes de todos os tempos da Locus.
+  - As enquetes de todos os tempos da Astounding/Analog.
+  - As coleções da Library of America.
+  - *Anatomy of Wonder*.
+  - *100 Must-Read Science Fiction Novels*, de Andrews e Rennison.
+  - *Essential SF*, de Cowie e Chester.
+  - A biblioteca básica de Gunn.
+  - A biblioteca básica de Del Rey.
+  - O *Science Fiction Hall of Fame* da SFWA.
+  - Enquetes nacionais, como as enquetes de todos os tempos da S-F Magazine.
+- **Imagens**
+  - O Wikimedia Commons.
+  - A Open Library.
+  - O Internet Archive.
+  - A Wikipédia na língua original.
+  - Catálogos de bibliotecas e de editoras.
+  - Natural Earth, para o mapa-múndi.
+- **Método**
+  - Os limiares de extensão da SFWA.
+  - ISO 639 para as línguas e ISO 3166 para os países.
+  - O kappa de Cohen.
+  - O alfa de Krippendorff.
+  - O intervalo de Wilson.
+  - O tamanho efetivo de amostra de Kish.
+  - O lift e a informação mútua pontual.
+  - A divergência de Jensen–Shannon.
+  - Barron, Huang, Spang e DeDeo (PNAS, 2018), para a ressonância.
+
+<!-- notes: Titles of sources stay as they are (books in italics where the English has them; The Encyclopedia of Science Fiction, the databases and the series without italics, as in the English). "Wikipedia" rendered "Wikipédia", the site's Portuguese name, as in m-the-record. "all-time polls" rendered "enquetes de todos os tempos"; "the Library of America sets" rendered "as coleções da Library of America"; "a pointer to the sources above" rendered "indicação das fontes acima". "Lift" kept as the technical term, as in m-metrics. -->

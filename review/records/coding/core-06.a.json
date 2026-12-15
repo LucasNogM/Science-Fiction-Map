@@ -1,0 +1,178 @@
+{
+  "coder": "core-06 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "the-hitchhikers-guide-to-the-galaxy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "satirizes" },
+        { "code": "artificial-intelligence", "mode": "satirizes" },
+        { "code": "space-travel", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Bureaucracy has no question code: the Vogon demolition of Earth for a hyperspace bypass, with the plans 'on display' at Alpha Centauri, and the Galactic President whose job is to draw attention away from power satirize administrative indifference rather than concentrated power and its abuse. Coded state-power 1 as the nearest; propose a question code 'bureaucracy' (administration, red tape, institutional indifference to individuals; examples The Hitchhiker's Guide to the Galaxy, Lem's Memoirs Found in a Bathtub), or an inclusion note under state-power."
+      ],
+      "notes": "Satire carried by a coherent sf frame, so in, not a satire boundary case. Society -1 rather than 0: the satire examines a callous galactic order (Earth demolished by bureaucrats, a figurehead president, Sirius Cybernetics). Novum 0, between 0 and -1: technology and the search for the Answer are mocked rather than feared. Deep Thought and the Earth-computer carry artificial-intelligence; Marvin would be robots-androids."
+    },
+    {
+      "id": "the-shadow-of-the-torturer",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy agreed: archaic diction disguises technology (the Citadel's towers are old spaceships), which is how the volume develops the Dying Earth. Memory weighed 2, between 2 and 3: Severian's claimed perfect memory frames the narration, but in this volume the torturers' guild, his mercy to Thecla and his exile carry the story (justice-vengeance as punishment and mercy). Horizon 0: the promise of the New Sun belongs to the whole sequence; this volume breaks off mid-journey."
+    },
+    {
+      "id": "enders-game",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "subverts" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No question code for childhood and youth: Ender's Game is about a child isolated, manipulated and shaped into a weapon by adults (as The Hunger Games sends children to kill each other). Coded freedom-control and war-violence as the nearest; propose 'childhood-youth' (childhood and adolescence, education, the use and exploitation of children, coming of age; examples Ender's Game, The Hunger Games, The Giver)."
+      ],
+      "notes": "alien-invasion with mode subverts: the buggers are framed as invaders until the hive queen reveals they did not know humans were sentient, turning the invasion convention (and its xenocide) against itself; alien-contact is the alternative. social-engineering is the Battle School's conditioning and isolation of Ender. Critics divide on whether the book examines or excuses violence (SFE's 'serious moral tale' against Kessel and Radford); novum -1 follows the ending's guilt, not ambivalent."
+    },
+    {
+      "id": "the-handmaids-tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No novum code for mass infertility, a premise of The Handmaid's Tale (and of The Children of Men and Greybeard). Coded ecological-crisis, its stated cause here (pollution, toxins, radiation); propose an inclusion note under biological-alteration ('species-wide sterility or collapse of fertility') or a separate code."
+      ],
+      "notes": "social-engineering covers the Handmaid system as reproductive policy, the Aunts' conditioning and the Eyes' surveillance. ecological-crisis (conventional) stands for the pollution-driven infertility that motivates Gilead; a reviewer may judge it too minor for a novum slot. Horizon -1, between -1 and 0: Offred's fate is unknown, but the Historical Notes show Gilead fell. Memory (flashbacks, the Notes) is present but left out under the six-code limit."
+    },
+    {
+      "id": "red-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "ecology-nature is the Red/Green debate over terraforming (Ann against Sax); colonialism-empire is weighed 3 because the second half turns on Earth's transnationals, the treaty and the 2061 revolt. longevity-immortality: the treatment drives Earth's population pressure on Mars; artifacts-megastructures is the space elevator and its fall. Horizon 0, between -1 and 0: failed revolution and war on Earth, but survivors reach Hiroko's hidden refuge; the trilogy's utopian turn comes later and is not coded here."
+    },
+    {
+      "id": "perdido-street-station",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "alien-worlds is defined as imagined planets; science-fantasy secondary worlds such as Bas-Lag, with sf-style xenobiology (khepri, garuda, cactacae, slake-moths) but no place in space or time, fit only loosely. Propose an inclusion note under alien-worlds: 'invented secondary worlds explored as objects of speculation, with their species and ecology'."
+      ],
+      "notes": "Boundary science-fantasy agreed: thaumaturgy, demons and the Weaver beside crisis science and an emergent machine intelligence. new-physics is Isaac's crisis energy; the Construct Council (artificial-intelligence) and the Remade (cyborgs-body-modification) are left out under the three-code limit, the Remade counted under the society and embodiment. race-racism follows readings of the xenians as an allegory of racism (Booker and Thomas). Society -1, between -1 and -2: critics call New Crobuzon semi-fascist, but the city is shown as teeming rather than totalized."
+    },
+    {
+      "id": "the-road",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "No cause coded: the catastrophe is never named (the SFE reads ecological degradation, the Guardian a climate novel), and the cause is coded only when the work shows it. Mode develops: a post-collapse with the biosphere dead and no rebuilding. empathy stands for 'carrying the fire', the boy's insistence on staying good; family-reproduction is the father and son."
+    },
+    {
+      "id": "the-hunger-games",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Childhood and youth again lack a question code (children chosen by lottery to kill each other on television; Laura Miller's reading as an allegory of adolescence). Coded war-violence as the nearest; see the 'childhood-youth' proposal under enders-game."
+      ],
+      "notes": "Panem is an established authoritarian dystopia (conventional); what the book develops is the Games as an instrument of control through terror and spectacle, fused with reality television (social-engineering). Horizon 0: the victory through defiance is personal, the Capitol unchanged and its revenge announced."
+    }
+  ]
+}

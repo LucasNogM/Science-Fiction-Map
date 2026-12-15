@@ -1,0 +1,56 @@
+{
+  "id": "the-world-set-free",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in The English Review from December 1913 to May 1914, with a different ending from the book; in the United States it ran in the Century Illustrated Monthly Magazine from January to March 1914 as A Prophetic Trilogy. The book, The World Set Free: A Story of Mankind, was published by Macmillan and Co., London, in 1914, and by E. P. Dutton in New York the same year.",
+  "firstEdition": { "publisher": "Macmillan and Co.", "place": "London", "year": 1914 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A prelude tells human history as the growing mastery of energy. A physicist, Holsten, finds how to release the energy of the atom, and in the following decades atomic engines transform industry while throwing millions out of work and unsettling every economy and state. In the 1950s a world war breaks out in which aeroplanes drop atomic bombs of 'Carolinum' that go on blazing for days, turning Paris, Berlin, London and other cities into burning ruins. Amid the collapse Leblanc, the French ambassador in Washington, calls the rulers of the world to a conference at Brissago; Britain's King Egbert gives up his throne to support a single world government, and the exhausted nations accept it with little resistance. The last holdout, King Ferdinand Charles of Serbia, tries to seize the world with hidden bombs and is defeated. The new world state, freed from drudgery by atomic power, becomes a society in which most people are artists. In the last chapter the aged statesman Marcus Karenin, awaiting an operation at a Himalayan surgical station, talks of the conquest of heredity, ageing and space, and of 'no absolute limit to either knowledge or power'; the operation succeeds, but a week later a blood clot kills him in the night.",
+  "readings": "The SFE says Wells 'presciently updated his choice of weapon of destruction' from the aerial bombing of The War in the Air to atomic bombs whose 'chain reactions' explode repeatedly in a 'world war of 1958'; its closing section 'extensively describes the World State' that emerges 'more or less inevitably' from 'the purgative near-death of civilization', a progression 'frequently asserted' in Wells's later work. Wikipedia reads the book as a history of humanity's growing command of energy, in which destructive power outruns 'the ability to escape' and war is the product of the 'Modern State', so that only a world authority can answer the atomic threat. Leo Szilard read it in 1932 and, remembering it, kept his 1934 chain-reaction patent secret. The attitude is double: alarm at atomic war, enthusiasm for atomic energy and for the world state built on the ruins.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "Wikipedia (en), \"The World Set Free\"", "url": "https://en.wikipedia.org/wiki/The_World_Set_Free" },
+    { "label": "Project Gutenberg, The World Set Free (text)", "url": "https://www.gutenberg.org/cache/epub/1059/pg1059.txt", "note": "Read for the last chapter, 'The Last Days of Marcus Karenin'." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:TheWorldSetFreeHGWells.jpg",
+    "edition": "First edition, 1914 (publisher not stated; probably E. P. Dutton, New York)",
+    "isFirstEdition": false,
+    "notes": "The English Wikipedia infobox image, captioned 'First US edition'; the Commons page says only 'First edition, 1914', from a book scan, with no publisher, and an earlier upload was described as 'First US edition cover'. The first book edition is Macmillan, London, 1914 (SFE); no image of it was found on Commons. The scan is large (1,981 x 2,899 px) and tagged PD-1923. Check the imprint on the image; if it proves to be Macmillan, mark it as the first edition."
+  },
+  "relationLeads": [
+    {
+      "work": "The Interpretation of Radium (Frederick Soddy, 1909)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Wells's knowledge of atomic physics came from reading books by William Ramsay, Ernest Rutherford, and Frederick Soddy",
+      "source": { "label": "Wikipedia (en), \"The World Set Free\"", "url": "https://en.wikipedia.org/wiki/The_World_Set_Free", "note": "Non-fiction. The book is dedicated 'To Frederick Soddy's Interpretation of Radium'." }
+    },
+    {
+      "work": "The War in the Air (H. G. Wells, 1908)",
+      "corpusId": "the-war-in-the-air",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "presciently updated his choice of weapon of destruction",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g", "note": "Fragment; the SFE presents the atomic bombs of The World Set Free as Wells's update of the aerial bombing of The War in the Air. Weak: a development within the author's own work." }
+    },
+    {
+      "work": "The Outline of History (H. G. Wells, 1919)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Many of the ideas Wells develops here found a fuller development when he wrote The Outline of History in 1918–1919.",
+      "source": { "label": "Wikipedia (en), \"The World Set Free\"", "url": "https://en.wikipedia.org/wiki/The_World_Set_Free", "note": "Non-fiction." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year: the SFE and the Jonkers listing both give The English Review serial from December 1913, supporting the corpus year 1913; Wikipedia mentions only the US serial (Century, January to March 1914) and gives 1914 for the book. The year of the war differs: the SFE says 'world war of 1958', Wikipedia 'A 1956 war'; the synopsis avoids the year. Leo Szilard's reading (1932) and his secret patent (1934) are a historical, not literary, reception. Wikipedia tags as dubious its statement that the bombs were no stronger than high explosives. SFADB has no award for the work."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "deaths-end",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in book form in China in 2010 as 死神永生, the third volume of the Three-Body trilogy (三体); the screening's source (Chinese Wikipedia, 刘慈欣) gives Chongqing Publishing House, November 2010. No serialization is reported.",
+  "firstEdition": { "publisher": "Chongqing Publishing House (重庆出版社)", "place": "Chongqing", "year": 2010 },
+  "authors": [
+    { "id": "liu-cixin", "name": "Liu Cixin", "nameOriginal": "刘慈欣", "born": 1963, "died": null, "country": "CN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Galaxy Award (Yinhe Award)", "category": "Special Prize", "year": 2010, "result": "winner", "source": { "label": "Wikipedia (zh), \"刘慈欣\"", "url": "https://zh.wikipedia.org/wiki/刘慈欣", "note": "From the screening's source: 22nd Galaxy Award special prize (2010)." } },
+    { "award": "Chinese Nebula Award (全球华语科幻星云奖)", "category": "Best Novel (gold)", "year": 2011, "result": "winner", "source": { "label": "Wikipedia (zh), \"刘慈欣\"", "url": "https://zh.wikipedia.org/wiki/刘慈欣", "note": "From the screening's source: 2nd Global Chinese SF Nebula Award, gold for best novel (2011)." } },
+    { "award": "Hugo Award", "category": "Novel", "year": 2017, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cixin Liu", "url": "https://www.sfadb.com/Cixin_Liu" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 2017, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Cixin Liu", "url": "https://www.sfadb.com/Cixin_Liu" } },
+    { "award": "Dragon Award", "category": "Science Fiction Novel", "year": 2017, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cixin Liu", "url": "https://www.sfadb.com/Cixin_Liu" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2022, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Cixin Liu", "url": "https://www.sfadb.com/Cixin_Liu" } }
+  ],
+  "synopsis": "Early in the Trisolaran crisis, engineer Cheng Xin's Staircase Project sends the brain of Yun Tianming, a dying classmate who loves her, toward the alien fleet. Woken centuries later, she becomes Swordholder of the deterrence that keeps the peace, but does not broadcast when Trisolaris strikes. Two human ships broadcast Trisolaris' location in revenge, and it is destroyed. Yun's fairy tales hide advice on survival; Cheng vetoes Wade's lightspeed programme, and when an alien weapon flattens the Solar System into two dimensions she escapes in the one lightspeed ship. Millions of years later she and Guan Yifan shelter in a pocket universe from Yun, but so that the universe can be reborn they return its mass and leave.",
+  "readings": "The SFE treats the trilogy as deeply inventive world-building with a grim premise: interstellar conflict is inevitable and civilizations hide rather than reveal themselves, a game-theoretic, Darwinian answer to the Fermi paradox. This volume carries the struggle into a world-ending catastrophe over immense time, amid frantic efforts to preserve civilization, resolved at the extremes of the great and the small.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Liu Cixin\"", "url": "https://sf-encyclopedia.com/entry/liu_cixin" },
+    { "label": "Wikipedia (en), \"Death's End\"", "url": "https://en.wikipedia.org/wiki/Death%27s_End", "note": "Plot summary and English-language awards." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Death%27s_End_-_bookcover.jpg",
+    "edition": "Death's End, tr. Ken Liu, Tor Books, New York, 2016",
+    "isFirstEdition": false,
+    "notes": "Non-free local file on English Wikipedia, captioned 'United States edition cover' (SFE credits the Tor cover to Stephan Martinière). Not the 2010 Chinese first edition; a Wikimedia Commons search for 死神永生 found no cover."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, titles and format agree in SFE, English Wikipedia and SFADB. First-edition publisher is in conflict: SFE gives 'Sichuan Kexue Jishu Chubanshe' (Chengdu, 2010), while the screening's source (Chinese Wikipedia, 刘慈欣) gives Chongqing Publishing House, November 2010; Chongqing is kept here, and a reviewer should confirm it. The two Chinese awards (Galaxy special prize 2010, Chinese Nebula gold 2011) are not in the three pages read and rest on the screening's Chinese Wikipedia source. SFE glosses the title as 'Death Immortal' and notes the Chinese cover carries the English words 'Dead End'. SFE gives Liu's birth as 23 June 1963, Yangquan."
+}

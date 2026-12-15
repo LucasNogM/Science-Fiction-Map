@@ -1,0 +1,195 @@
+{
+  "coder": "rel-03 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-undersea-warship",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "future-war", "mode": "conventional" }],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "future-war and extraordinary-invention: say where a single super-weapon goes when it is built for a war the volume only anticipates (here the Denkōtei, a Verne-style submarine built for 'an apparently inevitable war between the yellow and the white races'). Coded future-war because it covers 'its weapons' and rule 3 forbids extraordinary-invention as a second code for the same element, but the SFE frames this volume as an Edisonade."
+      ],
+      "notes": "Volume 1 only anticipates the war (the SFE ties the series to the future-war genre through its later volumes), so future-war is the main code for the submarine-as-weapon. Mode conventional: the SFE calls it 'strongly derivative' of Verne. Horizon between +1 and +2 (a triumphant patriotic ending, with the war still to come): conservative +1. Society 0: Meiji Japan is not examined beyond its government's timidity."
+    },
+    {
+      "id": "10-billion-days-and-100-billion-nights",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "alien-contact / alien-invasion: say where a hidden alien power that secretly administers and manipulates human history and religion goes (the Shaggy God story, ancient-astronaut conspiracies). It is neither an encounter where understanding is at stake nor an arrival framed as conquest."
+      ],
+      "notes": "The Planetary Development Committee is coded alien-contact (the heroes seek and finally face the power behind it); alien-invasion (infiltration, destruction of Atlantis) is arguable. Society -1 for the Committee's covert rule over history and the ruined Tokyo of 3905 (Kamo reads it as empire); 0 is arguable since no social order is examined. Gate 1 in: the religious figures are recast as agents and cyborgs in a cosmic sf frame (SFE: Shaggy God story)."
+    },
+    {
+      "id": "sword-art-online-aincrad",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "networks-cyberspace", "mode": "develops" }],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than originates: the SFE says SAO's format was widely adopted, but full-dive VR and the trapped-in-a-game premise predate it (.hack). Networks-cyberspace, not simulated-reality: the players know they are in a game. Novum +1 follows Konieczny's point that its positive view of online gaming sets it apart from the anxious VR tradition, despite the death game."
+    },
+    {
+      "id": "harmony",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Both the medical welfare state (admedistrations, implanted monitoring) and the Harmony program that erases will matter, so both codes. The Maelstrom is only the prehistory, so post-collapse is not coded. The ending (consciousness abolished, the world 'perfectly harmonious') could be read as fulfilment; coded as foreclosure, following Ōmori ('greatest horror novel') and Asai et al."
+    },
+    {
+      "id": "if-we-cannot-go-at-the-speed-of-light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "empathy", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A collection coded by what recurs and what criticism (Pinsker) singles out: alien contact in 'Spectrum' and 'Symbiosis Hypothesis', space travel and its obsolescence in the title story and 'My Space Hero', mind uploading in 'Archival Loss'. The emotion objects of 'The Materiality of Emotions' and the secluded community of 'Pilgrims' are not coded. Novum 0: the technologies range from wonder (aliens) to estrangement (obsolete routes)."
+    },
+    {
+      "id": "the-garden-of-forking-paths",
+      "gate1": "boundary",
+      "boundaryKind": "frame-narrative",
+      "novum": [{ "code": "parallel-worlds", "mode": "develops" }],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with frame-narrative (the forking-time idea is Albert's account inside a spy story); fabulation is also arguable. Parallel-worlds, not alternate-history: all the futures coexist. Mode develops, not originates: Jonbar-point sf predates it, and its main echoes (many-worlds, hypertext) lie outside the genre. Novum 0 rather than +1 (the idea is offered with wonder): conservative. Race-racism 1 for Yu Tsun's wish to prove 'a yellow man' could save the German armies."
+    },
+    {
+      "id": "los-altisimos",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Two centrals reflect the two readings: the SFE's 'indictment of totalitarian systems' (state-power) and Promis's existential space showing 'la naturaleza cósmica de la situación humana' (cosmic-meaning). Horizon -2 follows Promis ('profundamente pesimista', 'la culpa necesaria e inevitable', a God-like will of 'aterradora lejanía'), though no source narrates the concrete ending. Alien-contact for a Terran carried to Cronn and the incommunicable Altísimos. Novum -1: Cronn's technology also inspires wonder."
+    },
+    {
+      "id": "tietokonelapsi",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "artificial-intelligence is defined as a 'non-biological mind', which leaves out a biological brain interfaced with and run by a computer to serve as a machine intelligence (here a foetal brain grown on 'pure information' to govern society). Widen artificial-intelligence to brain-computer hybrids that function as machine minds, or say in cyborgs-body-modification that a disembodied brain interfaced with a computer belongs there."
+      ],
+      "notes": "Coded both artificial-intelligence (the emotion-free governing intelligence that ends in nuclear blackmail) and cyborgs-body-modification (the brain interfaced with the computer). Artificial-life ('bodies kept alive artificially') is also arguable. Horizon -1 rather than -2: humanity ignores the warning, but nothing says the threat is carried out."
+    },
+    {
+      "id": "blocks",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alternative-society", "mode": "develops" }],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "human-nature", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops: close to We (Anbeek suspects influence), but it builds its dystopia on architecture (squares against circles) and the opposition of mechanism and organism. Good-society central: subtitled 'the failure of a utopia', read as an ironic realization of More's Utopia, and it treats the city's form as the social order. Horizon between 0 and +1 (the State decays from within as a new day breaks, but the revolt is crushed): conservative 0."
+    },
+    {
+      "id": "what-is-to-be-done",
+      "gate1": "boundary",
+      "boundaryKind": "frame-narrative",
+      "novum": [{ "code": "alternative-society", "mode": "develops" }],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with frame-narrative: the sf element is the Fourth Dream's utopia inside a realist novel. The society axis reads that utopia, the work's sf element, offered as a model; the realist frame's Russia of the 1850s would be -1. Mode develops: a Fourierist phalanstery given its crystal-palace form, which Dostoevsky then attacked; originates is arguable within the Russian tradition."
+    }
+  ]
+}

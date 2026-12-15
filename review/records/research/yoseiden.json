@@ -1,0 +1,24 @@
+{
+  "id": "yoseiden",
+  "identity": {
+    "checked": ["year", "authors", "titles.main"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Kōdansha, Tokyo, in seven volumes, beginning with Kidō-hen in 1975; the sixth volume appeared in 1980, when a dispute with Kōdansha over the seventh, concluding volume postponed it, and the work was completed only with Madō-hen in 1995.",
+  "firstEdition": { "publisher": "Kōdansha", "place": "Tokyo", "year": 1975 },
+  "authors": [
+    { "id": "ryo-hanmura", "name": "Ryō Hanmura", "nameOriginal": "半村良", "born": 1933, "died": 2002, "country": "JP", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Edo-period Japan, disembodied aliens possess a succession of human hosts, leaving a trail of death and destruction in their wake: a hidden power working behind Japanese history. The sources read give no more of the plot than this premise and do not describe the ending, reached in the seventh volume (1995).",
+  "readings": "Jonathan Clements (SFE) reads Yōseiden as another variant of the paranoid theme of Hanmura's Ishi no Ketsumyaku and Musubiyama Hiroku, secret masters hidden behind Japanese history: here the hidden power is not a human clan or conspiracy but disembodied aliens who possess host after host, leaving death and destruction behind them.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Hanmura Ryō\" (JonC)", "url": "https://sf-encyclopedia.com/entry/hanmura_ryo", "note": "Premise, theme, and the seven Kōdansha volumes: Kidō (1975), Gedō (1975), Shintō (1976), Ōdō, Tendō, Nindō (1980), Madō (1995)." },
+    { "label": "Wikipedia (ja), \"半村良\"", "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E6%9D%91%E8%89%AF", "note": "Kōdansha, seven volumes 1975-1995; the 1980 dispute that postponed the seventh volume; completion in 1995." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "There is no Wikipedia article on the work in Japanese (妖星伝 gives 404) or English, and no sfadb page at Ryo_Hanmura, so the record rests on the SFE and the Japanese Wikipedia article on the author, which agree on author, title, publisher and the 1975 start. Neither calls it a novel as such: the SFE lists the seven volumes as a 'multi-part series', each under its own title; the corpus treats the whole as one novel (series null), and format is left unchecked. The English title 'Legend of an Enchanted Planet' appears in neither source (the SFE glosses it 'Spirit Chronicle'), so titles.en is unchecked. The SFE sets the story in 'seventeenth-century Japan', while the corpus summary says eighteenth century; the synopsis says only Edo period. The synopsis is far below the required length and lacks the ending: neither source gives the plot, and the light-record rule forbids searching further; a reviewer should supply the ending before coding. No award: the Japanese Wikipedia names none for this work, and the S-F Magazine all-time polls are reference lists. No cover: no infobox exists, and the only Commons file named 妖星伝 (File:NDL888618 妖星伝 part1.pdf) is Itō Gingetsu's unrelated book of 1905."
+}

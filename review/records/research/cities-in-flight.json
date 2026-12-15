@@ -1,0 +1,56 @@
+{
+  "id": "cities-in-flight",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback omnibus, Cities in Flight, by Avon Books, New York, in 1970, gathering Blish's four Okie novels in the order of their internal chronology (They Shall Have Stars, A Life for the Stars, Earthman, Come Home, The Triumph of Time), with an essay and timeline by Richard D. Mullen. The novels had appeared separately between 1955 and 1962, built partly from stories in Astounding from April 1950 ('Okie') onward.",
+  "firstEdition": { "publisher": "Avon Books", "place": "New York", "year": 1970 },
+  "authors": [
+    { "id": "james-blish", "name": "James Blish", "nameOriginal": null, "born": 1921, "died": 1975, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Four novels in their internal order. In They Shall Have Stars, early in the twenty-first century, with the West hardening into a Soviet-style police state, Senator Bliss Wagoner funds fringe research that yields an anti-death drug and the spindizzy, an antigravity drive that permits faster-than-light flight; he is condemned for treason, but his expeditions reach the stars. In A Life for the Stars, with Earth under a single dictatorship, whole cities lift off on spindizzies and roam the galaxy as itinerant 'Okie' workers; young Chris deFord is carried off aboard Scranton and ends as city manager of Mayor John Amalfi's New York. In Earthman, Come Home, during a galactic depression, Amalfi's New York joins a 'Jungle' of Okie cities, uses a spindizzy-driven planet to destroy a hidden Vegan fortress, outwits the Earth police and the enslaving Interstellar Master Traders, and finally lands for good on a New Earth. In The Triumph of Time, scientists of the planet He find that our universe will end in collision with an antimatter universe; Amalfi's party contests the Web of Hercules for the point where the next universes begin, and our universe dies as Amalfi becomes, literally, the deep structure of the new one.",
+  "readings": "The SFE finds beneath the space adventure 'a serious and pessimistic interest in the cyclic nature of History, partly derived from Blish's reading of Oswald Spengler': the flying cities rise, wander and decline like a culture, echoing the Okie migrants of the 1930s, and the cycle closes with the death of the universe and Amalfi turned into the structure of its successor. John Pierce (Reason, 1975) called the omnibus 'an attempt to apply Spengler's theory of cyclical history to the future', in which the cities escape a bureaucratic 'Caesarism', and read the last novel as a Wagnerian 'cosmic gotterdammerung' in which 'a dawn as well as a twilight of the gods is involved'. Wikipedia notes that They Shall Have Stars sets itself against McCarthyism. The outlook joins enthusiasm for technology and the open frontier with a fatalistic, cyclical view of history.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Blish, James\"", "url": "https://sf-encyclopedia.com/entry/blish_james" },
+    { "label": "John Pierce, \"Science Fiction\", Reason, November 1975", "url": "https://reason.com/1975/11/01/science-fiction-2/printer/", "note": "Tribute to Blish after his death; Spengler, Caesarism, Mullen's essay in the 1970 omnibus, the Wagnerian ending." },
+    { "label": "Wikipedia (en), \"Cities in Flight\"", "url": "https://en.wikipedia.org/wiki/Cities_in_Flight", "note": "Summaries of the four novels; spindizzy reused by J. F. Bone and Ken MacLeod." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Cities_in_Flight.jpg",
+    "edition": "Avon Books, New York, 1970, paperback omnibus (cover by an unidentified Avon staff artist)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of the first omnibus edition, 1970'; its source is an ISFDB image named for a 1970 Avon printing. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "The Decline of the West (Oswald Spengler, 1918)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Cities in Flight is] an attempt to apply Spengler's theory of cyclical history to the future.",
+      "source": { "label": "John Pierce, \"Science Fiction\", Reason, November 1975", "url": "https://reason.com/1975/11/01/science-fiction-2/printer/", "note": "SFE agrees: the series' 'serious and pessimistic interest in the cyclic nature of History' is 'partly derived from Blish's reading of Oswald Spengler'. A work of philosophy of history, not fiction." }
+    },
+    {
+      "work": "The Lani People (J. F. Bone, 1962)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The spindizzy was used in at least two novels by Jesse Franklin Bone, The Lani People and Confederation Matador [...]",
+      "source": { "label": "Wikipedia (en), \"Cities in Flight\"", "url": "https://en.wikipedia.org/wiki/Cities_in_Flight", "note": "Also Confederation Matador (1978). Borrowing of the device, from the stories rather than from the 1970 omnibus." }
+    },
+    {
+      "work": "The Execution Channel (Ken MacLeod, 2007)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "[...] appears as the nickname for fictional Heim Theory devices in Ken MacLeod's The Execution Channel.",
+      "source": { "label": "Wikipedia (en), \"Cities in Flight\"", "url": "https://en.wikipedia.org/wiki/Cities_in_Flight", "note": "Same sentence as the Bone lead; the subject is the spindizzy. Quoted in part, wording of the end approximate." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The omnibus's year, publisher and contents agree in SFE (Avon, New York, 1970, 'omni of the four') and Wikipedia ('Cover of the first omnibus edition, 1970'). The format is an omnibus of four novels, filed as a collection. No award went to the omnibus; awards to its parts are left out: 'Earthman, Come Home' (novelette, Astounding 1953) won the 2004 Retro Hugo for novelette, 'Okie' was a 2001 Retro Hugo novelette finalist, and The Triumph of Time was a finalist for the retrospective BSFA award for best novel of 1958 (given in 2008). The 1975 Locus all-time poll is a reference list and is left out. Fixup history: Earthman, Come Home (Putnam, 1955) and They Shall Have Stars (Faber, 1956) were assembled from magazine stories of 1950-1954; The Triumph of Time (Avon, 1958; UK title A Clash of Cymbals, 1959) and A Life for the Stars (Putnam, 1962; Analog serial 1962) followed. Baen split the omnibus into two volumes in 1991."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "los-altisimos",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1959",
+      "decision": "keep",
+      "value": "1959",
+      "reason": "The conflict stands: Memoria Chilena (Biblioteca Nacional de Chile) catalogues its digitized copy as 'Los altísimos. Santuago [sic]: Del Pacífico, 1951. 235 p.; 19 cm' (digital object MC0035785, a PDF over 10 MB that could not be opened to check its title page), while the SFE, Promis's 1973 review (which calls the 1973 Valparaíso edition the '2ª ed.' and says the author published the novel in 1959) and a 1990s newspaper interview with Correa held by Memoria Chilena itself ('Su primera publicación fue la novela de ciencia ficción Los Altísimos, en 1959') all give 1959; no source of higher standing than the library's record was found, so the corpus value is kept.",
+      "sources": [
+        {
+          "label": "Memoria Chilena (Biblioteca Nacional de Chile), Hugo Correa: bibliography and digitized book record 'Los altísimos ... Del Pacífico, 1951. 235 p.'",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-propertyvalue-127686.html"
+        },
+        {
+          "label": "Memoria Chilena, digitized copy of Los altísimos (MC0035785; title page not checked, file over 10 MB)",
+          "url": "http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0035785.pdf"
+        },
+        {
+          "label": "Waldo Guzmán, \"'El escritor es un testigo de su época'\", interview with Hugo Correa (c. 1993), Memoria Chilena MC0035779",
+          "url": "https://www.bibliotecanacionaldigital.gob.cl/pywb/all/20191109014847mp_/http://www.memoriachilena.cl/archivos2/pdfs/MC0035779.pdf"
+        },
+        {
+          "label": "Memoria Chilena, \"Hugo Correa (1926-2008)\" (1951 first edition, enlarged 1959)",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-3456.html"
+        }
+      ]
+    }
+  ],
+  "verified": ["authors", "titles.main", "format"],
+  "confidence": "low",
+  "note": "The first-edition year remains in conflict: Memoria Chilena's catalogue record for its digitized copy reads Santiago, Del Pacífico, 1951, 235 pp., against the SFE, Promis (1973, who counts the 1973 Valparaíso edition as the second) and a 1990s interview with Correa held by Memoria Chilena itself, all of which give 1959. The weight of evidence favours the corpus year, which is kept; the conflict can be closed by opening the title page of the digitized copy MC0035785 on Memoria Chilena (too large to fetch here)."
+}

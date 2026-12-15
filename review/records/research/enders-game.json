@@ -1,0 +1,76 @@
+{
+  "id": "enders-game",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Expanded from Card's novelette \"Ender's Game\" (Analog Science Fiction and Fact, August 1977), the novel was published in hardcover by Tor Books, New York, on 15 January 1985; Card issued a revised edition with a new introduction in 1991.",
+  "firstEdition": { "publisher": "Tor Books", "place": "New York", "year": 1985 },
+  "authors": [
+    { "id": "orson-scott-card", "name": "Orson Scott Card", "nameOriginal": null, "born": 1951, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1986, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1986, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" }, "note": "2nd place in the Locus poll." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1986, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } }
+  ],
+  "synopsis": "Humanity has twice barely repelled the insectoid 'buggers' and trains gifted children to command its fleets. Six-year-old Ender Wiggin, a 'Third' child, fights off a bully, Stilson, with brutal thoroughness, and Colonel Graff takes him to Battle School in orbit. Deliberately isolated by his teachers, Ender masters the zero-gravity war games of the Battle Room and wins even against several armies at once; a fight with the jealous commander Bonzo Madrid ends in Bonzo's death, which no one tells Ender. On Earth his siblings Peter and Valentine win political influence as the pseudonymous essayists Locke and Demosthenes. At Command School the veteran Mazer Rackham drives Ender through ever harder simulations; in the 'final test' he sacrifices his fleet to destroy the enemy home world with the Molecular Disruption Device, and only then learns the battles were real and that he has wiped out an alien species. Sent to a colony, he finds a dormant hive queen's egg; the queen tells him her people did not know humans were sentient. Ender writes The Hive Queen as the 'Speaker for the Dead' and leaves with Valentine to find a world where the queen can live again.",
+  "readings": "The SFE calls Ender's victory the moral crux of the book, since 'by winning absolutely he has committed xenocide on behalf of the human race', and ranks the saga among 'the very few serious moral tales set among the stars'; it also notes a 'chill cruelty' in the telling and says the novel prefigured the virtual-reality imagery of 1980s cyberpunk. Critics divide on whether the book examines or excuses violence: John Kessel argues that 'Ender gets to strike out at his enemies and still remain morally clean. Nothing is his fault', Elaine Radford reads Ender as a deliberate reference to Hitler, and Noah Berlatsky sees a partial justification of 'Western expansion and genocide'. The outlook is ambivalent: military training and genius are presented with relish, but the ending turns to guilt and atonement.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Card, Orson Scott\"", "url": "https://sf-encyclopedia.com/entry/card_orson_scott" },
+    { "label": "Wikipedia (en), \"Ender's Game\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Game", "note": "Plot; publication date; criticism by John Kessel ('Creating the Innocent Killer'), Elaine Radford ('Ender and Hitler: Sympathy for the Superman') and Noah Berlatsky (The Atlantic, 2014)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Ender%27s_game_cover_ISBN_0312932081.jpg",
+    "edition": "Tor Books, New York, 1985, hardcover, cover art by John Harris",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the 'Tor Books first edition hardcover' and captioned '1985 first edition (hardcover)' in the infobox; ISBN 0-312-93208-1 is the 1985 Tor hardcover. Scan taken from an AbeBooks listing. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Ender's Game, novelette (Orson Scott Card, 1977)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "The book originated as a short story of the same name, published in the August 1977 issue of Analog Science Fiction and Fact.",
+      "source": { "label": "Wikipedia (en), \"Ender's Game\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Game", "note": "The SFE says the novel 'greatly expanded' the novelette, which 'served as the germ for the Ender series'." }
+    },
+    {
+      "work": "Foundation (Isaac Asimov, 1951)",
+      "corpusId": "foundation",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "In his 1991 introduction to the novel, Card discussed the influence of Isaac Asimov's Foundation series on the novelette and novel.",
+      "source": { "label": "Wikipedia (en), \"Ender's Game\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Game", "note": "The source names the Foundation series as a whole, not the first volume; corpusId points to its first volume." }
+    },
+    {
+      "work": "Speaker for the Dead (Orson Scott Card, 1986)",
+      "corpusId": "speaker-for-the-dead",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "[The novel] was written to establish the character of Ender for his role of the Speaker in Speaker for the Dead.",
+      "source": { "label": "Wikipedia (en), \"Ender's Game\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Game", "note": "Card's own statement (1991 edition and audiobook commentary)." }
+    },
+    {
+      "work": "Ender's Shadow (Orson Scott Card, 1999)",
+      "corpusId": "enders-shadow",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Ender's Shadow (1999), plus other novels in the Shadow saga, take place during the same time period as the original.",
+      "source": { "label": "Wikipedia (en), \"Ender's Game\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Game", "note": "A parallel novel: the SFE says the Shadow series follows Bean, who 'shadowed' Ender at school. A reviewer may prefer 'rewriting'." }
+    },
+    {
+      "work": "Ender in Exile (Orson Scott Card, 2008)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "a novel-length expansion and reworking of the final chapter of the original Ender's Game",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Card, Orson Scott\"", "url": "https://sf-encyclopedia.com/entry/card_orson_scott" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Tor, 1985) and Wikipedia (Tor, 15 January 1985). Wikipedia also states, citing a December 1986 Compute! column by Fred D'Ignazio, that the novel 'appeared on Delphi' online 'a year before print publication'; if so, first publication in any form would be 1984. This rests on one secondary source and is not entered as a correction, but a reviewer should weigh it. Awards of the 1977 novelette (Hugo nomination 1978, Locus 9th) belong to that separate work and are not counted. sfadb's 1994 Ignotus 'foreign short story' win for 'Ender's Game' must refer to the novelette and is not counted. The 2008 Margaret A. Edwards Award honoured Card for a body of work (Ender's Game and Ender's Shadow) and is left out as an author award."
+}

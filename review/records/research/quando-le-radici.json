@@ -1,0 +1,31 @@
+{
+  "id": "quando-le-radici",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "format",
+        "corpus": "novel",
+        "found": "fix-up",
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Aldani, Lino\"", "url": "https://sf-encyclopedia.com/entry/aldani_lino", "note": "The main text calls it 'Quando le radici [\"The Roots of a Man\"] (fixup 1977)'; the bibliography line has no fix-up tag, and the Italian Wikipedia calls it Aldani's first novel." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1977 as a paperback original by Casa Editrice La Tribuna of Piacenza, in its Science Fiction Book Club series; Aldani had begun it about ten years earlier. Reissued, expanded with other material, in Mondadori's Urania Collezione (no. 80) in 2009.",
+  "firstEdition": { "publisher": "La Tribuna (Science Fiction Book Club)", "place": "Piacenza", "year": 1977 },
+  "authors": [
+    { "id": "lino-aldani", "name": "Lino Aldani", "nameOriginal": null, "born": 1926, "died": 2009, "country": "IT", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1998 Arno Varin, a young Roman, checks circuit boards in a factory by day and is a paid companion to rich women by night. Sick of the overcrowded, hopeless city, he returns to Pieve Lunga, his dying native village on the Po, where a few old people live on without modern services and a planned motorway threatens the last houses. Rama, sister of a wandering Roma chief, chooses him as her husband, but he hesitates. He goes back to Rome for Milena and finds her wrecked by drugs. Back at the village he fights the driver of a machine clearing the woods for the motorway, and the machine sinks into the river. Urged by the elders to flee, he leaves with the Roma, Rama at his side.",
+  "readings": "The SFE entry (GI) reads the novel through Aldani's recurring opposition of city and country: the hollow routines of an overpopulated, mechanized Rome against older values rooted in the land and the community, which the hero rediscovers in his village. The Roma, appearing here for the first time in Aldani's work, stand for a radical alternative to modern life.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Aldani, Lino\" (GI)", "url": "https://sf-encyclopedia.com/entry/aldani_lino" },
+    { "label": "Wikipedia (it), \"Quando le radici\"", "url": "https://it.wikipedia.org/wiki/Quando_le_radici", "note": "First edition, Urania Collezione reprint, full plot with ending, Domenico Gallo's reading (Intercom 95, 1987)." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and publisher agree in the SFE and the Italian Wikipedia; the only question is the format (see corrections): the SFE calls the book a fix-up without naming its parts, the Italian Wikipedia a novel, and neither says which stories it might draw on. The SFE's English gloss 'The Roots of a Man' is not a published translation, so titles.en stays unset. No award: the sfadb has no records for Aldani, and neither page names a prize for the book; the corpus's note on the Premio Italia rule change comes from the Wikipedia article on Aldani, not read here. The SFE credits the 1977 cover to Jan Parker and the 2009 one to Franco Brambilla. No cover: the Italian Wikipedia article has no infobox image, and a Commons search found nothing."
+}

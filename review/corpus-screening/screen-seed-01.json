@@ -1,0 +1,1429 @@
+{
+  "batch": "seed-01",
+  "entries": [
+    {
+      "candidate": "Symzonia: A Voyage of Discovery | Captain Adam Seaborn (Nathaniel Ames) | listed as: Romance, 1820",
+      "id": "symzonia",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Symzonia; Voyage of Discovery",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Adam Seaborn",
+          "role": "author",
+          "nameOriginal": null,
+          "born": null,
+          "died": null,
+          "country": "US",
+          "gender": "unknown"
+        }
+      ],
+      "year": 1820,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A hollow-Earth voyage and utopia built on John Cleves Symmes's polar-openings theory, published in New York in 1820 and often named as the first American science fiction novel or utopia. Revived by J. O. Bailey's 1965 facsimile; SFE gives it an entry. Little translation or documented influence.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Seaborn, Adam\"",
+          "url": "https://sf-encyclopedia.com/entry/seaborn_adam",
+          "note": "Seen only as a search excerpt (HTTP 429 on fetch): real author unidentified, Nathaniel Ames the more plausible candidate."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Symmes, John Cleves\"",
+          "url": "https://sf-encyclopedia.com/entry/symmes_john_cleves",
+          "note": "Seen as a search excerpt: attribution to Symmes backed by Bailey's 1965 reprint, disputed by Bleiler."
+        },
+        {
+          "label": "Project Gutenberg, Symzonia (title page: New York, J. Seymour, 1820)",
+          "url": "https://www.gutenberg.org/ebooks/54485",
+          "note": null
+        },
+        {
+          "label": "Wikipedia (pointer): Symzonia",
+          "url": "https://en.wikipedia.org/wiki/Symzonia",
+          "note": "Points to Lang and Lease, New England Quarterly 48 (1975), and Paul Collins's stylometry for Ames."
+        }
+      ],
+      "corrections": "Title page reads \"Symzonia; Voyage of Discovery\", without \"A\". The listed attribution to Nathaniel Ames is plausible but unproven; the pseudonym Captain Adam Seaborn is used as author name.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Authorship unresolved: John Cleves Symmes (traditional), Nathaniel Ames (1796-1835; Lang and Lease 1975, Collins) or, per Project Gutenberg, Washington Irving. Gender left unknown because the real author is unidentified. Title punctuation varies (Gutenberg: \"Symzonia: Voyage of Discovery\"; the 1820 title page as transcribed by sacred-texts: \"Symzonia; Voyage of Discovery\"). No Brazilian edition found."
+    },
+    {
+      "candidate": "The Last Man | Mary Shelley | listed as: Romance, 1826",
+      "id": "the-last-man",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Last Man",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "O Último Homem"
+      },
+      "authors": [
+        {
+          "name": "Mary Shelley",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1797,
+          "died": 1851,
+          "country": "GB",
+          "gender": "woman"
+        }
+      ],
+      "year": 1826,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 2
+      },
+      "justification": "Shelley's future-history novel of a plague that kills humanity in the late twenty-first century, published by Colburn in 1826: the standard early example of the last-man and pandemic apocalypse in English, discussed in histories of the genre and revived in scholarship since 1965. Translated into Portuguese (Landmark, 2007), Spanish and other languages.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Shelley, Mary Wollstonecraft\"",
+          "url": "https://sf-encyclopedia.com/entry/shelley_mary_wollstonecraft",
+          "note": "Not fetched (HTTP 429); cited as the standard reference."
+        },
+        {
+          "label": "Itinerários (UNESP), review of the Brazilian edition",
+          "url": "https://periodicos.fclar.unesp.br/itinerarios/article/download/1138/925/3088",
+          "note": "O Último Homem, trans. Marcella Furtado, São Paulo, Landmark, 2007, first Brazilian edition."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Influence held at 1: the novel was poorly received and out of print until Hugh J. Luke's 1965 edition, so its documented influence on later works is thin. Scores checked only against search excerpts; SFE entry not fetched."
+    },
+    {
+      "candidate": "The Mummy! A Tale of the Twenty-Second Century | Jane C. Loudon | listed as: Romance, 1827",
+      "id": "the-mummy",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Mummy! A Tale of the Twenty-Second Century",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Jane Webb Loudon",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1807,
+          "died": 1858,
+          "country": "GB",
+          "gender": "woman"
+        }
+      ],
+      "year": 1827,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 2,
+        "traditionStanding": 1
+      },
+      "justification": "Published anonymously by Colburn in 1827, it sets a reanimated Cheops, revived by galvanism, in a technologically transformed England of 2126: an early novel of the future by a woman writer and the first English fiction of a revived mummy, now cited as a pioneering work of the genre. Little translated.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Loudon, Jane\"",
+          "url": "https://sf-encyclopedia.com/entry/loudon_jane",
+          "note": "Not fetched (HTTP 429)."
+        },
+        {
+          "label": "Standard Ebooks, The Mummy!",
+          "url": "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy",
+          "note": "Text and publication details (Colburn, 1827, three volumes, anonymous)."
+        },
+        {
+          "label": "Wikipedia (pointer): The Mummy! A Tale of the Twenty-Second Century",
+          "url": "https://en.wikipedia.org/wiki/The_Mummy!_A_Tale_of_the_Twenty-Second_Century",
+          "note": null
+        }
+      ],
+      "corrections": "Author's usual name is Jane Webb Loudon (published anonymously as Jane Webb; later Mrs Loudon).",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Birth year usually 1807, but a burial-register age suggests 1800. Cheops hints that his revival was divinely permitted; the novum (galvanic reanimation, future technology) carries the book, so Gate 1 is in. No Brazilian edition found."
+    },
+    {
+      "candidate": "A Voyage to the Moon | George Tucker | listed as: Romance, 1827",
+      "id": "a-voyage-to-the-moon-tucker",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "A Voyage to the Moon",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "George Tucker",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1775,
+          "died": 1861,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1827,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 2,
+        "traditionStanding": 1
+      },
+      "justification": "Published in New York in 1827 under the pseudonym Joseph Atterley, a satirical lunar voyage in a vessel coated with \"lunarium\", which SFE calls the first antigravitic metal in fiction and a precursor of Wells's Cavorite. An early American sf novel by a University of Virginia professor, and a likely source for Poe's \"Hans Pfaall\". Little reprinted or translated.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Atterley, Joseph\"",
+          "url": "https://sf-encyclopedia.com/entry/atterley_joseph",
+          "note": "Seen as a search excerpt (HTTP 429 on fetch): lunarium as the first antigravitic metal; the Antigravity entry is more tentative about priority."
+        },
+        {
+          "label": "Project Gutenberg, A Voyage to the Moon",
+          "url": "https://www.gutenberg.org/ebooks/10005",
+          "note": null
+        },
+        {
+          "label": "Wikipedia (pointer): A Voyage to the Moon (Tucker novel)",
+          "url": "https://en.wikipedia.org/wiki/A_Voyage_to_the_Moon_(Tucker_novel)",
+          "note": "Antigravity, airless space, influence on Poe."
+        }
+      ],
+      "corrections": "Published under the pseudonym Joseph Atterley.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Full title: A Voyage to the Moon: With Some Account of the Manners and Customs, Science and Philosophy, of the People of Morosofia, and Other Lunarians. Id carries the surname because Cyrano's L'Autre Monde has also been translated as A Voyage to the Moon. Tucker was born in Bermuda; country US as his nationality. Format novel assumed from length (about 260 pages), not checked. No Brazilian edition found."
+    },
+    {
+      "candidate": "The Unparalleled Adventure of One Hans Pfaall | Edgar Allan Poe | listed as: Conto, 1835",
+      "id": "hans-pfaall",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Unparalleled Adventure of One Hans Pfaall",
+        "first": "Hans Phaall — A Tale",
+        "mainLatin": null,
+        "en": null,
+        "pt": "A incomparável aventura de um tal Hans Pfaal"
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1835,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 2,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 2,
+        "traditionStanding": 2
+      },
+      "justification": "Poe's balloon voyage to the Moon (Southern Literary Messenger, June 1835), told with mock-scientific detail; SFE notes it is the first space voyage whose hero carefully plans his air supply. Verne admired it, discussed it in his 1864 essay on Poe and answered it in From the Earth to the Moon. Translated by Baudelaire (1855) and widely in the nineteenth century.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entries \"Poe, Edgar Allan\" and \"Space Flight\"",
+          "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan",
+          "note": "Seen as search excerpts (HTTP 429 on fetch)."
+        },
+        {
+          "label": "Edgar Allan Poe Society of Baltimore, \"The Unparalleled Adventure of One Hans Pfaall\"",
+          "url": "https://www.eapoe.org/works/info/pt014.htm",
+          "note": "First printed as \"Hans Phaall — A Tale\" (SLM, June 1835); present title adopted 1842; Baudelaire translation 1855-56."
+        },
+        {
+          "label": "Wikipedia (pointer): The Unparalleled Adventure of One Hans Pfaall",
+          "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall",
+          "note": "Influence on Verne."
+        }
+      ],
+      "corrections": "First published as \"Hans Phaall — A Tale\"; the present title dates from 1842.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt"
+      ],
+      "notes": "Length is a novelette by most accounts (no exact word count found), hence short-story. The pt title is Affonso de Taunay's (Melhoramentos, 1927-28, via French), seen only in a search excerpt citing Bottmann's survey; Rideel (2008) issued a short adapted edition as \"Hans Pfaall: uma aventura sem paralelo\"."
+    },
+    {
+      "candidate": "The Narrative of Arthur Gordon Pym of Nantucket | Edgar Allan Poe | listed as: Romance, 1838",
+      "id": "the-narrative-of-arthur-gordon-pym",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "The Narrative of Arthur Gordon Pym of Nantucket",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "O Relato de Arthur Gordon Pym"
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1837,
+      "bookYear": 1838,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 2,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 2
+      },
+      "justification": "Poe's only novel, a sea narrative that ends in a speculative Antarctic of unknown peoples and a warm polar sea. SFE records the sequels and continuations it provoked: Verne's Le Sphinx des glaces (1897), Dake's A Strange Discovery (1899) and Lovecraft's At the Mountains of Madness. Translated by Baudelaire and widely since; several Brazilian editions.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entries \"Poe, Edgar Allan\" and \"Magnetism\"",
+          "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan",
+          "note": "Seen as search excerpts (HTTP 429 on fetch): continuations by Verne, Dake and Lovecraft."
+        },
+        {
+          "label": "Skoob, O Relato de Arthur Gordon Pym (L&PM, 1996)",
+          "url": "https://www.skoob.com.br/book/137354",
+          "note": "Also A Narrativa de Arthur Gordon Pym (Carambaia, 2023), https://www.skoob.com.br/book/122371955"
+        },
+        {
+          "label": "Wikipedia (pointer, pt): Lista de obras de Edgar Allan Poe",
+          "url": "https://pt.wikipedia.org/wiki/Lista_de_obras_de_Edgar_Allan_Poe",
+          "note": "First two installments in the Southern Literary Messenger, January-February 1837; book July 1838."
+        }
+      ],
+      "corrections": "Year is 1837 (first installments in the Southern Literary Messenger); the book edition (Harper, 1838) is bookYear.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Boundary kind other: most of the book is a realist sea adventure framed as a true account; the science-fictional element is the speculative polar geography of the last chapters, left unexplained, with an ending that leans towards the weird. Brazilian editions also use A Narrativa de Arthur Gordon Pym (Carambaia, 2023) and Aventuras de Arthur Gordon Pym."
+    },
+    {
+      "candidate": "The Conversation of Eiros and Charmion | Edgar Allan Poe | listed as: Conto, 1839",
+      "id": "the-conversation-of-eiros-and-charmion",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no dimension reaches 2. An early comet-catastrophe story, but a minor Poe tale with no documented influence, adaptation or standing of its own.",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "titles": {
+        "main": "The Conversation of Eiros and Charmion",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1839,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Two spirits in the afterlife recall the end of the Earth, its atmosphere stripped of nitrogen by a passing comet and the remaining oxygen set alight. SFE's End of the World entry cites it as an early comet story; it is collected in Beaver's The Science Fiction of Edgar Allan Poe, but has no further record of influence or acclaim.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"End of the World\"",
+          "url": "https://sf-encyclopedia.com/entry/end_of_the_world",
+          "note": "Seen as a search excerpt: Burton's Gentleman's Magazine, December 1839."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Portuguese Wikipedia calls it \"A Conversa de Eiros e Charmion\", but no Brazilian edition with that title was confirmed; it is presumably in the Brazilian complete-fiction volumes (Globo 1944, Aguilar 1965), whose contents were not reached."
+    },
+    {
+      "candidate": "The Man That Was Used Up | Edgar Allan Poe | listed as: Conto, 1839",
+      "id": "the-man-that-was-used-up",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no dimension reaches 2. A minor satirical squib whose prosthetic general is a punchline; cited as a forerunner of the cyborg, but without documented influence or standing of its own.",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "titles": {
+        "main": "The Man That Was Used Up",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1839,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A satire (Burton's Gentleman's Magazine, August 1839) on a celebrated general who turns out to be assembled almost entirely from prosthetics. SFE's Cyborgs and Poe entries call him a forerunner of the cyborg, and the Pynchon entry links a character in V. to him; otherwise it has little standing.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Cyborgs\"",
+          "url": "https://sf-encyclopedia.com/entry/cyborgs",
+          "note": "Seen as a search excerpt (HTTP 429 on fetch)."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Borderline on innovation (SFE's 'forerunner of the cyborg'); held at 1 because the prosthetic body serves the satire and nothing more. No Brazilian edition title confirmed."
+    },
+    {
+      "candidate": "The Birth-Mark | Nathaniel Hawthorne | listed as: Conto, 1843",
+      "id": "the-birth-mark",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Birth-Mark",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "A marca de nascença"
+      },
+      "authors": [
+        {
+          "name": "Nathaniel Hawthorne",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1804,
+          "died": 1864,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1843,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 2,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A scientist kills his wife in the attempt to remove her birthmark (The Pioneer, March 1843). SFE cites it with Frankenstein as a standard tale of a fatal human experiment; it is a fixture of American literature anthologies, among the most retranslated Hawthorne stories in Brazil, and was set as reading for the first meeting of the US President's Council on Bioethics (2002).",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entries \"Hawthorne, Nathaniel\" and \"Biology\"",
+          "url": "https://sf-encyclopedia.com/entry/hawthorne_nathaniel",
+          "note": "Seen as search excerpts (HTTP 429 on fetch)."
+        },
+        {
+          "label": "Reason, \"Birthmarks and Bioethics\" (18 January 2002)",
+          "url": "https://reason.com/2002/01/18/birthmarks-and-bioethics/",
+          "note": "The story as homework for the Council's first meeting."
+        },
+        {
+          "label": "Denise Bottmann, \"Nathaniel Hawthorne no Brasil\", Belas Infiéis (UnB)",
+          "url": "https://periodicos.unb.br/index.php/belasinfieis/article/download/11234/9883/20242",
+          "note": "\"A marca de nascença\" among the three most retranslated Hawthorne stories in Brazil."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Often printed as \"The Birthmark\". Collected in Mosses from an Old Manse (1846). Gate 1 in: Aylmer's methods are presented as natural science, however alchemical in flavour. Brazilian title seen only in Bottmann's survey (search excerpt); no specific edition recorded here."
+    },
+    {
+      "candidate": "Rappaccini's Daughter | Nathaniel Hawthorne | listed as: Conto, 1844",
+      "id": "rappaccinis-daughter",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Rappaccini's Daughter",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "A Filha de Rappaccini"
+      },
+      "authors": [
+        {
+          "name": "Nathaniel Hawthorne",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1804,
+          "died": 1864,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1844,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A Paduan scientist raises his daughter among poisonous plants until she is herself poisonous (Democratic Review, December 1844). SFE treats it among Hawthorne's tales of destructive science, and the Wesleyan Anthology of Science Fiction (2010) opens with it. Adapted as Octavio Paz's play La hija de Rappaccini (1956), Daniel Catán's opera (1991) and a segment of Twice-Told Tales (1963).",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entries \"Hawthorne, Nathaniel\" and \"Poisons\"",
+          "url": "https://sf-encyclopedia.com/entry/hawthorne_nathaniel",
+          "note": "Seen as search excerpts (HTTP 429 on fetch); Wesleyan Anthology opening with the story."
+        },
+        {
+          "label": "Skoob, A Filha de Rappaccini (Wish, 2020)",
+          "url": "https://www.skoob.com.br/book/11668703",
+          "note": "Brazilian edition, Sociedade das Relíquias Literárias no. 7."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt"
+      ],
+      "notes": "Adaptations (Paz, Catán, the 1963 film) are cited from general knowledge, not from a source consulted in this screening. Length about 11,000 words (not checked), hence short-story. Collected in Mosses from an Old Manse (1846)."
+    },
+    {
+      "candidate": "The Balloon-Hoax | Edgar Allan Poe | listed as: Conto, 1844",
+      "id": "the-balloon-hoax",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no dimension reaches 2. A celebrated newspaper hoax, but as fiction a minor piece without documented influence or standing of its own.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Balloon-Hoax",
+        "first": "Astounding News! By Express via Norfolk! The Atlantic Crossed in Three Days!",
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1844,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A mock news report (New York Sun, 13 April 1844) of a 75-hour transatlantic crossing by a steerable balloon, retracted two days later. A notable episode of sf-as-hoax beside the 1835 Moon Hoax, mentioned in From the Earth to the Moon and suggested as one spur to Verne's balloon fiction, but its influence is conjectural.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Poe, Edgar Allan\"",
+          "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan",
+          "note": "Seen as a search excerpt: New York Sun extra, 13 April 1844; reprinted in Amazing, 1927."
+        },
+        {
+          "label": "Wikipedia (pointer): The Balloon-Hoax",
+          "url": "https://en.wikipedia.org/wiki/The_Balloon-Hoax",
+          "note": "Original headline; retraction of 15 April 1844; possible influence on Verne."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "The first field gives the opening of the much longer original headline. No Brazilian edition title confirmed (the search budget ran out before a Brazilian title could be checked)."
+    },
+    {
+      "candidate": "Mesmeric Revelation | Edgar Allan Poe | listed as: Conto, 1844",
+      "id": "mesmeric-revelation",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no dimension reaches 2. A minor philosophical dialogue; the mesmeric device frames a metaphysical revelation, later developed in Eureka.",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "Mesmeric Revelation",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1844,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A dying man under mesmeric trance answers questions on God, matter and the afterlife (Columbian Magazine, August 1844). SFE lists it among Poe's tales in which hypnosis is central, and it is collected in Beaver's The Science Fiction of Edgar Allan Poe; there is no record of influence, adaptation or wider standing.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Poe, Edgar Allan\"",
+          "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan",
+          "note": "Seen as a search excerpt."
+        },
+        {
+          "label": "Wikipedia (pointer, pt): Lista de obras de Edgar Allan Poe",
+          "url": "https://pt.wikipedia.org/wiki/Lista_de_obras_de_Edgar_Allan_Poe",
+          "note": "Columbian Magazine, August 1844."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Boundary kind other: mesmerism is presented as experimental science, but the content is theological speculation, so the work sits between proto-sf and metaphysical dialogue. No Brazilian edition title confirmed."
+    },
+    {
+      "candidate": "The Facts in the Case of M. Valdemar | Edgar Allan Poe | listed as: Conto, 1845",
+      "id": "the-facts-in-the-case-of-m-valdemar",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "titles": {
+        "main": "The Facts in the Case of M. Valdemar",
+        "first": "The Facts of M. Valdemar's Case",
+        "mainLatin": null,
+        "en": null,
+        "pt": "A Verdade sobre o Caso do Sr. Valdemar"
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1845,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A mesmerist suspends a man at the moment of death for seven months (American Review, December 1845); many readers took it as a genuine case, and an English pamphlet printed it as Mesmerism in Articulo Mortis. Widely translated and adapted: Corman's Tales of Terror (1962), Ibáñez Serrador's Historias para no dormir (1966), Romero's Two Evil Eyes (1990).",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Poe, Edgar Allan\"",
+          "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan",
+          "note": "Seen as a search excerpt: grouped with the hypnosis tales; Mesmerism in Articulo Mortis."
+        },
+        {
+          "label": "Wikipedia (pointer): The Facts in the Case of M. Valdemar",
+          "url": "https://en.wikipedia.org/wiki/The_Facts_in_the_Case_of_M._Valdemar",
+          "note": "Publication history, reception as fact, adaptations."
+        },
+        {
+          "label": "Skoob, Edgar Allan Poe: Medo Clássico, vol. 2 (DarkSide, 2018)",
+          "url": "https://www.skoob.com.br/book/779791",
+          "note": "Contains \"A Verdade Sobre o Caso do sr. Valdemar\", trans. Márcia Heloísa."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt"
+      ],
+      "notes": "The American Review printing used \"The Facts of M. Valdemar's Case\"; the Broadway Journal reprint of 20 December 1845 the present title. Boundary horror: the threat rests on mesmerism presented as experimental science. Other Brazilian titles: \"O caso do Sr. Valdemar\", \"A verdade no caso do Sr. Valdemar\"."
+    },
+    {
+      "candidate": "The Thousand-and-Second Tale of Scheherazade | Edgar Allan Poe | listed as: Conto, 1845",
+      "id": "the-thousand-and-second-tale-of-scheherazade",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no dimension reaches 2. A minor satire whose catalogue of real nineteenth-century wonders serves the joke; no documented influence or standing.",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "titles": {
+        "main": "The Thousand-and-Second Tale of Scheherazade",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1845,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 0,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Scheherazade's last tale tells Sinbad of the marvels of the modern world (calculating machines, telegraph, daguerreotype, balloons), and the king, finding them incredible, has her strangled (Godey's Lady's Book, February 1845). A comic sketch on the strangeness of real science; collected among Poe's sf by Beaver, but otherwise minor.",
+      "sources": [
+        {
+          "label": "Wikipedia (pointer, pt): Lista de obras de Edgar Allan Poe",
+          "url": "https://pt.wikipedia.org/wiki/Lista_de_obras_de_Edgar_Allan_Poe",
+          "note": "Godey's Lady's Book, February 1845."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Gate 1 is debatable: the wonders are real technologies of 1845 seen through Sinbad's eyes, so the novum is weak; marked satire boundary. Portuguese Wikipedia gives \"O Milésimo Segundo Conto de Scheherazade\", but no Brazilian edition was confirmed."
+    },
+    {
+      "candidate": "Mellonta Tauta | Edgar Allan Poe | listed as: Conto, 1849",
+      "id": "mellonta-tauta",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no dimension reaches 2. A satirical letter from the year 2848, read with interest by sf critics but without documented influence, adaptation or standing of its own.",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "titles": {
+        "main": "Mellonta Tauta",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Edgar Allan Poe",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1809,
+          "died": 1849,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1849,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "A letter written aboard a passenger balloon in 2848 mocks the democracy, philosophy and science of Poe's own day as remote antiquity (Godey's Lady's Book, February 1849). SFE counts it among the tales that gain much when read as sf, but it remains a minor satire.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Poe, Edgar Allan\"",
+          "url": "https://sf-encyclopedia.com/entry/poe_edgar_allan",
+          "note": "Seen as a search excerpt."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Venue: Godey's Lady's Book, February 1849 (Portuguese Wikipedia gives Flag of Our Union; the venue was not checked against a primary source); year unaffected. Borderline between satire boundary and in: the future setting is coherent, but the speculation serves the satire. No Brazilian edition title confirmed."
+    },
+    {
+      "candidate": "The Diamond Lens | Fitz-James O'Brien | listed as: Conto, 1858",
+      "id": "the-diamond-lens",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Diamond Lens",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Fitz-James O'Brien",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1828,
+          "died": 1862,
+          "country": "IE",
+          "gender": "man"
+        }
+      ],
+      "year": 1858,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 2,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 3,
+        "traditionStanding": 2
+      },
+      "justification": "A microscopist builds a lens from a stolen diamond and falls in love with a woman he sees in a drop of water (Atlantic Monthly, January 1858). SFE calls it the earliest sf story built on the microcosm and O'Brien's best work; Twain's \"The Great Dark\" echoes it and Stilson's \"Dr Martone's Microscope\" (1920) pays it open homage.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entries \"Great and Small\" and \"O'Brien, Fitz-James\"",
+          "url": "https://sf-encyclopedia.com/entry/great_and_small",
+          "note": "Seen as search excerpts (HTTP 429 on fetch)."
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Stilson, Charles B\"",
+          "url": "https://sf-encyclopedia.com/entry/stilson_charles_b",
+          "note": "Homage in \"Dr Martone's Microscope\" (1920)."
+        },
+        {
+          "label": "Wikipedia (pointer): Fitz-James O'Brien",
+          "url": "https://en.wikipedia.org/wiki/Fitz-James_O%27Brien",
+          "note": "Atlantic Monthly, January 1858; birth date disputed (1826 or 1828)."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Born in County Cork; in the US from 1852, where all his fiction appeared, hence work country US and author country IE. Birth year 1828 (Wolle) is used; Wikipedia gives 25 October 1826 as disputed. Only Portuguese edition found is from Lisbon (A Lente de Diamante, Estampa, 1981), which does not count. Length a novelette (about 40 pages), not word-counted."
+    },
+    {
+      "candidate": "The Lifted Veil | George Eliot | listed as: Novela, 1859",
+      "id": "the-lifted-veil",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Lifted Veil",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "George Eliot",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1819,
+          "died": 1880,
+          "country": "GB",
+          "gender": "woman"
+        }
+      ],
+      "year": 1859,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 0,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Eliot's only sf: a narrator cursed with foreknowledge and telepathy, and a dead woman briefly revived by blood transfusion (Blackwood's, July 1859, anonymous). SFE calls it a frequently reprinted and commented-upon story of ESP; Oxford World's Classics keeps it in print, and it has been adapted for radio (The Weird Circle, 1948; BBC Radio 4, 1997) and the stage.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Eliot, George\"",
+          "url": "https://sf-encyclopedia.com/entry/eliot_george",
+          "note": "Blackwood's Edinburgh Magazine, July 1859; ESP; transfusion; frequently reprinted."
+        },
+        {
+          "label": "Wikipedia (pointer): The Lifted Veil (novella)",
+          "url": "https://en.wikipedia.org/wiki/The_Lifted_Veil_(novella)",
+          "note": "Radio and stage adaptations."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Format uncertain: SFE calls it a novelette, Wikipedia a novella; no word count found (estimated about 18,000-20,000 words), so the listed novella is kept but not verified. A borderline inclusion resting on reach alone. Gate 1 in: the ESP is unexplained but not magical, and the revival is a scientific experiment. No Brazilian edition found; Portuguese Wikipedia gives \"O véu erguido\" without an edition."
+    },
+    {
+      "candidate": "Blake; or the Huts of America | Martin R. Delany | listed as: Romance, 1859",
+      "id": "blake",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "Blake; or, The Huts of America",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Martin R. Delany",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1812,
+          "died": 1885,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1859,
+      "bookYear": 1970,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 1,
+        "historicalRole": 2,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "An escaped slave organizes a hemispheric insurrection across the American South and Cuba (Anglo-African Magazine, 1859; complete serial 1861-62; book 1970, ending lost). SFE gives it an entry as a separatist utopia and as one of the first novels published by a Black American, and records Samuel R. Delany's case that it is a genuine alternate history.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Delany, Martin R\"",
+          "url": "https://sf-encyclopedia.com/entry/delany_martin_r",
+          "note": "Separatist utopia; Samuel R. Delany's alternate-history reading; serials 1859 and 1861-62; 1970 book."
+        }
+      ],
+      "corrections": "Not out of scope as the old list may imply: SFE treats it as utopia and possible alternate history, so it is screened as a boundary work.",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main"
+      ],
+      "notes": "Gate 1 is the main doubt: the speculative element is political (an insurrection that never happened, set in the 1850s), not scientific; boundary other on the strength of SFE's utopia and alternate-history framing. Historical role 2 rests on its place as an early Black-authored utopian novel in the US; a reviewer may prefer to exclude. No Brazilian edition found."
+    },
+    {
+      "candidate": "Journey to the Center of the Earth | Jules Verne | listed as: Romance, 1864",
+      "id": "journey-to-the-center-of-the-earth",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Voyage au centre de la Terre",
+        "first": null,
+        "mainLatin": null,
+        "en": "Journey to the Center of the Earth",
+        "pt": "Viagem ao centro da Terra"
+      },
+      "authors": [
+        {
+          "name": "Jules Verne",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1828,
+          "died": 1905,
+          "country": "FR",
+          "gender": "man"
+        }
+      ],
+      "year": 1864,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "fr",
+      "country": "FR",
+      "traditions": [
+        "francophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 3,
+        "acclaim": 2,
+        "reach": 3,
+        "historicalRole": 2,
+        "representativeness": 3,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "justification": "Verne's descent through an Icelandic volcano to a subterranean sea with surviving prehistoric life (Hetzel, 25 November 1864; enlarged 1867). Its surviving prehistoric world shaped Doyle's The Lost World and Burroughs's Pellucidar; the canonical subterranean voyage, translated worldwide and filmed in 1959 and 2008, with many other adaptations.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"",
+          "url": "https://sf-encyclopedia.com/entry/verne_jules",
+          "note": "Not fetched (HTTP 429)."
+        },
+        {
+          "label": "Wikipedia (pointer): Journey to the Center of the Earth",
+          "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth",
+          "note": "Publication 25 November 1864; 1867 edition; influence on Doyle, Burroughs; adaptations."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.en",
+        "format"
+      ],
+      "notes": "Not a series (Voyages extraordinaires is a publisher's label). The Brazilian title is the standard one (Clássicos Zahar and others), but no Brazilian edition was checked against a catalogue in this screening because the search budget ran out. UK title: Journey to the Centre of the Earth."
+    },
+    {
+      "candidate": "From the Earth to the Moon | Jules Verne | listed as: Romance, 1865",
+      "id": "from-the-earth-to-the-moon",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "De la Terre à la Lune",
+        "first": null,
+        "mainLatin": null,
+        "en": "From the Earth to the Moon",
+        "pt": "Da Terra à Lua"
+      },
+      "authors": [
+        {
+          "name": "Jules Verne",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1828,
+          "died": 1905,
+          "country": "FR",
+          "gender": "man"
+        }
+      ],
+      "year": 1865,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "fr",
+      "country": "FR",
+      "traditions": [
+        "francophone"
+      ],
+      "series": {
+        "id": "baltimore-gun-club",
+        "position": 1,
+        "title": "Baltimore Gun Club"
+      },
+      "relevance": {
+        "influence": 3,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 2,
+        "representativeness": 2,
+        "innovation": 2,
+        "traditionStanding": 3
+      },
+      "justification": "The Baltimore Gun Club fires a manned projectile at the Moon from a giant Florida cannon (Journal des débats, 14 September-14 October 1865; Hetzel, 1865). With Wells it inspired Méliès's A Trip to the Moon (1902); Wells's First Men in the Moon is its heir, Heinlein acknowledged it, and the Apollo 11 crew invoked it. Translated into English from 1867 and widely since.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"",
+          "url": "https://sf-encyclopedia.com/entry/verne_jules",
+          "note": "Not fetched (HTTP 429)."
+        },
+        {
+          "label": "Wikipedia (pointer, fr): De la Terre à la Lune",
+          "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+          "note": "Serial in the Journal des débats, 14 September-14 October 1865; Hetzel 1865; heirs and Apollo 11."
+        },
+        {
+          "label": "Wikipedia (pointer): From the Earth to the Moon",
+          "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon",
+          "note": "Méliès; adaptations; sequels Around the Moon (1870) and The Purchase of the North Pole (1889)."
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.en",
+        "format"
+      ],
+      "notes": "Series: Autour de la Lune (serial 1869, book 1870) continues the story directly, and Sans dessus dessous (1889) brings back the Gun Club; the series id baltimore-gun-club is new. Full original title: De la Terre à la Lune, trajet direct en 97 heures 20 minutes. Influence on rocketry pioneers (Tsiolkovsky, Oberth) is widely reported but was not checked here. Brazilian title Da Terra à Lua not checked against a Brazilian catalogue (search budget ran out)."
+    }
+  ]
+}

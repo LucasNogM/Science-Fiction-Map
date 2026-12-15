@@ -1,0 +1,48 @@
+{
+  "id": "herland",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized monthly as 'Herland' in The Forerunner, January to December 1915, the magazine Gilman founded, edited and wrote single-handed (1909-1916). It was not issued as a book until April 1979, when Pantheon Books, New York, published it with an introduction by Ann J. Lane, subtitled 'A Lost Feminist Utopian Novel'.",
+  "firstEdition": { "publisher": "Pantheon Books", "place": "New York", "year": 1979 },
+  "authors": [
+    { "id": "charlotte-perkins-gilman", "name": "Charlotte Perkins Gilman", "nameOriginal": null, "born": 1860, "died": 1935, "country": "US", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "Three American friends, the sociologist Van (the narrator), the chivalrous Jeff and the womanizing Terry, fly to an unmapped plateau rumoured to hold a land of women only. They are outrun by three girls, surrounded, anaesthetized and held in comfortable captivity, each with a tutor teaching the language. The women, strong, calm and curious, question them about the outside world, and Van finds himself defending its customs, from private property to milking cows. A failed escape changes nothing. Van learns the history: two thousand years earlier a volcano sealed the country, most men died, the surviving slaves were killed after a revolt, and a single woman began bearing daughters by parthenogenesis; her descendants built a cooperative, peaceful society devoted to motherhood, education and the common good. The three men court and marry Ellador, Celis and Alima, though the women have no notion of sexual romance. Terry tries to force himself on Alima, is overpowered, tried and sentenced to leave. Jeff stays with the pregnant Celis; Van departs with Terry, taking Ellador to see his world, after promising to keep Herland secret, a journey told in the sequel With Her in Ourland (1916).",
+  "readings": "The SFE, which calls Herland Gilman's most famous work, describes a 'gentle, humorous, wise' utopia whose three male visitors (one idealizing, one sexist, one sympathetic) expose men's assumptions about women, and pairs it with Mizora as a depiction of an all-women society that shows 'its superiority to societies in which men rule'. Wikipedia reads it as a dramatization of the economic argument of Gilman's Women and Economics and of Lester Ward's 'gynaecocentric theory'; critics discuss its view of motherhood and reproductive autonomy (Weinbaum), its 'negative eugenics' and racial assumptions (Egan), and its exposure of 'the ideological construction of the self under patriarchy' (Deborah L. Madsen). Ann J. Lane's 1979 edition and David Pringle ('an important feminist work, long forgotten') made it a staple of feminist-utopia studies. Its outlook is hopeful and satirical.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gilman, Charlotte Perkins\"", "url": "https://sf-encyclopedia.com/entry/gilman_charlotte_perkins" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Feminism\"", "url": "https://sf-encyclopedia.com/entry/feminism" },
+    { "label": "Wikipedia (en), \"Herland (novel)\"", "url": "https://en.wikipedia.org/wiki/Herland_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:CharlottePerkinsGilman_Herland.jpg",
+    "edition": "Pantheon Books, New York, 1979",
+    "isFirstEdition": true,
+    "notes": "Local English Wikipedia file, non-free (fair use), 258 x 386 px; infobox caption '1st book form edition by Pantheon Books of 1979'. The uploader's note confirms it is the first book edition; the cover artist is not named (the SFE lists the Pantheon hardback cover as by Joan Hall). Nothing on Commons; no image of The Forerunner issue of January 1915 was found."
+  },
+  "relationLeads": [
+    {
+      "work": "Women and Economics (Charlotte Perkins Gilman, 1898)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...presenting the philosophy described in Gilman's critically acclaimed feminist book Women and Economics.",
+      "source": { "label": "Wikipedia (en), \"Herland (novel)\"", "url": "https://en.wikipedia.org/wiki/Herland_(novel)", "note": "A non-fiction treatise by the same author; the article says Gilman uses the utopia 'to further prove the theories defined in' it." }
+    },
+    {
+      "work": "With Her in Ourland (Charlotte Perkins Gilman, 1916)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The sequel, With Her in Ourland, picks up immediately afterward in The Forerunner's January 1916 edition.",
+      "source": { "label": "Wikipedia (en), \"Herland (novel)\"", "url": "https://en.wikipedia.org/wiki/Herland_(novel)", "note": "Paraphrased fragment; the SFE also treats it as the sequel (The Forerunner, January to December 1916; Greenwood Press, 1997). Wikipedia notes Herland is often taken as the middle volume of a utopian trilogy after Moving the Mountain (1911)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The SFE and Wikipedia agree on the 1915 Forerunner serial and the 1979 Pantheon book (Wikipedia: April 1979, trade paperback ISBN 0-394-73665-6; the SFE lists a hardback with cover by Joan Hall). Wikipedia's list of publications dates the serial appearance to December 1915, apparently its last instalment. The SFADB has no awards record for Gilman. The SFE's Feminism entry pairs Herland with Mizora (corpus id mizora) as all-women utopias but states no influence between them."
+}

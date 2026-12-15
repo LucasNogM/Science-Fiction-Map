@@ -1,0 +1,55 @@
+{
+  "id": "she",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized as She: A History of Adventure in the London illustrated weekly The Graphic from 2 October 1886 to 8 January 1887, with illustrations by E. K. Johnson. Harper & Brothers, New York, issued a cut text as a book on 24 December 1886, and Longmans, Green & Co., London, the full, revised text on 1 January 1887.",
+  "firstEdition": { "publisher": "Harper & Brothers", "place": "New York", "year": 1886 },
+  "authors": [
+    { "id": "h-rider-haggard", "name": "H. Rider Haggard", "nameOriginal": null, "born": 1856, "died": 1925, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The Cambridge don Horace Holly, the narrator, raises Leo Vincey, son of a dying colleague, and on Leo's twenty-fifth birthday opens the iron box he left: the Sherd of Amenartas tells how an immortal queen killed Leo's ancestor, the Egyptian priest Kallikrates, and charges his descendants with revenge. Holly, Leo and their servant Job sail to East Africa, are shipwrecked and taken by the Amahagger; Leo is married by custom to Ustane, and in a cannibal 'hot pot' feast the men fight, Leo is badly wounded and Ustane shields him. They are brought to Ayesha, She-who-must-be-obeyed, a sorceress of more than two thousand years who rules amid the ruins of Kôr, awaiting Kallikrates' return. She hails Leo as Kallikrates reborn, kills Ustane with a glance, bewitches him, and plans to rule England with him. She leads them to the Pillar of Fire that made her immortal and, when Leo hesitates, steps into the flame to show him; the second bath undoes the first, and she shrivels into a tiny ancient creature and dies, promising 'I shall come again'. Job dies of horror; Holly and Leo return to Cambridge.",
+  "readings": "The SFE places She among Haggard's 'anthropological sf', driven by desiderium, 'the longing for that which may never have existed'; Ayesha, 'immortal and subversive', embodies a longing for primitive transcendence, her 'lamia-like sexual power' typical of 'Late Victorian male wrestling with issues of Sex and race', and her sudden ageing is 'both tragic and petty'. Patrick Brantlinger reads it as Imperial Gothic, voicing anxieties about the stability of Britain and its Empire; Judith Wilt sees 'reverse colonialism' and calls Ayesha's regression the 'ultimate Darwinian nightmare'; Ann Ardis links Holly's fear of her England-bound ambitions to the New Woman, and Adrienne Munich calls the book an ominous monument to Victoria. Critics also note a strong racist undercurrent; Jung took Ayesha as an image of the anima. The book is fascinated and alarmed by female power, which it finally destroys.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Haggard, H Rider\"", "url": "https://sf-encyclopedia.com/entry/haggard_h_rider" },
+    { "label": "Wikipedia (en), \"She: A History of Adventure\"", "url": "https://en.wikipedia.org/wiki/She:_A_History_of_Adventure" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:SHE,_A_History_of_Adventure_(1st_Edition_Cover),_by_H._Rider_Haggard.jpg",
+    "edition": "Longmans, Green, and Co., London, 1887",
+    "isFirstEdition": false,
+    "notes": "Cloth cover of the first British (full-text) edition, from a bookseller's listing (Bibliopolis); 450 x 701 px; tagged public domain in the US (published 1887), with a fair-use fallback, and the uploader's caution that it may not be public domain elsewhere (Haggard died 1925, so it should be). Used in the English Wikipedia infobox as 'Cover of the first edition (1887)'. Strictly, the first book edition is the cut Harper & Brothers text, New York, 24 December 1886, of which no image was found; the Longmans edition is the first complete text. For a pre-1900 book the protocol prefers the title page or frontispiece; none was looked for beyond the infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "A Strange Story (Edward Bulwer-Lytton, 1862)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...in particular A Strange Story (1862), which includes a mysterious veiled woman called 'Ayesha'.",
+      "source": { "label": "Wikipedia (en), \"She: A History of Adventure\"", "url": "https://en.wikipedia.org/wiki/She:_A_History_of_Adventure", "note": "The sentence reports Patrick Brantlinger's view that Haggard certainly read Bulwer-Lytton's stories; only the quoted fragment was returned verbatim. The article also mentions Bulwer-Lytton's The Coming Race (corpus id the-coming-race) as a parallel, not as a source." }
+    },
+    {
+      "work": "The Lord of the Rings (J. R. R. Tolkien, 1954)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Ayesha's reflecting pool seems to be a direct precursor of Galadriel's mirror.",
+      "source": { "label": "Wikipedia (en), \"She: A History of Adventure\"", "url": "https://en.wikipedia.org/wiki/She:_A_History_of_Adventure", "note": "Attributed to unnamed researchers; the article adds that Tolkien 'recognised the importance of She to his own fantasy works'." }
+    },
+    {
+      "work": "A Game of Thrones (George R. R. Martin, 1996)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "...appears to have been an inspiration or predecessor of...",
+      "source": { "label": "Wikipedia (en), \"She: A History of Adventure\"", "url": "https://en.wikipedia.org/wiki/She:_A_History_of_Adventure", "note": "Said of the 'hot pot' ritual and the death of Viserys Targaryen; only a fragment of the sentence was returned verbatim. A weak, single-scene claim." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on the serial in The Graphic from October 1886 (SFE: 2 October 1886 to 8 January 1887), the Harper edition of 1886 (Wikipedia: 24 December; SFE: a heavily cut text) and the Longmans full text of 1887 (Wikipedia: 1 January). The Graphic was an illustrated weekly newspaper, hence venue 'newspaper'; Wikipedia calls it a London weekly in folio format. Wikipedia's infobox dates the novel 1887; the corpus year 1886 follows the serial, as the protocol requires. The full title is She: A History of Adventure. The work is the first of Haggard's Ayesha sequence (Ayesha: The Return of She, 1905; She and Allan, 1921; Wisdom's Daughter, 1923), while the corpus has series null. Wikipedia says the novel gave rise to 'the lost civilisation tales of Edgar Rice Burroughs and Sir Arthur Conan Doyle' and SFE calls Haggard's pattern 'a central model' for Burroughs and science fantasy, without naming a work, so no lead was recorded to A Princess of Mars or The Lost World. Wikipedia gives more than 83 million copies sold, 44 languages and at least eleven film versions. SFADB has no award records for Haggard."
+}

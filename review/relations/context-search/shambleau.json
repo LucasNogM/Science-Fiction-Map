@@ -1,0 +1,24 @@
+{
+  "work": "shambleau",
+  "relations": [
+    {
+      "source": "shambleau",
+      "target": "central-station",
+      "type": "homage",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Central Station brings a Shambleau into its cast, in a scene that Tidhar says deliberately echoes Moore's story and gives her a kinder fate; he lists 'Shambleau' among five classic stories that shaped the novel (Tor.com, 2016).",
+      "sources": [
+        { "label": "Lavie Tidhar, 'Five Classic Science Fiction Stories That Helped Shape Central Station', Tor.com/Reactor, 10 May 2016", "url": "https://reactormag.com/five-classic-science-fiction-stories-that-helped-shape-central-station/", "note": "Names 'Shambleau' as one of five shaping works; a Shambleau appears in Central Station 'in a scene echoing Moore's' (page returned 403 to this agent; content per search summary and the central-station context-search file)." },
+        { "label": "English Wikipedia: Lavie Tidhar", "url": "https://en.wikipedia.org/wiki/Lavie_Tidhar", "note": "The Central Station cycle was inspired by authors including C. L. Moore." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "English Wikipedia: Shambleau", "url": "https://en.wikipedia.org/wiki/Shambleau" },
+    { "label": "SFE: Moore, C L (HTTP 429)", "url": "https://sf-encyclopedia.com/entry/moore_c_l" },
+    { "label": "Web search: Shambleau C. L. Moore influenced later homage", "url": "https://tor.com/2016/05/10/five-classic-science-fiction-stories-that-helped-shape-central-station" },
+    { "label": "Tor.com/Reactor: Tidhar on Central Station (HTTP 403)", "url": "https://reactormag.com/2016/05/10/five-classic-science-fiction-stories-that-helped-shape-central-station" }
+  ],
+  "notes": "Same relation already found from the other side in context-search/central-station.json. Wikipedia (single source: Andrew J. Wilson, 2013) says Moore was inspired by William Morris's poem 'The Haystack in the Floods' (1858) and that the story retells the Medusa myth; neither is in the index (Morris's only indexed work is News from Nowhere). Wikipedia names no later work drawing on the story. SFE refused the connection (HTTP 429)."
+}

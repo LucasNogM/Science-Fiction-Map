@@ -1,0 +1,110 @@
+{
+  "coder": "ctx-double-3 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-tragedy-of-man",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Lucifer's dream frames history from Eden to a dying Earth; the phalanstery scene is an anti-utopia, hence subverts. Novum -1 rather than -2 because the text leaves open whether the dying Earth is prophecy or Lucifer's deceit. Horizon 0 between the cynical and the 'hope beyond hope' readings of 'strive on, and have faith' (the latter favoured by Wikipedia)."
+    },
+    {
+      "id": "insatiability",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Murti-Bing pills coded develops, not originates: their lasting fame comes from Milosz, outside the genre. Horizon -2 rests on the civilizational ending (Poland falls, East and West fuse in 'faceless misery'); the sources do not give the personal fates of Genezyp and Kocmołuchowicz."
+    },
+    {
+      "id": "atlas",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code covers the 'future archive' device: the reader's present presented as the relics of a vanished past, reconstructed by scholars of a later age (Atlas, the epilogue of The Handmaid's Tale, Memoirs Found in a Bathtub). Coded with the nearest, artifacts-megastructures (relics of lost civilizations); a code such as 'future retrospect' or a widening of artifacts-megastructures to include it would fit better."
+      ],
+      "notes": "The speculative element is only the frame (a future archive of the lost city of Victoria), so fabulation holds. The book has no narrative ending beyond the failure of the reconstruction; horizon kept at 0. Memory 2 rather than 3 (adjacent values, conservative)."
+    },
+    {
+      "id": "the-carpet-makers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "subverts" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Subverts follows Clute (SFE): space opera rewritten as a cosmos run as a prison. The Emperor falls and the absurd revenge is exposed, but the sources do not say what follows for the carpet makers; horizon 0 between open and hopeful-at-a-cost (conservative)."
+    },
+    {
+      "id": "irina-the-vampire-cosmonaut",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "terrestrial-intelligence", "mode": "conventional" },
+        { "code": "alternate-history", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Vampires are a biological race native to Earth, hence terrestrial-intelligence. The sources give only the ending of the first arc (volumes 1-2, via the anime), which is hopeful; the ending of the seven-volume work (volume 7, a joint lunar landing of both nations) is not given, so horizon stays 0."
+    }
+  ]
+}

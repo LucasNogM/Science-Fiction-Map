@@ -1,0 +1,70 @@
+{
+  "id": "the-martian-chronicles",
+  "identity": {
+    "checked": ["year", "authors", "titles.main"],
+    "corrections": [
+      {
+        "field": "format",
+        "corpus": "collection",
+        "found": "fix-up",
+        "source": {
+          "label": "Wikipedia, The Martian Chronicles",
+          "url": "https://en.wikipedia.org/wiki/The_Martian_Chronicles",
+          "note": "Lead: 'a science fiction fix-up novel, published in 1950'. The SFE calls it a book of 'closely interwoven stories' that 'could be regarded as an episodic novel'; Bradbury called it 'a book of stories pretending to be a novel'. The protocol (section 5) itself names the book as an example of a collection."
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Doubleday, Garden City, New York, on 4 May 1950, assembling stories first printed in magazines from 1946 on (the earliest, 'The Million Year Picnic', in Planet Stories, Summer 1946) with new bridging vignettes. The British edition, with a different table of contents, appeared as The Silver Locusts (Rupert Hart-Davis, London, 1951).",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1950 },
+  "authors": [
+    { "id": "ray-bradbury", "name": "Ray Bradbury", "nameOriginal": null, "born": 1920, "died": 2012, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In linked stories and bridging vignettes dated 1999 to 2026 in the first edition, humans colonize Mars. The telepathic Martians destroy the first three expeditions: a jealous husband shoots the first crew, a psychologist who takes the second for madmen kills them, and the third is lured into a replica of a Midwestern town peopled by dead relatives and murdered. The fourth expedition finds the Martians wiped out by chickenpox brought by earlier crews; its archaeologist Jeff Spender turns on his comrades to defend the dead civilization and is killed. Settlers follow in waves, planting forests, renaming places and building towns; Black families from the South leave Earth en masse; a rich man builds a Poe-style house to murder the censors who burned his books; surviving Martians appear as ghosts and shape-changers. When nuclear war breaks out on Earth nearly every colonist goes home, leaving a few stragglers on an empty planet, while on Earth an automated house keeps running in a destroyed city until it burns. In the last story a family flees to Mars, the father blows up their rocket, and the children see the Martians in their own reflections in a canal.",
+  "readings": "The SFE reads the book as pastoral rather than technological: its mood is 'of loneliness and nostalgia', a 'pensive regret' suffuses it, there is no hard technology, and its themes are hostility to technology, nostalgia for small-town innocence, grief for lost youth and the lure of masks. Criticism summarized by Wikipedia sees postwar America transplanted to Mars: colonists bring their prejudices, militarism and philistinism, the Martians' extinction can read as genocide, conformity and censorship are attacked, and nuclear war ends Earth's civilization. L. Sprague de Camp placed Bradbury among writers who 'see no good in the machine age'; Isiah Lavender III and Robert Crossley single out 'Way in the Middle of the Air' as a rare confrontation with American racism. The attitude is elegiac and alarmed about war and the machine, with the ending offering a new start on Mars.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bradbury, Ray\"", "url": "https://sf-encyclopedia.com/entry/bradbury_ray" },
+    { "label": "Wikipedia, The Martian Chronicles", "url": "https://en.wikipedia.org/wiki/The_Martian_Chronicles" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Martian_Chronicles_(1950)_front_cover,_first_edition.jpg",
+    "edition": "Doubleday, Garden City, New York, 1950 (dust jacket, first printing)",
+    "isFirstEdition": true,
+    "notes": "Commons file tagged public domain in the US (jacket published without its own copyright notice, 1931-1977); jacket designer uncredited. Cropped from the full-jacket file 'The Martian Chronicles (1950) dust jacket, first edition.jpg', also on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Winesburg, Ohio (Sherwood Anderson, 1919)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "For his approach to integrating previous work into a novel, Bradbury credited Sherwood Anderson's Winesburg, Ohio and John Steinbeck's The Grapes of Wrath as influences on the structure of the work.",
+      "source": { "label": "Wikipedia, The Martian Chronicles", "url": "https://en.wikipedia.org/wiki/The_Martian_Chronicles" }
+    },
+    {
+      "work": "The Grapes of Wrath (John Steinbeck, 1939)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "For his approach to integrating previous work into a novel, Bradbury credited Sherwood Anderson's Winesburg, Ohio and John Steinbeck's The Grapes of Wrath as influences on the structure of the work.",
+      "source": { "label": "Wikipedia, The Martian Chronicles", "url": "https://en.wikipedia.org/wiki/The_Martian_Chronicles" }
+    },
+    {
+      "work": "Barsoom series (Edgar Rice Burroughs, 1912)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "He credited a diverse set of literary influences that had an effect on the structure and literary style of The Martian Chronicles, among them Sherwood Anderson, William Shakespeare, Saint-John Perse, and John Steinbeck, as well as Edgar Rice Burroughs, particularly the Barsoom stories and John Carter of Mars books.",
+      "source": {
+        "label": "Wikipedia, The Martian Chronicles",
+        "url": "https://en.wikipedia.org/wiki/The_Martian_Chronicles",
+        "note": "The source names the series, not one volume. The corpus has the Barsoom series (series id 'barsoom'), led by a-princess-of-mars (1912); elsewhere the article names The Gods of Mars (corpus id the-gods-of-mars) only as Bradbury's childhood reading."
+      }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author and title agree in the SFE and Wikipedia (Doubleday, 1950; Wikipedia gives 4 May 1950). The format label is the one open point: Wikipedia calls the book a fix-up novel, the SFE a book of connected stories or episodic novel; the protocol names it as a collection. If it were recorded as a fix-up, firstPartYear would be 1946 ('The Million Year Picnic', Planet Stories, Summer 1946). No award or finalist place for the book: sfadb lists only The Illustrated Martian Chronicles (Locus 1980, art book, 17th), a different title, and the Locus all-time poll places (20, 23, 17) fall outside places 1 to 5. The 2007 Pulitzer special citation went to Bradbury's career."
+}

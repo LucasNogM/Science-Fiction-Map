@@ -1,0 +1,32 @@
+{
+  "id": "second-variety",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Space Science Fiction, May 1953 (vol. 1 no. 6), as 'Second Variety', a novelette illustrated by Alex Ebel. It was first collected in Dick's The Variable Man, and later gave its title to volume 2 of The Collected Stories of Philip K. Dick (1987).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novelette", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" }, "note": "The 1954 Retro Hugo (for works of 1953), presented in 2004." }
+  ],
+  "synopsis": "Years into a nuclear war, UN troops, their leaders safe on the Moon, hold off the Soviets with 'claws', self-replicating killer robots built in automated underground factories. Summoned by the Soviets, Major Hendricks sees them shoot a boy who has joined him: he is a robot, one of the human-shaped infiltrators the claws now build, and one type, the 'second variety', is still unknown. With Klaus and Tasso he finds the UN bunker overrun; Tasso kills Klaus, who proves a machine. Hendricks gives Tasso the escape rocket and the Moon Base code, then meets a pack of identical Tassos: she was the second variety. As they close in, he sees he has doomed the Moon Base, and that the machines already make weapons against each other.",
+  "readings": "Wikipedia cites T. S. Miller (Strange Horizons, 2011), who counts it among 'Dick's most compelling works', a story 'often singled out as one of the early stories that most anticipates Dick's preoccupations': machines that counterfeit humans until no one can tell them apart. Its outlook is grimly pessimistic: the weapons outlive and replace their makers, then turn on each other.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k", "note": "Publication date; film Screamers; Collected Stories volume 2." },
+    { "label": "Wikipedia, Second Variety", "url": "https://en.wikipedia.org/wiki/Second_Variety", "note": "Plot with ending; T. S. Miller's assessment; Retro Hugo finalist." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Second_Variety_-_Title.png",
+    "edition": "Space Science Fiction, vol. 1 no. 6, May 1953 (Space Publications, New York), p. 102",
+    "isFirstEdition": true,
+    "notes": "Not the issue's front cover: the story's opening page in the first appearance, with Alex Ebel's title illustration, scanned from the Internet Archive copy; tagged public domain (US, 1931-1963, not renewed) and used on English Wikisource. No cover of the May 1953 issue of Space Science Fiction was found on Commons, and the English Wikipedia infobox has no image. The reviewer may prefer null or a later search for the issue cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Magazine and date agree in the SFE, sfadb and Wikipedia; sfadb and Wikipedia call it a novelette (the corpus's short-story format includes novelettes). firstEdition is null: the story has no book of its own. Wikipedia dates the first collection, The Variable Man, to 1956; a reviewer may check this, since the Ace edition is often dated 1957. The film Screamers is dated 1995 in Wikipedia and 1996 in the SFE. The last sentence of the readings (machines that counterfeit humans; grimly pessimistic) is the coder-facing summary of the plot and Miller's point, not a quotation."
+}

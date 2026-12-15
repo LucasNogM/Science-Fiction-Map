@@ -1,0 +1,29 @@
+{
+  "id": "ammonite",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1993",
+      "decision": "keep",
+      "value": "1993",
+      "reason": "The Library of Congress record for the first edition (LCCN 92097048, carried into Open Library from the LC MARC file) reads 'New York: Del Rey, 1993', '1st ed.', 360 p., the Internet Archive scan of that paperback (ISBN 0-345-37891-1) is catalogued as 1993, and the Locus Index dates it 'Feb '93 [Jan '93]'; Wikipedia's unsourced 23 December 1992 can at most reflect early distribution of a book dated and catalogued 1993, so the year stays 1993.",
+      "sources": [
+        {
+          "label": "Open Library edition record from the Library of Congress MARC record (LCCN 92097048): Ammonite, 1st ed., New York: Del Rey, 1993, 360 p.",
+          "url": "https://openlibrary.org/books/OL1755300M.json"
+        },
+        {
+          "label": "Internet Archive, scan of the Del Rey first edition (ISBN 0345378911, LCCN 92097048, dated 1993)",
+          "url": "https://archive.org/details/ammonite0000grif"
+        },
+        {
+          "label": "The Locus Index to Science Fiction: 1984-1998, title entry 'Ammonite' (Ballantine Del Rey 0-345-37891-1, Feb '93 [Jan '93], pb), seen through a search excerpt",
+          "url": "https://locusmag.com/index/t493.htm"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "The year was in doubt between 1993 (SFE, corpus) and 23 December 1992 (Wikipedia infobox, unsourced). The Library of Congress record of the first edition gives New York: Del Rey, 1993, 1st ed., and the Locus Index dates the paperback February 1993 (seen January 1993), so 1993 stands; the Grafton UK edition is also dated 1993 (Internet Archive), and its month was not checked, but the SFE and the author (blog post of 6 May 2025) treat the Del Rey paperback as the first edition, so the country stays US because the book was first published in New York. Griffith's own nationality (born in Leeds, resident in the US since 1989) bears on the author record, not on the work's country."
+}

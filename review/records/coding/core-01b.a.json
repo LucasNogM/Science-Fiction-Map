@@ -1,0 +1,74 @@
+{
+  "coder": "core-01b a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "the-year-2440",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alternative-society", "mode": "originates" }],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "technology-progress is defined around technology ('whether technology makes human life better'), but the work's central idea of progress is the Enlightenment one: moral, political and rational perfectibility carried through history (Trousson reads it as the turn from millenarianism to the theory of progress). Either widen technology-progress to progress in general (technological, moral or social), or let history-civilization cover the direction of history (progress versus decline)."
+      ],
+      "notes": "The sleeper-awakes device is a dream, so it is a frame (protocol 3: a dream frame does not make a boundary case) and is not coded as time-travel. Mode originates because the work gives utopia the future-time form the genre took up (first euchronia), although the ideal society itself predates it. religion-faith (rational deism as universal religion, the clergy gone, the anticlericalism that put it on the Index) and the purged library (art-culture) come from Trousson and the Wikipedias rather than the research file. Stance +2 throughout: the society is offered as a model and the 2440 Parisians see themselves 'halfway up the ladder' of an open-ended progress; the waking at Versailles does not undo the hope."
+    },
+    {
+      "id": "journey-to-the-center-of-the-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "unexplored-earth", "mode": "originates" }],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "evolution-transcendence covers only the future evolution of humanity or of life; the work discusses the past: fossils, a fossil man older than any then known, a giant humanoid herding mastodons, and (in the 1867 text) arguments about evolution and the antiquity of humanity. Widen the code to the evolution of life past and future, or add a question for deep origins and prehistory."
+      ],
+      "notes": "Mode originates rather than develops: subterranean voyages predate it (Holberg, Symzonia), but sources credit it with the prehistoric world surviving in the present that Doyle and Burroughs took up. Novum +1 rather than +2: the underground is a wonder but also hostile (thirst, getting lost, the flood and lava that expel them); horizon +1 rather than +2 by the conservative rule, since the return is happy but the work is not about the future. The initiatory reading (Vierne) has no matching question code and is not coded."
+    },
+    {
+      "id": "from-the-earth-to-the-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "space-travel", "mode": "develops" }],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than originates: the Moon voyage is old (Lucian, Godwin, Cyrano, Poe, whom Barbicane himself names), and Verne rethinks it as a calculated engineering enterprise; originates is arguable for the space gun, which the SFE calls the most iconic sf device. Not satirizes: the comedy and the satire of militarism fall on the Gun Club, not on space travel, which is treated seriously. war-violence is the artillery turned from war to science; media-consumerism the crowds, subscription and publicity around the shot. Horizon +1 rather than 0 or +2: the passengers' fate is left to the sequel, but the work's outlook is Verne's optimism about Progress uniting nations."
+    },
+    {
+      "id": "the-battle-of-dorking",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "future-war", "mode": "originates" }],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [
+        "No question code covers nation and nationalism (patriotism, national rivalry, national decline, invasion fears), the core concern of the invasion subgenre this work founded; here it is split between collective-response, history-civilization and war-violence. Consider a 'nation and nationalism' question code."
+      ],
+      "notes": "The secret 'fatal engines' (torpedoes) fall under future-war's super-weapons and are not coded separately. collective-response at 2 rather than 3: the failure of party politics and army reform to prepare the nation is the warning's point, but most of the text is the battle itself. Horizon -2 rather than -1: the defeat, the loss of the Empire and lasting poverty are irrevocable within the story; the only openings are the grandchildren's emigration and the lesson aimed at the reader."
+    }
+  ]
+}

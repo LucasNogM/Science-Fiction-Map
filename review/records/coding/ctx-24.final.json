@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "irina-the-vampire-cosmonaut",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        },
+        {
+          "code": "terrestrial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "alternate-history",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "race-racism",
+          "weight": 3
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped scientific-responsibility (A); kept nation-nationalism (B, C)"
+    }
+  ]
+}

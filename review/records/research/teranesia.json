@@ -1,0 +1,36 @@
+{
+  "id": "teranesia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel by Victor Gollancz, London, in 1999; a US edition from HarperPrism, New York, followed the same year.",
+  "firstEdition": { "publisher": "Victor Gollancz", "place": "London", "year": 1999 },
+  "authors": [
+    { "id": "greg-egan", "name": "Greg Egan", "nameOriginal": null, "born": 1961, "died": null, "country": "AU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Aurealis Award", "category": "Science Fiction Novel", "year": 2000, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "Award declined by the author." },
+    { "award": "Ditmar Award", "category": "Novel", "year": 2000, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "Award declined by the author, who had withdrawn his work from award consideration in 1996." },
+    { "award": "Gaylactic Spectrum Award", "category": "Novel", "year": 2001, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } },
+    { "award": "Premio Italia", "category": "International Novel", "year": 2002, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "2nd place." },
+    { "award": "Kurd Laßwitz Preis", "category": "Foreign Work", "year": 2002, "result": "finalist", "source": { "label": "Wikipedia, \"Teranesia\"", "url": "https://en.wikipedia.org/wiki/Teranesia" }, "note": "Listed as nominated by Wikipedia only; not on the author's sfadb page. Worth a check against the award's own list." }
+  ],
+  "synopsis": "Prabir Suresh grows up on Teranesia, a tiny island in the South Moluccas where his biologist parents study an oddly evolving butterfly. When Indonesia's civil war reaches the island both die on mines, and he flees with his infant sister Madhusree, finally to Canada. Twenty years later mutant plants and animals are spreading through the Moluccas; Madhusree, now a biologist, joins an expedition and Prabir follows. The cause is a gene, the São Paulo protein, that seems to use quantum superposition to choose the fittest variants. Infected, Prabir feels a metamorphosis erasing his mind and begs to be burned, but the protein resists sedation. Madhusree takes a tissue sample and pledges to find it a new body; Prabir recovers fully.",
+  "readings": "As summarized by Wikipedia, Christopher Palmer reads the novel as using evolution to expose human failings such as poor judgment and impulsiveness, and as undermining gender stereotypes; Karen Burnham praises its 'elegant' handling of science and politics and finds an exploration of free will, 'not without its limits', and of bioethical problems technology will make pressing.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Egan, Greg\"", "url": "https://sf-encyclopedia.com/entry/egan_greg" },
+    { "label": "Wikipedia, \"Teranesia\"", "url": "https://en.wikipedia.org/wiki/Teranesia" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Teranesia.jpg",
+    "edition": "Victor Gollancz, London, 1999 (hardcover, photographic cover credited to Yasuo Seki)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned \"First edition\"; non-free file on English Wikipedia, not on Commons (license: citation)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Left out: Locus 2000 sf novel (10th place, places 1 to 5 rule); Tiptree 2000 long list and Hugo 2000 'nomination below cutoff' (not finalists). Wikipedia dates the Aurealis 1999 and the Ditmar 2000; sfadb gives 2000 for both, the year presented. The Kurd Laßwitz item rests on Wikipedia alone. The synopsis ending follows Wikipedia, whose account of the protein's last turn is terse."
+}

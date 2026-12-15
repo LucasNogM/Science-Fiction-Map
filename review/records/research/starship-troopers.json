@@ -1,0 +1,65 @@
+{
+  "id": "starship-troopers",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in two parts as 'Starship Soldier' in The Magazine of Fantasy and Science Fiction, October and November 1959, after Scribner's rejected it as a juvenile; published as a book by G. P. Putnam's Sons, New York, on 5 November 1959.",
+  "firstEdition": { "publisher": "G. P. Putnam's Sons", "place": "New York", "year": 1959 },
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1960, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" } }
+  ],
+  "synopsis": "Juan 'Johnny' Rico, son of a wealthy family, enlists in the Federal Service after high school, largely because his friend Carmen does; in this future only veterans of that service may vote or hold office. Assigned to the Mobile Infantry, which fights in powered armour, he survives Sergeant Zim's brutal boot camp, where floggings and a hanging enforce discipline, and almost quits until a letter from his old History and Moral Philosophy teacher, Jean Dubois, keeps him in. War breaks out with the Arachnids, an insect-like hive species: a Bug attack destroys Buenos Aires and kills Rico's mother, and the assault on the Bug homeworld, Klendathu, ends in disaster. Rico joins Rasczak's Roughnecks, becomes a corporal after Lieutenant Rasczak is killed, reconciles with his father, who has enlisted, and goes to officer school, where further lectures defend the society's moral philosophy. After a raid to capture Bug brain castes and queens he is commissioned. The novel ends with Second Lieutenant Rico commanding his old platoon, now Rico's Roughnecks, with his father as his platoon sergeant, about to attack Klendathu.",
+  "readings": "The SFE sees the novel as the point where Heinlein's opinions break out with 'unfettered vigour': military service is the route to 'earned adulthood', the presentation has a 'hectoring didacticism', and the book, though it won the Hugo, marked Heinlein as a militarist and, for some, a 'fascist'. Criticism summarized by Wikipedia is divided: Darko Suvin calls it the 'ancestral text of US science fiction militarism' and an 'unsubtle but powerful black-and-white paean to combat life', H. Bruce Franklin a 'bugle-blowing, drum-beating glorification', Jasper Goss 'crypto-fascist', while Dennis Showalter and Ken MacLeod argue it is not fascist; the franchise limited to veterans of Federal Service is the main point of debate, and some readers detect irony. The work's own attitude is enthusiastic about military service and the society it depicts.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a" },
+    { "label": "Wikipedia, Starship Troopers", "url": "https://en.wikipedia.org/wiki/Starship_Troopers" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Starship_Troopers_(1959)_front_cover,_first_edition.jpg",
+    "edition": "G. P. Putnam's Sons, New York, 1959 (dust jacket, first edition)",
+    "isFirstEdition": true,
+    "notes": "Commons file tagged public domain in the US (PD-US-dust-jacket: jacket of 1931-1977 without its own copyright notice); credit 'Jacket design by Jerry Robinson'. Cropped from the Commons full-jacket file 'Starship Troopers (1959) dust jacket, first edition.jpg'. The file page's front-cover source link points to an auction listing whose address names Stranger in a Strange Land, which a reviewer may want to check."
+  },
+  "relationLeads": [
+    {
+      "work": "The Forever War (Joe Haldeman, 1974)",
+      "corpusId": "the-forever-war",
+      "type": "response",
+      "direction": "later",
+      "quote": "Conversely, Joe Haldeman's 1974 anti-war, Hugo- and Nebula-winning science fiction novel The Forever War is popularly thought to be a direct reply to Starship Troopers, and though Haldeman has stated that it is actually a result of his personal experiences in the Vietnam War, he has admitted to being influenced by Starship Troopers.",
+      "source": { "label": "Wikipedia, Starship Troopers", "url": "https://en.wikipedia.org/wiki/Starship_Troopers", "note": "Haldeman disputes the 'reply' reading but admits the influence; type could be 'influence'." }
+    },
+    {
+      "work": "Bill, the Galactic Hero (Harry Harrison, 1965)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "Harry Harrison's 1965 novel Bill, the Galactic Hero has also been described as a reaction to Starship Troopers, while Gordon R. Dickson's 1961 novel Naked to the Stars has been called \"an obvious rejoinder\" to Starship Troopers.",
+      "source": { "label": "Wikipedia, Starship Troopers", "url": "https://en.wikipedia.org/wiki/Starship_Troopers", "note": "Harrison's novel is a satire, so 'subversion' may also fit." }
+    },
+    {
+      "work": "Naked to the Stars (Gordon R. Dickson, 1961)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "Harry Harrison's 1965 novel Bill, the Galactic Hero has also been described as a reaction to Starship Troopers, while Gordon R. Dickson's 1961 novel Naked to the Stars has been called \"an obvious rejoinder\" to Starship Troopers.",
+      "source": { "label": "Wikipedia, Starship Troopers", "url": "https://en.wikipedia.org/wiki/Starship_Troopers" }
+    },
+    {
+      "work": "Armor (John Steakley, 1984)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "John Steakley's 1984 novel Armor was, according to the author, born out of frustration with the small amount of actual combat in Starship Troopers and because he wanted this aspect developed further.",
+      "source": { "label": "Wikipedia, Starship Troopers", "url": "https://en.wikipedia.org/wiki/Starship_Troopers" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Putnam, New York, 1959; F&SF October-November 1959 as 'Starship Soldier') and Wikipedia (Putnam, 5 November 1959). The serial began a month before the book, so venue is magazine and 'first' could record 'Starship Soldier' as the serial title, as the corpus does. The SFE also credits the book with helping define military sf and inspiring Japanese mecha through its powered armour, without naming a work. The quotes in the leads were extracted in pieces from the Wikipedia source and joined; a reviewer may want to check the exact wording."
+}

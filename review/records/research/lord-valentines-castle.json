@@ -1,0 +1,61 @@
+{
+  "id": "lord-valentines-castle",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in The Magazine of Fantasy and Science Fiction in four instalments, November 1979 to February 1980, Silverberg's return to writing after four years away. The first book edition was a hardcover from Harper and Row, New York, in 1980, with a cover by Ron Walotsky.",
+  "firstEdition": { "publisher": "Harper and Row", "place": "New York", "year": 1980 },
+  "authors": [
+    { "id": "robert-silverberg", "name": "Robert Silverberg", "nameOriginal": null, "born": 1935, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Hugo Award",
+      "category": "Novel",
+      "year": 1981,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Robert Silverberg\"", "url": "https://www.sfadb.com/Robert_Silverberg" }
+    },
+    {
+      "award": "Locus Award",
+      "category": "Fantasy Novel",
+      "year": 1981,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Robert Silverberg\"", "url": "https://www.sfadb.com/Robert_Silverberg" }
+    },
+    {
+      "award": "Balrog Award",
+      "category": "Novel",
+      "year": 1981,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Robert Silverberg\"", "url": "https://www.sfadb.com/Robert_Silverberg" }
+    }
+  ],
+  "synopsis": "Majipoor, a vast world settled by humans and home to several alien peoples, among them the native shape-shifting Metamorphs, is ruled by four powers: the Coronal, the aged Pontifex, the Lady of the Isle, who sends comforting dreams, and the King of Dreams, who sends punishing ones. Valentine, a young man with no memory of his past, arrives in the city of Pidruid and joins a troupe of jugglers, among them four-armed Skandars, the Vroon sorcerer Deliamber and Carabella, who becomes his lover. His dreams reveal that he is the true Coronal, his mind moved into another body while Dominin Barjazid, son of the King of Dreams, took his place. On the Isle the Lady, his mother, gives him a circlet that restores his memory and lets him sway minds; in the Labyrinth the failing Pontifex backs him. Valentine leads an army up the enormous Castle Mount, enters the castle as Dominin shuts down its life-support machinery, captures him, and learns that a Metamorph has replaced the King of Dreams in a rebellion against human rule. He regains his throne, and the jugglers perform at his coronation.",
+  "readings": "The SFE classes the book as 'Planetary Romance', 'luxuriantly expansive if at points rather leisurely', and sees it as marking a new, more relaxed phase in Silverberg's career, in which 'the psychological intensity of his mid-period work was toned down' and much of the sf was 'pitched towards what he considered to be the demands of the market'. Douglas Cohen (Tor.com, 2008) calls it 'science fantasy', 'a successful melding of both genres'. Greg Costikyan found that, despite its density and dreamlike pace, Silverberg 'never loses his reader'; Kirkus Reviews thought Majipoor 'an inexcusably flimsy construct' as sf and the story 'lengthy and plodding'. Its attitude is affirmative: a quest that restores a lawful order, though the defeated conspiracy reveals the grievance of the planet's dispossessed natives.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Silverberg, Robert\"", "url": "https://sf-encyclopedia.com/entry/silverberg_robert" },
+    { "label": "Wikipedia, \"Lord Valentine's Castle\"", "url": "https://en.wikipedia.org/wiki/Lord_Valentine%27s_Castle" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Lord_Valentine%27s_Castle.png",
+    "edition": "Harper and Row, New York, 1980 (first edition hardcover; cover art by Ron Walotsky)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. Nothing found on Wikimedia Commons. The infobox captions it 'First edition cover art' and the upload note says 'preferred 1st edition', but the file page names neither publisher nor artist; the artist comes from the SFE checklist ('hb/Ron Walotsky') and the infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "Valentine Pontifex (Robert Silverberg, 1983)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Valentine Pontifex (1983) [...] a sequel to the first tale.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Silverberg, Robert\"", "url": "https://sf-encyclopedia.com/entry/silverberg_robert", "note": "Fragment of the SFE sentence as returned by the fetch; Wikipedia's infobox also lists the Majipoor follow-ups." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in sfadb (F&SF Nov and Dec 1979, Jan and Feb 1980; Harper & Row) and the SFE checklist (New York: Harper and Row, 1980, 'first appeared November 1979-February 1980'); Wikipedia dates the novel 1980, by its book edition. The corpus year 1979 follows the first instalment. The last sentence of the readings (the restored order and the Metamorph grievance) is drawn from the plot as Wikipedia gives it, not from a named critic. The corpus records no series for the book, though Valentine Pontifex (1983) continues its story. Silverberg is living as far as the sources show (died null)."
+}

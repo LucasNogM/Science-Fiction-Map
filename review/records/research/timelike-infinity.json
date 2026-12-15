@@ -1,0 +1,43 @@
+{
+  "id": "timelike-infinity",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by HarperCollins, London, on 7 December 1992, under the title Timelike Infinity, with a cover by Chris Moore; the US edition followed from Roc in 1993.",
+  "firstEdition": { "publisher": "HarperCollins", "place": "London", "year": 1992 },
+  "authors": [
+    { "id": "stephen-baxter", "name": "Stephen Baxter", "nameOriginal": null, "born": 1957, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Stephen Baxter", "url": "https://www.sfadb.com/Stephen_Baxter" }, "note": "Tie. sfadb also lists 24th place in the 1994 Locus poll (SF novel), left out under the places-1-to-5 rule." }
+  ],
+  "synopsis": "In AD 5407 Earth is ruled by the Qax, aliens of turbulent liquid who govern humanity by methods copied from its own past. A wormhole gate, the Interface, launched fifteen centuries earlier by the engineer Michael Poole and towed at near light speed, arrives in the Solar System as a door into the past. The Friends of Wigner, a sect who believe a final Observer will collapse the universe's quantum possibilities into one history, flee through it on a makeshift craft to Poole's era, intending to turn Jupiter into a singularity that carries information to the end of time. One of them, Miriam Berg, warns Poole. The Qax build their own gate into their future and bring back a later Qax in a Xeelee nightfighter with two Spline warships to wipe out humanity; in that future the Qax empire has been ruined when Spline starbreakers, fired at the pilot Jim Bolder returning from the Xeelee Ring, turned their sun nova. Poole, Berg and the collaborator Jasoft Parz defeat the Spline; Poole drives his ship into the wormhole and fires its hyperdrive, destroying the linked gates. He is thrown five million years ahead into a dying universe, where an 'anti-Xeelee' turns him into an immortal, intangible being.",
+  "readings": "The SFE entry reads the Xeelee sequence, whose central narrative runs through this novel and Ring, as 'an ambitious attempt at creating both' a human future history and a cosmology, told 'with a genuine Sense of Wonder', in which human history is 'no more than a side issue' in a war between godlike Xeelee and dark-matter photino birds, with something of 'Olaf Stapledon's cosmological chilliness'. Wikipedia stresses the physics: relativistic time travel by wormhole and a sect that rejects the Copenhagen and many-worlds interpretations for a 'participatory universe', ideas Baxter's training gives 'a realistic edge'. Paul McAuley calls the sequence 'great, heady, mind-bending stuff', and Broderick and Di Filippo include the novel among their 101 best of 1985-2010. The outlook is cosmic and cold: humanity survives occupation, but intelligence does not shape the universe's end.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Baxter, Stephen\"", "url": "https://sf-encyclopedia.com/entry/baxter_stephen" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Xeelee\"", "url": "https://sf-encyclopedia.com/entry/xeelee_series" },
+    { "label": "Wikipedia (en), \"Timelike Infinity\"", "url": "https://en.wikipedia.org/wiki/Timelike_Infinity", "note": "Plot, publication (HarperCollins UK, 7 December 1992), themes; cites Broderick and Di Filippo." },
+    { "label": "Wikipedia (en), \"Xeelee Sequence\"", "url": "https://en.wikipedia.org/wiki/Xeelee_Sequence", "note": "Quotes Paul J. McAuley's introduction to the 2010 omnibus." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Timelike.jpg",
+    "edition": "HarperCollins, London, 1992 (hardcover; cover art by Chris Moore)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), sourced from an ISFDB record; the infobox captions it 'First edition cover' and the 2014 upload comment reads 'replace by 1st edition'. The file page names neither publisher nor artist; SFE and the infobox credit Chris Moore. License: citation. Nothing found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Ring (Stephen Baxter, 1994)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "It largely sets the stage for the magnum opus of the Xeelee Sequence, Ring",
+      "source": { "label": "Wikipedia (en), \"Timelike Infinity\"", "url": "https://en.wikipedia.org/wiki/Timelike_Infinity", "note": "Quote truncated by the fetch tool. SFE: the sequence's continuity is 'centrally narrated in the second and fourth volumes'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, publisher and format agree in SFE (HarperCollins, London, 1992) and Wikipedia (7 December 1992); Wikipedia's category tags it a 1993 novel, presumably after the US edition. Readings rest on series-level criticism and the Wikipedia article: no novel-specific critical study or trade review was found online. The SFE comparison with Stapledon concerns the sequence, not this novel, and is a comparison, not a stated influence."
+}

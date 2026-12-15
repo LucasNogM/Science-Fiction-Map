@@ -1,0 +1,30 @@
+{
+  "id": "the-centauri-device",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback by Doubleday and Company, Garden City, New York, in November 1974, as The Centauri Device, Harrison's third novel. Wikipedia mentions an extract, \"The Wolf That Follows\", in New Worlds 7, and a novelette version in The Magazine of Fantasy & Science Fiction, January 1974; SFE mentions neither.",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1974 },
+  "authors": [
+    { "id": "m-john-harrison", "name": "M. John Harrison", "nameOriginal": null, "born": 1945, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 2367 John Truck, a passive, down-at-heel space captain who runs narcotics when he can, is the last half-Centauran: humans wiped out the Centaurans by bombing decades before. Only he can activate the newly unearthed Centauri Device, so four factions hunt him: the United Arab Socialist Republics want it for propaganda, the Openers, a cult, see it as God, the Aesthete Anarchists covet it without knowing what it is, and the Israeli World Government has rightly worked out that it is a bomb. Cornered, his pursuers ready to kill anyone near him, Truck sets it off; the explosion destroys him, the Solar System and Alpha Centauri. An epilogue calls the story 'a dramatised account' and admits its explanations are largely guesswork.",
+  "readings": "Wikipedia reports that the novel was planned as an 'anti-space opera': Harrison has said it subverts the form's then-central assumptions, that the hero drives the plot, that the universe can be understood and that it is centred on humans. David Pringle called it 'a stylish, dark-hued but tongue-in-cheek space opera'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Harrison, M John\"", "url": "https://sf-encyclopedia.com/entry/harrison_m_john", "note": "'a significantly disgruntled Space Opera', 'perhaps his least successful book'." },
+    { "label": "Wikipedia (en), \"The Centauri Device\"", "url": "https://en.wikipedia.org/wiki/The_Centauri_Device", "note": "Plot, ending included; Harrison's own comments; Pringle, Banks, MacLeod, Reynolds." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheCentauriDevice.jpg",
+    "edition": "Doubleday and Company, Garden City, New York, 1974, hardback (cover by Anita Siegel)",
+    "isFirstEdition": true,
+    "notes": "File from the English Wikipedia infobox, captioned 'Cover of the first edition'; almost certainly non-free (fair use), so the licence would be 'citation'. The file page itself was not opened. Wikipedia spells the artist 'Siegal', SFE 'Siegel'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in SFE (Doubleday, Garden City, 1974) and Wikipedia (Doubleday, November 1974). Wikipedia's infobox gives the place of publication as the United Kingdom; SFE's Garden City, New York, matches the corpus country (US). The F&SF novelette of January 1974 that Wikipedia mentions is not confirmed by SFE; if real, the year stays 1974. SFE says the device destroys the galaxy, Wikipedia the Solar System and Alpha Centauri; the synopsis follows Wikipedia. Harrison is British (born Rugby, 1945), hence country GB. No awards on sfadb for this title."
+}

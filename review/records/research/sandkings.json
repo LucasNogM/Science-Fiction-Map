@@ -1,0 +1,35 @@
+{
+  "id": "sandkings",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Published in Omni, August 1979, as \"Sandkings\"; it gave its title to Martin's collection Sandkings (Pocket Books/Timescape, December 1981).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "george-r-r-martin", "name": "George R. R. Martin", "nameOriginal": null, "born": 1948, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novelette", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, George R. R. Martin", "url": "https://www.sfadb.com/George_R_R_Martin" } },
+    { "award": "Nebula Award", "category": "Novelette", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, George R. R. Martin", "url": "https://www.sfadb.com/George_R_R_Martin" }, "note": "Wikipedia's award list dates it 1979, the year of the works considered; dated here by the year of presentation." },
+    { "award": "Locus Award", "category": "Novelette", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, George R. R. Martin", "url": "https://www.sfadb.com/George_R_R_Martin" } },
+    { "award": "Balrog Award", "category": "Short Fiction", "year": 1980, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, George R. R. Martin", "url": "https://www.sfadb.com/George_R_R_Martin" } }
+  ],
+  "synopsis": "On Baldur, Simon Kress, a rich collector of exotic pets, buys a tank of sandkings from Wo & Shade: four insect colonies, each ruled telepathically by an immobile maw, that build castles, wage war and decorate their walls with their owner's projected face. Kress starves them to make them fight, stages battles for guests and ignores Jala Wo's warnings. When his former lover Cath comes to smash the tank, he kills her, and the freed colonies grow beyond control; he feeds them her body, then guests. Wo explains that grown maws become intelligent and shape humanlike mobiles. Fleeing, Kress reaches what looks like a house with children: the orange colony's castle, whose mobiles, all wearing his face, drag him to their maw.",
+  "readings": "None of the three sources offers a critical reading: the SFE says only that the Sandkings collection contains 'striking work', and the Wikipedia article is almost entirely plot. Wikipedia, citing the VanderMeers' Big Book of Science Fiction, traces the story to a friend's piranha tank fed with goldfish, and classes it as science fiction and horror.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Martin, George R R\"", "url": "https://sf-encyclopedia.com/entry/martin_george_r_r" },
+    { "label": "Wikipedia, Sandkings (novelette)", "url": "https://en.wikipedia.org/wiki/Sandkings_(novelette)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:SandkingsCover.jpg",
+    "edition": "An ebook edition of the story alone, not identified (the SFE records a Fictionwise ebook of the title story, 2001)",
+    "isFirstEdition": false,
+    "notes": "Fallback only. The protocol wants the cover of Omni, August 1979, where the story first appeared; no image of that issue is on Wikimedia Commons. The English Wikipedia infobox shows this file, captioned 'Ebook cover'; probably a non-free file (citation). The file page was not opened, so the edition behind it is not confirmed."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author and venue agree in the SFE (Omni, August 1979; Hugo and Nebula), sfadb (Omni, August 1979) and Wikipedia. sfadb also lists a 1982 Locus single-author collection win for Sandkings (Timescape): that award belongs to the collection, not to the story, and is left out. No print book of the story alone was found in these sources; the SFE mentions only a 2001 Fictionwise ebook of the title story, so firstEdition is null. Wikipedia sets the story in Martin's Thousand Worlds universe."
+}

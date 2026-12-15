@@ -1,0 +1,40 @@
+{
+  "id": "harmony",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Hayakawa Shobō, Tokyo, on 18 December 2008, in the Hayakawa SF Series J-Collection (354 pages), as ハーモニー; the author was already hospitalized with terminal cancer and died on 20 March 2009. English translation by Alexander O. Smith, Harmony (San Francisco: Haikasoru, 2010).",
+  "firstEdition": { "publisher": "Hayakawa Shobō (Hayakawa SF Series J-Collection)", "place": "Tokyo", "year": 2008 },
+  "authors": [
+    { "id": "project-itoh", "name": "Project Itoh", "nameOriginal": "伊藤計劃", "born": 1974, "died": 2009, "country": "JP", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Japanese Long Fiction", "year": 2009, "result": "winner", "note": "40th Seiun Award (第40回星雲賞 日本長編部門).", "source": { "label": "Wikipedia (ja), \"ハーモニー (小説)\"", "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC_(%E5%B0%8F%E8%AA%AC)" } },
+    { "award": "Nihon SF Taisho Award", "category": "Grand Prize", "year": 2010, "result": "winner", "note": "30th Nihon SF Taisho, labelled 2009 and awarded in 2010 according to the Japanese Wikipedia list (the English Wikipedia gives 2009); awarded posthumously. The special prize that year went to Kurimoto Kaoru's Guin Saga.", "source": { "label": "Wikipedia (ja), \"日本SF大賞\"", "url": "https://ja.wikipedia.org/wiki/日本SF大賞" } },
+    { "award": "SF ga Yomitai! Best SF (annual critics' poll)", "category": "Domestic", "year": 2010, "result": "finalist", "note": "Ranked 1st among Japanese works in Hayakawa's annual guidebook poll of about 100 writers, critics and editors. The novel's article says 'Best SF 2009' (the 2010 edition, February 2010), which fits the eligibility period (1 November to 31 October); the guidebook's own article places it in the 2009 edition. A poll without a shortlist, recorded as finalist; a reviewer may decide whether such polls count.", "source": { "label": "Wikipedia (ja), \"SFが読みたい!\"", "url": "https://ja.wikipedia.org/wiki/SFが読みたい!" } },
+    { "award": "Philip K. Dick Award", "category": "Special Citation", "year": 2011, "result": "finalist", "note": "Special citation (the runner-up place) for the English translation by Alexander O. Smith (Haikasoru, 2010), presented in 2011 for books of 2010.", "source": { "label": "The Science Fiction Awards Database, Project Itoh", "url": "https://www.sfadb.com/Project_Itoh" } }
+  ],
+  "synopsis": "After the Maelstrom, a global catastrophe of riots, an unknown virus and nuclear war that began in 2019, governments have given way to 'admedistrations', medical welfare states in which every citizen, monitored by implanted nanomachines, is a public resource bound to stay healthy and kind. Some fifty years later the schoolgirl Tuan Kirie falls under the spell of Miach Mihie, who loathes this gentle tyranny; at Miach's urging Tuan and their friend Cian try to starve themselves to death, but Cian informs on them and only Miach dies. Thirteen years later Tuan, a WHO inspector who drinks and smokes in secret in war zones, is sent home to Japan; at lunch with her, Cian kills herself, at the same moment as 6,582 people around the world. Tuan learns of her father Nuada's 'Harmony' program, built to control human will but able to erase consciousness, and that Miach is alive and behind the suicides. Nuada dies shielding Tuan. In the mountains of Chechnya Tuan shoots Miach to avenge Cian and her father, but lets Harmony run: human consciousness vanishes, and the world becomes perfectly harmonious.",
+  "readings": "The SFE reads it as a story of rebels against a future utopia where medical nanotechnology has eradicated disease, and finds it tempting to see an allegory of the author's own illness, the book having been published as he lay dying. Nozomi Ōmori noted that its plot overlaps Genocidal Organ and judged its ending as shocking as Egan's Distress: 'in a sense, perhaps the 21st century's greatest horror novel'. A. Asai and colleagues (Science and Engineering Ethics, 2020) take it as a test case for a 'perfect healthy utopia', where health is the highest value, privacy has vanished and care is automated, and reject such a world for its cost in liberty, emotional richness and dignity; a 2021 NTU thesis by Yichee Yang reads it as a biopolitical dystopia. The attitude is dystopian and alarmed: a benevolent regime of care ends by abolishing the self.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Itō Keikaku\"", "url": "https://sf-encyclopedia.com/entry/ito_keikaku" },
+    { "label": "Wikipedia (ja), \"ハーモニー (小説)\"", "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC_(%E5%B0%8F%E8%AA%AC)", "note": "Full plot with ending, awards, Ōmori's assessment, adaptations." },
+    { "label": "A. Asai, T. Okita, M. Ohnishi and S. Bito, \"Should We Aim to Create a Perfect Healthy Utopia? Discussions of Ethical Issues Surrounding the World of Project Itoh's Harmony\", Science and Engineering Ethics 26 (2020): 3249-3270", "url": "https://doi.org/10.1007/s11948-020-00269-3", "note": "Read through the abstract (University of Kentucky bibliography record)." },
+    { "label": "Wikipedia (en), \"Project Itoh\"", "url": "https://en.wikipedia.org/wiki/Project_Itoh", "note": "Author's dates, awards." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Genocidal Organ (Project Itoh, 2007)",
+      "corpusId": "genocidal-organ",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "本作の前史と思われる世界を描いた、伊藤計劃の第一長編小説 (Itoh's first novel, depicting a world thought to be the prehistory of this work)",
+      "source": { "label": "Wikipedia (ja), \"ハーモニー (小説)\", section \"関連項目\"", "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC_(%E5%B0%8F%E8%AA%AC)", "note": "The same article notes that Harmony's augmented-reality device is equivalent to the 'alterna' of Genocidal Organ, and quotes Ōmori: '筋立ては『虐殺器官』と重なり'. A shared world implied, not a direct sequel." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the Japanese Wikipedia, the SFE (whose text says 2009 but whose bibliography says 2008) and the English Wikipedia author article; the book's date is 18 December 2008. The year of the 30th Nihon SF Taisho is 2010 on the Japanese Wikipedia list (label year 2009, awarded the following year) and 2009 on the English Wikipedia. The S-F Magazine all-time poll of 2014 (1st among Japanese novels) is a reference list and is left out. The English Wikipedia has no article on the novel (only on the 2015 Studio 4°C film), the Japanese article has no infobox image, and Commons has nothing under 伊藤計劃, so no cover candidate. Character names follow Smith's English translation (Tuan, Miach, Cian, Nuada); the Japanese article writes トァン, ミァハ, キアン, ヌァザ. Ōmori also compares the ending to Egan's Distress (万物理論) and links the ideas on consciousness to Itoh's story 'From the Nothing, with Love'; these are comparisons, not recorded as leads."
+}

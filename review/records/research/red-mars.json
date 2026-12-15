@@ -1,0 +1,44 @@
+{
+  "id": "red-mars",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by HarperCollins, London, in 1992, with a jacket by Mel Grant; the US edition followed from Bantam Spectra, New York, in January 1993.",
+  "firstEdition": { "publisher": "HarperCollins", "place": "London", "year": 1992 },
+  "authors": [
+    { "id": "kim-stanley-robinson", "name": "Kim Stanley Robinson", "nameOriginal": null, "born": 1952, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "Listed by sfadb as runner-up." },
+    { "award": "James Tiptree Jr. Award", "category": "Short list", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "2nd place in the Locus poll." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "3rd place." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 1997, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1999, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "Tie." }
+  ],
+  "synopsis": "The novel opens in the Martian city of Nicosia, where John Boone, the first man on Mars, is murdered in a plot set in motion by his rival Frank Chalmers; the story then goes back to show how it came to this. In 2026 the 'First Hundred', scientists chosen by the United States and Russia, fly to Mars aboard the Ares and build the base of Underhill. They split over the planet's future: Sax Russell wants to terraform it, while the geologist Ann Clayborne defends it as it is; Arkady Bogdanov dreams of a new society, and Hiroko Ai's farm team vanishes to found a hidden colony. Over the following decades terraforming begins, a space elevator is built, and transnational corporations, longevity treatments and mass immigration from an overcrowded Earth turn Mars into a contested colony that Frank's renegotiated treaty fails to protect. In 2061 Arkady leads a revolt: the elevator's cable is cut and falls around the equator, cities are bombed, Phobos is brought down, Arkady is killed and Frank drowns in a flood released from an aquifer. Earth descends into world war, and the few surviving First Hundred escape to Hiroko's secret refuge under the south polar cap.",
+  "readings": "The SFE entry values the Mars trilogy, 'of much greater significance' than Robinson's shorter work, for arguments 'all based on thorough research into the science and technology of Terraforming', while noting 'a long (and sometimes dogged) presentation of complex arguments'; on the central debate over remaking the planet, 'with suitable cognitive caution, the cast (and the sequence) comes down on the side of planetary transformation'. Chris Pak reads the trilogy through ecocriticism and postcolonial theory, as 'dialogised spaces' in which terraforming engages 'climate change and environmental philosophy' and the geopolitics of colonising other worlds; Robert Markley studies its 'eco-economics'. Wikipedia sums the trilogy as 'ultimately more utopian than dystopian'. Red Mars itself ends in failed revolution and war, so its attitude is engaged and realistic: enthusiastic about science and settlement, wary of corporate power and violence.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Robinson, Kim Stanley\"", "url": "https://sf-encyclopedia.com/entry/robinson_kim_stanley" },
+    { "label": "Wikipedia (en), \"Mars trilogy\"", "url": "https://en.wikipedia.org/wiki/Mars_trilogy", "note": "The article on Red Mars redirects here; plot of each volume, themes and further reading (Robert Markley, 2005; Carol Franko, 2008)." },
+    { "label": "Chris Pak, \"Ecocriticism and Terraforming: Building Critical Spaces\", FORUM: University of Edinburgh Postgraduate Journal of Culture & the Arts 10 (2010)", "url": "https://journals.ed.ac.uk/forum/article/view/644", "note": "Abstract only." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Red Star (Alexander Bogdanov, 1908)",
+      "corpusId": "red-star",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Referenced as an inspiration for the Mars Trilogy.",
+      "source": { "label": "Wikipedia (en), \"Mars trilogy\"", "url": "https://en.wikipedia.org/wiki/Mars_trilogy", "note": "From the 'See also' entry for Red Star; it concerns the trilogy as a whole. The article also says the character Arkady Bogdanov is 'possibly named in homage' to Alexander Bogdanov." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (HarperCollins, London, 1992) and booksellers' descriptions of the first edition (HarperCollins, London, 1992, ISBN 0-246-13881-5, jacket by Mel Grant; US first edition Spectra, New York, 1993); Kirkus gives 15 January 1993 for the US release. The Wikipedia infobox's 'September 1992' with Spectra as publisher seems to conflate the two editions. Robinson's country is given as US (born Waukegan, Illinois), although the corpus country of the work is GB, the place of first publication. Cover: no image of the HarperCollins first edition, or of any single edition of Red Mars, was found on Wikimedia Commons or English Wikipedia; the Mars trilogy article shows only a montage of the 2009 Harper Voyager covers of all three volumes (File:Mars_trilogy.jpg), so coverCandidate is null. sfadb's 1993 Interzone poll entry for 'Red Mars' (8th, fiction) seems to be a short piece and is left out."
+}

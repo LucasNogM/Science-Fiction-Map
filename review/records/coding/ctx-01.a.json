@@ -1,0 +1,184 @@
+{
+  "coder": "ctx-01 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "sons-of-the-clouds",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "environmental-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "good-society", "weight": 2 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from the SFE's description of the setting alone (South Africa in 2034, mass commuting by air, self-running hotels, electricity without power lines); the plot and the ending are not in any source found, so horizon stays 0. Society +1 rather than +2 because no source says whether the society is offered as a model or shows costs; novum +2 follows the SFE's 'positive', technophile reading. Environmental-engineering stands for the wireless electricity; the everyday aviation has no code of its own."
+    },
+    {
+      "id": "trencherman",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The collapse is a setting for a Heart of Darkness rewrite rather than a rethought idea, hence conventional; the pandemic code is the AIDS that empties the country. Nation-nationalism carries the dying Afrikaner nation ('I am the taal, the volk'); heroism-leadership the self-mythologizing Kurtz figure Koert; good-society his 'utopia' turned repressive Keep. The ending is not in the sources, so horizon stays 0 although the whole outlook is bleak (a reviewer may prefer -1 if the ending is found)."
+    },
+    {
+      "id": "fever",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the rebuilding after the fever, the pandemic its cause. Society 0 between the hostile, depopulated land (-1) and the utopian settlement the story builds (+1). Horizon +1 rests on the SFE's general account of the ending ('enough survives for a sort of future', but humans may corrupt any home they found); who is murdered and how the murder is resolved is not in the sources. The SFE's 'Afrikaans SF' entry calls the disease airborne AIDS, the research file a fever virus: pandemic either way."
+    },
+    {
+      "id": "the-pessoptimist",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "identity", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with satire: the aliens who take Saeed aboard are a comic frame and refuge for the account of Palestinian life in Israel and do nothing more. Novum 0 because the aliens are a device, benevolent but not weighed as an idea. Horizon -1: wife and son killed and Saeed possibly an asylum inmate who wrote the letters, with the comic 'pessoptimism' as the faint possibility; not marked ambivalent because the title's blend describes the narrator's outlook rather than opposing readings of the work."
+    },
+    {
+      "id": "the-pale-person",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Low confidence: no source found describes this volume's plot (searched in English and Arabic; Campbell's chapter 10 and the novel itself were not available). The novum rests on a tribute page saying al-Ibrahim's sf novels explore cloning, which fits the trilogy's titles (The Pale Person, The Multiple Person, The Extinction of Man) but is not tied to this volume; the mode is a placeholder. Questions follow Campbell's trilogy-level reading (technology, modernity, colonialism) and the tribute's remark on unsettled gender roles; stance is 0 on all axes because nothing in the sources says how the work presents its society, its novum or its ending. Gate 1 kept as in because the sources call it science fiction."
+    },
+    {
+      "id": "a-rainha-do-ignoto",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with science-fantasy: the SFE calls it a 'Utopian fantasy', the subterranean train is the only technology named, and the community's Spiritualism reads as the supernatural element. Develops for a secret women's utopia of 1899 (after Mizora, before Herland). Society +1 rather than +2: the island is a utopia of women who do good, but it is hierarchical and secret and the ending is unknown; horizon 0 because no source gives the ending."
+    },
+    {
+      "id": "antologia-brasileira-de-ficcao-cientifica",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Low confidence: no source describes the stories, so the coding rests on the contents list only. Space travel is the element that recurs in the titles (a last flight to Mars, a space station, sidereal mail, the grey plains of the Moon); art-culture stands for Tôrres's essay on sf as pure fantasy and 'A Ficcionista'. Stance 0 throughout: the SFE gives no outlook for the book (only that Dorea's sf line reflected Catholic interests and Cold War nuclear anxiety in general)."
+    },
+    {
+      "id": "the-adventures-of-mr-nicholas-wisdom",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary other: a didactic Bildungsroman whose speculative element is the Nipu island utopia, an episode in the line of More and Swift (the SFE says it would be far-fetched to define it by any scientific aspiration). Technology-progress stands for the move from superstition to reason and for moral reform; childhood-youth for the satire of schooling and the hero's re-education; nation-nationalism for the critique of the Polish gentry and its corrupt politics. Society +1 rather than +2 because critics split: the SFE and English Wikipedia read Nipu as an Enlightenment model, Niewiadowski as an anti-scientific dystopia; horizon +1 for private virtue and marriage after giving up politics as hopeless."
+    },
+    {
+      "id": "newtons-brain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The machine that outruns light to overtake images of past events is a device that shows the past (time-travel); develops rather than originates because Flammarion's Lumen had used the outrun-light idea for viewing the past a few years earlier. Biological-alteration is the brain of Newton placed in the officer's skull, incidental to the story. The apparition and the dream frame do not make it a boundary case: the work resolves them as imagination. Horizon 0 between an open dream ending and a bleak view of history as continuous war (-1)."
+    },
+    {
+      "id": "in-anul-4000",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from Cotoi's fragments: the electric rocket's finite charge and the recharging crisis that the Venusian Silanis solves; the society of the year 4000 and the ending are not described in any source, so society and horizon stay 0. Novum +1 because Cotoi reads electricity as feared yet 'a symbol of confidence in progress', and Anestin's 'scientific novel' presents science as truth. Limits-of-knowledge stands for the travellers' incomplete grasp of electricity."
+    }
+  ]
+}

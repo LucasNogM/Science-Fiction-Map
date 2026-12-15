@@ -1,0 +1,26 @@
+{
+  "pair": "the-man-in-the-moone--from-the-earth-to-the-moon",
+  "decision": "keep",
+  "relation": {
+    "source": "the-man-in-the-moone",
+    "target": "from-the-earth-to-the-moon",
+    "type": "homage",
+    "evidence": "documented",
+    "strength": 1,
+    "description": "In chapter 2 Barbicane salutes the 'ardent spirits' who reached the Moon in imagination, naming the 1649 French translation of Godwin's voyage of 'Domingo Gonzalez, a Spanish adventurer' beside Cyrano, Fontenelle and Poe. French Wikipedia reads the passage as Verne recalling his illustrious predecessors; he borrows nothing further.",
+    "sources": [
+      {
+        "label": "Jules Verne, From the Earth to the Moon (1865), ch. 2 \"President Barbicane's Communication\", Project Gutenberg text",
+        "url": "https://www.gutenberg.org/files/83/83-h/83-h.htm",
+        "note": "'In 1649 a Frenchman, one Jean Baudoin, published a \"Journey performed from the Earth to the Moon by Domingo Gonzalez,\" a Spanish adventurer', in a roll call of imaginary Moon voyages ending with Poe's Hans Pfaal."
+      },
+      {
+        "label": "Wikipedia (fr), \"De la Terre à la Lune\", section \"Antécédents littéraires\"",
+        "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+        "note": "Verne 'confie' to Barbicane 'le soin de rappeler ses illustres prédécesseurs'; identifies Baudoin's 'Dominique Gonzalès, aventurier espagnol' as the translation of Godwin's The Man in the Moone (1638)."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "A tribute by name only: Verne cites the work through Baudoin's translation (apparently not knowing Godwin as author), and his cannon-launched projectile owes nothing to Godwin's goose-drawn engine, hence strength 1. The SFE entry \"Godwin, Francis\" reportedly mentions Verne's view of the book (search snippet) but could not be loaded (HTTP 429); worth a check if the reviewer wants a second source."
+}

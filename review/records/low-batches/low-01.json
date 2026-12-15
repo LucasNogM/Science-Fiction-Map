@@ -1,0 +1,409 @@
+{
+  "batch": "low-01",
+  "works": [
+    {
+      "id": "anno-7603",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Anno 7603"
+        },
+        "authors": [
+          {
+            "id": "johan-herman-wessel",
+            "name": "Johan Herman Wessel",
+            "born": 1742,
+            "died": 1785,
+            "country": "NO",
+            "gender": "man"
+          }
+        ],
+        "year": 1781,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "play",
+        "language": "da",
+        "country": "DK",
+        "series": null
+      },
+      "firstPublication": "Published as a printed play, Anno 7603: Skuespil i sex Acter (a comedy in six acts), by Gyldendal in Copenhagen in 1781. It has never been staged.",
+      "firstEdition": {
+        "publisher": "Gyldendal",
+        "place": "Copenhagen",
+        "year": 1781
+      },
+      "verified": [
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt",
+        "year"
+      ],
+      "note": "Year in conflict between SFE entries (1785 in Time Travel and Denmark, 1781 in Norway) and the Norwegian Wikipedia (1781, with the Gyldendal edition cited); the corpus's 1781 is kept and is very probably right; see corrections. The English Wikipedia (Wessel article) says the play was 'written 1781', never staged, often left off lists of his works, and has cult status as one of the earliest time-travel fictions (citing Nahin 2011). Author's dates from the English Wikipedia: born 6 October 1742 in Vestby, Akershus, Norway; died 29 December 1785 in Copenhagen. Country NO: Norwegian-born and claimed by Norwegian literature, though he lived and published in Copenhagen (the work's country DK is consistent). The ending is missing from every page read; a reviewer should add it from the text (the Norwegian Wikipedia links a digitized copy of the 1781 edition, not on a Wikimedia site). No cover: Commons has no title page of the play (search for 'Anno 7603' returned only portraits, plaques and illustrations of other poems), and neither Wikipedia article shows one. Not on the Science Fiction Awards Database.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1781,
+          "found": 1785,
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entries \"Time Travel\" and \"Denmark\" (search excerpts)",
+            "url": "https://sf-encyclopedia.com/entry/time_travel"
+          },
+          "note": "The SFE's Time Travel and Denmark entries date the play 1785 (the year of Wessel's death); its Norway entry, per the batch's screening notes, and the Norwegian Wikipedia give 1781, the latter citing the edition 'Anno 7603: Skuespil i sex Acter', Kjøbenhavn, Gyldendal, 1781. The corpus value is very probably right."
+        }
+      ],
+      "recordBatch": "ctx-44"
+    },
+    {
+      "id": "beyond-the-planet-earth",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Вне Земли",
+          "mainLatin": "Vne Zemli",
+          "en": "Beyond the Planet Earth"
+        },
+        "authors": [
+          {
+            "id": "konstantin-tsiolkovsky",
+            "name": "Konstantin Tsiolkovsky",
+            "nameOriginal": "Константин Эдуардович Циолковский",
+            "born": 1857,
+            "died": 1935,
+            "country": "RU",
+            "gender": "man"
+          }
+        ],
+        "year": 1916,
+        "bookYear": 1920,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "ru",
+        "country": "RU",
+        "series": null
+      },
+      "firstPublication": "First chapters written in 1896, the rest in 1916. Partly published in the magazine Priroda i lyudi (Природа и люди) in 1916, according to the SFE and the Russian Wikipedia; Fantlab instead dates the magazine publication to 1918, nos. 2-12. The full text appeared as a book in Kaluga in 1920, in 300 copies; English translation by Kenneth Syers, Beyond the Planet Earth (Pergamon Press, 1960).",
+      "firstEdition": {
+        "publisher": "Izdanie Kaluzhskogo obshchestva izucheniia prirody i mestnogo kraia (4-ia Sovetskaia tipografiia)",
+        "place": "Kaluga",
+        "year": 1920
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.en",
+        "titles.pt"
+      ],
+      "note": "Conflict on the first appearance: the SFE and the Russian Wikipedia say the work was partly published in Priroda i lyudi in 1916; Fantlab dates the magazine publication to 1918, nos. 2-12 (possibly continued). The corpus year 1916 follows the majority and is kept; a reviewer may want a bibliography (e.g. a Tsiolkovsky bibliography or the 1958 edition's afterword) to settle it. If the 1916 instalment was only a fragment and the 1918 serial the first substantial publication, the year rule (first instalment) still gives 1916. Format not confirmed: the SFE calls it a full-length novel, while Fantlab and the Russian Wikipedia call it a повесть; the 1958 Academy of Sciences edition runs to 144 illustrated pages. There is no Wikipedia article on the work in Russian or English (several titles tried, 404), so the third page was the author's ru Wikipedia article. No SFADB page was consulted for this pre-award work; Fantlab lists no awards. The synopsis ending follows Fantlab's annotation; the SFE stops at the charting of the solar system. Cover: Commons has no image of the 1920 Kaluga edition (searches in Russian and Latin script return nothing), and there is no infobox.",
+      "proposedCorrections": [],
+      "recordBatch": "ctx-26"
+    },
+    {
+      "id": "los-altisimos",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "Los altísimos"
+        },
+        "authors": [
+          {
+            "id": "hugo-correa",
+            "name": "Hugo Correa",
+            "born": 1926,
+            "died": 2008,
+            "country": "CL",
+            "gender": "man"
+          }
+        ],
+        "year": 1959,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "es",
+        "country": "CL",
+        "series": null
+      },
+      "firstPublication": "Published as a book in Santiago de Chile by Editorial del Pacífico in 1959 (SFE; Promis 1973), the year it received the Premio Alerce. A revised second edition, tightened by the author, followed from Ediciones Universitarias de Valparaíso in 1973. The National Library of Chile's Memoria Chilena and the Wikipedias instead date a first, shorter edition to 1951, enlarged in 1959 (see corrections).",
+      "firstEdition": {
+        "publisher": "Editorial del Pacífico",
+        "place": "Santiago de Chile",
+        "year": 1959
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt",
+        "cover"
+      ],
+      "note": "The year conflict (1951 in Memoria Chilena and the Wikipedias, 1959 in the SFE, Promis 1973 and later scholarship) is unresolved in the sources themselves, though Promis's '2ª ed.' for the 1973 edition strongly supports 1959; the Spanish Wikipedia's 'fourteen years later' for the EUV edition comes from Promis's review, counted from 1959. The corpus has no English title; the SFE gives 'The Superior Ones'. The SFE names no translation of the novel (Memoria Chilena claims more than ten languages, the Spanish Wikipedia five for Correa's work in general). The concrete ending is not narrated in any source read: Paula's reviewer stops at the appearance of the Altísimos, and the last sentence of the synopsis follows Promis's account of what the narrator finally concludes. The SFE notes comparisons of the hollow world with Clarke's Rendezvous with Rama (1972), and the Wikipedias comparisons of Correa with Bradbury and Asimov; these are comparisons, not stated relations, so no lead.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1959,
+          "found": 1951,
+          "source": {
+            "label": "Memoria Chilena (Biblioteca Nacional de Chile), \"Hugo Correa (1926-2008)\"",
+            "url": "https://www.memoriachilena.gob.cl/602/w3-article-3456.html",
+            "note": "Memoria Chilena says 'En 1951, Hugo Correa publicó su primera novela, Los Altísimos, la que fue reeditada y aumentada en 1959', with a bibliography entry 'Santiago: Del Pacífico, 1951. 235 p.' and a cover image captioned 'Portada de Los altísimos, 1951'; the Spanish and English Wikipedias repeat 1951. Against this, the SFE lists the first edition as Santiago: Del Pacífico, 1959, and José Promis's review of the 1973 edition (Taller de Letras 3, 1973) opens 'La novela Los Altísimos fue publicada por su autor en 1959' and calls the 1973 Valparaíso edition the '2ª ed.', which leaves no room for a 1951 edition; Pizarro (Atenea, 2018) also cites 1959, Editorial del Pacífico. The weight of evidence favours the corpus year; recorded for the reviewer, not adopted."
+          }
+        }
+      ],
+      "recordBatch": "rel-03"
+    },
+    {
+      "id": "perfect-society",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "완전사회",
+          "mainLatin": "Wanjeon sahoe",
+          "en": "Perfect Society"
+        },
+        "authors": [
+          {
+            "id": "moon-yun-seong",
+            "name": "Moon Yun-seong",
+            "nameOriginal": "문윤성",
+            "born": 1916,
+            "died": 2000,
+            "country": "KR",
+            "gender": "man"
+          }
+        ],
+        "year": 1965,
+        "bookYear": 1967,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "ko",
+        "country": "KR",
+        "series": null
+      },
+      "firstPublication": "The manuscript won the first mystery-novel contest of the weekly Jugan Hanguk (주간한국) in 1965. It was first published as a book under the title 완전사회 by Sudo Munhwasa (수도문화사) in 1967, vertically typeset; reissued in two volumes by Hungsadan as 여인공화국 (The Women's Republic) in 1985 and as a complete edition by Arzak in 2018.",
+      "firstEdition": {
+        "publisher": "Sudo Munhwasa (수도문화사)",
+        "place": null,
+        "year": 1967
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt"
+      ],
+      "note": "Year in doubt: 1965 (contest win, corpus) versus 1967 (first book edition, SFE and Korean Wikipedia); see corrections. Author's birth: Korean Wikipedia's text gives 1916, its infobox 1915-11-30; death 24 August 2000 in the text, 4 August in the infobox. Real name Kim Jong-an (김종안); gender is not stated explicitly in the sources read, 'man' follows the Korean biographies' usage. Place of the 1967 edition not given (Sudo Munhwasa was presumably in Seoul, unconfirmed). The ending of the novel is not described in any source read (the last chapter is titled 'Welcome, bright society!'), so the synopsis stops short of it; there is no Korean or English Wikipedia article on the novel. No cover on Commons (search for 완전사회 returned nothing). SFE spells the author 'Moon Yoon-sung'. A fourth page (Go Jang-won's review) was read in an attempt to find the ending.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1965,
+          "found": 1967,
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"; Korean Wikipedia, \"문윤성\"",
+            "url": "https://sf-encyclopedia.com/entry/south_korea"
+          },
+          "note": "SFE dates Perfect Society 1967. Korean Wikipedia and the Arzak 2018 edition's publisher page say the manuscript won the Jugan Hanguk contest in 1965 and came out as a book (Sudo Munhwasa) in 1967; no source read mentions a serial or any printing in 1965. Go Jang-won (Weekly Kyunghyang, 2018) loosely says it was 'first published in 1965', and London Korean Links dates the excerpt in Readymade Bodhisattva 1965. 1965 looks like the year of the prize, not of publication; left for the reviewer."
+        }
+      ],
+      "recordBatch": "ctx-25"
+    },
+    {
+      "id": "fiasco",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Fiasko",
+          "en": "Fiasco"
+        },
+        "authors": [
+          {
+            "id": "stanis-aw-lem",
+            "name": "Stanisław Lem",
+            "born": 1921,
+            "died": 2006,
+            "country": "PL",
+            "gender": "man"
+          }
+        ],
+        "year": 1986,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "pl",
+        "country": "DE",
+        "series": null
+      },
+      "firstPublication": "Commissioned by S. Fischer Verlag, the novel first appeared in German translation as Fiasko (S. Fischer, Frankfurt am Main, 1986 per the pl and en Wikipedias; 1985 per the SFE), before the Polish original, published by Wydawnictwo Literackie, Kraków (1987 per the Wikipedias; 1986 per the SFE). English translation by Michael Kandel, Fiasco (Harcourt Brace Jovanovich, New York, 1987).",
+      "firstEdition": {
+        "publisher": "S. Fischer Verlag",
+        "place": "Frankfurt am Main",
+        "year": 1986
+      },
+      "verified": [
+        "authors",
+        "titles.main",
+        "titles.en",
+        "format",
+        "titles.pt",
+        "cover"
+      ],
+      "note": "Year conflict: the SFE dates the German first edition 1985 and the Polish 1986; the pl and en Wikipedias give 1986 and 1987, as does the corpus (1986, country DE). The Lem official site (english.lem.pl, in the batch sources) may settle it; not consulted, to keep within the light record's pages. A fourth page was read: the pl Wikipedia does not tell the ending, so the en Wikipedia article was used for the plot. Whether the revived man is Parvis or Pirx is left open by the novel (Orliński and Jarzębski disagree; the en Wikipedia says Parvis is heavily implied). Lem was born in Lwów (now Lviv, Ukraine) on 12 September 1921 and died in Kraków on 27 March 2006 (SFE). The SFADB lists only the 1988 Clarke Award for this work. Paul Delany (New York Times review) predicted it would be seen as 'one of the great SF novels'.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1986,
+          "found": 1985,
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Lem, Stanisław\"",
+            "url": "https://sf-encyclopedia.com/entry/lem_stanislaw"
+          },
+          "note": "SFE bibliography: 'Fiasko (Frankfurt am Main, Germany: Fisher, 1985) [trans into German]' and 'Fiasko (Kraków, Poland: Wydawnictwo Literackie, 1986) [first edition in Polish]'. The pl and en Wikipedias give 1986 (German) and 1987 (Polish), which agree with the corpus."
+        }
+      ],
+      "recordBatch": "ctx-02"
+    },
+    {
+      "id": "the-space-traders",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "The Space Traders"
+        },
+        "authors": [
+          {
+            "id": "derrick-bell",
+            "name": "Derrick Bell",
+            "born": 1930,
+            "died": 2011,
+            "country": "US",
+            "gender": "man"
+          }
+        ],
+        "year": 1992,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "short-story",
+        "language": "en",
+        "country": "US",
+        "series": null
+      },
+      "firstPublication": "Published in 1992 as \"The Space Traders\", a chapter of Bell's book Faces at the Bottom of the Well: The Permanence of Racism (Basic Books, New York). Per Wikipedia, an earlier version, \"The Chronicle of the Space Traders\", had appeared in Bell's speeches and in law-review articles around 1989-1991.",
+      "firstEdition": null,
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt"
+      ],
+      "note": "Year in doubt: SFE gives 1992 (Faces at the Bottom of the Well, Basic Books, New York), Wikipedia an earlier law-journal version (its text says 1989-1990, its citation 1991); see the correction. SFE calls the story satire \"of widespread interest\" and names no adaptation; Wikipedia records the HBO Cosmic Slop segment (1994) and the reprint in Dark Matter (2000). sfadb has no award records for Bell. Cover: the story first appeared in a book; no cover of Faces at the Bottom of the Well on Wikimedia Commons, and the Wikipedia article has no infobox image.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1992,
+          "found": "1989-1991 (earlier version)",
+          "source": {
+            "label": "Wikipedia, The Space Traders",
+            "url": "https://en.wikipedia.org/wiki/The_Space_Traders"
+          },
+          "note": "SFE dates the story to its 1992 appearance in Faces at the Bottom of the Well. Wikipedia says an earlier version, \"The Chronicles of the Space Traders\", began in Bell's 1989 speeches and was reprinted in law journals in 1989 and 1990; its cited source is \"Derrick Bell's Chronicle of the Space Traders: Would the U.S. Sacrifice People of Color if the Price were Right\", 62 U. Colo. L. Rev. 321 (1991). Whether that version is the same work, and its exact date, is not settled by the sources read."
+        }
+      ],
+      "recordBatch": "ctx-54"
+    },
+    {
+      "id": "nest-of-worlds",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Gniazdo światów",
+          "en": "Nest of Worlds"
+        },
+        "authors": [
+          {
+            "id": "marek-s-huberath",
+            "name": "Marek S. Huberath",
+            "born": 1954,
+            "country": "PL",
+            "gender": "man"
+          }
+        ],
+        "year": 1999,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "pl",
+        "country": "PL",
+        "series": null
+      },
+      "firstPublication": "Published as a book in Warsaw by SuperNOWA as Gniazdo światów, in 1999 according to the SFE (1998 according to the Polish and English Wikipedias); no earlier serial appearance is recorded.",
+      "firstEdition": {
+        "publisher": "SuperNOWA",
+        "place": "Warsaw",
+        "year": 1999
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.en",
+        "format",
+        "titles.pt"
+      ],
+      "note": "Year conflict: SFE 1999 against the Polish and English Wikipedias 1998 (see corrections); the Zajdel for 1999 supports 1999. Marek S. Huberath is the pen name of the biophysicist Hubert Harańczyk (SFE); born Kraków, 24 April 1954; no death date found. sfadb has a page for Huberath with no award records. Each person also bears a 'Significant Name' that fixes the manner of death. The ending follows the English Wikipedia: the epilogue says that if the reader refuses to stop, Gavein will kill himself after his wife dies, ending the epidemic of deaths, and suggests he reaches the Library; Marek Oramus (Solaris, 2000) read the ending instead as Gavein falling 'into hell, degraded by three levels', into one of the nested worlds. The SFE summary stops at his plea. No cover on Commons, and neither Wikipedia has an infobox image, so no cover candidate. The last clause of readings ('a bleak fable that implicates the reader') glosses the SFE's account of the premise. Reviewer (normalized): removed from awards for lack of a year: Srebrny Glob (Silver Globe) (Novel), winner.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1999,
+          "found": 1998,
+          "source": {
+            "label": "Wikipedia (pl), Gniazdo światów; Wikipedia (en), Nest of Worlds",
+            "url": "https://pl.wikipedia.org/wiki/Gniazdo_światów",
+            "note": "Both Wikipedias give superNOWA, 1998 (the Polish one is itself inconsistent: its works list for the author says 1999). The SFE gives Warsaw: SuperNOWA, 1999, and the Zajdel Award the novel won is the one 'for 1999', which goes to works published that year; both support the corpus value. Recorded so a reviewer can settle it, ideally from the Polish National Library catalogue."
+          }
+        }
+      ],
+      "recordBatch": "ctx-21"
+    },
+    {
+      "id": "the-three-body-problem",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "三体",
+          "mainLatin": "Sān tǐ",
+          "en": "The Three-Body Problem",
+          "pt": "O problema dos três corpos"
+        },
+        "authors": [
+          {
+            "id": "liu-cixin",
+            "name": "Liu Cixin",
+            "nameOriginal": "刘慈欣",
+            "born": 1963,
+            "country": "CN",
+            "gender": "man"
+          }
+        ],
+        "year": 2006,
+        "bookYear": 2008,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "zh",
+        "country": "CN",
+        "series": {
+          "id": "remembrance-of-earths-past",
+          "position": 1
+        }
+      },
+      "firstPublication": null,
+      "firstEdition": null,
+      "verified": [],
+      "note": "ISFDB returned HTTP 403 and could not be consulted. Sources conflict on the first book edition. zh.wikipedia, en.wikipedia and library catalogues give Chongqing Publishing House, 2008, 1st edition (ISBN 978-7-5366-9293-0, 302 pp.), and that is used here. SFE instead gives 'Chengdu: Sichuan Kexue Jishu Chubanshe, 2007', and zh.wikipedia also mentions a '2007 standalone edition' in one section. No exact month was confirmed for 2008. The serial (Science Fiction World, May-December 2006) is agreed by SFE and zh.wikipedia. The serial and the 2008 book place the Cultural Revolution chapters mid-book; the 2014 English translation (Tor, New York, and Head of Zeus, London, trans. Ken Liu) moves them to the opening as Liu intended. Author birthplace conflicts: SFE says Yangquan, 'Henan' (Yangquan is in Shanxi), while en.wikipedia says he was born in Beijing, grew up in Yangquan, Shanxi, and has his ancestral home in Luoshan, Henan; birth date 23 June 1963 (https://en.wikipedia.org/wiki/Liu_Cixin). Brazilian edition: 'O problema dos três corpos', Suma (Companhia das Letras group), launched 23 August 2016, translated by Leonardo Alves, ISBN 978-85-565-1020-4. Liu names Orwell, Clarke and Huxley as main influences in general (Peyton), and Peyton's 2021 book reads the trilogy against the dystopias of Orwell, Zamyatin and Huxley. The SFRA reviewer presents these as comparisons, not documented influence of Nineteen Eighty-Four, We or Brave New World on this novel, so they are not listed as relations. Ōmori Nozomi says the second volume (The Dark Forest) has an 'Asimov feel', but names no specific link to Foundation.",
+      "proposedCorrections": [],
+      "recordBatch": "pilot"
+    }
+  ]
+}

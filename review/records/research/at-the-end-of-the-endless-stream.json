@@ -1,0 +1,51 @@
+{
+  "id": "at-the-end-of-the-endless-stream",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized as 果しなき流れの果に in Hayakawa's S-F Magazine (S-Fマガジン), Tokyo, from the February to the November 1965 issue. First book edition in Hayakawa Shobō's Nihon SF Series (日本SFシリーズ), 1966; later in Hayakawa's World SF Collection (1970), Hayakawa Bunko JA (1973), Kadokawa Bunko (1974), Tokuma Bunko (1990) and Haruki Bunko (1997). No English translation; the English title is the SFE's gloss.",
+  "firstEdition": { "publisher": "Hayakawa Shobō (Nihon SF Series)", "place": "Tokyo", "year": 1966 },
+  "authors": [
+    { "id": "sakyo-komatsu", "name": "Sakyō Komatsu", "nameOriginal": "小松左京", "born": 1931, "died": 2011, "country": "JP", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the 1960s an hourglass whose sand runs forever without emptying is found in Cretaceous strata, and Nonomura Kōzō, an assistant at a theoretical physics institute, goes with Professor Banshōya to the burial mound below Mount Katsuragi where it came from; a stranger calls the object a 'chronium'. Soon afterwards Nonomura vanishes and everyone else involved dies, disappears or falls unconscious, while his lover Saseko waits for him. Nonomura has been drawn into a struggle fought across a billion years of time and space. An organization of higher beings that manages the evolution of life, whose agent is called I (Matsura), evacuates humanity from a dying Earth to another star and treats people as experimental material; Nonomura joins the resistance, and the two sides pursue each other from the Mesozoic to the far future, their meddling with the technology of past eras reshaping history. Cornered, Nonomura makes a suicidal time jump that carries him and I a billion years ahead, where I learns the purpose of the universe and vanishes along with it. In the epilogue the aged Saseko, after some fifty years of waiting, takes into her home an old man without memory who has appeared from nowhere: apparently Nonomura, returned.",
+  "readings": "The SFE suggests it may be Komatsu's most important sf, and Ishikawa Takashi called it his masterpiece; Ōhara Mariko, in the Haruki Bunko afterword, classes it as wide-screen baroque. Hori Akira reads it as a continuation of the theme of Komatsu's debut, 'Chi ni wa heiwa o': a story of altered history asking why one may not protest against history itself. Hori and Yamada Masaki see its rebels, Lukiff and Lucifer, as challengers of an absolute being, a theme Komatsu returned to in later novels. Komatsu himself said he overlaid on the story the Japanese soldiers who came home amnesiac twenty years after the war, as Odysseus and Urashima Tarō. The attitude is defiant toward fate and cosmic in scale, but its human frame is elegiac: a lifetime of waiting rewarded only by an old man who no longer remembers.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Komatsu Sakyō\"", "url": "https://sf-encyclopedia.com/entry/komatsu_sakyo" },
+    { "label": "Wikipedia (ja), \"果しなき流れの果に\"", "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E3%81%97%E3%81%AA%E3%81%8D%E6%B5%81%E3%82%8C%E3%81%AE%E6%9E%9C%E3%81%AB", "note": "Publication history, opening of the plot, critical views (Ishikawa, Hori, Yamada, Ōhara), Komatsu's statements, adaptations; its plot section is flagged as incomplete and omits the ending." },
+    { "label": "ハルト, \"[SF小説] SF初心者が『果しなき流れの果に』を読了しネタバレ込みで語る\", note.com", "url": "https://note.com/a_taruto/n/nc81f4c791858", "note": "Reader's spoiler summary, used only for the middle and the ending (the time jump a billion years ahead, I's disappearance with the universe, the amnesiac return to the aged Saseko)." },
+    { "label": "生石高原の麓から, \"果しなき流れの果に（小松左京の小説）\", Hatena Blog, 12 August 2023", "url": "https://oishikogennofumotokara.hatenablog.com/entry/2023/08/12/000000", "note": "Opening of the plot: the hourglass from Cretaceous strata, Nonomura, Banshōya and Saseko." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Japan Sinks (Sakyō Komatsu, 1973)",
+      "corpusId": "japan-sinks",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "本作には、小松の別作品『日本沈没』で描かれた国土を失った日本人が宇宙へ進出するという未来の描写がある。小松は、『日本沈没』と当時は未執筆だったその第二部、そして本作と『復活の日』がつながって自分の小説の大系になると語っていたという。",
+      "source": { "label": "Wikipedia (ja), \"果しなき流れの果に\"", "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E3%81%97%E3%81%AA%E3%81%8D%E6%B5%81%E3%82%8C%E3%81%AE%E6%9E%9C%E3%81%AB", "note": "The novel shows the later future of the Japanese who lost their homeland in Japan Sinks, written eight years afterwards; Komatsu reportedly said the works join into one system. A shared future history rather than a sequel; the type is a judgement for the reviewer." }
+    },
+    {
+      "work": "Virus: The Day of Resurrection (Sakyō Komatsu, 1964)",
+      "corpusId": "virus-the-day-of-resurrection",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "小松は、『日本沈没』と当時は未執筆だったその第二部、そして本作と『復活の日』がつながって自分の小説の大系になると語っていたという。",
+      "source": { "label": "Wikipedia (ja), \"果しなき流れの果に\"", "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E3%81%97%E3%81%AA%E3%81%8D%E6%B5%81%E3%82%8C%E3%81%AE%E6%9E%9C%E3%81%AB", "note": "Komatsu's reported statement that Virus, Japan Sinks, its second part and this novel form one connected system; weaker than the Japan Sinks lead, since no shared content is named." }
+    },
+    {
+      "work": "The Odyssey (Homer, c. 8th century BC)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "執筆当時、第二次世界大戦終結から20年経過してから時として記憶喪失状態で日本へ帰国する元日本兵を『オデュッセイア』と『浦島太郎』にダブらせ、さらに当時の大阪近郊での遺跡発掘ブームをモチーフとしている。",
+      "source": { "label": "Wikipedia (ja), \"果しなき流れの果に\"", "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E3%81%97%E3%81%AA%E3%81%8D%E6%B5%81%E3%82%8C%E3%81%AE%E6%9E%9C%E3%81%AB", "note": "Cites Komatsu's own SF魂 (2006). The same sentence names the Urashima Tarō legend, an anonymous folk tale, not recorded separately." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the SFE (February-November 1965 S-F Magazine; Hayakawa 1966) and the Japanese Wikipedia; the SFE bibliography misspells the title 'Hatashinaki'. The SFADB has no award records for Komatsu, and the Japanese article lists no awards; the S-F Magazine all-time polls (1st in 1997, 2nd in 2014) and the 2001 Japan SF Writers Club vote are reference lists and are left out. Confidence is medium because the plot's middle and ending rest on reader summaries (note.com, Hatena), not on a reference source: the Japanese Wikipedia plot is flagged as incomplete, and the SFE gives only one sentence. The details that the organization's agent I is also called Matsura, that Nonomura joins the resistance, and that the epilogue's old man is Nonomura (some readers doubt it) should be checked against the text. No cover: no English Wikipedia article, no image in the Japanese infobox, nothing on Commons."
+}

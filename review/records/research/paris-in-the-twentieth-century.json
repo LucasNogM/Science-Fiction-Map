@@ -1,0 +1,30 @@
+{
+  "id": "paris-in-the-twentieth-century",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written about 1860-1863 and turned down by Verne's publisher Pierre-Jules Hetzel, the manuscript stayed unpublished until Hachette brought it out in Paris in 1994 as Paris au XXe siècle; Richard Howard's English translation followed in 1996.",
+  "firstEdition": { "publisher": "Hachette", "place": "Paris", "year": 1994 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In August 1960 sixteen-year-old Michel Dufrénoy, a lover of literature, leaves school for a Paris that prizes only finance and technology and has forgotten Hugo and Balzac. His uncle Boutardin places him in the Casmodage bank, where he fails at every task until he is set to dictating the great Ledger to Quinsonnas, a musician who shares his tastes. Through his shunned uncle Huguenin, a librarian, he meets his old teacher Richelot and falls in love with his granddaughter Lucy. Dismissed with Quinsonnas, Michel lives in poverty, and no publisher will take his poems. In the famine winter of 1961 Lucy and her grandfather are evicted and vanish; Michel spends his last money on violets, wanders the frozen, electric city haunted by a 'Demon of Electricity', and collapses unconscious in the snow of a cemetery.",
+  "readings": "John Clute (SFE) reads it as a grim dystopia of a 1960 Paris shaped by corporations and markets, remarkable for the range and accuracy of its predictions, whose ending, the jobless hero in a cemetery above a city 'frozen shut', undercuts any celebration of technical progress and shows Verne's cultural pessimism was early, not a late mood or his son Michel's invention.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules" },
+    { "label": "Wikipedia, \"Paris in the Twentieth Century\"", "url": "https://en.wikipedia.org/wiki/Paris_in_the_Twentieth_Century" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ParisCover.jpg",
+    "edition": "Hachette, Paris, 1994",
+    "isFirstEdition": true,
+    "notes": "Non-free file in the infobox of the English Wikipedia article. Its file page says only 'French edition' and names no publisher or year; the infobox gives Hachette 1994, so it is probably the first edition, but that should be confirmed. A 1994 cover is unlikely to be on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year 1994 is first publication; the writing date differs between sources (Wikipedia lead 1860, its bibliography 1863; SFE about 1860-1863). SFE reports doubts about date and authorship raised in 1994, which Arthur B. Evans found unfounded. The Science Fiction Awards Database lists nothing for this work (Verne's Science Fiction Hall of Fame induction is a career honour)."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "the-star-clarke",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Infinity Science Fiction, November 1955 (Royal Publications, New York), the magazine's first issue.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "arthur-c-clarke", "name": "Arthur C. Clarke", "nameOriginal": null, "born": 1917, "died": 2008, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Short Story", "year": 1956, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Arthur C. Clarke", "url": "https://www.sfadb.com/Arthur_C_Clarke" } }
+  ],
+  "synopsis": "A Jesuit astrophysicist returns from an expedition to a distant system with his faith shaken. The ship found the remnant of a supernova and, on the system's outermost planet, a vault left by a civilization much like humanity's. Knowing their sun would explode and unable to escape, its people spent their last years preserving a record of their history, art and achievements, hoping to be found. Moved by their dignity, the priest dates the explosion and works out when its light reached Earth: it was the star that shone over Bethlehem. He asks why, among so many stars, God had to destroy a peaceful people so that 'the symbol of their passing might shine above Bethlehem'.",
+  "readings": "The SFE calls it 'a short story of great pathos': the star put in the sky by God to prefigure the Birth at Bethlehem proves to have been a supernova that destroyed an entire alien race. Scientific discovery here wounds faith instead of consoling it, and the story ends on grief and an unanswered question.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c" },
+    { "label": "Wikipedia, The Star (Clarke short story)", "url": "https://en.wikipedia.org/wiki/The_Star_(Clarke_short_story)" }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Infinitysf.jpg",
+    "edition": "Infinity Science Fiction, November 1955 (first issue), Royal Publications, New York; cover by Robert Engle",
+    "isFirstEdition": true,
+    "notes": "Commons file described as 'Cover of the first issue of Infinity Science Fiction', dated November 1955, artist Robert Engle, source philsp.com; marked public domain (US publication 1931-1963 without renewal). The Wikipedia article on the story has no infobox image."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Infinity Science Fiction, November 1955, agrees in the SFE, sfadb and Wikipedia. The Wikipedia infobox gives the country as United Kingdom, which is the author's; the magazine was American, so the corpus value US stands. Not recorded as leads (light record), but Wikipedia names Betsy Curtis's 'Rebuttal' (1956) as a reply to the story and Robert J. Sawyer naming it as a key influence on Calculating God; adapted for The Twilight Zone (1985), with a more hopeful ending by Alan Brennert."
+}

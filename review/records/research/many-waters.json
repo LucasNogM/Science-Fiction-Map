@@ -1,0 +1,30 @@
+{
+  "id": "many-waters",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, Many Waters, by Farrar, Straus & Giroux, New York, on 1 September 1986; the fourth volume of the Time Quintet about the Murry family.",
+  "firstEdition": { "publisher": "Farrar, Straus & Giroux", "place": "New York", "year": 1986 },
+  "authors": [
+    { "id": "madeleine-l-engle", "name": "Madeleine L'Engle", "nameOriginal": null, "born": 1918, "died": 2007, "country": "US", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "The twins Sandy and Dennys Murry, the practical ones of their family, interfere with an experiment in their parents' laboratory and are thrown from a New England winter into a desert: the world just before Noah's Flood. Separated, Sandy is cared for by Japheth and his grandfather Lamech, Dennys by Noah's family at the oasis, among seraphim, hostile nephilim and tiny time-travelling unicorns. Over about a year the boys grow up, both falling in love with Noah's daughter Yalith; they tend the dying Lamech and help build the ark, though it has no place for them or for Yalith. Before the Flood the seraphim take Yalith into the presence of El, and unicorns called by the seraphim carry the twins home to their own time.",
+  "readings": "Wikipedia, citing Donald R. Hettinga (Presenting Madeleine L'Engle, 1993), reads it as setting the 'empirically minded twins' in a world of L'Engle's 'gradual Fall', with unicorns, visible angels and people who speak with God, where they must learn to believe to get home; Susan Cooper (New York Times) found echoes of nuclear danger in the Flood, without preaching.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"L'Engle, Madeleine\"", "url": "https://sf-encyclopedia.com/entry/lengle_madeleine", "note": "Bibliography line as recorded in the batch: New York, Farrar Straus Giroux, 1986; no separate judgement. Not fetched again." },
+    { "label": "Wikipedia (en), \"Many Waters\"", "url": "https://en.wikipedia.org/wiki/Many_Waters", "note": "Plot with ending; Kirkus, Susan Cooper and Hettinga." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ManyWatersCover400px.jpg",
+    "edition": "Farrar, Straus & Giroux, New York, 1986, hardcover",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'First edition cover'. Non-free file on the English Wikipedia (license `citation`). Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Farrar, Straus & Giroux, 1986 agrees in the SFE bibliography (as cited in the batch) and Wikipedia (1 September 1986). sfadb lists no award for the novel, only career honours for the author. Author data follow the existing L'Engle research files; the SFE entry was not re-fetched because of its rate limit."
+}

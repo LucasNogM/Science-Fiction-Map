@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-restaurant-at-the-end-of-the-universe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "interstellar-civilization",
+          "mode": "satirizes"
+        },
+        {
+          "code": "deep-time",
+          "mode": "satirizes"
+        },
+        {
+          "code": "time-travel",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 2
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept time-travel (A, C); dropped space-colonization (B); dropped human-nature (A); dropped heroism-leadership (A); kept state-power (B, C); kept media-consumerism (B, C)"
+    }
+  ]
+}

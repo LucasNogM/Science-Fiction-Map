@@ -1,0 +1,33 @@
+{
+  "id": "anthem",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1937 and, after Macmillan turned it down in the United States, published as a book by Cassell, London, in 1938. A shortened, revised text appeared in the United States as a paperback from Pamphleteers, Inc., Los Angeles, in 1946.",
+  "firstEdition": { "publisher": "Cassell", "place": "London", "year": 1938 },
+  "authors": [
+    { "id": "ayn-rand", "name": "Ayn Rand", "nameOriginal": null, "born": 1905, "died": 1982, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1987, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ayn Rand", "url": "https://www.sfadb.com/Ayn_Rand" }, "note": "A retrospective honour for a single work, not a career award; Wikipedia also records it." },
+    { "award": "Retro Hugo Award", "category": "Novella", "year": 2014, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ayn Rand", "url": "https://www.sfadb.com/Ayn_Rand" }, "note": "The 1939 Retro Hugo, presented in 2014; SFADB lists the Cassell edition." }
+  ],
+  "synopsis": "In a future collectivist society that has abolished individuality, where people bear names like Equality 7-2521 and the word 'I' is unknown, a young man secretly experiments in an old underground tunnel and keeps a diary by candlelight. He loves Liberty 5-3000, a peasant girl, and rediscovers electricity. Caught and punished, he escapes and brings his discovery to the World Council of Scholars, who condemn him and want it destroyed. He seizes the device and flees into the forbidden Uncharted Forest, where Liberty joins him. In a house of the distant past in the mountains he finds the word 'I' in a book, and she answers 'I love you'. They take the names Prometheus and Gaea; with their child on the way, he plans a future that will restore the individual.",
+  "readings": "The SFE calls it 'Rand's first and better sf novel', a Post-Holocaust Dystopia: after a catastrophic war, society has stamped out individualism and the very notion of the self, and the hero, fleeing into the woods with a woman, reclaims the word 'I' and christens himself Prometheus. Its attitude is anti-collectivist and exultant about the individual.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Rand, Ayn\"", "url": "https://sf-encyclopedia.com/entry/rand_ayn" },
+    { "label": "Wikipedia (en), \"Anthem (novella)\"", "url": "https://en.wikipedia.org/wiki/Anthem_(novella)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Anthem_book_cover.jpg",
+    "edition": "Cassell, London, 1938",
+    "isFirstEdition": true,
+    "notes": "On Commons, 'Front cover of first edition of Anthem by Ayn Rand', sourced from dustjackets.com, so probably the jacket; the page names no publisher or year, and the Cassell 1938 attribution rests on 'first edition' (the SFE calls the Cassell book 'nonpictorial', consistent with a typographic jacket). Small: 242 x 350 px. Tagged public domain as text only (the original 2008 English Wikipedia upload was non-free). Also the infobox image of the English Wikipedia article ('Cover of the first edition'). License 'public-domain', worth a reviewer's check."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "The SFE and Wikipedia agree on Cassell, London, 1938. They differ on the 1946 Pamphleteers text: the SFE calls it a 'cut version', Wikipedia says Rand reworked it; Wikipedia also calls a 1953 Caxton Press edition the 'first U.S. edition', against its own 1946 date. The SFE's birth name is 'Alyssa Zinovievna Rozenbaum' (St Petersburg, 1905; died New York, 1982); nameOriginal is left null, as in the Atlas Shrugged record, because she published under the Latin-script name. Country US for Rand, as in that record, though the work was first published in Britain. The last sentence of readings is a gloss on the SFE's classing of the book, not the SFE's words. Not recorded in a light record: Wikipedia's comparison with Zamyatin's We (influence speculated, little evidence) and Silverberg's A Time of Changes (1971)."
+}

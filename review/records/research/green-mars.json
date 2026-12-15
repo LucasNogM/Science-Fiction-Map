@@ -1,0 +1,39 @@
+{
+  "id": "green-mars",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel, the second volume of the Mars trilogy, by HarperCollins, London, in 1993, with cover art by Peter Elson; the American edition from Bantam Spectra is dated October 1993. It has no connection with Robinson's novella 'Green Mars' (Asimov's, September 1985).",
+  "firstEdition": { "publisher": "HarperCollins", "place": "London", "year": 1993 },
+  "authors": [
+    { "id": "kim-stanley-robinson", "name": "Kim Stanley Robinson", "nameOriginal": null, "born": 1952, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "Nomination." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" }, "note": "3rd place in the reader poll." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1995, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Premio Ignotus", "category": "Foreign Novel", "year": 1998, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2002, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } },
+    { "award": "Premio Italia", "category": "International Novel", "year": 2017, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kim Stanley Robinson", "url": "https://www.sfadb.com/Kim_Stanley_Robinson" } }
+  ],
+  "synopsis": "About fifty years after the failed revolt, the surviving First Hundred live hidden in Hiroko's southern refuges with the Nisei, the first Mars-born generation, among them Nirgal, while the 'metanats' push the terraforming on. Sent by the reformist metanat Praxis, Art Randolph unites the underground factions in the Dorsa Brevia agreement. Sax, undercover in the terraforming projects, is exposed and tortured, then rescued by Maya, who kills Phyllis. When volcanic eruptions break up the West Antarctic ice sheet and flooding throws Earth into chaos, the underground seizes the Martian cities in largely bloodless coups. Red radicals blow up a dam above Burroughs, drowning the city and forcing its people on a long walk to safety, but Mars wins its independence with few deaths.",
+  "readings": "The SFE, judging the trilogy as a whole, praises its 'thorough research into the science and Technology of Terraforming' and its long, 'sometimes dogged' presentation of complex arguments, as the settlers debate the morality of terraforming and win political independence from Earth; cautiously, the cast 'comes down on the side of planetary transformation'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Robinson, Kim Stanley\"", "url": "https://sf-encyclopedia.com/entry/robinson_kim_stanley" },
+    { "label": "Wikipedia, Mars trilogy (redirect target of Green Mars)", "url": "https://en.wikipedia.org/wiki/Mars_trilogy" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Mars_trilogy.jpg",
+    "edition": "Harper Voyager, London, 2009 (composite image of the three volumes of the trilogy)",
+    "isFirstEdition": false,
+    "notes": "The English Wikipedia article on Green Mars redirects to 'Mars trilogy', whose infobox shows a single composite of the 2009 Harper Voyager UK covers of all three volumes; Green Mars would have to be cropped from it. The first edition is the HarperCollins hardback (London, 1993, cover by Peter Elson, per the SFE); no image of it was found. File page not opened; Commons not searched further under the light-record rule. A weak candidate: the reviewer may prefer null."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (London: HarperCollins, 1993) and Wikipedia (Spectra, October 1993); Wikipedia gives only the US edition. sfadb's 1986 award entries are for the unrelated 1985 novella and are excluded. Robinson is American (born 23 March 1952, Waukegan, Illinois); the work's country GB in the corpus follows the London first edition. The Wikipedia plot attributes the Burroughs dam breach to 'a Red extremist faction'."
+}

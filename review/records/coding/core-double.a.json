@@ -1,0 +1,320 @@
+{
+  "coder": "core-double a (from the batches first coders)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "gullivers-travels",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "satirizes"
+        },
+        {
+          "code": "longevity-immortality",
+          "mode": "subverts"
+        },
+        {
+          "code": "extraordinary-invention",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "No question code covers human nature as such: whether humankind is corrupt by nature or becomes so, its pride, and misanthropy, the question the four voyages build to (Brobdingnag's king, the Yahoos). personhood is the nearest and fits Book IV's line between Yahoo, Houyhnhnm and Gulliver, but its definition is about who counts as a person, not what humanity is worth. Either add a code such as 'human-nature' or widen personhood to include the nature and worth of humankind seen from a non-human vantage."
+      ],
+      "notes": "Gate 1 boundary/satire agreed (the protocol's own example); Glubbdubdrib's necromancy is a supernatural episode. The Struldbruggs subvert immortality (endless ageing as a curse). Laputa, the flying island moved by a lodestone, is coded extraordinary-invention; artifacts-megastructures is the alternative. personhood also covers Brobdingnag's scholars debating what Gulliver is. Colonialism (Laputa over Balnibarbi as England over Ireland, the anti-colonial close of Book IV) is present but left out at the six-code limit. Ambivalent false despite the hard/soft debate over the Houyhnhnms, since the satire of human society is not in doubt; horizon -1 rather than -2 because critics read Gulliver's final misanthropy as comic exaggeration and the Portuguese captain is decent."
+    },
+    {
+      "id": "looking-backward",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "time-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "labor-automation",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        },
+        {
+          "code": "technology-progress",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 2,
+        "novum": 2,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "proposals": [
+        "time-travel includes 'involuntary displacement in time' but does not say whether a long sleep or suspended animation (the sleeper who wakes in the future, as Julian West does by mesmeric trance) counts. Proposal: list it explicitly in time-travel's includes, or exclude it and say which code takes it."
+      ],
+      "notes": "time-travel is coded, as a convention, for the mesmeric sleep that carries West to 2000 and frames the nightmare return to 1887. Mode develops because the future-state utopia reached by a sleeper existed before (Mercier), though this became its canonical nineteenth-century form. Stance follows the work, not its many hostile replies (Morris) or the SFE's sense of unease; corporate-power is for the trusts consolidated into the nation as the one capitalist."
+    },
+    {
+      "id": "war-with-the-newts",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "satirizes"
+        },
+        {
+          "code": "alien-invasion",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "corporate-power",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "collective-response",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "No novum code clearly covers a non-human intelligent species native to Earth (Čapek's newts, a surviving prehistoric salamander that learns human ways without biological change). alien-contact was used because its definition speaks of 'non-human intelligence', and alien-invasion for the newts' conquest of the coasts, though the newts are neither alien nor arriving from elsewhere; biological-alteration ('uplifted animals') does not fit because nothing changes their bodies. Proposal: state in alien-contact and alien-invasion that they include intelligent non-human species of Earth, or add a novum code for intelligent animals and other terrestrial non-human minds."
+      ],
+      "notes": "Gate 1 in, not a satire boundary case: the satire rides a coherent speculative frame (the newts' discovery, trade, education and rise), like Planet of the Apes. Mode satirizes for both codes: newspaper clippings, learned papers and conferences treat the premise ironically. Two central questions: the colonial slave trade in newts and their lebensraum conquest (colonialism-empire), and the Salamander Syndicate and industry that keep selling them explosives to the end (corporate-power); war-violence and race-racism carry Suvin's anti-militarist and anti-fascist reading. Society -1 rather than -2: a satirical portrait of 1930s capitalism and nationalism, not a totalizing order. Novum -2 by analogy with R.U.R., though the satire puts the blame on humans. Horizon -1: the author's alter ego foresees the newts destroying each other and humans returning."
+    },
+    {
+      "id": "a-canticle-for-leibowitz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "nuclear-catastrophe",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "biological-alteration for the radiation-born mutants, Mrs Grales and Rachel among them; mortality for Zerchi's fight against euthanasia. Horizon -1: Earth burns again and only the starship and Rachel leave a faint possibility; the SFE's reading that the cycle 'reads as anything but defeatist', through faith, would support 0. The recurring wanderer (the Wandering Jew) is left ambiguous and does not change Gate 1."
+    },
+    {
+      "id": "the-dispossessed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "new-physics",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "Alternative society develops (Moylan's paradigm critical utopia; originates is arguable for the critical-utopia form, not for the alternative society itself); new-physics is Shevek's General Temporal Theory, which yields the ansible and which he chooses to give to all worlds rather than to A-Io (scientific-responsibility). Freedom-control (Anarres's conformity, Sabul's control of publication) could be a second central question; kept at 2 by the conservative rule. Gender is present (A-Io's patriarchy, LeFanu's critique) but left out for the six-code limit. Ambivalent per the subtitle An Ambiguous Utopia."
+    },
+    {
+      "id": "the-handmaids-tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "No novum code for mass infertility, a premise of The Handmaid's Tale (and of The Children of Men and Greybeard). Coded ecological-crisis, its stated cause here (pollution, toxins, radiation); propose an inclusion note under biological-alteration ('species-wide sterility or collapse of fertility') or a separate code."
+      ],
+      "notes": "social-engineering covers the Handmaid system as reproductive policy, the Aunts' conditioning and the Eyes' surveillance. ecological-crisis (conventional) stands for the pollution-driven infertility that motivates Gilead; a reviewer may judge it too minor for a novum slot. Horizon -1, between -1 and 0: Offred's fate is unknown, but the Historical Notes show Gilead fell. Memory (flashbacks, the Notes) is present but left out under the six-code limit."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "some-desperate-glory",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel in April 2023 by Tordotcom in New York (448 pages) and, per the SFE, by Orbit in London, in hardcover.",
+  "firstEdition": { "publisher": "Tordotcom", "place": "New York", "year": 2023 },
+  "authors": [
+    { "id": "emily-tesh", "name": "Emily Tesh", "nameOriginal": null, "born": null, "died": null, "country": "GB", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 2024, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Emily Tesh", "url": "https://www.sfadb.com/Emily_Tesh" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2024, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Emily Tesh", "url": "https://www.sfadb.com/Emily_Tesh" } },
+    { "award": "Ursula K. Le Guin Prize for Fiction", "category": "Novel", "year": 2024, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Emily Tesh", "url": "https://www.sfadb.com/Emily_Tesh" } },
+    { "award": "Locus Award", "category": "First Novel", "year": 2024, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Emily Tesh", "url": "https://www.sfadb.com/Emily_Tesh" }, "note": "2nd place in a poll with a published shortlist." },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2026, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Emily Tesh", "url": "https://www.sfadb.com/Emily_Tesh" }, "note": "For the Japanese translation; sfadb says 'nomination', Wikipedia 'finalist'." }
+  ],
+  "synopsis": "Decades after the majo destroyed Earth, Kyr trains on Gaea Station, a militarist human enclave ruled by Commander Jole. Assigned to the Nursery to bear children, she learns that her twin Magnus has been sent on a suicide mission and flees with Avi and the majo prisoner Yiso. She finds her sister Ursa, who escaped Gaea after Jole raped her; then Avi seizes the Wisdom, the majo's reality-shaping machine, and destroys millions of worlds, and Kyr kills him. The Wisdom sends her through an alternate history where humanity won the war, then Jole seized the Wisdom, before returning her to her start. Kyr and her allies evacuate Gaea's women and children; she kills Jole, saves Yiso, and the station explodes.",
+  "readings": "The English Wikipedia reports largely enthusiastic reviews reading it as a story of breaking away from fascist ideology: Publishers Weekly paired that theme with 'queer coming of age', Lisa Tuttle (Guardian) noted its 'hot topics' of 'AI, fascism and gender politics', and Maya Gittelman (Tor.com) called it 'a breathtaking puzzle box that hits hard and pulls no punches'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Tesh, Emily\"", "url": "https://sf-encyclopedia.com/entry/tesh_emily" },
+    { "label": "Wikipedia (en), \"Some Desperate Glory (novel)\"", "url": "https://en.wikipedia.org/wiki/Some_Desperate_Glory_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Some_Desperate_Glory_cover.jpg",
+    "edition": "Tordotcom, New York, 2023",
+    "isFirstEdition": true,
+    "notes": "Fair-use file in the English Wikipedia infobox; the article does not caption the edition, and the edition is inferred from the infobox ISBN (9781250834980, Tordotcom). The file page was not opened to confirm whether it shows the US Tordotcom or the UK Orbit jacket. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE and the English Wikipedia. Worth a reviewer's look: the SFE gives the first edition as 'London: Orbit, 2023', the English Wikipedia as Tordotcom (April 2023, ISBN 9781250834980); the pages read do not give exact dates for both, so which came first, and whether the corpus country US should be GB, is open. firstEdition follows the corpus (Tordotcom, New York). The SFE calls Tesh a 'UK author' born in London and gives no birth year. Left out of the awards: the Astounding Award for best new writer (2020 finalist, 2021 winner), which is the author's, not the book's."
+}

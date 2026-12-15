@@ -1,0 +1,56 @@
+{
+  "id": "news-from-nowhere",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized in the Commonweal, the weekly paper of Morris's Socialist League, from 11 January to 4 October 1890. The first book edition, News from Nowhere; or, An Epoch of Rest: Being Some Chapters from a Utopian Romance, an 'author's edition', was issued by Roberts Brothers in Boston in 1890; a revised text followed from Reeves and Turner, London, in 1891, and the Kelmscott Press edition in 1892.",
+  "firstEdition": { "publisher": "Roberts Brothers", "place": "Boston", "year": 1890 },
+  "authors": [
+    { "id": "william-morris", "name": "William Morris", "nameOriginal": null, "born": 1834, "died": 1896, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "William Guest comes home to Hammersmith from a quarrelsome Socialist League meeting, falls asleep and wakes in a transformed England of the future. Dick, a young boatman, rows him on a clean Thames and drives him through a London thinned into gardens and villages, where Trafalgar Square is an orchard and there is no money, no prisons or courts, no formal schools, no private property and no classes; people work at crafts for pleasure. At the British Museum old Hammond explains how the 'great change' came through struggle and civil strife, why marriage is free of contract, and why no one lacks the will to work. Guest then travels up the river with Dick and Clara and meets Ellen, a free and questioning young woman who probes him about the past. They reach an old house on the upper Thames, Morris's Kelmscott Manor, for the haymaking. At the feast in a flower-decked church no one sees him any longer; Ellen's sad look tells him he belongs to the old misery. Outside he meets a bent, servile labourer, a cloud falls, and he wakes in Hammersmith, resolved that if others can see it as he has, it may be called a vision rather than a dream.",
+  "readings": "The SFE reads the book as 'composed in immediate response to the highly organized future envisioned in Edward Bellamy's Looking Backward': it carries its narrator out of 'the class-ridden, consumption-obsessed England' of its day into a decentralized, de-industrialized one where London is 'simply evacuated'. The SFE warns that the vision 'has been distortingly understood as a Pastoral for free, looking back to an idealized Middle Ages', and judges its influence on later utopias slight except as the target of Wells's 'counterblast'. Wikipedia stresses Morris's answer to the claim that socialism kills the incentive to work: labour should be creative and enjoyable, and the split between art, life and work dissolved. Ben Davis notes Morris found Bellamy 'too celebratory of the industrial side of progress'; Ruth Levitas objects that 'the sexual division of labour remains intact'. The work is frankly hopeful, a utopia offered as a goal to struggle for.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Morris, William\"", "url": "https://sf-encyclopedia.com/entry/morris_william" },
+    { "label": "Wikipedia (en), \"News from Nowhere\"", "url": "https://en.wikipedia.org/wiki/News_from_Nowhere" },
+    { "label": "Project Gutenberg, News from Nowhere (text)", "url": "https://www.gutenberg.org/cache/epub/3261/pg3261.txt", "note": "Read for the final chapters: the feast in the church, Ellen's look and the waking in Hammersmith." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:News_from_nowhere;_or_an_epoch_of_rest,_being_some_chapters_from_a_Utopian_romance_(IA_newsfromnowher00morr).pdf",
+    "edition": "Roberts Brothers, Boston, 1890 ('Author's edition')",
+    "isFirstEdition": true,
+    "notes": "A full scan of the first book edition (Internet Archive newsfromnowher00morr, Duke University Libraries, OCLC 1049904949), as a multipage PDF on Commons; the title page has to be extracted from the PDF. Commons also holds the Reeves and Turner revised edition (London, 1891) as a PDF scan, and File:Kelmscott_Manor_News_from_Nowhere.jpg, the frontispiece of Kelmscott Manor from the Kelmscott Press edition (dated 1893 on Commons, 1892 in the Wikipedia caption; scanned from a 2001 book), which is the English Wikipedia infobox image but not the first edition."
+  },
+  "relationLeads": [
+    {
+      "work": "Looking Backward: 2000-1887 (Edward Bellamy, 1888)",
+      "corpusId": "looking-backward",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Composed in immediate response to the highly organized future envisioned in Edward Bellamy's Looking Backward",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Morris, William\"", "url": "https://sf-encyclopedia.com/entry/morris_william", "note": "Wikipedia: 'News from Nowhere was written as a libertarian socialist response to Edward Bellamy's popular novel Looking Backward', building on Morris's Commonweal review of 21 June 1889." }
+    },
+    {
+      "work": "The Time Machine (H. G. Wells, 1895)",
+      "corpusId": "the-time-machine",
+      "type": "response",
+      "direction": "later",
+      "quote": "except in the negative sense that H G Wells's The Time Machine (1895) can be seen as a counterblast",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Morris, William\"", "url": "https://sf-encyclopedia.com/entry/morris_william", "note": "Said of the book's influence on later utopias, which the SFE otherwise judges negligible." }
+    },
+    {
+      "work": "News from Gardenia (Robert Llewellyn, 2012)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The novel News from Gardenia (2012) by Robert Llewellyn was inspired by News from Nowhere.",
+      "source": { "label": "Wikipedia (en), \"News from Nowhere\"", "url": "https://en.wikipedia.org/wiki/News_from_Nowhere" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on the Commonweal serial from 11 January 1890; the SFE gives the end date (4 October 1890) and the two early book editions. The Commonweal was a weekly socialist paper, hence venue 'newspaper'. The SFE also calls A Dream of John Ball (1888) 'structurally related', not recorded as a lead. SFADB lists no award for the work. The SFE adds that Morris's late prose romances influenced C. S. Lewis and Tolkien; that concerns other works."
+}

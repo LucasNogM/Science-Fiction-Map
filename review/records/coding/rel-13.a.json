@@ -1,0 +1,199 @@
+{
+  "coder": "rel-13 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "a-fire-upon-the-deep",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "new-physics (the Zones of Thought) could be read as originates, since the Zones are Vinge's own idea, but the genre never took them up, so develops. Novum -1 rather than -2: the Blight is pure alarm, but the Zones are a neutral setting and the Power Old One helps the rescue. Horizon +1 for a costly victory: the Blight dies, but the Slow Zone's advance destroys countless civilizations and strands the survivors."
+    },
+    {
+      "id": "fools",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Trading personas is coded mind-uploading: minds are copied and moved into other bodies, which Whyte describes as personalities 'uploaded and downloaded freely'. None of the sources (SFE, McAuley, McCarn, Whyte, plus one search) describes the ending, so the horizon is 0 by default and should be checked by someone who has read the novel. Memory is arguably central as well; it is kept at 2 under the conservative rule."
+    },
+    {
+      "id": "timelike-infinity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Qax occupation of Earth is coded alien-invasion (an alien power that conquered and rules), not interstellar-civilization. Society is -1 rather than -2 because the occupation is one of the novel's two settings and is not examined as a totalizing order. The readings rest mostly on criticism of the whole Xeelee series."
+    },
+    {
+      "id": "the-giver",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Horizon is 0 because the ending is deliberately left open; +1 is the hopeful reading (the 'tentatively hopeful close', the memories returning to the people), set aside under the conservative rule. Passing on memory by touch is coded psi-powers. It is never explained, which is why Doyle says the book fails the SF plausibility test, but it is not presented as magic, so Gate 1 stays in."
+    },
+    {
+      "id": "the-diamond-age",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers nanotechnology, the work's main speculative element: molecular assemblers, matter compilers, the Feed that supplies raw matter, and post-scarcity fabrication. It is coded here through alternative-society, the phyle world that nanotechnology produces. Proposed novum code `nanotechnology`: matter engineered at the molecular scale, from assemblers and matter compilers to nanomachines in bodies and environments; excludes a single invention (extraordinary-invention). Forever Peace's nanoforges would use it too."
+      ],
+      "notes": "The Primer is coded artificial-intelligence, since its pseudo-intelligence adapts the stories to Nell, although the novel stresses that a human ractor, Miranda, gives it its force. social-engineering is a defensible alternative: the Primer is built to shape a child and is used to raise the Mouse Army. Society is 0 rather than -1: the gap between thetes and the phyles is sharp, but the phyle world is presented with curiosity, not as an indictment. collective-minds stands for the Drummers."
+    },
+    {
+      "id": "starlight-1",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "artificial-life", "mode": "satirizes" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "labor-automation", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "memory", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "An unthemed SF and fantasy anthology (Clarke's and Soukup's stories are fantasy), hence boundary 'other'. Coded by the stories criticism singles out: Swanwick's The Dead (Hugo, Nebula and Tiptree finalist; for PW a 'modest proposal' to hire the dead), Yolen's Nebula winner Sister Emily's Lightship (an alien behind a Dickinson poem) and McHugh's The Cost to Be Wise (a lost colony recontacted by offworlders). art-culture is central because it is the only question that recurs (Yolen, Ford's 'drama for print', Soukup's reworked fairy tale); the weight-1 codes come from single stories. Stance is 0 on every axis because the stories share no attitude."
+    },
+    {
+      "id": "forever-peace",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "empathy", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Machine-mediated linking between minds that stay distinct (Forever Peace's jacks, through which mechanics read each other's thoughts and, after two weeks, become unable to kill) has no clear home. collective-minds requires minds merged into one awareness, psi-powers covers natural or innate powers, and cyborgs-body-modification covers only the implant. Proposal: widen collective-minds to 'minds linked or merged, by any means', or widen psi-powers to include technological telepathy.",
+        "The nanoforges that end scarcity in the Alliance also lack a code; see the `nanotechnology` proposal under the-diamond-age."
+      ],
+      "notes": "The jack link is coded collective-minds: critics speak of 'universal telepathy' and a 'jacked consciousness' and cite Childhood's End, though the linked keep separate selves (see proposal). Novum is +1 because the work offers the link as the way to end war, even though the same link drives the soldierboys. Critics (Whyte, Babcock) fault the covert, forced humanization, which the novel itself barely questions; hence freedom-control 1 and horizon +1 rather than +2."
+    },
+    {
+      "id": "distraction",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No question code covers democratic politics as such, the subject of Distraction: campaigns, spin, coalitions, legislatures and how a polity governs itself. state-power covers only the abuse of concentrated power, and good-society covers ideal designs. Proposed question code `politics-democracy`, or a widening of collective-response beyond crises."
+      ],
+      "notes": "alternative-society is coded develops, although critics stress satire (Gevers: a 'Swiftian range' of satire, 'frenetic farce'). satirizes is the other reading, set aside because SFE and Shalizi read the book as a serious extrapolation of America's future. organized-science stands for the Collaboratory and its 'laboratory revolution', biological-alteration for Huey's neural agent. Horizon 0 sits between the ruins and the 'novel possibilities' Gevers sees in them; the ending is known only in part."
+    },
+    {
+      "id": "a-deepness-in-the-sky",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Focus is the main novum (social-engineering). Novum is -1 rather than -2: Focus is presented as slavery, but its power tempts Pham, and the contact with the Spiders is favourable. Horizon +1 for the Emergents' fall and Pham's vow, shadowed by the irony SFE stresses (the survivors 'choose the wrong direction') and by Gevers's balance of hope and gloom, which could argue for 0. war-violence (the 'senselessness of war' in Harlib and Kirkus) was left out for lack of room."
+    }
+  ]
+}

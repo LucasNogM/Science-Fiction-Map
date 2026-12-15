@@ -1,0 +1,55 @@
+{
+  "id": "the-war-of-the-worlds",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized under the same title in Pearson's Magazine, London, from April to December 1897, illustrated by Warwick Goble, and over the same months in Cosmopolitan in the United States. The first book edition was published by William Heinemann, London, in January 1898; Harper and Brothers issued the American edition with a different text.",
+  "firstEdition": { "publisher": "William Heinemann", "place": "London", "year": 1898 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Martians, whose ageing world is dying, fire cylinders at Earth. The narrator, a writer living near Woking, watches the first open on Horsell Common: its occupants burn a deputation under a white flag with a heat-ray, then stride out in giant tripods. He takes his wife to safety in Leatherhead and returns into the devastation, while his brother, in London, joins the panicked flight from the Martians' black smoke; the ironclad Thunder Child destroys Martian machines before going down, but resistance collapses. Trapped with a hysterical curate in a ruined house beside a newly landed cylinder, the narrator watches the Martians feed on human blood; the curate's ravings draw a Martian tentacle that drags him away. Escaping, the narrator meets an artilleryman who dreams of an underground resistance but does nothing, and walks into a silent, deserted London, where he finds the Martians dead, killed by earthly bacteria against which they had no defence. After a breakdown he returns to Woking and finds his wife alive. Humanity studies the Martian machines, but the narrator knows that Earth is no longer safe and that Mars may try again.",
+  "readings": "The SFE says Wells made his Martians 'totally unhuman monstrous invaders of Earth' and 'competitors in a cosmic struggle for existence' before this became a cliché, and that throughout 'Western Imperialism is being anatomized': the Martians are equated with white Europeans, making the novel 'a telling reversal of the Imperial Gothic nightmare'. Wells said the plot was prompted by the destruction of the Aboriginal Tasmanians under British colonisation, and George Zebrowski notes that it 'depicted an imperial power as the victim of imperial aggression'. Critics also read it as Darwinian, a survival of the fittest against a more evolved species (Jack Williamson), and place it in the invasion-story tradition begun by The Battle of Dorking. Its attitude is alarmed and humbling: civilization is helpless, saved only by microbes, and the ending leaves the confidence of the Victorian world shaken.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "Wikipedia (en), \"The War of the Worlds\"", "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_first_edition.jpg",
+    "edition": "William Heinemann, London, 1898",
+    "isFirstEdition": true,
+    "notes": "Cover of the 1898 first edition, 381 x 560 px, from a bookseller site (drzeus.best.vhw.net); public domain (author died 1946) and Public Domain Mark. The Commons page says 'first edition' and 1898 without naming the publisher; the English Wikipedia infobox captions it '1898 UK first edition', i.e. Heinemann. For a pre-1900 book the protocol prefers a title page or frontispiece; none was looked for beyond the infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "The Battle of Dorking (George Tomkyns Chesney, 1871)",
+      "corpusId": "the-battle-of-dorking",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "There are clear plot similarities between Wells's book and The Battle of Dorking",
+      "source": { "label": "Wikipedia (en), \"The War of the Worlds\"", "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds", "note": "The sentence states similarity; the surrounding text says Chesney's story began invasion literature and, citing McConnell (1981), that the genre may have given Wells a foundation. The reviewer should judge whether this documents influence." }
+    },
+    {
+      "work": "Edison's Conquest of Mars (Garrett P. Serviss, 1898)",
+      "corpusId": "edisons-conquest-of-mars",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "...an unauthorised sequel to The War of the Worlds...",
+      "source": { "label": "Wikipedia (en), \"The War of the Worlds\"", "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds", "note": "Serialized in the Boston Post in 1898; the article adds that it is strictly a sequel to Fighters from Mars, 'a revised and unauthorised reprint of The War of the Worlds'." }
+    },
+    {
+      "work": "The Massacre of Mankind (Stephen Baxter, 2017)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "An authorised sequel",
+      "source": { "label": "Wikipedia (en), \"The War of the Worlds\"", "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds", "note": "From the 'See also' list, which does not name the author; author and year added from general knowledge (sequel authorised by the Wells estate)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on the Pearson's Magazine serial (April to December 1897), the parallel Cosmopolitan serial and the Heinemann book of 1898; Wikipedia's infobox gives January 1898 (a summary read it as 19 January, unverified). SFE dates the Harper US edition 1899, Wikipedia gives no year for it. SFE notes that the tripods 'later shaped the Japanese Anime tradition of Mecha'. Wikipedia also names Wells's essay 'Intelligence on Mars' (1896) and Percival Lowell's Mars (1895) as background, and The Germ Growers (1892) as an earlier, little-read invasion story; none is stated as a source of the novel in the sense of the protocol, so no leads were recorded. SFADB's Wells page lists The War of the Worlds only as a 2002 Locus art-book entry (an illustrated edition with Tom Kidd, 12th place), which is neither the work nor a top-five place, so no award is recorded."
+}

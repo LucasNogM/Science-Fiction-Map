@@ -1,0 +1,40 @@
+{
+  "id": "odd-john",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel, Odd John: A Story Between Jest and Earnest, by Methuen and Co., London, in 1935, with a jacket credited to Eric Fraser. No earlier serial is recorded.",
+  "firstEdition": { "publisher": "Methuen and Co.", "place": "London", "year": 1935 },
+  "authors": [
+    { "id": "olaf-stapledon", "name": "Olaf Stapledon", "nameOriginal": null, "born": 1886, "died": 1950, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Told by a journalist friend of the family, the story follows John Wainwright, born around 1910, slow-growing and odd-looking but of supernormal intellect. He speaks late and then masters mathematics in months, burgles to finance himself, kills a man named Smithson who discovers him, sells inventions through a go-between, experiments with sex and spirituality, and coolly interviews the world's leading minds, concluding that humanity is not his concern. After an ascetic ordeal in the Scottish mountains he discovers telepathically other 'supernormals' scattered across the world, some mad or crippled, and learns of earlier ones who died isolated. He gathers a group of young supernormals, builds a yacht, and in the South Seas founds a colony on a remote island, whose native inhabitants they kill. There they develop a communal, spiritually advanced way of life and plan a new species. The island is discovered; British cruisers, a Soviet visit and finally an international expedition of the great powers come to subdue or study them. The supernormals repel the first intrusions with mental power but, rather than become killers on the scale needed to survive, they choose to die, and on 15 December 1933 they destroy themselves and the island.",
+  "readings": "The SFE ranks Odd John in the 'living core' of Stapledon's fiction and notes that some critics call it 'the best novel about a Superman'; its hero's gifts are intellectual and spiritual, unlike the supermen of the pulps. The supernormals reach a wisdom like that of Stapledon's future species, but their spiritual achievement ends in death, and the SFE finds human hostility understandable given their 'proto-Nazi experiments' in eugenics on ordinary people; it calls them 'an early version of the Pariah Elite'. Wikipedia stresses John's morality 'beyond human understanding', his critique of mainstream Marxism, the book's 'cosmic angst' about a universe indifferent to spirit, and its coinage of 'homo superior'. The book is ambivalent: it shares the supermen's contempt for human folly but tragically ends their utopia, with irony ('between jest and earnest').",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stapledon, Olaf\"", "url": "https://sf-encyclopedia.com/entry/stapledon_olaf" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Superman\"", "url": "https://sf-encyclopedia.com/entry/superman" },
+    { "label": "Wikipedia (en), \"Odd John\"", "url": "https://en.wikipedia.org/wiki/Odd_John" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Odd_John_first_edition_cover.jpg",
+    "edition": "Methuen and Co., London, 1935",
+    "isFirstEdition": true,
+    "notes": "Local English Wikipedia file, non-free (fair use); described as 'Scan of book cover, pub. Methuen 1935', sourced from an AbeBooks listing; infobox caption 'First edition cover'. The SFE credits the jacket to Eric Fraser. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Hampdenshire Wonder (J. D. Beresford, 1911)",
+      "corpusId": "the-hampdenshire-wonder",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...directly inspired by Beresford: E V Odle's The Clockwork Man (1923) and Olaf Stapledon's Odd John (1935)...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Superman\"", "url": "https://sf-encyclopedia.com/entry/superman", "note": "The preceding sentence discusses Beresford's The Hampdenshire Wonder. Wikipedia adds that the novel 'alludes to J. D. Beresford's superhuman child character Victor Stott in The Hampdenshire Wonder (1911)'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The SFE and English Wikipedia agree on Methuen, London, 1935. The SFADB lists only Stapledon's career honours and Retro Hugo nominations for other novels; none for Odd John (no Retro Hugos exist for 1935). The Wikipedia article is short, flagged for notability, and names no critics; it says the novel is 'mentioned by Julian May in Intervention' and lists later writers on the superhuman theme (Lem, Herbert, Shiras, Heinlein, Vinge) without claiming influence, so these are not leads. The synopsis follows Wikipedia's chapter outline and the SFE's summary; neither says who Smithson was."
+}

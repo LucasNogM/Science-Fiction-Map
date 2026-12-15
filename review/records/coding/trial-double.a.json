@@ -1,0 +1,108 @@
+{
+  "coder": "trial-double a (from trial-02 a and trial-03 a)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "kallocain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The truth drug extends surveillance into the inner self, hence social-engineering first; the World State is coded too because both matter. Horizon -1 rather than -2 by the conservative rule: the SFE sees 'no light at the end of the tunnel', as in Orwell, but Linda's freely given love and the sect's dream of trust survive in Kall's account. Scientific-responsibility only 1: Kall invents and promotes the drug, but the novel weighs his conformity more than the ethics of research."
+    },
+    {
+      "id": "dune-messiah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Prescience as a trap (every alternative worse, the blind emperor living out his vision) is taken as the main novum; the ghola Hayt and the Bene Gesserit breeding plot are genetic-engineering (cloning, breeding programme). Society -1 rather than -2: the theocratic empire and its jihad are the target of Herbert's 'beware of heroes', but the novel shows them through court intrigue rather than as a systematically oppressive daily order, so the more conservative value was chosen."
+    }
+  ]
+}

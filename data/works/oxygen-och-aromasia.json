@@ -1,0 +1,125 @@
+{
+  "id": "oxygen-och-aromasia",
+  "titles": {
+    "main": "Oxygen och Aromasia"
+  },
+  "authors": [
+    "claes-lundin"
+  ],
+  "year": 1878,
+  "format": "novel",
+  "language": "sv",
+  "country": "SE",
+  "traditions": [
+    "nordic"
+  ],
+  "subgenres": [
+    {
+      "id": "utopia",
+      "evidence": "named",
+      "source": {
+        "label": "EBSCO Research Starters: Claës Lundin",
+        "url": "https://ebsco.com/research-starters/history/claes-lundin",
+        "note": "\"a satirical story set in a failed utopia a few hundred years in the future\"; \"a satirical vision of a failed utopia\""
+      }
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 0,
+    "acclaim": 0,
+    "reach": 1,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 0,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "SFE's Sweden entry gives it several paragraphs: 'the first, and for a long time only, Swedish sf novel', though a free uncredited version of Laßwitz, and 'the example set by Claës Lundin' for later Swedish sf's technological pessimism: tradition standing 2. The 'first' is qualified by the same source: historical role 1. One later reprint: reach 1.",
+      "es": "La entrada de la SFE sobre Suecia le dedica varios párrafos: “la primera, y durante mucho tiempo la única, novela sueca de CF”, aunque es una versión libre y no acreditada de Laßwitz, y “el ejemplo dado por Claës Lundin” para el pesimismo tecnológico de la CF sueca posterior: posición en su tradición 2. La misma fuente matiza esa primacía: papel histórico 1. Una sola reimpresión posterior: alcance 1.",
+      "esFrom": "926abfe8",
+      "pt": "O verbete Sweden da SFE lhe dedica vários parágrafos: “o primeiro, e por muito tempo o único, romance sueco de FC”, embora seja uma versão livre e sem crédito de Laßwitz, e “o exemplo dado por Claës Lundin” para o pessimismo tecnológico da FC sueca posterior: posição na tradição 2. A mesma fonte relativiza o “primeiro”: papel histórico 1. Uma reedição posterior: alcance 1.",
+      "ptFrom": "926abfe8"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Sweden\"",
+        "url": "https://sf-encyclopedia.com/entry/sweden"
+      },
+      {
+        "label": "Wikipedia (sv), Oxygen och Aromasia",
+        "url": "https://sv.wikipedia.org/wiki/Oxygen_och_Aromasia",
+        "note": "Pointer only"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "organized-science",
+      "mode": "subverts",
+      "description": {
+        "en": "The year 2378 is a catalogue of anticipated wonders, from television, moving walkways and airships to space vessels, journeys in time and a 'fragrance organ' that plays scents like music, a world embodied by the scientist and industrialist Oxygen and found 'soulless' by the poet Apollonides, Lundin's addition to his Laßwitz model.",
+        "es": "El año 2378 es un catálogo de maravillas anticipadas, desde la televisión, los pasillos móviles y los dirigibles hasta las naves espaciales, los viajes en el tiempo y un “órgano de fragancias” que toca aromas como si fueran música, un mundo que encarna el científico e industrial Oxygen y que el poeta Apollonides, añadido por Lundin a su modelo de Laßwitz, encuentra “sin alma”.",
+        "esFrom": "8cad02bc",
+        "pt": "O ano de 2378 é um catálogo de maravilhas antecipadas, da televisão, das esteiras rolantes e dos dirigíveis a naves espaciais, viagens no tempo e um “órgão de aromas” que toca perfumes como música, um mundo encarnado pelo cientista e industrial Oxygen e julgado “sem alma” pelo poeta Apollonides, que Lundin acrescentou ao seu modelo de Laßwitz.",
+        "ptFrom": "8cad02bc"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "technology-progress",
+      "weight": 3
+    },
+    {
+      "code": "love-desire",
+      "weight": 2
+    },
+    {
+      "code": "art-culture",
+      "weight": 2
+    },
+    {
+      "code": "alienation",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": -1,
+    "horizon": -1,
+    "ambivalent": false,
+    "note": {
+      "en": "The world of 2378 is a setting of wonders rather than a social order the novel examines (0). The poet Apollonides finds it too materialistic and dies trying to flee it, an ending the SFE reads as a rejection of 'the modern world it portrays' (-1); Aromasia chooses the poet, and his death leaves the horizon bleak (-1).",
+      "es": "El mundo de 2378 es un escenario de maravillas más que un orden social que la novela examine (0). El poeta Apollonides lo encuentra demasiado materialista y muere intentando huir de él, un final que la SFE lee como un rechazo “del mundo moderno que retrata” (-1); Aromasia elige al poeta, y la muerte de este deja un horizonte sombrío (-1).",
+      "esFrom": "c5005538",
+      "pt": "O mundo de 2378 é um cenário de maravilhas, e não uma ordem social que o romance examine (0). O poeta Apollonides o acha materialista demais e morre tentando fugir dele, um final que a SFE lê como rejeição, por parte do romance, do “mundo moderno que retrata” (-1); Aromasia escolhe o poeta, e a morte dele deixa o horizonte sombrio (-1).",
+      "ptFrom": "c5005538"
+    }
+  },
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "Jos. Seligmann & C:is Förlag",
+      "year": 1878
+    },
+    "firstEdition": true,
+    "license": "public-domain",
+    "source": {
+      "label": "Project Runeberg, Oxygen och Aromasia (digitized from the 1878 Jos. Seligmann & C:is Förlag edition)",
+      "url": "https://runeberg.org/oxygen/"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "Year, author, title and form agree in SFE and the Swedish Wikipedia. The place of publication is not stated in either (Seligmann's firm is usually placed in Stockholm; not confirmed here). SFE states that the novel is a free, uncredited version of Kurd Laßwitz's Bilder aus der Zukunft (1878), whose first story has the same hero and heroine; relation leads are not recorded for light records, but a reviewer may want this one (rewriting of Laßwitz). SFE gives only the year of the setting, not its place. No cover or title page on Commons (searches for the title and for Claës Lundin) or in the Swedish article, whose infobox has only a flag; Project Runeberg holds a digitized copy (runeberg.org/oxygen/), outside Wikimedia. The SFADB was not consulted: no sf award existed for a work of 1878 and SFE mentions none."
+  }
+}

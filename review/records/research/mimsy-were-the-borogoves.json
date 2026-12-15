@@ -1,0 +1,38 @@
+{
+  "id": "mimsy-were-the-borogoves",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science-Fiction, February 1943, as by Lewis Padgett, the joint pseudonym of Henry Kuttner and C. L. Moore (taken from their mothers' maiden names). Boris Vian's French translation appeared in the Mercure de France in 1953.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "henry-kuttner", "name": "Henry Kuttner", "nameOriginal": null, "born": 1915, "died": 1958, "country": "US", "gender": "man" },
+    { "id": "c-l-moore", "name": "C. L. Moore", "nameOriginal": null, "born": 1911, "died": 1987, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novelette", "year": 2019, "result": "winner", "source": { "label": "The Science Fiction Awards Database, C. L. Moore", "url": "https://www.sfadb.com/C_L_Moore" }, "note": "1944 Retro Hugo, presented in 2019, credited to Moore and Kuttner." }
+  ],
+  "synopsis": "Far in the future, the scientist Unthahorsten tests a time machine by sending a box of educational toys into the past; when neither it nor a second box comes back, he gives up. In 1942 seven-year-old Scott Paradine finds the first box: a clear cube that shows pictures of its holder's thoughts, a wire puzzle that works in a fourth dimension, a doll with strangely altered organs. As he and his toddler sister Emma play with them, both begin to think in ways their parents cannot follow. Rex Holloway, a child psychologist, suspects an alien origin and persuades the parents to take the toys away, but he cannot make sense of them, and the children secretly go on assembling an abstract machine, Emma directing and Scott building. A century earlier, the second box reached a little girl in England, who recited a verse she called 'the way out' to her 'Uncle Charles', Charles Dodgson, who promised to keep it exactly as she told it. Finding 'Jabberwocky' in Through the Looking-Glass, Scott and Emma read it as the time-space equation they need, and as their father reaches the room they vanish in a direction he cannot follow.",
+  "readings": "The SFE calls it 'the classic' among the Padgett stories, 'about educative toys' slipped from the future, and characterizes the Padgett work as 'ingenious and slickly written, often deploying offbeat Humour'. The French Wikipedia reads it as a story of children whose minds, conditioned by the toys, abandon Euclidean and Cartesian thinking for intuition, leaving their parents in a tragedy with no way out, and calls its use of Carroll's poem as a space-time code 'à la fois un tour de force littéraire et un hommage inattendu' to Carroll. The story sets the open, still-forming minds of children against fixed adult logic, viewing the children's escape with wonder and the parents' loss with quiet horror. Matthew Cheney (Strange Horizons, 2007) finds it 'awkward' today, with 'long passages of needless exposition', despite its 'canonized status' in the SFWA's Hall of Fame.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Kuttner, Henry\"", "url": "https://sf-encyclopedia.com/entry/kuttner_henry" },
+    { "label": "Wikipedia, Mimsy Were the Borogoves", "url": "https://en.wikipedia.org/wiki/Mimsy_Were_the_Borogoves" },
+    { "label": "Wikipédia (French), Tout smouales étaient les Borogoves", "url": "https://fr.wikipedia.org/wiki/Tout_smouales_%C3%A9taient_les_Borogoves", "note": "Plot, reading of the children's changed thinking, Vian's translation." },
+    { "label": "Matthew Cheney, \"And the Mome Raths Outgrabe\", Strange Horizons, 26 March 2007", "url": "https://strangehorizons.com/wordpress/non-fiction/columns/and-the-mome-raths-outgrabe/" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Through the Looking-Glass (Lewis Carroll, 1871)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "est à la fois un tour de force littéraire et un hommage inattendu au grand écrivain",
+      "source": { "label": "Wikipédia (French), Tout smouales étaient les Borogoves", "url": "https://fr.wikipedia.org/wiki/Tout_smouales_%C3%A9taient_les_Borogoves", "note": "Said of the story's use of Carroll's poem 'Jabberwocky' as its engine; the English Wikipedia notes that the title is a line of the poem from Through the Looking-Glass." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, magazine and byline agree in the SFE Kuttner entry and Wikipedia; sfadb gives the Retro Hugo. The corpus format (short-story) covers the novelette. Kuttner's dates (7 April 1915 to 3 February 1958) are from the SFE; Moore's (24 January 1911 to 4 April 1987) from Wikipedia, since the SFE Moore entry could not be fetched (rate limit). firstEdition is null: the story never had a book of its own (the 2007 Del Rey paperback The Last Mimzy is a collection titled after the film). Cover: no image of Astounding, February 1943 is on Commons (its Astounding categories skip 1943), and the English, French, Russian and Czech Wikipedia articles have no infobox image. The French television film (1970) and The Last Mimzy (2007) are adaptations, not recorded as leads."
+}

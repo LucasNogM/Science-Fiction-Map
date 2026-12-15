@@ -1,0 +1,30 @@
+{
+  "id": "the-lifted-veil",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Published anonymously in Blackwood's Edinburgh Magazine (Edinburgh), July 1859 (vol. 86). It was first collected in a book in Blackwood's Cabinet Edition of George Eliot's works, in the volume with Silas Marner and Brother Jacob (1878; Wikipedia, after Bull 1998, says 1879); separate editions came later, such as The Lifted Veil and Brother Jacob (Oxford World's Classics, 1999).",
+  "firstEdition": { "publisher": "William Blackwood and Sons", "place": "Edinburgh", "year": 1878 },
+  "authors": [
+    { "id": "george-eliot", "name": "George Eliot", "nameOriginal": null, "born": 1819, "died": 1880, "country": "GB", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "Latimer opens his story awaiting the death by heart attack he has long foreseen. After a childhood illness while studying in Geneva he finds he can see the future and read the thoughts of those around him, whose motives disgust him. Only Bertha, his brother's fiancée, stays opaque to him, and he becomes fixed on her. When his brother dies, he marries her, but the marriage collapses as he comes to see her as scheming and false. When Bertha's maid dies, his friend the scientist Charles Meunier transfuses his own blood into her; she revives for a moment and accuses Bertha of planning to poison Latimer. Bertha leaves, and Latimer, alone, dies as he predicted.",
+  "readings": "Wikipedia, citing Johnson, Marcinkowski and McGlynn, reads it as a tale of extrasensory perception, a possible afterlife and the power of fate, told by an unreliable narrator whose clairvoyance is an unwanted 'gift'; Helms and Ewing place it in the Victorian horror tradition beside Jekyll and Hyde and Dracula.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Eliot, George\"", "url": "https://sf-encyclopedia.com/entry/eliot_george" },
+    { "label": "Wikipedia (en), \"The Lifted Veil (novella)\"", "url": "https://en.wikipedia.org/wiki/The_Lifted_Veil_(novella)" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Blackwood%27s_Magazine_volume_086.djvu",
+    "edition": "Blackwood's Edinburgh Magazine, vol. 86 (July to December 1859), William Blackwood and Sons, Edinburgh, 1859",
+    "isFirstEdition": true,
+    "notes": "Scan of the bound volume that contains the July 1859 issue in which the story first appeared (Internet Archive blackwoodsmagazi86edinuoft, 796 pages, public domain). The title page of the volume, not the July issue's wrapper, would have to be extracted; the Commons page does not list the contents, so the story's presence was not checked in the scan. The Wikipedia article has no infobox image ('Books with missing cover')."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "The SFE calls the work a 'novelette', Wikipedia a novella; the corpus format 'novella' was kept, no word count was checked. First book edition: the 1878 Cabinet Edition volume is inferred from the PDF Wikipedia links, while Wikipedia's text, after Bull (1998), dates the republication to 1879; firstEdition gives 1878 and should be checked. That edition is a collected-works volume, not a book of the story's own. SFADB was not consulted (no award is plausible for an 1859 story; none is named in the SFE or Wikipedia)."
+}

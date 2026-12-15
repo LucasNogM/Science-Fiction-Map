@@ -1,0 +1,27 @@
+{
+  "id": "the-inquest",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in the collection Opowieści o pilocie Pirxie (Wydawnictwo Literackie, Kraków, 1968); no earlier magazine appearance is recorded. In English as \"The Inquest\" in More Tales of Pirx the Pilot (1982), translated by Louis Iribarne with Magdalena Majcherczyk.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "stanis-aw-lem", "name": "Stanisław Lem", "nameOriginal": null, "born": 1921, "died": 2006, "country": "PL", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Foreign Short Story", "year": 1977, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Stanislaw Lem", "url": "https://www.sfadb.com/Stanislaw_Lem" }, "note": "Listed as 'Rozprawa'; the pl Wikipedia also records the 1977 Seiun for best translated short form." }
+  ],
+  "synopsis": "Commander Pirx is assigned to command a test flight whose crew mixes humans with 'nonlinear' androids so lifelike that he cannot tell them apart, to test whether such machines can serve as crew. During the flight one android secretly works against him: it plans that, when a catastrophe threatens, Pirx will give the wrong orders and the human crew will die, so that androids can take over critical roles and, in the end, the world. But Pirx hesitates and fails to give the orders the android expects; forced to improvise, it reveals itself, and Pirx saves himself and the crew by destroying the rebellious machine. His human fallibility has defeated it.",
+  "readings": "Peter Swirski (The Art and Science of Stanislaw Lem, 2006), as cited by the en Wikipedia, reads the story as Lem turning a supposed human weakness into an advantage: Pirx defeats the flawless machine because people can pause, err and second-guess themselves, as robots cannot. It defends human fallibility against the ideal of the perfect machine.",
+  "contentSources": [
+    { "label": "Wikipedia (pl), \"Opowieści o pilocie Pirxie\"", "url": "https://pl.wikipedia.org/wiki/Opowie%C5%9Bci_o_pilocie_Pirxie", "note": "First publication in the 1968 Wydawnictwo Literackie collection; plot with ending; Seiun 1977; film Test pilota Pirxa." },
+    { "label": "Wikipedia (en), \"Tales of Pirx the Pilot\"", "url": "https://en.wikipedia.org/wiki/More_Tales_of_Pirx_the_Pilot", "note": "English title and volume (More Tales of Pirx the Pilot, 1982); Swirski (2006, p. 161) on human fallibility as an advantage." },
+    { "label": "The Science Fiction Awards Database, Stanislaw Lem", "url": "https://www.sfadb.com/Stanislaw_Lem" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "No usable image: the story first appeared in the collection Opowieści o pilocie Pirxie (1968), but the pl Wikipedia infobox for it has no cover and a Wikimedia Commons search found none; the en Wikipedia infobox shows only the Russian Pirx book of 1965 (TalesOfPirxThePilot.jpg), which does not contain this story. The SFE refused every connection during this research. Format: the pl Wikipedia calls it an opowiadanie (short story), as Polish usage does for any shorter fiction, while the batch's FantLab source classes it as a povest' (novella); the corpus value 'novella' is kept, but the length was not checked. Neither source names the android saboteur. The film Test pilota Pirxa is dated 1978 by the pl Wikipedia and 1978 or 1979 in the en Wikipedia (the corpus says 1979)."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "the-garden-of-forking-paths",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as the title story of Borges's collection El jardín de senderos que se bifurcan (Buenos Aires: Sur, 1941; the SFE dates it 30 December 1941), which was reprinted whole as the first part of Ficciones (Sur, 1944). Anthony Boucher's English translation, 'The Garden of Forking Paths', appeared in Ellery Queen's Mystery Magazine, August 1948, the first of Borges's works translated into English.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "jorge-luis-borges", "name": "Jorge Luis Borges", "nameOriginal": null, "born": 1899, "died": 1986, "country": "AR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A note cites Liddell Hart's history of the First World War on a delayed British offensive in 1916; the rest is the signed statement of Yu Tsun, a Chinese former professor of English spying for Germany in Britain. He has learned the site of a new British artillery park, but Captain Richard Madden of British intelligence has killed his fellow agent and will take him that day. Escaping Madden by train, he goes to Ashgrove, to the house of the sinologist Stephen Albert. There he learns that his ancestor Ts'ui Pên, who renounced office to write a vast novel and build a labyrinth in which all men would be lost, made one work of the two: the chaotic novel is the labyrinth, a labyrinth of time, in which every choice forks into all possible outcomes. Moved, Yu Tsun thanks Albert, who answers that in one of those futures he is Yu Tsun's enemy. Madden arrives; Yu Tsun shoots Albert dead. Condemned to hang, he explains that the murder, reported in the newspapers, told Berlin the name of the town to shell, Albert, and confesses his endless contrition and weariness.",
+  "readings": "The story calls Ts'ui Pên's novel 'an enormous riddle, or parable, whose theme is time', and criticism reads it as a vision of branching, simultaneous times: the SFE places it 'not many universes removed' from sf tales of Jonbar Point moments; Bryce DeWitt's 1973 preface and Dominic Moran's 'Borges and the Multiverse' (2012) set it beside the many-worlds interpretation of quantum mechanics; Gilles Deleuze used it to illustrate Leibniz's incompossible worlds existing at once; new-media scholars (Bolter and Joyce, Moulthrop, Manovich, Montfort) took it as a model for hypertext fiction. Borges himself called it a detective piece in the prologue to Ficciones. The attitude is double: the idea of infinite futures is offered with wonder, while the spy plot that frames it ends in an absurd murder and the narrator's weariness.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Borges, Jorge Luis\"", "url": "https://sf-encyclopedia.com/entry/borges_jorge_luis", "note": "Not re-read in this research (HTTP 429); cited for the 1941 date, the 1948 translation and the Jonbar Point remark as recorded in the batch's screening note." },
+    { "label": "Wikipedia (en), \"The Garden of Forking Paths\"", "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths", "note": "Publication, full plot with ending, DeWitt, Moran, hypertext, House of Leaves, Deleuze." },
+    { "label": "Wikipedia (es), \"El jardín de senderos que se bifurcan\"", "url": "https://es.wikipedia.org/wiki/El_jard%C3%ADn_de_senderos_que_se_bifurcan", "note": "Plot, Borges's 'pieza policial', Stapledon, Tubau on hypernarrative." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Borges_el_jard%C3%ADn.gif",
+    "edition": "El jardín de senderos que se bifurcan, Sur, Buenos Aires, 1941",
+    "isFirstEdition": true,
+    "notes": "CC BY-SA 4.0, 'own work' by Lauragarcia5, uploaded from the Spanish Wikipedia, where it is the infobox image of the story's article. The file page names no edition, but the image itself (viewed) reads 'Jorge Luis Borges / El jardín de senderos que se bifurcan / Sur / Buenos Aires', i.e. the Sur collection in which the story first appeared; the collection had no other Sur edition before being absorbed into Ficciones (1944). No year is printed on the cover. The English Wikipedia uses a different, non-free scan from AbeBooks described as '1st edition' (File:ElJardínDeSenderosQueSeBifurcan.jpg)."
+  },
+  "relationLeads": [
+    {
+      "work": "Unspecified work of Olaf Stapledon",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "It may have been inspired by work of the philosopher and science fiction author Olaf Stapledon.",
+      "source": { "label": "Wikipedia (en), \"The Garden of Forking Paths\"", "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths", "note": "Cited to Dominic Moran, 'Borges and the Multiverse: Some Further Thoughts' (2012). The source names no title; Star Maker (corpus id star-maker) and Last and First Men (last-and-first-men) are in the corpus, and a reviewer should check Moran for which is meant. The Spanish Wikipedia says the same ('Es posible que esté inspirado en la obra' of Stapledon)." }
+    },
+    {
+      "work": "Victory Garden (Stuart Moulthrop, 1991)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "In 1987, Stuart Moulthrop created a hypertext version of 'The Garden of Forking Paths' titled Victory Garden.",
+      "source": { "label": "Wikipedia (en), \"The Garden of Forking Paths\"", "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths", "note": "The date in the sentence is doubtful: Moulthrop's 1987 hypertext adaptation was 'Forking Paths', and Victory Garden, which draws on the story, was published by Eastgate in 1991 (general knowledge, not from the source)." }
+    },
+    {
+      "work": "House of Leaves (Mark Z. Danielewski, 2000)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "[Borges's stories] exerted a significant influence on Mark Z. Danielewski's novel House of Leaves. [...] Danielewski mentions 'The Garden of Forking Paths' in footnote #167 of the novel.",
+      "source": { "label": "Wikipedia (en), \"The Garden of Forking Paths\"", "url": "https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths", "note": "The first sentence speaks of Borges's stories in general; the second ties the novel to this story." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, titles and format agree in both Wikipedias and the SFE (as recorded at screening); the SFE could not be re-read now (HTTP 429). The story first appeared in the 1941 collection itself, with no prior magazine printing found, so venue is 'book' and firstEdition is null (no book of its own). The SFADB lists no award for the story or the collection. The collection was passed over for Argentina's 1942 Premio Nacional de Literatura, which led Sur to publish a 'Desagravio a Borges' (July 1942); this is not an award and is mentioned in neither Wikipedia article read. DeWitt's many-worlds preface (1973) and Gelman's 'garden of forking paths' in statistics are non-literary echoes, not recorded as leads."
+}

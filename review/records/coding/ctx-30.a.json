@@ -1,0 +1,192 @@
+{
+  "coder": "ctx-30 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-kraken-wakes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "The invaders melt the polar ice and drown the coasts: a climate change caused by a non-human agent. natural-catastrophe covers disasters 'from nature or the cosmos' and climate-change only human-caused change, so neither fits; widen one of them (or the scope of alien-invasion) to cover environmental catastrophes engineered by aliens."
+      ],
+      "notes": "Mode develops: the invasion is never seen and proceeds by remaking the ocean and the climate rather than by open war. Horizon +1 follows the British ending (ultrasonic weapon, reconstruction); the cut US edition Out of the Deeps has a different ending. Bocker's ignored warnings put public trust in expertise at the centre (collective-response)."
+    },
+    {
+      "id": "its-a-good-life",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Anthony's powers are godlike and unexplained, close to the supernatural; kept as horror on the boundary because the SFE files them under Psi Powers (the malignant superchild). Thought policing of the townspeople ('think only happy thoughts') is the central question; state-power only as an allegory of tyranny, hence 1."
+    },
+    {
+      "id": "the-nine-billion-names-of-god",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "conventional" },
+        { "code": "deep-time", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "A computer with no mind behind it (here the rented Mark V that prints the names) has no specific code: artificial-intelligence excludes 'automation with no mind behind it' without saying where it goes, so extraordinary-invention is used as the last resort. A code for computing and automation, or an explicit pointer in the exclusion, would settle it."
+      ],
+      "notes": "Boundary other: the only scientific device is the computer, while the ending vindicates a religious premise (the stars going out), neither magic nor science. deep-time is used for the end of the universe and judged satirizes because the apocalypse arrives as a calm ironic punchline. Horizon between -2 (the universe literally ends) and -1 (presented without despair, as fulfilment); the conservative -1."
+    },
+    {
+      "id": "solar-lottery",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The society built on minimax game theory and a lottery for the Quizmaster and his assassin is the novum; mind-uploading covers the android Pellig with minds rotated through it, psi-powers the telepathic guards. Society -1 rather than -2: distorted and satirized (Boucher), not totalizing. Horizon 0: the sources do not say how the Preston expedition to the Flame Disc ends, and Benteley's rise comes from Cartwright rigging the lottery, an ending Silverberg reads as cynical."
+    },
+    {
+      "id": "the-star-clarke",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The supernova that destroyed an alien civilization is the main novum (develops: dated to the Star of Bethlehem); the vault the dead people left is a relic of a vanished civilization. Novum -1 rather than alarm: the catastrophe is distant and long past, felt as grief. Horizon -1, though 0 is defensible because the priest's question is left unanswered."
+    },
+    {
+      "id": "the-door-into-summer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "time-travel covers both the cold sleep and the Boulder time machine, joined in a closed loop. Novum between +1 and +2: technology is a promise throughout, but cold sleep is also the weapon used against Dan; the conservative +1. love-desire records the romance with Ricky, which Nicoll reads as grooming."
+    },
+    {
+      "id": "the-black-cloud",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The intelligent interstellar cloud could be judged originates; develops is the conservative choice. Novum 0 balances wonder at a superior, benevolent mind against the lethal climate disaster and the scientists killed by its knowledge. Horizon between 0 and +1 (the cloud leaves, a tape could reopen contact, but millions have died); the conservative 0."
+    },
+    {
+      "id": "alas-babylon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops for the domestic, small-town realism of the nuclear aftermath, which made it the template of the American post-nuclear survival novel. Horizon +1 from the SFE's 'guarded hopefulness': the town survives and chooses to stay, though most Americans are dead."
+    },
+    {
+      "id": "rogue-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Matter transmission (teleportation by scanning and duplication) has no code; mind-uploading is used because the transmitter makes copies of a person in new bodies. A teleportation code, or a mention of duplication by matter transmitter under mind-uploading, would make this explicit."
+      ],
+      "notes": "The SFE sees two readings, the alien-maze puzzle and the doppelganger conundrum, with neither dominating, hence two develops codes and two central questions. Novum 0 rather than -1: the transmitter is a tool whose cost is the copies' deaths, not an alarm. Horizon 0: the copies are stranded, the end open."
+    },
+    {
+      "id": "the-stainless-steel-rat",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Comic adventure: the far-future interstellar setting is a backdrop, used conventionally rather than satirized. justice-vengeance records the thief turned policeman, the Corps of reformed criminals and Jim's selective morality (he steals but will not kill, unlike Angelina). The sources do not describe the society beyond the Corps, so society is 0; the cheerful ending gives horizon +1."
+    }
+  ]
+}

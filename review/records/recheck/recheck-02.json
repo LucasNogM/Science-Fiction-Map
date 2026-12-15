@@ -1,0 +1,119 @@
+{
+  "list": "recheck-02",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "utopia",
+      "changed": false,
+      "reason": "None of the changes applies beyond what is already coded: the book invents no institution of science, the widened good-society is already at 3, and its self-undercutting names and vouching letters ask whether the ideal is serious rather than whether the traveller's account can be believed, so reality-illusion is not added to a record already at six questions."
+    },
+    {
+      "id": "paginas-da-historia-do-brasil",
+      "changed": false,
+      "reason": "The sleep induced by a Russian medium that carries Pedro II to 2000 is already coded time-travel, as the clarification confirms, the satire of the monarchy stays with state-power and good-society, and the judgement of the nation's course is carried by history-civilization and technology-progress, so the light sources give no ground to add nation-nationalism to a record already at six questions."
+    },
+    {
+      "id": "the-island-of-doctor-moreau",
+      "changed": true,
+      "novum": [
+        { "code": "biological-alteration", "mode": "originates", "description": { "en": "On his Pacific island the physiologist Dr Moreau surgically reshapes animals, a puma among them, into human form, giving the Beast Folk speech and a Law to chant, though his creatures always begin to revert." } }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3, "note": { "en": "Moreau, driven from London by a vivisection scandal, tells Prendick that pain means nothing to him, and pursues his experiments through the puma's screams under the knife without regard for the suffering they cause." } },
+        { "code": "personhood", "weight": 3, "note": { "en": "The Beast Folk speak, keep a Law and chant 'Are we not men?', and Prendick must decide what they are, shooting the Leopard Man to spare him the House of Pain." } },
+        { "code": "religion-faith", "weight": 2, "note": { "en": "The Beast Folk recite a Law whose Sayer serves them as 'governor and priest' and dread Moreau's House of Pain, and Wells called the book 'a theological grotesque' and 'an exercise in youthful blasphemy'." } },
+        { "code": "human-nature", "weight": 2, "note": { "en": "The Law the Beast Folk chant against their own instincts proves a thin veneer of civilization, and Prendick, back in England, sees the same beast held in check in the people around him, turning the novel's question on humanity's own nature." } },
+        { "code": "evolution-transcendence", "weight": 1, "note": { "en": "The Beast Folk revert to animals after Moreau's death, and Prendick returns to England fearing that people will revert too, a picture of the late-Victorian fear of degeneration in the light of Darwin." } },
+        { "code": "colonialism-empire", "weight": 1, "note": { "en": "An English scientist rules subject creatures on a Pacific island by law and fear, and the SFE links the book to the Imperial Gothic, noting that Wells shared Stevenson's 'revulsion against Imperialism'." } }
+      ],
+      "reason": "Added human-nature at 2 for the beast beneath humanity that Prendick comes to see, which personhood (who counts as a person, kept for the Beast Folk) no longer covers; to stay within six questions, dropped empathy (1), the weakest entry, whose ground, Moreau's indifference to pain, is already carried by scientific-responsibility. Evolution-transcendence stays at 1, its degeneration reading now inside the widened code; organized-science is not added, since Moreau's programme is the single element already coded biological-alteration."
+    },
+    {
+      "id": "the-bedbug",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes", "description": { "en": "In 1979 a clean, rational Earth Federation votes to resurrect a frozen man, falls ill from the habits he brings, from beer to foxtrots, and puts him on show at the zoo beside a bedbug as parasites of the past, a 'dull, virtuous, overclean future' the play mocks along with the present." } },
+        { "code": "time-travel", "mode": "conventional", "description": { "en": "Frozen for fifty years in a flooded cellar after the fire at his 'red wedding', Prisypkin is thawed out alive in 1979 at the Institute of Human Resurrection, together with a bedbug, a sleeper carried from the NEP into a future that takes him for a relic of the past." } }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "reason": "Replaced artificial-life with time-travel (conventional): Prisypkin is not created or revived from death but preserved in ice and thawed fifty years on, the suspended animation that carries a sleeper into the future which the clarified time-travel now covers, and 'resurrection' is only the play's word for it (rule 2). Media-consumerism, widened to philistinism, now fits the play's main target exactly but stays at 2, the lower of two plausible weights."
+    },
+    {
+      "id": "tlon-uqbar-orbis-tertius",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops", "description": { "en": "Tlön is an invented planet whose people take Berkeley's idealism as common sense: they deny that objects persist when unperceived, speak languages without nouns, leave their books unsigned and find lost things duplicated as hrönir." } },
+        { "code": "simulated-reality", "mode": "develops", "description": { "en": "The encyclopaedia of Tlön, written by a seventeenth-century secret society and widened by the millionaire Ezra Buckley into a whole planet, leaks into the real world through impossible objects and, once its forty volumes are published, replaces the world's history, languages and sciences." } }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3, "note": { "en": "On Tlön things exist only while perceived and lost objects are duplicated as hrönir, and in the postscript Tlönian objects, a vibrating compass and a small, impossibly heavy cone, turn up in the narrator's own world." } },
+        { "code": "art-culture", "weight": 3, "note": { "en": "Told as an essay about an encyclopaedia article and a lost volume, with real writers such as Bioy Casares among its characters, the story makes a book the maker of a world, and on Tlön books go unsigned, as the work of a single timeless author." } },
+        { "code": "language-communication", "weight": 2, "note": { "en": "Tlön's languages have no nouns and say 'the moon rose above the water' with impersonal verbs or heaps of adjectives, so the planet's idealism is built into its grammar, and in the postscript the world takes up those languages." } },
+        { "code": "freedom-control", "weight": 2, "note": { "en": "In the postscript the world, which a decade earlier had yielded to dialectical materialism, antisemitism and Nazism, yields to Tlön's orderly system, its schools teaching Tlön's language and history in place of their own, and the narrator foresees the world becoming Tlön." } },
+        { "code": "identity", "weight": 1, "note": { "en": "Tlön's philosophy denies the continuity of the individual self, and the doctrine that prevails there holds that there is but a single subject." } }
+      ],
+      "reason": "Replaced state-power (1) with freedom-control at 2: no state exercises power in the story, and the world's surrender to Tlön's orderly system, set beside dialectical materialism, antisemitism and Nazism, is the totalizing ideology reordering how people see the world that the widened freedom-control now covers; it rises to 2 because the record's tension and extrapolation rest on that surrender. Tlön stays under alternative-society rather than the widened alien-worlds, since it is explored for its philosophy, not its species and ecology."
+    },
+    {
+      "id": "aniara",
+      "changed": false,
+      "reason": "No new or widened code applies: the passengers' slide into cults, pleasure and harsh authority is coded as alienation and religion-faith, and criticism reads the poem as an epic of extinction and despair rather than a verdict on human nature (the Mima destroys herself in despair at accumulated destruction, per Wikipedia, fetched), so human-nature is not added."
+    },
+    {
+      "id": "the-man-in-the-high-castle",
+      "changed": false,
+      "reason": "The widened reality-illusion (forgeries, false identities) is already coded at 3 and the Nazi state at state-power 1, the Americans' place under Japanese rule belongs to colonialism-empire, which nation-nationalism excludes, and no other new code is engaged in a record already at six questions."
+    },
+    {
+      "id": "the-left-hand-of-darkness",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops", "description": { "en": "The cultures of Gethen, the capricious kingdom of Karhide and the bureaucratic Commensality of Orgoreyn, are built by people without fixed sexes or gender roles, in a world that has never known war." } },
+        { "code": "alien-contact", "mode": "develops", "description": { "en": "Genly Ai, the lone envoy of the Ekumen, a league of eighty-three worlds, has come to invite Gethen to join it, and must first convince its people that he and the Ekumen are real." } },
+        { "code": "biological-alteration", "mode": "develops", "description": { "en": "Gethenians, probably descended from an ancient Hainish experiment, are ambisexual: neuter for most of each month, they become male or female only in kemmer, so the same person may father some children and bear others." } }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3, "note": { "en": "The ambisexual Gethenians let the novel ask what remains of a person and a society once fixed sex is removed, while Genly struggles to see them as neither men nor women." } },
+        { "code": "otherness", "weight": 3, "note": { "en": "Genly's distrust of Estraven, and his slow recognition of him as a friend, form the core of the novel." } },
+        { "code": "state-power", "weight": 2, "note": { "en": "Karhide's unstable king and Orgoreyn's bureaucracy, secret police and labour camp show two kinds of state power, one capricious and one systematic." } },
+        { "code": "empathy", "weight": 2, "note": { "en": "On the long trek across the northern ice, Genly and Estraven learn to trust each other and to share mindspeech, a bond that tests how far one can feel for the alien." } },
+        { "code": "religion-faith", "weight": 2, "note": { "en": "The Handdara, with its Foretellers and its cultivated not-knowing, and the Yomesh cult of Orgoreyn are explored through rituals and chapters of myth." } },
+        { "code": "nation-nationalism", "weight": 2, "note": { "en": "Tibe stirs Karhide's patriotism over the disputed Sinoth Valley to make it a nation fit for Gethen's first war, Estraven is exiled as a traitor for yielding there, and on the ice he asks whether love of one's country is anything but hate of one's uncountry." } }
+      ],
+      "reason": "Added nation-nationalism at 2: the rivalry of Karhide and Orgoreyn over the Sinoth Valley, Tibe's use of patriotism and fear to turn Karhide into a nation that could wage war, and Estraven's exile and his reflections on patriotism are a developed thread of the political plot, beyond the structure of the two states coded as state-power. To stay within six questions, dropped survival (1), the weakest entry, since the ice crossing serves the novel's bond between Genly and Estraven more than a question of staying alive."
+    },
+    {
+      "id": "the-hitchhikers-guide-to-the-galaxy",
+      "changed": true,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "satirizes", "description": { "en": "The galaxy Arthur is thrown into is one civilization whose bureaucracy is run by the callous Vogons, whose President, Zaphod Beeblebrox, holds a post with no power that exists to attract attention so no one wonders who is really in charge, and whose knowledge is gathered in the Hitchhiker's Guide, an electronic reference to every world." } },
+        { "code": "artificial-intelligence", "mode": "satirizes", "description": { "en": "Hyperintelligent beings built the supercomputer Deep Thought to find the Answer to Life, the Universe and Everything, and it answered 42; the Earth itself turns out to have been a greater computer, built on Magrathea to work out the Question and destroyed five minutes before it finished." } },
+        { "code": "space-travel", "mode": "satirizes", "description": { "en": "Arthur and Ford leave Earth by hitching a ride on a Vogon ship, and after being thrown out of an airlock they are saved by the stolen Heart of Gold, whose Infinite Improbability Drive crosses space instantly and produces absurd coincidences, one of which is their rescue." } }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3, "note": { "en": "Deep Thought's Answer to the Ultimate Question of Life, the Universe and Everything is 42, and the Earth, revealed as the computer built to find the Question, is destroyed five minutes before it finishes, so the hope of meaning is the book's running joke." } },
+        { "code": "technology-progress", "weight": 2, "note": { "en": "Advanced technology is shown as absurd rather than progressive: Deep Thought gives a meaningless answer, the Heart of Gold runs on improbability, the depressed robot Marvin talks a police ship into suicide, and the Guide pours scorn on the Sirius Cybernetics Corporation." } },
+        { "code": "state-power", "weight": 2, "note": { "en": "The Vogons, who run the galactic bureaucracy, destroy Earth for a hyperspace route, and the President of the Galaxy holds a post without power whose task is to draw attention, a satire of administrative indifference more than of tyranny." } },
+        { "code": "displacement-exile", "weight": 1, "note": { "en": "On the same day Arthur loses his house to a bypass and his planet to a hyperspace route, becoming a refugee from a world that no longer exists, while Ford, an alien researcher for the Guide, has spent fifteen years on Earth posing as an out-of-work actor from Guildford." } },
+        { "code": "language-communication", "weight": 1, "note": { "en": "The Babel fish Ford puts in Arthur's ear lets him understand any language at once, a device the Guide says has caused more and bloodier wars than anything else, and the Vogons use their poetry as a form of torture." } }
+      ],
+      "reason": "Reweighted state-power from 1 to 2: the code now includes bureaucracy and administrative indifference to individuals, which its own note names as the target, and that satire, from the council's bypass to the Vogon demolition and the powerless President, is the causal core of the record's extrapolation. No new code is added; the book's jokes at human pride sit within cosmic-meaning."
+    },
+    {
+      "id": "perdido-street-station",
+      "changed": false,
+      "reason": "Bas-Lag was already coded alien-worlds, which the widening to invented secondary worlds confirms, the Construct Council is a single machine mind rather than a collective one, and New Crobuzon's architecture serves the state-power already at 3 rather than a question of the good society, so no code changes in a record already at six questions."
+    },
+    {
+      "id": "death-of-the-author",
+      "changed": false,
+      "reason": "None of the new codes is engaged: Zelu's disability, family and diaspora identity are already coded with embodiment, family-reproduction, identity and displacement-exile, her paraplegia since twelve is a fact of her adult life rather than a coming-of-age question, and Ankara and Ijele share a body as two minds who become friends, not one merged awareness, so collective-minds does not apply."
+    }
+  ]
+}

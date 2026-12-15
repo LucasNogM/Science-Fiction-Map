@@ -1,0 +1,185 @@
+{
+  "coder": "ctx-46 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "mosquito",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Nishimara's mosquitoes bred into biological weapons and tested on a human (Tanlin) are the novum: genetic-engineering for the breeding, future-war for the weapon. The sf is Ghanada's tall tale told inside a realist boarding-house frame, so boundary frame-narrative is a possible reading; kept in because the tale is the bulk of the story and the frame is the series' convention (reality-illusion 2 for the braggart's credibility). Horizon +1: the threat to humankind ends with one slap, at the cost of Tanlin and Nishimara."
+    },
+    {
+      "id": "the-twelfth-manu",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The research file has no plot; coded only from a search summary of Maity's abstract (SFS 43.3, 2016): a post-apocalyptic dystopia built on Puranic cosmology (the cycle of Manus), dealing with nuclear catastrophe, communal strife and whether humankind can go on as a species, whose irony unsettles history and heroic agency. The ending is unknown, so horizon stays 0; society -1 rather than -2 because the dystopia is known only by that label; mode develops for post-collapse because the after-the-fall is recast through the Puranic cycle of renewal, a reading the full text should confirm. A reviewer should check the plot against Maity's article or Tutun Mukherjee's translation."
+    },
+    {
+      "id": "the-apollo-centennial",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alternative-society", "mode": "develops" }],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "language-communication is defined by how language shapes thought and whether minds can communicate; it does not name language politics (a state suppressing regional or minority languages, the mother tongue as belonging), which is what this story is about. Widening its definition to include language policy and linguistic identity would fit such works."
+      ],
+      "notes": "A 2069 Philippines still under the Marcos-era New Society, a stagnant police state left behind by a high-tech world: mode develops, as it turns the future-dystopia frame into a dystopia of stagnation (inequality-class 2 for unequal access to the future). Horizon -1: the closing rush of pride and love in Kapampangan pushes back the dread for one family, but the regime and the stagnation remain."
+    },
+    {
+      "id": "peter-wilkins",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The flying Glumms and Gawrys, a hidden people of the far south whose flight rests on a bodily membrane (the graundee), are coded terrestrial-intelligence, mode develops for giving their flight a physiological basis; biological-alteration ('humans whose biology differs from ours') is the other reading. Slavery, which Wilkins argues against and helps end, is coded under inequality-class (no code names slavery). Society 0 because Nosmnbdsgrutt mirrors English customs and its injustice is reformed; horizon 0 because the reform is set against the deaths of Youwarkee and of Wilkins on landing at Plymouth."
+    },
+    {
+      "id": "the-narrative-of-arthur-gordon-pym",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [{ "code": "unexplored-earth", "mode": "develops" }],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "race-racism", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with boundary other: a realist sea narrative and hoax whose speculative element, the warm Antarctic sea, Tsalal and the white figure, comes only in the last part and stays unexplained (weird is a possible kind, given the Lovecraft continuation). Mode develops: the polar lost land predates it, but Poe's enigmatic Antarctic is the form Verne, Dake and Lovecraft took up. Novum -1 for the menace of Tsalal and the shrouded figure, though Silverman reads the figure as between destruction and protection; horizon 0 as the narrative breaks off. Not marked ambivalent: the indeterminacy is of the ending, not a sustained pair of stances."
+    },
+    {
+      "id": "the-steam-man-of-the-prairies",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "robots-androids", "mode": "originates" }],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode originates: the SFE calls it the tale that instigated dime-novel sf and the Edisonade, and the Frank Reade series began as its imitation, so it gave the boy inventor's steam-driven man the form the genre took up (a steam-man patent of 1868 preceded it, but not in fiction of this reach). colonialism-empire and race-racism record the frontier conquest the work endorses, the machine used to subdue 'hostile Indians'. Horizon +1 rather than +2: the party escapes rich and Johnny plans a better steam man, but the outlook is an adventure's, not a world's."
+    },
+    {
+      "id": "the-star-wells",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "natural-catastrophe", "mode": "originates" }],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode originates on the reception (Wikipedia credits it with beginning the sub-genre of a body striking or nearly striking the Earth, followed by When Worlds Collide and Lucifer's Hammer); comet-ending tales by Poe (1839) and Flammarion (1894) precede it, so develops is the alternative. cosmic-meaning is central through the Martian astronomers' closing view of how little the Earth suffered; collective-response 2 for the reassuring scientists against the one mathematician's warning. Horizon +1: millions die, but survivors resettle toward the poles of a changed world."
+    },
+    {
+      "id": "the-purple-cloud",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The poison cloud that kills every person and animal is the catastrophe, and Jeffson's wandering of the emptied world the after-the-fall; both develop the Last Man tradition of Grainville and Mary Shelley. human-nature is central through his slide into megalomania, burning cities and building a golden palace, and his struggle between love and the wish to let humankind end; evolution-transcendence for the novel's Victorian biology and racial decline. Horizon +1: the ending is hopeful, the pair expecting to begin humanity again, at the cost of a dead world."
+    },
+    {
+      "id": "the-land-ironclads",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "future-war", "mode": "originates" }],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode originates: the steam-driven armoured land ironclads crossing trenches gave mechanised armoured warfare the form later read as the tank's prophecy (the SFE's 'three of his most famous' stories); armoured land machines in Robida's war fiction precede it, so develops is the alternative. The story sets the outdoor men's martial virtue against the townsmen engineers' technical intelligence, which wins (technology-progress central); nation-nationalism 1 for the Boer War reading, human-nature 1 for the closing judgement that the engineers are 'not altogether degraded below the level of a man'. Stance neutral: the machines are shown as decisive with grudging irony, neither promise nor alarm, and the outcome is one battle."
+    },
+    {
+      "id": "the-war-in-the-air",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "originates" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode originates: the SFE says Wells expanded the Battle of Dorking invasion story into global aerial war so that later invasion tales assumed bombing from the air, the form the genre took up (earlier air-war fiction such as Griffith's makes develops the alternative). The war splinters, credit collapses, the Purple Death follows and civilisation falls, hence post-collapse; race-racism 1 for the Yellow Peril framing of the East Asian fleet, human-nature 1 for Bert's course from jingoism to revulsion to brutality. Horizon -1 rather than -2: civilisation does not recover, but Bert survives, marries and lives on in a barbarous England."
+    }
+  ]
+}

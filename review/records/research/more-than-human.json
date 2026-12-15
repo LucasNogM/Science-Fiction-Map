@@ -1,0 +1,50 @@
+{
+  "id": "more-than-human",
+  "identity": {
+    "checked": ["year", "authors", "titles.main"],
+    "corrections": [
+      {
+        "field": "format",
+        "corpus": "novel",
+        "found": "fix-up",
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Sturgeon, Theodore\"", "url": "https://sf-encyclopedia.com/entry/sturgeon_theodore", "note": "The SFE bibliography and its 'Superman' entry call it a 'fixup 1953' ('early version October 1952 Galaxy as \"Baby Is Three\": plus two new sections'); Wikipedia's infobox gives the genre as 'fix-up novel'. Only the middle part had been published before, so 'novel' may still be the better code: a reviewer's call." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published by Farrar, Straus and Young, New York, on 16 November 1953 (hardcover, cover by Richard Powers), with a Ballantine paperback at the same time and a Gollancz edition in London. Its middle part, 'Baby Is Three', had appeared as a novella in Galaxy, October 1952; the two framing parts, 'The Fabulous Idiot' and 'Morality', were new.",
+  "firstEdition": { "publisher": "Farrar, Straus and Young", "place": "New York", "year": 1953 },
+  "authors": [
+    { "id": "theodore-sturgeon", "name": "Theodore Sturgeon", "nameOriginal": null, "born": 1918, "died": 1985, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "International Fantasy Award", "category": "Fiction", "year": 1954, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Theodore Sturgeon", "url": "https://www.sfadb.com/Theodore_Sturgeon" } },
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Theodore Sturgeon", "url": "https://www.sfadb.com/Theodore_Sturgeon" }, "note": "The 1954 Retro Hugo, presented in 2004." }
+  ],
+  "synopsis": "Lone, a homeless idiot who can compel others with his mind, forms a telepathic bond with Evelyn Kew, a girl kept from the world by her fanatical father, who kills her and then himself. Taken in by the farmer Prodd and his wife, Lone learns to speak; leaving them, he gathers runaway children with odd gifts: the telekinetic Janie, the teleporting twins Bonnie and Beanie, and the Prodds' infant, Baby, whose mind works like a computer. Together they 'blesh' into a single organism, Homo gestalt, with Lone as its head, and Baby helps him build an antigravity device for Prodd's truck. In 'Baby Is Three' the orphan Gerry, head of the gestalt since Lone's death, tells a psychiatrist how he killed Alicia Kew, who had sheltered the children, because her care was dissolving the group, and then erases the doctor's memory. In 'Morality' Janie nurses Hip Barrows, an engineer whom Gerry drove into breakdown and amnesia after he traced the antigravity device. Restored, Hip faces Gerry with an ethical code he has built in his mind; Gerry feels shame for the first time, Hip joins the gestalt as its conscience, and older gestalts, who have long guided humanity in secret, welcome them as their kind.",
+  "readings": "The SFE calls it Sturgeon's most famous single title: six 'deficient' humans merge into a 'Psi-Powered gestalt' and conclude that they are a new species, Homo gestalt, joining the hidden minds that have steered humanity. Its storyline is 'complicated but episodic', its psychology mechanical at times, yet it 'transcends these genuine problems' to end in a 'powerful paean to human Evolution'. The SFE's 'Superman' entry ranks it with Clarke's Childhood's End among the classic transcendental-superman novels, but where Clarke's children dissolve into a cosmic mind, Sturgeon's outcasts find a community of their own. Aldiss and Wingrove read it as his 'greatest statement of one of his obsessive themes, loneliness'; Boucher and McComas saw it as proof that sf could belong to mainstream literature. Its attitude is hopeful: the next step in evolution is a union of the lonely, completed by a moral sense.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sturgeon, Theodore\"", "url": "https://sf-encyclopedia.com/entry/sturgeon_theodore" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Superman\"", "url": "https://sf-encyclopedia.com/entry/superman" },
+    { "label": "Wikipedia, More Than Human", "url": "https://en.wikipedia.org/wiki/More_Than_Human" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:More_Than_Human.jpg",
+    "edition": "Farrar, Straus and Young, New York, 1953 (cover art by Richard M. Powers)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 264 x 387 px), labelled '1st edition', source ISFDB; the file page does not say whether it shows the Farrar, Straus and Young hardcover or the simultaneous Ballantine paperback, both with Powers art. Not on Commons. Commons does hold File:Galaxy 195210.jpg, the October 1952 Galaxy issue in which 'Baby Is Three' first appeared, but the cover rule for a book asks for the first book edition. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Baby Is Three (Theodore Sturgeon, 1952)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "a revision and expansion of his 1952 novella Baby Is Three",
+      "source": { "label": "Wikipedia, More Than Human", "url": "https://en.wikipedia.org/wiki/More_Than_Human", "note": "The SFE: 'early version October 1952 Galaxy as \"Baby Is Three\": plus two new sections'. The novella forms the novel's middle part." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE (New York: Farrar, Straus and Young, 1953) and Wikipedia (16 November 1953). The sfadb lists the International Fantasy Award entry with both Farrar, Straus and Young and Gollancz. The 2000 Locus Award place of the collection Baby Is Three (Complete Stories volume VI) belongs to that collection, not to this work, and is left out. The SFE's 'Superman' entry sets the novel beside Childhood's End (corpus id childhoods-end) as a classic transcendental-superman novel, a comparison, not a stated relation, so it is not recorded as a lead."
+}

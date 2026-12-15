@@ -1,0 +1,47 @@
+{
+  "id": "nicolas-eymerich-inquisitore",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Winner of the 1993 Premio Urania for an unpublished novel, it was first published in 1994 by Arnoldo Mondadori Editore, Milan, as no. 1241 of the numbered paperback series Urania, under the title Nicholas Eymerich, inquisitore. French translation Nicolas Eymerich, inquisiteur (Payot & Rivages, 1998); Brazilian edition O Inquisidor (Conrad, 2006).",
+  "firstEdition": { "publisher": "Arnoldo Mondadori Editore (Urania no. 1241)", "place": "Milan", "year": 1994 },
+  "authors": [
+    { "id": "valerio-evangelisti", "name": "Valerio Evangelisti", "nameOriginal": null, "born": 1952, "died": 2022, "country": "IT", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Premio Urania", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "Wikipedia (it), Nicolas Eymerich, inquisitore; Wikipedia (it), Valerio Evangelisti", "url": "https://it.wikipedia.org/wiki/Nicolas_Eymerich,_inquisitore" }, "note": "A prize for an unpublished manuscript, which wins publication in Urania; awarded in 1993, the book appeared in 1994." },
+    { "award": "Prix Tour Eiffel de science-fiction", "category": "Novel", "year": 1998, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Valerio Evangelisti", "url": "https://www.sfadb.com/Valerio_Evangelisti" }, "note": "The French Wikipedia list of winners gives 1998: Valerio Evangelisti for 'Nicolas Eymerich, inquisiteur' and 'Les Chaînes d'Eymerich' (Payot & Rivages), shared by the first two volumes; sfadb gives no category. The Italian Wikipedia article on Evangelisti dates the Tour Eiffel 1999, apparently swapping it with the Grand Prix de l'Imaginaire." },
+    { "award": "Grand Prix de l'Imaginaire", "category": "Translated Novel (Roman étranger)", "year": 1999, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Valerio Evangelisti", "url": "https://www.sfadb.com/Valerio_Evangelisti" } }
+  ],
+  "synopsis": "Three interwoven strands. Around 1352 the Dominican friar Nicolas Eymerich, newly appointed Inquisitor General of the Kingdom of Aragon, works to have his appointment confirmed while investigating a neopagan sect devoted to Diana that has infiltrated the court at Saragossa; modelled on the cult of Diana at Aricia as Frazer describes it, it follows the rule of the Rex Nemorensis, whose priest takes office by killing his predecessor. In the early twenty-first century the young physicist Marcus Frullifer develops a theory of 'psytrons', particles carrying thought across time and space, which would explain paranormal phenomena and allow interstellar travel. About two centuries later the starship Malpertuis, driven by psychic forces built on Frullifer's discoveries, travels toward a forgotten planet at the edge of the galaxy where the goddess Diana still manifests herself, banished like the old gods as belief in them faded. The strands converge: Frullifer's theory makes the voyage possible, and its end coincides with Eymerich's destruction of the pagan sect, because the starship's journey through space is also a journey back in time.",
+  "readings": "Italian sources present the novel as the start of the most commercially successful Italian sf: the Italian Wikipedia history calls Evangelisti 'l'autore italiano di fantascienza di maggiore successo', reaching far beyond genre readers, with a cycle 'in continua contaminazione tra fantascienza e gotico, romanzo storico e horror'. Eymerich is 'crudele, inflessibile, altero, tormentato', ruthless for the Church but highly intelligent, and the future strands are 'volutamente rappresentato in modo distopico con toni oscuri, fondamentalisti e disumani'; the English Wikipedia calls the atmospheres dark, nightmarish, haunting. The reviewer Lujayne M. (Scifi-Universe) found the medieval strand gripping and the psytron science obscure. The outlook is dark and ambivalent: a repellent, brilliant inquisitor saves the order he serves, and science reaches the sacred without dispelling it.",
+  "contentSources": [
+    { "label": "Wikipedia (it), Nicolas Eymerich, inquisitore", "url": "https://it.wikipedia.org/wiki/Nicolas_Eymerich,_inquisitore" },
+    { "label": "Wikipedia (it), Storia della fantascienza italiana", "url": "https://it.wikipedia.org/wiki/Storia_della_fantascienza_italiana" },
+    { "label": "Wikipedia (it), Valerio Evangelisti", "url": "https://it.wikipedia.org/wiki/Valerio_Evangelisti" },
+    { "label": "Lujayne M., critique of Nicolas Eymerich, inquisiteur, Scifi-Universe (2006)", "url": "https://www.scifi-universe.com/critiques/2230/nicolas-eymerich-inquisiteur" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Malpertuis (Jean Ray, 1943)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "da cui prende nome l'astronave del romanzo di Evangelisti",
+      "source": { "label": "Wikipedia (it), Nicolas Eymerich, inquisitore", "url": "https://it.wikipedia.org/wiki/Nicolas_Eymerich,_inquisitore", "note": "The article adds that the novel takes up Ray's premise of gods who live only while believed in and are banished, moving their exile from an island off Attica to a remote planet at the edge of the galaxy. Year of Malpertuis from general knowledge; the article cites a 1966 edition." }
+    },
+    {
+      "work": "The Golden Bough (James George Frazer, 1890)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "così come viene descritto da James George Frazer",
+      "source": { "label": "Wikipedia (it), Nicolas Eymerich, inquisitore", "url": "https://it.wikipedia.org/wiki/Nicolas_Eymerich,_inquisitore", "note": "The sentence says the sect is inspired by the cult of Diana at Aricia and its Rex Nemorensis as described by Frazer in Il ramo d'oro; a non-fiction source. Year of first edition from general knowledge." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1994, author, title and novel format agree in the Italian, English and French Wikipedias and sfadb. Title spelling: the Urania edition and sfadb spell it 'Nicholas Eymerich' while the usual title is 'Nicolas Eymerich, inquisitore'. No English translation or English title. Venue: Urania is a numbered periodical paperback series of complete novels sold at newsstands (the English Wikipedia calls it 'Italy's leading sci-fi magazine'); recorded as a book with Urania no. 1241 as the first edition; a reviewer may prefer venue 'magazine' or 'other' (the Perry Rhodan issue in the same batch is recorded as 'other'). Place Milan for Mondadori from general knowledge; the Italian Wikipedia gives no place. Author: born Bologna 20 June 1952, died Bologna 18 April 2022 (English and Italian Wikipedias). No SFE entry for Evangelisti was found (sf-encyclopedia.com/entry/evangelisti_valerio returned 404), and the SFE 'Italy' entry could not be read (HTTP 429). The synopsis rests on the Italian Wikipedia article and the Italian Wikipedia entry on the cycle; the detailed fate of the sect and the Malpertuis crew is not given there. Cover: no image of Urania 1241 on Commons (search 'Eymerich Evangelisti') and none in the Italian or French Wikipedia infobox. Not recorded as a lead: the Italian Wikipedia's comparison of Eymerich's investigative method with William of Baskerville in Eco's The Name of the Rose (a comparison, not a stated influence), and the French Wikipedia's comparison of the hero with Sherlock Holmes."
+}

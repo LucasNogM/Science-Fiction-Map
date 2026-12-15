@@ -1,0 +1,37 @@
+{
+  "id": "the-three-body-problem",
+  "conflicts": [
+    {
+      "field": "bookYear",
+      "corpus": "2008",
+      "decision": "keep",
+      "value": "2008",
+      "reason": "Every catalogue found dates the first book edition to Chongqing Publishing House, 2008 (WorldCat's first-edition record, Open Library, Douban's record of ISBN 978-7-5366-9293-0: 'Chongqing chubanshe, 2008-1, 302 pp., series Kehuan Shijie Zhongguo Kehuan Jishi Congshu'), and the Chinese and English Wikipedias' leads and infoboxes agree; no catalogue lists the SFE's 'Chengdu: Sichuan Kexue Jishu Chubanshe, 2007', and the Chinese Wikipedia's '2007' appears only in one unsourced line of its 'changes' section, against its own lead, so 2008 stands (January 2008 per Douban).",
+      "sources": [
+        {
+          "label": "Douban Books, 三体, Chongqing chubanshe, 2008-1, ISBN 9787536692930",
+          "url": "https://book.douban.com/subject/2567698/"
+        },
+        {
+          "label": "WorldCat, OCLC 939538927, 三体, Chongqing: Chongqing chubanshe, 2008, 'di 1 ban' (seen in search excerpts; page returned 403)",
+          "url": "https://search.worldcat.org/oclc/939538927"
+        },
+        {
+          "label": "Wikipedia (zh), 三体 (小说): serialized in Kehuan Shijie May-December 2006, book by Chongqing chubanshe 2008",
+          "url": "https://zh.wikipedia.org/zh-cn/三体_(小说)"
+        },
+        {
+          "label": "Wikipedia (en), The Three-Body Problem (novel)",
+          "url": "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Liu Cixin\" (gives Chengdu: Sichuan Kexue Jishu Chubanshe, 2007; not re-read, HTTP 429)",
+          "url": "https://sf-encyclopedia.com/entry/liu_cixin"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "titles.en", "titles.pt", "format"],
+  "confidence": "medium",
+  "note": "The first book edition was in doubt between Chongqing Publishing House 2008 and the SFE's Sichuan Science and Technology Press 2007. WorldCat, Open Library and Douban (ISBN 978-7-5366-9293-0, January 2008, 302 pp.) all give Chongqing 2008 and no record of a 2007 edition exists, so bookYear 2008 stands; year 2006 (serial in Science Fiction World, May-December 2006), the English title (Ken Liu, Tor and Head of Zeus, 2014) and the Brazilian title (O problema dos três corpos, Suma, 2016, tr. Leonardo Alves, per Companhia das Letras) are confirmed. Awards and cover were not part of this check, and the author's birthplace conflict (Beijing or Yangquan) touches no corpus field."
+}

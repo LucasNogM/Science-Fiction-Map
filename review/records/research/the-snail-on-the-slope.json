@@ -1,0 +1,38 @@
+{
+  "id": "the-snail-on-the-slope",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1972,
+        "found": 1966,
+        "source": { "label": "Википедия (ru), \"Улитка на склоне\"", "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%82%D0%BA%D0%B0_%D0%BD%D0%B0_%D1%81%D0%BA%D0%BB%D0%BE%D0%BD%D0%B5", "note": "The Kandid (Forest) chapters 2, 4, 7, 8 and 11 were first published in the collection 'Эллинский секрет' (Lenizdat, Leningrad, 1966), and the Pepper (Directorate) chapters 1, 3, 5, 6, 9 and 10 in the magazine Baikal (Ulan-Ude), 1968, nos. 1-2; the first complete text is the unauthorized Posev edition of 1972. The SFE gives the same history. Reviewer's call: if the 1966 half counts as the first instalment, year becomes 1966 (bookYear 1972) and country RU instead of DE; if the work is the complete text only, 1972 and DE stand." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1965. The Kandid half appeared first, as 'Улитка на склоне' in the collection Ellinskii sekret (Lenizdat, Leningrad, 1966); the Pepper half followed in the magazine Baikal (Ulan-Ude), 1968, nos. 1-2. The complete text was first printed, without the authors' consent, by the émigré publisher Posev, Frankfurt am Main, in 1972, in one volume with 'Skazka o troike'; in the USSR it first appeared complete in the magazine Smena in 1988.",
+  "firstEdition": { "publisher": "Posev", "place": "Frankfurt am Main", "year": 1972 },
+  "authors": [
+    { "id": "arkady-strugatsky", "name": "Arkady Strugatsky", "nameOriginal": "Аркадий Натанович Стругацкий", "born": 1925, "died": 1991, "country": "RU", "gender": "man" },
+    { "id": "boris-strugatsky", "name": "Boris Strugatsky", "nameOriginal": "Борис Натанович Стругацкий", "born": 1933, "died": 2012, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Two interleaved stories. Pepper, a linguist, is trapped in the absurd bureaucracy of the Directorate, on a cliff above the Forest it studies, unable to leave as his visa runs out; after surreal episodes, a night with the librarian Alevtina makes him Director, and he refuses to sign an order 'on bringing order', commands the Forest Eradication Group to eradicate itself, and stays in office. Below, Kandid, an amnesiac researcher whose helicopter crashed, lives in a Forest village with his wife Nava, always postponing departure. Travelling with her, he finds villages drowned by the swamp and the Forest's parthenogenetic women, who reshape life and are exterminating men; they take Nava. Declaring that he, at least, is not outside morality, Kandid sets off to destroy another of their biorobots.",
+  "readings": "The Russian Wikipedia records a first reading as harsh social satire bordering on the grotesque, and later ones as a parable of a biological civilization opposed to technical culture, written as the authors lost faith in the rapid building of communism; the snail of the title, from Issa's haiku, stands for the slowness of progress and human perseverance.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Strugatski, Arkady\"", "url": "https://sf-encyclopedia.com/entry/strugatski_arkady", "note": "'Kandid' in Ellinskii sekret (1966), 'Pepper' in Baikal (1968), Posev, Frankfurt am Main, 1972; Kandid sections 'remarkably eloquent', Pepper Kafkaesque; the snail climbing Fuji as the uncertainty of knowledge; English 1980 (Bantam, Alan Myers) and 2018 (Chicago Review Press, Olena Bormashenko)." },
+    { "label": "Википедия (ru), \"Улитка на склоне\"", "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%82%D0%BA%D0%B0_%D0%BD%D0%B0_%D1%81%D0%BA%D0%BB%D0%BE%D0%BD%D0%B5", "note": "Writing and publication history, plot of both halves with their endings, criticism (Brandis and Dmitrevsky, Neyolov, Kagarlitsky)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%A3%D0%BB%D0%B8%D1%82%D0%BA%D0%B0_%D0%BD%D0%B0_%D1%81%D0%BA%D0%BB%D0%BE%D0%BD%D0%B5.jpg",
+    "edition": "Leningrad edition of 1990, cover illustration by A. Chaplygin",
+    "isFirstEdition": false,
+    "notes": "Non-free file hosted locally on the Russian Wikipedia (fair use, source fantlab.ru/edition940), so a 'citation' cover. The infobox caption calls it the cover of the 1990 Leningrad edition (the caption spells the artist 'Чапыгин', the file page 'Чаплыгин'); publisher not named. It is not the first edition: neither the 1966 Ellinskii sekret, the 1968 Baikal issues nor the 1972 Posev book has an image on Commons or in the infobox."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publication history agrees in the SFE and the Russian Wikipedia; the open question is only which year the record should take (correction above). Format: the Russian Wikipedia infobox says povest' and Boris Strugatsky called it a parable, but the text runs to a short novel, so 'novel' is kept; reviewer may check. The authors called it 'самым совершенным и самым значительным своим произведением'. No awards: SFADB lists none for Arkady Strugatsky and the Russian article names none for this work."
+}

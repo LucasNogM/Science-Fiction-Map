@@ -1,0 +1,45 @@
+{
+  "work": "woman-on-the-edge-of-time",
+  "relations": [
+    {
+      "source": "nineteen-eighty-four",
+      "target": "woman-on-the-edge-of-time",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Piercy's feminist utopia of Mattapoisett, set against a dystopian alternative future, answers the Cold War dystopias such as Nineteen Eighty-Four, according to Rachel Blau DuPlessis, as cited in the novel's Wikipedia article.",
+      "sources": [
+        { "label": "Wikipedia (en): Woman on the Edge of Time", "url": "https://en.wikipedia.org/wiki/Woman_on_the_Edge_of_Time", "note": "'Piercy has answered the famous Cold War dystopias like 1984 and Brave New World', citing Rachel Blau DuPlessis, 'For the Etruscans', in The New Feminist Criticism (1985)." }
+      ]
+    },
+    {
+      "source": "brave-new-world",
+      "target": "woman-on-the-edge-of-time",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Piercy's utopia, whose children are born from brooders rather than bodies, answers Brave New World among the classic dystopias, according to Rachel Blau DuPlessis, as cited in the novel's Wikipedia article.",
+      "sources": [
+        { "label": "Wikipedia (en): Woman on the Edge of Time", "url": "https://en.wikipedia.org/wiki/Woman_on_the_Edge_of_Time", "note": "'Piercy has answered the famous Cold War dystopias like 1984 and Brave New World', citing Rachel Blau DuPlessis, 'For the Etruscans' (1985)." }
+      ]
+    },
+    {
+      "source": "woman-on-the-edge-of-time",
+      "target": "neuromancer",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "William Gibson credited Woman on the Edge of Time as the birthplace of cyberpunk, as Piercy reports in the acknowledgments of He, She and It; the claim, relayed by Piercy, concerns the genre that Neuromancer founded rather than Neuromancer by name.",
+      "sources": [
+        { "label": "Wikipedia (en): Marge Piercy", "url": "https://en.wikipedia.org/wiki/Marge_Piercy", "note": "'William Gibson has credited Woman on the Edge of Time as the birthplace of Cyberpunk, as Piercy mentions' in her own writing about Body of Glass (He, She and It); no footnote on the sentence." },
+        { "label": "Fancyclopedia: Marge Piercy", "url": "https://fancyclopedia.org/wiki/Marge_Piercy", "note": "Search excerpt: reports that Gibson pointed to the book as cyberpunk's starting point." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (en): Woman on the Edge of Time", "url": "https://en.wikipedia.org/wiki/Woman_on_the_Edge_of_Time" },
+    { "label": "Web search: \"Woman on the Edge of Time\" Piercy influenced later novel cyberpunk Gibson \"Neuromancer\" inspired", "url": "https://www.google.com/search?q=%22Woman+on+the+Edge+of+Time%22+Piercy+influenced+later+novel+cyberpunk+Gibson+%22Neuromancer%22+inspired" },
+    { "label": "Wikipedia (en): Marge Piercy", "url": "https://en.wikipedia.org/wiki/Marge_Piercy" }
+  ],
+  "notes": "The Gibson link is the weakest: it is secondhand (Piercy reporting Gibson) and names cyberpunk, not Neuromancer; drop it if the reviewer wants a named work. The DuPlessis claim names both dystopias in one sentence, so each relation is strength 1. Not recorded: Wikipedia's uncited line that Plato's Republic was one of Piercy's main inspirations for her utopian novels (the Republic is not in the index); Lyn Pykett's comparison with The Dispossessed, The Left Hand of Darkness, The Female Man, The Passion of New Eve and The Handmaid's Tale (comparison only); Booker's mention of We, Brave New World and 1984 as dystopias in general. Piercy's later He, She and It is set beside this novel only as a thematic parallel by the same author (Neverow 1994), not recorded. SFE not tried (HTTP 429 earlier in the batch)."
+}

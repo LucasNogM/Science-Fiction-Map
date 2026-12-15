@@ -1,0 +1,136 @@
+{
+  "id": "from-the-earth-to-the-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized in the Journal des débats politiques et littéraires, Paris, from 14 September to 14 October 1865, as 'De la Terre à la Lune. Trajet direct en 97 heures'. J. Hetzel et Cie, Paris, published it as a book the same year, subtitled 'trajet direct en 97 heures 20 minutes'; an edition illustrated by Henri de Montaut followed.",
+  "firstEdition": { "publisher": "J. Hetzel et Cie", "place": "Paris", "year": 1865 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "After the American Civil War, the Baltimore Gun Club, a society of artillerists left idle by peace, hears its president, Impey Barbicane, propose to fire a projectile at the Moon. The Cambridge Observatory supplies the figures and a worldwide subscription raises the money, while Barbicane's old rival Captain Nicholl, a maker of armour plate, bets against each stage of the plan. After Texas and Florida quarrel over the site, the Columbiad cannon is cast in a 900-foot pit at Stone's Hill near Tampa, and a huge telescope is built in the Rocky Mountains to follow the shot. The Frenchman Michel Ardan then telegraphs that he will travel inside the projectile. He wins over the American crowds, stops a duel between Barbicane and Nicholl, and persuades both to go with him in a hollow shell cushioned with water against the shock. On 1 December the gun is fired before an immense crowd. Clouds hide the sky for days; when they clear, the projectile is seen not landing on the Moon but circling it as a satellite, and the fate of its three passengers is left for the sequel, Around the Moon.",
+  "readings": "The SFE's entry on Verne places the novel in the first decade of his career, marked by 'a clear-eyed optimism about Progress', and calls space flight by gun 'the most transparently iconic sf device of all', though guns were 'not part of the cutting-edge science of the time'. French Wikipedia reads it as a satire on militarism: the Gun Club's inventions are technically admirable but 'cruellement grotesques' in their consequences, and the novel turns artillery to peaceful, scientific ends, the warrior giving way to the explorer who risks his life for knowledge, while crowds of all nations united by the enterprise make progress a force against national rivalry. It notes Verne's 'parti pris scientifique', scaling up existing machines (after the astronomer Jacques Crovisier), which Camille Flammarion criticised. The attitude is enthusiastic and comic: confident in technology and cooperation, mocking the Gun Club's bellicosity and American political rivalries.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules" },
+    { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune" },
+    { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Verne_-_De_la_Terre_%C3%A0_la_lune_(page_titre).jpg",
+    "edition": "J. Hetzel et Cie, Paris, [1868]; illustrated edition, '41 dessins et une carte par De Montaut'",
+    "isFirstEdition": false,
+    "notes": "Title page extracted from the scan File:Verne_-_De_la_Terre_à_la_lune.djvu (Internet Archive item delaterrelalun00vernuoft, University of Toronto copy), 2,207 x 3,838 px, public domain, used on French Wikisource. Commons dates it 1865, but the Internet Archive record gives '[18--?]' and French Wikisource gives Hetzel, Paris, 1868; a search snippet (BDFI and ibiblio pages, not opened) dates the illustrated octavo with 41 Montaut drawings to 31 July 1868. The true first edition, Hetzel's unillustrated in-18 of 1865, was not found on Commons (category 'De La Terre à la Lune' and a site search checked). Alternative of the same illustrated edition: File:De_la_Terre_a_la_Lune_1866_(140547676).jpg, from Polona (National Library in Warsaw), described 'strona tytułowa' (title page), imprint '[Paris : J. Hetzel, 1866] (Paris : J. Bonaventure)', 27 cm, 3,104 x 4,465 px; its bracketed 1866 is a cataloguer's date. The infoboxes do not help: the French one shows a Montaut illustration, the English one the cover of an early English translation (File:From_the_Earth_to_the_Moon_Jules_Verne.jpg)."
+  },
+  "relationLeads": [
+    {
+      "work": "Around the Moon (Jules Verne, 1869)",
+      "corpusId": "around-the-moon",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Five years later, Verne wrote a sequel called Around the Moon.",
+      "source": { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon", "note": "SFE gives its serial title as 'Autour de la Lune. Seconde partie de: De la Terre à la Lune' (Journal des débats, 4 November-8 December 1869; Hetzel 1870)." }
+    },
+    {
+      "work": "The Purchase of the North Pole (Jules Verne, 1889)",
+      "corpusId": "the-purchase-of-the-north-pole",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1889 Verne wrote a second sequel to the novel, The Purchase of the North Pole",
+      "source": { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon", "note": "SFE calls Sans dessus dessous a 'loose sequel'; its 1890 English edition was subtitled 'A Sequel to From the Earth to the Moon'." }
+    },
+    {
+      "work": "The Unparalleled Adventure of One Hans Pfaall (Edgar Allan Poe, 1835)",
+      "corpusId": "hans-pfaall",
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "Enfin, il salue au passage le romancier et nouvelliste américain Edgar Allan Poe",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "In the section on sources: in the novel Barbicane names his predecessors in lunar travel, and Verne greets Poe and his balloonist's tale in passing." }
+    },
+    {
+      "work": "The Other World: Comical History of the States and Empires of the Moon (Cyrano de Bergerac, 1657)",
+      "corpusId": "the-states-and-empires-of-the-moon",
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "Il rend également hommage à Cyrano de Bergerac (1619-1655)",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "Same passage on the predecessors Barbicane names; the sentence goes on to mention Cyrano's posthumous Voyage dans la Lune." }
+    },
+    {
+      "work": "The Man in the Moone (Francis Godwin, 1638)",
+      "corpusId": "the-man-in-the-moone",
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "Dominique Gonzalès, aventurier espagnol",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "Fragment only. In the same passage Barbicane cites Jean Baudoin's translation of the Moon voyage of 'Dominique Gonzalès', which the article identifies as Godwin's The Man in the Moone. The article does not use the word homage for this one; the reviewer should judge." }
+    },
+    {
+      "work": "The First Men in the Moon (H. G. Wells, 1900)",
+      "corpusId": "the-first-men-in-the-moon",
+      "type": "response",
+      "direction": "later",
+      "quote": "the protagonist, Mr. Bedford, mentions Verne's novel to his companion, Professor Cavor",
+      "source": { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon", "note": "Cavor is described as 'not a reader of fiction'. French Wikipedia reads the scene as a possible jab at Verne or at scientists, and says Verne took offence at Wells's invented cavorite. The sources state a reference, not an explicit response; the reviewer should judge the type." }
+    },
+    {
+      "work": "A Trip to the Moon (Georges Méliès, 1902)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "inspired the first science fiction film, A Trip to the Moon, made in 1902 by Georges Méliès",
+      "source": { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon", "note": "A film; the article credits Wells's book as a joint source. SFE: Méliès 'loosely adapted From the Earth to the Moon' in 1902." }
+    },
+    {
+      "work": "Le voyage dans la lune (Jacques Offenbach, 1875)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The novel was loosely the inspiration for the 1875 opera Le voyage dans la lune, music by Jacques Offenbach",
+      "source": { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon", "note": "An opéra-féerie, staged without Verne's approval." }
+    },
+    {
+      "work": "Quinze mois dans la Lune (Alexandre de Lamothe, 1883)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "un roman satirique d'Alexandre de Lamothe, Quinze mois dans la Lune",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "Serialized January-June 1883 in Les Veillées des chaumières; the article says its author presented it as the sequel to De la Terre à la Lune." }
+    },
+    {
+      "work": "Un monde inconnu: Deux ans sur la Lune (Pierre de Sélènes [Ali Bétolaud], 1896)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Ali Bétolaud, sous le pseudonyme de Pierre de Sélènes",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "Fragment; the article calls the 1896 novel another continuation of Verne's." }
+    },
+    {
+      "work": "Rocket Ship Galileo (Robert A. Heinlein, 1947)",
+      "corpusId": "rocket-ship-galileo",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Robert Heinlein, auteur de Rocket Ship Galileo",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "Fragment; the sentence goes on to say Heinlein 'avouait avoir lu Verne et Wells dans son enfance'. It places Rocket Ship Galileo, about young enthusiasts building a Moon rocket, in the novel's posterity but does not say that Heinlein drew on this novel in particular. Weak lead." }
+    },
+    {
+      "work": "Objectif Lune and On a marché sur la Lune (Hergé, 1953-1954)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Bien qu'Hergé n'ait jamais admis avoir été un lecteur de Jules Verne",
+      "source": { "label": "Wikipedia (fr), \"De la Terre à la Lune\"", "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune", "note": "The sentence continues that parallels exist nonetheless, among them the two-volume split (preparations, then the voyage) that mirrors Verne's; it cites Michel Deligne and Jean-Paul Tomasi, Tintin chez Jules Verne. A critics' parallel, which Hergé never confirmed." }
+    },
+    {
+      "work": "The Quantum Thief (Hannu Rajaniemi, 2010)",
+      "corpusId": "the-quantum-thief",
+      "type": "homage",
+      "direction": "later",
+      "quote": "the protagonist enters an uneasy alliance with the 'Gun Club zoku', who specialize in military weaponry",
+      "source": { "label": "Wikipedia (en), \"From the Earth to the Moon\"", "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon", "note": "In the article's legacy section, which adds that in The Causal Angel (2014) the hero sells the zoku a 'Verne gun bullet' and that Rajaniemi admires Verne. The trilogy as a whole is meant; The Quantum Thief is marked excluded in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and French Wikipedia agree on the Journal des débats serial (14 September-14 October 1865) and the Hetzel book of 1865; SFE gives the serial subtitle as 'Trajet direct en 97 heures', the French infobox the book's '97 heures 20 minutes'. A search snippet from BDFI and ibiblio pages (not opened) records Hetzel's in-18 edition for 25 October 1865 and the illustrated octavo with Montaut's 41 drawings for 31 July 1868; SFE attaches Montaut's illustrations to the 1865 Hetzel book, so the date of the first illustrated edition is not settled. The English infobox credits Émile Bayard and Alphonse de Neuville as illustrators, who per SFE illustrated Autour de la Lune (1870); it looks like an error. First English version: an anonymous US serial in the New York Weekly Magazine, 26 January-30 March 1867 (SFE); the English infobox gives 1867. Verne: born Nantes 8 February 1828, died Amiens 24 March 1905 (SFE). SFADB's Verne page lists nothing for this novel (only the Hall of Fame, a Geffen Award for Journey to the Center of the Earth and a Phantastik Preis place for another book), so no award is recorded. The corpus relevance's 'Heinlein acknowledged it' rests on French Wikipedia's statement that Heinlein read Verne and Wells as a child. English Wikipedia also claims the Pall Mall Gazette (1880) called the Columbiad a 'space-ship', the first recorded use of the term, and quotes Neil Armstrong's Apollo 11 broadcast ('A hundred years ago, Jules Verne wrote a book about a voyage to the Moon'). French Wikipedia says the 1865 Italian translation by G. Pizzigoni helped shape Vito Volterra's vocation."
+}

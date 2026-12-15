@@ -1,0 +1,108 @@
+{
+  "coder": "trial-04 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "snow-crash",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "language-communication", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Metaverse coded develops (it reworks Gibson's cyberspace into the avatar-based social world the term 'metaverse' named; originates is arguable for that form). Snow Crash virus (language as code that programs the brain, used by Rife for mind control) coded social-engineering; the franchised anarcho-capitalist America satirizes, after Wolfe and Westfahl, while Nakamura and Booker read the whole book as a parody of cyberpunk. Society -1 rather than -2 because the break-up of the state is mocked more than mourned; horizon 0 rather than +1 because Rife is beaten but the world is left as it was."
+    },
+    {
+      "id": "startide-rising",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Uplift coded develops rather than originates: the idea predates Brin (Wells, Russell, Cordwainer Smith) and Sundiver came first, though SFE credits the series with popularizing the modern sense; Brin rethinks it as partnership against the earlier Frankenstein-like treatments. The Galactic patron-client order (feudal, exploitative, fanatical clans) gives society -1. Novum +1 rather than +2: the book is enthusiastic about human-client partnership, but shows exploitative Galactic uplift and dolphins slipping back into instinct under stress. The derelict Progenitor fleet is the plot's trigger, used conventionally."
+    },
+    {
+      "id": "mirrorshades",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded at the level of the anthology and its preface, whose programme is 'body invasion' (prostheses, implants, surgery, gene alteration) and 'mind invasion' (brain-computer interfaces, AI, neurochemistry), seen in Snake-Eyes, Rock On and Stone Lives. No second novum is common to the book: the stories range from alternate futures (The Gernsback Continuum) and corporate time travel (Mozart in Mirrorshades) to a decaying Soviet space station, and cyberspace itself barely figures, so networks-cyberspace was not coded. Art-culture covers the fusion of technology with rock and pop underground culture and the book's self-definition as a movement against Gernsback-era technophilia. Novum 0: the preface says some find the fusion monstrous and others a source of hope, a fascinated neutrality rather than a deliberately sustained ambivalence across the book."
+    },
+    {
+      "id": "passage-willis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Novum: no code covers speculative medicine and neuroscience, the science of the brain, of dying and of altered states (here a drug that induces near-death experiences, scanning of the brain during them, and a new theory of what the near-death experience is, which yields a treatment). extraordinary-invention, the nearest, catches the induction technique but not the hypothesis that is the novel's real novum. A code such as 'medicine-neuroscience' (new treatments, brain science, induced states of mind; excluding bodily enhancement, which stays in biological-alteration) would fit Passage, Flatliners-type stories and much medical sf."
+      ],
+      "notes": "Gate 1 in: the near-death experience is explained naturalistically as the dying brain's symbolic SOS, with no afterlife confirmed. The Titanic of Joanna's experiences is a construct of her memories, not time travel, so time-travel and simulated-reality were not coded. Novum +1 rather than 0 because the research, set against Mandrake's afterlife fraud, yields the treatment that revives Maisie; horizon +1 (hope at the cost of Joanna's death, with an open last image of an approaching ship), although the research file's 'neither consoles nor despairs' would support 0."
+    },
+    {
+      "id": "the-wandering-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Question: no code covers public trust in science and expertise, whether people believe a scientific prediction that contradicts what they see. Here the rebellion turns on the Sun looking unchanged, and the flash proves the scientists right after the last loyalists have been killed. Coded as resistance-revolution, the nearest; limits-of-knowledge does not fit because the science is right. A code such as 'science-and-trust' (belief and disbelief in scientific warnings, expertise against public opinion) would also serve climate fiction and The Three-Body Problem."
+      ],
+      "notes": "The planetary engines are coded environmental-engineering ('large-scale engineering of the Earth itself'); the 2,500-year voyage of the Earth as a world ship is coded space-colonization (generation ships), with space-travel the alternative. Novum +1 rather than +2: the engines are humanity's only hope and the ending vindicates them, but they bring floods, heat and death. Society 0 rather than -1: life under the global authority is grim, but the story presents that authority as legitimate and its hardships as the catastrophe's, while Orlinski reads it as tacit approval of a surveillance and control society; the stance follows the work, not that critique."
+    }
+  ]
+}

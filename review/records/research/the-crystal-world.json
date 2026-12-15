@@ -1,0 +1,49 @@
+{
+  "id": "the-crystal-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "An earlier version, \"The Equinox\", appeared in two parts in the British magazine New Worlds in 1964 (part one in the May-June issue, no. 142). The novel, a fix-up rewritten from it, was first published in hardcover by Jonathan Cape, London, in 1966, with a jacket reproducing Max Ernst's painting The Eye of Silence; Farrar, Straus and Giroux published the US edition in New York the same year.",
+  "firstEdition": { "publisher": "Jonathan Cape", "place": "London", "year": 1966 },
+  "authors": [
+    { "id": "j-g-ballard", "name": "J. G. Ballard", "nameOriginal": null, "born": 1930, "died": 2009, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1970, "result": "winner", "source": { "label": "The Science Fiction Awards Database, J. G. Ballard", "url": "https://www.sfadb.com/J_G_Ballard" }, "note": "For the Japanese translation." }
+  ],
+  "synopsis": "Dr Sanders, an English physician at a leprosy hospital, travels to Port Matarre in Cameroon on his way to Mont Royal, where his former lover Suzanne Clair and her husband Max run a clinic. Reports tell of a forest turning to crystal, encasing plants, animals, buildings and people in glittering growths that seem to hold life suspended. With the French journalist Louise Peret he goes upriver and finds a crystallized corpse; at Mont Royal a jewelled crocodile nearly kills him. He is drawn into the feud between the architect Ventress and the mine-owner Thorensen over Ventress's sick wife Serena, and frees his old acquaintance Captain Radek from the crystal in running water. At the clinic Suzanne, now showing signs of leprosy, longs for the forest and walks into it. Sanders wakes with crystal on his arm; a jewelled crucifix given him by the priest Balthus, who stays as his church is engulfed, dissolves it. He sees Suzanne leading a procession of lepers, and Serena sealed beside the dead Thorensen. Freed by Max and Louise after soldiers seize him, he is back in Port Matarre two months later, healed but unable to resume ordinary life, and sets off upriver into the forest again.",
+  "readings": "SFE notes that the novel 'again deeply evokes Conrad' and that, like Ballard's other early novels, it contains 'lovingly described cataclysms' and polarized opinion. Brian Aldiss found it Ballard's 'strongest and most individual novel', its forest 'more poetic than scientific'; Judith Merril called it the 'bridge and climax' of the sequence begun with The Drowned World. Perry and Wilkie found it steeped in 'metaphysical pessimism'. Later criticism treats it as a transformation rather than a disaster story: Ingwersen reads a 'morphogenetic' catastrophe with an 'aesthetics of arrest', Klonowska a posthumanist utopia of 'harmonious reordering', and Devarenne a decolonial critique of the imperial 'jungle'. The attitude is ambivalent and visionary: the end of time is feared and also embraced, as Sanders chooses to go back.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ballard, J G\"", "url": "https://sf-encyclopedia.com/entry/ballard_j_g" },
+    { "label": "Wikipedia (en), \"The Crystal World\"", "url": "https://en.wikipedia.org/wiki/The_Crystal_World", "note": "Publication history; plot; reviews by Aldiss, Merril, Levin, Lupoff; criticism by Perry and Wilkie, Ingwersen, Klonowska, Devarenne." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Crystal_world.jpg",
+    "edition": "Jonathan Cape, London, 1966, hardcover, jacket after Max Ernst's painting The Eye of Silence (1943-44)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, captioned 'Cover of first edition' in the article; the file page itself names no publisher or year, so the reviewer should confirm that it shows the Cape jacket (SFE credits the Cape jacket 'from Max Ernst'). Licence would be 'citation'. No cover image was found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Heart of Darkness (Joseph Conrad, 1899)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The Crystal World (fixup 1966), which again deeply evokes Conrad.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Ballard, J G\"", "url": "https://sf-encyclopedia.com/entry/ballard_j_g", "note": "The sentence names Conrad, not a title; 'again' refers back to the entry's comparison of The Drowned World with Mr Kurtz in Heart of Darkness. A journey up an African river supports the reading, but the title is an inference from the entry." }
+    },
+    {
+      "work": "The Drowned World (J. G. Ballard, 1962)",
+      "corpusId": "the-drowned-world",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "[Merril called the novel the] 'bridge and climax' [of a trilogy with The Drowned World and The Drought].",
+      "source": { "label": "Wikipedia (en), \"The Crystal World\"", "url": "https://en.wikipedia.org/wiki/The_Crystal_World", "note": "Judith Merril, F&SF, 1966. A thematic sequence of disaster novels by the same author, not a narrative continuation; may be too weak to code. Only the quoted phrase is verbatim." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (London: Jonathan Cape, 1966, fixup, jacket from Max Ernst) and Wikipedia (Cape and Farrar, Straus and Giroux, 1966; earlier version 'The Equinox', New Worlds 1964) agree; firstPartYear would be 1964. Wikipedia gives the issue only for part one. The Seiun Award went to the Japanese translation. Perry and Wilkie compare the ending with Shelley's Adonais; a critic's parallel, not recorded as a lead."
+}

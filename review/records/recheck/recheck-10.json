@@ -1,0 +1,444 @@
+{
+  "list": "recheck-10",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "journey-to-the-center-of-the-earth",
+      "changed": true,
+      "novum": [
+        {
+          "code": "unexplored-earth",
+          "mode": "originates",
+          "description": {
+            "en": "Beneath the extinct Icelandic volcano Sneffels, galleries lead down to a vast underground sea where prehistoric reptiles still live and fight, fossils lie exposed and, in the enlarged 1867 text, a giant humanoid tends a herd of mastodons."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "discovery-wonder",
+          "weight": 3,
+          "note": {
+            "en": "Launched by a decoded runic cipher, the descent becomes a sequence of marvels observed and argued over, from the underground sea and its fossils to its fighting prehistoric reptiles, and it ends with Lidenbrock famous in Hamburg."
+          }
+        },
+        {
+          "code": "survival",
+          "weight": 2,
+          "note": {
+            "en": "Taking a wrong gallery, the travellers nearly die of thirst; Axel, lost alone, is found again only by sound; and a storm on the underground sea and the flood their blast unleashes leave them at the mercy of rising lava."
+          }
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2,
+          "note": {
+            "en": "Fossils, living prehistoric reptiles and, in the 1867 text, a giant humanoid tending mastodons bring the deep history of life into the present, and the 1867 revision widens the novel's arguments about evolution."
+          }
+        }
+      ],
+      "reason": "evolution-transcendence rises from weight 1 to 2: the code now covers the evolutionary past, the antiquity of life and surviving prehistoric species, which is what the whole underground-sea section (fossils, living reptiles, the 1867 giant humanoid and its arguments about evolution) is about, so it is treated substantially rather than merely present; the note is kept as it was. No new code applies: the giant humanoid is a glimpse within the surviving prehistoric world already coded as unexplored-earth, not a terrestrial-intelligence element of its own."
+    },
+    {
+      "id": "a-connecticut-yankee-in-king-arthurs-court",
+      "changed": false,
+      "reason": "Merlin's thirteen-century sleep is already inside the time-travel code, and the widened technology-progress (moral and social progress too) is already at weight 3; the one man who remakes a world is carried by technology-progress rather than examined as a question about heroes and followers, and nation-nationalism (Yankee versus aristocratic England) is at most present and would displace an equally present weight-1 code in a full list of six."
+    },
+    {
+      "id": "we",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "originates",
+          "description": {
+            "en": "The One State, a city of glass sealed off from wild nature by the Green Wall, orders every hour of its numbered citizens' lives by the Table of Hours under the rule of the Benefactor."
+          }
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "Citizens live in transparent rooms watched by the Guardians, may lower their blinds only for sex allotted by pink ticket, and are finally subjected to the Great Operation, which removes the imagination."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3,
+          "note": {
+            "en": "D-503's diary shows a citizen who believes that freedom is the source of crime discovering, through love and dreams, an inner life the state cannot plan."
+          }
+        },
+        {
+          "code": "state-power",
+          "weight": 3,
+          "note": {
+            "en": "The Benefactor is re-elected unanimously every year, dissenters are executed in public by his Machine, and the Guardians watch every glass room."
+          }
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2,
+          "note": {
+            "en": "The Mephi, with I-330 as their agent in the city, plot to seize the Integral and break down the Green Wall."
+          }
+        },
+        {
+          "code": "love-desire",
+          "weight": 2,
+          "note": {
+            "en": "D-503's passion for I-330 undoes his faith in the One State, and his assigned partner O-90 longs for a child the state forbids her."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 2,
+          "note": {
+            "en": "D-503 writes his diary to praise the One State, a transparent city of glass behind the Green Wall that believes it has reached the final, perfect society, and I-330's denial that any revolution can be the last puts that claim to perfection in question."
+          }
+        },
+        {
+          "code": "identity",
+          "weight": 1,
+          "note": {
+            "en": "D-503 comes to feel himself split between the loyal number and a 'shaggy' self with an imagination, and the doctors tell him he has developed a soul."
+          }
+        }
+      ],
+      "reason": "Added good-society at weight 2: the widened code now names the city and its architecture as the form of a social order, and the glass city of the One State, presented in D-503's diary as the final, perfect society and contested in the novel's tension between entropy and endless revolution, is a utopian design examined at length. identity is kept, since D-503's split self is a question about his particular self, not about human nature as such; no other new code applies."
+    },
+    {
+      "id": "kallocain",
+      "changed": false,
+      "reason": "The children taken into state camps are a background detail already noted under family-reproduction, not an examination of childhood or upbringing, so childhood-youth does not apply; the truth drug, state bureaucracy and Kall's responsibility for his invention are already coded under social-engineering, state-power and scientific-responsibility, and no widening changes a weight."
+    },
+    {
+      "id": "fahrenheit-451",
+      "changed": false,
+      "reason": "The widened and clarified codes only confirm what is coded (the parlour walls and Seashells as mood-shaping devices under social-engineering, the public's conformity and taste under media-consumerism at 2, censorship as a totalizing order under freedom-control at 3), and none of the new codes is engaged: Clarisse's youth is not a question about childhood the novel develops."
+    },
+    {
+      "id": "a-clockwork-orange",
+      "changed": true,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "The Ludovico Technique, an aversion therapy that pairs films of violence with drug-induced nausea, conditions Alex, in exchange for early release from prison, to be sickened by violence and, as a side effect, by the Beethoven he loves."
+          }
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional",
+          "description": {
+            "en": "Alex's near-future city, a dystopian London in the SFE's reading, has surrendered its nights to teenage gangs and its politics to a government ready to recondition criminals rather than hold them."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3,
+          "note": {
+            "en": "The Ludovico Technique takes away Alex's capacity to choose violence, and the prison chaplain protests the loss of free choice that buys his release."
+          }
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 2,
+          "note": {
+            "en": "Whether goodness without choice is goodness at all is argued openly ('When a man cannot choose he ceases to be a man'), and Burgess wrote that a man without free will becomes a toy wound up by God, the Devil or the State."
+          }
+        },
+        {
+          "code": "war-violence",
+          "weight": 2,
+          "note": {
+            "en": "Alex narrates his nights of 'ultra-violence', beatings, robbery and rape, with relish, in a novel the SFE reads as a vision of how violence comes to dominate the mind."
+          }
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2,
+          "note": {
+            "en": "The state trades Alex's prison term for a cure, and once he is defenceless a former victim and his old droog Dim, now a policeman, take their revenge on him."
+          }
+        },
+        {
+          "code": "human-nature",
+          "weight": 2,
+          "note": {
+            "en": "Alex chooses evil with relish, the state treats him as a mechanism to be conditioned into goodness, and F. Alexander's manuscript, which gives the novel its title, protests against imposing on man, a creature of growth, the laws of a mechanical creation."
+          }
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2,
+          "note": {
+            "en": "Fifteen-year-old Alex and his droogs live a teenage culture of night-time violence with its own slang, Nadsat, and in the final chapter, omitted from the first US edition, eighteen-year-old Alex outgrows violence and resolves to grow up."
+          }
+        }
+      ],
+      "reason": "Added human-nature at weight 2 (the novel's argument over whether man is corrupt, perfectible by conditioning or defined by moral choice, which determinism-free-will, kept, carried only as a question of choice) and childhood-youth at weight 2 (a teenage gang culture and, in the original 21-chapter text the record follows, a coming-of-age ending). This would make eight questions, so the two weakest entries, state-power (weight 1, the government's brainwashing, already carried by freedom-control) and art-culture (weight 1, Beethoven), are dropped."
+    },
+    {
+      "id": "dune-messiah",
+      "changed": true,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops",
+          "description": {
+            "en": "Paul's prescience shows him every alternative to his jihad as worse and traps him in his own vision: a Guild Navigator can hide the conspiracy from his sight, and once an atomic stone burner blinds him he goes on 'seeing' only by living out the vision step by step."
+          }
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "conventional",
+          "description": {
+            "en": "Twelve years into his reign, Paul is emperor of a universe across which his Fremen jihad has spread slaughter, while the Bene Gesserit, the Spacing Guild, the Tleilaxu and his own wife, Princess Irulan, conspire against him."
+          }
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "The Tleilaxu give Paul Hayt, a ghola grown from the dead Duncan Idaho and conditioned to kill him, while the Bene Gesserit plot over the Atreides bloodline and Irulan secretly feeds Chani contraceptives to prevent an Atreides heir."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "heroism-leadership",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "reason": "Added heroism-leadership at weight 3: the novel is the codebook's own example, Herbert's inversion of Dune's heroic melody and his warning to 'beware of heroes', with a messiah trapped by the jihad his followers wage. state-power was the stand-in for that theme; it still applies on its own to Paul's theocratic empire, so it is kept but lowered from 3 to 2 to respect the limit of two central questions. This would make seven questions, so the weakest entry, war-violence (weight 1, the jihad's mostly offstage slaughter, whose cost is now carried by heroism-leadership), is dropped; religion-faith stays beside heroism-leadership as the codebook asks when both matter."
+    },
+    {
+      "id": "gloriana",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternate-history",
+          "mode": "conventional",
+          "description": {
+            "en": "Albion is a reimagined Elizabethan England, ruled from Troynovante by Queen Gloriana I and holding an empire that takes in Hindustan, Cathay and Virginia, while visitors from other worlds hint that it is one realm among many."
+          }
+        },
+        {
+          "code": "alternative-society",
+          "mode": "subverts",
+          "description": {
+            "en": "Albion's proclaimed Golden Age of peace is kept up by the Lord Chancellor's informers, abductions and secret murders and by a queen who embodies the state at the cost of her own fulfilment, so that the ideal realm of romance turns out to be gilt over hidden crimes."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3,
+          "note": {
+            "en": "Montfallcon keeps the queen's peace through a network of informers and the abductions and assassinations carried out by Captain Quire, repeating the methods of the court of her tyrannical father, Hern VI, that he survived."
+          }
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 3,
+          "note": {
+            "en": "Gloriana, the opposite of the Virgin Queen, takes lovers of both sexes by night without ever finding fulfilment, a frustration tied to her father's abuse, and the 1978 ending, in which Quire brings her fulfilment by rape, drew feminist objections that led Moorcock to rewrite it."
+          }
+        },
+        {
+          "code": "love-desire",
+          "weight": 2,
+          "note": {
+            "en": "The queen's nights of debauchery, her lasting bond with her companion and lover Countess Una and Quire's seduction of her as revenge on Montfallcon put desire at the centre of the court's politics."
+          }
+        },
+        {
+          "code": "identity",
+          "weight": 2,
+          "note": {
+            "en": "Gloriana is divided between the calm, kind monarch of the day and the restless woman of the night, and her self is all but erased by her role as the living embodiment of the state."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 1,
+          "note": {
+            "en": "Moorcock called the book 'more a dialogue with Spenser of The Faerie Queene than a description of my own ideal State', and its Golden Age turns out to be gilt over hidden crimes."
+          }
+        },
+        {
+          "code": "art-culture",
+          "weight": 1,
+          "note": {
+            "en": "The novel retells Spenser's legend of the Faerie Queene through its alternate Albion, borrowing Gloriana and Prince Arthur from it in order to deflate the pageantry of an ideal Elizabethan realm, since, as Keeley puts it, mortals cannot be faerie queenes."
+          }
+        }
+      ],
+      "reason": "Added art-culture at weight 1: the code now covers myth and legend retold through a speculative frame, and the novel's reworking of Spenser's Faerie Queene, which the record's significance text names as its achievement, is visible throughout but secondary to the questions of power and desire. The alternate-history clarification and the widening of good-society to the city and its architecture (the palace's forgotten walls) only confirm codes already present, and no weight changes."
+    },
+    {
+      "id": "snow-crash",
+      "changed": true,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "develops",
+          "description": {
+            "en": "The Metaverse is a shared virtual city built along a single Street and entered through avatars that can take any form, where the quality of an avatar and access to exclusive places such as the Black Sun club mark social standing."
+          }
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops",
+          "description": {
+            "en": "Snow Crash is a virus that works on the brain's deep linguistic structures, reviving an ancient Sumerian way of programming minds through language, and L. Bob Rife spreads it as a drug, through a church and as a digital file that strikes hackers, to bring people under his control."
+          }
+        },
+        {
+          "code": "alternative-society",
+          "mode": "satirizes",
+          "description": {
+            "en": "What is left of the federal government clings on in remote compounds while America is carved into franchised enclaves, gated burbclaves and corporate quasi-nations such as Mr. Lee's Greater Hong Kong, a free-market order the novel plays for absurd comedy."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "corporate-power",
+          "weight": 3,
+          "note": {
+            "en": "Franchises, mercenary forces and private highways have replaced the state, the CIA survives as the for-profit CIC, and the media magnate L. Bob Rife, owner of the fiber network, uses his empire to reach for the minds of its users."
+          }
+        },
+        {
+          "code": "language-communication",
+          "weight": 3,
+          "note": {
+            "en": "Hiro pieces together from Lagos's research that ancient Sumerian worked as a code that programmed brains, and that Enki's counter-virus, the nam-shub, broke it into the many tongues remembered in the myth of Babel."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "The virus spreads through Reverend Wayne's Pearly Gates church, and the novel traces religion back to Sumerian priests who delivered mind-programs, called me, to the people."
+          }
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2,
+          "note": {
+            "en": "Rife designs his drug and virus to leave people open to programs he controls, and he infects and indoctrinates thousands of refugees on the Raft."
+          }
+        },
+        {
+          "code": "art-culture",
+          "weight": 2,
+          "note": {
+            "en": "In long sessions with the Librarian, Hiro rereads the Sumerian myths of Enki and Asherah and the story of Babel as the record of a real neurolinguistic virus and of the counter-spell that ended it."
+          }
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1,
+          "note": {
+            "en": "In the Metaverse, users of grainy public terminals carry a social stigma while an elite gathers in the Black Sun, and in the real world desperate refugees cross the Pacific on the Raft."
+          }
+        }
+      ],
+      "reason": "Added art-culture at weight 2: the code now covers myth and legend retold through a speculative frame, and the novel's long reconstruction of Sumerian myth and the Babel story as literal history of a language virus is one of its main threads, as the record's discussion text says. This would make seven questions, so the weakest entry, media-consumerism (weight 1, Rife's cable origins and branded life, largely the same ground as corporate-power at 3), is dropped. No new novum applies: Rife's programmed followers stay separate minds under control, not a merged collective mind."
+    },
+    {
+      "id": "the-obelisk-gate",
+      "changed": true,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops",
+          "description": {
+            "en": "Alabaster teaches Essun that orogeny rests on an older force he calls magic, a silver energy generated by living things, which her daughter Nassun discovers and learns to draw on by herself."
+          }
+        },
+        {
+          "code": "artifacts-megastructures",
+          "mode": "develops",
+          "description": {
+            "en": "The obelisks, vast crystals floating over the continent, and the geode of Castrima, whose air and heat work only near orogenes, are the technology of a vanished civilization; linked together, the obelisks form the Obelisk Gate."
+          }
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops",
+          "description": {
+            "en": "In the ash of the Season, Castrima, an underground community led by an orogene, tries to survive as a place where orogenes and stills live together openly."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "family-reproduction",
+          "weight": 3,
+          "note": {
+            "en": "The book alternates between Essun and Nassun, who travels south with the father who killed her brother and finds a new protective father figure in Schaffa, once Essun's own Guardian."
+          }
+        },
+        {
+          "code": "race-racism",
+          "weight": 2,
+          "note": {
+            "en": "The hatred of orogenes goes on in the Season, and Castrima's stills and orogenes must decide whether they can live together."
+          }
+        },
+        {
+          "code": "survival",
+          "weight": 2,
+          "note": {
+            "en": "Castrima's people struggle for food and air in the Season and must survive a siege by the army of Rennanis, a rival community."
+          }
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2,
+          "note": {
+            "en": "Nassun's strand follows a girl who, at Found Moon, is trained by Schaffa among other orogene children and comes into a power greater than her mother's, while she resents the harsh lessons in hiding her orogeny that Essun gave her."
+          }
+        },
+        {
+          "code": "embodiment",
+          "weight": 1,
+          "note": {
+            "en": "Alabaster's body is slowly turning to stone from the obelisk power he used, and using that power begins to change Essun's body in the same way."
+          }
+        }
+      ],
+      "reason": "Added childhood-youth at weight 2: half the book is Nassun's upbringing and training as a child orogene at Found Moon, and the record's discussion text names what parents do to their children as one of its questions, while family-reproduction keeps parenthood (as was done for The Fifth Season). The novum list is full and unchanged: the stone eaters arise from transformed orogenes rather than as a native species, so terrestrial-intelligence was not added."
+    }
+  ]
+}

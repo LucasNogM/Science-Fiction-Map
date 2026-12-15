@@ -1,0 +1,49 @@
+{
+  "coder": "trial-double b",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "kallocain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The truth drug that criminalizes involuntary inner thoughts is the main novum; the militarized world state is coded as a second novum because the society matters in its own right. Horizon could be -2: the SFE says there is 'no light at the end of the tunnel', since Kall only passes from one identical state to another. I chose the more conservative -1 because Linda's love, the sect's longing for trust and Kall's inner change give a faint possibility. Scientific-responsibility gets weight 1: Kall pushes for his invention to be used, but critics read the drug as science misused by the state rather than as a question of the inventor's guilt."
+    },
+    {
+      "id": "dune-messiah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Herbert's stated theme, 'beware of heroes' (the danger of a charismatic leader or messiah whose followers amplify his mistakes), has no code of its own and here has to be split between state-power and religion-faith. A question code such as 'leadership-heroism' (heroes, messiahs and charismatic leaders, and what following them costs) would capture it, and also fits Dune, Lord of Light and similar works."
+      ],
+      "notes": "The psi-powers mode could be 'subverts': Herbert called the novel an inversion of Dune, and prescience works as a trap and ends in Paul's blindness. But Dune had already framed prescience as a trap, so I chose 'develops'. The ghola Hayt is coded artificial-life (a 'reanimated being' grown from a dead man's cells) rather than genetic-engineering. Society could be -2 because of the theocratic empire and a jihad that kills billions; I chose the more conservative -1 because the book focuses on court intrigue rather than on the order as a whole. I set identity (the restoration of Duncan's mind) at 1 under the conservative rule."
+    }
+  ]
+}

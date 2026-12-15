@@ -1,0 +1,93 @@
+{
+  "id": "in-war-times",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main",
+      "format"
+    ],
+    "corrections": [
+      {
+        "field": "series",
+        "corpus": null,
+        "found": "Dance sequence, volume 1 (followed by This Shared Dream, 2011)",
+        "source": {
+          "label": "The Encyclopedia of Science Fiction, entry \"Goonan, Kathleen Ann\"",
+          "url": "https://sf-encyclopedia.com/entry/goonan_kathleen_ann",
+          "note": "The SFE says In War Times 'begins the Dance sequence' and tags both books '[Dance: hb/Howard Grossman]'; This Shared Dream follows 'the next generation of the Dance family'. Wikipedia says it 'continues the story from In War Times'. For the reviewer to judge against the protocol's series rule."
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardback by Tor, New York, in 2007, with a cover by Howard Grossman (Kirkus gives a release date of 1 May 2007; 348 pages). No earlier serial or story version was found.",
+  "firstEdition": {
+    "publisher": "Tor Books",
+    "place": "New York",
+    "year": 2007
+  },
+  "authors": [
+    {
+      "id": "kathleen-ann-goonan",
+      "name": "Kathleen Ann Goonan",
+      "nameOriginal": null,
+      "born": 1952,
+      "died": 2021,
+      "country": "US",
+      "gender": "woman"
+    }
+  ],
+  "awards": [
+    {
+      "award": "John W. Campbell Memorial Award",
+      "category": "Novel",
+      "year": 2008,
+      "result": "winner",
+      "source": {
+        "label": "The Science Fiction Awards Database, Kathleen Ann Goonan",
+        "url": "https://www.sfadb.com/Kathleen_Ann_Goonan"
+      },
+      "note": "Wikipedia: 'In July 2008, In War Times won the John W. Campbell Memorial Award for Best Science Fiction Novel.'"
+    }
+  ],
+  "synopsis": "In December 1941 Sam Dance, a gifted young engineer in the army and an amateur saxophonist, spends the night with his physics teacher, Dr Eliani Hadntz, a refugee from Eastern Europe, who leaves him papers and plans for a device she believes can end war by acting on the quantum properties of the mind. After his brother Keenan is killed at Pearl Harbor, Sam builds it with his friend Wink, who shares his love of the new jazz of Parker, Gillespie and Monk; an explosion transforms it, and the music somehow changes Sam's sense of time. Through radar work in England, the liberation of Germany and its camps, and the atomic bombing of Japan, Sam guards the device that the Americans, Germans and Russians all covet, while the OSS officer Bette Elegante questions him. Wink is killed in Berlin, at least in Sam's version of events, yet keeps reappearing from other timelines that warn of danger. Sam marries Bette, who serves peace rather than any nation, and spreads the devices in hope of turning humanity from violence. The book ends in the 1970s, when their eldest daughter Jill, active in the peace movement, uses the device to go back to 1963 and prevent the assassination of John F. Kennedy, opening a better history.",
+  "readings": "The SFE reads the novel as an Alternate History running from the Second World War to the Kennedy assassination, 'a homage to her own father', whose 'central intellectual focus is again on music (jazz once again) as intrinsicate with physics, and as world-timer'. Wikipedia notes its wartime technologies 'created a lasting peace instead of a Cold War'. Kirkus calls it 'a complex, low-key, thoughtful and often dazzling journey through worlds that might, and perhaps should, have been', and Publishers Weekly frames its question as 'can technology be prevented from doing as much evil as good?'. Paul Kincaid (Strange Horizons, 2007) is cooler: built on 'extensive extracts from her own father's wartime diaries', it is at heart a war novel to which 'the alternate history idea is grafted on to provide narrative thrust'. The work is hopeful about a technology that might end war, tempered by the war's horrors.",
+  "contentSources": [
+    {
+      "label": "The Encyclopedia of Science Fiction, entry \"Goonan, Kathleen Ann\"",
+      "url": "https://sf-encyclopedia.com/entry/goonan_kathleen_ann"
+    },
+    {
+      "label": "Paul Kincaid, \"It Happened Otherwise: Three Alternate Histories\", Strange Horizons, 17 September 2007",
+      "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/it-happened-otherwise-three-alternate-histories/"
+    },
+    {
+      "label": "Kirkus Reviews, \"In War Times\"",
+      "url": "https://www.kirkusreviews.com/book-reviews/kathleen-ann-goonan/in-war-times/",
+      "note": "Detailed plot of the first half: Hadntz, Keenan, Wink, Bette Elegante, the atomic mission."
+    },
+    {
+      "label": "Cheryl Morgan, review of This Shared Dream",
+      "url": "https://cheryl-morgan.com/?p=12068",
+      "note": "States how In War Times ends: Jill joins the peace movement in the 1970s and goes back to 1963 to prevent Kennedy's assassination."
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "This Shared Dream (Kathleen Ann Goonan, 2011)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Goonan's newest novel, This Shared Dream, published in 2011, continues the story from In War Times.",
+      "source": {
+        "label": "Wikipedia (en), \"Kathleen Ann Goonan\"",
+        "url": "https://en.wikipedia.org/wiki/Kathleen_Ann_Goonan",
+        "note": "The SFE calls it the sequel, in the Dance sequence. Not in the corpus."
+      }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (New York: Tor, 2007, hb) and Kirkus (Tor, 1 May 2007, 348 pages); Wikipedia and sfadb agree on Tor 2007. Born Cincinnati, 14 May 1952; died Tavernier, Florida, 28 January 2021 (SFE). Locus poll place (19th, 2008) is left out; the ALA's 2008 reading-list pick is a list, not an award. Small conflict on the ending: Morgan, Kincaid and a Worlds Without End review have the eldest daughter go back to stop the assassination, while the SFE describes the sequel's family as haunted by an alternate history 'in which their mother died preventing the assassination'; the synopsis follows the reviews of this novel. The novel draws on the wartime diaries of Goonan's father, Thomas E. Goonan (Kincaid; the SFE calls it 'a homage to her own father'): unpublished, so no relation lead. No cover image on Wikimedia Commons and no Wikipedia article on the novel in any language, so no infobox: coverCandidate is null."
+}

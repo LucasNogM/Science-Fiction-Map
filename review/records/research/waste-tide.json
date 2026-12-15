@@ -1,0 +1,33 @@
+{
+  "id": "waste-tide",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 2013 as 荒潮 by Changjiang Literature and Art Press (长江文艺出版社), Wuhan, Chen's debut novel; no earlier serialization is reported.",
+  "firstEdition": { "publisher": "Changjiang Literature and Art Press (长江文艺出版社)", "place": "Wuhan", "year": 2013 },
+  "authors": [
+    { "id": "chen-qiufan", "name": "Chen Qiufan", "nameOriginal": "陈楸帆", "born": 1981, "died": null, "country": "CN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Chinese Nebula Award (全球华语科幻星云奖)", "category": "Best Novel (gold)", "year": 2013, "result": "winner", "source": { "label": "Wikipedia (zh), \"全球华语科幻星云奖\"", "url": "https://zh.wikipedia.org/wiki/全球华语科幻星云奖", "note": "From the screening's source: 4th Nebula (2013), best novel gold, 荒潮." } },
+    { "award": "Locus Award", "category": "First Novel", "year": 2020, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Chen Qiufan", "url": "https://www.sfadb.com/Chen_Qiufan" }, "note": "9th place, for Ken Liu's translation; SFADB lists it as a nomination in the post-2009 finalist list." }
+  ],
+  "synopsis": "On Silicon Isle, a Guiyu-like island buried in electronic waste and ruled by three scrap-trade clans, migrant 'waste people' labour around the clock. Kaizong returns home as interpreter for Scott Brandle, an American executive lobbying to put the island's recycling under a US firm, and falls for Mimi, a 'waste girl'. A ship brings hazardous cargo disguised as e-waste, carrying a virus from Project Waste Tide, a dark Second World War episode; through a helmet it bonds with Mimi's brain, making her a cyborg able to move her mind into machines. She turns this power on the island's corrupt order, sparking a class war joined by eco-radicals and workers, and finally sacrifices herself, leaving the words 'I am just the beginning.'",
+  "readings": "Zoe Goldstein (in Jessica Imbach's 2025 Routledge volume) argues that the novel offers an alternative to both the governance of global free trade and coercive environmentalism, and that, though set in a cyberpunk world, it departs from the genre's usual gloom; Imbach reads its Guiyu model as standing for the capitalist exploitation of cheap informal labour in the Global South.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Chen Qiufan\"", "url": "https://sf-encyclopedia.com/entry/chen_qiufan", "note": "Huang Chao (Wuhan: Changjiang Wenyi, 2013, pb); The Waste Tide (New York: Tor, 2019), tr. Ken Liu; no plot or assessment of the novel." },
+    { "label": "Wikipedia (en), \"Waste Tide\"", "url": "https://en.wikipedia.org/wiki/Waste_Tide", "note": "Plot summary and readings by Jessica Imbach and Zoe Goldstein." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Waste_Tide.jpg",
+    "edition": "荒潮, Changjiang Literature and Art Press (长江文艺出版社), Wuhan, 2013",
+    "isFirstEdition": true,
+    "notes": "Non-free local file on English Wikipedia (fair use). The file page names no edition; its source is an Anhui news article of 6 March 2013 (cul.anhuinews.com), so it is most likely the 2013 Chinese first edition, but this should be checked against the image. A Wikimedia Commons search for 荒潮 陈楸帆 found no cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in SFE and English Wikipedia (Changjiang Wenyi, 2013). The Chinese Nebula gold rests on the screening's Chinese Wikipedia source, not on the three pages read. The plot summary in English Wikipedia is brief and does not say how the conflict resolves for Kaizong, Brandle or the clans. SFE gives Chen's birth as Shantou, Guangdong, 30 November 1981, and his English name as Stanley Chan."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "the-diary-of-a-space-traveller",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written and illustrated by Ray for Sandesh, the Calcutta children's magazine he edited, and serialized in monthly parts from September to November 1961 as \"Byomjatrir Diary\". First collected in Ray's Professor Shonku (NewScript Publications, Calcutta, 1965); Ray's own English translation, \"The Diary of a Space Traveller\", titles a Penguin India selection (2004).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "satyajit-ray", "name": "Satyajit Ray", "nameOriginal": "সত্যজিৎ রায়", "born": 1921, "died": 1992, "country": "IN", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Tarak Chatterjee, an obscure contributor, brings the editor of Sandesh a notebook he says he found in a meteorite crater in the Sundarbans: the diary of Professor Trilokeshwar Shonku, an inventor who vanished fifteen years earlier. Its pages cannot be torn or burned, and its ink changes colour. The diary tells how Shonku, mocked by his neighbour Abinash Babu, builds a rocket and a robot, Bidhushekhar, and sets out for Mars with his servant Prahlad and his cat Newton. On the way the robot, who is developing a mind of his own, tries to steer the ship off course and must be switched off. On Mars Newton bites a small creature, a much larger Martian gives chase, and Bidhushekhar knocks it out; at dawn a Martian army closes in and the travellers escape, Shonku blacking out as they go. Adrift with dead controls, the ship crosses the asteroid belt and reaches Tafa, whose friendly inhabitants, giant ant-like beings, are, the robot says, the first civilised people of the solar system. Shonku, Prahlad and Newton settle there, and Bidhushekhar vanishes. The editor copies the diary out, but the original is devoured by a swarm of ants.",
+  "readings": "The SFE finds the Shonku tales 'attractively told', with an irony and consolation aimed at adults as much as children; Shonku, modelled on Conan Doyle's Professor Challenger but 'very much less pigheaded', is an inventor of trickster-like adroitness who never profits from his gifts to the world. Pablo Mukherjee (King's College London talk, reported 2016) reads Ray's sf as a critique of scientism rather than of science: the robot's lapses into nonsense and Shonku's comic failures mark the limits of reason, while the stories register the uneven modernity of newly independent India, its Nehruvian science policy and the domestic labour behind the gentleman scientist; he calls them 'utopic' in affirming that science may yet go further. Karmakar and Ghosh (2022) read the series as treating local knowledge as legitimate science within an anti-colonial 'alternative modernity'. The attitude is playful, wondering and hopeful.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ray, Satyajit\"", "url": "https://sf-encyclopedia.com/entry/ray_satyajit" },
+    { "label": "Wikipedia (en), \"Byomjatrir Diary\"", "url": "https://en.wikipedia.org/wiki/Byomjatrir_Diary", "note": "Serialization, frame and plot; cites Mukhopadhyay, Satyajit Ray: Tathyapanji (2001)." },
+    { "label": "উইকিপিডিয়া (bn), \"ব্যোমযাত্রীর ডায়রি\"", "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%AE%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0_%E0%A6%A1%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BF" },
+    { "label": "Sinéad Murphy, report on Pablo Mukherjee's talk on Satyajit Ray's science fiction, King's English (KCL blog), 2016", "url": "https://blogs.kcl.ac.uk/english/?p=90", "note": "Karmakar and Ghosh, Comparative Literature: East & West (2022), doi 10.1080/25723618.2022.2081421, known only from a search abstract." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "The Lost World (Arthur Conan Doyle, 1912)",
+      "corpusId": "the-lost-world",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Ray admitted that he had based Prof. Shonku on the character Professor Challenger, by Arthur Conan Doyle,",
+      "source": { "label": "Wikipedia (en), \"Professor Shonku\"", "url": "https://en.wikipedia.org/wiki/Professor_Shonku", "note": "Ray called Shonku a 'mild-mannered Professor Challenger'. The SFE Ray entry also says Shonku is modelled on Challenger 'from novels including The Lost World (1912)'. The influence concerns the series' hero, who first appears in this story." }
+    },
+    {
+      "work": "Heshoram Hushiyarer Diary (Sukumar Ray, 1922)",
+      "corpusId": "heshoram-hushiyarer-diary",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Ray admitted that he had based Prof. Shonku on the character Professor Challenger, by Arthur Conan Doyle, [and on] Hesoram Hushiar, [devised by his father Sukumar Ray]",
+      "source": { "label": "Wikipedia (en), \"Professor Shonku\"", "url": "https://en.wikipedia.org/wiki/Professor_Shonku", "note": "Only the opening clause was read verbatim; the rest of the sentence, which names Hesoram Hushiar as devised by Sukumar Ray, was read in paraphrase, so the bracketed words need checking against the article. This part of the sentence carries no citation." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the English and Bengali Wikipedias (Sandesh, September to November 1961) and the SFE Bengal entry cited in the batch; the SFE Ray entry dates the Shonku tales 'back to 1961' and lists Professor Shonku (Calcutta: NewScript, 1965). The Bengali Wikipedia also gives New Script, Kolkata, 1965, with Ananda Publishers 1967 in its infobox; the English Wikipedia infobox names Ananda Publishers, 1965. Sandesh issue numbers were not found. Cover: no image of the 1961 Sandesh issues or of the 1965 NewScript book (cover by Ray himself) exists on Wikimedia Commons, and neither Wikipedia article on the story or the collection has an infobox image, so coverCandidate is null. Descriptions of the Tafans differ between sources ('first civilised people' per the robot, 'giant black ants' in the series article, 'low civilised' in a list of adventures)."
+}

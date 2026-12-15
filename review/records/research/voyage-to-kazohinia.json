@@ -1,0 +1,41 @@
+{
+  "id": "voyage-to-kazohinia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "titles.main",
+        "corpus": "Utazás Kazohiniában",
+        "found": "Kazohinia",
+        "source": {
+          "label": "The Encyclopedia of Science Fiction, entry \"Szathmári, Sándor\"; Wikipedia (en), Kazohinia",
+          "url": "https://sf-encyclopedia.com/entry/szathmari_sandor",
+          "note": "'Utazás Kazohiniában' is the title of the 1946 revised edition (Magyar Élet). The SFE lists the 1957 final revision (Magvető) and the 1975 Corvina English translation simply as 'Kazohinia', and the English Wikipedia article (reached from Voyage_to_Kazohinia) is titled 'Kazohinia'. The Hungarian editions since 1957 appear to use 'Kazohinia'; a reviewer should decide which title the record keeps as main."
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1941 in Budapest by Bolyai Akadémia as Gulliver utazása Kazohiniában (Gulliver's Travels in Kazohinia), in a censored text; the cuts were restored in the 1946 edition, Utazás Kazohiniában (Magyar Élet), and the text was revised a last time as Kazohinia (Magvető, 1957).",
+  "firstEdition": { "publisher": "Bolyai Akadémia", "place": "Budapest", "year": 1941 },
+  "authors": [
+    { "id": "sandor-szathmari", "name": "Sándor Szathmári", "nameOriginal": null, "born": 1897, "died": 1974, "country": "HU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Shipwrecked, Gulliver reaches Kazohinia, home of the Hins, who live in an emotionless, egalitarian, technologically advanced utopia guided by kazo, the 'pure reality of existence': no money, classes, government or lies and, since all see alike, no art or conflict. Bored, Gulliver asks to move to the walled reservation of the Behins, a minority the Hins provide for. There he finds slogans, absurd rituals, factions, brawls and a mad parody of capitalism that makes scarcity amid plenty, so that Behins starve outside full granaries. After hunger and danger he dismisses them as savage madmen, never seeing that they mirror Britain and himself, and leaves having learned virtually nothing.",
+  "readings": "The SFE calls it 'a complex, scathingly comic Satire on twentieth century versions of Utopia': the Hins are a homage to, and more forcibly a parody and critique of, enlightenment rationality, while the Behins satirize self-destructive nationalisms, religions and fetishes. It reads as 'a between-the-wars text with echoes throughout of aftermath despair and premonitions of things to come'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Szathmári, Sándor\"", "url": "https://sf-encyclopedia.com/entry/szathmari_sandor" },
+    { "label": "Wikipedia (en), Kazohinia", "url": "https://en.wikipedia.org/wiki/Voyage_to_Kazohinia" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:1958_Kazohinio.jpg",
+    "edition": "Sennacieca Asocio Tutmonda (SAT), 1958, Esperanto translation Vojaĝo al Kazohinio",
+    "isFirstEdition": false,
+    "notes": "No image of the 1941 Bolyai Akadémia first edition, or of any Hungarian edition, was found on Commons. This Commons file is the cover of the 1958 Esperanto edition (categorized under books published by SAT; place not stated), marked as ineligible for copyright, uploaded from the Esperanto Wikipedia; it is a translation, not the original language. The English Wikipedia infobox shows the 1975 Corvina English edition (KazohiniaCover.jpg, a local file). A reviewer may prefer null over a translated edition."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year 1941 and the first title agree in the SFE and the English Wikipedia; publisher and place of the first edition come from the SFE alone. sfadb has no page for Szathmári (HTTP 404). The protagonist is Gulliver in the SFE; the English Wikipedia calls him only 'the protagonist'. The SFE spells the 1946 title 'Utazásas Kazohiniában', apparently a typo. The SFE notes the resemblances to Brave New World 'seem coincidental' (Huxley was translated into Hungarian only after Kazohinia was composed); not recorded as a lead, since light records carry none."
+}

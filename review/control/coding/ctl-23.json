@@ -1,0 +1,337 @@
+{
+  "coder": "ctl-23",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "all flesh is grass|simak",
+      "title": "All Flesh Is Grass",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "conventional" },
+        { "code": "collective-minds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "collective-response", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"All Flesh is Grass (novel)\"", "url": "https://en.wikipedia.org/wiki/All_Flesh_is_Grass_(novel)" },
+        { "label": "SFE, entry \"Simak, Clifford D\"", "url": "https://sf-encyclopedia.com/entry/simak_clifford_d" },
+        { "label": "Marzaat, review of All Flesh Is Grass (ending)", "url": "https://marzaat.com/2015/11/03/all-flesh-is-grass/" }
+      ],
+      "notes": "Ending reported only as the expected happy resolution of contact with the hive-minded flower aliens; horizon +1 rather than +2 for Brad's lasting wariness."
+    },
+    {
+      "key": "up the line|silverberg",
+      "title": "Up the Line",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Up the Line\"", "url": "https://en.wikipedia.org/wiki/Up_the_Line" },
+        { "label": "SFE, entry \"Silverberg, Robert\"", "url": "https://sf-encyclopedia.com/entry/silverberg_robert" },
+        { "label": "Black Gate, \"Up and Down Again: Robert Silverberg's Up the Line\" (ending)", "url": "https://www.blackgate.com/?p=472086" }
+      ],
+      "notes": "Time tourism and paradox treated playfully, so mode sits between develops and satirizes; ends mid-sentence with the exiled Jud about to be erased by the Time Patrol."
+    },
+    {
+      "key": "computer connection|bester",
+      "title": "The Computer Connection",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "conventional" },
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Computer Connection\"", "url": "https://en.wikipedia.org/wiki/The_Computer_Connection" },
+        { "label": "SFE, entry \"Bester, Alfred\"", "url": "https://sf-encyclopedia.com/entry/bester_alfred" },
+        { "label": "Worlds Without End blog, GMRC review of The Computer Connection", "url": "https://blog.worldswithoutend.com/?p=5118" }
+      ],
+      "notes": "No source read gives the ending of the struggle against the Extro-possessed Guess, so the horizon stays at 0."
+    },
+    {
+      "key": "strangers|dozois",
+      "title": "Strangers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "love-desire", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Strangers (Dozois novel)\"", "url": "https://en.wikipedia.org/wiki/Strangers_(Dozois_novel)" },
+        { "label": "Worlds Without End, \"Strangers\" (synopsis and ending)", "url": "https://www.worldswithoutend.com/novel.asp?ID=243" }
+      ],
+      "notes": "SFE refused connections; the ending is given only as a climax of tragedy and revelation born of cultural incomprehension, so horizon -1 rather than -2."
+    },
+    {
+      "key": "job|heinlein",
+      "title": "Job: A Comedy of Justice",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: theological comedy; the world-shifts are Loki's work with Jehovah's leave, and the story moves to the Rapture, Heaven and Hell",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Job: A Comedy of Justice\"", "url": "https://en.wikipedia.org/wiki/Job:_A_Comedy_of_Justice" }
+      ],
+      "notes": "Gate 1 doubt: the shifts through alternate-history Americas borrow an SF device and Wikipedia files it as SF too, but the premise is supernatural throughout (Locus fantasy award); SFE refused connections."
+    },
+    {
+      "key": "sister light sister dark|yolen",
+      "title": "Sister Light, Sister Dark",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world (the Dales) with a goddess, prophecy and dark sisters summoned from mirrors by magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Worlds Without End, \"Sister Light, Sister Dark\"", "url": "https://worldswithoutend.com/novel.asp?ID=191" }
+      ],
+      "notes": "No English Wikipedia article for the novel and SFE refused connections; synopsis and classification taken from Worlds Without End."
+    },
+    {
+      "key": "brightness reef|brin",
+      "title": "Brightness Reef",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Brightness Reef\"", "url": "https://en.wikipedia.org/wiki/Brightness_Reef" },
+        { "label": "SFE, entry \"Brin, David\"", "url": "https://sf-encyclopedia.com/entry/brin_david" }
+      ],
+      "notes": "First third of one continuous story, ending on the cliffhanger of the Jophur battleship's arrival, so horizon 0; the sympathetic six-race Commons sits between society 0 and +1."
+    },
+    {
+      "key": "cassini division|macleod",
+      "title": "The Cassini Division",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"MacLeod, Ken\"", "url": "https://sf-encyclopedia.com/entry/macleod_ken" },
+        { "label": "Marzaat, review of The Cassini Division", "url": "https://marzaat.com/2015/05/16/the-cassini-division/" },
+        { "label": "Steelypips, review of The Cassini Division", "url": "https://steelypips.org/library/Cassini.html" }
+      ],
+      "notes": "No English Wikipedia article and no source read tells whether the comet strike on the Jovian posthumans succeeds, so horizon stays at 0; the novum axis follows the narrator's alarm, which the book treats with irony."
+    },
+    {
+      "key": "picoverse|metzger",
+      "title": "Picoverse",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Metzger, Robert A\"", "url": "https://sf-encyclopedia.com/entry/metzger_robert_a" },
+        { "label": "Publishers Weekly, review of Picoverse (ending)", "url": "https://publishersweekly.com/9780441008995" }
+      ],
+      "notes": "No English Wikipedia article; Publishers Weekly reports an upbeat ending that saves Earth and the cosmos, coded +1 rather than +2 as a restoration rather than an improvement."
+    },
+    {
+      "key": "girl in the glass|ford",
+      "title": "The Girl in the Glass",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "historical mystery: Depression-era fake mediums hunt a girl's killer; the only marvel is a ghostly vision, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Ford, Jeffrey\"", "url": "https://sf-encyclopedia.com/entry/ford_jeffrey" },
+        { "label": "Worlds Without End, \"The Girl in the Glass\"", "url": "https://worldswithoutend.com/novel.asp?id=992" }
+      ],
+      "notes": "Gate 1 doubt: Worlds Without End tags it SF and the plot involves 'terrible experimentation' (apparently 1930s eugenics, which is historical, not a novum); it won the Edgar for paperback original."
+    },
+    {
+      "key": "www|sawyer",
+      "title": "WWW: Wake",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Wake (Sawyer novel)\"", "url": "https://en.wikipedia.org/wiki/Wake_(Sawyer_novel)" }
+      ],
+      "notes": "Sawyer sets Webmind against the hostile-AI tradition and the book ends with Caitlin and Webmind agreeing to go forward together; novum and horizon +1 rather than +2 as the first third of a trilogy. SFE refused connections."
+    },
+    {
+      "key": "hild|griffith",
+      "title": "Hild",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "historical novel of seventh-century Northumbria; Hild's foretelling is shrewd observation, with no speculative element",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Hild (novel)\"", "url": "https://en.wikipedia.org/wiki/Hild_(novel)" }
+      ],
+      "notes": "Gate 1 doubt: Griffith files it as SFF and it was a Nebula finalist, but no source shows a novum or a magic system; SFE refused connections."
+    },
+    {
+      "key": "autonomous|newitz",
+      "title": "Autonomous",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Autonomous (novel)\"", "url": "https://en.wikipedia.org/wiki/Autonomous_(novel)" }
+      ],
+      "notes": "The IP-ruled indenture society sits between -1 and -2; ending is hopeful at a cost (RetCon spreads and Paladin keeps her autonomy, but Zaxy escapes blame). SFE not consulted after repeated refusals."
+    },
+    {
+      "key": "mexican gothic|garcia",
+      "title": "Mexican Gothic",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mexican Gothic\"", "url": "https://en.wikipedia.org/wiki/Mexican_Gothic" }
+      ],
+      "notes": "Gothic horror whose ghosts turn out to be a symbiotic fungus that prolongs life, stores memories in the house and lets Howard take over relatives' bodies, kept in a eugenic bloodline; ends with escape and the fear that spores survived."
+    },
+    {
+      "key": "book of love|link",
+      "title": "The Book of Love",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: teenagers returned from an afterlife realm compete in a magical contest under a moon goddess",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Book of Love (Link novel)\"", "url": "https://en.wikipedia.org/wiki/The_Book_of_Love_(Link_novel)" }
+      ],
+      "notes": ""
+    }
+  ]
+}

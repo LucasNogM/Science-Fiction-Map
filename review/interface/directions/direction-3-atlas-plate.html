@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Science Fiction Map · direction 3 · the atlas plate</title>
+<!--
+  Direction 3, "The atlas plate", after the thinking of Joost Grootens (atlas and book designer,
+  Amsterdam). Every screen is a numbered plate drawn at one year scale, with lettered rows for the
+  seven novum groups, a legend, a gazetteer entry and a grid reference for each work.
+  Colour: atlas paper and blue-black ink; seven muted spot inks from topographic and geological
+  sheets, one per novum group; the magenta overprint of nautical charts kept for the selection.
+  Type: Sitka (Text/Banner) for the literature, Bahnschrift (DIN) for the survey apparatus.
+-->
+<style>
+:root{--paper:#F3EFE6;--paper2:#EBE5D8;--paper3:#E1D9C8;--leaf:#F8F5EE;--ink:#1B2230;--ink2:#465063;--ink3:#5F6676;--rule:#C2B9A6;--rule2:#DAD2C2;--mag:#B8126F;
+--serif:"Sitka Text","Sitka Small",Georgia,Cambria,serif;--display:"Sitka Banner","Sitka Display","Sitka Heading",Georgia,serif;--sans:Bahnschrift,"DIN Alternate","Segoe UI","Franklin Gothic Book",sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+.dk,.dk body{height:100%;overflow:hidden}
+.is-phone{overflow-y:scroll}
+body{font:16px/1.5 var(--serif);font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+i{font-style:italic}.num{font-variant-numeric:tabular-nums}
+p{margin:0}
+/* desktop skeleton: front matter | sheet (running head, plate, plate foot, facing page) */
+.desk{display:grid;grid-template-columns:300px minmax(0,1fr);height:100vh}
+.desk.v-work{grid-template-columns:64px minmax(0,1fr)}
+.front{border-right:1px solid var(--ink);padding:24px 24px 16px 28px;display:flex;flex-direction:column;gap:20px;overflow:hidden;min-height:0}
+.kick{font:600 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:9px}
+.front h1{font:400 35px/1.02 var(--display);letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.sub{font-size:15px;line-height:1.4;color:var(--ink2);text-wrap:pretty}
+.front h2{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px;padding-top:9px;border-top:1px solid var(--ink)}
+.plates ol{list-style:none;margin:0;padding:0}
+.plates a{display:grid;grid-template-columns:30px 1fr;align-items:baseline;font:15px/25px var(--sans);position:relative}
+.plates .n{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.plates .on a{font-weight:600}
+.plates .on a::after{content:"";position:absolute;right:-25px;top:4px;bottom:4px;width:10px;background:var(--mag)}
+.lg{list-style:none;margin:0;padding:0;font:13px/1.25 var(--sans);color:var(--ink)}
+.lg li{display:grid;grid-template-columns:34px 1fr;align-items:center;gap:6px;padding:2px 0}
+.lg b{font-weight:600;font-variant-numeric:tabular-nums;color:var(--ink2);margin-left:4px}
+.thumbs{border-right:1px solid var(--ink);display:flex;flex-direction:column;min-height:0}
+.spine{writing-mode:vertical-rl;font:400 19px/1 var(--display);padding:22px 0 18px;align-self:center;white-space:nowrap}
+.tabs{flex:1;display:flex;flex-direction:column}
+.tabs a{flex:1;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font:600 13px var(--sans);color:var(--ink2)}
+.tabs a.on{background:var(--ink);color:var(--paper);margin-right:-1px}
+.tabs .nm{writing-mode:vertical-rl;font-weight:500}
+.sheet{display:grid;grid-template-rows:auto minmax(0,1fr);height:100vh;min-width:0}
+.runhead{border-bottom:1px solid var(--ink)}
+.rh1{display:flex;align-items:center;gap:28px;height:50px;padding:0 24px;border-bottom:1px solid var(--rule2)}
+.pl{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--ink2)}
+.pl b{font:400 25px var(--display);letter-spacing:0;text-transform:none;margin-left:12px;color:var(--ink)}
+.vsw{font:13px var(--sans);display:flex;border:1px solid var(--ink)}
+.vsw span{padding:2px 9px}.vsw .on{background:var(--ink);color:var(--paper)}
+.search{flex:0 1 360px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--ink);height:30px;margin-left:auto}
+.search span{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.search input{border:0;background:none;font:15px var(--serif);width:100%;outline:none;color:var(--ink);padding:0}
+.search input::placeholder{color:var(--ink3);font-style:italic}
+.tog{font:13px var(--sans);white-space:nowrap;color:var(--ink2)}.tog b{font-weight:600;color:var(--ink)}
+.tog button,.pbtn{font:600 13px var(--sans);border:1px solid var(--ink);padding:2px 8px;margin-left:6px}
+.lang{display:flex;gap:2px}.lang a{font:600 13px var(--sans);padding:3px 7px;border:1px solid transparent}
+.lang a.on{background:var(--ink);color:var(--paper)}.lang a:not(.on){border-color:var(--rule)}
+.rh2{display:flex;align-items:center;gap:20px;height:36px;padding:0 24px;font:14px var(--sans);white-space:nowrap;overflow:hidden}
+.lbl{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.fb{border-bottom:1px dotted var(--ink2);font:14px var(--sans)}.fb::after{content:" \25BE";font-size:12px;color:var(--ink3)}
+.sep{width:1px;height:18px;background:var(--rule)}
+.seg b{font-weight:600;border-bottom:2px solid var(--ink)}.seg span{color:var(--ink3);margin-left:8px}
+.count{margin-left:auto;font:15px var(--serif)}.count b{font:600 15px var(--sans);font-variant-numeric:tabular-nums}
+.body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;min-height:0}
+.v-work .body{grid-template-columns:minmax(0,1fr) 880px}
+.plate{grid-column:1;grid-row:1;min-height:0;min-width:0;overflow:hidden;position:relative}
+.plate svg{display:block}
+.foot{grid-column:1;grid-row:2;border-top:1px solid var(--ink);padding:11px 24px 13px;display:grid;grid-template-columns:440px minmax(0,1fr);gap:34px}
+.foot.one{grid-template-columns:1fr}.foot.rv{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.cap{font-size:15px;line-height:1.42;text-wrap:pretty}
+.cap b,.evk h4,.notes h4{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-right:8px}
+.evk h4,.notes h4{margin:0 0 4px}
+.evk ol{columns:3;column-gap:24px;margin:0;padding:0;list-style:none;font:12.5px/1.3 var(--sans)}
+.evk li,.pev li{break-inside:avoid;display:grid;grid-template-columns:22px 38px 1fr;padding:1px 0}
+.evk li b,.pev li b{font-weight:700}.evk .num,.pev .num{color:var(--ink2)}
+.notes ul{margin:0;padding:0;list-style:none;font:13px/1.4 var(--sans);color:var(--ink)}.notes li{padding:1px 0}
+/* svg vocabulary */
+svg text{font-family:var(--sans)}
+.et{font-size:12px;fill:var(--ink2)}.et .ey{font-weight:600;fill:var(--ink)}
+.eb{stroke:var(--ink);stroke-width:.6;stroke-dasharray:2 3}
+.g1{stroke:#D6CEBD;stroke-width:.6}.g2{stroke:#BFB5A1;stroke-width:.8}
+.bs{stroke:#B3A992;stroke-width:.7}.cs{stroke:#CFC6B4;stroke-width:.6}
+.neat{fill:none;stroke:var(--ink);stroke-width:1}.neat2{fill:none;stroke:var(--ink);stroke-width:.5}
+.rl{font-size:15px;font-weight:700;fill:var(--ink)}
+.tl{font-size:13px;fill:var(--ink)}.tlt{font-weight:700;font-size:15px}.tlc{font-size:12px;fill:var(--ink3)}
+.tabl{stroke:#B3A992;stroke-width:.7}
+.m{stroke:#F3EFE6;stroke-width:.6}.m.core{stroke:#1B2230;stroke-width:.8}.m.dim{opacity:.36}
+.ah{fill:none;stroke:#F3EFE6;stroke-width:5;stroke-linecap:round;opacity:.85}.ar{fill:none;stroke:var(--mag);stroke-linecap:round}
+.rr{fill:none;stroke:var(--mag);stroke-width:1.5}.rs{fill:none;stroke:var(--mag);stroke-width:2.4}.rs0{stroke:#1B2230;stroke-width:1}
+.lb,.yl,.rv,.selt,.ls1,.ls2{paint-order:stroke;stroke:#F3EFE6;stroke-width:4px;stroke-linejoin:round}
+.lt{font:italic 13px var(--serif);fill:var(--ink)}.ly{font-size:12px;fill:var(--ink2)}
+.lb.sm .lt{font-size:12.5px}.lb.lm .lt{fill:var(--ink2)}
+.ls1{font:italic 600 16px var(--serif);fill:var(--ink)}.ls2{font-size:12px;fill:var(--mag);font-weight:600}
+.ld{stroke:var(--ink3);stroke-width:.7;fill:none}
+.yl{font-size:12px;fill:var(--ink2)}.tk{stroke:var(--ink);stroke-width:.8}
+.evt{stroke:var(--ink);stroke-width:1.5}.evl{stroke:var(--ink3);stroke-width:.6}.evn{font-size:12px;font-weight:700;fill:var(--ink)}
+.prl{stroke:var(--ink2);stroke-width:1;stroke-dasharray:3 3}.brk{stroke:var(--ink);stroke-width:1.2}
+.erh{font-size:12px;fill:var(--ink)}.erh .ehy{font-weight:700}
+.scb{fill:var(--ink);stroke:var(--ink);stroke-width:.6}.scb .w{fill:var(--paper)}
+.pg{stroke:#BFB5A1;stroke-width:.7;stroke-dasharray:1 3}.pb{stroke:var(--ink);stroke-width:.8}
+.rn{font-size:13px;font-weight:600;fill:var(--ink)}.op{fill:var(--mag);font-weight:600}
+.rv{font-size:12px;fill:var(--ink2)}.rvb{font-weight:700;fill:var(--ink)}
+.sc{font-size:12px;fill:var(--ink3)}.an{font-size:12px;fill:var(--ink2)}
+.ih{font-size:12px;font-weight:700;letter-spacing:.12em;fill:var(--ink)}.it{font:20px var(--display);fill:var(--ink)}
+.sel{stroke:var(--mag);stroke-width:1.6}.selt{font-size:12px;font-weight:700;fill:var(--mag)}
+.lead{stroke:var(--mag);stroke-width:1.2;fill:none}
+.nb{fill:#5F6676;fill-opacity:.5}.nbc{fill:none;stroke:#5F6676;stroke-width:.8;stroke-dasharray:2 2}
+/* the entry: the facing page */
+.panel{grid-column:2;grid-row:1/3;overflow-y:auto;border-left:1px solid var(--ink);background:var(--leaf);box-shadow:inset 16px 0 18px -16px rgba(27,34,48,.28)}
+.entry{padding:20px 40px 64px}
+.ehead{display:flex;align-items:center;gap:16px;font:13px var(--sans);color:var(--ink2);border-bottom:1px solid var(--ink);padding-bottom:10px}
+.ehead .ref{font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.ehead .nav{margin-left:auto;display:flex;gap:8px}
+.ehead button{border:1px solid var(--rule);padding:3px 9px;font:13px var(--sans)}
+.ehead .close{border:1px solid var(--ink);padding:3px 9px;font:600 13px var(--sans);color:var(--ink)}
+kbd{font:12px var(--sans);color:var(--ink3);margin-left:4px}
+.ecols{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;margin-top:24px}
+.ecol{min-width:0}
+.cover{margin:0}
+.cover img{display:block;width:200px;height:auto;box-shadow:0 1px 0 var(--ink),0 10px 18px -12px rgba(27,34,48,.55)}
+figcaption{font:12px/1.4 var(--sans);color:var(--ink2);margin-top:9px;max-width:210px}
+figcaption b{font-weight:600;color:var(--ink)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:18px 0 0;font-size:15px;line-height:1.35}
+.facts dt{font:600 12px/20px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.facts dd{margin:0}.facts svg{vertical-align:-2px}
+.eh .kick{margin-bottom:6px}
+.etitle{font:italic 400 56px/1 var(--display);margin:0;letter-spacing:-.01em}
+.eorig{font-size:15px;color:var(--ink2);margin-top:8px}
+.eauth{font-size:21px;margin-top:10px}
+.sec summary{list-style:none;cursor:pointer}.sec summary::-webkit-details-marker{display:none}
+h3{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);border-top:1px solid var(--ink);padding-top:9px;margin:26px 0 10px;display:flex;justify-content:space-between;gap:8px}
+h3 small{font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--ink3);font-size:12px}
+.prose p,.nv p,.q p,.rd{text-wrap:pretty}
+.prose p{margin:0 0 8px}
+.tens,.xp{font-size:15px;margin-top:8px;color:var(--ink)}
+.tens .lbl,.xp .lbl{margin-right:6px}
+.nv{margin-bottom:12px}.nvh,.qh{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:2px}
+.nvh b,.qh b{font:600 17px var(--serif)}
+.mode{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);padding:1px 6px}
+.gl{font:700 12px var(--sans);display:inline-flex;align-items:center;gap:5px}
+.gl::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+.q{margin-bottom:10px}.q p:last-child{font-size:15px}
+.pips{display:inline-flex;gap:3px}.pips i{width:9px;height:9px;border:1px solid var(--ink)}.pips i.on{background:var(--ink)}
+.qw{font:12px var(--sans);color:var(--ink2)}
+.ax{margin-bottom:14px;position:relative}
+.axn{font:600 13px var(--sans);margin-bottom:5px}.axn small{display:block;font-weight:400;font-size:12px;color:var(--ink2)}
+.cells{display:grid;grid-template-columns:repeat(5,40px);gap:2px;position:relative}
+.cell{height:26px;display:flex;align-items:center;justify-content:center;font:700 13px var(--sans)}
+.cell.v{background:var(--ink)!important;color:var(--paper)}
+.ends{display:flex;justify-content:space-between;width:208px;font:12px var(--sans);color:var(--ink2);margin-top:3px}
+.ax.sp .cell{background:repeating-linear-gradient(45deg,transparent 0 3px,rgba(27,34,48,.3) 3px 4px),var(--paper2)!important}
+.reveal,.reveal2{font:600 12px var(--sans);border:1px solid var(--ink);background:var(--leaf);padding:3px 10px}
+.ax .reveal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.spn{font:12px/1.35 var(--sans);color:var(--ink2);margin-top:5px}
+.spnote{border-top:1px dotted var(--ink2);padding-top:8px;margin-top:4px}.spnote .reveal2{margin-top:6px}
+.note{font-size:15px;margin-top:6px}
+.rsub{font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin:6px 0 8px}
+.rels{list-style:none;margin:0;padding:0}
+.rel{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--rule2)}
+.th img,.ph{display:block;width:52px;height:78px;object-fit:cover;box-shadow:0 1px 0 var(--ink)}
+.ph{background:var(--paper3);border:1px solid var(--rule);font:italic 12px/1.15 var(--serif);padding:6px 4px;overflow:hidden;color:var(--ink)}
+.rh{font-size:17px;line-height:1.3}.rh .yr{font:600 13px var(--sans);color:var(--ink2);margin-left:4px}
+.ra{font:13px var(--sans);color:var(--ink2)}
+.rt{font:13px var(--sans);margin:3px 0 4px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.rt b{font-weight:700}
+.str{display:inline-flex;gap:2px}.str i{width:12px;height:4px;background:var(--rule2)}.str i.on{background:var(--mag)}
+.rd{font-size:15px;line-height:1.45}
+.here{margin:10px 0 14px;padding:8px 10px;border:1px solid var(--mag);font-size:15px}
+.here span{font:700 13px var(--sans);color:var(--mag);margin-right:6px}.here em{font:600 12px var(--sans);font-style:normal;color:var(--mag)}
+.lnt{font-size:15px;margin-bottom:8px}.lnt span{font:12px var(--sans);color:var(--ink2)}
+.strip{list-style:none;margin:0;padding:0;position:relative}
+.strip::before{content:"";position:absolute;left:47px;top:8px;bottom:8px;width:2px;background:var(--ink)}
+.strip li{display:grid;grid-template-columns:38px 20px minmax(0,1fr);align-items:start;padding:2px 0;position:relative}
+.strip .y{font:600 12px/20px var(--sans);color:var(--ink2)}
+.strip li::after{content:"";position:absolute;left:43px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--leaf);border:2px solid var(--ink);box-sizing:border-box}
+.strip li.cur::after{background:var(--mag);border-color:var(--mag);box-shadow:0 0 0 3px var(--leaf),0 0 0 4.5px var(--mag)}
+.strip .t{grid-column:3;font-size:15px;line-height:1.3;padding-bottom:3px}
+.strip .t small{display:block;font:12px var(--sans);color:var(--ink2)}
+.strip .t em{font:600 12px var(--sans);font-style:normal;color:var(--mag)}
+.res{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.rk{font:400 46px/1 var(--display);border-bottom:2px dotted var(--ink2)}
+.rof{font:14px var(--sans);color:var(--ink2)}
+.nrm{font:600 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;border:1px dashed var(--ink);padding:1px 6px}
+.small{font-size:15px;line-height:1.45;margin-top:8px;color:var(--ink)}
+/* phone */
+.phone{padding-bottom:36px;overflow-x:hidden}
+.pbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:9px 16px;background:var(--paper);border-bottom:1px solid var(--ink)}
+.ptitle{flex:1;min-width:0;font:400 19px/1.05 var(--display)}
+.pbtn{margin:0;padding:6px 9px;white-space:nowrap}
+.pfilt{display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid var(--rule);font:14px var(--sans)}
+.pfilt .count{margin-left:0;margin-right:auto;font-size:14px}.pfilt .count b{font-size:14px}
+.phead{padding:16px 16px 6px}
+.phead .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px;margin-bottom:6px}
+.phead .pl{white-space:normal}.phead .pl b{font-size:22px}.phead .cap{font-size:14px;line-height:1.45}
+.pkey{padding:8px 16px 10px}
+.gk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;font:13px/1.25 var(--sans)}
+.gk li{display:grid;grid-template-columns:11px 12px 1fr;gap:4px;align-items:baseline}
+.gd{width:9px;height:9px;border-radius:50%;display:inline-block}.gk .c{color:var(--ink3);margin-left:3px}
+.lk{list-style:none;margin:10px 0 0;padding:8px 0 0;border-top:1px solid var(--rule2);display:flex;flex-wrap:wrap;gap:4px 14px;font:13px var(--sans)}
+.lk li{display:flex;align-items:center;gap:4px}
+.pplot{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.pev{padding:14px 16px}.pev h4{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.pev ol{list-style:none;margin:0;padding:0;font:14px/1.35 var(--sans)}
+.sm{padding:10px 16px 6px;border-top:1px solid var(--rule2)}
+.sm h4{font:600 13px var(--sans);margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
+.sm h4 .v{margin-left:auto;font-weight:400;font-size:12px;color:var(--ink2)}.sm h4 .v b{color:var(--ink)}
+.sm svg{display:block}
+.inh{padding:16px 16px 6px;border-top:2px solid var(--ink);margin-top:10px}
+.inh p{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase}.inh h3{border:0;padding:0;margin:4px 0 2px;font:400 22px var(--display);letter-spacing:0;text-transform:none}
+.inh small{font:13px var(--sans);color:var(--ink2)}
+.phone .lg{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;padding:4px 16px 10px}
+.phone.v-work .panel{border:0;box-shadow:none;background:var(--paper)}
+.phone .entry{padding:14px 16px 40px}
+.phone .ehead{flex-wrap:wrap;gap:8px}
+.phone .ecols{display:flex;flex-direction:column;gap:0;margin-top:16px}
+.phone .ecol{display:contents}
+.phone .cover{align-self:center;text-align:center}.phone .cover img{width:180px;margin:0 auto}
+.phone figcaption{max-width:260px;margin:9px auto 0}
+.phone .eh{margin-top:18px}.phone .etitle{font-size:42px}
+.phone .facts{margin-top:14px}
+.phone .sec summary h3::after{content:"\2212";font-size:16px;line-height:.6}
+.phone .sec:not([open]) summary h3::after{content:"+"}
+.phone .prose p,.phone .rd,.phone .note{font-size:15px}
+.err{white-space:pre-wrap;font:12px var(--sans);color:var(--mag);padding:16px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#1B2230" stroke-width="1.1" stroke-opacity=".34"/></pattern>
+</defs></svg>
+<div id="app"></div>
+<script src="mockup-data.js"></script>
+<script>
+(function () {
+'use strict';
+const D = window.FC_MOCK;
+const Q = new URLSearchParams(location.search);
+const VIEW = ['timeline', 'work', 'river'].includes(Q.get('view')) ? Q.get('view') : 'timeline';
+const LANG = Q.get('lang') === 'pt' ? 'pt' : 'en', PT = LANG === 'pt';
+const VW = window.innerWidth, PHONE = VW < 900;
+document.documentElement.lang = PT ? 'pt-BR' : 'en';
+document.documentElement.className = PHONE ? 'is-phone' : 'dk';
+const LOC = PT ? 'pt-BR' : 'en-GB';
+const fmt = (v, d = 0) => new Intl.NumberFormat(LOC, { minimumFractionDigits: d, maximumFractionDigits: d }).format(v);
+const pct = (v, d = 1) => fmt(v * 100, d) + '%';
+const L = o => o == null ? '' : typeof o === 'string' ? o : (o[LANG] || o.en || '');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const ttl = w => (PT && w.titlePt) ? w.titlePt : w.title;
+const sgn = k => k > 0 ? '+' + k : k < 0 ? '−' + (-k) : '0';
+const f1 = v => Math.round(v * 10) / 10;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+const FT = { s12: '12px Bahnschrift, "Segoe UI", sans-serif', s12b: '700 12px Bahnschrift, "Segoe UI", sans-serif', s13: '13px Bahnschrift, "Segoe UI", sans-serif', i13: 'italic 13px "Sitka Text", Georgia, serif', i125: 'italic 12.5px "Sitka Text", Georgia, serif', i16: 'italic 600 16px "Sitka Text", Georgia, serif' };
+const cx2d = document.createElement('canvas').getContext('2d');
+const tw = (s, f) => { cx2d.font = f; return cx2d.measureText(s).width; };
+function wrap(s, maxW, f) {
+  const out = []; let cur = '';
+  s.split(' ').forEach(wd => { const t = cur ? cur + ' ' + wd : wd; if (!cur || tw(t, f) <= maxW) cur = t; else { out.push(cur); cur = wd; } });
+  if (cur) out.push(cur); return out;
+}
+
+/* ---------- strings ---------- */
+const T = {
+  en: {
+    title: 'Science Fiction Map', kicker: 'An atlas of literary science fiction',
+    sub: (w, t, a, b, r) => `${w} works from ${t} literary traditions, ${a} to ${b}, and ${r} documented relations between them.`,
+    plates: 'Plates', legend: 'Legend', plate: 'Plate', search: 'Search', searchPh: 'Titles and authors',
+    filters: 'Filters', fl: ['Traditions', 'Levels', 'Groups', 'Years', 'Women authors', 'Movement'],
+    colour: 'Colour', byGroup: 'group', byTrad: 'tradition', count: (n, m) => `<b>${n}</b> of ${m} works`,
+    spoilers: 'Spoilers', hidden: 'hidden', show: 'Show', map: 'Plate', table: 'Data',
+    lv: { core: 'Core', relevant: 'Relevant', context: 'Context' }, nworks: n => `${n} works`,
+    prov: 'Provisional relevance, since 2022', sel: 'Selected work', arcs: 'Related work: earlier above, later below',
+    strength: 'Line weight: strength, 1 to 3', era: 'Era, with its years', event: 'Historical event (key below)',
+    rows: 'Rows A–G: group of the main novum', rowsHead: 'Row · novum group',
+    compressed: 'years before 1800 compressed', present: 'present', events: 'Events on the axis', scale: (n, f) => f ? `${n} years (after 1800)` : `${n} years`,
+    capTL: (t, e, l) => `Each mark is a work at its year of first publication, in the row of its main novum’s group; its size gives the level. ${t} is selected: its arcs reach the ${e} earlier and ${l} later works it is related to.`,
+    capTLp: (t, n) => `Each mark is a work at its year of first publication, in the column of its main novum’s group; years before 1800 are compressed. Scroll down through the years. ${t} is selected, with arcs to its ${n} related works.`,
+    capWork: (a, b) => `Enlarged to ${a}–${b} around the selected work; the other works are dimmed. The ticks on the axis are historical events, keyed on the full plate.`,
+    selTag: 'selected', tlAria: 'Timeline of the works', rvAria: 'Theme river',
+    entry: 'Entry', close: 'Close', prev: 'Previous', next: 'Next', back: 'Timeline', gridref: 'On the plate',
+    year: 'Year', format: 'Format', fmts: { novel: 'Novel', novella: 'Novella', 'short-story': 'Short story', collection: 'Collection', play: 'Play' },
+    tradition: 'Tradition', level: 'Level', award: 'Award', res: { winner: 'winner', finalist: 'finalist' },
+    original: 'Original title', firstEd: 'First edition', credit: 'Cover', coverOf: t => `Cover of ${t}`,
+    premise: 'Premise', discussion: 'What it discusses', significance: 'Why it matters', novum: 'Novum', questions: 'Questions',
+    stance: 'Stance', relations: 'Relations', lineage: 'Lineage', explore: 'Explore', tension: 'Tension', extrap: 'Extrapolation', weight: 'weight',
+    axes: [['society', 'Dystopia–utopia', 'Dystopia', 'Utopia', 'the society shown'], ['novum', 'Alarm–enthusiasm', 'Alarm', 'Enthusiasm', 'the novum'], ['horizon', 'Fatalism–hope', 'Fatalism', 'Hope', 'horizon: where the ending points']],
+    spoilEnd: 'Hidden: it tells how the story ends.', spoilNote: 'The note on the stance is hidden: it tells the ending.',
+    earlier: 'Earlier works', later: 'Later works', str: n => `strength ${n}/3`, step: (i, n) => `step ${i} of ${n}`, thisWork: 'this work',
+    resLabel: 'Resonance rank among the works that can be measured.', of: 'of', notRobust: 'not robust',
+    resNote: 'Resonance compares the mix of codes of a work with the 20 works before it and the 20 after it: a work that departed from its predecessors in a direction its successors followed resonates. This rank changes under the variants of the measure, so read it as a lead, not a verdict.',
+    relCount: (e, l) => `Related works: ${e} earlier, ${l} later.`,
+    modes: { originates: 'originates', develops: 'develops', conventional: 'conventional', subverts: 'subverts', satirizes: 'satirizes' },
+    types: { influence: 'influence', response: 'response', homage: 'homage', continuation: 'continuation', subversion: 'subversion', rewriting: 'rewriting' },
+    evid: { documented: 'documented', contested: 'contested', inferred: 'inferred' },
+    capRV: 'The share of works carrying each novum group, in 20-year windows that advance by 5 years, drawn at the midpoint of each window. The centre line is the share; its banks are the 95% interval. A work can carry several groups, so the rows do not add up to 100%. Row A opens into its codes in the inset.',
+    inset: 'Inset', insetTitle: g => `${g}, by code`, insetScale: 'scale 0–50%, twice the rows', opened: '→ opened in the inset',
+    share: 'Share of works: the centre line', ci: '95% interval: the banks', thin: 'Fewer than 10 works in the window', cut: 'Window cut at the present (ends in 2026)',
+    presentL: 'The present, 2026', rowScale: 'Each row runs from 0 to 100%', nWorks: 'Works per window', thinTop: 'hatched: fewer than 10 works', cutTop: 'windows cut at the present',
+    rvThin: l => `Hatched, fewer than 10 works: ${l}.`, rvCut: (a, b) => `Dashed, cut at the present: the windows starting ${a} to ${b} end in 2026.`,
+    rvWhole: 'Shares are computed over the whole corpus; under a filter they stay the same and the note says so.', notesH: 'Uncertainty on this plate'
+  },
+  pt: {
+    title: 'Mapa da Ficção Científica', kicker: 'Um atlas da ficção científica literária',
+    sub: (w, t, a, b, r) => `${w} obras de ${t} tradições literárias, de ${a} a ${b}, e ${r} relações documentadas entre elas.`,
+    plates: 'Pranchas', legend: 'Legenda', plate: 'Prancha', search: 'Buscar', searchPh: 'Títulos e autores',
+    filters: 'Filtros', fl: ['Tradições', 'Níveis', 'Grupos', 'Anos', 'Com autora', 'Movimento'],
+    colour: 'Cor', byGroup: 'grupo', byTrad: 'tradição', count: (n, m) => `<b>${n}</b> de ${m} obras`,
+    spoilers: 'Spoilers', hidden: 'ocultos', show: 'Mostrar', map: 'Prancha', table: 'Dados',
+    lv: { core: 'Núcleo', relevant: 'Relevante', context: 'Contexto' }, nworks: n => `${n} obras`,
+    prov: 'Relevância provisória, desde 2022', sel: 'Obra selecionada', arcs: 'Obra relacionada: anterior acima, posterior abaixo',
+    strength: 'Espessura: força, de 1 a 3', era: 'Era, com seus anos', event: 'Evento histórico (legenda abaixo)',
+    rows: 'Faixas A–G: grupo do novum principal', rowsHead: 'Faixa · grupo de novum',
+    compressed: 'anos antes de 1800 comprimidos', present: 'presente', events: 'Eventos no eixo', scale: (n, f) => f ? `${n} anos (depois de 1800)` : `${n} anos`,
+    capTL: (t, e, l) => `Cada marca é uma obra no ano da primeira publicação, na faixa do grupo de seu novum principal; o tamanho indica o nível. ${t} está selecionada: seus arcos levam às ${e} obras anteriores e às ${l} posteriores com que se relaciona.`,
+    capTLp: (t, n) => `Cada marca é uma obra no ano da primeira publicação, na coluna do grupo de seu novum principal; os anos antes de 1800 estão comprimidos. Role para descer pelos anos. ${t} está selecionada, com arcos para suas ${n} obras relacionadas.`,
+    capWork: (a, b) => `Ampliada em ${a}–${b} em torno da obra selecionada; as demais obras ficam esmaecidas. Os traços no eixo são eventos históricos, com legenda na prancha inteira.`,
+    selTag: 'selecionada', tlAria: 'Linha do tempo das obras', rvAria: 'Rio de temas',
+    entry: 'Verbete', close: 'Fechar', prev: 'Anterior', next: 'Próxima', back: 'Linha do tempo', gridref: 'Na prancha',
+    year: 'Ano', format: 'Formato', fmts: { novel: 'Romance', novella: 'Novela', 'short-story': 'Conto', collection: 'Coletânea', play: 'Peça' },
+    tradition: 'Tradição', level: 'Nível', award: 'Prêmio', res: { winner: 'vencedor', finalist: 'finalista' },
+    original: 'Título original', firstEd: 'Primeira edição', credit: 'Capa', coverOf: t => `Capa de ${t}`,
+    premise: 'Premissa', discussion: 'O que discute', significance: 'Por que importa', novum: 'Novum', questions: 'Questões',
+    stance: 'Posição', relations: 'Relações', lineage: 'Linhagem', explore: 'Explorar', tension: 'Tensão', extrap: 'Extrapolação', weight: 'peso',
+    axes: [['society', 'Distopia–utopia', 'Distopia', 'Utopia', 'a sociedade mostrada'], ['novum', 'Alarme–entusiasmo', 'Alarme', 'Entusiasmo', 'o novum'], ['horizon', 'Fatalismo–esperança', 'Fatalismo', 'Esperança', 'horizonte: para onde aponta o final']],
+    spoilEnd: 'Oculto: revela como a história termina.', spoilNote: 'A nota sobre a posição está oculta: revela o final.',
+    earlier: 'Obras anteriores', later: 'Obras posteriores', str: n => `força ${n}/3`, step: (i, n) => `passo ${i} de ${n}`, thisWork: 'esta obra',
+    resLabel: 'Posição em ressonância entre as obras que podem ser medidas.', of: 'de', notRobust: 'não robusta',
+    resNote: 'A ressonância compara a mistura de códigos de uma obra com as 20 obras antes dela e as 20 depois: ressoa a obra que se afastou das anteriores numa direção que as seguintes tomaram. Esta posição muda com as variantes da medida; leia-a como pista, não como veredito.',
+    relCount: (e, l) => `Obras relacionadas: ${e} anteriores, ${l} posteriores.`,
+    modes: { originates: 'origina', develops: 'desenvolve', conventional: 'convencional', subverts: 'subverte', satirizes: 'satiriza' },
+    types: { influence: 'influência', response: 'resposta', homage: 'homenagem', continuation: 'continuação', subversion: 'subversão', rewriting: 'reescrita' },
+    evid: { documented: 'documentada', contested: 'contestada', inferred: 'inferida' },
+    capRV: 'A proporção de obras com cada grupo de novum, em janelas de 20 anos que avançam de 5 em 5, desenhada no ponto médio de cada janela. A linha central é a proporção; as margens, o intervalo de 95%. Uma obra pode ter vários grupos, então as faixas não somam 100%. A faixa A se abre em seus códigos no detalhe.',
+    inset: 'Detalhe', insetTitle: g => `${g}, por código`, insetScale: 'escala 0–50%, o dobro das faixas', opened: '→ aberta no detalhe',
+    share: 'Proporção de obras: a linha central', ci: 'Intervalo de 95%: as margens', thin: 'Menos de 10 obras na janela', cut: 'Janela cortada no presente (termina em 2026)',
+    presentL: 'O presente, 2026', rowScale: 'Cada faixa vai de 0 a 100%', nWorks: 'Obras por janela', thinTop: 'hachurado: menos de 10 obras', cutTop: 'janelas cortadas no presente',
+    rvThin: l => `Hachuradas, menos de 10 obras: ${l}.`, rvCut: (a, b) => `Tracejadas, cortadas no presente: as janelas que começam de ${a} a ${b} terminam em 2026.`,
+    rvWhole: 'As proporções são calculadas sobre todo o corpus; sob um filtro, continuam as mesmas e uma nota avisa.', notesH: 'Incerteza nesta prancha'
+  }
+};
+const S = T[LANG];
+
+/* ---------- data ---------- */
+const ci = {}; D.workColumns.forEach((k, i) => { ci[k] = i; });
+const GROUPS = D.groups.filter(g => g.family === 'novum');
+const GI = {}; GROUPS.forEach((g, i) => { GI[g.id] = i; });
+const LASTG = GROUPS[GROUPS.length - 1].id;
+const WORKS = D.works.map(r => ({ id: r[ci.id], title: r[ci.title], titlePt: r[ci.titlePt], author: r[ci.author], year: r[ci.year], level: r[ci.level], group: r[ci.group] in GI ? r[ci.group] : LASTG, prov: r[ci.provisional] === 1 }));
+const BY = {}; WORKS.forEach(w => { BY[w.id] = w; });
+const LET = 'ABCDEFGHIJ';
+const INK = { 'minds-machines': '#2D4F86', 'life-body': '#4C7A3B', 'space-contact': '#2A7A84', 'time-reality': '#A3761A', 'social-orders': '#A3452B', 'catastrophe': '#5C4431', 'other-novum': '#7D776B' };
+const ink = id => INK[id] || '#7D776B';
+const F = D.featured, FW = BY[F.id] || { group: 'social-orders' }, FG = FW.group;
+const REF = LET[GI[FG]] + ' ' + F.year;
+const RELMAP = {}; F.relations.forEach(r => { RELMAP[r.work.id] = r; });
+const N = WORKS.length, NTRAD = Object.keys(D.traditions).length;
+const YMIN = Math.min(...WORKS.map(w => w.year)), YMAX = Math.max(...WORKS.map(w => w.year));
+const CNT = {}; WORKS.forEach(w => { CNT[w.level] = (CNT[w.level] || 0) + 1; });
+const GCNT = {}; WORKS.forEach(w => { GCNT[w.group] = (GCNT[w.group] || 0) + 1; });
+const PROV = WORKS.filter(w => w.prov).length;
+const EVENTS = D.events.filter(e => e.label && e.label.pt).sort((a, b) => a.year - b.year);
+const LR = { core: 0, relevant: 1, context: 2 };
+const byLY = (a, b) => (LR[a.level] - LR[b.level]) || (a.year - b.year) || (a.id < b.id ? -1 : 1);
+const SCREENS = [['timeline', 'Timeline', 'Linha do tempo'], ['work', 'Work', 'Obra'], ['catalog', 'Catalog', 'Catálogo'], ['river', 'Theme river', 'Rio de temas'], ['stance', 'Stance', 'Posição'], ['lineages', 'Lineages', 'Linhagens'], ['events', 'Anticipation × reaction', 'Antecipação × reação'], ['gaps', 'Gaps', 'Lacunas'], ['tropes', 'Tropes', 'Tropos'], ['traditions', 'Traditions', 'Tradições'], ['method', 'Methodology', 'Metodologia']];
+const sname = v => { const s = SCREENS.find(x => x[0] === v); return PT ? s[2] : s[1]; };
+const pnum = v => String(SCREENS.findIndex(s => s[0] === v) + 1).padStart(2, '0');
+const href = (v, l = LANG) => ['timeline', 'work', 'river'].includes(v) ? `?view=${v}&lang=${l}` : `#/${l}/${v}`;
+/* river windows */
+const RW = D.river.windows, RD0 = 1815, RD1 = 2030;
+const MID = RW.map(r => (r[0] + r[1]) / 2);
+const BND = MID.map((m, i) => [i ? (MID[i - 1] + m) / 2 : m - (MID[1] - MID[0]) / 2, i < MID.length - 1 ? (m + MID[i + 1]) / 2 : m + (m - MID[i - 1]) / 2]);
+const FIRSTCUT = RW.findIndex(r => r[3] === 1), CUT = FIRSTCUT < 0 ? RW.length : FIRSTCUT, LASTFULL = CUT - 1;
+const NMAX = Math.max(...RW.map(r => r[2])), NMAXI = RW.findIndex(r => r[2] === NMAX);
+
+/* ---------- shared drawing ---------- */
+function swarm(items, P, half, R, step) {
+  const B = new Map(), BW = 16, out = new Map();
+  items.forEach(it => {
+    const p = P(it), r = R(it), kb = Math.floor(p / BW); let o = null;
+    for (let k = 0; k < 600; k++) {
+      const c = (k % 2 ? -1 : 1) * Math.ceil(k / 2) * step;
+      if (Math.abs(c) > half - r) break;
+      let hit = false;
+      for (let b = kb - 1; b <= kb + 1 && !hit; b++) for (const q of (B.get(b) || [])) { const dp = q.p - p, dq = q.o - c, rr = q.r + r + 0.7; if (dp * dp + dq * dq < rr * rr) { hit = true; break; } }
+      if (!hit) { o = c; break; }
+    }
+    if (o === null) o = ((hash(it.id) % 1000) / 500 - 1) * Math.max(0, half - r);
+    if (!B.has(kb)) B.set(kb, []); B.get(kb).push({ p, o, r }); out.set(it.id, o);
+  });
+  return out;
+}
+function placer(bd) {
+  const placed = [];
+  const free = r => r.x >= bd.x0 && r.x + r.w <= bd.x1 && r.y >= bd.y0 && r.y + r.h <= bd.y1 && !placed.some(q => r.x < q.x + q.w + 3 && q.x < r.x + r.w + 3 && r.y < q.y + q.h + 1 && q.y < r.y + r.h + 1);
+  return {
+    block(r) { placed.push(r); },
+    place(cx, cy, rad, w, h, dys) {
+      for (const dy of dys) for (const side of [1, -1, 0]) {
+        if (side === 0 && Math.abs(dy) < h / 2 + rad + 2) continue;
+        const x = side > 0 ? cx + rad + 5 : side < 0 ? cx - rad - 5 - w : clamp(cx - w / 2, bd.x0, bd.x1 - w);
+        const r = { x, y: cy - h / 2 + dy, w, h };
+        if (free(r)) { placed.push(r); return r; }
+      }
+      return null;
+    }
+  };
+}
+const DYS = [0, -16, 16, -32, 32, -48, 48, -64, 64, -80, 80, -96, 96, -112, 112];
+function leader(r, cx, cy, rad) {
+  const tx = clamp(cx, r.x - 2, r.x + r.w + 2), ty = clamp(cy, r.y + 2, r.y + r.h - 2), dx = tx - cx, dy = ty - cy, d = Math.hypot(dx, dy);
+  if (d < rad + 9) return '';
+  return `<path class="ld" d="M${f1(cx + dx / d * rad)},${f1(cy + dy / d * rad)} L${f1(tx)},${f1(ty)}"/>`;
+}
+function workLabel(w, p, pl, cls, ft) {
+  const t = ttl(w), wd = tw(t, ft) + 4 + tw(String(w.year), FT.s12), r = pl.place(p.x, p.y, p.r + 3, wd, 16, DYS);
+  if (!r) return '';
+  return leader(r, p.x, p.y, p.r + 3) + `<text class="lb ${cls}" x="${f1(r.x)}" y="${f1(r.y + 12)}"><tspan class="lt">${esc(t)}</tspan><tspan class="ly" dx="4">${w.year}</tspan><title>${esc(t)}, ${esc(w.author)}, ${w.year}</title></text>`;
+}
+function selTag(p, pl, dys) {
+  const t1 = ttl(F), t2 = PHONE ? `${REF} · ${S.selTag}` : `${F.authors[0]} · ${REF} · ${S.selTag}`;
+  const wd = Math.max(tw(t1, FT.i16), tw(t2, '700 12px Bahnschrift, sans-serif')), r = pl.place(p.x, p.y, p.r + 8, wd, 36, dys);
+  if (!r) return '';
+  return leader(r, p.x, p.y, p.r + 8) + `<text class="ls1" x="${f1(r.x)}" y="${f1(r.y + 14)}">${esc(t1)}</text><text class="ls2" x="${f1(r.x)}" y="${f1(r.y + 31)}">${esc(t2)}</text>`;
+}
+function arcPath(s, t, earlier, horiz, lim) {
+  const sg = earlier ? -1 : 1;
+  if (horiz) {
+    const h = Math.min(150, 24 + Math.abs(t.x - s.x) * 0.3) * sg;
+    return `M${f1(s.x)},${f1(s.y)} C${f1(s.x)},${f1(clamp(s.y + h, lim[0], lim[1]))} ${f1(t.x)},${f1(clamp(t.y + h, lim[0], lim[1]))} ${f1(t.x)},${f1(t.y)}`;
+  }
+  const h = Math.min(110, 18 + Math.abs(t.y - s.y) * 0.22) * sg;
+  return `M${f1(s.x)},${f1(s.y)} C${f1(clamp(s.x + h, lim[0], lim[1]))},${f1(s.y)} ${f1(clamp(t.x + h, lim[0], lim[1]))},${f1(t.y)} ${f1(t.x)},${f1(t.y)}`;
+}
+const markSVG = (w, x, y, r, dim) => `<circle class="m ${w.level}${dim ? ' dim' : ''}" cx="${f1(x)}" cy="${f1(y)}" r="${r}" style="${w.prov ? `fill:#F3EFE6;stroke:${ink(w.group)};stroke-width:1.3` : `fill:${ink(w.group)}`}"><title>${esc(ttl(w))}, ${esc(w.author)}, ${w.year}</title></circle>`;
+function relationsLayer(POS, horiz, lim) {
+  const S0 = POS[F.id]; if (!S0) return '';
+  let arcs = '', rings = '';
+  F.relations.slice().sort((a, b) => a.strength - b.strength).forEach(r => {
+    const t = POS[r.work.id]; if (!t) return;
+    const d = arcPath(S0, t, r.direction === 'earlier', horiz, lim);
+    arcs += `<path class="ah" d="${d}"/><path class="ar" style="stroke-width:${f1(0.6 + r.strength * 0.7)}" d="${d}"/>`;
+    rings += `<circle class="rr" cx="${f1(t.x)}" cy="${f1(t.y)}" r="${f1(t.r + 3)}"/>`;
+  });
+  rings += `<circle class="rs0" cx="${f1(S0.x)}" cy="${f1(S0.y)}" r="${f1(S0.r + 1.6)}" style="fill:${ink(FG)}"/><circle class="rs" cx="${f1(S0.x)}" cy="${f1(S0.y)}" r="${f1(S0.r + 6)}"/>`;
+  return arcs + rings;
+}
+function blockMarks(pl, POS) { [F.id, ...Object.keys(RELMAP)].forEach(id => { const p = POS[id]; if (p) { const k = id === F.id ? 8 : 4; pl.block({ x: p.x - p.r - k, y: p.y - p.r - k, w: 2 * (p.r + k), h: 2 * (p.r + k) }); } }); }
+const relOrder = () => F.relations.slice().sort((a, b) => (b.strength - a.strength) || (a.work.year - b.work.year));
+
+/* ---------- desktop timeline: horizontal plate ---------- */
+function timelineSVG(w, h, o) {
+  const padL = 40, padR = o.compact ? 176 : 214, padT = 66, padB = o.compact ? 50 : 78;
+  const x0 = padL, x1 = w - padR, yT = padT, yB = h - padB, bh = (yB - yT) / GROUPS.length;
+  let X, ppy;
+  if (o.from < 1800) { const e1 = 28, e2 = 96; ppy = (x1 - x0 - e1 - e2) / 226; X = y => y <= 1500 ? x0 + (y - 160) / 1340 * e1 : y <= 1800 ? x0 + e1 + (y - 1500) / 300 * e2 : x0 + e1 + e2 + (y - 1800) * ppy; }
+  else { ppy = (x1 - x0) / (2026 - o.from); X = y => x0 + (y - o.from) * ppy; }
+  let s = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(S.tlAria)}">`;
+  D.eras.forEach((e, i) => {
+    const a = Math.max(e.start, o.from), b = e.end ? e.end + 1 : 2026; if (b <= a) return;
+    const xa = X(a), xb = X(Math.min(b, 2026)), name = L(e.name);
+    if (i % 2) s += `<rect x="${f1(xa)}" y="${yT}" width="${f1(xb - xa)}" height="${f1(yB - yT)}" fill="#EBE5D8"/>`;
+    if (a > o.from || e.start === 160) s += `<line class="eb" x1="${f1(xa)}" x2="${f1(xa)}" y1="6" y2="${yT}"/>`;
+    let ln = wrap(name, xb - xa - 9, FT.s12); if (ln.length > 3) ln = wrap(name.split(':')[0], xb - xa - 9, FT.s12).slice(0, 3);
+    s += `<text class="et" x="${f1(xa + 5)}" y="17"><tspan class="ey">${e.start}–${e.end || ''}</tspan>${ln.map(l => `<tspan x="${f1(xa + 5)}" dy="13">${esc(l)}</tspan>`).join('')}</text>`;
+  });
+  for (let y = Math.ceil(Math.max(o.from, 1800) / 10) * 10; y <= 2020; y += 10) if (y > o.from) s += `<line class="${y % 50 ? 'g1' : 'g2'}" x1="${f1(X(y))}" x2="${f1(X(y))}" y1="${yT}" y2="${f1(yB)}"/>`;
+  if (o.from < 1800) [1500, 1600, 1700].forEach(y => { s += `<line class="g1" x1="${f1(X(y))}" x2="${f1(X(y))}" y1="${yT}" y2="${f1(yB)}"/>`; });
+  s += `<text class="an" x="${x1 + 16}" y="${yT - 8}">${S.rowsHead}</text>`;
+  GROUPS.forEach((g, i) => {
+    const y = yT + i * bh, tx = x1 + 16;
+    if (i) s += `<line class="bs" x1="${x0}" x2="${x1}" y1="${f1(y)}" y2="${f1(y)}"/>`;
+    s += `<line class="tabl" x1="${x1}" x2="${w - 10}" y1="${f1(y)}" y2="${f1(y)}"/>`;
+    s += `<text class="rl" x="${x0 / 2}" y="${f1(y + bh / 2 + 5)}" text-anchor="middle">${LET[i]}</text>`;
+    const nl = wrap(L(g.label), padR - 44, FT.s13).slice(0, 3);
+    s += `<circle cx="${tx + 5}" cy="${f1(y + 15)}" r="5" fill="${ink(g.id)}"/><text class="tl" x="${tx + 16}" y="${f1(y + 20)}"><tspan class="tlt">${LET[i]}</tspan>${nl.map((l, k) => `<tspan x="${tx}" dy="${k ? 15 : 18}">${esc(l)}</tspan>`).join('')}<tspan class="tlc" x="${tx}" dy="15">${S.nworks(fmt(GCNT[g.id] || 0))}</tspan></text>`;
+  });
+  s += `<line class="tabl" x1="${x1}" x2="${w - 10}" y1="${f1(yB)}" y2="${f1(yB)}"/>`;
+  const R = { core: 5.2, relevant: 3.6, context: 2.4 }, POS = {};
+  GROUPS.forEach((g, i) => {
+    const cy0 = yT + i * bh + bh / 2;
+    const items = WORKS.filter(wk => wk.group === g.id && wk.year >= o.from).sort(byLY);
+    const off = swarm(items, wk => X(wk.year), bh / 2 - 7, wk => R[wk.level], 1.5);
+    items.forEach(wk => { const x = X(wk.year), y = cy0 + off.get(wk.id); POS[wk.id] = { x, y, r: R[wk.level] }; s += markSVG(wk, x, y, R[wk.level], o.compact && !(wk.id in RELMAP) && wk.id !== F.id); });
+  });
+  s += `<rect class="neat" x="${x0}" y="${yT}" width="${x1 - x0}" height="${f1(yB - yT)}" fill="none"/><rect class="neat2" x="${x0 - 4}" y="${yT - 4}" width="${x1 - x0 + 8}" height="${f1(yB - yT + 8)}" fill="none"/>`;
+  s += relationsLayer(POS, true, [yT + 4, yB - 4]);
+  const pl = placer({ x0: x0 + 2, x1: x1 - 2, y0: yT + 2, y1: yB - 2 }); blockMarks(pl, POS);
+  if (POS[F.id]) s += selTag(POS[F.id], pl, [-30, 30, -48, 48, -66, 66, 0, -84, 84]);
+  relOrder().forEach(r => { const wk = BY[r.work.id], p = POS[r.work.id]; if (wk && p) s += workLabel(wk, p, pl, '', FT.i13); });
+  if (!o.compact) ['a-true-story', 'utopia', 'frankenstein', 'the-time-machine', 'neuromancer'].forEach(id => { const wk = BY[id], p = POS[id]; if (wk && p && !(id in RELMAP)) s += workLabel(wk, p, pl, 'lm', FT.i13); });
+  const ticks = o.from < 1800 ? [160, 1500, 1800, 1825, 1850, 1875, 1900, 1925, 1950, 1975, 2000] : [1900, 1925, 1950, 1975, 2000].filter(y => y > o.from);
+  if (!o.compact) EVENTS.reduce((lanes, e, i) => {
+    const x = X(e.year), lab = String(i + 1), wd = tw(lab, FT.s12b) + 2;
+    let ln = lanes.findIndex(r => x - wd / 2 >= r + 3); if (ln < 0) ln = lanes.length - 1; lanes[ln] = x + wd / 2;
+    const yb = yB + 40 + ln * 17;
+    s += `<line class="evl" x1="${f1(x)}" x2="${f1(x)}" y1="${yB + 6}" y2="${yb - 11}"/><text class="evn" x="${f1(x)}" y="${yb}" text-anchor="middle">${lab}<title>${e.year}: ${esc(L(e.label))}</title></text>`;
+    return lanes;
+  }, [-1e9, -1e9, -1e9]);
+  EVENTS.forEach(e => { if (e.year >= o.from) s += `<line class="evt" x1="${f1(X(e.year))}" x2="${f1(X(e.year))}" y1="${f1(yB - 6)}" y2="${f1(yB + 6)}"/>`; });
+  ticks.forEach(y => { s += `<line class="tk" x1="${f1(X(y))}" x2="${f1(X(y))}" y1="${f1(yB)}" y2="${f1(yB + 5)}"/><text class="yl" x="${f1(X(y))}" y="${f1(yB + 19)}" text-anchor="middle">${y}</text>`; });
+  s += `<text class="yl" x="${f1(X(2026))}" y="${f1(yB + 19)}" text-anchor="end">${S.present}</text>`;
+  if (o.from < 1800) {
+    [1500, 1800].forEach(y => { const x = X(y); s += `<path class="brk" d="M${f1(x - 4)},${f1(yB + 6)} l5,-12 M${f1(x)},${f1(yB + 6)} l5,-12"/>`; });
+    s += `<text class="an" x="${x0}" y="${f1(yB + 38)}">${S.compressed}</text>`;
+  }
+  const sx = x1 + 16, sy = yB + 24, sl = 25 * ppy;
+  for (let k = 0; k < 5; k++) s += `<rect class="scb${k % 2 ? ' w' : ''}" x="${f1(sx + k * sl / 5)}" y="${f1(sy)}" width="${f1(sl / 5)}" height="5"/>`;
+  s += `<text class="sc" x="${sx}" y="${f1(sy + 18)}">${S.scale(25, o.from < 1800)}</text>`;
+  return s + '</svg>';
+}
+
+/* ---------- phone timeline: the year axis runs down the page ---------- */
+function timelineV(w) {
+  const gut = 54, padR = 6, top = 34, HDR = 22, cw = (w - gut - padR) / GROUPS.length, e1 = 22, e2 = 70, ppy = 4.4;
+  const base = y => y <= 1500 ? (y - 160) / 1340 * e1 : y <= 1800 ? e1 + (y - 1500) / 300 * e2 : e1 + e2 + (y - 1800) * ppy;
+  const eraK = y => { let k = 0; D.eras.forEach((e, i) => { if (y >= e.start) k = i; }); return k; };
+  const Y = y => top + base(y) + HDR * (eraK(y) + 1);
+  const yEnd = Y(2026), h = Math.ceil(yEnd + 22);
+  let s = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(S.tlAria)}">`;
+  D.eras.forEach((e, k) => {
+    const ya = top + base(e.start) + HDR * k, yb = k < D.eras.length - 1 ? top + base(D.eras[k + 1].start) + HDR * (k + 1) : yEnd;
+    if (k % 2) s += `<rect x="${gut}" y="${f1(ya + HDR)}" width="${f1(w - gut - padR)}" height="${f1(yb - ya - HDR)}" fill="#EBE5D8"/>`;
+    s += `<rect x="0" y="${f1(ya)}" width="${w}" height="${HDR}" fill="#E1D9C8"/>`;
+    const yrs = `${e.start}–${e.end || ''}`; let nm = L(e.name);
+    if (tw(yrs + '  ' + nm, FT.s12) > w - 14) nm = nm.split(':')[0];
+    s += `<text class="erh" x="6" y="${f1(ya + 15)}"><tspan class="ehy">${yrs}</tspan><tspan dx="7">${esc(nm)}</tspan></text>`;
+  });
+  [1800, 1825, 1850, 1875, 1900, 1925, 1950, 1975, 2000].forEach(y => { s += `<line class="g1" x1="${gut}" x2="${w - padR}" y1="${f1(Y(y))}" y2="${f1(Y(y))}"/>`; });
+  [160, 1500, 1800, 1850, 1875, 1900, 1950, 1975].forEach(y => { s += `<text class="yl" x="3" y="${f1(Y(y) + 4)}">${y}</text>`; });
+  s += `<line class="prl" x1="${gut}" x2="${w - padR}" y1="${f1(yEnd)}" y2="${f1(yEnd)}"/><text class="yl" x="3" y="${f1(yEnd + 15)}">${S.present}</text>`;
+  for (let i = 0; i <= GROUPS.length; i++) s += `<line class="cs" x1="${f1(gut + i * cw)}" x2="${f1(gut + i * cw)}" y1="${top}" y2="${f1(yEnd)}"/>`;
+  GROUPS.forEach((g, i) => { const cx = gut + i * cw + cw / 2; s += `<circle cx="${f1(cx - 7)}" cy="20" r="4.5" fill="${ink(g.id)}"/><text class="rl" x="${f1(cx + 5)}" y="25" text-anchor="middle">${LET[i]}</text>`; });
+  const R = { core: 4.2, relevant: 3, context: 2 }, POS = {};
+  GROUPS.forEach((g, i) => {
+    const cx0 = gut + i * cw + cw / 2, items = WORKS.filter(wk => wk.group === g.id).sort(byLY);
+    const off = swarm(items, wk => Y(wk.year), cw / 2 - 3, wk => R[wk.level], 1.4);
+    items.forEach(wk => { const x = cx0 + off.get(wk.id), y = Y(wk.year); POS[wk.id] = { x, y, r: R[wk.level] }; s += markSVG(wk, x, y, R[wk.level], false); });
+  });
+  s += relationsLayer(POS, false, [gut + 2, w - 2]);
+  const pl = placer({ x0: gut + 2, x1: w - 2, y0: top + 2, y1: yEnd - 2 }); blockMarks(pl, POS);
+  if (POS[F.id]) s += selTag(POS[F.id], pl, [-26, 26, -44, 44, -62, 62, -80, 80]);
+  relOrder().forEach(r => { const wk = BY[r.work.id], p = POS[r.work.id]; if (wk && p) s += workLabel(wk, p, pl, 'sm', FT.i125); });
+  let last = -1e9;
+  EVENTS.forEach((e, i) => {
+    const yy = Y(e.year), ly = Math.max(yy + 4, last + 13); last = ly;
+    s += `<line class="evt" x1="${gut - 6}" x2="${gut}" y1="${f1(yy)}" y2="${f1(yy)}"/>`;
+    if (ly - 4 - yy > 2) s += `<line class="evl" x1="${gut - 6}" x2="${gut - 9}" y1="${f1(yy)}" y2="${f1(ly - 4)}"/>`;
+    s += `<text class="evn" x="${gut - 9}" y="${f1(ly)}" text-anchor="end">${i + 1}</text>`;
+  });
+  return s + '</svg>';
+}
+
+/* ---------- theme river: profiles on the shared year axis ---------- */
+function profile(x0, y0, w, h, ser, max, col, o = {}) {
+  const X = yr => x0 + (yr - RD0) / (RD1 - RD0) * w, V = v => y0 + h - Math.min(v, max) / max * h;
+  const hasCI = Array.isArray(ser[0]), val = i => hasCI ? ser[i][0] : ser[i], sw = o.sw || 2;
+  const seg = (a, b) => { const r = []; for (let i = Math.max(0, a); i <= b; i++) r.push(i); return r; };
+  let s = '';
+  RW.forEach((r, i) => { if (r[4]) s += `<rect x="${f1(X(BND[i][0]))}" y="${f1(y0)}" width="${f1(X(BND[i][1]) - X(BND[i][0]))}" height="${f1(h)}" fill="url(#hatch)"/>`; });
+  s += `<line class="pg" x1="${f1(x0)}" x2="${f1(x0 + w)}" y1="${f1(V(max / 2))}" y2="${f1(V(max / 2))}"/><line class="pg" x1="${f1(x0)}" x2="${f1(x0 + w)}" y1="${f1(y0)}" y2="${f1(y0)}"/>`;
+  if (hasCI) {
+    const band = idx => idx.map(i => `${f1(X(MID[i]))},${f1(V(ser[i][2]))}`).concat(idx.slice().reverse().map(i => `${f1(X(MID[i]))},${f1(V(ser[i][1]))}`)).join(' ');
+    s += `<polygon points="${band(seg(0, CUT - 1))}" style="fill:${col};fill-opacity:.18"/>`;
+    if (CUT < RW.length) s += `<polygon points="${band(seg(CUT - 1, RW.length - 1))}" style="fill:${col};fill-opacity:.08"/>`;
+  }
+  const line = idx => idx.map((i, k) => `${k ? 'L' : 'M'}${f1(X(MID[i]))},${f1(V(val(i)))}`).join('');
+  s += `<path d="${line(seg(0, CUT - 1))}" style="fill:none;stroke:${col};stroke-width:${sw};stroke-linejoin:round"/>`;
+  if (CUT < RW.length) {
+    s += `<path d="${line(seg(CUT - 1, RW.length - 1))}" style="fill:none;stroke:${col};stroke-width:${sw};stroke-dasharray:3 3"/>`;
+    for (let i = CUT; i < RW.length; i++) s += `<circle cx="${f1(X(MID[i]))}" cy="${f1(V(val(i)))}" r="2.4" style="fill:#F3EFE6;stroke:${col};stroke-width:1.2"/>`;
+  }
+  RW.forEach((r, i) => { if (val(i) > max) s += `<path d="M${f1(X(MID[i]) - 4)},${f1(y0 + 6)} L${f1(X(MID[i]))},${f1(y0)} L${f1(X(MID[i]) + 4)},${f1(y0 + 6)}" style="fill:none;stroke:${col};stroke-width:1.4"/>`; });
+  s += `<line class="pb" x1="${f1(x0)}" x2="${f1(x0 + w)}" y1="${f1(y0 + h)}" y2="${f1(y0 + h)}"/><line class="prl" x1="${f1(X(2026))}" x2="${f1(X(2026))}" y1="${f1(y0)}" y2="${f1(y0 + h)}"/>`;
+  if (o.sel) s += `<line class="sel" x1="${f1(X(F.year))}" x2="${f1(X(F.year))}" y1="${f1(y0)}" y2="${f1(y0 + h)}"/>`;
+  return s;
+}
+function nStrip(x0, y0, w, h) {
+  const X = yr => x0 + (yr - RD0) / (RD1 - RD0) * w; let s = '';
+  RW.forEach((r, i) => {
+    const a = X(BND[i][0]), b = X(BND[i][1]), bh = r[2] / NMAX * h;
+    if (r[4]) s += `<rect x="${f1(a)}" y="${f1(y0)}" width="${f1(b - a)}" height="${f1(h)}" fill="url(#hatch)"/>`;
+    s += `<rect class="${r[3] ? 'nbc' : 'nb'}" x="${f1(a + .6)}" y="${f1(y0 + h - bh)}" width="${f1(Math.max(.5, b - a - 1.2))}" height="${f1(Math.max(.5, bh))}"/>`;
+  });
+  return s + `<line class="pb" x1="${f1(x0)}" x2="${f1(x0 + w)}" y1="${f1(y0 + h)}" y2="${f1(y0 + h)}"/><text class="sc" x="${f1(X(MID[NMAXI]))}" y="${f1(y0 - 3)}" text-anchor="middle">${fmt(NMAX)}</text>`;
+}
+const winLab = i => `${RW[i][0]}–${RW[i][1]}`;
+function riverSVG(w, h) {
+  const insetW = Math.round(w * 0.3), xi1 = w - 22, xi0 = xi1 - insetW, x0 = 40, x1 = xi0 - 66;
+  const yT = 48, yRows = h - 34 - 44 - 14, rh = (yRows - yT) / GROUPS.length, ph = rh - 30;
+  const X = yr => x0 + (yr - RD0) / (RD1 - RD0) * (x1 - x0);
+  let s = `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(S.rvAria)}">`;
+  s += `<rect x="${x0}" y="${yT - 26}" width="18" height="11" fill="url(#hatch)" stroke="#C2B9A6" stroke-width=".6"/><text class="an" x="${x0 + 24}" y="${yT - 16}">${S.thinTop}</text>`;
+  if (CUT < RW.length) { const a = X(MID[CUT]) - 3, b = X(2026); s += `<path class="ld" d="M${f1(a)},${yT - 8} V${yT - 15} H${f1(b)} V${yT - 8}"/><text class="an" x="${f1(a - 6)}" y="${yT - 11}" text-anchor="end">${S.cutTop}</text>`; }
+  GROUPS.forEach((g, i) => {
+    const top = yT + i * rh, py = top + 24, ser = D.river.groups[g.id] || [], v = ser[LASTFULL];
+    if (i) s += `<line class="bs" x1="${x0}" x2="${x1}" y1="${f1(top)}" y2="${f1(top)}"/>`;
+    s += `<text class="rl" x="20" y="${f1(py + ph / 2 + 5)}" text-anchor="middle">${LET[i]}</text>`;
+    s += `<circle cx="${x0 + 10}" cy="${f1(top + 12)}" r="4.5" fill="${ink(g.id)}"/><text class="rn" x="${x0 + 20}" y="${f1(top + 17)}">${esc(L(g.label))}${g.id === 'minds-machines' ? `<tspan class="op" dx="10">${S.opened}</tspan>` : ''}</text>`;
+    if (v) s += `<text class="rv" x="${x1 - 4}" y="${f1(top + 17)}" text-anchor="end">${winLab(LASTFULL)}: <tspan class="rvb">${pct(v[0])}</tspan> (${fmt(v[1] * 100, 1)}–${pct(v[2])})</text>`;
+    if (ser.length) s += profile(x0, py, x1 - x0, ph, ser, 1, ink(g.id), { sel: g.id === FG });
+    s += `<text class="sc" x="${x1 + 6}" y="${f1(py + 4)}">100%</text><text class="sc" x="${x1 + 6}" y="${f1(py + ph / 2 + 4)}">50%</text>`;
+    if (g.id === FG) s += `<text class="selt" x="${f1(X(F.year) + 6)}" y="${f1(py + 12)}">${esc(ttl(F))}, ${F.year}</text>`;
+    if (g.id === 'minds-machines') s += `<path class="lead" d="M${x1 + 2},${f1(top + 6)} H${xi0 - 8} M${xi0 - 14},${f1(top + 2)} L${xi0 - 8},${f1(top + 6)} L${xi0 - 14},${f1(top + 10)}"/>`;
+  });
+  const ny = yRows + 16, nh = 34;
+  s += `<text class="rl" x="20" y="${ny + nh / 2 + 5}" text-anchor="middle" style="font-style:italic">n</text><text class="an" x="${x0 + 6}" y="${ny + 10}">${S.nWorks}</text>` + nStrip(x0, ny, x1 - x0, nh);
+  [1825, 1850, 1875, 1900, 1925, 1950, 1975, 2000].forEach(y => { s += `<line class="tk" x1="${f1(X(y))}" x2="${f1(X(y))}" y1="${ny + nh}" y2="${ny + nh + 5}"/><text class="yl" x="${f1(X(y))}" y="${ny + nh + 19}" text-anchor="middle">${y}</text>`; });
+  s += `<text class="yl" x="${f1(X(2026))}" y="${ny + nh + 19}" text-anchor="middle">${S.present}</text>`;
+  const iy0 = 16, iy1 = h - 12, codes = Object.keys(D.river.codes), ix0 = xi0 + 18, ix1 = xi1 - 44, iTop = iy0 + 70, iBot = iy1 - 34, irh = (iBot - iTop) / codes.length, iph = irh - 32;
+  const IX = yr => ix0 + (yr - RD0) / (RD1 - RD0) * (ix1 - ix0), mm = GROUPS.find(g => g.id === 'minds-machines');
+  s += `<rect x="${xi0}" y="${iy0}" width="${insetW}" height="${iy1 - iy0}" fill="#F8F5EE"/><rect class="neat" x="${xi0}" y="${iy0}" width="${insetW}" height="${iy1 - iy0}" fill="none"/><rect class="neat2" x="${xi0 - 4}" y="${iy0 - 4}" width="${insetW + 8}" height="${iy1 - iy0 + 8}" fill="none"/>`;
+  s += `<text class="ih" x="${ix0}" y="${iy0 + 24}">${(S.inset + ' A').toUpperCase()}</text><text class="an" x="${xi1 - 18}" y="${iy0 + 24}" text-anchor="end">${S.insetScale}</text><text class="it" x="${ix0}" y="${iy0 + 52}">${esc(S.insetTitle(L(mm ? mm.label : '')))}</text>`;
+  codes.forEach((c, k) => {
+    const top = iTop + k * irh, py = top + 24, ser = D.river.codes[c], lab = D.codes[c] ? L(D.codes[c].label) : c;
+    s += `<text class="rn" x="${ix0}" y="${f1(top + 15)}">${esc(lab)}</text><text class="rv" x="${ix1}" y="${f1(top + 15)}" text-anchor="end">${winLab(LASTFULL)}: <tspan class="rvb">${pct(ser[LASTFULL])}</tspan></text>`;
+    s += profile(ix0, py, ix1 - ix0, iph, ser, 0.5, ink('minds-machines'), { sw: 1.6 });
+    s += `<text class="sc" x="${ix1 + 6}" y="${f1(py + 4)}">50%</text><text class="sc" x="${ix1 + 6}" y="${f1(py + iph / 2 + 4)}">25%</text>`;
+  });
+  [1850, 1900, 1950, 2000].forEach(y => { s += `<text class="yl" x="${f1(IX(y))}" y="${iBot + 20}" text-anchor="middle">${y}</text>`; });
+  return s + '</svg>';
+}
+
+/* ---------- the entry (work panel) ---------- */
+function panelHTML() {
+  const g = GROUPS[GI[FG]];
+  const sec = (title, inner, order, extra = '') => `<details open class="sec" style="order:${order}"><summary><h3>${title}${extra}</h3></summary>${inner}</details>`;
+  const prose = k => `<div class="prose"><p>${esc(L(F.texts[k]))}</p></div>`;
+  const cover = F.cover ? `<figure class="cover" style="order:1"><img src="${F.cover.src}" width="${F.cover.width}" height="${F.cover.height}" alt="${esc(S.coverOf(ttl(F)))}"><figcaption>${F.cover.firstEdition ? `<b>${S.firstEd}</b> · ` : ''}${esc(F.cover.edition)}. ${S.credit}: ${esc(F.cover.credit)}.</figcaption></figure>` : '';
+  const head = `<header class="eh" style="order:2"><p class="kick">${S.entry} ${REF} · ${esc(L(g.label))}</p><h2 class="etitle">${esc(ttl(F))}</h2>${PT && F.titlePt && F.titlePt !== F.title ? `<p class="eorig">${S.original}: <i>${esc(F.title)}</i></p>` : ''}<p class="eauth">${esc(F.authors.join(', '))}</p></header>`;
+  const aw = (F.awards || []).map(a => `${esc(a.award)}, ${esc(a.category)}, ${a.year} (${S.res[a.result] || esc(a.result)})`).join('; ');
+  const facts = `<dl class="facts" style="order:3"><dt>${S.year}</dt><dd class="num">${F.year}</dd><dt>${S.format}</dt><dd>${S.fmts[F.format] || esc(F.format)}</dd><dt>${S.tradition}</dt><dd>${esc(L(D.traditions[F.tradition]))}</dd><dt>${S.level}</dt><dd><svg width="13" height="13" aria-hidden="true"><circle cx="6.5" cy="6.5" r="5.2" fill="${ink(FG)}" stroke="#1B2230" stroke-width=".9"/></svg> ${S.lv[F.level]}</dd>${aw ? `<dt>${S.award}</dt><dd>${aw}</dd>` : ''}<dt>${S.gridref}</dt><dd>${S.plate} 01, ${REF}</dd></dl>`;
+  const tens = F.tension ? `<p class="tens"><span class="lbl">${S.tension}</span><b>${esc(L(F.tension.poles[0]))} / ${esc(L(F.tension.poles[1]))}.</b> ${esc(L(F.tension.description))}</p>` : '';
+  const nov = F.novum.map(n => { const c = D.codes[n.code] || {}; return `<div class="nv"><p class="nvh"><span class="gl" style="--c:${ink(c.group)}">${LET[GI[c.group]] || ''}</span><b>${esc(L(c.label) || n.code)}</b><span class="mode">${S.modes[n.mode] || esc(n.mode)}</span></p><p>${esc(L(n.description))}</p></div>`; }).join('') + (F.extrapolation ? `<p class="xp"><span class="lbl">${S.extrap}</span>${esc(L(F.extrapolation))}</p>` : '');
+  const qs = F.questions.map(q => { const c = D.codes[q.code] || {}; return `<div class="q"><p class="qh"><b>${esc(L(c.label) || q.code)}</b><span class="pips" role="img" aria-label="${S.weight} ${q.weight}/3">${[1, 2, 3].map(k => `<i class="${k <= q.weight ? 'on' : ''}"></i>`).join('')}</span><span class="qw">${S.weight} ${q.weight}/3</span></p><p>${esc(L(q.note))}</p></div>`; }).join('');
+  const TINT = ['#E2C8BD', '#EBDBD2', '#E4DFD4', '#D6E0DC', '#C6D6D1'];
+  const axes = S.axes.map(([key, name, lo, hi, sub]) => {
+    const v = F.stance[key], hide = key === 'horizon';
+    const cells = [-2, -1, 0, 1, 2].map(k => k === v ? (hide ? `<span class="cell" data-t="${sgn(k)}" style="background:${TINT[k + 2]}"></span>` : `<span class="cell v">${sgn(k)}</span>`) : `<span class="cell" style="background:${TINT[k + 2]}"></span>`).join('');
+    return `<div class="ax${hide ? ' sp' : ''}"><p class="axn">${name}<small>${sub}</small></p><div class="cells">${cells}${hide ? `<button class="reveal" type="button">${S.show}</button>` : ''}</div><p class="ends"><span>${lo}</span><span>${hi}</span></p>${hide ? `<p class="spn">${S.spoilEnd}</p>` : ''}</div>`;
+  }).join('') + `<div class="spnote"><p class="spn">${S.spoilNote}</p><button class="reveal2" type="button">${S.show}</button><p class="note" hidden>${esc(L(F.stance.note))}</p></div>`;
+  const thumb = wk => D.covers[wk.id] ? `<img src="${D.covers[wk.id]}" alt="" width="52" height="78">` : `<span class="ph"><i>${esc(ttl(wk))}</i></span>`;
+  const relLi = r => `<li class="rel"><div class="th">${thumb(r.work)}</div><div><p class="rh"><i>${esc(ttl(r.work))}</i><span class="yr num">${r.work.year}</span></p><p class="ra">${esc(r.work.author)} · ${S.lv[r.work.level] || ''}</p><p class="rt"><b>${S.types[r.type] || esc(r.type)}</b>·<span>${S.evid[r.evidence] || esc(r.evidence)}</span>·<span class="str" role="img" aria-label="${S.str(r.strength)}">${[1, 2, 3].map(k => `<i class="${k <= r.strength ? 'on' : ''}"></i>`).join('')}</span><span>${S.str(r.strength)}</span></p><p class="rd">${esc(L(r.description))}</p></div></li>`;
+  const ear = F.relations.filter(r => r.direction === 'earlier').sort((a, b) => a.work.year - b.work.year), lat = F.relations.filter(r => r.direction === 'later').sort((a, b) => a.work.year - b.work.year);
+  const rels = `<p class="rsub">${S.earlier} · ${ear.length}</p><ol class="rels">${ear.map(relLi).join('')}</ol><p class="here"><span>${F.year}</span><i>${esc(ttl(F))}</i> <em>· ${S.thisWork}</em></p><p class="rsub">${S.later} · ${lat.length}</p><ol class="rels">${lat.map(relLi).join('')}</ol>`;
+  const LN = F.lineage, cur = LN ? LN.steps.findIndex(st => st.current) : -1;
+  const lin = LN ? `<p class="lnt"><b>${esc(L(LN.title))}</b><br><span>${S.step(cur + 1, LN.steps.length)}</span></p><ol class="strip">${LN.steps.map(st => `<li class="${st.current ? 'cur' : ''}"><span class="y num">${st.year}</span><span class="t"><i>${esc(ttl(st))}</i>${st.current ? ` <em>${S.thisWork}</em>` : ''}<small>${esc(st.author)}</small></span></li>`).join('')}</ol>` : '';
+  const M = F.metrics || {};
+  const exp = `<div class="res"><span class="rk num">${fmt(M.resonanceRank)}</span><span class="rof">${S.of} ${fmt(M.measured)}</span>${M.resonanceRobust ? '' : `<span class="nrm">${S.notRobust}</span>`}</div><p class="small">${S.resLabel} ${S.resNote}</p><p class="small">${S.relCount(M.earlierRelated, M.laterRelated)}</p>`;
+  const ehead = `<div class="ehead"><span class="ref">${S.entry} · ${S.plate} 01 · ${REF}</span><span class="nav"><button type="button">← ${S.prev}</button><button type="button">${S.next} →</button></span><a class="close" href="${href('timeline')}">${S.close}<kbd>Esc</kbd></a></div>`;
+  const left = cover + facts + sec(S.stance, axes, 9) + sec(S.lineage, lin, 11) + sec(S.explore, exp, 12);
+  const right = head + sec(S.premise, prose('premise'), 4) + sec(S.discussion, prose('discussion') + tens, 5) + sec(S.significance, F.texts.significanceSpoiler ? `<div class="spnote"><p class="spn">${S.spoilEnd}</p><button class="reveal2" type="button">${S.show}</button><p class="note" hidden>${esc(L(F.texts.significance))}</p></div>` : prose('significance'), 6) + sec(S.novum, nov, 7) + sec(S.questions, qs, 8) + sec(S.relations, rels, 10, `<small>${S.relCount(ear.length, lat.length)}</small>`);
+  return `<div class="entry">${ehead}<div class="ecols"><div class="ecol">${left}</div><div class="ecol">${right}</div></div></div>`;
+}
+
+/* ---------- chrome ---------- */
+const langLinks = () => ['en', 'pt'].map(l => `<a class="${l === LANG ? 'on' : ''}" href="?view=${VIEW}&lang=${l}" hreflang="${l}">${l.toUpperCase()}</a>`).join('');
+const sw = (inner, w = 30, h = 18) => `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${inner}</svg>`;
+const dot = (r, extra = '') => `<circle cx="15" cy="9" r="${r}" fill="${ink(FG)}" ${extra}/>`;
+const legendTL = () => `<h2>${S.legend}</h2><ul class="lg">
+<li>${sw(dot(5.2, 'stroke="#1B2230" stroke-width=".9"'))}<span>${S.lv.core}<b>${fmt(CNT.core || 0)}</b></span></li>
+<li>${sw(dot(3.6))}<span>${S.lv.relevant}<b>${fmt(CNT.relevant || 0)}</b></span></li>
+<li>${sw(dot(2.4))}<span>${S.lv.context}<b>${fmt(CNT.context || 0)}</b></span></li>
+<li>${sw(`<circle cx="15" cy="9" r="3.6" fill="#F3EFE6" stroke="${ink(FG)}" stroke-width="1.3"/>`)}<span>${S.prov}<b>${fmt(PROV)}</b></span></li>
+<li>${sw(dot(6.8, 'stroke="#1B2230"') + '<circle cx="15" cy="9" r="8" fill="none" stroke="#B8126F" stroke-width="1.8"/>')}<span>${S.sel}</span></li>
+<li>${sw('<path d="M3,9 C3,1 14,1 14,9 M16,9 C16,17 27,17 27,9" fill="none" stroke="#B8126F" stroke-width="1.6"/>')}<span>${S.arcs}</span></li>
+<li>${sw('<path d="M2,4 H28" stroke="#B8126F" stroke-width="1.3"/><path d="M2,9 H28" stroke="#B8126F" stroke-width="2"/><path d="M2,14.5 H28" stroke="#B8126F" stroke-width="2.7"/>')}<span>${S.strength}</span></li>
+<li>${sw('<rect x="1" y="1" width="28" height="16" fill="#EBE5D8"/><line x1="1" x2="1" y1="0" y2="18" stroke="#1B2230" stroke-dasharray="2 3"/>')}<span>${S.era}</span></li>
+<li>${sw('<line x1="1" x2="14" y1="5" y2="5" stroke="#1B2230"/><line x1="7" x2="7" y1="0" y2="10" stroke="#1B2230" stroke-width="1.5"/><text x="16" y="16" style="font:700 12px Bahnschrift,sans-serif;fill:#1B2230">1</text>')}<span>${S.event}</span></li>
+<li>${sw(GROUPS.map((g, i) => `<circle cx="${3 + i * 4}" cy="${i % 2 ? 12 : 6}" r="2.6" fill="${ink(g.id)}"/>`).join(''))}<span>${S.rows}</span></li></ul>`;
+const ss = ink('social-orders');
+const legendRV = () => `<h2>${S.legend}</h2><ul class="lg">
+<li>${sw(`<path d="M2,12 L10,7 L18,9 L28,4" fill="none" stroke="${ss}" stroke-width="2"/>`)}<span>${S.share}</span></li>
+<li>${sw(`<path d="M2,15 L10,10 L18,12 L28,8 L28,1 L18,5 L10,3 L2,7Z" fill="${ss}" fill-opacity=".2"/>`)}<span>${S.ci}</span></li>
+<li>${sw('<rect x="2" y="1" width="26" height="16" fill="url(#hatch)" stroke="#C2B9A6" stroke-width=".6"/>')}<span>${S.thin}</span></li>
+<li>${sw(`<path d="M2,12 L28,6" stroke="${ss}" stroke-width="2" stroke-dasharray="3 3"/><circle cx="15" cy="9" r="2.4" fill="#F3EFE6" stroke="${ss}" stroke-width="1.2"/>`)}<span>${S.cut}</span></li>
+<li>${sw('<line x1="15" x2="15" y1="1" y2="17" stroke="#465063" stroke-dasharray="3 3"/>')}<span>${S.presentL}</span></li>
+<li>${sw('<line x1="15" x2="15" y1="1" y2="17" stroke="#B8126F" stroke-width="1.6"/>')}<span>${S.sel}: ${esc(ttl(F))}, ${F.year}</span></li>
+<li>${sw('<line x1="2" x2="28" y1="16" y2="16" stroke="#1B2230"/><line x1="2" x2="28" y1="9" y2="9" stroke="#BFB5A1" stroke-dasharray="1 3"/><line x1="2" x2="28" y1="2" y2="2" stroke="#BFB5A1" stroke-dasharray="1 3"/>')}<span>${S.rowScale}</span></li>
+<li>${sw('<rect x="3" y="10" width="5" height="7" class="nb"/><rect x="10" y="4" width="5" height="13" class="nb"/><rect x="17" y="7" width="5" height="10" class="nb"/><rect x="24" y="12" width="4" height="5" class="nbc"/>')}<span>${S.nWorks}</span></li></ul>`;
+function front() {
+  return `<aside class="front"><div class="mast"><p class="kick">${S.kicker}</p><h1><a href="${href('timeline')}">${S.title}</a></h1><p class="sub">${S.sub(fmt(N), NTRAD, YMIN, YMAX, fmt(D.counts.relations))}</p></div>
+<nav class="plates" aria-label="${S.plates}"><h2>${S.plates}</h2><ol>${SCREENS.map((s, i) => `<li class="${s[0] === VIEW ? 'on' : ''}"><a href="${href(s[0])}"${s[0] === VIEW ? ' aria-current="page"' : ''}><span class="n">${String(i + 1).padStart(2, '0')}</span>${PT ? s[2] : s[1]}</a></li>`).join('')}</ol></nav>
+<section class="legend">${VIEW === 'river' ? legendRV() : legendTL()}</section></aside>`;
+}
+const thumbs = () => `<aside class="thumbs"><a class="spine" href="${href('timeline')}">${S.title}</a><nav class="tabs" aria-label="${S.plates}">${SCREENS.map((s, i) => `<a class="${s[0] === VIEW ? 'on' : ''}" href="${href(s[0])}" title="${PT ? s[2] : s[1]}"><span>${String(i + 1).padStart(2, '0')}</span>${s[0] === VIEW ? `<span class="nm">${PT ? s[2] : s[1]}</span>` : ''}</a>`).join('')}</nav></aside>`;
+function runhead() {
+  const pv = VIEW === 'river' ? 'river' : 'timeline';
+  return `<header class="runhead"><div class="rh1"><p class="pl">${S.plate} ${pnum(pv)}<b>${sname(pv)}</b></p><p class="vsw"><span class="on">${S.map}</span><span>${S.table}</span></p>
+<label class="search"><span>${S.search}</span><input type="search" placeholder="${S.searchPh}"></label><p class="tog">${S.spoilers}: <b>${S.hidden}</b><button type="button">${S.show}</button></p><p class="lang">${langLinks()}</p></div>
+<div class="rh2"><span class="lbl">${S.filters}</span>${S.fl.map(f => `<button type="button" class="fb">${f}</button>`).join('')}<span class="sep"></span><span class="lbl">${S.colour}</span><span class="seg"><b>${S.byGroup}</b><span>${S.byTrad}</span></span><p class="count">${S.count(fmt(N), fmt(N))}</p></div></header>`;
+}
+const evList = () => EVENTS.map((e, i) => `<li><b>${i + 1}</b><span class="num">${e.year}</span><span>${esc(L(e.label))}</span></li>`).join('');
+const nRel = F.relations.length, nE = F.relations.filter(r => r.direction === 'earlier').length;
+
+function buildDesk(app) {
+  app.className = 'desk v-' + VIEW;
+  let foot;
+  if (VIEW === 'work') foot = `<div class="foot one"><p class="cap"><b>${S.plate} 01</b>${S.capWork(1880, 2026)}</p></div>`;
+  else if (VIEW === 'river') foot = `<div class="foot rv"><p class="cap"><b>${S.plate} ${pnum('river')}</b>${S.capRV}</p><div class="notes"><h4>${S.notesH}</h4><ul><li>${S.rvThin(RW.filter(r => r[4]).map(r => `${r[0]}–${r[1]}`).join(', '))}</li>${CUT < RW.length ? `<li>${S.rvCut(RW[CUT][0], RW[RW.length - 1][0])}</li>` : ''}<li>${S.rvWhole}</li></ul></div></div>`;
+  else foot = `<div class="foot"><p class="cap"><b>${S.plate} 01</b>${S.capTL(ttl(F), nE, nRel - nE)}</p><div class="evk"><h4>${S.events}</h4><ol>${evList()}</ol></div></div>`;
+  app.innerHTML = (VIEW === 'work' ? thumbs() : front()) + `<main class="sheet">${runhead()}<div class="body"><div class="plate" id="plate"></div>${foot}${VIEW === 'work' ? `<section class="panel" aria-label="${S.entry}">${panelHTML()}</section>` : ''}</div></main>`;
+  const pl = document.getElementById('plate'), w = pl.clientWidth, h = pl.clientHeight;
+  pl.innerHTML = VIEW === 'river' ? riverSVG(w, h) : timelineSVG(w, h, VIEW === 'work' ? { from: 1880, compact: true } : { from: 0, compact: false });
+}
+function buildPhone(app) {
+  app.className = 'phone v-' + VIEW;
+  const W = Math.min(document.documentElement.clientWidth || VW, VW);
+  if (VIEW === 'work') {
+    app.innerHTML = `<header class="pbar"><a class="pbtn" href="${href('timeline')}">← ${S.back}</a><span class="ptitle" style="font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;text-align:center">${S.entry} ${REF}</span><a class="pbtn" href="${href('timeline')}">${S.close}</a></header><article class="panel">${panelHTML()}</article>`;
+    return;
+  }
+  const pv = VIEW === 'river' ? 'river' : 'timeline';
+  const top = `<header class="pbar"><a class="ptitle" href="${href('timeline')}">${S.title}</a><button class="pbtn" type="button">${S.search}</button><button class="pbtn" type="button">${S.plates}</button></header>
+<div class="pfilt"><p class="count">${S.count(fmt(N), fmt(N))}</p><button class="pbtn" type="button">${S.filters}</button><p class="lang">${langLinks()}</p></div>
+<section class="phead"><div class="row"><p class="pl">${S.plate} ${pnum(pv)}<b>${sname(pv)}</b></p><p class="vsw"><span class="on">${S.map}</span><span>${S.table}</span></p></div><p class="cap">${VIEW === 'river' ? S.capRV : S.capTLp(ttl(F), nRel)}</p></section>`;
+  if (VIEW === 'river') {
+    const cw = W - 32;
+    const sm = (ser, max, col, o) => { const pw = cw - 36, ph = o.ph, h = ph + 24, X = yr => (yr - RD0) / (RD1 - RD0) * pw; return `<svg width="${cw}" height="${h}" viewBox="0 0 ${cw} ${h}" aria-hidden="true">${profile(0, 4, pw, ph, ser, max, col, o)}<text class="sc" x="${pw + 5}" y="8">${max === 1 ? '100%' : '50%'}</text><text class="sc" x="${pw + 5}" y="${f1(4 + ph / 2 + 4)}">${max === 1 ? '50%' : '25%'}</text>${[1850, 1900, 1950, 2000].map(y => `<text class="yl" x="${f1(X(y))}" y="${ph + 21}" text-anchor="middle">${y}</text>`).join('')}${o.sel ? `<text class="selt" x="${f1(X(F.year) + 5)}" y="16">${esc(ttl(F))}, ${F.year}</text>` : ''}</svg>`; };
+    const mm = GROUPS.find(g => g.id === 'minds-machines');
+    let html = top + `<section class="legend">${legendRV().replace(/<h2>.*?<\/h2>/, '')}</section><div class="sm"><h4>${S.nWorks}</h4><svg width="${cw}" height="52" viewBox="0 0 ${cw} 52" aria-hidden="true">${nStrip(0, 14, cw - 36, 34)}</svg></div>`;
+    GROUPS.forEach((g, i) => { const ser = D.river.groups[g.id] || [], v = ser[LASTFULL]; html += `<div class="sm"><h4><span class="gl" style="--c:${ink(g.id)}">${LET[i]}</span>${esc(L(g.label))}${v ? `<span class="v">${winLab(LASTFULL)}: <b>${pct(v[0])}</b></span>` : ''}</h4>${ser.length ? sm(ser, 1, ink(g.id), { ph: 74, sel: g.id === FG }) : ''}</div>`; });
+    html += `<div class="inh"><p>${S.inset} A</p><h3>${esc(S.insetTitle(L(mm ? mm.label : '')))}</h3><small>${S.insetScale}</small></div>`;
+    Object.keys(D.river.codes).forEach(c => { const ser = D.river.codes[c]; html += `<div class="sm"><h4>${esc(D.codes[c] ? L(D.codes[c].label) : c)}<span class="v">${winLab(LASTFULL)}: <b>${pct(ser[LASTFULL])}</b></span></h4>${sm(ser, 0.5, ink('minds-machines'), { ph: 50, sw: 1.6 })}</div>`; });
+    html += `<section class="pev"><h4>${S.notesH}</h4><ol><li style="display:block">${S.rvThin(RW.filter(r => r[4]).map(r => `${r[0]}–${r[1]}`).join(', '))}</li>${CUT < RW.length ? `<li style="display:block">${S.rvCut(RW[CUT][0], RW[RW.length - 1][0])}</li>` : ''}<li style="display:block">${S.rvWhole}</li></ol></section>`;
+    app.innerHTML = html; return;
+  }
+  const lk = `<ul class="lk"><li>${sw(dot(4.2, 'stroke="#1B2230" stroke-width=".8"'), 14, 18).replace('cx="15"', 'cx="7"')}${S.lv.core}</li><li>${sw(dot(3), 12, 18).replace('cx="15"', 'cx="6"')}${S.lv.relevant}</li><li>${sw(dot(2), 10, 18).replace('cx="15"', 'cx="5"')}${S.lv.context}</li><li>${sw(`<circle cx="7" cy="9" r="3" fill="#F3EFE6" stroke="${ink(FG)}" stroke-width="1.3"/>`, 14, 18)}${S.prov}</li><li>${sw('<circle cx="9" cy="9" r="4.4" fill="#A3452B" stroke="#1B2230"/><circle cx="9" cy="9" r="7.5" fill="none" stroke="#B8126F" stroke-width="1.8"/>', 18, 18)}${S.sel}</li></ul>`;
+  app.innerHTML = top + `<div class="pkey"><ul class="gk">${GROUPS.map((g, i) => `<li><span class="gd" style="background:${ink(g.id)}"></span><b>${LET[i]}</b><span>${esc(L(g.label))}<span class="c num">${fmt(GCNT[g.id] || 0)}</span></span></li>`).join('')}</ul>${lk}</div><div class="pplot" id="plate"></div><section class="pev"><h4>${S.events}</h4><ol>${evList()}</ol></section>`;
+  document.getElementById('plate').innerHTML = timelineV(W);
+}
+
+/* ---------- behaviour ---------- */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.reveal');
+  if (b) { const ax = b.closest('.ax'); ax.classList.remove('sp'); ax.querySelectorAll('.cell[data-t]').forEach(c => { c.textContent = c.dataset.t; c.classList.add('v'); }); const n = ax.querySelector('.spn'); if (n) n.remove(); b.remove(); }
+  const b2 = e.target.closest('.reveal2');
+  if (b2) { const p = b2.parentNode; p.querySelector('.note').hidden = false; const n = p.querySelector('.spn'); if (n) n.remove(); b2.remove(); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && VIEW === 'work') location.search = `?view=timeline&lang=${LANG}`; });
+function done() {
+  const imgs = Array.from(document.images);
+  Promise.all(imgs.map(i => (i.decode ? i.decode() : Promise.resolve()).catch(() => 0))).then(() => { document.body.dataset.ready = '1'; });
+}
+(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => {
+  const app = document.getElementById('app');
+  try { PHONE ? buildPhone(app) : buildDesk(app); }
+  catch (err) { app.insertAdjacentHTML('beforeend', `<pre class="err">${esc(err && err.stack || err)}</pre>`); }
+  done();
+});
+})();
+</script>
+</body>
+</html>

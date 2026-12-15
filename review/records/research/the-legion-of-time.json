@@ -1,0 +1,34 @@
+{
+  "id": "the-legion-of-time",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      { "field": "format", "corpus": "novel", "found": "novella", "source": { "label": "Wikipedia (en), \"The Legion of Time\"", "url": "https://en.wikipedia.org/wiki/The_Legion_of_Time" }, "note": "Wikipedia's lead calls it a novella. Against it, the SFE calls the two Fantasy Press works 'novels', and SFADB lists the 1939 Retro Hugo nomination in the Novel category (over 40,000 words). The corpus value looks right; recorded only because a source contradicts it." }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in three parts in Astounding Science-Fiction, May to July 1938 (announced in April 1938 as 'The Legion of Probability'). First published as a book by Fantasy Press, Reading, Pennsylvania, in 1952, together with Williamson's 'After World's End' (Marvel Science Stories, February 1939), in 4,604 copies with a jacket by Richard Angerman.",
+  "firstEdition": { "publisher": "Fantasy Press", "place": "Reading, Pennsylvania", "year": 1952 },
+  "authors": [
+    { "id": "jack-williamson", "name": "Jack Williamson", "nameOriginal": null, "born": 1908, "died": 2006, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2014, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Jack Williamson", "url": "https://www.sfadb.com/Jack_Williamson" }, "note": "The 1939 Retro Hugo, presented in 2014; Wikipedia also records the nomination." }
+  ],
+  "synopsis": "Two rival realities fight across time for the right to exist, each trying to secure its own survival and cancel the other in a tangled war of changes. Which world becomes real hinges on one moment in the childhood of John Barr: if the boy picks up a magnet, the world of Jonbar comes to be; if he takes a pebble and fades from history, its rival Gyronchi arises. The struggle is told as swashbuckling adventure, with intricate paradoxes and plot twists; the legion of the title never appears as an organization. The ending is not given in the sources read for this light record: neither the SFE nor Wikipedia says which world prevails.",
+  "readings": "The SFE calls it 'one of the earliest and most ingenious' Time Operas: a Changewar of rival realities that hinges on a child's choice of magnet or pebble, the toggle it names the 'Jonbar Point' or 'Jonbar Hinge'. It cites Aldiss's 'Judgement at Jonbar' (1964) as 'one of the most penetrating studies yet written about a pulp-sf novel'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Williamson, Jack\"", "url": "https://sf-encyclopedia.com/entry/williamson_jack" },
+    { "label": "Wikipedia (en), \"The Legion of Time\"", "url": "https://en.wikipedia.org/wiki/The_Legion_of_Time" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Legion_of_time.jpg",
+    "edition": "Fantasy Press, Reading, Pennsylvania, 1952 (dust jacket)",
+    "isFirstEdition": true,
+    "notes": "Not on Commons (the same file name there returns 404). On the English Wikipedia as a non-free, fair-use 'Book cover'; the file page names no edition, but the infobox caption reads 'Dust-jacket from the first edition', and Wikipedia credits the Fantasy Press jacket to Richard Angerman. Small: 258 x 393 px. License 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE and Wikipedia agree on Astounding, May to July 1938, and the Fantasy Press book of 1952 (SFE: Reading, Pennsylvania). Medium because the synopsis lacks the ending: Wikipedia has no plot section and the SFE describes only the premise and the Jonbar hinge, and the brief's light-record rule forbids searching further; a reviewer should supply the ending (and the main characters) from another source. Format conflict recorded in corrections. Later editions per the SFE: Brown, Watson/Digit, London, 1961 (trimmed); Galaxy/Magabooks, New York, 1963; Haffner Press, 2002. Wikipedia quotes Boucher and McComas ('fine swashbuckling and much ingenious speculation', F&SF, April 1953) and Aldiss and Wingrove (Trillion Year Spree, 1986): 'its plot, while being philosophically meaningless, is a delight'."
+}

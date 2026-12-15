@@ -1,0 +1,31 @@
+{
+  "id": "the-adventures-of-mr-nicholas-wisdom",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published on 15 March 1776 in Warsaw by Michał Gröll as Mikołaja Doświadczyńskiego przypadki, przez niegoż samego opisane, na trzy księgi rozdzielone (the author dated it 26 February 1775); the National Library of Poland's copy gives Warsaw on the title page but was printed in Leipzig by J. G. I. Breitkopf. The English translation, The Adventures of Mr. Nicholas Wisdom, appeared from Northwestern University Press in 1992.",
+  "firstEdition": { "publisher": "Michał Gröll", "place": "Warsaw", "year": 1776 },
+  "authors": [
+    { "id": "ignacy-krasicki", "name": "Ignacy Krasicki", "nameOriginal": null, "born": 1735, "died": 1801, "country": "PL", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Mikołaj Doświadczyński, a Polish nobleman raised on ghost stories, a poor school and a fake French tutor's romances, squanders his youth in Warsaw and Paris, loses his beloved Julianna to a convent, flees his debts and is shipwrecked on the island of Nipu. Under the sage Xaoo he is re-educated in the islanders' simple, egalitarian and deist way of life. Homesick, he slips away, is sold by a Spanish captain to a Bolivian silver mine, is freed through a Quaker, and is confined as a madman by the Inquisition in Cadiz for living by Nipuan precepts, until the Marquis de Vennes frees him. Back in Poland he lives as a virtuous landowner, gives up politics as hopelessly corrupt, and finally marries Julianna.",
+  "readings": "The SFE's 'Poland' entry calls it 'a didactic illustration of the transition from a superstitious and obscurantist mentality' to reasoned thought: a fantastic voyage formally inspired by Gulliver's Travels, with Candide-like satire of 'stale educational methods and ignorance', and an island utopia answering the vogue for didactic utopianism. In the SFE's account its stance is didactic: education and reason reform the hero.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Poland\"", "url": "https://sf-encyclopedia.com/entry/poland" },
+    { "label": "Wikipedia (pl), Mikołaja Doświadczyńskiego przypadki", "url": "https://pl.wikipedia.org/wiki/Miko%C5%82aja_Do%C5%9Bwiadczy%C5%84skiego_przypadki", "note": "Publication date and publisher; the three books; the plot to the ending; Niewiadowski's reading of it as a polemic with Rousseau, anti-technical and anti-scientific." },
+    { "label": "Wikipedia, \"The Adventures of Mr. Nicholas Wisdom\"", "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Mr._Nicholas_Wisdom" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Mikol._Doswiadczynskiego_przypadki_1776_(1392829)_(cropped).jpg",
+    "edition": "Michał Gröll, Warsaw (printed in Leipzig by J. G. I. Breitkopf), 1776",
+    "isFirstEdition": true,
+    "notes": "Title page of the National Library of Poland copy (SD XVIII.1.4617), from Polona; public domain. The catalogue labels it '[Wyd. B]', which suggests two issues in 1776; whether this is the earlier one was not established. Used in the infobox of both the Polish and English Wikipedia articles; an uncropped version also exists on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author and title agree in the SFE 'Poland' entry and both Wikipedias; the English title is that of the 1992 Northwestern University Press translation (the SFE renders it 'The Adventures of Nicholas Experiencer', and the English Wikipedia suggests 'Nicholas Empiricus'). The publication date (15 March 1776) and publisher come from the Polish Wikipedia; the Leipzig printing from the Commons/Polona record. Krasicki's dates (1735-1801) from the SFE; there is no SFE entry for him. Critics differ on the book's stance: the English Wikipedia calls it an apologia for the Enlightenment and physiocracy, while Niewiadowski (cited in the Polish Wikipedia) reads it as a polemic with Rousseau, anti-technical and anti-scientific, and ranks it among the most interesting European dystopias. The SFE adds that 'it would be far-fetched to define' it by any scientific aspiration."
+}

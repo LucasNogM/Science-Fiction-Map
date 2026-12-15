@@ -1,0 +1,69 @@
+{
+  "id": "desolation-road",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Spectra, New York, in February 1988 (cover by Jerry Lofaro, per SFE), the author's first novel. A sequel, Ares Express, followed in 2001.",
+  "firstEdition": { "publisher": "Bantam Spectra", "place": "New York", "year": 1988 },
+  "authors": [
+    { "id": "ian-mcdonald", "name": "Ian McDonald", "nameOriginal": null, "born": 1960, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "First Novel", "year": 1989, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ian McDonald", "url": "https://www.sfadb.com/Ian_McDonald" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1990, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ian McDonald", "url": "https://www.sfadb.com/Ian_McDonald" }, "note": "sfadb records it as tied for third place, for the Bantam UK edition." },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1998, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ian McDonald", "url": "https://www.sfadb.com/Ian_McDonald" }, "note": "Nomination for the Japanese translation." }
+  ],
+  "synopsis": "On a far-future, terraformed Mars, the scientist Dr. Alimantando follows a 'greenperson', who says it has come back through time to set him on his path, into the desert, where a dying 700-year-old ROTECH environmental machine gives itself to him. From its parts he builds an oasis beside the railway and, drunk on wine, names it Desolation Road instead of Destination Road. Strays arrive and stay: a crime boss fleeing assassins, the Mandella family, whose twins Limaal and Taasmin are born in a sandstorm, Rajandra Das who charms machines, a crash-landed pilot, Persis Tatterdemalion, the Gallacelli triplets, feuding families and a girl grown in a bottle. A stolen fetus sets neighbours against each other. When a ROTECH terraforming comet is found to be aimed at the town, Alimantando finishes his time equations and slips into the past to have the settlement put on the map, averting the strike. In the second part the town's children go out across Mars and the story turns to political, religious and social struggles that reach far beyond the town: within 23 Martian years the settlement becomes a village, a city, a war zone and finally a ghost town, its people scattered, with the closing pages insisting that time can be twisted.",
+  "readings": "The SFE entry reports the joke that the novel is The Martian Chronicles 'crossed with One Hundred Years of Solitude', a description 'limited in accuracy only by its failure to add Cordwainer Smith to Ray Bradbury and Gabriel García Márquez'. Reviewers read it as Latin American magic realism set inside sf: a mythic chronicle told like legends, with the town as 'the true protagonist' and a second half of political, religious and social satire (Massimo Luciani), and as 'an analogy to the developments of humanity throughout history' (Speculiction). Cory Doctorow lists transcendent math, alternate realities, corporate dystopias and godlike AIs among its materials and calls it an epic of terraforming. Its attitude is affectionate and elegiac rather than utopian: technology is near-magic, power is satirised, and the town's rise ends in war and abandonment.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"McDonald, Ian\"", "url": "https://sf-encyclopedia.com/entry/mcdonald_ian" },
+    { "label": "Wikipedia (en), \"Desolation Road\"", "url": "https://en.wikipedia.org/wiki/Desolation_Road", "note": "Plot covers only the first part (to the comet); the section is tagged as needing improvement. Quotes Cory Doctorow (Boing Boing, 2009)." },
+    { "label": "Chuck Lipsig, \"Ian McDonald's Desolation Road\", Green Man Review", "url": "https://agreenmanreview.com/books/ian-mcdonalds-desolation-road/", "note": "Village, city, war zone and ghost town within 23 Martian years; comparison with Cordwainer Smith." },
+    { "label": "Massimo Luciani, \"Desolation Road by Ian McDonald\"", "url": "https://english.netmassimo.com/2014/06/17/desolation-road-by-ian-mcdonald/", "note": "Second part focused on political, religious and social struggles; the city as protagonist; closer to Cordwainer Smith than Bradbury. A Speculiction review (http://speculiction.blogspot.com/2013/10/review-of-desolation-road-by-ian.html) was also read." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Desolation_Road-Ian_McDonald_(1988).jpg",
+    "edition": "Bantam Spectra, New York, 1988, paperback original (cover by Jerry Lofaro, per SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the cover of the first edition, 1988, taken from an Amazon image; captioned in the article 'First edition paperback cover'. The file page names no artist. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Martian Chronicles (Ray Bradbury, 1950)",
+      "corpusId": "the-martian-chronicles",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Though undoubtedly influenced by The Martian Chronicles",
+      "source": { "label": "Speculiction, \"Review of Desolation Road by Ian McDonald\" (2013)", "url": "http://speculiction.blogspot.com/2013/10/review-of-desolation-road-by-ian.html", "note": "SFE also reports the description of the novel as 'The Martian Chronicles (1950) crossed with One Hundred Years of Solitude (1967)'; Massimo Luciani calls the resemblance 'only superficial'." }
+    },
+    {
+      "work": "One Hundred Years of Solitude (Gabriel García Márquez, 1967)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The Martian Chronicles (1950) crossed with One Hundred Years of Solitude (1967), a description limited in accuracy only by its failure to add Cordwainer Smith to Ray Bradbury and Gabriel García Márquez",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"McDonald, Ian\"", "url": "https://sf-encyclopedia.com/entry/mcdonald_ian", "note": "SFE presents the comparison as a joke it largely endorses; quote reconstructed from excerpts." }
+    },
+    {
+      "work": "The Catherine Wheel (David Byrne, 1981)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "it pays homage to the David Byrne album The Catherine Wheel as well as the works of Ray Bradbury and Jack Vance",
+      "source": { "label": "Wikipedia (en), \"Desolation Road\"", "url": "https://en.wikipedia.org/wiki/Desolation_Road", "note": "Wikipedia's paraphrase of Cory Doctorow's Boing Boing review (2009). The work is a music album, not a literary work; Bradbury and Vance are named as authors, not works." }
+    },
+    {
+      "work": "Ares Express (Ian McDonald, 2001)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "McDonald published a sequel, Ares Express, in 2001.",
+      "source": { "label": "Wikipedia (en), \"Desolation Road\"", "url": "https://en.wikipedia.org/wiki/Desolation_Road", "note": "SFE lists Ares Express (London: Simon and Schuster/Earthlight, 2001) in the Desolation Road series." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Bantam, 1988, pb) and Wikipedia (Spectra, February 1988). The second half of the synopsis rests on reviews that describe the town's course (wider struggles, war zone, ghost town) without a scene-by-scene ending; no source read gives the final chapters in detail, so a coder should check the ending against the text. The cover artist's name came back from SFE as 'Jerry Lofano', taken here as the known artist Jerry Lofaro. The Clarke placing ('tied third') is from sfadb; the Clarke shortlist itself is the finalist list."
+}

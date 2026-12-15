@@ -1,0 +1,439 @@
+{
+  "coder": "ctx-double-4 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "its-a-good-life",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 3
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Boundary/horror agreed: the threat is a child's psi powers. Mode develops, not subverts, although the story turns the sympathetic superchild of earlier psi fiction into a tyrant. The ending is given (snow kills half the crops, 'a good day'), hence horizon -2."
+    },
+    {
+      "id": "the-einstein-intersection",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "subverts"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The sources do not give the ending (only an eNotes snippet: Lobey loses Friza again), so horizon stays 0. Alien-contact as subverts: aliens, not humans, try to understand a vanished humanity through its myths. Gate 1 in: the dragons and powers come from mutation and psi, not magic."
+    },
+    {
+      "id": "mrs-frisby-and-the-rats-of-nimh",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "art-culture",
+          "weight": 1
+        },
+        {
+          "code": "survival",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Boundary 'other': an animal fantasy in which every animal talks before any laboratory uplift (Townsend), with an SF uplift frame. Novum 0: intelligence frees the rats, but critics read the book's view of science and technology as anxious (Silver)."
+    },
+    {
+      "id": "the-restaurant-at-the-end-of-the-universe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "interstellar-civilization",
+          "mode": "satirizes"
+        },
+        {
+          "code": "deep-time",
+          "mode": "satirizes"
+        },
+        {
+          "code": "time-travel",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "media-consumerism",
+          "weight": 2
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 1
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Satire carried by a coherent SF frame, so in. Horizon -1 for the comic verdict that humanity descends from the B Ark's rejects and the Question is nonsense; the pessimism is comic, not fatalist."
+    },
+    {
+      "id": "a-door-into-ocean",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-worlds",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "resistance-revolution",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 2
+        },
+        {
+          "code": "language-communication",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Society +1: Shora is a utopia with visible costs (torture and executions under occupation); Valedon is the hierarchical foil. Gender kept at 2 because the SFE says the feminist lessons come 'en passant'."
+    },
+    {
+      "id": "the-sparrow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-worlds",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 3
+        },
+        {
+          "code": "language-communication",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Society -1: Sofia's indenture on Earth and the Jana'ata control of Runa breeding, neither totalizing as the subject. Contact is a well-meant disaster (wariness, not alarm); the ending leaves Sandoz beginning to heal, faith unresolved, so horizon -1 rather than 0. Space travel (relativistic asteroid ship) left as backdrop."
+    },
+    {
+      "id": "paradises-lost",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "space-colonization",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "memory",
+          "weight": 1
+        },
+        {
+          "code": "displacement-exile",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Society -1: a planned ship society decaying under the Bliss movement (propaganda in schooling, erased records) but still governed by an elected council. Novum 0: the ship's sealed life is shown as a false paradise while the landing is welcomed, so the generation-ship idea is weighed both ways. Horizon +1: a quarter settle a habitable world, at the cost of illness and hardship, and the ship sails on."
+    },
+    {
+      "id": "spin",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "artifacts-megastructures",
+          "mode": "develops"
+        },
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "space-colonization",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "limits-of-knowledge",
+          "weight": 2
+        },
+        {
+          "code": "collective-response",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Main novum is the Hypotheticals' membrane and Arch, constructed by inscrutable makers (new-physics was the alternative for the time differential); deep time compressed into one lifetime and the time-accelerated terraforming of Mars follow from it. Novum 0: first a doom, then revealed as a preservation of civilizations, motives left unclear. Horizon +1: Jason dies and the Sun is swollen, but the Arch opens a new world."
+    },
+    {
+      "id": "the-testaments",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Develops Gilead from inside (the Aunts, the daughters of the elite) and shows how it falls; the fertility collapse is inherited premise. Horizon +1 rather than +2: the leaks help bring Gilead down and the sisters find their mother, but Becka and Lydia die and the 2197 frame only looks back on the ruins."
+    }
+  ]
+}

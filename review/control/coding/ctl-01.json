@@ -1,0 +1,408 @@
+{
+  "coder": "ctl-01",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "forever machine|clifton",
+      "title": "They'd Rather Be Right",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"They'd Rather Be Right\"", "url": "https://en.wikipedia.org/wiki/They%27d_Rather_Be_Right" },
+        { "label": "SFE, entry \"Clifton, Mark\"", "url": "https://sf-encyclopedia.com/entry/clifton_mark" },
+        { "label": "David Langford, review in Ansible (for the ending)", "url": "https://ansible.uk/writing/ratherbe.html" }
+      ],
+      "notes": "Langford gives the ending only as 'a familiar gimmick solution' and a closing 'The Universe or nothingness?' speech, read as hopeful at a cost (+1); society at -1 for the 'sinister McCarthyist America' that fears the computer Bossy."
+    },
+    {
+      "key": "genocides|disch",
+      "title": "The Genocides",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "subverts" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Genocides\"", "url": "https://en.wikipedia.org/wiki/The_Genocides" }
+      ],
+      "notes": "Invasion as non-contact: indifferent alien plants farm the Earth and exterminate humans as pests, with no hope of resistance at the end."
+    },
+    {
+      "key": "steel crocodile|compton",
+      "title": "The Steel Crocodile",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Compton, D G\"", "url": "https://sf-encyclopedia.com/entry/compton_d_g" },
+        { "label": "Wikipedia, \"D. G. Compton\"", "url": "https://en.wikipedia.org/wiki/D._G._Compton" },
+        { "label": "Science Fiction Ruminations, review of The Steel Crocodile (searched for the ending)", "url": "https://sciencefictionruminations.com/2011/05/12/book-review-the-steel-crocodile-d-g-compton-1970/" }
+      ],
+      "notes": "None of the three pages gives the ending (the review deliberately withholds it), so the horizon stays at 0."
+    },
+    {
+      "key": "guernica night|malzberg",
+      "title": "Guernica Night",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Malzberg, Barry N\" (bibliography only)", "url": "https://sf-encyclopedia.com/entry/malzberg_barry_n" },
+        { "label": "Science Fiction Ruminations, review of Guernica Night (no Wikipedia article exists)", "url": "https://sciencefictionruminations.com/2012/06/20/book-review-guernica-night-barry-n-malzberg-1975/" }
+      ],
+      "notes": "SFE only lists the book and Wikipedia has no article, so the coding rests on one blog review; the Transporter (matter transmission) takes extraordinary-invention, and the horizon of -1 rests on the review's verdict that Sid survives a suicidal, regimented society."
+    },
+    {
+      "key": "road to corlay|cowper",
+      "title": "The Road to Corlay",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Cowper, Richard\" (no Wikipedia article exists)", "url": "https://sf-encyclopedia.com/entry/cowper_richard" }
+      ],
+      "notes": "Gate 1 doubt: the boy's redemptive visions are mystical, kept in on the post-flood future frame with psi read as natural; horizon +1 from SFE's 'redeemed England', which describes the whole sequence rather than this book's ending."
+    },
+    {
+      "key": "dinner at deviant s palace|powers",
+      "title": "Dinner at Deviant's Palace",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dinner at Deviant's Palace\"", "url": "https://en.wikipedia.org/wiki/Dinner_at_Deviant%27s_Palace" },
+        { "label": "SFE, entry \"Powers, Tim\"", "url": "https://sf-encyclopedia.com/entry/powers_tim" }
+      ],
+      "notes": "An alien posing as fake Messiah and Lord of the Underworld in a ruined Los Angeles, with an Orpheus-and-Eurydice rescue from his cult; horizon +1 rests only on a review's 'sudden triumph over alien omnipotence'."
+    },
+    {
+      "key": "quiet pools|mcdowell",
+      "title": "The Quiet Pools",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Kube-McDowell, Michael P\" (no article on the novel exists)", "url": "https://sf-encyclopedia.com/entry/kube-mcdowell_michael_p" },
+        { "label": "Wikipedia, \"Michael P. Kube-McDowell\" (searched for the ending)", "url": "https://en.wikipedia.org/wiki/Michael_P._Kube-McDowell" }
+      ],
+      "notes": "The genetic split between those driven to the stars and those bound to Earth takes biological-alteration (divergence of humanity by nature); no page found gives the ending (a search turned up no review), so the horizon stays at 0."
+    },
+    {
+      "key": "remake|willis",
+      "title": "Remake",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [
+        "A novum code for digital simulacra of real people (electronically revived actors, synthetic performers) that are neither minds nor robots; coded here as extraordinary-invention."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Remake (novel)\"", "url": "https://en.wikipedia.org/wiki/Remake_(novel)" },
+        { "label": "SFE, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie" },
+        { "label": "Publishers Weekly, review of Remake (for the ending)", "url": "https://publishersweekly.com/9780553374377" }
+      ],
+      "notes": "Alis gets impossibly into the untouchable old musicals and Tom finds her but may not keep her ('finders aren't necessarily keepers'), read as hopeful at a cost; society at -1 rather than -2 because the 'dystopia' is a studio-run, drug-soaked Hollywood rather than a totalizing order."
+    },
+    {
+      "key": "mission child|mchugh",
+      "title": "Mission Child",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mission Child\"", "url": "https://en.wikipedia.org/wiki/Mission_Child" },
+        { "label": "Jo Walton, \"Colony, planet, home\", Reactor (for the ending)", "url": "https://reactormag.com/colony-planet-home-maureen-mchughs-mission-child/" }
+      ],
+      "notes": "Horizon +1 from Walton's account that Janna, after massacre, exile and an Earth-borne plague, finds a way to live 'between all the things she is' and belongs in her world; the pages do not tell the plague's outcome."
+    },
+    {
+      "key": "diplomatic immunity|bujold",
+      "title": "Diplomatic Immunity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [
+        "A question code for diplomacy and negotiation between powers (averting war through investigation and mediation); coded here as war-violence."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Diplomatic Immunity (novel)\"", "url": "https://en.wikipedia.org/wiki/Diplomatic_Immunity_(novel)" }
+      ],
+      "notes": "Gate 1 doubt between in and a mystery boundary (reviewers call it a whodunit); kept in because the engineered quaddies, the Cetagandan bioweapon and the threatened interstellar war drive the plot, and the war is averted at the cost of lasting harm to Miles and Bel."
+    },
+    {
+      "key": "seeker|mcdevitt",
+      "title": "Seeker",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Seeker (McDevitt novel)\"", "url": "https://en.wikipedia.org/wiki/Seeker_(McDevitt_novel)" },
+        { "label": "Kirkus Reviews, review of Seeker (for the ending; SFE refused connections)", "url": "https://www.kirkusreviews.com/book-reviews/jack-mcdevitt/seeker/" }
+      ],
+      "notes": "Kirkus takes the ending only to the wrecked Seeker system, leaving open whether it was Margolia and what crushed the settlers' dream, so the horizon is coded open (0)."
+    },
+    {
+      "key": "feed|grant",
+      "title": "Feed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Feed (Grant novel)\"", "url": "https://en.wikipedia.org/wiki/Feed_(Grant_novel)" }
+      ],
+      "notes": "Kept in rather than a horror boundary because the engineered Kellis-Amberlee virus shapes the whole society and the book reads as a political and journalistic thriller; horizon 0 between the exposure of Tate's plot and Georgia's death with a larger CDC conspiracy hinted."
+    },
+    {
+      "key": "red|nagata",
+      "title": "The Red: First Light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Nagata, Linda\"", "url": "https://sf-encyclopedia.com/entry/nagata_linda" },
+        { "label": "Wikipedia, \"Linda Nagata\" (no article on the novel exists)", "url": "https://en.wikipedia.org/wiki/Linda_Nagata" }
+      ],
+      "notes": "Neither page gives the ending and a search for a review that tells it failed (Goodreads behind a login), so the horizon stays at 0; the Red is only 'possibly a sentient AI' manipulating soldiers used as pawns of the defense industry."
+    },
+    {
+      "key": "provenance|leckie",
+      "title": "Provenance",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "memory", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Provenance (novel)\"", "url": "https://en.wikipedia.org/wiki/Provenance_(novel)" }
+      ],
+      "notes": "Hwae's cult of forged heritage vestiges takes memory (collective memory) as its question; horizon +1 rather than +2 as Ingray saves the hostages, refuses the succession and sets out to reform the penal system."
+    },
+    {
+      "key": "light from uncommon stars|aoki",
+      "title": "Light From Uncommon Stars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Light from Uncommon Stars\"", "url": "https://en.wikipedia.org/wiki/Light_from_Uncommon_Stars" },
+        { "label": "Kirkus Reviews, review of Light from Uncommon Stars (searched for the ending; SFE refused connections)", "url": "https://www.kirkusreviews.com/book-reviews/ryka-aoki/light-from-uncommon-stars/" }
+      ],
+      "notes": "A supernatural demon pact runs beside alien refugees from an interstellar war, so science-fantasy is the nearest boundary kind; horizon +1 (not +2) from Locus's complaint that the ending is 'too sweet' for the stakes, the only word on it in the pages read."
+    },
+    {
+      "key": "sleeping worlds have no memory|barsukov",
+      "title": "Sleeping Worlds Have No Memory",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFF Insiders, review of Sleeping Worlds Have No Memory (no SFE entry or Wikipedia article exists)", "url": "https://www.sffinsiders.com/blog/review-sleeping-worlds-have-no-memory-by-yaroslav-barsukov" },
+        { "label": "Worlds Without End, review of Sleeping Worlds Have No Memory", "url": "https://worldswithoutend.com/novel_review.asp?ID=17351" }
+      ],
+      "notes": "Gate 1 doubt between boundary and out: a secondary world with elf-like Drakiri, but its marvels are technology (anti-gravity devices, skyrafts, teleportation, a tower built with refugee tech) and the second half turns on simulation and mirror worlds; horizon +1 from the review's 'hopeful, though with a little murder'."
+    }
+  ]
+}

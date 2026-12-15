@@ -1,0 +1,36 @@
+{
+  "id": "the-sea-and-summer",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel by Faber and Faber, London, in 1987. It is closely related to Turner's story \"The Fittest\" (in the anthology Urban Fantasies, 1985), and appeared in the United States as Drowning Towers (New York: William Morrow/Arbor House, 1988).",
+  "firstEdition": { "publisher": "Faber and Faber", "place": "London", "year": 1987 },
+  "authors": [
+    { "id": "george-turner", "name": "George Turner", "nameOriginal": null, "born": 1916, "died": 1997, "country": "AU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1988, "result": "winner", "source": { "label": "The Science Fiction Awards Database, George Turner", "url": "https://www.sfadb.com/George_Turner" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 1988, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, George Turner", "url": "https://www.sfadb.com/George_Turner" }, "note": "2nd place." },
+    { "award": "Ditmar Award", "category": "Australian Long Fiction", "year": 1988, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, George Turner", "url": "https://www.sfadb.com/George_Turner" } },
+    { "award": "Commonwealth Writers' Prize", "category": "Best Book, South-East Asia and South Pacific region", "year": 1988, "result": "winner", "source": { "label": "Wikipedia, The Sea and Summer", "url": "https://en.wikipedia.org/wiki/The_Sea_and_Summer" }, "note": "Regional prize; sfadb does not cover this award." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, George Turner", "url": "https://www.sfadb.com/George_Turner" }, "note": "As Drowning Towers (Arbor House/Morrow)." }
+  ],
+  "synopsis": "In the overpopulated Melbourne of 2041, greenhouse warming is raising the sea and drowning the coasts of Australia and the world. Unemployment stands near ninety per cent: a small rich minority, the Sweet, keep their jobs and comfort, while the jobless Swill are crowded into tower blocks on the city's western side as the water climbs around them. The story follows the Conway family, who fall from Sweet to Swill when the father is laid off, and their life in the towers. The three pages read give no ending: Wikipedia's plot stops at the family's fall, and the SFE gives only the setting.",
+  "readings": "In the Wikipedia article, Bruce Gillespie calls it 'a fast-paced entertaining thriller of a novel', 'not a tract', whose towers mirror the segregation of Melbourne's and Sydney's western suburbs; Graham Storrs reads its future as the capitalist collapse forecast by The Limits to Growth, 'an intelligent and nuanced look at a possible future'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Turner, George\"", "url": "https://sf-encyclopedia.com/entry/turner_george" },
+    { "label": "Wikipedia, The Sea and Summer", "url": "https://en.wikipedia.org/wiki/The_Sea_and_Summer" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Sea_and_Summer.jpg",
+    "edition": "Dated 1987 on the file page; publisher not named (presumably Faber and Faber, London, 1987)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, without caption. The file page gives 1987 as the date of publication and a Goodreads link as its source, but names neither edition nor artist; a reviewer should confirm visually that it is the Faber jacket. Non-free file hosted locally on English Wikipedia (license `citation`), not on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the SFE (London: Faber and Faber, 1987) and Wikipedia (Faber & Faber, 1987). The synopsis lacks the ending: neither the SFE entry nor the English Wikipedia article (the only content pages allowed for a light record) describes it, nor the frame narrative; a reviewer should complete it. Wikipedia's infobox gives Australia as the country although the text names Faber & Faber; the corpus gives GB, which matches the London publisher. Wikipedia lists a 1987 Avon edition of Drowning Towers, while the SFE dates the US edition to 1988 (Morrow/Arbor House); the Nebula 1989 nomination fits the 1988 US edition. Author country AU: the SFE calls Turner an Australian writer, born George Reginald Turner on 8 October 1916 in Melbourne, died 8 June 1997 in Ballarat."
+}

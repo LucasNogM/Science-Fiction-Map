@@ -1,0 +1,73 @@
+{
+  "id": "the-stars-my-destination",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in book form as Tiger! Tiger! by Sidgwick and Jackson, London, in June 1956 (14 June per Wikipedia), before its serialization as 'The Stars My Destination' in Galaxy Science Fiction, October 1956 to January 1957. A revised text appeared in the US as The Stars My Destination (New American Library/Signet, New York, March 1957).",
+  "firstEdition": { "publisher": "Sidgwick and Jackson", "place": "London", "year": 1956 },
+  "authors": [
+    { "id": "alfred-bester", "name": "Alfred Bester", "nameOriginal": null, "born": 1913, "died": 1987, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1988, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Alfred Bester", "url": "https://www.sfadb.com/Alfred_Bester" } }
+  ],
+  "synopsis": "In the twenty-fifth century people can 'jaunte', teleport by will, and the Inner Planets are at war with the Outer Satellites. Gully Foyle, an unambitious crewman, survives alone for months in the wreck of the Nomad; when the passing ship Vorga ignores his signal, rage awakens him. A cargo cult in the asteroid belt tattoos a tiger mask on his face; he reaches Earth, tries to destroy the Vorga and is imprisoned by the industrialist Presteign, who wants the Nomad's secret cargo, the explosive PyrE. Escaping with Jisbella McQueen, he recovers the cargo and remakes himself as Geoffrey Fourmyle, a rich, cyborg-enhanced dandy, to hunt the Vorga's crew. He learns that the captain who abandoned him is Presteign's daughter Olivia, whom he loves. Burdened by guilt, he seeks punishment; a PyrE blast in St Patrick's Cathedral throws him through space and time as the Burning Man. Back in the present he scatters the PyrE among crowds around the world, telling ordinary people to choose their fate, discovers that he can jaunte between the stars, and returns to the cargo cult, which awaits his revelation.",
+  "readings": "The SFE ranks the novel, with The Demolished Man, among the 'genuine classics of Genre SF', living as much through its 'lurid, crumbling, twenty-fifth-century world' as through a plot in which revenge transforms an illiterate outcast into a 'transcendent, ambiguous, quasi-Superman' who at the end 'seems about to become a Messiah'. It reads the book as an sf equivalent of Jacobean revenge drama, a prime example of Aldiss's Widescreen Baroque and a 'central father' of the new space opera. Wikipedia's survey of criticism adds the proto-cyberpunk reading (corporations rival governments; Neil Gaiman called it 'the perfect cyberpunk novel') and Steven H. Gale's view that it studies 'the continued evolution of humankind as a species'. The attitude to teleportation is ambivalent, and the ending hopeful: humanity is offered the stars.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bester, Alfred\"", "url": "https://sf-encyclopedia.com/entry/bester_alfred" },
+    { "label": "Wikipedia, The Stars My Destination", "url": "https://en.wikipedia.org/wiki/The_Stars_My_Destination" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Alfred_Bester_Tiger!_Tiger!_Cover_UK_1956.jpg",
+    "edition": "Tiger! Tiger!, Sidgwick and Jackson, London, 1956 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file hosted on English Wikipedia, so the licence would be 'citation'; artist not named. A Commons search found nothing. The same article also has the 1957 Signet cover by Richard M. Powers (File:TSTRSMD1957.jpg), the first US edition under the main title."
+  },
+  "relationLeads": [
+    {
+      "work": "The Count of Monte-Cristo (Alexandre Dumas, 1844)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Foyle's unjust immurement in an Underground Prison and his escape are clearly derived from this source; and his subsequent transformation into the ominous joker Geoffrey Fourmyle also echoes the original, even to details like supernatural agility and the power to see in the dark – here resulting from Cyborg rewiring.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Bester, Alfred\"", "url": "https://sf-encyclopedia.com/entry/bester_alfred", "note": "The SFE's preceding sentence says portions of the plot, 'Bester acknowledged, were borrowed from' Dumas. Wikipedia calls the novel 'a future-set retelling of Alexandre Dumas' The Count of Monte Cristo' (uncited there). Type could be 'influence' instead." }
+    },
+    {
+      "work": "A Tale of Two Cities (Charles Dickens, 1859)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "(as outlined in a scene-setting Prologue, a loose parody of the beginning passages of Charles Dickens's A Tale of Two Cities [1859] which is one of sf's most memorable Infodumps)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Bester, Alfred\"", "url": "https://sf-encyclopedia.com/entry/bester_alfred", "note": "Limited to the prologue." }
+    },
+    {
+      "work": "The Tyger (William Blake, 1794)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "It was first published in book form in the United Kingdom in June 1956, where it was titled Tiger! Tiger!; the novel was named after William Blake's 1794 poem \"The Tyger\", whose first verse is printed as the first page of the novel.",
+      "source": { "label": "Wikipedia, The Stars My Destination", "url": "https://en.wikipedia.org/wiki/The_Stars_My_Destination", "note": "Title and epigraph only." }
+    },
+    {
+      "work": "Neuromancer (William Gibson, 1984)",
+      "corpusId": "neuromancer",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Gibson remarked that the book was \"perfectly surefooted, elegantly pulpy\", and \"dizzying in its pace and sweep\", and a \"talisman\" for him when undertaking his first novel.",
+      "source": { "label": "Wikipedia, The Stars My Destination", "url": "https://en.wikipedia.org/wiki/The_Stars_My_Destination", "note": "The source does not name the first novel; Neuromancer is Gibson's first novel." }
+    },
+    {
+      "work": "The Jaunt (Stephen King, 1981)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "King's earlier short story, \"The Jaunt\" (1981), takes its title from the book, which it names and references it at several points.",
+      "source": { "label": "Wikipedia, The Stars My Destination", "url": "https://en.wikipedia.org/wiki/The_Stars_My_Destination" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, titles and format agree in the SFE (Sidgwick and Jackson, London, 1956; Galaxy serial October 1956 to January 1957; Signet 1957) and Wikipedia (UK edition 14 June 1956). The book edition precedes the serial, so country GB and year 1956 hold. The SFE warns that the four texts (UK 1956, Galaxy, Signet 1957, Vintage 1996) differ in sometimes significant ways; the synopsis follows Wikipedia's summary. Locus all-time poll places (10, 6, 9) are outside places 1 to 5; the 1980 Locus place (13th, art book) is for Howard Chaykin's illustrated adaptation, not the novel. The Neuromancer lead rests on Wikipedia's 'his first novel', which the source does not name."
+}

@@ -1,0 +1,208 @@
+{
+  "coder": "rel-07 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "more-than-human",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "The 'Morality' part asks whether a new kind of being is bound by human ethics and where a moral code comes from; no question code covers ethics outside research (scientific-responsibility), so it is coded human-nature. A question code such as 'ethics-morality' (what is right, where moral codes come from, whether they bind the powerful or the new) would fit it, and also the killing of the Children in The Midwich Cuckoos."
+      ],
+      "notes": "Collective-minds develops rather than originates: Stapledon's group minds come first, though Sturgeon's Homo gestalt of separately gifted misfits is the form often cited. Psi-powers is coded for the members' individual gifts (Lone's compulsion, Janie's telekinesis, the twins' teleportation), distinct from the gestalt itself. Novum and horizon sit between +1 and +2 (the ending is a 'paean to human Evolution', but the gestalt kills and erases minds before it gains a conscience); the more conservative +1 is chosen for both. Alienation (loneliness, Sturgeon's obsessive theme per Aldiss) could be read as a second central question."
+    },
+    {
+      "id": "the-body-snatchers",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The mode could be 'originates': the novel gave the pod-people replacement story the form the films and the genre took up, but alien replacement and infiltration already existed (Who Goes There?, The Puppet Masters), so 'develops'. Freedom-control rests on the critical reading of conformism and loss of individuality, which Finney disclaimed; identity is central through the duplicates who keep memories but not feelings. Unlike the films, the novel ends with the pods leaving, hence horizon +1."
+    },
+    {
+      "id": "the-end-of-eternity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering is coded for Eternity's Reality Changes, which steer history to minimize suffering; good-society carries the novel's critique of that benevolent, risk-averse design and its costs (lost art and technology, a humanity that never reaches the stars). Society -1: Eternity and its managed centuries are stifling and paternalist, not totalitarian. Horizon between +1 and +2 (the end of Eternity opens 'Infinity', the road to the stars, at the price of Eternity's erasure and the risks of an unmanaged history); the conservative +1 is chosen."
+    },
+    {
+      "id": "the-last-question",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The main novum could be deep-time (the SFE files the story under Entropy, and its span runs to the heat death of the universe), but the successive computers carry every scene and the ending, so artificial-intelligence comes first. The merging of all human minds with AC at the end touches collective-minds, left uncoded as part of the transcendence. Horizon between +1 and +2: the universe is re-created ('LET THERE BE LIGHT!'), but only after everything, humanity included, has ended; the conservative +1 is chosen."
+    },
+    {
+      "id": "atlas-shrugged",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No question code covers economic systems as such (capitalism against collectivism, property, planning, the morality of self-interest). corporate-power is framed as markets ruling lives, inequality-class as exploitation; Atlas Shrugged is coded state-power, good-society and inequality-class. A code such as 'economy-markets' (economic orders, markets, property and planning, whatever the work's verdict) would fit it, and other economic utopias and dystopias."
+      ],
+      "notes": "Boundary 'other' agreed: a political novel of ideas whose sf elements (Galt's static-electricity motor, Rearden Metal, the ray screen over Galt's Gulch, a near-future collapse) serve the argument; the SFE treats it as sf, Pierce as 'at least a borderline case'. The motor is coded environmental-engineering (new energy) rather than extraordinary-invention. Society -2 for the collectivist America sliding into dictatorship, while Galt's Gulch is offered as the model; the novum axis is mixed (enthusiasm for invention and the strike, alarm at the statist order that the society axis already carries), so +1 rather than +2. Horizon +1: civilization collapses, and the strikers will return to rebuild."
+    },
+    {
+      "id": "the-midwich-cuckoos",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "collective-minds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-invasion is the main novum (a covert incursion by brood parasitism, the aliens 'unqualifiedly inimical' per the SFE); psi-powers for the Children's compulsion of others, collective-minds for their two shared minds (one for the boys, one for the girls). Evolution-transcendence carries Zellaby's argument that a superior rival species must be fought; war-violence the ethics of killing the Children. Horizon 0: the threat is removed, but only by killing children and with the cost left in view; Rebellato's reading of moral ambiguity was weighed against ambivalent, kept false because the novel's own argument favours the killing."
+    },
+    {
+      "id": "non-stop",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Space-colonization is the code for the generation ship. Its mode could be 'subverts' (the final revelation that the ship has long been parked in Earth orbit turns the lost-ship convention around), but the SFE calls it a 'brilliant treatment' of the theme, so 'develops'. Post-collapse is the degenerate tribal society after the shipboard Catastrophe. Reality-illusion carries the conceptual breakthrough (the tribe learning what its world really is). Novum between 0 and -1 (the voyage has degraded its people); the conservative 0 is chosen."
+    },
+    {
+      "id": "the-sirens-of-titan",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "satirizes" },
+        { "code": "new-physics", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "In, not a satire boundary case: the satire is carried by a coherent sf frame. Alien-contact for the Tralfamadorians who have steered human history to deliver a spare part to Salo; social-engineering for Rumfoord's antenna-controlled Martian army, memory erasure and manufactured religion; new-physics for the chrono-synclastic infundibulum. Space-travel to Mars, Mercury and Titan is left uncoded as the frame of these. Horizon 0: cosmic purpose is deflated, but the book ends on 'to love whoever is around to be loved'."
+    },
+    {
+      "id": "hothouse",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "terrestrial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Deep-time for the dying Earth that has stopped turning under a swollen sun; biological-alteration for the divergent evolution of humanity and life (shrunken humans, Flymen, Tummy-belly men, web-spinning traversers); terrestrial-intelligence for the morel and the Sodal Ye, intelligences that evolved on Earth. Gate 1 in, though Blish's 'utter nonsense' and its dying-Earth kinship suggest a science-fantasy doubt; nothing in it is framed as magic. Ecology-nature could be a second central question (the SFE's 'fecundity against entropy'); conservatively 2."
+    },
+    {
+      "id": "the-drowned-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Natural-catastrophe, not climate-change: the warming comes from solar storms, and the codebook sends natural causes there, though critics read the novel as proto-cli-fi. Mode 'subverts': the SFE says Ballard inverted the disaster-novel model, with a hero who conspires with the catastrophe instead of fighting it. Evolution-transcendence for the reversion to the Triassic and the archaeopsychic dreams; mortality for Kerans's final journey south, drawn towards destruction. Ambivalent: the catastrophe is sustained as both ruin and fulfilment (read as life-hating by some, as a 'nonhuman utopia' by others), so the novum and horizon axes stay at 0."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "heart-of-a-dog",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written January-March 1925 and refused publication in the USSR, it first appeared in Russian in 1968, from an unauthorized copy, in the émigré journals Grani (Frankfurt am Main, no. 69) and Student (London, Alec Flegon, nos. 9-10), and in a Russian book from Flegon Press, London, the same year; English translations by Michael Glenny (London, Collins and Harvill) and Mirra Ginsburg (New York, Grove) also appeared in 1968. First Soviet publication: Znamya, no. 6, June 1987.",
+  "firstEdition": { "publisher": "Flegon Press", "place": "London", "year": 1968 },
+  "authors": [
+    { "id": "mikhail-bulgakov", "name": "Mikhail Bulgakov", "nameOriginal": "Михаил Афанасьевич Булгаков", "born": 1891, "died": 1940, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Moscow in December 1924 a scalded stray dog is taken in by Professor Filipp Preobrazhensky, a celebrated rejuvenation surgeon who keeps his seven-room flat against the house committee led by Shvonder because powerful Bolsheviks are among his patients. Named Sharik and well fed, the dog is the subject of an experiment: with his assistant Dr Bormental the professor implants the testicles and pituitary gland of Klim Chugunkin, a thief and drunkard killed in a brawl. Sharik becomes a crude man who names himself Poligraf Poligrafovich Sharikov; he swears, drinks, chases cats, floods the flat and harasses the maid. Coached by Shvonder in proletarian rhetoric, he obtains papers, a right to live in the flat and a post purging Moscow of stray cats, brings home a typist as his wife, and denounces the doctors to the authorities. When ordered out he threatens them with a revolver; they overpower him and reverse the operation. When the police come with Shvonder to look for the missing Sharikov, they find a creature turning back into a dog, and Sharik returns to a pampered life by the professor's fire while the professor goes on working with brains.",
+  "readings": "The SFE sums it up as the story of a dog made man-like that 'proves incapable of the fundamental transformation to civilized behaviour' yet rises in the Soviet system, until the surgeon reverses the change, back to canine form 'or, allegorically, to peasant status'; it ties Bulgakov's sf to his pointed commentary on the Soviet state. Critics read it chiefly as a satire on the revolution's attempt to remake mankind (Edythe C. Haber): J. A. E. Curtis sees Sharikov as 'a reincarnation of the repellent proletarian' and the professor as a 'hyperbolic vision of the bourgeois dream'; Lev Kamenev in 1925 called it 'a sharp pamphlet on the present'. A second line reads it as a warning about scientific hubris (V. I. Sakharov, S. V. Nikolsky), while Yevgeny Yablokov and S. G. Borovikov take the professor's tirades as Bulgakov's own creed. The attitude is satirical and alarmed, sceptical both of revolutionary social engineering and of the experiment that has to be undone.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bulgakov, Mikhail\"", "url": "https://sf-encyclopedia.com/entry/bulgakov_mikhail" },
+    { "label": "Википедия (ru), \"Собачье сердце\"", "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5", "note": "Writing, 1968 and 1987 publications, plot, political, scientific and genre readings (Nikolsky, Sakharov, Yablokov, Borovikov, Fusso, Stepanov)." },
+    { "label": "Wikipedia (en), \"Heart of a Dog\"", "url": "https://en.wikipedia.org/wiki/Heart_of_a_Dog", "note": "Plot with ending; Haber (1998) and Curtis on the allegory." },
+    { "label": "FantLab, \"Михаил Булгаков. Собачье сердце\"", "url": "https://fantlab.ru/work15230", "note": "Issue numbers of Grani and Student; Flegon Press book, London, 1968." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%A1%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5(%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0).jpg",
+    "edition": "Probably YMCA-Press, Paris, 1969, cover by Yuri Annenkov",
+    "isFirstEdition": false,
+    "notes": "Local non-free file on the Russian Wikipedia (fair use; Annenkov died 1974), captioned 'Оригинальная обложка работы Юрия Анненкова' and dated 1969; the file page names no publisher, and the YMCA-Press attribution rests on the date matching the SFE's 'Paris: YMCA Press, 1969' and on a search snippet. No image of the 1968 Flegon Press book or of the Grani/Student issues was found. The English Wikipedia infobox has a non-free 'First English edition' cover (File:TheHeartOfADog_(Mikhail_Bulgakov_novel_-_cover_art).jpg), not in the original language. Nothing usable on Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Fatal Eggs (Mikhail Bulgakov, 1925)",
+      "corpusId": "the-fatal-eggs",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "вновь находит отражение высказанная в повести «Роковые яйца» мысль",
+      "source": { "label": "Википедия (ru), \"Собачье сердце\"", "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5", "note": "Attributed to Nikolai Stepanov: the idea of The Fatal Eggs, that the Bolsheviks cannot govern because they do not take the work seriously, is reflected again. The SFE calls Heart of a Dog 'thematically and stylistically close to its immediate predecessor', The Fatal Eggs. A thematic continuation within the author's work; the type is the reviewer's to judge." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year 1968, title and format agree in the Russian Wikipedia, the English Wikipedia, FantLab and the SFE (written 1925; 1968 translations). First book edition in doubt: FantLab names a Russian book from Flegon Press, London, 1968 (consistent with the corpus country GB), while the SFE gives the Russian book as Paris, YMCA Press, 1969; the English translations (Glenny, Collins and Harvill, London; Ginsburg, Grove, New York) are both 1968, and which 1968 printing came first was not established. FantLab lists a 1987 nomination for the Soviet fan award 'Великое Кольцо' (Great Ring), large form, with no place; left out of awards as an unranked fan-poll entry, for the reviewer to judge. Not recorded as leads: the SFE and the Russian Wikipedia name Serge Voronoff's gland-transplant experiments as the model for the professor (a real person, not a work); Sakharov sees the satire of science continued in the play 'Adam and Eve'; the English Wikipedia traces 'Poligraf Poligrafovich' to Gogol's absurd paired names (The Overcoat). Bulgakov born Kiev 15 May 1891, died Moscow 10 March 1940 (SFE); country RU as the literature he is chiefly associated with."
+}

@@ -1,0 +1,182 @@
+{
+  "id": "qualityland",
+  "titles": {
+    "main": "QualityLand",
+    "pt": "QualityLand",
+    "es": "QualityLand"
+  },
+  "authors": [
+    "marc-uwe-kling"
+  ],
+  "year": 2017,
+  "format": "novel",
+  "language": "de",
+  "country": "DE",
+  "traditions": [
+    "germanophone"
+  ],
+  "subgenres": [
+    {
+      "id": "dystopia",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia (de): QualityLand",
+        "url": "https://de.wikipedia.org/wiki/QualityLand",
+        "note": "\"Das Buch ist eine satirische Dystopie, die einige bereits heute erkennbare Tendenzen der Digitalisierung weiterspinnt.\""
+      }
+    }
+  ],
+  "series": {
+    "id": "qualityland",
+    "position": 1
+  },
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 2,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 1,
+    "justification": {
+      "en": "Won the Deutscher Science-Fiction-Preis (2018), a list A award: acclaim 2. Translated into fifteen languages: reach 2 (the HBO series was halted in 2021). The SFE author entry only describes the satire, and the SFE country entries do not discuss it: tradition standing 1.",
+      "es": "Ganó el Deutscher Science-Fiction-Preis (2018), un premio de la lista A: reconocimiento 2. Traducida a quince lenguas: alcance 2 (la serie de HBO se suspendió en 2021). La entrada de autor de la SFE solo describe la sátira, y las entradas de la SFE sobre países no la comentan: posición en su tradición 1.",
+      "esFrom": "84b639e3",
+      "pt": "Ganhou o Deutscher Science-Fiction-Preis (2018), um prêmio da lista A: reconhecimento 2. Traduzido para quinze línguas: alcance 2 (a série da HBO foi interrompida em 2021). O verbete da SFE sobre o autor apenas descreve a sátira, e os verbetes da SFE sobre países não o discutem: posição na tradição 1.",
+      "ptFrom": "84b639e3"
+    },
+    "sources": [
+      {
+        "label": "German Wikipedia, \"Deutscher Science-Fiction-Preis\"",
+        "url": "https://de.wikipedia.org/wiki/Deutscher_Science-Fiction-Preis",
+        "note": "2018 best novel winner"
+      },
+      {
+        "label": "German Wikipedia, \"QualityLand\"",
+        "url": "https://de.wikipedia.org/wiki/QualityLand",
+        "note": "15 languages; adaptations"
+      },
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Kling, Marc-Uwe\"",
+        "url": "https://sf-encyclopedia.com/entry/kling_marc-uwe"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "social-engineering",
+      "mode": "satirizes",
+      "description": {
+        "en": "A few platforms' algorithms decide what each citizen wants before they know it, so TheShop sends Peter Arbeitsloser a pink dolphin vibrator he never ordered and will not take back, because the system has calculated that he wants it.",
+        "es": "Los algoritmos de unas pocas plataformas deciden lo que quiere cada ciudadano antes de que él mismo lo sepa, de modo que TheShop envía a Peter Sinempleo un vibrador rosa con forma de delfín que nunca pidió y cuya devolución no acepta, porque el sistema ha calculado que lo desea.",
+        "esFrom": "60bea108",
+        "pt": "Os algoritmos de umas poucas plataformas decidem o que cada cidadão quer antes que ele mesmo saiba, e assim a TheShop envia a Peter Arbeitsloser um vibrador cor-de-rosa em forma de golfinho que ele nunca encomendou e que a loja não aceita de volta, porque o sistema calculou que ele o quer.",
+        "ptFrom": "60bea108"
+      }
+    },
+    {
+      "code": "artificial-intelligence",
+      "mode": "satirizes",
+      "description": {
+        "en": "The android John of Us wins the presidency over a populist demagogue by steering the news people see, while Peter, a machine scrapper, secretly saves the defective machines he is meant to destroy.",
+        "es": "El androide John of Us gana la presidencia frente a un demagogo populista dirigiendo las noticias que ve la gente, mientras Peter, desguazador de máquinas, salva en secreto las máquinas defectuosas que debería destruir.",
+        "esFrom": "23e48b5c",
+        "pt": "O androide John of Us conquista a presidência contra um demagogo populista direcionando as notícias que as pessoas veem, enquanto Peter, um sucateador de máquinas, salva em segredo as máquinas defeituosas que deveria destruir.",
+        "ptFrom": "23e48b5c"
+      }
+    },
+    {
+      "code": "alternative-society",
+      "mode": "satirizes",
+      "description": {
+        "en": "Every citizen of QualityLand carries a level from 1 to 100 that fixes their standing, in a country run by corporate data where citizens who do not fit their profiles face lawsuits.",
+        "es": "Cada ciudadano de QualityLand tiene un nivel del 1 al 100 que fija su posición social, en un país gobernado por los datos de las empresas, donde los ciudadanos que no se ajustan a su perfil se enfrentan a demandas.",
+        "esFrom": "b5aa4d8a",
+        "pt": "Todo cidadão de QualityLand tem um nível de 1 a 100 que fixa sua posição social, num país governado pelos dados das corporações, onde os cidadãos que não correspondem a seus perfis enfrentam processos judiciais.",
+        "ptFrom": "b5aa4d8a"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "freedom-control",
+      "weight": 3
+    },
+    {
+      "code": "corporate-power",
+      "weight": 3
+    },
+    {
+      "code": "media-consumerism",
+      "weight": 2
+    },
+    {
+      "code": "inequality-class",
+      "weight": 2
+    },
+    {
+      "code": "labor-automation",
+      "weight": 2
+    },
+    {
+      "code": "personhood",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": -2,
+    "novum": -1,
+    "horizon": -1,
+    "ambivalent": false,
+    "note": {
+      "en": "Corporate data-gathering controls every life systematically, and that is the novel's subject, though told as vaudeville (-2). The satire mutes the alarm, so the algorithms and machines are seen with wariness rather than dread (-1); the election is 'unlikely to change anything for the better', and the unwanted vibrator is delivered to Peter again in the epilogue (-1).",
+      "es": "La recopilación de datos de las empresas controla sistemáticamente cada vida, y ese es el tema de la novela, aunque contado como un vodevil (-2). La sátira atenúa la alarma, de modo que los algoritmos y las máquinas se ven con recelo más que con pavor (-1); es “poco probable que la elección cambie nada a mejor”, y en el epílogo vuelven a entregarle a Peter el vibrador que no quería (-1).",
+      "esFrom": "061fc531",
+      "pt": "A coleta de dados pelas corporações controla sistematicamente cada vida, e esse é o tema do romance, embora contado como vodevil (-2). A sátira abafa o alarme, de modo que os algoritmos e as máquinas são vistos com desconfiança, e não com pavor (-1); a eleição “dificilmente mudará algo para melhor”, e o vibrador indesejado é entregue de novo a Peter no epílogo (-1).",
+      "ptFrom": "061fc531"
+    }
+  },
+  "awards": [
+    {
+      "award": "Deutscher Science Fiction Preis",
+      "category": "Novel",
+      "year": 2018,
+      "result": "winner"
+    }
+  ],
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": "Ullstein",
+      "place": {
+        "en": "Berlin",
+        "es": "Berlín",
+        "esFrom": "dad114b6",
+        "pt": "Berlim",
+        "ptFrom": "dad114b6"
+      },
+      "year": 2017
+    },
+    "firstEdition": true,
+    "license": "citation",
+    "source": {
+      "label": "Open Library, edition OL27962249M (Verlag Ullstein, 2017, Dunkle Edition, hardcover, ISBN 3550050151)",
+      "url": "https://openlibrary.org/books/OL27962249M"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.en",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "The German article's lead says both versions appeared from Ullstein, but its bibliography lists the dark version only as an audiobook (Hörbuch Hamburg, 2017); which print edition counts as first is unsettled. The Science Fiction Awards Database has no page for Kling. No cover on Wikimedia Commons, and the German article shows no infobox image. SFE gives only the birth year (1982, Stuttgart). The Brazilian title in the corpus (pt) was not checked."
+  }
+}

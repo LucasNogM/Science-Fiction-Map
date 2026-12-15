@@ -1,0 +1,50 @@
+{
+  "id": "the-winds-twelve-quarters",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Harper & Row, New York, in 1975, as Le Guin's first collection: seventeen stories first printed between 1962 and 1974 in magazines (Fantastic, Amazing, Galaxy, Playboy) and anthologies (Orbit, New Dimensions, Quark), arranged in order of writing, each with a headnote by the author. The UK Panther paperback of 1978 split it into two volumes.",
+  "firstEdition": { "publisher": "Harper & Row", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "ursula-k-le-guin", "name": "Ursula K. Le Guin", "nameOriginal": null, "born": 1929, "died": 2018, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Single Author Collection", "year": 1976, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } }
+  ],
+  "synopsis": "A retrospective of a decade of Le Guin's short fiction, its title taken from a line of Housman's A Shropshire Lad, with a headnote before each story. It opens with \"Semley's Necklace\", in which a noblewoman of modest means travels to another world to recover her family's necklace, later the prologue of Rocannon's World, and moves through early fantasies and the first two Earthsea stories. Science fiction follows: \"Winter's King\", on the planet of The Left Hand of Darkness; \"Nine Lives\", about clones mining an alien planet; \"Vaster than Empires and More Slow\", where an exploration crew and the empath Osden meet the fear of a planet whose forests form one sentient network; and \"The Field of Vision\", whose astronauts come home blinded and deafened by God. Then come \"The Ones Who Walk Away from Omelas\", a happy city whose good fortune depends on one tormented child, and, last, \"The Day Before the Revolution\": the old anarchist Odo spends the day before a general strike remembering her life, declines to speak at it because she will not be there tomorrow, and climbs the stairs to her room.",
+  "readings": "The SFE entry calls it \"her first and finest collection\", where \"the best of Le Guin's early short fiction can be found\": in \"Nine Lives\" and \"Vaster than Empires and More Slow\" \"a kind of union is gained through human surrender to otherness\", and \"Omelas\" is \"a bitter, deft sf/fantasy/fairytale parable about the cost of the good life\". Barbara Bucknall traces a movement from \"tender, romantic\" pieces to \"something stronger, harder and more complex\", from private concerns to public ones; Elizabeth Cummins links \"Omelas\", \"The Day Before the Revolution\" and \"The Field of Vision\" as signs of Le Guin's continued concern with utopia; Susan Wood saw science used as a \"framework for powerful psychological studies\". Reviewers stressed the headnotes as a view of her craft. The attitude is ethical and questioning rather than alarmed: utopias are shown with their costs, and connection with the other is the hope.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Le Guin, Ursula K\"", "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k" },
+    { "label": "Wikipedia (en), \"The Wind's Twelve Quarters\"", "url": "https://en.wikipedia.org/wiki/The_Wind%27s_Twelve_Quarters", "note": "Contents with first appearances, story summaries, reception (Wood, Bucknall, Spivack, Cummins, Reid, White, Guynes)." },
+    { "label": "Wikipedia (en), \"The Day Before the Revolution\"", "url": "https://en.wikipedia.org/wiki/The_Day_Before_the_Revolution", "note": "Plot of the closing story." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Wind%27s_Twelve_Quarters_First.jpg",
+    "edition": "Harper & Row, New York, 1975, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of the first edition'; the uploader scanned a first US edition. The file page credits the jacket to Janice Stern, while the SFE bibliography credits Patricia Voehl. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Rocannon's World (Ursula K. Le Guin, 1966)",
+      "corpusId": "rocannons-world",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "[\"Semley's Necklace\" was first published in Amazing Stories in September 1964,] then as the prologue of the novel Rocannon's World in 1966",
+      "source": { "label": "Wikipedia (en), \"The Wind's Twelve Quarters\"", "url": "https://en.wikipedia.org/wiki/The_Wind%27s_Twelve_Quarters", "note": "Relation of the collection's opening story, not of the book as a whole; only the clause after the bracket is verbatim. SFE adds that \"Vaster than Empires and More Slow\" is set just after the action of Rocannon's World." }
+    },
+    {
+      "work": "The Dispossessed (Ursula K. Le Guin, 1974)",
+      "corpusId": "the-dispossessed",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "an introduction to the anarchist society of The Dispossessed",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Le Guin, Ursula K\"", "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k", "note": "Said of the closing story, \"The Day Before the Revolution\" (Galaxy, August 1974), which 'comprises the tired, unromantic last memories of that society's founder'. Wikipedia: it is 'described as a prologue to that novel, though it was written later'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (Harper & Row, New York, 1975). The jacket artist differs between the Wikipedia file page (Janice Stern) and SFE (Patricia Voehl). The relation leads come from two of its stories, not from statements about the book itself; the Omelas story has its own record (the-ones-who-walk-away-from-omelas), where its William James source belongs. The Wikipedia summary of \"Nine Lives\" is garbled, so the synopsis follows SFE's 'Clones mining an alien planet'."
+}

@@ -1,0 +1,472 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-adventures-of-mr-nicholas-wisdom",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped unexplored-earth (A)"
+    },
+    {
+      "id": "the-blue-blooded-people",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "conventional"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "displacement-exile",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept psi-powers (A, C); kept justice-vengeance (A, B); dropped alienation (C)"
+    },
+    {
+      "id": "the-begums-fortune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 0,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept corporate-power (A, C); dropped freedom-control (B)"
+    },
+    {
+      "id": "homes-artificials",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "artificial-life",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "human-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped social-engineering (A); dropped evolution-transcendence (A); dropped freedom-control (A); dropped technology-progress (B); kept scientific-responsibility (B, C); dropped personhood (C)"
+    },
+    {
+      "id": "mardock-scramble",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "cyborgs-body-modification",
+          "mode": "conventional"
+        },
+        {
+          "code": "artificial-intelligence",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "embodiment",
+          "weight": 3
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 1
+        },
+        {
+          "code": "memory",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": ""
+    },
+    {
+      "id": "the-greenhouse-at-the-end-of-the-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "cyborgs-body-modification",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "ecology-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "memory",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        },
+        {
+          "code": "personhood",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept personhood (A, B); dropped gender-sexuality (C)"
+    },
+    {
+      "id": "beetle-in-the-anthill",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "limits-of-knowledge",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 1
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "dropped artifacts-megastructures (A); kept determinism-free-will (B, C)"
+    },
+    {
+      "id": "edisons-conquest-of-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "future-war",
+          "mode": "develops"
+        },
+        {
+          "code": "space-travel",
+          "mode": "develops"
+        },
+        {
+          "code": "organized-science",
+          "mode": "originates"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 2
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 2,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped alien-invasion (A); kept organized-science (B, C)"
+    },
+    {
+      "id": "the-gods-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "alien-worlds",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept race-racism (B, C)"
+    },
+    {
+      "id": "the-humanoids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "robots-androids",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "labor-automation",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept resistance-revolution (A, B); kept labor-automation (B, C)"
+    }
+  ]
+}

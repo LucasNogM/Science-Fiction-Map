@@ -1,0 +1,194 @@
+{
+  "coder": "rel-25 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-claw-of-the-conciliator",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "memory", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "mind-uploading: its includes name only technological transfers (uploads, backups, technological body swaps). Add minds or memories carried into another body by biological or chemical means, such as Severian absorbing Thecla's memories and self by eating her flesh with the alzabo drug; biological-alteration ('drugs that remake the body or mind') is the other candidate."
+      ],
+      "notes": "Science-fantasy agreed: a far-future Urth whose relics and miracles read as magic. Horizon +1 rather than 0 because the Claw's healings and the Conciliator's promised return point toward the sequence's renewal, although this volume ends with Jolenta dead among ruins."
+    },
+    {
+      "id": "valis",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": true },
+      "proposals": [
+        "No novum code covers a divine or theological intelligence framed in sf terms (a theophany as an information beam, a god as a satellite or living information). VALIS is coded with the nearest, alien-contact; a code such as 'divine intelligence' or a widened alien-contact that includes it would fit."
+      ],
+      "notes": "Boundary 'other' agreed: a semi-autobiographical theological novel in which the alien satellite is one explanation of Fat's experience alongside God and madness, and simulated-reality codes the Black Iron Prison, the Empire that never ended. The mode is subverts rather than develops because contact is held at a skeptical distance, possibly a psychotic projection, with its pulp version shown as a film inside the novel; ambivalent because the book deliberately keeps faith and madness both open (Rossi)."
+    },
+    {
+      "id": "foundations-edge",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Second Foundation's mentalic adjustment of minds is coded under social-engineering (mind control, psychohistory) rather than adding psi-powers. Society 0 rather than +1 because Gaia is chosen with visible reservations about the loss of individuality, not offered as a model; determinism-free-will held at 2 though Trevize's choice against the Plan could make it central."
+    },
+    {
+      "id": "no-enemy-but-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "terrestrial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "terrestrial-intelligence: its includes speak of species sharing the planet with humans or surviving today; nothing covers an imagined reconstruction of extinct hominids or other past peoples of Earth (prehistoric sf), here the habiline band Joshua joins through time travel. Widen terrestrial-intelligence to include them, or add a prehistoric-reconstruction code."
+      ],
+      "notes": "terrestrial-intelligence codes Bishop's invented protohuman band, the nearest code. Horizon +1 rather than 0: Helen dies, but Joshua returns with their daughter and finds a place, and the ending turns the next generation toward the future."
+    },
+    {
+      "id": "the-anubis-gates",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy agreed: the time gaps come from sorcery but are charted and exploited by Darrow's calculation, while Egyptian gods and the body-switching sorcerer are magic, so the body swaps are not coded as mind-uploading. art-culture covers the bootstrap loop of Ashbless's poems, which Doyle writes down from memory."
+    },
+    {
+      "id": "bloodchild",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "space-colonization subverts because the human settlers become a hosted, dependent people on the Tlic world, the reversal the SFE reads as an analysis of colonial mentality; race-racism comes from criticism (Donawerth's slavery reading), which Butler's afterword rejects. Ambivalent because the story deliberately holds coercion and tenderness together, hence 0 on novum and horizon."
+    },
+    {
+      "id": "the-wild-shore",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "subverts" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "post-collapse subverts because the SFE and Wikipedia read the novel as taking apart the sentimental sf pastoral it first seems to be; novum -1 rather than -2 since the neutron-bomb attack is backstory and the post-collapse village is examined critically rather than with alarm. Horizon 0 rather than +1 (honest storytelling and 'hunting the new' after Mando's death read as open more than hopeful); art-culture carries Tom's tall tales and Hank's book, which reality-illusion could also code."
+    },
+    {
+      "id": "contact",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "new-physics codes the wormhole transit and the message hidden in pi; artifacts-megastructures the Machine's network and station left by unknown predecessors. Horizon +1 rather than +2 because the travellers' account cannot be proved and is suspected as a hoax, leaving the sign in pi as a private confirmation."
+    },
+    {
+      "id": "schismatrix",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Shapers and Mechanists take the two specific codes; the main mode could be originates, since the Shaper/Mechanist split gave later posthuman space opera its form, and the aliens (Investors, the Presence) are left uncoded for lack of room. Novum +1 rather than +2: the divergence is exhilarating, but Lindsay cannot undergo the Lifesider change and the factional cold war takes a heavy toll."
+    }
+  ]
+}

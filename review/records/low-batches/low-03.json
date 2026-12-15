@@ -1,0 +1,394 @@
+{
+  "batch": "low-03",
+  "works": [
+    {
+      "id": "of-one-blood",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Of One Blood; or, The Hidden Self"
+        },
+        "authors": [
+          {
+            "id": "pauline-hopkins",
+            "name": "Pauline Hopkins",
+            "born": 1859,
+            "died": 1930,
+            "country": "US",
+            "gender": "woman"
+          }
+        ],
+        "year": 1902,
+        "bookYear": 1988,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "en",
+        "country": "US",
+        "series": null
+      },
+      "firstPublication": "Serialized in The Colored American Magazine (Boston), which Hopkins edited, from November 1902 as 'Of One Blood; Or, the Hidden Self'. It was first reprinted in the omnibus The Magazine Novels of Pauline Hopkins (Schomburg Library, 1988) and first issued as a book of its own by Washington Square Press, New York, in 2004.",
+      "firstEdition": {
+        "publisher": "Washington Square Press",
+        "place": "New York",
+        "year": 2004
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "note": "Year 1902, author, title and format agree in the SFE and both Wikipedia articles, but two conflicts remain. (1) The serial's end: the SFE gives November 1902 to January 1903; both Wikipedia articles give November 1902 to November 1903. (2) The author's death: the SFE prints '(1859-1940)', died Cambridge, Massachusetts, 13 August 1940, born Portland, Maine, 13 August 1859; Wikipedia gives born 23 May 1859 (exact date uncertain), died 13 August 1930 (12 August in its body text) in Cambridge. 1930 is recorded, as the SFE's 1940 looks like a slip, but a reviewer should confirm. The 1988 Schomburg reprint is an omnibus (from the batch's note), so the first book of its own is the 2004 Washington Square Press edition listed by the SFE; Wikipedia's infobox confuses this with the serial dates. Ending detail (Dianthe forced to drink the poison she meant for Aubrey; Aubrey's suicide by drowning under the Telassarians' spell) comes from Wikipedia. No sfadb award can apply.",
+      "proposedCorrections": [],
+      "recordBatch": "ctx-08"
+    },
+    {
+      "id": "metropolis",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "Metropolis",
+          "pt": "Metrópolis"
+        },
+        "authors": [
+          {
+            "id": "thea-von-harbou",
+            "name": "Thea von Harbou",
+            "born": 1888,
+            "died": 1954,
+            "country": "DE",
+            "gender": "woman"
+          }
+        ],
+        "year": 1925,
+        "bookYear": 1926,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "de",
+        "country": "DE",
+        "series": null
+      },
+      "firstPublication": "Serialized in the illustrated weekly Illustriertes Blatt, with stills from Fritz Lang's film then in production: from August 1926 according to Thomas Elsaesser, in 1925 according to the English Wikipedia. The book followed from August Scherl, Berlin, in 1926, and an anonymous English translation from the Reader's Library, London, in 1927.",
+      "firstEdition": {
+        "publisher": "August Scherl",
+        "place": "Berlin",
+        "year": 1926
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "note": "Author and title agree in the SFE and the German and English Wikipedias; the year conflicts (see corrections): SFE and Elsaesser point to 1926 for both serial and book, the Wikipedias to a 1925 serial. Venue set to magazine because all sources agree that a serial in Illustriertes Blatt preceded or accompanied the book. Author: Thea Gabrielle von Harbou, born Tauperlitz, 27 December 1888; died Berlin, 1 July 1954 (SFE). sfadb has no award records for her. The German and English plot summaries differ on Rotwang (the German says Fredersen kills him and he 'wakes to a second life'); the synopsis follows both. A 1927 reviewer, Michael Joseph (The Bookman), praised it as 'an interesting example of expressionist literature' and found it 'suggestive in many respects of the dramatic work of Karel Capek and of the earlier fantastic romances of H. G. Wells', a likeness, not a stated influence, so no lead was recorded; the novel was written as the treatment for Lang's film, which is not a literary work.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1925,
+          "found": 1926,
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Von Harbou, Thea\"; Thomas Elsaesser, Metropolis (BFI Film Classics)",
+            "url": "https://sf-encyclopedia.com/entry/von_harbou_thea",
+            "note": "The SFE dates the novel 1926 (August Scherl, Berlin, 1926). Elsaesser writes that it 'was serialised in Das illustrierte Blatt from August 1926 onwards, six months prior to the film's premiere', and cites a Scherl editor's letter of 22 February 1926 asking Harbou to tone down the film references (Perlego preview, https://www.perlego.com/book/1690801/metropolis-pdf). Against this, the English Wikipedia dates the serial in Illustriertes Blatt to 1925 and the German Wikipedia shows a 'Bucheinband 1925'; neither gives issue dates. The serial's start date needs a primary check before the year is changed."
+          }
+        }
+      ],
+      "recordBatch": "rel-02"
+    },
+    {
+      "id": "the-invincible",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Niezwyciężony",
+          "en": "The Invincible"
+        },
+        "authors": [
+          {
+            "id": "stanis-aw-lem",
+            "name": "Stanisław Lem",
+            "born": 1921,
+            "died": 2006,
+            "country": "PL",
+            "gender": "man"
+          }
+        ],
+        "year": 1964,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "pl",
+        "country": "PL",
+        "series": null
+      },
+      "firstPublication": "First published in book form in 1964 as the title novel of Niezwyciężony i inne opowiadania (Warsaw: Wydawnictwo Ministerstwa Obrony Narodowej), with four Ijon Tichy tales and one other piece. The English Wikipedia reports an earlier newspaper serial in Gazeta Białostocka in 1963, not confirmed by the SFE.",
+      "firstEdition": {
+        "publisher": "Wydawnictwo Ministerstwa Obrony Narodowej",
+        "place": "Warsaw",
+        "year": 1964
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.en",
+        "format",
+        "titles.pt",
+        "cover"
+      ],
+      "note": "Year conflict: SFE 1964 (book) against the English Wikipedia's 1963 serial in Gazeta Białostocka (see corrections). The English Wikipedia text gives 1964 for the book and its infobox 1963. The SFE groups the novel with Eden, Solaris and the Pirx tales as 'parables for our age ... fittingly open-ended', whose protagonists are 'redeemed by ethical and aesthetic insight rather than by hardware, abstract cognition or power'. Translations: Wendayne Ackerman from the German (Seabury Press, New York, 1973); Bill Johnston from the Polish (MIT Press, 2020; the English Wikipedia says 2006, apparently an error). sfadb lists no award entries for The Invincible. The last sentence of readings is a gloss on the ending as Wikipedia describes it.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1964,
+          "found": 1963,
+          "source": {
+            "label": "Wikipedia (en), The Invincible",
+            "url": "https://en.wikipedia.org/wiki/The_Invincible",
+            "note": "The English Wikipedia says the novel was serialized in Gazeta Białostocka in 1963 (no dates given) before the 1964 book, and its infobox gives 1963. The SFE gives only the 1964 book (Wydawnictwo MON, Warsaw). If the serial is confirmed, year becomes 1963 and bookYear 1964; a reviewer should check it, for instance in the Polish Wikipedia or on lem.pl."
+          }
+        }
+      ],
+      "recordBatch": "ctx-21"
+    },
+    {
+      "id": "the-road-to-ein-harod",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "הדרך לעין חרוד",
+          "mainLatin": "Ha-derekh le-Ein Ḥarod",
+          "en": "The Road to Ein Harod"
+        },
+        "authors": [
+          {
+            "id": "amos-kenan",
+            "name": "Amos Kenan",
+            "nameOriginal": "עמוס קינן",
+            "born": 1927,
+            "died": 2009,
+            "country": "IL",
+            "gender": "man"
+          }
+        ],
+        "year": 1984,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "he",
+        "country": "IL",
+        "series": null
+      },
+      "firstPublication": "Published in Hebrew as הדרך לעין חרוד by Am Oved, a 120-page novel, in 1984 (the SFE gives 1983). It was translated into eight languages, re-edited by Haim Pesach in 2016, and filmed in English by Doron Eran (released 1990).",
+      "firstEdition": {
+        "publisher": "Am Oved",
+        "place": null,
+        "year": 1984
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.en",
+        "format",
+        "titles.pt"
+      ],
+      "note": "Year in conflict: 1984 in the Hebrew Wikipedia and the English Wikipedia (Amos Kenan), 1983 in the SFE (search excerpt only, since the site reset every direct connection); the earliest dated review is from March 1984. The corpus value 1984 is kept; see corrections. The SFE excerpt dates the film 1989 under the title Freedom: The Voice from Ein Harod, never distributed in the West; the Hebrew Wikipedia dates it 1990. Place of the first edition not given (Am Oved is a Tel Aviv house). The English Wikipedia article on Kenan lists an English edition from Saqi Books (2001) and cites a 1986 Guardian review, which suggests an earlier English translation; not pursued. The 2004 Akko Festival staging (dir. Mor Frank) earned a commendation for ensemble acting, a theatre festival distinction for the production, not the novel, so it is left out of the awards. Kenan is not on the Science Fiction Awards Database. Reviewer (normalized): removed from awards for lack of a year: PLO peace award, winner.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1984,
+          "found": 1983,
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Israel\" (search excerpt)",
+            "url": "https://sf-encyclopedia.com/entry/israel"
+          },
+          "note": "The Hebrew and English Wikipedias both give 1984 (Am Oved), and the earliest review they cite (Dalia Amotz, Hadashot) is dated 9 March 1984; the SFE excerpt dates the novel 1983."
+        }
+      ],
+      "recordBatch": "ctx-44"
+    },
+    {
+      "id": "hijos-de-la-eternidad",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "Hijos de la eternidad"
+        },
+        "authors": [
+          {
+            "id": "juan-miguel-aguilera",
+            "name": "Juan Miguel Aguilera",
+            "born": 1960,
+            "country": "ES",
+            "gender": "man"
+          },
+          {
+            "id": "javier-redal",
+            "name": "Javier Redal",
+            "born": 1952,
+            "died": 2006,
+            "country": "ES",
+            "gender": "man"
+          }
+        ],
+        "year": 1990,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "es",
+        "country": "ES",
+        "series": {
+          "id": "akasa-puspa",
+          "position": 2
+        }
+      },
+      "firstPublication": "First published as a paperback by Ultramar, Barcelona (ISBN 84-7386-552-4), dated 1990 by the SFE and 1989 by Lecturalia and the Spanish Wikipedia article on Redal; the sequel to Mundos en el abismo (Ultramar, 1988). Revised with it in the omnibus Mundos en la eternidad (Equipo Sirius, Madrid, 2001).",
+      "firstEdition": {
+        "publisher": "Ultramar",
+        "place": "Barcelona",
+        "year": 1990
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "note": "Year in conflict (1988, 1989, 1990), see corrections; the corpus value 1990 is kept for firstEdition, following the SFE. Authors, title and novel format agree in the SFE, the Spanish and English Wikipedias and Lecturalia; no English title (the SFE glosses it 'Children of Eternity'). Authors: Juan Miguel Aguilera, born Valencia 6 August 1960 (SFE), living; Francisco Javier Redal Villena, born Valencia 25 October 1952, died Valencia 13 November 2016 (Spanish Wikipedia), a biology teacher. The SFE entry on Redal could not be read (HTTP 429). Awards: sfadb's page for Juan Miguel Aguilera lists only a 2017 BSFA artwork nomination (he is also an illustrator); the 2013 Premio Gabriel to both authors is for their career, not the work. The RetroIgnotus rests on one source. Synopsis: only the premise was found; the Spanish and English Wikipedias have no plot, a Hélice article by Dale J. Pratt on the duo (2019) could not be read (compressed PDF), and no review describing the ending was found. Cover: no image on Commons and no Wikipedia article on the novel. Not recorded as leads: the SFE's comparison with Niven and Pournelle's The Mote in God's Eye and Niven's Ringworld ('justly compared to'), which is a comparison, not a stated influence.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1990,
+          "found": 1989,
+          "source": {
+            "label": "Lecturalia, \"Hijos de la eternidad\" (Ultramar, 1989); Wikipedia (es), Javier Redal (Ultramar, 1989)",
+            "url": "https://www.lecturalia.com/libro/639/hijos-de-la-eternidad",
+            "note": "The SFE and the Spanish and English Wikipedia articles on Aguilera give 1990; the Spanish Wikipedia article on the Premio Ignotus calls it 'la novela de 1988', probably confusing it with Mundos en el abismo (1988). Unresolved: the BNE catalogue could not be reached (HTTP 403)."
+          }
+        }
+      ],
+      "recordBatch": "rel-16"
+    },
+    {
+      "id": "darwins-radio",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "Darwin's Radio"
+        },
+        "authors": [
+          {
+            "id": "greg-bear",
+            "name": "Greg Bear",
+            "born": 1951,
+            "died": 2022,
+            "country": "US",
+            "gender": "man"
+          }
+        ],
+        "year": 1999,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "en",
+        "country": "GB",
+        "series": null
+      },
+      "firstPublication": "Published as a novel in 1999, in two editions the same year: by Del Rey (Ballantine), New York, dated 31 August 1999, and by HarperCollins, London, the edition the SFE cites. No earlier serial or story version is recorded.",
+      "firstEdition": {
+        "publisher": "Del Rey (Ballantine Books)",
+        "place": "New York",
+        "year": 1999
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format",
+        "cover"
+      ],
+      "note": "Year, author, title and format agree in the SFE, sfadb and Wikipedia. The conflict is the first edition and so the country: Wikipedia (en and fr), Wikidata and a library record of a Ballantine/Del Rey '1st edition' give New York, 31 August 1999; the SFE cites HarperCollins, London, 1999, and a 1999 HarperCollins hardback does exist (ISBN 0-00-225731-9, 439 pages), with month unknown. The research follows the dated US edition and records the corpus country GB as a correction to review. The corpus also has no series, while the SFE and Wikipedia treat the novel as the first of a two-book Darwin sequence; recorded as a second correction. The synopsis's ending (Stella Nova's birth) rests on the Wikipedia plot ('viable second-stage births') and on the Darwin's Children article, which names Stella Nova as Kaye and Mitch's SHEVA daughter; no source read gives the closing chapters in detail. The Endeavour is a regional Pacific Northwest award.",
+      "proposedCorrections": [
+        {
+          "field": "country",
+          "corpus": "GB",
+          "found": "US",
+          "source": {
+            "label": "Wikipedia (en), \"Darwin's Radio\"",
+            "url": "https://en.wikipedia.org/wiki/Darwin%27s_Radio",
+            "note": "Infobox: Del Rey, United States, 31 August 1999, hardcover, ISBN 0-345-42333-X; the French Wikipedia and Greg Bear's own site (US Del Rey edition listed first, 1999) agree. The SFE, which the corpus follows, cites 'Darwin's Radio (London: HarperCollins, 1999)'. A HarperCollins London hardback of 1999 exists (ISBN 0-00-225731-9), but its month was not found, so which edition came first is not settled."
+          }
+        },
+        {
+          "field": "series",
+          "corpus": null,
+          "found": "Darwin sequence, volume 1 (followed by Darwin's Children, 2003)",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Bear, Greg\"",
+            "url": "https://sf-encyclopedia.com/entry/bear_greg",
+            "note": "'the Darwin sequence – comprising Darwin's Radio (1999) and Darwin's Children (2003)'; Wikipedia calls Darwin's Children 'the second book in the Darwin series', and its stub says Kaye, Mitch and their daughter Stella Nova continue. For the reviewer to judge against the protocol's series rule."
+          }
+        }
+      ],
+      "recordBatch": "rel-28"
+    },
+    {
+      "id": "iron-council",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Iron Council"
+        },
+        "authors": [
+          {
+            "id": "china-mieville",
+            "name": "China Miéville",
+            "born": 1972,
+            "country": "GB",
+            "gender": "man"
+          }
+        ],
+        "year": 2004,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "en",
+        "country": "GB",
+        "series": null
+      },
+      "firstPublication": "Published as a hardback novel in 2004 in both the United States, by Ballantine Books/Del Rey, New York (July 2004), with cover art by David Stevenson, and Britain, by Macmillan, London; the SFE lists the Del Rey edition as the first.",
+      "firstEdition": {
+        "publisher": "Ballantine Books/Del Rey",
+        "place": "New York",
+        "year": 2004
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format",
+        "cover"
+      ],
+      "note": "Year, author and format agree in the SFE (2004) and Wikipedia (2004, 576 pages); the conflict is over which 2004 edition came first, US (Del Rey, July 2004, per the SFE, the Wikipedia infobox and Kirkus) or British (Macmillan, per the batch's French Wikipedia pointer and the corpus country GB), hence the low confidence and the correction above. One web search was spent on it: it confirmed the Del Rey July 2004 release (https://kirkusreviews.com/book-reviews/china-mieville/iron-council) but found no date for a Macmillan hardback. The SFE's comment is brief: a 'Mysterious Stranger advocating resistance to the government' and a quest 'in territories jaggedly evocative of Westerns'; the book 'won a second Arthur C Clarke Award'.",
+      "proposedCorrections": [
+        {
+          "field": "country",
+          "corpus": "GB",
+          "found": "US",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Miéville, China\"",
+            "url": "https://sf-encyclopedia.com/entry/mieville_china"
+          },
+          "note": "Weak, for a reviewer to settle. The SFE's bibliography gives the first edition as New York: Ballantine Books/Del Rey, 2004 (cover by David Stevenson), and the English Wikipedia infobox gives the publisher as Del Rey with a Del Rey ISBN (0-345-46402-8) beside 'Cover of first edition (hardcover)', though its place field says United Kingdom. sfadb lists the book as '(Del Rey; Macmillan UK)'. Kirkus Reviews gives the Del Rey release date as 1 July 2004 (other listings say 27 July 2004). The batch's French Wikipedia pointer gives Macmillan, London, 2004, and no date for the Macmillan hardback was found, so which edition came first is not proven."
+        }
+      ],
+      "recordBatch": "ctx-36"
+    }
+  ]
+}

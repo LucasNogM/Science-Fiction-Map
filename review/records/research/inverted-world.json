@@ -1,0 +1,50 @@
+{
+  "id": "inverted-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Galaxy (New York) in four instalments, December 1973 to March 1974; the book followed in 1974 from Faber and Faber, London, as Inverted World, and from Harper and Row, New York, as The Inverted World.",
+  "firstEdition": { "publisher": "Faber and Faber", "place": "London", "year": 1974 },
+  "authors": [
+    { "id": "christopher-priest", "name": "Christopher Priest", "nameOriginal": null, "born": 1943, "died": 2024, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award", "category": "Novel", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Christopher Priest", "url": "https://www.sfadb.com/Christopher_Priest" }, "note": "Award for 1974 (Faber and Faber edition), presented in 1975." },
+    { "award": "Hugo Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Christopher Priest", "url": "https://www.sfadb.com/Christopher_Priest" } }
+  ],
+  "synopsis": "'I had reached the age of six hundred and fifty miles.' Helward Mann grows up in the city called Earth, winched along rails laid ahead and torn up behind to keep near a moving point called the optimum; most citizens do not know it moves. Escorting three village women south, Helward sees their bodies flatten and the hills shrink; when he returns, years have passed in the city, his son has been killed in a raid and his wife Victoria has remarried. Elizabeth Khan, an Englishwoman from a nearby village, insists to him that they are on Earth, and visits the city. As the dissident Terminators, Victoria among them, call for the city to stop, a sea with no visible shore blocks its way. Elizabeth reveals the truth: after an energy crisis, the founder Destaine's new power source permanently warped its users' perception, and their descendants'; the 'alien' world is Earth, and the city has crawled for nearly two hundred years to the coast of Portugal. Most citizens accept this and the city opens its gates, but Helward refuses to give up his old world.",
+  "readings": "The SFE calls it 'one of the most impressive pure-sf novels produced in the UK since World War Two': its world, 'perhaps the strangest planet invented since Mesklin', is described in hard-sf terms until its reality 'turns out to be (in a sense) a matter of Perception', a 'Conceptual Breakthrough' showing 'Priest's heterodox understanding of sf'. Paul Kincaid names it 'one of the key works of postwar British science fiction', whose final revelation 'twists everything that has gone before'; Kirkus found the resolution 'deus ex futuristic machina'. James Timarco reads it as showing 'how human beings create the context for their own suffering', tragic for Helward but 'hopeful' underneath. The attitude is ambivalent: an awed puzzle of perception that ends in a liberation its hero will not accept.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Priest, Christopher\"", "url": "https://sf-encyclopedia.com/entry/priest_christopher" },
+    { "label": "Wikipedia (en), \"Inverted World\"", "url": "https://en.wikipedia.org/wiki/Inverted_World", "note": "Plot and ending; Kincaid (2002), Timarco (2008), Owchar (2008), Kirkus (1974)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Inverted_World_cover.jpg",
+    "edition": "Faber and Faber, London, 1974, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First UK edition' and uploaded with the comment '1st UK edition' (an earlier version showed the first US edition); source an AbeBooks listing. SFE describes the Faber jacket as nonpictorial, with no artist. The magazine serial came first, but the cover rule takes the first book edition. The only Commons file for the title is a fan map of the world (File:InvertedWorld.jpg), not a cover."
+  },
+  "relationLeads": [
+    {
+      "work": "The Inverted World (Christopher Priest, 1973)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "The novel's basic premise was first used in the short story 'The Inverted World' included in New Writings in SF 22 (1973), which had different characters and plot.",
+      "source": { "label": "Wikipedia (en), \"Inverted World\"", "url": "https://en.wikipedia.org/wiki/Inverted_World", "note": "The author's own earlier story; the novel is an expansion with a new cast and plot." }
+    },
+    {
+      "work": "The Making of the Lesbian Horse (Christopher Priest, 1979)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Making of The Lesbian Horse is a short chapbook (1979) written by Priest as a parody continuation of the book.",
+      "source": { "label": "Wikipedia (en), \"Inverted World\"", "url": "https://en.wikipedia.org/wiki/Inverted_World", "note": "SFE calls it 'a spoof continuation of the book' and 'a joke sequel to Inverted World'. By the same author." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The Galaxy serial (December 1973 to March 1974) is given by SFE and sfadb, so year 1973 and country US hold; book editions by Faber (London) and Harper and Row (New York) both date from 1974, Faber taken as the first. sfadb lists the Hugo entry under The Inverted World and the BSFA and Locus entries under Inverted World; whether the Galaxy serial bore the article was not confirmed. The Locus 1975 novel poll placed it 6th, below the places recorded. SFE's comparison with Mesklin (Mission of Gravity, Hal Clement) is a comparison, not recorded as a lead."
+}

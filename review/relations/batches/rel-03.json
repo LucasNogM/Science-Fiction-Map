@@ -1,0 +1,459 @@
+{
+  "batch": "rel-03",
+  "pairs": [
+    {
+      "pair": "the-year-2440--the-year-4338",
+      "source": {
+        "id": "the-year-2440",
+        "title": "The Year 2440",
+        "original": "L'An 2440, rêve s'il en fut jamais",
+        "year": 1771,
+        "authors": [
+          "Louis-Sébastien Mercier"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-year-4338",
+        "title": "The Year 4338",
+        "original": "4338-й год",
+        "year": 1835,
+        "authors": [
+          "Vladimir Odoevsky"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-year-2440",
+          "type": "influence",
+          "quote": "Some of the earliest works to be influenced by it are Betje Wolff's Holland in het jaar 2440 (1777), Vladimir Odoyevsky's The Year 4338: Petersburg Letters (1835), and Mary Griffith's Three Hundred Years Hence (1836).",
+          "source": {
+            "label": "Wikipedia (en), \"The Year 2440\"",
+            "url": "https://en.wikipedia.org/wiki/L%27An_2440"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-last-man-grainville--the-last-man",
+      "source": {
+        "id": "the-last-man-grainville",
+        "title": "The Last Man",
+        "original": "Le Dernier Homme",
+        "year": 1805,
+        "authors": [
+          "Jean-Baptiste Cousin de Grainville"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-last-man",
+        "title": "The Last Man",
+        "year": 1826,
+        "authors": [
+          "Mary Shelley"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-last-man",
+          "type": "influence",
+          "quote": "It appears that Shelley found inspiration for the title of her novel in",
+          "source": {
+            "label": "Wikipedia (en), \"The Last Man (Mary Shelley novel)\"",
+            "url": "https://en.wikipedia.org/wiki/The_Last_Man_(Mary_Shelley_novel)",
+            "note": "The sentence goes on to name Grainville's Le Dernier Homme (1805), translated in 1806 as Omegarus and Syderia. The SFE contrasts the two, calling Shelley's 'significantly more dramatic', without stating influence."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "frankenstein--blood-music",
+      "source": {
+        "id": "frankenstein",
+        "title": "Frankenstein; or, The Modern Prometheus",
+        "year": 1818,
+        "authors": [
+          "Mary Shelley"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "blood-music",
+        "title": "Blood Music",
+        "year": 1985,
+        "authors": [
+          "Greg Bear"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "blood-music",
+          "type": "influence",
+          "quote": "Bear explicitly references both Frankenstein and Prometheus.",
+          "source": {
+            "label": "Martin Lewis, review of Blood Music, SF Site (2002), as quoted in Wikipedia (en), \"Blood Music (novel)\"",
+            "url": "https://en.wikipedia.org/wiki/Blood_Music_(novel)",
+            "note": "An explicit allusion; 'homage' may fit better than 'influence'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "frankenstein--jurassic-park",
+      "source": {
+        "id": "frankenstein",
+        "title": "Frankenstein; or, The Modern Prometheus",
+        "year": 1818,
+        "authors": [
+          "Mary Shelley"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "jurassic-park",
+        "title": "Jurassic Park",
+        "year": 1990,
+        "authors": [
+          "Michael Crichton"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "jurassic-park",
+          "type": "influence",
+          "quote": "Here, Dr. Frankenstein is aging billionaire John Hammond, whose monster is a manmade ecosystem based on a Costa Rican island.",
+          "source": {
+            "label": "Kirkus Reviews, \"Jurassic Park\" (15 October 1990)",
+            "url": "https://www.kirkusreviews.com/book-reviews/michael-crichton/jurassic-park/",
+            "note": "Weak: the sources read the novel as a version of the Frankenstein story but none says Crichton drew on Shelley. Lehmann-Haupt (NYT) calls it 'a superior specimen of the [Frankenstein] myth'; Wikipedia (citing Miracky) says 'The plot of Crichton's novel has similarities to Mary Shelley's 1818 novel Frankenstein'. The reviewer may drop it as a likeness."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-last-man--i-am-legend",
+      "source": {
+        "id": "the-last-man",
+        "title": "The Last Man",
+        "year": 1826,
+        "authors": [
+          "Mary Shelley"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "i-am-legend",
+        "title": "I Am Legend",
+        "year": 1954,
+        "authors": [
+          "Richard Matheson"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "i-am-legend",
+          "type": "influence",
+          "quote": "One major influence upon Matheson and others of the genre is the Mary Shelley novel, The Last Man, about an immune person surviving in a plague-infested world.",
+          "source": {
+            "label": "Wikipedia, I Am Legend (novel)",
+            "url": "https://en.wikipedia.org/wiki/I_Am_Legend_(novel)"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-voyage-to-the-moon-tucker--hans-pfaall",
+      "source": {
+        "id": "a-voyage-to-the-moon-tucker",
+        "title": "A Voyage to the Moon",
+        "year": 1827,
+        "authors": [
+          "George Tucker"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "hans-pfaall",
+        "title": "The Unparalleled Adventure of One Hans Pfaall",
+        "year": 1835,
+        "authors": [
+          "Edgar Allan Poe"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "hans-pfaall",
+          "type": "influence",
+          "quote": "J. O. Bailey writes that Poe's story 'certainly owes a great deal' to Tucker's",
+          "source": {
+            "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"",
+            "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall",
+            "note": "Citing J. O. Bailey, PMLA, 1942; the article adds Harrison and Edwards (1979) and Adam Roberts (2016), who says Poe plagiarised several pages. Poe had been Tucker's student at the University of Virginia."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "hans-pfaall--from-the-earth-to-the-moon",
+      "source": {
+        "id": "hans-pfaall",
+        "title": "The Unparalleled Adventure of One Hans Pfaall",
+        "year": 1835,
+        "authors": [
+          "Edgar Allan Poe"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "from-the-earth-to-the-moon",
+        "title": "From the Earth to the Moon",
+        "original": "De la Terre à la Lune",
+        "year": 1865,
+        "authors": [
+          "Jules Verne"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "from-the-earth-to-the-moon",
+          "type": "homage",
+          "quote": "Enfin, il salue au passage le romancier et nouvelliste américain Edgar Allan Poe",
+          "source": {
+            "label": "Wikipedia (fr), \"De la Terre à la Lune\"",
+            "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+            "note": "In the section on sources: in the novel Barbicane names his predecessors in lunar travel, and Verne greets Poe and his balloonist's tale in passing."
+          }
+        },
+        {
+          "reportedBy": "hans-pfaall",
+          "type": "influence",
+          "quote": "Poe's story had an influence on, and is referenced in, Jules Verne's From the Earth to the Moon (1865) which can be seen as a retelling of the story.",
+          "source": {
+            "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"",
+            "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall",
+            "note": "Citing John Tresch (2002). 'Retelling' may support 'rewriting'; the batch's screening note says Verne answered it, after discussing it in his 1864 essay 'Edgar Poe et ses oeuvres'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "hans-pfaall--the-moon-hoax",
+      "source": {
+        "id": "hans-pfaall",
+        "title": "The Unparalleled Adventure of One Hans Pfaall",
+        "year": 1835,
+        "authors": [
+          "Edgar Allan Poe"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-moon-hoax",
+        "title": "The Moon Hoax",
+        "year": 1835,
+        "authors": [
+          "Richard Adams Locke"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "hans-pfaall",
+          "type": "influence",
+          "quote": "The story is thought to have inspired 'The Great Moon Hoax' by Richard Adams Locke which was published a month after the Poe hoax.",
+          "source": {
+            "label": "Wikipedia (en), \"The Unparalleled Adventure of One Hans Pfaall\"",
+            "url": "https://en.wikipedia.org/wiki/The_Unparalleled_Adventure_of_One_Hans_Pfaall",
+            "note": "Poe himself, in the Note appended to the story, claimed priority over Locke's Sun articles; the article also says Locke's hoax pre-empted Poe's planned sequels."
+          }
+        },
+        {
+          "reportedBy": "the-moon-hoax",
+          "type": "influence",
+          "quote": "Poe claimed the story was a plagiarism of his earlier work",
+          "source": {
+            "label": "Wikipedia (en), \"Great Moon Hoax\"",
+            "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax",
+            "note": "Poe's own claim, not an established borrowing; the SFE says the link between Poe's 'Hans Pfaall' (Southern Literary Messenger, June 1835) and Locke's work is 'not entirely clear'. The reviewer should weigh whether to keep it."
+          }
+        }
+      ],
+      "flags": [
+        "same year: check which came first"
+      ]
+    },
+    {
+      "pair": "the-narrative-of-arthur-gordon-pym--at-the-mountains-of-madness",
+      "source": {
+        "id": "the-narrative-of-arthur-gordon-pym",
+        "title": "The Narrative of Arthur Gordon Pym of Nantucket",
+        "year": 1837,
+        "authors": [
+          "Edgar Allan Poe"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "at-the-mountains-of-madness",
+        "title": "At the Mountains of Madness",
+        "year": 1936,
+        "authors": [
+          "H. P. Lovecraft"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "at-the-mountains-of-madness",
+          "type": "influence",
+          "quote": "Joshi further cites Lovecraft's most obvious literary source for At the Mountains of Madness as Edgar Allan Poe's only novel, The Narrative of Arthur Gordon Pym of Nantucket, whose concluding section is set in Antarctica.",
+          "source": {
+            "label": "Wikipedia (en), \"At the Mountains of Madness\"",
+            "url": "https://en.wikipedia.org/wiki/At_the_Mountains_of_Madness",
+            "note": "Lovecraft cites Pym twice and borrows its cry 'Tekeli-li'. Year as in the corpus index."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "journey-to-the-center-of-the-earth--the-lost-world",
+      "source": {
+        "id": "journey-to-the-center-of-the-earth",
+        "title": "Journey to the Center of the Earth",
+        "original": "Voyage au centre de la Terre",
+        "year": 1864,
+        "authors": [
+          "Jules Verne"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-lost-world",
+        "title": "The Lost World",
+        "year": 1912,
+        "authors": [
+          "Arthur Conan Doyle"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "journey-to-the-center-of-the-earth",
+          "type": "influence",
+          "quote": "Journey inspired many later authors, including Sir Arthur Conan Doyle in his novel The Lost World, Edgar Rice Burroughs in his Pellucidar series, and J. R. R. Tolkien in The Hobbit.",
+          "source": {
+            "label": "Wikipedia (en), \"Journey to the Center of the Earth\"",
+            "url": "https://en.wikipedia.org/wiki/Journey_to_the_Center_of_the_Earth"
+          }
+        },
+        {
+          "reportedBy": "the-lost-world",
+          "type": "influence",
+          "quote": "...direct inspiration from earlier fictional works by Jules Verne (in particular, Journey to the Center of the Earth...",
+          "source": {
+            "label": "Wikipedia (en), \"The Lost World (Conan Doyle novel)\"",
+            "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Conan_Doyle_novel)",
+            "note": "Fragment; only part of the sentence was returned verbatim."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "from-the-earth-to-the-moon--rocket-ship-galileo",
+      "source": {
+        "id": "from-the-earth-to-the-moon",
+        "title": "From the Earth to the Moon",
+        "original": "De la Terre à la Lune",
+        "year": 1865,
+        "authors": [
+          "Jules Verne"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "rocket-ship-galileo",
+        "title": "Rocket Ship Galileo",
+        "year": 1947,
+        "authors": [
+          "Robert A. Heinlein"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "from-the-earth-to-the-moon",
+          "type": "influence",
+          "quote": "Robert Heinlein, auteur de Rocket Ship Galileo",
+          "source": {
+            "label": "Wikipedia (fr), \"De la Terre à la Lune\"",
+            "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+            "note": "Fragment; the sentence goes on to say Heinlein 'avouait avoir lu Verne et Wells dans son enfance'. It places Rocket Ship Galileo, about young enthusiasts building a Moon rocket, in the novel's posterity but does not say that Heinlein drew on this novel in particular. Weak lead."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "from-the-earth-to-the-moon--the-first-men-in-the-moon",
+      "source": {
+        "id": "from-the-earth-to-the-moon",
+        "title": "From the Earth to the Moon",
+        "original": "De la Terre à la Lune",
+        "year": 1865,
+        "authors": [
+          "Jules Verne"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-first-men-in-the-moon",
+        "title": "The First Men in the Moon",
+        "year": 1900,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "from-the-earth-to-the-moon",
+          "type": "response",
+          "quote": "the protagonist, Mr. Bedford, mentions Verne's novel to his companion, Professor Cavor",
+          "source": {
+            "label": "Wikipedia (en), \"From the Earth to the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon",
+            "note": "Cavor is described as 'not a reader of fiction'. French Wikipedia reads the scene as a possible jab at Verne or at scientists, and says Verne took offence at Wells's invented cavorite. The sources state a reference, not an explicit response; the reviewer should judge the type."
+          }
+        },
+        {
+          "reportedBy": "the-first-men-in-the-moon",
+          "type": "response",
+          "quote": "Wells wrote that he 'tried an improvement on Jules Verne's shot'.",
+          "source": {
+            "label": "Wikipedia (en), \"The First Men in the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/The_First_Men_in_the_Moon",
+            "note": "From Wells's 1933 preface to The Scientific Romances. The article also notes Jules Verne was 'publicly hostile to Wells's novel' over cavorite (Robert Crossley, 1986), and that Verne's two Moon novels (1865 and 1869, corpus id around-the-moon for the second) already used the word 'Selenites'."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

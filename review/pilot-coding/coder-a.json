@@ -1,0 +1,648 @@
+{
+  "coder": "A",
+  "codebookVersion": "0.2",
+  "works": [
+    {
+      "id": "somnium",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "alien-worlds", "mode": "originates" },
+        { "code": "space-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 3, "representativeness": 2, "innovation": 3, "traditionStanding": 2 },
+      "proposals": [
+        "No question code covers the defence of a new scientific worldview against received opinion (here, Copernicanism argued by showing the heavens from the Moon); discovery-wonder and cosmic-meaning only approximate it."
+      ],
+      "notes": "Boundary because a daemon carries Duracotus to the Moon (the protocol's own example). The journey is brief and the substance is lunar astronomy and the adaptation of lunar life, so alien-worlds leads and space-travel is secondary. Historical role 3 because histories of the genre routinely cite it as the first science fiction, while documented influence on later fiction is thin (influence 1)."
+    },
+    {
+      "id": "frankenstein",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": true },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 3, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Horizon -1 rather than -2: Victor and everyone he loves are destroyed, but Walton heeds the warning and turns his ship back, a faint opening; between adjacent values I took the one nearer the middle. Ambivalent because sympathy is deliberately split between creator and creature. Empathy only at 1: the creature's plea for fellow-feeling is visible but largely carried by personhood."
+    },
+    {
+      "id": "twenty-thousand-leagues",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 2, "reach": 3, "historicalRole": 2, "representativeness": 3, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [
+        "A novum code for exploring Earth's own unreached frontiers (ocean depths, poles) by extraordinary vehicle: lost-worlds covers hidden lands, not the undersea realm, so the Nautilus falls back on extraordinary-invention."
+      ],
+      "notes": "The Nautilus has no specific code, so extraordinary-invention stands alone; mode develops rather than originates because fictional and real submarines predate it, even though Verne fixed its image. Nemo's politics (aid to the Cretan insurgents, the sinking of the warship, his gallery of liberators) are kept at weight 1 because his backstory is only revealed in The Mysterious Island. Novum +1: the machine is celebrated even though Nemo uses it for vengeance."
+    },
+    {
+      "id": "the-time-machine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "originates" },
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 3, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "The world of 802,701 is coded alternative-society with mode subverts: the Traveller's successive utopian readings are undone by the Morlocks, inverting the utopian romance of the 1890s. Deep-time is develops, not originates, because Flammarion's far-future vision came just before. Horizon -1 rather than -2: the entropic final beach forecloses much, but the epilogue's withered flowers keep a faint note of tenderness."
+    },
+    {
+      "id": "sultanas-dream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 1, "ambivalent": false },
+      "relevance": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 2, "representativeness": 2, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [
+        "A novum code for energy and weather technologies (solar collectors, cloud harvesting, climate control) would capture Ladyland's science; here it is absorbed into alternative-society, since extraordinary-invention cannot sit beside a specific code."
+      ],
+      "notes": "Kept 'in' despite the dream: the frame is minimal and not supernatural, as in Looking Backward, and the utopia rests explicitly on science. Mode develops because feminist utopias (Mizora) predate it, though the inversion of purdah is its own. Horizon +1 rather than +2 because Sultana wakes and Ladyland remains a dream, even though its argument is that education and science could make things better."
+    },
+    {
+      "id": "the-machine-stops",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "originates" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 3, "traditionStanding": 2 },
+      "proposals": [],
+      "notes": "Mode originates for networks-cyberspace: a life lived entirely through machine-mediated communication was given here the form later fiction took up. Religion-faith at 2 because the worship of the Machine and its Book is a developed strand. Horizon -1: the collapse kills the Machine's dependants, but Kuno affirms that the Homeless on the surface survive."
+    },
+    {
+      "id": "rur",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "labor-automation", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 2, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Horizon 0: humanity is exterminated, yet the epilogue hands the future to two robots who have learned to love ('Life shall not perish'); torn between bleak and hopeful-at-a-cost, I took the middle. Personhood is developed rather than central because the robots' acquiring a soul comes late; the human birth-rate collapse is coded family-reproduction at 1."
+    },
+    {
+      "id": "we",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "originates" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 2, "historicalRole": 3, "representativeness": 2, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Alternative-society marked originates: earlier dystopias exist (Wells, London, Forster), but We fixed the form later taken up by Huxley and Orwell: numbered citizens, glass surveillance, a love affair as rebellion, an operation that cures imagination. Horizon -1: D-503 is operated on and I-330 executed, but the revolt continues beyond the breached Green Wall. Acclaim 3 on constant presence in scholarship and reference lists, as for other pre-award classics."
+    },
+    {
+      "id": "o-presidente-negro",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "relevance": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "proposals": [
+        "A question code for eugenics and the 'improvement' of the species, distinct from race-racism and from the social-engineering novum, would record what this work (and Brave New World, and many 1920s works) actually argues about."
+      ],
+      "notes": "Stance codes the work's own attitude: the secret sterilization of Black Americans in 2228 is narrated, through Miss Jane, as a rational eugenic solution, in line with Lobato's eugenicist letters; some critics read irony or tragedy in Jim Roy's dignified portrait, so the values stay at +1 rather than +2. The porvirscope that shows the future is coded time-travel (communication across time), conventional, since it only frames the story; the women's party that splits the white vote supports gender-sexuality at 2."
+    },
+    {
+      "id": "brave-new-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 3, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Alternative-society carries the mode satirizes because the World State began as Huxley's parody of Wellsian utopias, while the hatcheries and conditioning are developed in earnest (genetic-engineering develops, after Haldane's ectogenesis). Horizon -1 rather than -2: John's suicide is final, but exile to the islands is offered as a refuge for dissenters. Religion-faith (Fordism, Mond's debate on God) was left out only for lack of room."
+    },
+    {
+      "id": "the-invention-of-morel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "originates" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Kept 'in' rather than fabulation: Morel's machine is explained mechanically (tide-powered receivers and projectors) and the fugitive's whole investigation is rational. The recorded people who live on as images while their bodies die are coded mind-uploading (develops), Morel's own theory being that the recording captures their souls. Novum -1 and horizon -1: the machine kills, and the narrator's final hope that some future inventor will unite him with Faustine is faint; ambivalent was considered (paradise or hell) but the narrator's choice reads as consistent rather than deliberately double."
+    },
+    {
+      "id": "nineteen-eighty-four",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 3, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Both novums are develops rather than originates because We supplied the form, though telescreens, Newspeak and doublethink gave surveillance and language control their lasting names. Perpetual war between the superstates is not coded future-war: it serves as an instrument of control rather than as a speculative element in itself. Horizon -2 per the anchor, despite readings of the Newspeak appendix as implying the Party's eventual fall."
+    },
+    {
+      "id": "foundation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "originates" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 2, "historicalRole": 3, "representativeness": 3, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Psychohistory leads (social-engineering, originates; the codebook names it), while the Gibbonian Galactic Empire develops an existing pulp convention. Novum +1 rather than +2: the Plan is plainly endorsed, but each crisis is solved by manipulation (the Church of Science, the traders), which the book presents with some irony. Society -1 for the decaying Empire and the barbarized Periphery; horizon +1 because the Plan promises to shorten the dark age, at a cost of a thousand years."
+    },
+    {
+      "id": "aniara",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -2, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 1, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "The Mima is coded artificial-intelligence because the poem gives it something like a suffering mind: it breaks down from grief after witnessing the destruction of Dorisburg. The phototurb destruction on Earth is coded nuclear-catastrophe, conventional, as a post-Hiroshima weapon that also explains the emigration. Novum -1: the ship becomes a tomb and weapons destroy Earth, but the Mima itself is a consolation, so not full alarm."
+    },
+    {
+      "id": "andromeda",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 1, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "The Great Ring of broadcasting civilizations is coded alien-contact (develops), as communication with non-human intelligences, rather than interstellar-civilization, since no polity spans the worlds. Historical role 2 rather than 3: Soviet SF histories treat it as the turning point of the Thaw, but general histories of the genre give it less space. Acclaim 1 because its reference-list presence outside the Russian tradition is modest."
+    },
+    {
+      "id": "solaris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [
+        "The acclaim anchor for 3 requires major awards; it should say whether constant presence in reference lists and scholarship can reach 3 on its own for works from before the awards, or outside the traditions they cover (We, Solaris)."
+      ],
+      "notes": "Alien-contact is marked subverts: the novel turns first-contact conventions against themselves, since the ocean cannot be communicated with and the library of Solaristics exposes the anthropocentrism of the attempt. Personhood at 2 for the visitors built from Kelvin's memories (is Rheya a person?). Acclaim 3 without major awards because the English translation came only in 1970 and the work is a constant of reference lists and scholarship."
+    },
+    {
+      "id": "planet-of-the-apes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 1, "acclaim": 1, "reach": 3, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 2 },
+      "proposals": [],
+      "notes": "Close to boundary 'satire' (a conte philosophique in Swift's and Voltaire's line), but kept 'in' because the inverted evolution and the relativistic return are worked out as speculation, not only as a vehicle for satire. Alien-contact is subverts because the human explorer becomes the specimen who must prove he is intelligent. Influence 1 and reach 3: the large influence runs through the film franchise, which the protocol counts only as reach."
+    },
+    {
+      "id": "dune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 3, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Ambivalent: Herbert built the messiah story to be read both as triumph and as warning (the jihad Paul foresees), and the novel sustains both; horizon 0 for the same reason. Psi-powers (prescience, the Voice) is coded rather than genetic-engineering because Paul's foresight carries the determinism question; the Bene Gesserit breeding plan is present but left out to stay within three novums. Innovation 2: planetary romance substantially renewed by ecology rather than introduced."
+    },
+    {
+      "id": "the-left-hand-of-darkness",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 2, "historicalRole": 3, "representativeness": 2, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Gethenian ambisexuality is coded through alternative-society (a society built on one changed rule, explicitly a thought experiment) rather than biological-alteration, because the Hainish experiment is only a hypothesis in the novel. Society 0: Karhide and Orgoreyn are examined closely but offered neither as model nor as dystopia (Orgoreyn's Voluntary Farms keep it from +1). Innovation 2 because Sturgeon's Venus Plus X preceded the genderless society; horizon +1 since Karhide joins the Ekumen at the cost of Estraven's death."
+    },
+    {
+      "id": "roadside-picnic",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-artifacts-megastructures", "mode": "originates" },
+        { "code": "alien-contact", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "The Zone is coded alien-artifacts-megastructures (zones left behind by visitors), mode originates since the Zone-and-stalker form starts here; alien-contact is added as subverts because Pillman's picnic hypothesis denies that any contact took place. Novum 0 between wariness and neutrality: the Zone kills and mutates, yet the book treats it as indifferent rather than hostile. Family-reproduction at 2 for Monkey, Redrick's mutated daughter, and his returned dead father."
+    },
+    {
+      "id": "japan-sinks",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 1, "traditionStanding": 3 },
+      "proposals": [
+        "A question code for collective response and governance in a crisis (planning, evacuation, institutions, international cooperation), distinct from state-power, which is about the abuse of power; much of this novel, and of The Ministry for the Future, turns on it."
+      ],
+      "notes": "A single novum: the sinking is geological (natural-catastrophe, develops); the loss of the nation is coded displacement-exile as the codebook directs, not identity. Novum -2 because the catastrophe is above all a threat; horizon -1 because the archipelago is lost but the Japanese people survive, dispersed abroad. Dr Tadokoro's warning and the secrecy around it support scientific-responsibility only at 1."
+    },
+    {
+      "id": "kindred",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Kept 'in' although Butler called it a 'grim fantasy': the time slips are unexplained but not presented as magic, and the novel develops time travel into a confrontation with history. Society -2 because the antebellum plantation, systematically oppressive, is where the novel lives; the 1976 frame is ordinary. Horizon 0 rather than +1: Dana survives and returns, but maimed and with Rufus's death on her hands."
+    },
+    {
+      "id": "neuromancer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "originates" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "alienation", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 3, "acclaim": 3, "reach": 2, "historicalRole": 3, "representativeness": 3, "innovation": 3, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Corporate power is the only central question: the plot's engine is Wintermute's drive to merge with Neuromancer (evolution-transcendence, 2), but the zaibatsus and Tessier-Ashpool define the world. Mind-uploading (the Dixie Flatline construct) was left out to stay within three novums. Reach 2 rather than 3: the novel's vocabulary went global, but that is influence; the book itself is widely translated rather than a global presence."
+    },
+    {
+      "id": "story-of-your-life",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 3, "reach": 2, "historicalRole": 1, "representativeness": 2, "innovation": 2, "traditionStanding": 2 },
+      "proposals": [
+        "Clarify where foreknowledge produced by a technology or a language belongs: psi-powers (precognition) or time-travel (communication across time). Louise's memory of the future and O Presidente Negro's porvirscope both fall between the two."
+      ],
+      "notes": "Louise's knowledge of her future, acquired by learning Heptapod B, is coded psi-powers (precognition presented as natural) rather than time-travel, since nothing moves through time. Novum +1 because learning the language is presented as a gift; horizon 0 because the story ends in acceptance of a fixed future that includes her daughter's death, neither hopeful nor bleak. Historical role 1: a notable episode rather than a turning point in histories."
+    },
+    {
+      "id": "the-three-body-problem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 3, "reach": 3, "historicalRole": 3, "representativeness": 2, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [],
+      "notes": "Alien-contact leads, with new-physics (the chaotic three-sun system, the sophons) second and alien-invasion third, since the Trisolaran fleet is only on its way. History-civilization is central for the Cultural Revolution frame and the cycles of Trisolaran civilization; Ye Wenjie's betrayal carries scientific responsibility. Novum -1 rather than -2 and horizon 0: contact is catastrophic, but the closing locust scene ('bugs have never been defeated') keeps the book short of fatalism."
+    },
+    {
+      "id": "frankenstein-in-baghdad",
+      "gate1": "boundary",
+      "boundaryKind": "magic-realism",
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": true },
+      "relevance": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 1, "innovation": 2, "traditionStanding": 3 },
+      "proposals": [
+        "A question code for justice, guilt and vengeance (who is to blame, and whether retribution can be just): the Whatsitsname's mission to avenge the victims he is made of is the heart of this novel, and war-violence only partly covers it."
+      ],
+      "notes": "Boundary magic-realism: the Whatsitsname is stitched from bombing victims by a junk dealer and animated by a wandering soul, not by science, and astrologers serve the security services; the science-fictional element is the reworked Frankenstein creature. Identity at 2 because the creature must replace his rotting parts with those of new dead, so who he is keeps changing. Ambivalent because the novel keeps him both avenger of victims and indiscriminate killer, and its frame (Hadi's tall tales, the closing report) leaves his reality in doubt."
+    },
+    {
+      "id": "the-fifth-season",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 3, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 2, "traditionStanding": 2 },
+      "proposals": [],
+      "notes": "Boundary science-fantasy: orogeny reads as magic even though the Stillness is a far-future Earth with a geological logic. Race-racism at 3 because the oppression of orogenes is an explicit allegory of racial slavery (the code includes allegories), alongside motherhood (family-reproduction 3); identity at 2 for the structural reveal that Damaya, Syenite and Essun are one woman. Novum -1: the Seasons are a threat, but the novel places the evil in the society that enslaves orogenes rather than in the power itself."
+    },
+    {
+      "id": "the-obelisk-gate",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alien-artifacts-megastructures", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "relevance": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "proposals": [
+        "alien-artifacts-megastructures implies alien makers; the obelisks and the Castrima geode are the work of a vanished human civilization. Either rename the code (artifacts-megastructures) or state that the makers need not be alien."
+      ],
+      "notes": "Coded as a volume on its own: it passes Gate 2 on its Hugo (acclaim 2), while most of its other relevance belongs to the trilogy. The main novum shifts to orogeny as magic (psi-powers) and to the obelisks (vast constructed objects of unknown makers), with Castrima's survival as post-collapse; natural-catastrophe remains the setting but was dropped to stay within three. Good-society at 2 for Castrima's attempt to have orogenes and stills live together; society -1 rather than -2 because that attempt partly offsets the oppressive world."
+    },
+    {
+      "id": "the-ministry-for-the-future",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": 2, "ambivalent": false },
+      "relevance": { "influence": 2, "acclaim": 2, "reach": 2, "historicalRole": 2, "representativeness": 2, "innovation": 2, "traditionStanding": 2 },
+      "proposals": [
+        "Same as Japan Sinks: a question code for institutions, governance and collective action is missing; here it is the book's central question and is only approximated by good-society."
+      ],
+      "notes": "Climate-change develops (its politics and geoengineering are inside the code), plus alternative-society for the post-carbon economic order the book builds (carbon coin, central banks, Half-Earth). Society +1 because the world becomes better than ours at a visible cost (the opening heat wave); novum -1 because climate change is the threat, while the responses, also inside the code, are presented favourably. War-violence at 2 for the Children of Kali and the book's open debate on the ethics of eco-sabotage and assassination."
+    },
+    {
+      "id": "death-of-the-author",
+      "gate1": "boundary",
+      "boundaryKind": "frame-narrative",
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "relevance": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "proposals": [],
+      "notes": "Boundary frame-narrative (the protocol's own example): most of the book is a realist novel about Zelu's career, Nigerian-American family and paraplegia, with the post-human robot novel Rusted Robots embedded in 13 chapters and joined to the frame by a late metafictional twist I could not fully verify. The novum codes come mainly from Rusted Robots (story-gathering Humes against the body-refusing NoBodies, the AI Ijele placed in Ankara's body), plus the frame's exoskeleton as cyborgs-body-modification, conventional; embodiment is central because both strands turn on mind and body. Relevance is provisional: the 2026 Locus Award and a Nebula shortlist give acclaim 2; influence and historical role are 0 for lack of time."
+    }
+  ]
+}

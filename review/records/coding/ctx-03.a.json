@@ -1,0 +1,209 @@
+{
+  "coder": "ctx-03 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-membranes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the twist (Momo's twenty years are a simulation fed to a brain driving a factory robot); the android-organ transplant and the brain-in-a-machine are coded as cyborgs, the android donor as robots-androids. Stance follows the SFE's reading that the bleakness lies in a heroine who never grasps her bonded condition; the lighthearted fabulist tone and the mother-daughter reunion in Venice could argue for 0 on novum and horizon."
+    },
+    {
+      "id": "red-ocean",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Sources differ on the cause: Chinese Wikipedia puts the engineering of aquatic humans on the eve of nuclear war, the SFE says they were sent under the ocean to escape climate change; nuclear-catastrophe follows the fuller plot source, climate-change is the alternative. Society -2 for a cannibal, clan-warring posthuman ocean; novum -1 rather than -2 because the engineering was a survival measure; horizon -1 per the SFE's 'decidedly pessimistic' and Song's reading of history dissolving into chaos."
+    },
+    {
+      "id": "deaths-end",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the dark-forest threat (Trisolaran deterrence and the dimensional strike that flattens the Solar System); deep-time for the millions of years to the universe's end, new-physics for lightspeed, dimension reduction and pocket universes. Empathy and heroism-leadership code Cheng Xin's compassionate choices as Swordholder and against Wade. Horizon -1: humanity is all but extinct, with only the faint hope of the universe's rebirth; +1 is a possible reading of that final gesture."
+    },
+    {
+      "id": "waste-tide",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the near-future e-waste island (pollution as human damage); Mimi's cyborg transformation could be argued as the main one, since it drives the plot. Novum -2 judges the e-waste catastrophe; the cyborg power is empowering rather than threatening. Horizon +1 from Mimi's sacrifice and 'I am just the beginning' and Goldstein's reading that the novel departs from cyberpunk gloom; the sources do not say how the conflict resolves for the clans or Brandle."
+    },
+    {
+      "id": "the-world-as-it-shall-be",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 doubt: the couple are put to sleep by John Progrès, an allegorical spirit of the age, and the final destruction is a dream-vision sent by God, which could make it a supernatural-frame boundary; kept in as an allegorical dream frame around a satirical extrapolation. Mode satirizes (seeming utopia revealed as dystopia, mocking Fourierist and Saint-Simonian progress); originates is arguable for an early dystopia. Horizon +1: the world is destroyed, but a voice promises rebirth for people of good will."
+    },
+    {
+      "id": "the-begums-fortune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Two paired cities: France-Ville, offered as a model of hygiene, against Stahlstadt, the SFE's 'hellish Dystopia'; society +1 is the conservative value between the endorsed model and the dystopia. Novum 0 because science serves health in one city and destruction in the other; the super-weapon fails and becomes a satellite. Race-racism from Schultze's doctrine of Germanic superiority over the Latin race, which the research file does not mention. Horizon +2: Stahlstadt is turned to useful industry and the hero marries."
+    },
+    {
+      "id": "the-purchase-of-the-north-pole",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "environmental-engineering", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The cannon is the means of the axis-tilting scheme, not a separate element, so no extraordinary-invention. Mode satirizes, after the SFE on Verne's satirical intentions and French Wikipedia on its irony about scientism; develops (an early planetary-engineering scheme) is the alternative. Novum -1: the plan would drown continents, but the tone stays comic; horizon 0 because a miscalculation simply restores the status quo."
+    },
+    {
+      "id": "quest-for-fire",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "terrestrial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers prehistoric fiction, the speculative reconstruction of humanity's deep past (Rosny, Wells's 'A Story of the Stone Age', London's Before Adam). deep-time is the nearest but is defined by the far future or vast spans; either widen deep-time to include the deep past of humankind or add a code such as 'prehistory'."
+      ],
+      "notes": "Boundary other agreed: prehistoric fiction, whose novum is a reasoned reconstruction of the human past rather than a departure from the present; Zucchi calls it 'a tale or myth in a prehistoric setting'. terrestrial-intelligence codes the coexisting hominid peoples (ape-men, red dwarfs, man-eaters). Horizon +1 rather than +2 (conservative): the fire is regained and Naoh wins Gammla after a costly quest."
+    },
+    {
+      "id": "quinzinzinzili",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "satirizes" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: no source read gives the final events, so horizon is kept at 0, though critics stress the book's pessimism. Future-war codes the second world war fought with a lethal laughing gas (not nuclear). Mode satirizes, after the SFE's 'satire' of survivors rebuilding a world with all its faults; subverts (the children as a new beginning that reinvents war and a god) is the alternative."
+    },
+    {
+      "id": "the-ice-people",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "war-violence", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the civilization buried under the Antarctic ice for 900,000 years (relics of a vanished people; unexplored-earth is the neighbour); nuclear-catastrophe for the Solar Weapon war (the SFE's 'aeons-prior nuclear war') mirrored by a looming new world war; time-travel for the suspended animation. Horizon -1: the lovers die, the base is sabotaged and war looms, with the students' cry of 'Pao!' as a faint possibility."
+    }
+  ]
+}

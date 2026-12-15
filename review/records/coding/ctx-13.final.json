@@ -1,0 +1,51 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-iron-dream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternate-history",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 3
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept post-collapse (A, C); dropped social-engineering (A); dropped biological-alteration (B); dropped nuclear-catastrophe (B); dropped genetic-engineering (C)"
+    }
+  ]
+}

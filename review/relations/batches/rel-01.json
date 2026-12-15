@@ -1,0 +1,496 @@
+{
+  "batch": "rel-01",
+  "pairs": [
+    {
+      "pair": "a-true-story--gullivers-travels",
+      "source": {
+        "id": "a-true-story",
+        "title": "A True Story",
+        "original": "Ἀληθῆ διηγήματα",
+        "year": 160,
+        "authors": [
+          "Lucian of Samosata"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-true-story",
+          "type": "influence",
+          "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+          "source": {
+            "label": "Wikipedia (en), \"Lucian\"",
+            "url": "https://en.wikipedia.org/wiki/Lucian",
+            "note": "The SFE entry \"Lucian\" agrees without naming the work: 'The tale was influential upon François Rabelais and Jonathan Swift, both of whom clearly found Lucian a bracing model.'"
+          }
+        },
+        {
+          "reportedBy": "gullivers-travels",
+          "type": "influence",
+          "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+          "source": {
+            "label": "Wikipedia (en), \"Lucian\"",
+            "url": "https://en.wikipedia.org/wiki/Lucian",
+            "note": "The SFE entry \"Lucian\" says of the True History: 'The tale was influential upon François Rabelais and Jonathan Swift, both of whom clearly found Lucian a bracing model.'"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-true-story--micromegas",
+      "source": {
+        "id": "a-true-story",
+        "title": "A True Story",
+        "original": "Ἀληθῆ διηγήματα",
+        "year": 160,
+        "authors": [
+          "Lucian of Samosata"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "micromegas",
+        "title": "Micromegas",
+        "original": "Micromégas",
+        "year": 1752,
+        "authors": [
+          "Voltaire"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "micromegas",
+          "type": "influence",
+          "quote": "Le conte fait penser aussi aux livres qui ont pu inspirer Swift : l'Histoire véritable de Lucien",
+          "source": {
+            "label": "Wikipedia (fr), \"Micromégas\"",
+            "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas",
+            "note": "Weak lead: the article says the tale 'calls to mind' the books that may have inspired Swift, not that Voltaire drew on Lucian."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-true-story--the-states-and-empires-of-the-moon",
+      "source": {
+        "id": "a-true-story",
+        "title": "A True Story",
+        "original": "Ἀληθῆ διηγήματα",
+        "year": 160,
+        "authors": [
+          "Lucian of Samosata"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-states-and-empires-of-the-moon",
+        "title": "The Other World: Comical History of the States and Empires of the Moon",
+        "original": "L'Autre Monde ou les États et Empires de la Lune",
+        "year": 1657,
+        "authors": [
+          "Cyrano de Bergerac"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-true-story",
+          "type": "influence",
+          "quote": "Lucian's True Story inspired Cyrano de Bergerac, whose writings later served as inspiration for Jules Verne.",
+          "source": {
+            "label": "Wikipedia (en), \"Lucian\"",
+            "url": "https://en.wikipedia.org/wiki/Lucian",
+            "note": "Footnoted to Lionel Casson (1962), p. xvii. The English Wikipedia article on Cyrano's novel states the same ('Inspired by Lucian's proto-science fiction work True History or True Story')."
+          }
+        },
+        {
+          "reportedBy": "the-states-and-empires-of-the-moon",
+          "type": "influence",
+          "quote": "Inspired by Lucian's proto-science fiction work True History or True Story",
+          "source": {
+            "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "a-true-story--utopia",
+      "source": {
+        "id": "a-true-story",
+        "title": "A True Story",
+        "original": "Ἀληθῆ διηγήματα",
+        "year": 160,
+        "authors": [
+          "Lucian of Samosata"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "utopia",
+        "title": "Utopia",
+        "year": 1516,
+        "authors": [
+          "Thomas More"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-true-story",
+          "type": "influence",
+          "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+          "source": {
+            "label": "Wikipedia (en), \"Lucian\"",
+            "url": "https://en.wikipedia.org/wiki/Lucian"
+          }
+        },
+        {
+          "reportedBy": "utopia",
+          "type": "influence",
+          "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+          "source": {
+            "label": "Wikipedia (en), \"Lucian\"",
+            "url": "https://en.wikipedia.org/wiki/Lucian",
+            "note": "The article on Utopia adds: 'The fantastic voyage genre owes to Lucian's A True Story; in his lifetime More was better known as a translator of Lucian's satires, with Erasmus, than for Utopia.'"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "utopia--a-modern-utopia",
+      "source": {
+        "id": "utopia",
+        "title": "Utopia",
+        "year": 1516,
+        "authors": [
+          "Thomas More"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "a-modern-utopia",
+        "title": "A Modern Utopia",
+        "year": 1904,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "a-modern-utopia",
+          "type": "influence",
+          "quote": "A Modern Utopia, quite as much as that of More, derives frankly from the Republic.",
+          "source": {
+            "label": "Wikipedia (en), \"A Modern Utopia\"",
+            "url": "https://en.wikipedia.org/wiki/A_Modern_Utopia",
+            "note": "Weak: Wells names More's book as the model of a utopia derived from Plato, and Wikipedia says the book often compares itself with earlier utopias."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "utopia--blocks",
+      "source": {
+        "id": "utopia",
+        "title": "Utopia",
+        "year": 1516,
+        "authors": [
+          "Thomas More"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "blocks",
+        "title": "Blocks",
+        "original": "Blokken",
+        "year": 1931,
+        "authors": [
+          "Ferdinand Bordewijk"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "blocks",
+          "type": "subversion",
+          "quote": "Dat maakt van de Staat een radicaal doorgevoerde vorm van Mores Utopia: een perfecte, tijdloze en dus eeuwige samenleving.",
+          "source": {
+            "label": "Wikipedia (nl), \"Blokken (boek)\", citing B. van Houdt, \"In de schaduw van More. Over Blokken van Bordewijk\", Streven (2017)",
+            "url": "https://nl.wikipedia.org/wiki/Blokken_(boek)",
+            "note": "The paragraph, sourced to Van Houdt, presents Bordewijk as ironizing More's ideal so as to expose utopia as an illusion; the type 'subversion' rests on that reading."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "utopia--new-atlantis",
+      "source": {
+        "id": "utopia",
+        "title": "Utopia",
+        "year": 1516,
+        "authors": [
+          "Thomas More"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "new-atlantis",
+        "title": "New Atlantis",
+        "year": 1626,
+        "authors": [
+          "Francis Bacon"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "new-atlantis",
+          "type": "influence",
+          "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+          "source": {
+            "label": "Wikipedia (en), \"Utopia (book)\"",
+            "url": "https://en.wikipedia.org/wiki/Utopia_(book)"
+          }
+        },
+        {
+          "reportedBy": "new-atlantis",
+          "type": "response",
+          "quote": "Here Bacon alludes to Sir Thomas More's Utopia (1516), where More describes a similar ritual.",
+          "source": {
+            "label": "Wikipedia (en), \"New Atlantis\"",
+            "url": "https://en.wikipedia.org/wiki/New_Atlantis",
+            "note": "On the Adam and Eve pools, where friends of the couple see them naked instead of the couple themselves; Joabin refers to 'a book of one of your men, of a Feigned Commonwealth'. The SFE entry \"More, Sir Thomas\" says the Utopian custom of displaying women naked to their potential husbands was 'a practice satirized by Francis Bacon in his own utopia, New Atlantis'."
+          }
+        },
+        {
+          "reportedBy": "utopia",
+          "type": "influence",
+          "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+          "source": {
+            "label": "Wikipedia (en), \"Utopia (book)\"",
+            "url": "https://en.wikipedia.org/wiki/Utopia_(book)"
+          }
+        },
+        {
+          "reportedBy": "utopia",
+          "type": "response",
+          "quote": "women are displayed naked to their potential husbands, a practice satirized by Francis Bacon in his own utopia, New Atlantis [bound in with Sylva Sylvarum 1626; 1627 chap]",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"More, Sir Thomas\"",
+            "url": "https://sf-encyclopedia.com/entry/more_sir_thomas"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "utopia--niels-klim",
+      "source": {
+        "id": "utopia",
+        "title": "Utopia",
+        "year": 1516,
+        "authors": [
+          "Thomas More"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "niels-klim",
+        "title": "Niels Klim's Underground Travels",
+        "original": "Nicolai Klimii iter subterraneum",
+        "year": 1741,
+        "authors": [
+          "Ludvig Holberg"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "niels-klim",
+          "type": "influence",
+          "quote": "This is a satirical Utopian novel, deriding Holberg's contemporary world and inspired primarily by Thomas More's Utopia",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Holberg, Ludvig\"",
+            "url": "https://sf-encyclopedia.com/entry/holberg_ludvig"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "utopia--the-city-of-the-sun",
+      "source": {
+        "id": "utopia",
+        "title": "Utopia",
+        "year": 1516,
+        "authors": [
+          "Thomas More"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-city-of-the-sun",
+        "title": "The City of the Sun",
+        "original": "La città del Sole",
+        "year": 1623,
+        "authors": [
+          "Tommaso Campanella"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-city-of-the-sun",
+          "type": "influence",
+          "quote": "a distancing device modeled on Sir Thomas More's Utopia (1516)",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Campanella, Tommaso\"",
+            "url": "https://sf-encyclopedia.com/entry/campanella_tommaso",
+            "note": "The device is the dialogue frame between a Hospitaller knight and a Genoese sailor."
+          }
+        },
+        {
+          "reportedBy": "utopia",
+          "type": "influence",
+          "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+          "source": {
+            "label": "Wikipedia (en), \"Utopia (book)\"",
+            "url": "https://en.wikipedia.org/wiki/Utopia_(book)"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "new-atlantis--gullivers-travels",
+      "source": {
+        "id": "new-atlantis",
+        "title": "New Atlantis",
+        "year": 1626,
+        "authors": [
+          "Francis Bacon"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "gullivers-travels",
+          "type": "subversion",
+          "quote": "New Atlantis and other writings of Bacon inspired the formation of the Royal Society. Jonathan Swift parodied them both in book III of Gulliver's Travels.",
+          "source": {
+            "label": "Wikipedia (en), \"New Atlantis\"",
+            "url": "https://en.wikipedia.org/wiki/New_Atlantis",
+            "note": "Marked 'citation needed'. The SFE entry \"Swift, Jonathan\" says the Royal Society's projects are satirized in Part III, without naming New Atlantis."
+          }
+        },
+        {
+          "reportedBy": "new-atlantis",
+          "type": "subversion",
+          "quote": "New Atlantis and other writings of Bacon inspired the formation of the Royal Society. Jonathan Swift parodied them both in book III of Gulliver's Travels.",
+          "source": {
+            "label": "Wikipedia (en), \"New Atlantis\"",
+            "url": "https://en.wikipedia.org/wiki/New_Atlantis",
+            "note": "The Swift sentence is marked 'citation needed' in the article; 'them both' are New Atlantis and the Royal Society."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "new-atlantis--the-year-2440",
+      "source": {
+        "id": "new-atlantis",
+        "title": "New Atlantis",
+        "year": 1626,
+        "authors": [
+          "Francis Bacon"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-year-2440",
+        "title": "The Year 2440",
+        "original": "L'An 2440, rêve s'il en fut jamais",
+        "year": 1771,
+        "authors": [
+          "Louis-Sébastien Mercier"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-year-2440",
+          "type": "influence",
+          "quote": "Mercier's novel has been described as having been inspired by the Enlightenment philosophy of Jean-Jacques Rousseau and by earlier utopian fiction such as Francis Bacon's New Atlantis (1626).",
+          "source": {
+            "label": "Wikipedia (en), \"The Year 2440\"",
+            "url": "https://en.wikipedia.org/wiki/L%27An_2440"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-man-in-the-moone--from-the-earth-to-the-moon",
+      "source": {
+        "id": "the-man-in-the-moone",
+        "title": "The Man in the Moone",
+        "year": 1638,
+        "authors": [
+          "Francis Godwin"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "from-the-earth-to-the-moon",
+        "title": "From the Earth to the Moon",
+        "original": "De la Terre à la Lune",
+        "year": 1865,
+        "authors": [
+          "Jules Verne"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "from-the-earth-to-the-moon",
+          "type": "homage",
+          "quote": "Dominique Gonzalès, aventurier espagnol",
+          "source": {
+            "label": "Wikipedia (fr), \"De la Terre à la Lune\"",
+            "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+            "note": "Fragment only. In the same passage Barbicane cites Jean Baudoin's translation of the Moon voyage of 'Dominique Gonzalès', which the article identifies as Godwin's The Man in the Moone. The article does not use the word homage for this one; the reviewer should judge."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "pair": "the-left-hand-of-darkness--when-it-changed",
+  "decision": "keep",
+  "relation": {
+    "source": "the-left-hand-of-darkness",
+    "target": "when-it-changed",
+    "type": "influence",
+    "evidence": "documented",
+    "strength": 1,
+    "description": "Russ's story of an all-female colony meeting men again was shaped in part by Le Guin's gender thought-experiment: Wikipedia reports that Russ's afterword in Again, Dangerous Visions names The Left Hand of Darkness as an influence, beside her main target, male-written stories of manless worlds.",
+    "sources": [
+      {
+        "label": "Wikipedia (en), \"When It Changed\"",
+        "url": "https://en.wikipedia.org/wiki/When_It_Changed",
+        "note": "'Russ also mentions Ursula K. Le Guin's novel The Left Hand of Darkness as an influence on the story', in the passage summarising her afterword, which says the story 'was written to challenge ideas in science fiction' about how male writers handled women and all-female societies. The Le Guin sentence carries no citation of its own; the afterword quotation is cited to the story's reprint in Sci Fiction."
+      },
+      {
+        "label": "Library of America, Story of the Week, \"When It Changed\" (Joanna Russ), 2022",
+        "url": "https://storyoftheweek.loa.org/2022/11/when-it-changed.html",
+        "note": "Confirms first publication in Again, Dangerous Visions (1972) and relays Russ's afterword on male-written manless-world stories; does not mention Le Guin. Context only."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "The afterword itself could not be read: the Sci Fiction reprint is reachable only through web.archive.org, which the fetch tool cannot open, and the archive.org item page does not show the text. The link therefore rests on Wikipedia's uncited report of the author's statement; a reviewer may want to check the afterword's exact words (influence or response). Strength 1 because the afterword's stated target is male-written stories of manless worlds, with Le Guin a secondary prompt. Direction clear: 1969 before 1972."
+}

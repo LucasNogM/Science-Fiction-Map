@@ -1,0 +1,26 @@
+{
+  "id": "malevil",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Gallimard (collection Blanche), Paris, on 7 April 1972, 541 pages in 18 chapters. Translated into English by Derek Coltman as Malevil (Simon and Schuster, New York, 1974).",
+  "firstEdition": { "publisher": "Gallimard", "place": "Paris", "year": 1972 },
+  "authors": [
+    { "id": "robert-merle", "name": "Robert Merle", "nameOriginal": null, "born": 1908, "died": 2004, "country": "FR", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1974, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert Merle", "url": "https://www.sfadb.com/Robert_Merle" }, "note": "Tie with Arthur C. Clarke's Rendezvous with Rama; for the Simon & Schuster translation. Confirmed by the SFE and the fr Wikipedia." }
+  ],
+  "synopsis": "On Easter Sunday 1977 an explosion, probably atomic, devastates the earth. Emmanuel Comte, who had restored the medieval castle of Malevil in the Périgord, survives in its deep cellar with six companions, among them the young geologist Thomas, who annotates Emmanuel's first-person chronicle. The group rebuilds a rural life under archaic conditions, gathers the few women left, and faces raiders and rival communities: the nearby village of La Roque, ruled by the false priest Fulbert, and the armed band of Vilmain, defeated in a final battle. Emmanuel, made abbot, uses religion to hold the community together. He dies at last of untreated appendicitis; Colin, his successor, turns tyrannical and is killed, and Thomas takes over to continue Emmanuel's work.",
+  "readings": "The SFE calls Malevil a realistic and delicately told tale of survival after catastrophe, in which a new religion meets opposition as time passes and the devastated earth, generally clement, begins to bear fruit again.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Merle, Robert\"", "url": "https://sf-encyclopedia.com/entry/merle_robert", "note": "Merle born 29 August 1908, Tébessa (French Algeria), died 23 March 2004, Grosrouvre; Gallimard 1972; Coltman translation 1974; shared 1974 Campbell Award; 1981 film; outline and assessment." },
+    { "label": "Wikipedia (fr), \"Malevil\"", "url": "https://fr.wikipedia.org/wiki/Malevil", "note": "Publication 7 April 1972; full plot with characters and ending (Emmanuel's death, Colin, Thomas); themes (religion, politics, women's place, rural life, leadership); Campbell 1974; Bibliothèque idéale de la SF; adaptations 1981, 2010, 2013." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE and the fr Wikipedia. No cover: the fr Wikipedia infobox shows only a portrait (Robert_Merle_(1964).JPG), and a Commons search for 'Malevil Merle' returned photographs of a place named Malevil and the portrait, no cover. Country FR for Merle, although he was born in Algeria. The SFADB records the Campbell as a tied win. The fr Wikipedia gives no place of publication; the SFE gives Paris. Neither source names the book's outlook in so many words; the SFE's stress on the earth's renewal suggests a hopeful reading, for the coders to judge."
+}

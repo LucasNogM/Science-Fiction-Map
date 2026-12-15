@@ -1,0 +1,31 @@
+{
+  "pair": "gullivers-travels--micromegas",
+  "decision": "keep",
+  "relation": {
+    "source": "gullivers-travels",
+    "target": "micromegas",
+    "type": "influence",
+    "evidence": "documented",
+    "strength": 2,
+    "description": "Voltaire, who had met Swift in England, reuses Gulliver's play of giants and tiny beings and of relative scale, while inverting the device so that giant outsiders examine humans; the tale names 'le docteur Swift'. The Kehl editors called it an imitation of a Gulliver voyage; Adam Roberts concurs.",
+    "sources": [
+      {
+        "label": "Wikipedia (en), \"Micromégas\", citing Adam Roberts, The History of Science Fiction (2016), p. 98",
+        "url": "https://en.wikipedia.org/wiki/Microm%C3%A9gas",
+        "note": "Roberts: 'Critics have noted how Voltaire's fable re-uses the trope of giants and midgets from Swift's Travels', adding that Voltaire inverts the dominant premise of earlier voyages."
+      },
+      {
+        "label": "Voltaire, Micromégas, Beuchot edition (1829) quoting the Kehl editors' Avertissement (Project Gutenberg text)",
+        "url": "https://www.gutenberg.org/cache/epub/4649/pg4649.txt",
+        "note": "Kehl Avertissement: 'Ce roman peut être regardé comme une imitation d'un des voyages de Gulliver.' Chapter VI of the tale names 'le docteur Swift'."
+      },
+      {
+        "label": "Wikipédia (fr), \"Micromégas\"",
+        "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas",
+        "note": "'Micromégas rappelle pourtant ... Les Voyages de Gulliver de Swift'; notes that Voltaire met Swift in England and that he answers Swift's way of seeing 'en inversant le procédé de Swift'."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "Direction is safe (1726 before 1752). French Wikipedia names Fontenelle's Entretiens as the main model, so Swift is a significant but not decisive source, hence strength 2. The inversion of Swift's device could argue response, but the sources stress reuse and imitation."
+}

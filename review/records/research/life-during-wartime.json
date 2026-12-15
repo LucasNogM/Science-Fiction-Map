@@ -1,0 +1,40 @@
+{
+  "id": "life-during-wartime",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Books, New York, in 1987 (cover by Larry Noble, per SFE). A fix-up: its first part is the novella \"R&R\", first published in Isaac Asimov's Science Fiction Magazine, April 1986.",
+  "firstEdition": { "publisher": "Bantam Books", "place": "New York", "year": 1987 },
+  "authors": [
+    { "id": "lucius-shepard", "name": "Lucius Shepard", "nameOriginal": null, "born": 1943, "died": 2014, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Philip K. Dick Award", "category": "Paperback Original", "year": 1988, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1988, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" }, "note": "5th place in the reader poll." },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" }, "note": "Shortlisted for the Grafton (UK) edition." },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" } },
+    { "award": "Kurd-Laßwitz-Preis", "category": "Foreign Novel", "year": 1990, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Lucius Shepard", "url": "https://www.sfadb.com/Lucius_Shepard" } }
+  ],
+  "synopsis": "In a near-future war that has drawn the United States into Central America, David Mingolla is an artillery specialist at a firebase in 'Free Occupied Guatemala', kept going by combat drugs and haunted by mental anguish later traced to psychic intrusion. On leave he meets Debora, a woman who once fought in the rebellion that opened the door to American involvement, and begins an affair with her. Recruited into Psicorps, an elite American psychic unit meant to counter Soviet psychics, he is trained with mind-enhancing drugs and given Debora as his target. In training he learns that the war, Cold War dimension included, is orchestrated by two Panamanian clans, the Madradonas and the Sotomayors, whose feud has run for three centuries as they breed for psychic power. Visions blur what is real and what is hallucinated; at one point a machine intelligence grown from a downed helicopter and a missile delivers a 'revelation'. Mingolla and Debora part and meet again until, in the Darién, a firefight with his old unit ends in a nuclear strike that destroys Panama City. The two walk out of the ruins, turning their backs on comrades and enemies alike, and decide that their love, the one thing no one has openly manipulated, is what counts.",
+  "readings": "The SFE entry reads the book as 'a Vietnam War conducted, this time, in the Western Hemisphere', in which Near Future and drug-manipulation sf material sits inside a Latin American venue that 'absorbs these elements'; it notes the war's 'horrified, dense presentation' and, in the final sections, 'a hallucinated, obsessed journey into the heart of darkness' toward some underlying transformation. Paul Kincaid (Times Literary Supplement) calls it 'a war between science fiction and magical realism'; Paul Di Filippo calls it 'a portrait of corruption and redemption' and 'a phantasmagoric allegory'. The novel is bleak about the war and about the hidden powers who run it for their own ends, and leaves only a narrow personal hope in the lovers' walking away.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Shepard, Lucius\"", "url": "https://sf-encyclopedia.com/entry/shepard_lucius" },
+    { "label": "Wikipedia (en), \"Life During Wartime (novel)\"", "url": "https://en.wikipedia.org/wiki/Life_During_Wartime_(novel)", "note": "Plot including the ending; the article is tagged as mostly plot summary." },
+    { "label": "Encyclopedia.com (Contemporary Authors), \"Shepard, Lucius 1947-\"", "url": "https://encyclopedia.com/arts/educational-magazines/shepard-lucius-1947-0", "note": "Quotes Paul Kincaid (TLS) and Paul Di Filippo on the novel." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "R&R (Lucius Shepard, 1986)",
+      "corpusId": "r-and-r",
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "'R&R' (April 1986 Asimov's), which won a Nebula, shapes the first part of the book",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Shepard, Lucius\"", "url": "https://sf-encyclopedia.com/entry/shepard_lucius", "note": "The novella is incorporated as the opening section of the fix-up; Wikipedia's Shepard article says 'This story later became part of his 1987 novel Life During Wartime'. Quote reconstructed from the SFE excerpt." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Bantam Books, New York, 1987, fixup, pb/Larry Noble) and Wikipedia (Bantam, 1987). For the record, firstPartYear is 1986 (\"R&R\", Asimov's, April 1986). The Philip K. Dick Award category is the award's single paperback-original category; sfadb gives no category name, and Wikipedia dates the nomination 1987 (the award year named) rather than 1988, the year of presentation. Shepard claimed 1947 as his birth year; SFE and Wikipedia give 1943. The awards for \"R&R\" (Nebula and Locus novella 1987, Hugo finalist) belong to the novella, which has its own corpus line, and are not listed here. Wikipedia says the novel declines to separate the real from the hallucinated 'as a nod to science fiction author Philip K. Dick's work', a general homage to Dick that names no single work, so it is not recorded as a lead. No cover of the Bantam first edition was found on Wikimedia Commons or English Wikipedia."
+}

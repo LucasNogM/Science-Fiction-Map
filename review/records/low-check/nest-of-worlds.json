@@ -1,0 +1,37 @@
+{
+  "id": "nest-of-worlds",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1999",
+      "decision": "keep",
+      "value": "1999",
+      "reason": "The earliest catalogued printing of the SuperNOWA edition (ISBN 83-7054-127-5, 276 pp., subtitled 'wersja jedyna') is dated 1999 in a library MARC record (San Francisco Public Library, via Open Library), and the Polish Book Institute's bibliography and the SFE also give Warszawa: SuperNOWA, 1999, as does the Zajdel Award for 1999, which goes to works of that year; the Polish National Library holds only a copy dated 2000 under the same ISBN (a record made retrospectively in 2007, consistent with a later printing), and the 1998 of the Wikipedias and of Chojnowski's 2017 article is matched by no catalogue record, so 1999 stands.",
+      "sources": [
+        {
+          "label": "Open Library, ISBN 8370541275: Gniazdo światów: wersja jedyna, Warszawa, SuperNOWA, 1999, 276 pp. (MARC from San Francisco Public Library)",
+          "url": "https://openlibrary.org/isbn/8370541275.json"
+        },
+        {
+          "label": "Instytut Książki (Polish Book Institute), authors index, Marek S. Huberath: 'Gniazdo światów, SuperNOWA, Warszawa 1999'",
+          "url": "https://old.instytutksiazki.pl/en/polish-literature,8,authors-index,26,marek-s-huberath,842.html"
+        },
+        {
+          "label": "Biblioteka Narodowa, catalogue record b0000002014297: Gniazdo światów, Warszawa: SuperNowa, 2000, 276 s. (same ISBN; retrospective record, UWD 2008/2777)",
+          "url": "https://data.bn.org.pl/api/institutions/bibs.json?id=2014297"
+        },
+        {
+          "label": "Wikipedia (en), Janusz A. Zajdel Award: novel winner for 1999 ('the year given is the year of publication')",
+          "url": "https://en.wikipedia.org/wiki/Janusz_A._Zajdel_Award"
+        },
+        {
+          "label": "Karol Chojnowski, \"Gniazdo światów Marka S. Huberatha w świetle teorii recepcji czytelniczej Wolfganga Isera\" (2017), cites 'Warszawa 1998'",
+          "url": "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/6110/1/K_Chojnowski_Gniazdo_swiatow_Marka_S_Huberatha_w_swietle_teorii_recepcji_czytelniczej_Wolfganga_Isera.pdf"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "The year was in doubt between 1999 (SFE, corpus) and 1998 (Polish and English Wikipedias). A library record of the SuperNOWA edition (ISBN 83-7054-127-5, 276 pp.) dated 1999, the Polish Book Institute's bibliography and the Zajdel Award for 1999 confirm 1999; no catalogue supports 1998, and the Polish National Library's only copy, dated 2000 under the same ISBN, reads as a later printing. The text ends with the dateline 'Waterloo-Kraków, styczeń 1989-luty 1992' (p. 276, reproduced by Chojnowski), which a reviewer may want as writtenYear 1992."
+}

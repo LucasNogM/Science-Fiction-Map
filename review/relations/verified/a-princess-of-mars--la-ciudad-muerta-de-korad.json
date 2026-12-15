@@ -1,0 +1,21 @@
+{
+  "pair": "a-princess-of-mars--la-ciudad-muerta-de-korad",
+  "decision": "keep",
+  "relation": {
+    "source": "a-princess-of-mars",
+    "target": "la-ciudad-muerta-de-korad",
+    "type": "homage",
+    "evidence": "documented",
+    "strength": 2,
+    "description": "Hurtado's poetry collection is named after Korad, the dead Martian city of Burroughs's Barsoom, and its poems are 'loaded with intertextual references' to the Martian saga that A Princess of Mars opened, alongside Holmes and the Iliad, according to the Spanish Wikipedia.",
+    "sources": [
+      {
+        "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+        "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad",
+        "note": "'es un libro de poemas cargados de intertextualidades con la saga marciana de Edgar Rice Burroughs', also listing Conan Doyle's Holmes, children's folklore and the Iliad; uncited sentence, names the saga rather than a book."
+      }
+    ]
+  },
+  "reason": null,
+  "notes": "Type changed from the lead's influence to homage: the source describes open intertextual tribute (title, allusions) rather than a borrowing of plot or argument. Only one source, and it carries no footnote; the English Wikipedia on Hurtado does not mention Burroughs, and the SFE entries (\"Hurtado, Oscar\") returned HTTP 429, so they could not be checked. The link to A Princess of Mars rests on Korad being the dead city where John Carter is held after arriving on Barsoom (fan sources seen only as search summaries); attaching the relation to the Barsoom series as a whole may be preferable if it has a record."
+}

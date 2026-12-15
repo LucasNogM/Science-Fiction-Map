@@ -1,0 +1,46 @@
+{
+  "work": "solar-lottery",
+  "relations": [
+    {
+      "source": "the-world-of-null-a",
+      "target": "solar-lottery",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Dick's first novel takes van Vogt's convoluted plotting and games-ordered society. Dick said he 'modelled it deliberately on Van Vogt' and named The World of Null-A as the novel that fascinated him; Damon Knight noted the resemblance. Dick denied it once, crediting French realist novels instead.",
+      "sources": [
+        { "label": "Lord RC, essay on Solar Lottery (1999 PKD web), quoting Dick to Gregg Rickman (In His Own Words, p. 112), Self Portrait (1968) and Charles Platt", "url": "https://1999pkdweb.philipdick.com/'Solar%20Lottery'%20by%20Lord%20RC.htm", "note": "Dick: 'When I wrote SOLAR LOTTERY I modelled it on A.E.Van Vogt, and I modelled it deliberately on Van Vogt ... So it does resemble a Van Vogt novel, which Damon Knight pointed out.' Self Portrait: 'Van Vogt in such works as The World Of Null-A, wrote novels; I did not.' Also quotes a denial (To the High Castle, p. 286)." },
+        { "label": "SFE: Dick, Philip K", "url": "https://sf-encyclopedia.com/entry/dick_philip_k", "note": "'The plot of the novel is reminiscent of A E van Vogt.'" }
+      ]
+    },
+    {
+      "source": "the-demolished-man",
+      "target": "solar-lottery",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Dick took the Telepathic Corps of Solar Lottery from Bester's novel. He told Gregg Rickman that The Demolished Man was the one good SF novel then written, 'and I cribbed from that, the Telepathic Corps.'",
+      "sources": [
+        { "label": "Lord RC, essay on Solar Lottery (1999 PKD web), quoting Dick to Gregg Rickman (In His Own Words, p. 112)", "url": "https://1999pkdweb.philipdick.com/'Solar%20Lottery'%20by%20Lord%20RC.htm", "note": "Dick: 'And that was Bester's The Demolished Man (1952). And I cribbed from that, the Telepathic Corps.'" }
+      ]
+    },
+    {
+      "source": "player-piano",
+      "target": "solar-lottery",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Vonnegut's satire of a society run by a technocratic apparatus fed into Dick's quizmaster-ruled world. Dick called Player Piano a 'masterpiece', and his biographer Gregg Rickman notes its influence on Solar Lottery (To the High Castle, p. 286), as reported by Lord RC.",
+      "sources": [
+        { "label": "Lord RC, essay on Solar Lottery (1999 PKD web), citing Gregg Rickman, To the High Castle, p. 286", "url": "https://1999pkdweb.philipdick.com/'Solar%20Lottery'%20by%20Lord%20RC.htm", "note": "'Rickman notes the influence of this novel on SOLAR LOTTERY (TTHC 286).' Second-hand report of Rickman; not checked in the book itself." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (en): Solar Lottery", "url": "https://en.wikipedia.org/wiki/Solar_Lottery" },
+    { "label": "SFE: Dick, Philip K", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Lord RC, 'Solar Lottery' essays (1999 PKD web)", "url": "https://1999pkdweb.philipdick.com/'Solar%20Lottery'%20by%20Lord%20RC.htm" },
+    { "label": "Web search: Philip K. Dick \"Solar Lottery\" van Vogt influence \"World of Null-A\"", "url": "https://www.google.com/search?q=%22Solar+Lottery%22+van+Vogt+%22World+of+Null-A%22" }
+  ],
+  "notes": "The pair the-world-of-null-a -> solar-lottery is also recorded in the-world-of-null-a.json (context search); recorded here too with Dick's own words, since it was not among this batch's knownPairs. Dick also contradicted himself: in To the High Castle (p. 286) he said he based the novel on French realist novels and Maupassant, 'not on sf at all'; the weight of his statements and of Knight, Disch and SFE still points to van Vogt, so evidence kept as documented. HiLoBrow presents the novel as a successor to van Vogt's Slan (slan), but as a comparison only. Wikipedia names no literary source or later work."
+}

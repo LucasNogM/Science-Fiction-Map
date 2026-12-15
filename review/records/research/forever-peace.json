@@ -1,0 +1,48 @@
+{
+  "id": "forever-peace",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Ace Books, New York, in October 1997, under the title Forever Peace, with a cover by Bruce Jensen (reviewed by Kirkus on 1 September 1997).",
+  "firstEdition": { "publisher": "Ace Books", "place": "New York", "year": 1997 },
+  "authors": [
+    { "id": "joe-haldeman", "name": "Joe Haldeman", "nameOriginal": null, "born": 1943, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1998, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1998, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" }, "note": "sfadb gives no category." },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1998, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" }, "note": "3rd place in the reader poll." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1999, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" }, "note": "Wikipedia dates it 1998, the award's nominal year; sfadb's 1999 is the year of presentation." },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 1999, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" } },
+    { "award": "Seiun Award", "category": "Translated Long Fiction", "year": 2000, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joe Haldeman", "url": "https://www.sfadb.com/Joe_Haldeman" }, "note": "Nomination; sfadb's category label is 'overseas long fiction'." }
+  ],
+  "synopsis": "Around 2043, a US-led Alliance, rich in nanoforges that can make almost anything from raw materials, fights an endless war against the poor nations of the Ngumi in Central America and elsewhere. Its soldiers are 'mechanics' who pilot nearly indestructible robot soldierboys by remote control, their minds linked to each other through skull implants. Julian Class, a Black physicist from Texas and a conscript mechanic, is driven to a suicide attempt by the killing. His lover, the physicist Amelia 'Blaze' Harding, discovers that the Jupiter Project, a giant particle accelerator, could recreate the Big Bang and destroy the universe. The Hammer of God, a millennialist cult with members high in the government, wants exactly that, and sends agents and an assassin after them. Marty Larrin, a co-inventor of the jacking technology, reveals that two weeks of being linked with others 'humanizes' people, leaving them unable to kill. Julian and Amelia join his conspiracy to humanize the military and then the world. Just in time they stop the Hammer of God and halt the accelerator, and as humanization spreads, the war ends and peace takes hold.",
+  "readings": "The SFE entry reads the novel as a speculation in which two technologies, cyberlinking and nanoforges, make peace a near-certainty: linked people become too empathetic to kill, and abundance removes scarcity. Kirkus (1997) found it 'hardworking, often absorbing', but its backdrop 'chaotic and not altogether convincing'. Don Webb (Bewildering Stories, 2002) sees Haldeman imagining a humanity that can be redeemed 'by better communication and empathy', reached by a man-made device. Nicholas Whyte finds it more mature than The Forever War, whose pacifist end-state it argues can be reached through technology, but faults its lack of an examination of the ethics of forcing brain surgery on people; Kara Babcock likewise finds the secret mass conversion nearly dystopian. The outlook is hopeful but troubled.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Haldeman, Joe\"", "url": "https://sf-encyclopedia.com/entry/haldeman_joe" },
+    { "label": "Wikipedia (en), \"Forever Peace\"", "url": "https://en.wikipedia.org/wiki/Forever_Peace", "note": "Plot and publication; no critical section." },
+    { "label": "Kirkus Reviews, \"Forever Peace\", 1 September 1997", "url": "https://www.kirkusreviews.com/book-reviews/joe-haldeman/forever-peace/" },
+    { "label": "From the Heart of Europe (Nicholas Whyte), \"Forever Peace, by Joe Haldeman\", 5 December 2024, quoting his 2002 review", "url": "https://fromtheheartofeurope.eu/forever-peace-by-joe-haldeman/", "note": "Don Webb's essay is at https://www.bewilderingstories.com/issue23/haldeman.html; Kara Babcock's review at https://kara.reviews/forever-peace/." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ForeverPeace(1stEd).jpg",
+    "edition": "Ace Books, New York, 1997 (hardcover; cover art by Bruce Jensen)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the hardcover first edition, taken from an AbeBooks image. License: citation. Nothing found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Forever War (Joe Haldeman, 1974)",
+      "corpusId": "the-forever-war",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "[The book] examines some of the problems of his earlier novel, The Forever War, from an aspect that didn't exist twenty years ago.",
+      "source": { "label": "From the Heart of Europe (Nicholas Whyte), \"Forever Peace, by Joe Haldeman\", quoting Haldeman's foreword", "url": "https://fromtheheartofeurope.eu/forever-peace-by-joe-haldeman/", "note": "SFE: the later Forever novels 'are linked to The Forever War, though the first of these does not share any other elements than its title'; Wikipedia: 'not a direct sequel'. Quote joined from two fragments returned by the fetch tool." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, publisher and format agree in SFE and Wikipedia (Ace, New York, 1997, hardcover). Sources differ on the date of the story: Kirkus 2043, Wikipedia 2048, Whyte 2049. sfadb's 9th place in the 1999 SF Site Readers Poll is left out under the places-1-to-5 rule. The ending is given in outline (Wikipedia, SFE, Whyte); the sources do not say whether Julian survives."
+}

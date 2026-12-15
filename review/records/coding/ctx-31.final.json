@@ -1,0 +1,51 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-einstein-intersection",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "subverts"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept alien-contact (B, C); dropped love-desire (A); dropped human-nature (B); dropped identity (C)"
+    }
+  ]
+}

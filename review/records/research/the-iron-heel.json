@@ -1,0 +1,62 @@
+{
+  "id": "the-iron-heel",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1908,
+        "found": 1907,
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"London, Jack\"", "url": "https://sf-encyclopedia.com/entry/london_jack", "note": "The SFE dates the Macmillan edition 1907, probably the copyright date. Wikipedia gives the release as 19 February 1908 and says the book was rejected by every major magazine, so no 1907 serial is known; London read two chapters aloud in Berkeley in March 1907. Keeping 1908 seems right." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book by the Macmillan Company, New York, on 19 February 1908, after every major magazine had turned down London's offer of a serial. Before publication London read two chapters aloud at a Berkeley event in March 1907.",
+  "firstEdition": { "publisher": "The Macmillan Company", "place": "New York", "year": 1908 },
+  "authors": [
+    { "id": "jack-london", "name": "Jack London", "nameOriginal": null, "born": 1876, "died": 1916, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The book is the Everhard Manuscript, a memoir by Avis Everhard found hidden in an oak tree and edited around 2600, in the age of the Brotherhood of Man, by the historian Anthony Meredith, whose foreword and footnotes explain the past. Avis, the daughter of a Berkeley physicist, meets the socialist Ernest Everhard, doubts his claim that capitalism rests on the exploitation of labour, and is converted by investigating the case of a worker maimed in a mill; Bishop Morehouse, also converted, is locked in an asylum. Between 1912 and 1932 a plutocratic Oligarchy, the Iron Heel, seizes the United States: it ruins small business, reduces farmers to serfdom, buys off the skilled unions and rules through its Mercenaries. Ernest, elected to Congress, is framed for a bomb and imprisoned; he and Avis escape into the underground. The First Revolt and the Chicago Commune are drowned in blood. The manuscript breaks off in 1932 as Avis, sure of victory, prepares the Second Revolt. The foreword reveals that Ernest had just died, the Second Revolt was crushed, and the Oligarchy lasted three centuries before the socialist revolution won.",
+  "readings": "The SFE sees in the book a prediction of 'a twentieth-century fascist oligarchy in the USA' and calls it 'London's finest achievement in sf, and perhaps his masterpiece'. Its reception, as Wikipedia gathers it, is as prophecy: George Orwell praised its 'very remarkable prophecy of the rise of Fascism'; Leon Trotsky wrote that London 'already foresaw and described the fascist regime'; Erich Fromm called it 'the earliest of the modern negative Utopias'; Brian Stableford counts it an early social science fiction. Contemporary reviews found it 'distinctly unconvincing', and socialist leaders attacked it as pessimistic, since the frame tells from the start that the revolutionaries fail. Avis locates the oligarchs' strength in 'the belief that they are doing right'. The work is dystopian and bleak in the near term, yet ends in a far socialist victory.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"London, Jack\"", "url": "https://sf-encyclopedia.com/entry/london_jack" },
+    { "label": "Wikipedia (en), \"The Iron Heel\"", "url": "https://en.wikipedia.org/wiki/The_Iron_Heel" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Iron_Heel.jpg",
+    "edition": "The Macmillan Company, New York, 1908",
+    "isFirstEdition": true,
+    "notes": "The English Wikipedia infobox image, captioned 'Cover of the first edition'; the Commons description says 'title of 1st edition', from an Argonaut Book Shop listing, so it may show the cover or the title page; check by eye. Low resolution (279 x 402 px); tagged with the Public Domain Mark but lacking a US tag."
+  },
+  "relationLeads": [
+    {
+      "work": "It Can't Happen Here (Sinclair Lewis, 1935)",
+      "corpusId": "it-cant-happen-here",
+      "type": "influence",
+      "direction": "later",
+      "quote": "In addition to inspiring future political novels such as It Can't Happen Here by Sinclair Lewis and Nineteen Eighty-Four by George Orwell, The Iron Heel has been cited as an early example of social science fiction.",
+      "source": { "label": "Wikipedia (en), \"The Iron Heel\"", "url": "https://en.wikipedia.org/wiki/The_Iron_Heel" }
+    },
+    {
+      "work": "Nineteen Eighty-Four (George Orwell, 1949)",
+      "corpusId": "nineteen-eighty-four",
+      "type": "influence",
+      "direction": "later",
+      "quote": "The Iron Heel is cited by George Orwell's biographer Michael Shelden as having influenced Nineteen Eighty-Four.",
+      "source": { "label": "Wikipedia (en), \"The Iron Heel\"", "url": "https://en.wikipedia.org/wiki/The_Iron_Heel", "note": "The lead also names Nineteen Eighty-Four among the political novels it inspired; Orwell himself praised the book's prophecy of fascism." }
+    },
+    {
+      "work": "The Bishop of London and Public Morality (Frank Harris, 1901)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Portions of Chapter 7 of The Iron Heel, 'The Bishop's Vision', are an almost verbatim copy of an ironic essay by Irish-American writer Frank Harris.",
+      "source": { "label": "Wikipedia (en), \"The Iron Heel\"", "url": "https://en.wikipedia.org/wiki/The_Iron_Heel", "note": "An essay in The Candid Friend, 25 May 1901; London claimed he thought it was a real bishop's speech. Copying rather than rewriting in the literary sense; the type is approximate." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year conflict between the SFE (1907) and Wikipedia (19 February 1908); see corrections. Orwell also forecast, in Wikipedia's account, 'that the menaced capitalist class would counter-attack'. Wikipedia says the book 'prefigured the genres of dystopian fiction and social science fiction' later used by We, Brave New World, A Canticle for Leibowitz and The Handmaid's Tale, a genre statement not recorded as leads; Granville Hicks's comparison with Vonnegut's Player Piano ('here too there is a revolt that fails') is a comparison, not a stated relation. The SFE groups the novel with London's stories 'A Curious Fragment', 'Goliah' and 'The Dream of Debs'. Ernest's death: the foreword calls him 'so recently dead' when Avis finished the manuscript; neither source says how he died. Ernest's framing for the Congress bomb and his escape are from general knowledge of the novel, not from the two sources. SFADB has no award records for London. Films: Russia 1919 and 1999."
+}

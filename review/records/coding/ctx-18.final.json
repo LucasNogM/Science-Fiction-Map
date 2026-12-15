@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "children-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        },
+        {
+          "code": "space-colonization",
+          "mode": "conventional"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 3
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept post-collapse (B, C); dropped history-civilization (A); kept scientific-responsibility (A, C); dropped language-communication (B); kept religion-faith (B, C)"
+    }
+  ]
+}

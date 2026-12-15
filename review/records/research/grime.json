@@ -1,0 +1,75 @@
+{
+  "id": "grime",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main",
+      "format"
+    ],
+    "corrections": [
+      {
+        "field": "series",
+        "corpus": null,
+        "found": "First part of a trilogy, continued by RCE - Remote Code Execution (Kiepenheuer & Witsch, 2022); the novel also stands on its own.",
+        "source": {
+          "label": "Wikipedia (de), \"GRM. Brainfuck\"",
+          "url": "https://de.wikipedia.org/wiki/GRM._Brainfuck"
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book, GRM. Brainfuck, by Kiepenheuer & Witsch, Cologne, in April 2019 (640 pages); it entered the Spiegel bestseller list at once and peaked at No. 4.",
+  "firstEdition": {
+    "publisher": "Kiepenheuer & Witsch",
+    "place": "Cologne",
+    "year": 2019
+  },
+  "authors": [
+    {
+      "id": "sibylle-berg",
+      "name": "Sibylle Berg",
+      "nameOriginal": null,
+      "born": 1962,
+      "died": null,
+      "country": "DE",
+      "gender": "nonbinary"
+    }
+  ],
+  "awards": [
+    {
+      "award": "Schweizer Buchpreis",
+      "category": "Novel",
+      "year": 2019,
+      "result": "winner",
+      "source": {
+        "label": "Wikipedia (de), \"GRM. Brainfuck\"",
+        "url": "https://de.wikipedia.org/wiki/GRM._Brainfuck"
+      }
+    },
+    {
+      "award": "Deutscher Science-Fiction-Preis",
+      "category": "Bester Roman",
+      "year": 2020,
+      "result": "finalist",
+      "source": {
+        "label": "Wikipedia (de), \"Deutscher Science-Fiction-Preis\"",
+        "url": "https://de.wikipedia.org/wiki/Deutscher_Science-Fiction-Preis"
+      },
+      "note": "Seventh place in the 2020 novel list (award year; the prize honours the previous year's novels); the winner was Bijan Moini, Der Würfel."
+    }
+  ],
+  "synopsis": "In a near-future Britain, four teenagers from Rochdale, Don, Karen, Hannah and Peter, grow up amid poverty, lovelessness and violence and lose their families. Mass unemployment has brought an unconditional basic income tied to a technical, morally judging state surveillance, while the rights of women and minorities are curtailed. The four go to London to take revenge on people who damaged their lives and settle illegally in abandoned factories outside the city, beside a hacker community, out of the system's sight. Their targets die without their help or live unhappily anyway. In the end a change of government after an election brings the four into society, and that integration leaves them isolated from one another.",
+  "readings": "German Wikipedia's survey of reviews stresses the apocalyptic tone: Ursula März (Die Zeit) found the bleak milieu study 'brutal und zärtlich zugleich', Katja Gasser (ORF) an angry diagnosis of society rejecting the belief that anyone can succeed by trying, while Eva Behrendt (taz) and Marlen Hobrack (Welt) objected that the characters never become persons and are handed over to misery.",
+  "contentSources": [
+    {
+      "label": "Wikipedia (de), \"GRM. Brainfuck\"",
+      "url": "https://de.wikipedia.org/wiki/GRM._Brainfuck"
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Record marked 'light'. The SFE (no entry checked; the site was unreachable throughout this session) and the sfadb (no page for Berg, 404) gave nothing, so the de Wikipedia article on the novel is the main source. Author facts come from the screening's note on the en Wikipedia article on Berg (born Weimar, 2 June 1962; Swiss citizen since 2012; 'describes themself as non-binary'), not from a page read here. Country: de Wikipedia calls Berg a German-Swiss author; DE is chosen for the German literary and political career (Cologne publisher, German MEP since 2024), but CH, where Berg has lived since the 1990s and won the Swiss Book Prize, is defensible; a reviewer should decide. Not confirmed here: the English title 'Grime' (St. Martin's, 2022, per the screening's KiWi rights page). Series: de Wikipedia calls it the first part of a trilogy, hence the correction item; whether RCE continues the same story or characters, as the protocol's series rule requires, is not stated. The Kurd-Laßwitz-Preis list on de Wikipedia does not include the novel. The fates of the four beyond their isolation at the end are not described. No cover on Commons (only re:publica 2019 photos and a quotation poster, File:Sibylle Berg Plakat Zitat GRM.jpg) and no infobox image in the de Wikipedia article."
+}

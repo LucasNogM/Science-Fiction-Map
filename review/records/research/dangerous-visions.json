@@ -1,0 +1,51 @@
+{
+  "id": "dangerous-visions",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday and Company, Garden City, New York, in 1967 as Dangerous Visions: 33 Original Stories, edited by Harlan Ellison and illustrated by Leo and Diane Dillon; none of the stories had appeared before. Berkley Medallion reissued it in 1969 as three paperback volumes.",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1967 },
+  "authors": [
+    { "id": "harlan-ellison", "name": "Harlan Ellison", "nameOriginal": null, "born": 1934, "died": 2018, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Worldcon Special Award", "category": "Special Award", "year": 1968, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Harlan Ellison", "url": "https://www.sfadb.com/Harlan_Ellison" }, "note": "Special citation to Ellison at the 26th Worldcon for Dangerous Visions, 'the most significant and controversial SF book published in 1967' (Wikipedia). Given to the editor for this book, not for his career." }
+  ],
+  "synopsis": "An anthology of 33 new stories by 32 writers (David R. Bunch has two), commissioned to break the genre's taboos. It opens with two forewords by Isaac Asimov, 'The Second Revolution' and 'Harlan and I', and Ellison's manifesto 'Thirty-Two Soothsayers'; each story then has an introduction by Ellison and an afterword by its author, and Leo and Diane Dillon illustrated them all. It begins with Lester del Rey's 'Evensong', in which God is driven across the galaxy by expanding humanity. Among the rest are Philip José Farmer's 'Riders of the Purple Wage', a young man's search for meaning in a hedonistic welfare-state future; Robert Bloch's 'A Toy for Juliette' and Ellison's sequel, which lets Jack the Ripper loose in a sterile future city; Philip K. Dick's 'Faith of Our Fathers', a hallucinogenic glimpse of what really rules a China-dominated world; Larry Niven's 'The Jigsaw Man', on organ banks and the hunger for cheap medicine; Fritz Leiber's 'Gonna Roll the Bones', a gambler's night against a sinister opponent; Theodore Sturgeon's tale of a utopia shunned for breaking the incest taboo; and Norman Spinrad's 'Carcinoma Angels'. It closes with Samuel R. Delany's 'Aye, and Gomorrah...', on neutered spacers and the people who desire them.",
+  "readings": "The SFE calls the anthology 'massive and influential' and 'strongly identified with the New Wave' in the USA, a movement it says the book helped create, and praises 'the general excellence' of its contents and Ellison's 'extensive, deeply personal annotations'. Asimov's foreword framed it as a 'second revolution' in which science receded and fictional technique came forward; Algis Budrys hailed 'a book that knows perfectly well that you are seething inside'. Later readers are cooler: Dave Langford found that it 'poked at all SF's taboos' but 'remains a quirky mix of achievement and hype', and James Nicoll a mixed bag through which Ellison sought to 'carve out a bit of the New Wave as his very own'. Its attitude is iconoclastic, enthusiastic about freedom from taboo in sex, religion and politics.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dangerous Visions\"", "url": "https://sf-encyclopedia.com/entry/dangerous_visions" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ellison, Harlan\"", "url": "https://sf-encyclopedia.com/entry/ellison_harlan" },
+    { "label": "Wikipedia (en), \"Dangerous Visions\"", "url": "https://en.wikipedia.org/wiki/Dangerous_Visions", "note": "Contents; Worldcon citation; Budrys (Galaxy, 1968), Langford (White Dwarf, 1987), Sarrantonio (1999)." },
+    { "label": "James Nicoll Reviews, \"A Little Bit Dangerous\"", "url": "https://jamesdavisnicoll.com/review/a-little-bit-dangerous", "note": "Story-by-story review; source for the story descriptions." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:DangerousVisions(1stEd).jpg",
+    "edition": "Doubleday and Company, Garden City, New York, 1967, hardcover (jacket by Leo and Diane Dillon)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the 1967 Doubleday first-edition hardcover and filed under book covers by Leo and Diane Dillon; SFE credits the Dillons with the hardback cover. The only Commons match is a French edition ('Dangereuses Visions Tome 1.jpg'), not the first edition."
+  },
+  "relationLeads": [
+    {
+      "work": "Again, Dangerous Visions (Harlan Ellison, 1972)",
+      "corpusId": "again-dangerous-visions",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The collection was followed by a larger 1972 sequel, Again, Dangerous Visions.",
+      "source": { "label": "Wikipedia (en), \"Dangerous Visions\"", "url": "https://en.wikipedia.org/wiki/Dangerous_Visions", "note": "Same editor; SFE says the first volume's success 'inspired its successors'. The corpus records no series for these anthologies." }
+    },
+    {
+      "work": "The Last Dangerous Visions (Harlan Ellison and J. Michael Straczynski, 2024)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The projected third collection, The Last Dangerous Visions, was started [...]",
+      "source": { "label": "Wikipedia (en), \"Dangerous Visions\"", "url": "https://en.wikipedia.org/wiki/Dangerous_Visions", "note": "Announced for 1973, published only in October 2024 (Blackstone), assembled by Straczynski; SFE says it bears 'little resemblance to the original grandiose project'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Garden City, New York: Doubleday, 1967) and Wikipedia (Doubleday, 1967, 544 pages). The author field is the editor. Awards won by individual stories are not the anthology's and are left out: Leiber's 'Gonna Roll the Bones' (Hugo and Nebula, novelette), Farmer's 'Riders of the Purple Wage' (Hugo, novella, tie), Delany's 'Aye, and Gomorrah...' (Nebula, short story) and Dick's 'Faith of Our Fathers' (Hugo nominee). The count of 33 stories includes Bunch's two; Nicoll counts 32 'per the text'. A Locus review by Gary K. Wolfe (2024, of The Last Dangerous Visions) calls 'dangerous' partly marketing hype even in 1967; seen only in a search summary, so not used in the readings."
+}

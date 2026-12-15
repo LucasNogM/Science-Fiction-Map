@@ -1,0 +1,57 @@
+{
+  "id": "the-city-of-the-sun",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in Italian in 1602 in a Neapolitan prison and recast in Latin in 1612-1614, the work was first printed in Latin as Civitas Solis. Idea reipublicae philosophicae, the third part (with its own title page) of Campanella's Realis philosophiae epilogisticae partes quatuor, Frankfurt, at the expense of Gottfried Tambach (Godefridus Tampachius), 1623, published through the German scholar Tobias Adami. A revised Latin text followed in Paris in 1637; the Italian text was first printed by Edmondo Solmi in Modena in 1904.",
+  "firstEdition": { "publisher": "Gottfried Tambach", "place": "Frankfurt am Main", "year": 1623 },
+  "authors": [
+    { "id": "tommaso-campanella", "name": "Tommaso Campanella", "nameOriginal": null, "born": 1568, "died": 1639, "country": "IT", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A Grandmaster of the Knights Hospitaller questions his guest, a Genoese sea captain who sailed with Columbus, about a city he found on the island of Taprobane. The City of the Sun stands on a hill in seven concentric rings named after the planets, its walls painted with all the sciences, from mathematics and geography to plants, animals and the mechanical arts, so that children learn by walking past them; on top stands a round temple whose dome shows the heavens. A priest-ruler called Hoh, Sun or Metaphysicus governs with three princes, Power, Wisdom and Love. Property, meals, clothing and education are common, women and children are held in common, everyone works four hours a day, and there are no servants and no idlers. Officials fix couplings by eugenic rules, with astrologers choosing the hour of conception. The Solarians worship one God through a natural religion that honours the Sun and the stars, while recognizing Christ. At the close the captain reports their expectation of a renewal of the age and the prophecy that a purified Christianity will rule the world, aided by Spain's discoveries; when the Grandmaster speaks of what astrologers foretell, the captain answers that God gives all in His good time: 'They astrologize too much.'",
+  "readings": "The SFE calls it Campanella's 'most famous work, his important Utopia', its frame 'modeled on Sir Thomas More's Utopia (1516)', a city built on the Renaissance Art of Memory (after Frances Yates), with goods in common and couplings set impersonally by astrology, whose central idea is a harmony linking every part of the commonwealth to the whole, God appearing only distantly as its expression. The Italian Wikipedia reads it against Campanella's 1599 Calabrian conspiracy for a communistic, theocratic republic and his 27 years in prison, and notes, as in most utopias, 'an excessive insistence on order and discipline that almost annihilates individual liberties'; the English Wikipedia links the closing prophecy to his Monarchy of Spain. The attitude is earnestly utopian and hopeful: a rational, sacred commonwealth is offered as a model, though modern readers stress its authoritarian control.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Campanella, Tommaso\"", "url": "https://sf-encyclopedia.com/entry/campanella_tommaso" },
+    { "label": "Wikipedia (it), La città del Sole", "url": "https://it.wikipedia.org/wiki/La_citt%C3%A0_del_Sole" },
+    { "label": "Wikipedia (en), The City of the Sun", "url": "https://en.wikipedia.org/wiki/The_City_of_the_Sun" },
+    { "label": "Project Gutenberg, The City of the Sun (eBook 2816)", "url": "https://www.gutenberg.org/ebooks/2816", "note": "Read for the closing exchange." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Campanella_Civitas_Solis.jpg",
+    "edition": "Gottfried Tambach (impensis Godefridi Tampachii), Frankfurt, 1623",
+    "isFirstEdition": true,
+    "notes": "Commons file described as 'Civitas Solis, Francofurti, impensis Godefridi Tampachii, 1623', the separate title page of the first printing (part three of Realis philosophiae epilogisticae), sourced from mostradellibroantico.it, public domain. The Italian Wikipedia infobox uses File:Campanellae_Civitas_Solis.jpg, a title page dated 1637 (Paris edition), whose embedded metadata conflicts with its public-domain tag; the English Wikipedia infobox uses File:Civitas_Soli.jpg, an undated 2007 photograph (CC BY-SA 3.0 / GFDL). Commons also holds the 1602 Trento manuscript (File:Pagina_di_manoscritto_1602.jpg)."
+  },
+  "relationLeads": [
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "a distancing device modeled on Sir Thomas More's Utopia (1516)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Campanella, Tommaso\"", "url": "https://sf-encyclopedia.com/entry/campanella_tommaso", "note": "The device is the dialogue frame between a Hospitaller knight and a Genoese sailor." }
+    },
+    {
+      "work": "Republic (Plato, c. 375 BCE)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Inspired by Plato's Republic and the description of Atlantis in Timaeus",
+      "source": { "label": "Wikipedia (en), The City of the Sun", "url": "https://en.wikipedia.org/wiki/The_City_of_the_Sun", "note": "Date of the Republic from general knowledge. The Italian Wikipedia sets out the parallels (common goods, children raised in common, women trained as guardians) and the differences." }
+    },
+    {
+      "work": "Timaeus (Plato, c. 360 BCE)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Inspired by Plato's Republic and the description of Atlantis in Timaeus",
+      "source": { "label": "Wikipedia (en), The City of the Sun", "url": "https://en.wikipedia.org/wiki/The_City_of_the_Sun", "note": "Date of the Timaeus from general knowledge." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year 1623 (first printing, Frankfurt), author and the titles agree in the SFE and the Italian and English Wikipedias. Language: the first printed text is Campanella's own Latin version (Civitas Solis); the Italian original (1602) stayed in manuscript until 1904; the corpus records language 'it' with titles.first 'Civitas Solis', which a reviewer may want to confirm; writtenYear 1602 applies. Format not confirmed: the Project Gutenberg English text runs to about 96,000 characters before the licence, roughly 16,000-17,000 words, just under the 17,500-word short-story limit, so the corpus value 'short-story' is plausible but borderline and depends on the version. Publisher: Commons gives 'impensis Godefridi Tampachii' (Gottfried Tambach) and the SFE 'Gottfried Tambach'; the SFE credits Tobias Adami with publishing much of Campanella's material in Frankfurt without naming him editor of the 1623 volume. Author: born Stilo, Calabria, 5 September 1568, died Paris 21 May 1639 (SFE); country IT, though he died in exile in France. Not recorded as leads: the English Wikipedia says the city 'resembles' Adocentyn in the Picatrix (a comparison), and the Italian Wikipedia names More and Bacon only as authors to read in context; New Atlantis (corpus id new-atlantis) appears only as a 'See also' link."
+}

@@ -1,0 +1,34 @@
+{
+  "_retired": {
+    "technothriller": "taken from the list on 2026-11-02, by the reader's decision: three works of the corpus, and a label the SF Encyclopedia defines against science fiction",
+    "prehistoric": "taken from the list on 2026-11-02, by the reader's decision: two works of the corpus"
+  },
+  "second-foundation": {
+    "reason": "The volumes of a series are classified alike: like Foundation and Foundation and Empire, it ranges over the worlds of the galactic empire.",
+    "add": [{ "id": "space-opera", "evidence": "inferred", "reason": "Like the other volumes of the Foundation trilogy, its struggle ranges across the worlds of a galactic empire." }]
+  },
+  "god-emperor-of-dune": {
+    "reason": "The volumes of a series are classified alike: the first three Dune novels are planetary romances, and this one is set wholly on Arrakis.",
+    "add": [{ "id": "planetary-romance", "evidence": "inferred", "reason": "Set wholly on Arrakis, whose transformed ecology and people shape the plot, as in the earlier Dune novels." }]
+  },
+  "heretics-of-dune": {
+    "reason": "The volumes of a series are classified alike: the late Dune novels range over many worlds, like Chapterhouse: Dune.",
+    "add": [{ "id": "space-opera", "evidence": "inferred", "reason": "Its intrigue ranges across the many worlds of the scattered human empire, as Chapterhouse: Dune does." }]
+  },
+  "red-mars": {
+    "reason": "The volumes of a series are classified alike: Green Mars and Blue Mars are planetary romances, and Red Mars is set on the same Mars.",
+    "add": [{ "id": "planetary-romance", "evidence": "inferred", "reason": "Set on Mars, whose landscape and terraforming shape the plot, as in the two later volumes." }]
+  },
+  "his-majestys-dragon": {
+    "reason": "A fantasy of dragons in the Napoleonic wars: military fantasy, not military SF, which the definition sets in the future from the 1950s on.",
+    "drop": ["military-sf"]
+  },
+  "perdido-street-station": {
+    "reason": "Bas-Lag is a secondary world, not an alternate nineteenth century, which the definition of steampunk asks for; the work is New Weird, a movement it is recorded in.",
+    "drop": ["steampunk"]
+  },
+  "iron-council": {
+    "reason": "Bas-Lag is a secondary world, not an alternate nineteenth century, which the definition of steampunk asks for.",
+    "drop": ["steampunk"]
+  }
+}

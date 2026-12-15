@@ -1,0 +1,77 @@
+{
+  "id": "stand-on-zanzibar",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1968,
+        "found": 1967,
+        "source": { "label": "Wikipedia (en), \"Stand on Zanzibar\"", "url": "https://en.wikipedia.org/wiki/Stand_on_Zanzibar", "note": "'first in part published in New Worlds magazine in 1967 and in book form in 1968'; BBC News Mundo (via T13, 2019) dates the extract to New Worlds, November 1967. An excerpt, not a serial: the whole novel first appeared in 1968, so the corpus year probably stands. Flagged for the reviewer." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "An extract appeared in New Worlds (London) in November 1967, with an editorial calling it the first novel in its field to build a possible future society in full detail. The complete novel was first published in hardcover by Doubleday and Company, Garden City, New York, in 1968 (cover by S. A. Summit, Inc.).",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1968 },
+  "authors": [
+    { "id": "john-brunner", "name": "John Brunner", "nameOriginal": null, "born": 1934, "died": 1995, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1969, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John Brunner", "url": "https://www.sfadb.com/John_Brunner" }, "note": "Presented at the 27th Worldcon (St. Louis, 1969); SFE calls it 'the 1968 Hugo'." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1969, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, John Brunner", "url": "https://www.sfadb.com/John_Brunner" } },
+    { "award": "British Science Fiction Association Award", "category": "Novel", "year": 1970, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John Brunner", "url": "https://www.sfadb.com/John_Brunner" }, "note": "sfadb and SFE give 1970; Wikipedia gives 1969." },
+    { "award": "Prix Apollo", "category": "Novel", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John Brunner", "url": "https://www.sfadb.com/John_Brunner" }, "note": "Given to the French translation, Tous à Zanzibar." }
+  ],
+  "synopsis": "In 2010 the world's seven billion people could just cover the island of Zanzibar standing shoulder to shoulder. Eugenic laws forbid many couples to have children, and tranquillizers keep the crowds docile. Two New York roommates follow separate paths. Norman Niblock House, an ambitious African American vice-president of the corporation General Technics, works on GT's plan, prepared with its supercomputer Shalmaneser, to take over and develop Beninia, a poor and peaceful West African state, as a hub for seabed mining. Donald Hogan, a 'synthesist' paid by the government to read everything, is activated as a programmed agent and sent to the Southeast Asian dictatorship of Yatakang to check its claim that the geneticist Sugaiguntung can engineer perfect children. Trying to kidnap the scientist, Hogan kills him and breaks down. In Beninia, House and the sociologist Chad Mulligan find that the Beninians' freedom from violence comes from a mutation that makes them give off an aggression-calming scent, and GT plans to spread the trait to the rest of humanity. Around these lines, fragmentary chapters of news, advertisements, voices and Mulligan's aphorisms build a mosaic of the world.",
+  "readings": "The SFE entry calls the novel 'Brunner's magnum opus of the 1960s', a 'panoramic Dystopian vision' of overpopulation, corporate penetration of the Third World and an anti-Americanism with 'a satisfyingly American ring'; its mosaic chapters resemble Dos Passos's USA, though, citing John P. Brennan, they 'fail to conceal the underlying storytelling orthodoxy', and its 'meliorist logic' signals that the protagonists will 'win through'. Sam Jordison (The Guardian, 2010) called it a 'skilfully realised future dystopia' about business morality, free choice, the value of scientific progress and 'the conflict between the individual and the state'; Ursula K. Heise sees it setting the tone for later fiction on population pressure. Algis Budrys said it 'takes your breath away', James Blish 'disliked everybody in it'. Alarmed about crowding and corporate power, it still ends on a hope.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john", "note": "Bibliography: Garden City, New York: Doubleday and Company, 1968, hb/S A Summit, Inc; born Preston Crowmarsh, Oxfordshire, 24 September 1934; died Glasgow, 25 August 1995." },
+    { "label": "Wikipedia (en), \"Stand on Zanzibar\"", "url": "https://en.wikipedia.org/wiki/Stand_on_Zanzibar", "note": "Setting and characters; Jordison, Heise, Budrys, Blish, Bear, Ferguson; Dos Passos; New Worlds 1967." },
+    { "label": "Wikipedia (de), \"Morgenwelt\"", "url": "https://de.wikipedia.org/wiki/Morgenwelt", "note": "Fuller plot: Hogan's killing of the scientist and breakdown; the Beninian mutation and the plan to spread it." },
+    { "label": "Wikipedia (fr), \"Tous à Zanzibar\"", "url": "https://fr.wikipedia.org/wiki/Tous_%C3%A0_Zanzibar", "note": "Four interleaved chapter strands (Context, The Happening World, Tracking with Closeups, Continuity); McLuhan epigraph; Jacques Sadoul (1984)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:StandOnZanzibar(1stEd).jpg",
+    "edition": "Doubleday and Company, Garden City, New York, 1968, hardcover (jacket by S. A. Summit, Inc.)",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, captioned 'Cover of first edition (hardcover)'; no artist on the file page, while SFE and the Wikipedia infobox credit S. A. Summit, Inc. Nothing on Wikimedia Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "U.S.A. (John Dos Passos, 1938)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Brunner appropriated this narrative technique from the U.S.A. trilogy, by John Dos Passos.",
+      "source": { "label": "Wikipedia (en), \"Stand on Zanzibar\"", "url": "https://en.wikipedia.org/wiki/Stand_on_Zanzibar", "note": "The trilogy appeared 1930-1936 and as one volume in 1938. SFE speaks more cautiously of a 'resemblance to similar Modernist techniques used by John Dos Passos'." }
+    },
+    {
+      "work": "The Sheep Look Up (John Brunner, 1972)",
+      "corpusId": "the-sheep-look-up",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Three further novels [...] make together a kind of thematic series of Dystopias.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john", "note": "A thematic series with Stand on Zanzibar, The Jagged Orbit (1969) and The Shockwave Rider, not a narrative sequel; SFE calls it 'perhaps the most unrelenting and convincing dystopia of the four'. The quote joins two verbatim fragments of one sentence." }
+    },
+    {
+      "work": "The Shockwave Rider (John Brunner, 1975)",
+      "corpusId": "the-shockwave-rider",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Three further novels [...] make together a kind of thematic series of Dystopias.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john", "note": "Same thematic series; SFE adds that it 'employs similar reportage techniques'." }
+    },
+    {
+      "work": "The Jagged Orbit (John Brunner, 1969)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Three further novels [...] make together a kind of thematic series of Dystopias.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john", "note": "Same thematic series. French Wikipedia ('Tous à Zanzibar') goes further and calls it a sequel set in the same world, which other sources do not confirm." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Publisher, place and year agree in SFE (Garden City, New York: Doubleday, 1968) and Wikipedia (Doubleday, 1968), but Wikipedia's infobox gives 'United Kingdom' as the place of publication, which is wrong for the Doubleday first edition; the corpus country US stands. The year is in doubt only because of the November 1967 New Worlds extract (see corrections). The English Wikipedia article has no plot section and the German article stops before the very end, so the synopsis rests on SFE plus the German and English Wikipedia summaries; the novel's last pages (including Shalmaneser's final line) are not covered by any source read. The Locus all-time polls are reference lists and are left out. Niall Ferguson (Doom, 2021) counts Brunner among the 'real prophets' for the novel's forecasts. Wikipedia also says Westworld's creator Jonathan Nolan was 'partially inspired' by the novel for the show's third season; a screen work, not recorded as a lead. The French article notes an epigraph from Marshall McLuhan on Harold Innis's mosaic method."
+}

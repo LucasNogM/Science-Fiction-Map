@@ -1,0 +1,62 @@
+{
+  "id": "hyperion",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Doubleday Foundation, New York, in 1989 (jacket by Gary Ruddell), as the first half of the Hyperion Cantos; The Fall of Hyperion completed it in 1990. The Consul's tale had appeared separately as \"Remembering Siri\" in Isaac Asimov's Science Fiction Magazine, December 1983.",
+  "firstEdition": { "publisher": "Doubleday Foundation", "place": "New York", "year": 1989 },
+  "authors": [
+    { "id": "dan-simmons", "name": "Dan Simmons", "nameOriginal": null, "born": 1948, "died": 2026, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Best Novel", "year": 1990, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1990, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1990, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" }, "note": "3rd place in a reader poll without a shortlist." },
+    { "award": "BSFA Award", "category": "Novel", "year": 1991, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" }, "note": "Nomination for the Headline (UK) edition." },
+    { "award": "Ignotus Award", "category": "Novel", "year": 1991, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ignotus Awards 1991", "url": "https://www.sfadb.com/Ignotus_Awards_1991" }, "note": "Spanish award, 'Mejor novela'; the separate foreign-novel category only began in 1994 (Wikipedia (es), \"Premio Ignotus a la mejor novela extranjera\")." },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Dan Simmons", "url": "https://www.sfadb.com/Dan_Simmons" } }
+  ],
+  "synopsis": "In the 29th century the Hegemony of Man spans hundreds of worlds linked by farcasters, allied uneasily with the TechnoCore of artificial intelligences and at war with the Ousters, humans adapted to deep space. On the backwater world Hyperion the Time Tombs, moving backward through time, are guarded by the Shrike, a bladed creature said to grant one pilgrim's wish. As the Ousters invade, seven pilgrims set out for the Tombs and each tells how they came to be chosen. The Priest reads the journals of Father Duré, who found the Bikura, endlessly resurrected by cruciform parasites, and was crucified on a tesla tree; the Soldier Kassad tells of Moneta, his lover from simulations, met in the flesh with the Shrike; the Poet Silenus of the epic he wrote under the Shrike's inspiration; the Scholar Weintraub of his daughter Rachel, ageing backward after a visit to the Tombs, now an infant he carries; the Detective Lamia of her love for a cybrid of John Keats, killed for what he learned of the TechnoCore; and the Consul of his grandparents' doomed love and of his own betrayal: he triggered the Ouster device that opened the Tombs. The ship captain Het Masteen vanishes. The novel ends unresolved as the pilgrims walk down toward the glowing Tombs.",
+  "readings": "The SFE entry calls the Cantos virtuoso and reads them at several levels: an 'exceedingly Baroque' Space Opera 'recomplicated into Time Opera', a 'Modernist examination of and hindsight honouring of the SF Megatext', and 'an exercise in metafiction'; the sequence 'remains definitive for the Widescreen Baroque reinvention of Space Opera in the 1990s'. It notes that the volumes take their titles from Keats's unfinished poems on 'the displacement of the old gods', and that the book is built as Club Stories on the model of The Canterbury Tales, Chaucer having 'similarly anatomized a medieval world that had begun to wane'. Gerald Jonas (New York Times, 1990) praised its allusions, structure and treatment of the Ultimate Intelligence. The book is wary of its novum: a decadent Hegemony depends on AIs whose aims are hidden, and the horizon is left open.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Simmons, Dan\"", "url": "https://sf-encyclopedia.com/entry/simmons_dan" },
+    { "label": "Wikipedia (en), \"Hyperion (Simmons novel)\"", "url": "https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)", "note": "Plot of the frame and the six tales; reception citing Gerald Jonas (NYT, 1990), Jo Walton (2009) and others." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Hyperion_cover.jpg",
+    "edition": "Bantam Books paperback (year not stated on the file page; the Bantam Spectra mass-market edition first appeared in 1990)",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned in the article 'Paperback cover' and sourced to Bantam Books; no artist named. No image of the 1989 Doubleday Foundation hardcover (jacket by Gary Ruddell) was found on Wikimedia Commons or English Wikipedia, so this later paperback is the only candidate."
+  },
+  "relationLeads": [
+    {
+      "work": "The Canterbury Tales (Geoffrey Chaucer, c. 1400)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The first volume is explicitly structured as a nest of Club Stories on the model of The Canterbury Tales",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Simmons, Dan\"", "url": "https://sf-encyclopedia.com/entry/simmons_dan", "note": "Wikipedia: the novel 'follows a similar structure to The Canterbury Tales'. Quote reconstructed from excerpts." }
+    },
+    {
+      "work": "Hyperion (John Keats, 1818-1819)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "the two volumes take their titles from Keats's long but incomplete poems, which concern the displacement of the old gods",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Simmons, Dan\"", "url": "https://sf-encyclopedia.com/entry/simmons_dan", "note": "Paraphrase assembled from SFE excerpts. Keats's 'Hyperion' and 'The Fall of Hyperion' are the poems; Keats also appears in the novel as the cybrid Johnny, and Brawne Lamia's name combines Fanny Brawne and Keats's 'Lamia'." }
+    },
+    {
+      "work": "The Fall of Hyperion (Dan Simmons, 1990)",
+      "corpusId": "the-fall-of-hyperion",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Fall of Hyperion, the sequel, continues the story and was published in 1990.",
+      "source": { "label": "Wikipedia (en), \"Hyperion (Simmons novel)\"", "url": "https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)", "note": "Paraphrase; SFE describes the Cantos as 'divided into two extended novels each first published in two parts', Hyperion and The Fall of Hyperion forming the first." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Doubleday Foundation, 1989, hb/Gary Ruddell) and Wikipedia (Doubleday, 1989, hardcover). SFE records Simmons's death on 21 February 2026 in Longmont, Colorado. The Consul's tale was first published as \"Remembering Siri\" (Asimov's, December 1983); the novel is not a fix-up, so year stays 1989. The Arthur C. Clarke Award shortlist of 1992 is recorded by sfadb under 'Hyperion Cantos' (both volumes), so it is treated as a series nomination and left out. The Endymion and The Rise of Endymion sequels (corpus ids endymion, the-rise-of-endymion) continue the Cantos but are not recorded as leads of this volume."
+}

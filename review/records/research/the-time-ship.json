@@ -1,0 +1,48 @@
+{
+  "id": "the-time-ship",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1881 in Macao, where Gaspar was Spanish consul, first as an unstaged zarzuela, then recast as a novel; first published in 1887 in Barcelona in the Biblioteca Arte y Letras (Daniel Cortezo), in a volume of Gaspar's Novelas together with Viaje a China and La Metempsícosis, illustrated by Francesc Gómez Soler.",
+  "firstEdition": { "publisher": "Biblioteca Arte y Letras (Daniel Cortezo y Cía.)", "place": "Barcelona", "year": 1887 },
+  "authors": [
+    { "id": "enrique-gaspar", "name": "Enrique Gaspar", "nameOriginal": null, "born": 1842, "died": 1902, "country": "ES", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "At the Paris Exposition of 1878 the Zaragoza scientist Sindulfo García unveils the anacronópete, an electrically driven iron ark that travels into the past by outrunning the Earth's rotation, its 'García fluid' keeping passengers from growing younger. He wants to take his niece and ward Clara back to an age when he can force her to marry him; she loves the hussar captain Luis, who stows aboard with his soldiers, while Sindulfo's friend Benjamín seeks the secret of immortality. At the battle of Tetuán (1860) the unprotected hussars grow younger until they vanish; rejuvenated Parisian women are dropped off. The travellers visit Granada in 1492, Ravenna and China around 220, where the emperor Hien-ti bargains Clara for the secret, a revived mummy proves to be his buried-alive empress Sun-ché, and the hussars reappear. They flee to Pompeii during the eruption of Vesuvius, receive manna in the Exodus desert, and reach Noah's flood, where the secret of eternal life proves to be faith in God. Sindulfo, mad with jealousy, sabotages the machine, which plunges back to Creation and is destroyed. He wakes: it was all a dream during a Verne play, with Clara married to Luis.",
+  "readings": "John Clute's SFE entry says it 'seems to be the first to describe a Time Machine', a book-length fantastic voyage into the past in a sealed, lavishly furnished vessel recalling Verne's Nautilus, given satirical edge by romance and farce; the dream ending is a 'feeble recourse', yet neither it nor the spoofing fully undercut the novelty. The Spanish Wikipedia reads the time travel as a vehicle for a deep social critique of the Spain of its day, searching the past for the causes of the empire's decline, more local and humorous than Wells; contemporary reviews noticed the humour and illustrations rather than the speculation. Its attitude to science is comic and sceptical: the scientist's machine serves selfish desire, the quest for immortality ends in religious resignation, and the invention destroys itself.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gaspar, Enrique\"", "url": "https://sf-encyclopedia.com/entry/gaspar_enrique" },
+    { "label": "Wikipedia (es), El anacronópete", "url": "https://es.wikipedia.org/wiki/El_anacron%C3%B3pete" },
+    { "label": "Wikipedia (en), Enrique Gaspar (El anacronópete section)", "url": "https://en.wikipedia.org/wiki/El_anacron%C3%B3pete", "note": "The English title redirects to the author article; cites María de los Ángeles Ayala on the composition in China and on Flammarion." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:El_anacronópete_-_Portada.jpg",
+    "edition": "Biblioteca Arte y Letras (Daniel Cortezo y Cía.), Barcelona, 1887",
+    "isFirstEdition": true,
+    "notes": "Commons file dated 1887, captioned in the Spanish Wikipedia as the cover of the volume with the first edition of El anacronópete ('Portada del volumen con la primera edición'); cover drawing credited to Francesc Gómez Soler; source apparently a British Library scan; Public Domain Mark. The file page does not name the publisher; it links a Wikisource scan 'El Anacronópete - Viaje á China-Metempsícosis (1887)', the same volume."
+  },
+  "relationLeads": [
+    {
+      "work": "Lumen (Camille Flammarion, 1872)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "se habría inspirado en el relato Lumen de Camille Flammarion",
+      "source": { "label": "Wikipedia (es), El anacronópete", "url": "https://es.wikipedia.org/wiki/El_anacron%C3%B3pete", "note": "The English Wikipedia cites the same claim to María de los Ángeles Ayala, La obra narrativa de Enrique Gaspar: El Anacronópete (1887); Flammarion was Gaspar's friend. Year of Lumen (in Récits de l'infini) from general knowledge, not from the source." }
+    },
+    {
+      "work": "El Ministerio del Tiempo, season 4, episode 5 (TV series, 2020)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "aparece en el quinto episodio de la cuarta temporada",
+      "source": { "label": "Wikipedia (es), El anacronópete", "url": "https://es.wikipedia.org/wiki/El_anacron%C3%B3pete", "note": "The subject is the anacronópete machine itself; the year of the season is from general knowledge, not from the source." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1887, author, Spanish and English titles and novel format agree in the SFE and the Spanish and English Wikipedias; the Wesleyan translation (2012, Molina-Gavilán and Bell) carries the English title of the corpus; Leyla Rouhi's 2012 translation is titled The Anacronópete. Publisher: the SFE gives Barcelona, Biblioteca Arte y Letras (the volume titled Novelas), the English Wikipedia Daniel Cortezo, Barcelona; Biblioteca Arte y Letras was Cortezo's series, so both are recorded. Composition: written 1881 in Macao as a zarzuela (Spanish Wikipedia), during Gaspar's 1878-1885 consular mission in China (English Wikipedia); a writtenYear of 1881 could be considered. Author: Enrique Lucio Eugenio Gaspar y Rimbau, born Madrid 2 March 1842, died Oloron-Sainte-Marie, France, 7 September 1902 (SFE). No sfadb page found for Enrique Gaspar; no award known. Not recorded as leads: the Spanish Wikipedia says it anticipated Wells's The Time Machine and was eclipsed by it (anticipation, not influence); the SFE says the vessel's decor and passengers recall Verne's Nautilus (a comparison); the English Wikipedia notes it came six years after Edward Page Mitchell's 'The Clock That Went Backward' and before Mouton's L'historioscope, which 'could not have' influenced it."
+}

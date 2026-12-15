@@ -1,0 +1,46 @@
+{
+  "id": "diaspora",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published by Millennium (Orion), London, in September 1997; the US edition followed from HarperPrism, New York, in 1998. It grew out of the story \"Wang's Carpets\" (New Legends, ed. Greg Bear, Legend, London, 1995), which became a chapter of the novel.",
+  "firstEdition": { "publisher": "Millennium", "place": "London", "year": 1997 },
+  "authors": [
+    { "id": "greg-egan", "name": "Greg Egan", "nameOriginal": null, "born": 1961, "died": null, "country": "AU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Aurealis Award", "category": "Science Fiction Novel", "year": 1998, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "Listed by sfadb as nominee." },
+    { "award": "Seiun Award", "category": "Foreign Long Fiction", "year": 2006, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "For the Japanese translation." },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 2010, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "For the Spanish translation." },
+    { "award": "Premio Xatafi-Cyberdark", "category": "Foreign Book", "year": 2010, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "Listed by sfadb as nominee." }
+  ],
+  "synopsis": "By 2975 humanity has split into embodied 'fleshers', robotic 'gleisners' and 'citizens', software minds living in virtual polises. In Konishi polis a mind is born without parents: Yatima, who grows up in days and studies the Truth Mines of mathematics. In 2996 the gleisner astronomer Karpal finds that a neutron-star binary in Lacerta will collide within days instead of millions of years; Yatima and Inoshiro go to Earth to warn the fleshers, few of whom believe them, and the gamma-ray burst strips the ozone and starts a mass extinction. They save a few, among them Orlando Venetti. To learn why physics failed to predict the disaster, the polis Carter-Zimmerman sends a thousand clones of itself to the stars. On Orpheus they find 'Wang's carpets', living tiles that compute an inner universe; elsewhere they find traces of the vanished Transmuters, who warn of a coming catastrophe for the galaxy. Following them, Yatima and Orlando's son Paolo pass through universe after universe of higher dimensions, far from Earth in space and time, and find that the Transmuters are long gone. Paolo, his possibilities exhausted, chooses to end his life; Yatima stays on, returning to the exploration of mathematics.",
+  "readings": "The SFE describes a far-future disaster that destroys the minority of humanity still 'embodied in flesh upon Earth', after which uploaded and AI survivors explore higher dimensions and 'their associated Mathematics'; it counts Egan, with Ted Chiang, among sf's 'most rigorous and challenging' speculators. Wikipedia says the novel 'focuses in large part on the nature of life and intelligence in a post-human context'. Alan Jacobs (The New Atlantis, 2017) finds in Paolo's final choice the premise that 'the value of life depends wholly on novelty', and argues that the book does not despise the body: 'This is not Gnosticism; it is Stoicism.' The attitude is enthusiastic and serene: posthuman minds, cosmic knowledge and mathematics are celebrated, and even death is accepted as completion.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Egan, Greg\"", "url": "https://sf-encyclopedia.com/entry/egan_greg" },
+    { "label": "Wikipedia (en), \"Diaspora (novel)\"", "url": "https://en.wikipedia.org/wiki/Diaspora_(novel)" },
+    { "label": "Alan Jacobs, \"fleshers and stoics\", Text Patterns, The New Atlantis (10 May 2017)", "url": "https://www.thenewatlantis.com/text-patterns/fleshers-and-stoics", "note": "Paolo's decision to die and Yatima's acceptance of it." },
+    { "label": "Wikipedia (de), \"Diaspora (Roman)\"", "url": "https://de.wikipedia.org/wiki/Diaspora_(Roman)", "note": "Fuller plot of the middle chapters (Orpheus, Swift, the macrosphere, the Transmuters)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:DiasporaEgan.jpg",
+    "edition": "Millennium, London, 1997",
+    "isFirstEdition": true,
+    "notes": "Non-free low-resolution image on English Wikipedia, described only as '1st edition' (infobox caption 'First edition'), taken from an AbeBooks listing; publisher, format and artist are not stated on the file page. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Wang's Carpets (Greg Egan, 1995)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "It originated as the short story \"Wang's Carpets\" which originally appeared in the Greg Bear-edited anthology New Legends (Legend, London, 1995). The story appears as a chapter of the novel.",
+      "source": { "label": "Wikipedia (en), \"Diaspora (novel)\"", "url": "https://en.wikipedia.org/wiki/Diaspora_(novel)" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Millennium, London, 1997; the final volume of the loose Subjective Cosmology sequence) and Wikipedia (Millennium, September 1997); the SFE lists the first edition as a hardback, while the Wikipedia infobox says paperback, 376 pages, and gives Australia as the place (the author's country, not the place of publication). Egan's country is AU (born Perth, 1961) although the corpus country of the work is GB. sfadb also lists Locus 1998 (7th place), left out under the rule of places 1 to 5. The ending rests on Alan Jacobs (Paolo's choice to die, Yatima's acceptance) and on fan summaries (TV Tropes, note.com) for Yatima's final turn to mathematics; the 2007 Wikipedia text, which says Yatima dies after Lacerta, appears to be wrong and was not used. Wikipedia's remark that Permutation City and Diaspora 'deal with related issues from other perspectives' is not a stated relation and is not recorded."
+}

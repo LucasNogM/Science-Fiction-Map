@@ -1,0 +1,45 @@
+{
+  "work": "gullivers-travels",
+  "relations": [
+    {
+      "source": "gullivers-travels",
+      "target": "peter-wilkins",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Paltock grafts a Crusoe-style castaway opening onto a Swiftian voyage: the flying people of Graundevolet serve, like the Lilliputians and Brobdingnagians, as a lens on English customs. The Public Domain Review calls Gulliver's Travels the novel's major inspiration; the SFE places Swift's presence in its second half.",
+      "sources": [
+        {
+          "label": "The Public Domain Review, \"The Life and Adventures of Peter Wilkins, a Cornish Man (1750)\"",
+          "url": "https://publicdomainreview.org/collection/the-life-and-adventures-of-peter-wilkins-a-cornish-man-1750/",
+          "note": "'But the major inspiration for this 1750 iteration is Gulliver's Travels (1726), with which it shares elements of early sci-fi'; his new friends are a lens on English customs 'as the Lilliputians and Brobdingnagians were for Lemuel Gulliver'."
+        }
+      ]
+    },
+    {
+      "source": "gullivers-travels",
+      "target": "voyage-to-kazohinia",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Szathmári's satire, first titled Gulliver utazása Kazohiniában (Gulliver's Travels in Kazohinia), sends a Gulliver figure on a further voyage that opens, as in the Gulliverian prototype, with a shipwreck and a lone survivor. Wikipedia says it is modelled partly on Swift's book.",
+      "sources": [
+        {
+          "label": "Wikipedia: Voyage to Kazohinia",
+          "url": "https://en.wikipedia.org/wiki/Voyage_to_Kazohinia",
+          "note": "Intro: 'modelled partly on Gulliver's Travels by the Irishman Jonathan Swift'; original 1941 title 'Gulliver utazása Kazohiniában (Gulliver's Travels in Kazohinia)'; Plot: 'As in the Gulliverian prototype, the premise is a shipwreck with a solitary survivor'. The article adds that the society it describes relates more to Brave New World than to Swift."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "SFE: Swift, Jonathan", "url": "https://sf-encyclopedia.com/entry/swift_jonathan" },
+    { "label": "Wikipedia: Gulliver's Travels", "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels" },
+    { "label": "Wikipedia: Voyage to Kazohinia", "url": "https://en.wikipedia.org/wiki/Voyage_to_Kazohinia" },
+    { "label": "Search: Foigny, La Terre australe connue and Swift's Houyhnhnms", "url": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/voyages/imaginary_voyages/index.html" },
+    { "label": "Search: Paltock, Peter Wilkins and Gulliver's Travels", "url": "https://scholarsarchive.byu.edu/rae/vol3/iss1/11" },
+    { "label": "SFE: Paltock, Robert (HTTP 429, not read)", "url": "https://sf-encyclopedia.com/entry/paltock_robert" },
+    { "label": "The Public Domain Review: Peter Wilkins", "url": "https://publicdomainreview.org/collection/the-life-and-adventures-of-peter-wilkins-a-cornish-man-1750/" }
+  ],
+  "notes": "Utopia -> Gulliver's Travels is already recorded in core-search/utopia.json and is not repeated. Foigny's The Southern Land, Known (the-southern-land-known) is called a reputed precursor of Gulliver's Travels by the State Library of New South Wales, but no source read documents that Swift drew on it; worth a check (Houyhnhnms and Foigny's rational hermaphrodites). Search summaries also cite Patrick Mello, Religion in the Age of Enlightenment 3 (2012), on Peter Wilkins as a hybrid of Crusoe and Gulliver, and the SFE Paltock entry (refused with 429) on Swift's presence in its second half. Works outside the index named as drawing on or continuing Gulliver's Travels: H. G. Wells, Mr Blettsworthy on Rampole Island (1928), which the SFE says Swift influenced 'even more directly' than Moreau; Pierre-François Guyot Desfontaines, Le Nouveau Gulliver (1730), a sequel about Gulliver's son; anonymous, Memoirs of the Court of Lilliput (1727); Alexander Pope, Verses on Gulliver's Travels (1727); Isaac Asimov, 'Shah Guido G.' (1951), with a Laputa-like flying island; Robert A. Heinlein, Starman Jones (1953), with a Houyhnhnm-like world; Frigyes Karinthy, Capillaria (1921), a second Gulliver voyage; Jorge Luis Borges, 'Brodie's Report' (1970), which Borges said was inspired by the last voyage and whose narrator calls the people 'Yahoos'; Edgar Brau, El oficio de Gulliver (2014), a fifth voyage."
+}

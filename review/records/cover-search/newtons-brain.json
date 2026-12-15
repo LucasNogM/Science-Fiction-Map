@@ -1,0 +1,23 @@
+{
+  "id": "newtons-brain",
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": null,
+    "imageUrl": "https://kramerius5.nkp.cz/search/api/v5.0/item/uuid:083434c0-102d-11e5-b562-005056827e51/full",
+    "sourcePage": "https://kramerius5.nkp.cz/view/uuid:ef692330-01ed-11e5-9506-005056827e51?page=uuid:083434c0-102d-11e5-b562-005056827e51",
+    "sourceLabel": "Národní knihovna ČR, Kramerius, \"Newtonův mozek: romanetto J. Arbesa\" (J. Otto, [1898]), title page",
+    "edition": "J. Otto, Praha, 1898",
+    "isFirstEdition": false,
+    "credit": null,
+    "license": "public-domain",
+    "notes": "The 1877 first printing is not digitized (Kramerius lists nothing earlier than the [1898] Otto edition, also the one the cs Wikipedia links); imageUrl is the Kramerius API full image of the page tagged TitlePage, and /preview on the same path is a smaller fallback."
+  },
+  "searched": [
+    { "label": "Web search: Arbes \"Newtonův mozek\" 1877 první vydání (no first-edition details)", "url": null },
+    { "label": "Wikipedia (cs), Newtonův mozek (no image; links the 1898 Otto edition in Kramerius)", "url": "https://cs.wikipedia.org/wiki/Newtonův_mozek" },
+    { "label": "Web search: \"Newtonův mozek\" 1877 Lumír / Národní listy (original venue not confirmed)", "url": null },
+    { "label": "Kramerius NKP, API search for Arbes, Newtonův mozek (12 monographs, earliest [1898])", "url": "https://kramerius5.nkp.cz/search/api/v5.0/search?q=dc.title:Newton*%20AND%20dc.creator:Arbes*&fl=PID,dc.title,datum_str,fedora.model,dc.creator&rows=30&wt=json" },
+    { "label": "Kramerius NKP, pages of the [1898] Otto edition (TitlePage, public)", "url": "https://kramerius5.nkp.cz/search/api/v5.0/item/uuid:ef692330-01ed-11e5-9506-005056827e51/children" }
+  ],
+  "notes": null
+}

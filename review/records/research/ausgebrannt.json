@@ -1,0 +1,28 @@
+{
+  "id": "ausgebrannt",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel of about 750 pages by Lübbe, Bergisch Gladbach, in February 2007, as Ausgebrannt.",
+  "firstEdition": { "publisher": "Lübbe", "place": "Bergisch Gladbach", "year": 2007 },
+  "authors": [
+    { "id": "andreas-eschbach", "name": "Andreas Eschbach", "nameOriginal": null, "born": 1959, "died": null, "country": "DE", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Kurd-Laßwitz-Preis", "category": "Novel", "year": 2008, "result": "winner", "source": { "label": "Wikipedia (de), \"Kurd-Laßwitz-Preis\"", "url": "https://de.wikipedia.org/wiki/Kurd-La%C3%9Fwitz-Preis" } },
+    { "award": "Deutscher Science Fiction Preis", "category": "Novel", "year": 2008, "result": "finalist", "source": { "label": "Wikipedia (de), \"Deutscher Science-Fiction-Preis\"", "url": "https://de.wikipedia.org/wiki/Deutscher_Science-Fiction-Preis" }, "note": "Placed fourth; the winner was Frank W. Haubold's Die Schatten des Mars." }
+  ],
+  "synopsis": "Markus Westermann, an ambitious young German in the United States, joins Karl Walter Block, a self-taught Austrian oil prospector who traces oil to bacteria. Their firm strikes oil in South Dakota, but Block's method fails in Saudi Arabia and he vanishes. When Ghawar, the world's largest oil field, runs dry, prices soar, shortages and unrest spread, and American troops occupy Saudi Arabia. Wanted for fraud, Markus learns that Block's finds were faked, barely escapes lynching in an oil-free sect in Idaho, and hears from a dying CIA agent that his late father, killed on the NSA's orders, had built an invention to save the world. With Amy-Lee, whom he marries, he develops it; mass-produced with government help, it eases the energy shortage, though the world economy keeps sliding and society changes fundamentally.",
+  "readings": "An Energy Bulletin report (Resilience.org, 2007) presents it as a Crichton-style techno-thriller built from peak-oil debates, warning that the oil age ends once consumption outruns production and nobody is ready; Eschbach, interviewed, warns against 'individual solutions' and calls for 'MORE community'. Sven Trautwein (Spiegel) found the tension fading in the final two-thirds.",
+  "contentSources": [
+    { "label": "Wikipedia (de), \"Ausgebrannt\"", "url": "https://de.wikipedia.org/wiki/Ausgebrannt" },
+    { "label": "Resilience.org, \"Peak oil thriller hits German best-seller list\" (25 March 2007)", "url": "https://www.resilience.org/stories/2007-03-25/peak-oil-thriller-hits-german-best-seller-list/" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Eschbach, Andreas\"", "url": "https://sf-encyclopedia.com/entry/eschbach_andreas", "note": "Publisher and place only; no discussion of the novel." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE glosses the title as 'Burnt Out' (Resilience: 'Burned Out'), but there is no English translation, so titles.en was not checked and stays absent. The Science Fiction Awards Database lists nothing for this novel; the two German prizes come from the prize lists on German Wikipedia. The corpus screening's Fantlab source also reports the Prix Une Autre Terre (2009) and Prix Bob Morane (2010) for the French translation; not verified here and not recorded. No cover on Wikimedia Commons, and the German article has no infobox image. SFE gave no reading, so the readings come from the Resilience.org report (a fourth page)."
+}

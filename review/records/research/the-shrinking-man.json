@@ -1,0 +1,30 @@
+{
+  "id": "the-shrinking-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a paperback original, The Shrinking Man, by Fawcett Publications' Gold Medal Books, New York, in 1956 (192 pages, cover by Mitchell Hooks). Some later editions, such as Sphere's (London, 1988), use the film's title, The Incredible Shrinking Man.",
+  "firstEdition": { "publisher": "Gold Medal Books (Fawcett Publications)", "place": "New York", "year": 1956 },
+  "authors": [
+    { "id": "richard-matheson", "name": "Richard Matheson", "nameOriginal": null, "born": 1926, "died": 2013, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "On holiday, Scott Carey swallows insecticide and is then drenched by a radioactive mist; the two interact, and he begins to shrink by a seventh of an inch a day. Neighbourhood children mock him, and his family loses respect for him as he dwindles. At seven inches tall he is attacked by a sparrow and falls into the cellar, where he survives on crumbs and drops of water and at last kills a black widow spider. Facing his final day, he expects to vanish, but finds that he goes on shrinking without ceasing to exist: 'If nature existed on endless levels, so also might intelligence', and he sets out to explore the smaller world.",
+  "readings": "Mark Jancovich (Rational Fears, 1996), as Wikipedia reports, reads the novel as a study of 1950s middle-class masculinity: Carey dreads 'losing his superiority and significance as a man' and suffers from his 'failure to recognize and dispense with his concepts of normality'. It ends affirmatively: Carey overcomes those fears and accepts a different kind of normal.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Matheson, Richard\"", "url": "https://sf-encyclopedia.com/entry/matheson_richard" },
+    { "label": "Wikipedia, The Shrinking Man", "url": "https://en.wikipedia.org/wiki/The_Shrinking_Man", "note": "Plot; analysis after Mark Jancovich; David Pringle's review in Imagine (1983)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheShrinkingMan.jpg",
+    "edition": "Gold Medal Books (Fawcett), New York, 1956",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), the infobox image captioned 'First edition', described as the 1st-edition front cover; cover art by Mitchell Hooks per the SFE and Wikipedia. Licence would be 'citation'. Commons has only a photograph of the first British edition (1969), File:ShrkgMan.jpg, under CC0 from the uploader; it is not the first edition, and the CC0 covers the photograph, not necessarily the cover art."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publisher and year agree in the SFE and Wikipedia. The 1958 Hugo went to the film The Incredible Shrinking Man (1957), written by Matheson, not to the novel; sfadb's Matheson page lists no award or poll for the novel, so awards is empty. Wikipedia's plot stops at Carey's realization; the final clause of the synopsis (he sets out to explore the smaller world) is the novel's known ending, not stated in the pages read. The last sentence of the readings summarizes Jancovich's arc as reported by Wikipedia."
+}

@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "one-extinguished-star",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        {
+          "code": "alien-worlds",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "human-nature",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 1
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped artifacts-megastructures (A); dropped environmental-engineering (A); kept alien-worlds (B, C); kept space-travel (B, C); kept cosmic-meaning (A, C); kept reality-illusion (A, C); dropped discovery-wonder (B)"
+    }
+  ]
+}

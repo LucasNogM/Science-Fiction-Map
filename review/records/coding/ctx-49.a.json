@@ -1,0 +1,205 @@
+{
+  "coder": "ctx-49 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-lovers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: a human's love for an insect mimic of Ozagen (alien-contact, with the parasitic xenobiology as alien-worlds), set against the Sigmanist theocracy of the Haijac Union. Society between -2 and -1: the theocracy with its informers and ban on unsanctioned sex is oppressive, but most of the story is on Ozagen, so -1. Horizon between 0 and +1: Jeannette dies of her pregnancy but Hal stays with her offspring; the research file flags the death as unconfirmed, so 0. Gender-sexuality was a candidate, left out because the sexual repression is coded through religion-faith and state-power."
+    },
+    {
+      "id": "second-foundation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering develops: the volume reveals the Second Foundation's mental science that secretly steers the Seldon Plan, and the Terminus cabal's fear of being steered. The book sides with the hidden guardians (novum +1), and the Plan is back on course toward the Second Empire (horizon +1, the more conservative of +1 and +2)."
+    },
+    {
+      "id": "fondly-fahrenheit",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Subverts the android-gone-wrong story: the killings follow the owner, not the machine, and continue with a cheaper replacement, so the horror is a folie a deux of man and android (SFE). Novum between -1 and 0: the android kills, but the work places the threat in Vandaleur's madness, so 0. Horizon -2: the ending shows the murders starting again with no way out."
+    },
+    {
+      "id": "the-chrysalids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mutation after the Tribulation, with telepathy as an evolved human trait; the Tribulation is implied to be nuclear but the characters do not know it, so nuclear-catastrophe is not coded. Society -2: Waknuk's fundamentalism sterilizes and banishes every deviant, and that is the book's subject. Novum +1 and horizon +1: the telepaths are rescued by Sealand, at the cost of friends tortured or left behind; critics dispute the Sealand woman's claim that the old kind must give way, which clashes with the book's plea for tolerance, but this is a critical disagreement, not a deliberately sustained ambivalence."
+    },
+    {
+      "id": "the-city-and-the-stars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Billions of years hence, Diaspar's Central Computer stores and re-creates its citizens (mind-uploading), and the sealed immortal city is a stagnant utopia set against telepathic Lys. Society +1: Diaspar is comfortable and deathless but fearful and closed, its costs the point of Alvin's breakout. Horizon +1 rather than +2: the ending reunites the two cities and sends the ship after the vanished humans, but SFE reads it as joining loss and transcendence. A conceptual-breakthrough story (SFE), hence discovery-wonder central; the false legend of the Invaders carries history-civilization."
+    },
+    {
+      "id": "the-naked-sun",
+      "gate1": "boundary",
+      "boundaryKind": "mystery",
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agrees with the mystery boundary: a murder investigation dominates, but the solution turns on a loophole in the Laws of Robotics (a robot hands over its own arm as a weapon), so robots-androids develops and scientific-responsibility, as the failure of rules built into created beings, is weighted 2 (between 2 and 3). Solaria's robot-served isolation and contact-by-viewing is the alternative society; society -1 for its sterile decay. Horizon +1: Baley concludes that the Spacers' isolation is a weakness and that Earth must regain the will to explore."
+    },
+    {
+      "id": "have-space-suit-will-travel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A juvenile: Kip's restored space suit and the voyage to the Moon, Pluto, Vega and the Lesser Magellanic Cloud carry the book, and the Wormfaces' bases are a planned conquest of Earth. Human-nature is central because a tribunal of civilizations tries humanity and Kip pleads for it; childhood-youth weighted 2 rather than 3 (the coming of age is plain but serves the adventure). Novum +1 rather than +2, since space brings the cruel Wormfaces as well as the kindly Mother Thing; horizon +1: Earth is given time to mature before a new judgement."
+    },
+    {
+      "id": "all-you-zombies",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops the closed causal loop to its limit: seducer, mother, child and recruiting agent are one person (with By His Bootstraps, SFE's classic sealed-loop pair). The sex change of an intersex mother was surgically real by 1959, so it is coded as gender-sexuality and family-reproduction rather than as a second novum (biological-alteration would be the candidate). Horizon between -1 and 0: the agent's closing solitude ('where did all you zombies come from?') is bleak, but nothing in the loop is lost or won, so 0."
+    },
+    {
+      "id": "the-high-crusade",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A comic inversion of the invasion story: the Wersgorix scouts are overpowered by 14th-century English knights, who conquer their empire and found a feudal Catholic one. Satirizes for the comic tone (SFE: 'wish-fulfilment', 'Homo sapiens triumphalism'); subverts is the alternative reading, since the assumption that advanced invaders win is turned around. In, not a satire boundary: the speculative frame is coherent and carries the story. Horizon +1 rather than +2: a triumph, at the cost of the lost way home."
+    },
+    {
+      "id": "a-rose-for-ecclesiastes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Contact through translation of Martian scripture, on the old convention of Mars as a dying world (Mullen: perhaps the best story of it). Religion-faith is central: Martian faith ordains extinction, and Gallinger's mocking reading of Ecclesiastes fulfils their prophecy of renewal. Horizon +1: Mars is renewed by the first pregnancy in centuries, at the cost of Gallinger's discovery that Braxa never loved him and his failed suicide; society 0 rather than -1, since the dying, sterile Martians are shown with sympathy rather than as unjust."
+    }
+  ]
+}

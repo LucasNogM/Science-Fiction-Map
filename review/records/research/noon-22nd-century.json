@@ -1,0 +1,38 @@
+{
+  "id": "noon-22nd-century",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "year",
+        "corpus": 1962,
+        "found": 1961,
+        "source": { "label": "Википедия (ru), \"Полдень, XXII век\"", "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B4%D0%B5%D0%BD%D1%8C,_XXII_%D0%B2%D0%B5%D0%BA", "note": "Ten of the stories appeared together in the magazine Ural, 1961, no. 6, as 'Полдень, XXII век (Главы из научно-фантастической повести «Возвращение»)'; some stories had been printed separately in 1959-1961. The first book, with sixteen stories, is Detgiz 1962, titled 'Возвращение (Полдень, 22-й век)' (SFE agrees on 1962). Reviewer's call: for a fix-up the year is that of the assembled whole, so 1962 can stand with firstPartYear 1959; if the 1961 Ural selection counts as the first appearance of the whole, year becomes 1961, and titles.first would then be the Ural title rather than 'Возвращение'." }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Ten linked stories appeared in the magazine Ural (Sverdlovsk), 1961, no. 6, as 'Полдень, XXII век (Главы из научно-фантастической повести «Возвращение»)'. The first book, with sixteen stories in five chapters, was published by Detgiz, Moscow, in 1962 under the title the editors insisted on, 'Возвращение (Полдень, 22-й век)'; the authors reworked it into the canonical twenty-story text, 'Полдень, XXII век (Возвращение)', for Detskaya Literatura in 1967.",
+  "firstEdition": { "publisher": "Detgiz", "place": "Moscow", "year": 1962 },
+  "authors": [
+    { "id": "arkady-strugatsky", "name": "Arkady Strugatsky", "nameOriginal": "Аркадий Натанович Стругацкий", "born": 1925, "died": 1991, "country": "RU", "gender": "man" },
+    { "id": "boris-strugatsky", "name": "Boris Strugatsky", "nameOriginal": "Борис Натанович Стругацкий", "born": 1933, "died": 2012, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 2017 the navigator Sergei Kondratiev and the doctor Evgeny Slavin survive a near-light-speed experiment aboard the starship Taimyr that kills the rest of the crew, and reach Earth in 2119: a communist world of plenty and creative work, run by a World Council of doctors and teachers. Relics of the past, they adapt; Slavin becomes a historian and journalist, Kondratiev a whale herder in the Ocean Guard, and he marries. Linked stories follow schoolboys who grow into explorers, space missions, an attempt to record a scientist's mind, a self-building machine that explodes, and an alien shot by mistake. At the end Gorbovsky tells the two a tale of a visitor from the future, then admits he made it up, and Slavin argues that history spirals: humanity began with communism and has returned to it.",
+  "readings": "The Russian Wikipedia reads the book as a utopia of triumphant communism, born of the technological optimism of the early 1960s, whose message is that setbacks are temporary and a better future inevitable; Yulia Chernyakhovskaya sees in it a 'society of cognition' rather than of consumption, an answer to Lem.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Strugatski, Arkady\"", "url": "https://sf-encyclopedia.com/entry/strugatski_arkady", "note": "Detgiz, Moscow, 1962, connected stories; expanded 1967 (Detskaia literatura); English 1978 (Macmillan, trans. Patrick L. McGuire); the hopeful first Noon cycle." },
+    { "label": "Википедия (ru), \"Полдень, XXII век\"", "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B4%D0%B5%D0%BD%D1%8C,_XXII_%D0%B2%D0%B5%D0%BA", "note": "Publication history, structure and plot of the 1967 text, early criticism; read up to the start of the 'Критика' section (page too long to read whole)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F_%D1%80%D0%BE%D0%BC%D0%B0%D0%BD%D0%B0_%D0%B1%D1%80%D0%B0%D1%82%D1%8C%D0%B5%D0%B2_%D0%A1%D1%82%D1%80%D1%83%D0%B3%D0%B0%D1%86%D0%BA%D0%B8%D1%85_%C2%AB%D0%9F%D0%BE%D0%BB%D0%B4%D0%B5%D0%BD%D1%8C,_XXII_%D0%B2%D0%B5%D0%BA%C2%BB.jpg",
+    "edition": "Detskaya Literatura, Moscow, 1967, illustration by Yu. Makarov",
+    "isFirstEdition": false,
+    "notes": "Non-free file hosted locally on the Russian Wikipedia (fair use, source posters.ec), so a 'citation' cover. The file name and description say 'first edition', but the file is dated 1967 and the infobox caption reads 'Обложка издания 1967 года с иллюстрацией Ю. Макарова': it is the first edition of the revised text under the main title, not the 1962 Detgiz first book ('Возвращение'). No artist on the file page; the caption names Makarov. Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE and the Russian Wikipedia (Detgiz 1962, expanded 1967), apart from the 1961 Ural pre-publication recorded as a correction. The SFE counts 22 stories in the 1967 edition, the Russian Wikipedia 20. English title: the SFE prints 'Noon, 22nd Century' (Macmillan 1978). SFADB lists no awards for Arkady Strugatsky. Arkady was born in Batumi (Georgia) but is associated with Russia. Format fix-up: the Russian sources call it a cycle of linked stories that the authors called both roman and povest'."
+}

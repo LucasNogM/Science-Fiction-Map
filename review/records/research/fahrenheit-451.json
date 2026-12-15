@@ -1,0 +1,60 @@
+{
+  "id": "fahrenheit-451",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Ballantine Books, New York, on 19 October 1953, as a paperback (with a simultaneous hardcover) that also contained two short stories, 'The Playground' and 'And the Rock Cried Out'. It expands the novella 'The Fireman' (Galaxy Science Fiction, February 1951); Playboy serialized the novel in three instalments, March to May 1954.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1953 },
+  "authors": [
+    { "id": "ray-bradbury", "name": "Ray Bradbury", "nameOriginal": null, "born": 1920, "died": 2012, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2004, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ray Bradbury", "url": "https://www.sfadb.com/Ray_Bradbury" }, "note": "The 1954 Retro Hugo, for works of 1953, presented in 2004." },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1984, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ray Bradbury", "url": "https://www.sfadb.com/Ray_Bradbury" } },
+    { "award": "Geffen Award", "category": "Translated SF book", "year": 2002, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ray Bradbury", "url": "https://www.sfadb.com/Ray_Bradbury" }, "note": "Israeli award for the Hebrew translation (sfadb category 'sf book')." },
+    { "award": "Commonwealth Club of California Book Awards", "category": "Fiction", "year": 1954, "result": "winner", "source": { "label": "Wikipedia, California Book Awards", "url": "https://en.wikipedia.org/wiki/California_Book_Awards" }, "note": "Medal colour and year in doubt: the California Book Awards table lists Fahrenheit 451 as the 1953 Fiction silver medal (behind Gann's The High and the Mighty, gold), the year column probably being the publication year; the Wikipedia article on the novel says it won the Commonwealth Club of California Gold Medal in 1954." }
+  ],
+  "synopsis": "In a future America where houses are fireproof and firemen burn books, fireman Guy Montag meets his young neighbour Clarisse McClellan, whose questions unsettle him; the same night his wife Mildred overdoses on sleeping pills. Clarisse soon disappears, killed by a car. At a raid an old woman burns herself with her books, and Montag, who has been secretly hoarding books, begins to read them. His captain, Beatty, explains how mass media and the public's taste for inoffensive entertainment led to the burning. Montag turns to Faber, a retired English professor, who guides him through an earpiece. After Montag reads 'Dover Beach' to Mildred's friends, Mildred reports him, and Beatty orders him to burn his own house. Montag turns his flamethrower on Beatty and kills him, destroys the Mechanical Hound sent after him and escapes down the river while a televised manhunt goes on. In the countryside he joins exiles who each memorize a book to preserve it. Enemy bombers destroy the city in a nuclear war; Montag and the exiles survive and set out for the ruins to rebuild civilization with the books they carry in memory.",
+  "readings": "The SFE places the novel at the head of Bradbury's few novels and reads it as a dystopia in which ideas are held 'dangerous both to individuals and to society', following the hero's 'painful spiritual growth' from book-burner to memorizer of books; it notes how cars and speed are cast as nightmarish. Criticism summarized by Wikipedia reads it as a warning about state censorship written in the McCarthy era, and as a study of conformity and of control through television and mass media; Bradbury later said it is about television squeezing out reading and blamed the public rather than the state, as Beatty says censorship 'didn't come from the Government down'. August Derleth called it 'savage and shockingly prophetic'. The attitude is alarmed about mass culture and censorship, with a hopeful ending in which memorized books outlive the war.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bradbury, Ray\"", "url": "https://sf-encyclopedia.com/entry/bradbury_ray" },
+    { "label": "Wikipedia, Fahrenheit 451", "url": "https://en.wikipedia.org/wiki/Fahrenheit_451" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Fahrenheit_451_1st_ed_cover.jpg",
+    "edition": "Ballantine Books, New York, 1953 (clothbound hardcover issued alongside the paperback first edition)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file hosted on English Wikipedia, so the licence would be 'citation'; no first-edition cover found on Commons (a Commons search shows only foreign editions). The file page does not name the artist; the article's infobox credits the jacket art to Joseph Mugnaini."
+  },
+  "relationLeads": [
+    {
+      "work": "The Pedestrian (Ray Bradbury, 1951)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "For many years, he tended to single out \"The Pedestrian\" in interviews and lectures as sort of a proto-Fahrenheit 451.",
+      "source": { "label": "Wikipedia, Fahrenheit 451", "url": "https://en.wikipedia.org/wiki/Fahrenheit_451" }
+    },
+    {
+      "work": "Bright Phoenix (Ray Bradbury, 1963)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Bradbury expanded the book-burning premise of \"Bright Phoenix\" and the totalitarian future of \"The Pedestrian\" into \"The Fireman\", a novella published in the February 1951 issue of Galaxy Science Fiction.",
+      "source": { "label": "Wikipedia, Fahrenheit 451", "url": "https://en.wikipedia.org/wiki/Fahrenheit_451", "note": "The story was written in 1947-1948 but published only in 1963, so it is earlier in composition, not in print." }
+    },
+    {
+      "work": "A Sound of Different Drummers (Robert Alan Aurthur, 1957)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The play combined plot ideas from Fahrenheit 451 and Nineteen Eighty-Four.",
+      "source": { "label": "Wikipedia, Fahrenheit 451", "url": "https://en.wikipedia.org/wiki/Fahrenheit_451", "note": "A Playhouse 90 television play (CBS, 1957); Bradbury sued and prevailed on appeal. Not a literary work." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Ballantine, New York, 1953; 'The Fireman', Galaxy, February 1951) and Wikipedia (19 October 1953). The novella 'The Fireman' (1951) is an earlier, shorter version; under the protocol's expansion rule the 1953 novel is the work. Awards left out: the 1954 American Academy (National Institute) of Arts and Letters Award in Literature, which Wikipedia's lead attaches to the novel but which was a grant to Bradbury himself; and a Grammy nomination for the 1976 audiobook, which belongs to the recording. The Commonwealth Club medal needs a reviewer's check (silver in 1953 per one Wikipedia table, gold in 1954 per another article). The Locus all-time poll places (40, 29, 10) are outside places 1 to 5."
+}

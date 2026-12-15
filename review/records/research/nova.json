@@ -1,0 +1,59 @@
+{
+  "id": "nova",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel by Doubleday, Garden City, New York, in 1968, with a cover by Russell FitzGerald; it was not serialized, John W. Campbell having declined it for Analog. A text-corrected edition followed in 1969.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1968 },
+  "authors": [
+    { "id": "samuel-r-delany", "name": "Samuel R. Delany", "nameOriginal": null, "born": 1942, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Hugo Award",
+      "category": "Best Novel",
+      "year": 1969,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Samuel R. Delany\"", "url": "https://www.sfadb.com/Samuel_R_Delany" }
+    }
+  ],
+  "synopsis": "In 3172 the interstellar economy runs on Illyrion, a rare superheavy element, and the Pleiades Federation, led by the Von Ray family, is locked in rivalry with Earth's Red-shift company, ruled by Prince Red and his sister Ruby. Lorq Von Ray, scarred in the face by Prince after courting Ruby, sets out to fly his ship, the Roc, into a star at the moment it goes nova and scoop up seven tons of Illyrion, enough to ruin the Reds and shift power to the Outer Colonies. He recruits a ragged crew of cyborg-socketed workers, among them the Mouse, a young Romani musician who plays the sensory syrynx, and Katin, a bookish Lunar would-be novelist; a tarot reader guides the quest. Flashbacks trace the feud from childhood. Prince and Ruby pursue and attack them across several worlds and are badly hurt. At the nova Lorq boards their ship and kills Prince, and Ruby dies too; he then dives into the exploding star and gathers the Illyrion, but its light burns out his senses. The Mouse and Katin leave the ship, and Katin decides his novel will tell the Roc's last voyage; the book breaks off mid-sentence.",
+  "readings": "The SFE calls Nova an 'ebulliently inventive space opera/quest' that combines 'the Prometheus story and the Grail story': the fire from heaven, the heart of the Grail, lies at the heart of an exploding star; its hero is Delany's recurrent criminal, outcast and artist, and, as in other Delany novels, its varied cultures make morality seem 'relative, pluralistic'. Critics cited by Wikipedia read it as myth and tarot reworked as space opera. On its technology, Charles Nilon argues technology does not by itself determine culture or identity, and that tarot and superstition meet needs machines cannot; Lysa M. Rivera reads it as postcolonial science fiction about labour; Sandra Y. Govan stresses race; Peter S. Alterman holds that Katin's planned novel is Nova itself. Judith Merril found it 'more of a fascinating exercise than a satisfying achievement'; M. John Harrison thought it 'bedded in the genre's most stifling traditions'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Delany, Samuel R\"", "url": "https://sf-encyclopedia.com/entry/delany_samuel_r" },
+    { "label": "Wikipedia, Nova (novel)", "url": "https://en.wikipedia.org/wiki/Nova_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Nova(1stEd).jpg",
+    "edition": "Doubleday, Garden City, New York, 1968 (first edition hardcover; cover art by Russell FitzGerald)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. No Nova cover found on Wikimedia Commons. The artist credit comes from the Wikipedia infobox and the SFE checklist ('Russell Fitzgerald'); the file page itself names no artist."
+  },
+  "relationLeads": [
+    {
+      "work": "The Stars My Destination (Alfred Bester, 1956)",
+      "corpusId": "the-stars-my-destination",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Nova has been described as the stylistic bridge between Alfred Bester's The Stars My Destination and Gibson's Neuromancer.",
+      "source": { "label": "Wikipedia, Nova (novel)", "url": "https://en.wikipedia.org/wiki/Nova_(novel)", "note": "The article is tagged for possible original research and missing citations." }
+    },
+    {
+      "work": "Neuromancer (William Gibson, 1984)",
+      "corpusId": "neuromancer",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Neuromancer includes allusions to Nova.",
+      "source": {
+        "label": "Wikipedia, Nova (novel)",
+        "url": "https://en.wikipedia.org/wiki/Nova_(novel)",
+        "note": "Same section: 'William Gibson has said he was influenced by Delany'; 'The character Peter Riviera resembles the Mouse in that he also has holographic projection powers'; 'Nova is considered one of the major forerunners of the cyberpunk movement.'"
+      }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE and Wikipedia (Doubleday, 1968; no magazine serialization). The only award is the 1969 Hugo nomination; Locus did not yet exist and sfadb lists no other entry for the book. Pringle's 100 Best list is a citation, not an award. Synopsis detail on the mid-book clash with Prince and Ruby is kept general, as summaries differ on who wields the syrynx there. Delany is living as far as the sources show (died null)."
+}

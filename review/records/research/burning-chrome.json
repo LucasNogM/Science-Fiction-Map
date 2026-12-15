@@ -1,0 +1,45 @@
+{
+  "id": "burning-chrome",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Omni (New York), July 1982, under the title 'Burning Chrome'; Gibson had read it aloud at a Denver convention in autumn 1981. It became the title story of his collection Burning Chrome (Arbor House, 1986).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "william-gibson", "name": "William Gibson", "nameOriginal": null, "born": 1948, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novelette", "year": 1983, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novelette", "year": 1983, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" }, "note": "Reader poll without a shortlist; placed 3rd." }
+  ],
+  "synopsis": "The narrator, Automatic Jack, a hardware specialist, works with Bobby Quine, a console cowboy whose luck in cyberspace is said to be running out until he meets Rikki in a hackers' bar. Jack buys from the Finn, a New York fence, a stolen program he recognizes as a Russian military icebreaker, able to cut through any matrix security. Bobby chooses the target: Chrome, a mob-connected woman who runs the House of Blue Lights, a brothel of 'meat puppets'. Jack fears her, but the icebreaker makes the run possible, and after six weeks of preparation they burn through Chrome's black ice and drain her accounts. Then Miles, the streetfighter Jack hired to watch Rikki, calls: he has lost her inside the House of Blue Lights, now in chaos. Jack realizes that Rikki, whom Bobby claims to love but treats only as his luck, has been working there to pay for Zeiss Ikon eyes like those of her favourite simstim star. Rikki leaves for Hollywood; Jack, who loves her, changes her ticket to first class to Chiba City. He never sees her again, and her return ticket goes unused.",
+  "readings": "SFE places the story among Gibson's early tales set 'in the Neuromancer universe', and so 'early examples of what would soon become known as Cyberpunk', and dates his cyberspace, 'a worldwide computer matrix' experienced as a virtual-reality labyrinth crowded with avatars, to this phase. Wikipedia, citing Jeff Prucher's Brave New Words (2007), credits it with the first use of 'cyberspace' as a 'consensual hallucination', and, after David Wills (Prosthesis, 1995), calls it a conceptual prototype of the Sprawl trilogy; its line 'the street finds its own uses for things' became a motto for unforeseen uses of technology. Oliver Tearle (Interesting Literature) reads it as being 'about the tension between the real world and the world of the virtual', linking the hacker's thrill to his use of women and noting that Gibson popularised rather than coined the word. Its outlook is noir and ambivalent, neither celebrating nor condemning the net.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gibson, William\"", "url": "https://sf-encyclopedia.com/entry/gibson_william" },
+    { "label": "Wikipedia (en), \"Burning Chrome\"", "url": "https://en.wikipedia.org/wiki/Burning_Chrome", "note": "Plot, characters, Omni July 1982, Prucher on 'cyberspace', Wills on the Sprawl prototype." },
+    { "label": "Oliver Tearle, \"A Summary and Analysis of William Gibson's 'Burning Chrome'\", Interesting Literature (2023)", "url": "https://interestingliterature.com/2023/06/william-gibson-burning-chrome-summary-analysis" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Neuromancer (William Gibson, 1984)",
+      "corpusId": "neuromancer",
+      "type": "influence",
+      "direction": "later",
+      "quote": "The story was one of Gibson's first Sprawl-set works and functioned as a conceptual prototype for Gibson's Sprawl trilogy of novels.",
+      "source": { "label": "Wikipedia (en), \"Burning Chrome\", citing David Wills, Prosthesis (1995), p. 83", "url": "https://en.wikipedia.org/wiki/Burning_Chrome", "note": "The article adds: 'Bobby Quine is mentioned in Neuromancer as one of the mentors of the protagonist.' The quote is the fetched paraphrase of the article's sentence; check its exact wording." }
+    },
+    {
+      "work": "Count Zero (William Gibson, 1986)",
+      "corpusId": "count-zero",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The events of the story are referenced in Count Zero, the second entry of the Sprawl trilogy.",
+      "source": { "label": "Wikipedia (en), \"Burning Chrome\"", "url": "https://en.wikipedia.org/wiki/Burning_Chrome", "note": "A reference to the story's events within a shared setting; 'continuation' is a loose fit and may be better dropped." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Omni, July 1982, agrees in SFE, sfadb and Wikipedia. The story is a novelette (Nebula category), within the corpus 'short-story' format. The 1983 Locus poll placed it 17th, not recorded; the SF Chronicle Readers Poll placed it 3rd and is recorded as finalist. The 1986 collection of the same title (corpus id burning-chrome-1986) has its own awards (Locus collection 2nd, 1987), not recorded here. Author country: SFE calls Gibson 'US-born' and says he has lived in Canada since 1968 (Vancouver since 1972); CA is chosen as the country he is chiefly associated with, but US is defensible and should match whatever the Neuromancer record uses. No Omni July 1982 cover found on Wikimedia Commons, and the Wikipedia article has no infobox image."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "white-queen",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by Victor Gollancz, London, in 1991, with a cover by Adrian Chesterman; the US edition followed from Tor, New York, in June 1993. It extends Jones's story \"Forward Echoes\" (Interzone, late 1990), which tells the Aleutians' first contact in an African country.",
+  "firstEdition": { "publisher": "Victor Gollancz", "place": "London", "year": 1991 },
+  "authors": [
+    { "id": "gwyneth-jones", "name": "Gwyneth Jones", "nameOriginal": null, "born": 1952, "died": null, "country": "GB", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "James Tiptree Jr. Award", "category": "Award", "year": 1992, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gwyneth Jones", "url": "https://www.sfadb.com/Gwyneth_Jones" }, "note": "Shared with Eleanor Arnason's A Woman of the Iron People; the award (now the Otherwise Award) for works of 1991." },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1992, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gwyneth Jones", "url": "https://www.sfadb.com/Gwyneth_Jones" } }
+  ],
+  "synopsis": "In 2038, on an Earth battered by the sinking of Japan, plague and political upheaval, humanoid aliens land quietly in West Africa, Alaska and Southeast Asia. Johnny Guglioli, an American engineer-journalist exiled in the African state of Asabaland as a carrier of QV, a 'petrovirus' that destroys the living clay of computers, befriends the alien Clavel, whom he first takes for a woman. Braemar Wilson, a British television journalist, seduces Johnny to reach Clavel; she secretly leads White Queen, an underground movement against the visitors. The aliens, nicknamed Aleutians, present themselves to a women's affairs conference that they mistake for a world government. When a White Queen agent dies trying to take alien tissue, machines fail across the world and war is narrowly avoided. Clavel's sexual approach, which the alien means as love, is rape to Johnny, who joins White Queen. Through an untested instantaneous-transit device invented by the physicist Peenemünde Buonarotti, Johnny and Braemar reach the Aleutians' multigenerational starship and are captured. Johnny is tried and executed; Braemar later dies of cancer. Clavel, marked by Johnny's death, begins to understand the harm done to him: contact has failed, but neither side is unchanged.",
+  "readings": "The SFE reads the Aleutian trilogy as staging First Contact as an alien incursion into a run-down, cyberpunk-styled Earth, and as a 'sharply meditative (though plot-heavy) analysis of Gender issues', most interesting in its examination of the aliens' biology and mores. Fiona Kelleghan (Contemporary Novelists) takes the human-alien relation as 'a metaphor for the relationship between men and women', and Jones herself called the trilogy 'a sort of parallel version of the European invasion of Africa'. Ian Sales (Vector, 1992) calls White Queen 'an intensely political novel' and stresses that the Aleutians 'are not humans in rubber suits'. Reviewers stress the mutual misreading of both species. The attitude is sceptical and dark rather than alarmist: first contact is colonial encounter and failed communication, with only a narrow opening for understanding.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Jones, Gwyneth\"", "url": "https://sf-encyclopedia.com/entry/jones_gwyneth" },
+    { "label": "Encyclopedia.com, \"Jones, Gwyneth A.\" (Contemporary Authors; Fiona Kelleghan, Contemporary Novelists)", "url": "https://www.encyclopedia.com/people/literature-and-arts/english-literature-20th-cent-present-biographies/gwyneth-jones", "note": "Plot to the final showdown; gender metaphor; Jones's Spike interview on the trilogy as a parallel of the European invasion of Africa." },
+    { "label": "Ian Sales, review of White Queen, Vector 168 (August/September 1992), reprinted at SF Mistressworks", "url": "https://sfmistressworks.wordpress.com/2012/03/20/white-queen-gwyneth-jones/" },
+    { "label": "R. Bharat, \"White Queen - Gwyneth Jones\" (Substack review)", "url": "https://rbharat.substack.com/p/white-queen-gwyneth-jones", "note": "Only source found for the ending." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Forward Echoes (Gwyneth Jones, 1990)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "'Forward Echoes' is about the first contact with the Aleutians in an African country. White Queen is an extension of it",
+      "source": { "label": "Ian Sales, \"Reading diary, #53\" (26 August 2017)", "url": "https://iansales.com/2017/08/26/reading-diary-53/" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Gollancz, London, 1991, cover by Adrian Chesterman) and Contemporary Authors via encyclopedia.com (Gollancz 1991, Tor 1993); Kirkus Reviews (https://www.kirkusreviews.com/book-reviews/gwyneth-jones/white-queen/) dates the Tor edition 1 June 1993 and confirms the plot up to the showdown aboard the starship. The Tiptree win and Clarke shortlist are on sfadb, both dated 1992. The ending (Johnny's trial and execution, Braemar's death from cancer) rests on a single blog review and could not be checked against a second source; Ian Sales speaks only of Johnny's 'Christ-like redemption'. The hero's surname is spelled Guglioli (Kirkus, Contemporary Novelists, Nicoll), Guglio (publisher copy) and Guglioni (Sales). Cover: no file on Wikimedia Commons; the English Wikipedia title 'White Queen (novel)' redirects to the author's article, which has no cover, so coverCandidate is null. Booklist's description of the trilogy as 'a dark blend of Aldous Huxley and Joanna Russ' is a comparison, not a stated relation, and is left out of relationLeads."
+}

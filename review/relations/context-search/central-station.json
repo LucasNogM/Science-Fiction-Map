@@ -1,0 +1,57 @@
+{
+  "work": "central-station",
+  "relations": [
+    {
+      "source": "city",
+      "target": "central-station",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Central Station takes City's form: a fix-up novel assembled from linked short stories spanning a community and its robots. Tidhar calls Simak's City 'one of the obvious inspirations for Central Station' (Tor.com, 2016).",
+      "sources": [
+        { "label": "Lavie Tidhar, 'Five Classic Science Fiction Stories That Helped Shape Central Station', Tor.com/Reactor, 10 May 2016", "url": "https://reactormag.com/five-classic-science-fiction-stories-that-helped-shape-central-station/", "note": "Names Simak's City, a fix-up, as 'one of the obvious inspirations for Central Station'." },
+        { "label": "English Wikipedia: Lavie Tidhar", "url": "https://en.wikipedia.org/wiki/Lavie_Tidhar", "note": "The story cycle was 'inspired by authors like Cordwainer Smith, C. L. Moore, Clifford D. Simak, Philip K. Dick and Zenna Henderson'." }
+      ]
+    },
+    {
+      "source": "norstrilia",
+      "target": "central-station",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Tidhar sets Central Station within a wider future universe glimpsed in fragments, which he says is inspired by Cordwainer Smith's storytelling method, citing Norstrilia among five works that shaped the novel (Tor.com, 2016).",
+      "sources": [
+        { "label": "Lavie Tidhar, 'Five Classic Science Fiction Stories That Helped Shape Central Station', Tor.com/Reactor, 10 May 2016", "url": "https://reactormag.com/five-classic-science-fiction-stories-that-helped-shape-central-station/", "note": "On Norstrilia: the novel 'takes place within a wider universe, inspired by Smith's storytelling method'." }
+      ]
+    },
+    {
+      "source": "shambleau",
+      "target": "central-station",
+      "type": "homage",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Central Station brings a Shambleau into its cast, in a scene that Tidhar says deliberately echoes Moore's story; he lists 'Shambleau' among five works that shaped the novel (Tor.com, 2016).",
+      "sources": [
+        { "label": "Lavie Tidhar, 'Five Classic Science Fiction Stories That Helped Shape Central Station', Tor.com/Reactor, 10 May 2016", "url": "https://reactormag.com/five-classic-science-fiction-stories-that-helped-shape-central-station/", "note": "A Shambleau appears in Central Station 'in a scene echoing Moore's'." }
+      ]
+    },
+    {
+      "source": "ubik",
+      "target": "central-station",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Tidhar, while saying he dislikes Ubik, credits it with providing 'an additional layer' to Central Station's shifting realities and allegiances, and lists it among five works that shaped the novel (Tor.com, 2016).",
+      "sources": [
+        { "label": "Lavie Tidhar, 'Five Classic Science Fiction Stories That Helped Shape Central Station', Tor.com/Reactor, 10 May 2016", "url": "https://reactormag.com/five-classic-science-fiction-stories-that-helped-shape-central-station/", "note": "'I hate Ubik', yet 'it provides an additional layer to Central Station's ever shifting allegiance'." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "English Wikipedia: Central Station (novel) (no article, HTTP 404)", "url": "https://en.wikipedia.org/wiki/Central_Station_(novel)" },
+    { "label": "English Wikipedia: Lavie Tidhar", "url": "https://en.wikipedia.org/wiki/Lavie_Tidhar" },
+    { "label": "Web search: Five Classic Science Fiction Stories That Helped Shape Central Station", "url": "https://www.google.com/search?q=%22Five+Classic+Science+Fiction+Stories+That+Helped+Shape+Central+Station%22" },
+    { "label": "Tor.com/Reactor: Tidhar, Five Classic Science Fiction Stories That Helped Shape Central Station", "url": "https://reactormag.com/five-classic-science-fiction-stories-that-helped-shape-central-station/" }
+  ],
+  "notes": "Two of Tidhar's five named influences are not in the index and may be gaps: Clifford D. Simak, Project Pope (1981), which he says 'directly influenced' the novel's order of robots on pilgrimage to a Vatican on Mars; and Zenna Henderson, Pilgrimage: The Book of the People (1961), whose influence he 'cannot deny' on the mystery of the children born on the station. Maureen Kincaid Speller's review compares the novel with Bradbury's The Martian Chronicles; that is a reviewer's comparison, not recorded. SFE not consulted (fetch budget used)."
+}

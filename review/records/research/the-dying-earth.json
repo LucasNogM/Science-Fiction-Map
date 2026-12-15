@@ -1,0 +1,67 @@
+{
+  "id": "the-dying-earth",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Hillman Periodicals, New York, in 1950 (about 175 pages), collecting six linked tales that the SFE describes as 'previously unpublished'. Vance's preferred title, Mazirian the Magician, was used for the Vance Integral Edition (2005).",
+  "firstEdition": { "publisher": "Hillman Periodicals", "place": "New York", "year": 1950 },
+  "authors": [
+    { "id": "jack-vance", "name": "Jack Vance", "nameOriginal": null, "born": 1916, "died": 2013, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2001, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Jack Vance", "url": "https://www.sfadb.com/Jack_Vance" }, "note": "The 1951 Retro Hugo, presented in 2001; also listed on sfadb's Retro Hugo Awards 2001 page." }
+  ],
+  "synopsis": "On a far-future Earth under a dim red sun, where magic has replaced forgotten science, six linked tales follow wizards and wanderers. Turjan of Miir, unable to make true humans in his vats, seeks the wizard Pandelume; on the way he meets T'sais, Pandelume's flawed creation, who sees all things as hateful. After stealing an amulet from Prince Kandive for Pandelume, he learns the mathematics beneath magic and creates T'sain, T'sais's twin, whose sight moves T'sais to seek the beauty of Earth. Mazirian the Magician, who has imprisoned Turjan to learn his secret, pursues a mysterious woman into the forest, where he is trapped, while she, T'sain, frees Turjan. T'sais comes to Earth, finds love with Etarr, whose face a witch turned into a demon's, and hunts the witch down with him. The braggart Liane the Wayfarer, sent by the witch Lith to recover a stolen tapestry, falls to Chun the Unavoidable, who takes his eyes. Ulan Dhor goes to the ruined city of Ampridatvir for two tablets of lost lore and learns their true purpose. Last, the endlessly curious Guyal of Sfere journeys to the Museum of Man with Shierl, chosen as a sacrifice to the demon Blikdak; there the demon is overcome, and the book ends on the hope that the Museum's stored knowledge could carry them to younger worlds among the stars.",
+  "readings": "The SFE says the book gave the Dying Earth subgenre its name and 'definitive shape': in six tales set long after science has faded, magic is 'the operating principle' and civilization has become 'an iridescent, hypnotic, deadly maze', which protagonists must read like anthropologists; it is 'clearly based on the work of Clark Ashton Smith', and its 'only real lapse' is a structure too slight to sustain its vision beyond novella length. The SFE's theme entry speaks of the subgenre's 'melancholy mythology'. Erik Davis calls the book 'crepuscular through and through', its irony aimed at the artifice of fantasy itself, and reads Guyal's ending as an escape from a dying planet toward science fiction's promise of a future beyond Earth. Wikipedia notes the characters' 'carefree, nihilistic' references to the sun's approaching death. Its attitude is ironic and elegiac, with a faint hope at the close.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vance, Jack\"", "url": "https://sf-encyclopedia.com/entry/vance_jack" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dying Earth\"", "url": "https://sf-encyclopedia.com/entry/dying_earth" },
+    { "label": "Erik Davis, \"The Dying Earth\", Techgnosis, 12 June 2008", "url": "https://techgnosis.com/the-dying-earth/" },
+    { "label": "Wikipedia, The Dying Earth", "url": "https://en.wikipedia.org/wiki/The_Dying_Earth" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Dying_earth.jpg",
+    "edition": "Hillman Periodicals, New York, 1950 (paperback)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 260 x 383 px), captioned 'Front cover of the first edition' in the article infobox; the file page itself names no edition, and its source is an AbeBooks listing. Not on Commons (no results for the Hillman edition). Artist uncertain: Wikipedia's infobox says the cover is uncredited, while the SFE's bibliography credits cover art to Virgil Finlay. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Zothique and other tales (Clark Ashton Smith, 1930s)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "itself clearly based on the work of Clark Ashton Smith, though Smith was very much less specific…",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Vance, Jack\"", "url": "https://sf-encyclopedia.com/entry/vance_jack", "note": "The source names Smith's work in general, not a title; his Zothique stories (1932 on), set on Earth's last continent, are the likely referent but are not named. A 1951 review in the fanzine Destiny also 'compared Vance to Clark Ashton Smith' (Wikipedia)." }
+    },
+    {
+      "work": "The Book of the New Sun (Gene Wolfe, 1980)",
+      "corpusId": "the-shadow-of-the-torturer",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Gene Wolfe, who amply acknowledged Vance's central influence",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Vance, Jack\"", "url": "https://sf-encyclopedia.com/entry/vance_jack", "note": "The source names the four-volume series (1980-1983), corpus series the-book-of-the-new-sun, whose first volume is the-shadow-of-the-torturer; it credits Vance's influence, in the context of this book's Dying Earth. The SFE 'Dying Earth' entry calls Wolfe 'the most significant inheritor of the tradition'." }
+    },
+    {
+      "work": "Songs of the Dying Earth (George R. R. Martin and Gardner Dozois, eds., 2009)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Many authors homage the Vance sequence (often as Sequels by Other Hands) in Songs of the Dying Earth (anth 2009)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Dying Earth\"", "url": "https://sf-encyclopedia.com/entry/dying_earth", "note": "The homage is to the whole Vance sequence, of which this book is the first." }
+    },
+    {
+      "work": "The Eyes of the Overworld (Jack Vance, 1966)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "It is followed by The Eyes of the Overworld.",
+      "source": { "label": "Wikipedia, The Dying Earth", "url": "https://en.wikipedia.org/wiki/The_Dying_Earth", "note": "Paraphrase of the article's series information, not a verbatim sentence; the SFE lists it first among the later Dying Earth books. A sequel in setting with a new protagonist (Cugel); the corpus gives the-dying-earth no series." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher, format and year agree in the SFE (Hillman Periodicals, New York, 1950, coll of linked stories) and Wikipedia (Hillman, 1950, paperback). Its place in Locus's 1987 all-time fantasy poll (16th) and Pringle's Modern Fantasy list are reference lists, left out of awards; sfadb's 2006 Geffen Award nomination is for the omnibus Tales of the Dying Earth, not this book. Not recorded as leads: Gary Gygax credited the book with D&D's 'Vancian' spell system (a game, not literature); a 1951 review called The Worm Ouroboros and Titus Groan its 'prototypes', a comparison rather than a stated influence. The endings of 'Ulan Dhor' and 'Guyal of Sfere' are summarized from Erik Davis's essay and Wikipedia's character notes, which do not give them in full; a reviewer with the text may sharpen them."
+}

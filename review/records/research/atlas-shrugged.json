@@ -1,0 +1,58 @@
+{
+  "id": "atlas-shrugged",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Random House, New York, on 10 October 1957, in hardcover (1,168 pages, jacket designed by George Salter), with no earlier serial.",
+  "firstEdition": { "publisher": "Random House", "place": "New York", "year": 1957 },
+  "authors": [
+    { "id": "ayn-rand", "name": "Ayn Rand", "nameOriginal": null, "born": 1905, "died": 1982, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "National Book Award", "category": "Fiction", "year": 1958, "result": "finalist", "source": { "label": "National Book Foundation, National Book Awards 1958", "url": "https://www.nationalbook.org/awards-prizes/national-book-awards-1958/" }, "note": "The award went to John Cheever's The Wapshot Chronicle; Wikipedia also records the finalist place." },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1983, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ayn Rand", "url": "https://www.sfadb.com/Ayn_Rand" }, "note": "The first Hall of Fame induction, shared with Heinlein's The Moon Is a Harsh Mistress. A retrospective honour for a single work, not a career award." }
+  ],
+  "synopsis": "In a decaying, undated United States sliding into depression, Dagny Taggart runs the railroad Taggart Transcontinental despite her feckless brother Jim, while the country's most able people disappear one by one. She builds a Colorado line with Rearden Metal, the new alloy of the steel magnate Hank Rearden, who becomes her lover, against a government that smears and then seizes control of the metal; her childhood love, the copper heir Francisco d'Anconia, seems bent on wrecking his own fortune. In an abandoned factory Dagny and Rearden find a motor that draws power from static electricity. As the directives of the bureaucrat Wesley Mouch freeze the economy, Dagny pursues a vanishing scientist and crashes into Galt's Gulch, a hidden Colorado valley screened by a ray, where the motor's inventor, John Galt, leads a strike of 'the men of the mind'. She returns to the outside world, which slides into dictatorship; Rearden joins the strike, and Galt seizes the airwaves for a three-hour speech on reason and self-interest. Arrested and tortured by the state, he is rescued by Dagny and the strikers as the government collapses and the lights of New York go out, and Galt announces that the strikers will return to rebuild the world.",
+  "readings": "The SFE treats it as sf as well as a novel of ideas: inventions such as a new alloy and an engine that could transform travel are stymied by 'looters and socialisers'; Galt, 'Rand's mouthpiece' (Atlas himself), shrugs off a broken civilization; 'Civilization duly crumbles', and he will rebuild America on Objectivist lines as 'a reborn Messiah'. The SFE ranks Anthem as Rand's 'first and better sf novel'. John J. Pierce calls it 'at least a borderline case' of sf and a libertarian work. Rand said its theme was 'the role of man's mind in existence': rational self-interest against a statism that lets the unproductive live off producers. Contemporary critics were hostile, Whittaker Chambers calling it 'remarkably silly' and Granville Hicks 'written out of hate', while John Chamberlain saw a 'profound political parable'. It is dystopian about collectivism and enthusiastic about invention, capital and the individual creator.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Rand, Ayn\"", "url": "https://sf-encyclopedia.com/entry/rand_ayn" },
+    { "label": "Wikipedia, Atlas Shrugged", "url": "https://en.wikipedia.org/wiki/Atlas_Shrugged" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Atlas_Shrugged_(1957_1st_ed)_-_Ayn_Rand.jpg",
+    "edition": "Random House, New York, 1957 (dust jacket designed by George Salter)",
+    "isFirstEdition": true,
+    "notes": "On Commons, public domain in the US (published 1931 to 1977 without a copyright notice on the jacket), 1,995 x 2,882 px, scan from Heritage Auctions; a full-jacket version is also on Commons. Also the infobox image of the English Wikipedia article. License 'public-domain'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Driver (Garet Garrett, 1922)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Justin Raimondo saw parallels with The Driver, a 1922 novel by Garet Garrett, but Chris Sciabarra said he \"could not find any evidence to link Rand to Garrett.\"",
+      "source": { "label": "Wikipedia, Atlas Shrugged", "url": "https://en.wikipedia.org/wiki/Atlas_Shrugged", "note": "A disputed claim, recorded with its rebuttal; the fetch paraphrased Raimondo's half of the sentence. A reviewer may drop it." }
+    },
+    {
+      "work": "Mozart Was a Red (Murray Rothbard, 1960)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "later",
+      "quote": "After splitting with Rand, Murray Rothbard satirized her and the novel in the play Mozart Was a Red.",
+      "source": { "label": "Wikipedia, Atlas Shrugged", "url": "https://en.wikipedia.org/wiki/Atlas_Shrugged", "note": "The fetch's paraphrase of the article's sentence. A satirical play; the year 1960 is not from the source read and should be checked." }
+    },
+    {
+      "work": "Atlas Slugged AGAIN (Ellis Weiner, 2015)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "later",
+      "quote": "Ellis Weiner's 2015 ebook \"Atlas Slugged AGAIN\" is a \"broad\" parody",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Rand, Ayn\"", "url": "https://sf-encyclopedia.com/entry/rand_ayn", "note": "Only 'broad' and the title were returned verbatim; the rest is the fetch's paraphrase." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE (New York: Random House, 1957) and Wikipedia (10 October 1957). Rand was born Alisa Zinovyevna Rosenbaum (SFE: 'Alyssa Zinovievna Rozenbaum') in St Petersburg and became a US citizen in 1931; nameOriginal is left null because she wrote under the Latin-script name, as for other emigre authors in the records. The Prometheus Hall of Fame is a retrospective award to the single work; whether it counts beside contemporary prizes is a reviewer's call. Not recorded as leads: the video game BioShock (2007), 'often read as a reply' to the novel, and the 2011-2014 film trilogy, which are not literary works; and Paul Ryan's and others' political use of the book."
+}

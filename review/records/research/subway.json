@@ -1,0 +1,28 @@
+{
+  "id": "subway",
+  "identity": {
+    "checked": ["authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      { "field": "year", "corpus": 2011, "found": 2010, "source": { "label": "The Encyclopedia of Science Fiction, entry \"Han Song\"", "url": "https://sf-encyclopedia.com/entry/han_song" }, "note": "SFE bibliography: 'Ditie [\"Subway\"] (Shanghai: Shanghai Renmin Chubanshe, 2010) [coll of linked stories: pb]'. The 2011 Chinese Nebula (the screening's ground for 2011) was presented in 2011 for work of the previous year, which fits a 2010 book. The SFE warns that its dates for Han Song mark first officially approved release in China, so some stories may have appeared earlier." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as Ditie (地铁), a paperback collection of linked stories, by Shanghai Renmin Chubanshe (Shanghai People's Publishing House), Shanghai, in 2010 (SFE). Later counted as the first book of Han Song's rail trilogy with 高铁 and 轨道 (zh Wikipedia).",
+  "firstEdition": { "publisher": "Shanghai Renmin Chubanshe", "place": "Shanghai", "year": 2010 },
+  "authors": [
+    { "id": "han-song", "name": "Han Song", "nameOriginal": "韩松", "born": 1965, "died": null, "country": "CN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Chinese Nebula Award (全球华语科幻星云奖)", "category": "Novel", "year": 2011, "result": "finalist", "source": { "label": "Wikipedia (zh), \"全球华语科幻星云奖\"", "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E5%8D%8E%E8%AF%AD%E7%A7%91%E5%B9%BB%E6%98%9F%E4%BA%91%E5%A5%96" }, "note": "Silver award, the runner-up tier below gold, recorded as finalist. Taken from the screening's source, not re-read here; the SFADB page for Han Song lists no award for Ditie, and the SFE and the zh author article do not mention it." }
+  ],
+  "synopsis": "A cycle of linked stories set in the Beijing metro, the underground railway held up in China since the 1970s as a triumph of modernity. Across the stories the metro becomes a Kafkaesque nightmare and a place of ruins and of the future: the system that stood for progress turns into the stage of a futile struggle, as the people of China try in vain to match the economic dynamism of the capitalist West. The pages read give only this premise: they neither summarize the individual stories nor say how the cycle ends, and the synopsis must be completed from a fuller source before coding.",
+  "readings": "The SFE reads Ditie as a Kafkaesque dystopia that recasts the Beijing metro, long a showpiece of modernity, as a site of ruin and futurity where people futilely try to match the West's capitalist dynamism; it places the book in a body of work it calls downbeat or decidedly pessimistic.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Han Song\"", "url": "https://sf-encyclopedia.com/entry/han_song", "note": "Born Chongqing, 28 August 1965; Ditie (Shanghai: Shanghai Renmin Chubanshe, 2010), collection of linked stories; Kafkaesque dystopia of the Beijing metro; Ruins and Futurity." },
+    { "label": "Wikipedia (zh), \"韩松 (作家)\"", "url": "https://zh.wikipedia.org/wiki/%E9%9F%A9%E6%9D%BE_(%E4%BD%9C%E5%AE%B6)", "note": "Birth date, journalist at Xinhua; rail trilogy (地铁, 高铁, 轨道). No details on the book itself." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The year rests on the SFE alone (2010, against the corpus 2011); the zh Wikipedia has no article on the book (404 for 地铁_(小说)) and the author's article gives no date for it. Year left out of identity.checked because of that conflict. The synopsis is thin: none of the three pages read summarizes the stories or gives the ending; it should be completed from a fuller source (the Renditions profile cited by the screening, or a study of the book) before the stance is coded. No cover: the zh author article's only image is a portrait (Han_Song1000x1000.jpg), and no Commons file was found. The SFADB page for Han Song lists three nominations (Hugo 2024, Seiun 2025 and 2026), none for Ditie."
+}

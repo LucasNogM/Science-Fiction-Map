@@ -1,0 +1,85 @@
+{
+  "coder": "ctx-double-4 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-sparrow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alien-worlds for Rakhat's two-species ecology (the Jana'ata breed and prey on the Runa), which drives the massacre; space travel is only the means and is not coded. Society -1 for that predator-prey order; horizon -1 because Sandoz only begins to heal."
+    },
+    {
+      "id": "paradises-lost",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops the generation ship through its middle generations and a religion that makes the voyage itself paradise. Society -1: Bliss erases Earth from the schooling, but the council still works. Novum 0: the work rejects the sealed ship but favours the planet. Horizon +1: only a quarter settle, and Hsing is widowed."
+    },
+    {
+      "id": "spin",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Hypotheticals' membrane and Arch as the main novum; deep-time for billions of outside years and the dying Sun within one lifetime; Mars terraformed in months. The Martian 'fourth stage' longevity treatment is left uncoded (three-code limit). Novum 0: the membrane first threatens, then turns out to protect, and its makers stay inscrutable. Society 0 rather than -1 (cults and panic, not a central injustice)."
+    },
+    {
+      "id": "the-testaments",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops Gilead from inside (the Aunts, the girls' upbringing) and shows its fall; the fertility collapse is inherited background, so it is coded conventional. Horizon +1 rather than +2: Gilead falls, but Becka and Lydia die."
+    }
+  ]
+}

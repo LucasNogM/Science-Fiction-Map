@@ -1,0 +1,75 @@
+{
+  "id": "a-true-story",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": [
+      {
+        "field": "format",
+        "corpus": "short-story",
+        "found": "novella",
+        "source": {
+          "label": "Wikipedia (en), \"A True Story\"",
+          "url": "https://en.wikipedia.org/wiki/A_True_Story",
+          "note": "Lead: 'a long novella or short novel written in the second century AD', citing Margaret Anne Doody (1996). This is a genre label, not a word count: the corpus's Perseus count (11,310 words for Fowler's English translation) puts it under the protocol's 17,500-word threshold, so the corpus value probably stands."
+        }
+      }
+    ]
+  },
+  "venue": "other",
+  "firstPublication": "Written in Greek in the second century CE (no source read gives a firmer date than Lucian's lifetime, c. 125 to after 180) and circulated in manuscript as Alēthē diēgēmata, in two books, among Lucian's works. It was first printed in the Greek editio princeps of Lucian's works, Florence, Laurentius Francisci de Alopa, 1496, edited (probably) by Janus Lascaris; the first English version was Francis Hickes's 'Lucian's True History' (1634), and Alfred J. Church's A Traveller's True Tale (1880) is possibly its first separate publication in English.",
+  "firstEdition": { "publisher": "Laurentius Francisci de Alopa", "place": "Florence", "year": 1496 },
+  "authors": [
+    { "id": "lucian-of-samosata", "name": "Lucian of Samosata", "nameOriginal": "Λουκιανὸς ὁ Σαμοσατεύς", "born": 125, "died": 180, "country": "TR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The narrator opens by warning that everything he will tell is a lie. Sailing west beyond the Pillars of Heracles with fifty companions, he is driven by a storm to an island with a river of wine and vines that are women. A whirlwind lifts the ship to the Moon, where King Endymion, at war with Phaethon of the Sun over the colonisation of the Morning Star, enlists them; the Sun's armies of fantastic hybrid creatures win by walling the Moon off from sunlight, and a peace treaty follows. After describing lunar customs, the travellers return to the sea and are swallowed by a whale some two hundred miles long, inside which they defeat fish-people, then escape by setting it on fire and propping its jaws open. They pass a sea of milk and an island of cheese, reach the Island of the Blessed, where they meet Homer, Pythagoras and the heroes of Troy, see liars such as Herodotus and Ctesias punished, and carry a letter from Odysseus to Calypso. They at last reach a continent on the far side of the ocean; the tale breaks off there with a promise of sequels that never came, which an ancient scholiast called the biggest lie of all.",
+  "readings": "The SFE (John Clute) reads it as an enjoyable, often scatological debunking of the fantastic voyage tales of its day, deflating fantasy and romance, and a text any account of sf's contrarian roots must recognise; Rabelais and Swift found it a bracing model. B. P. Reardon calls it above all a parody of literary 'liars' like Homer and Herodotus. S. C. Fredericks argues that it achieves the cognitive estrangement by which Darko Suvin defines sf and lists its sf themes (space travel, alien life, interplanetary war, colonisation); Greg Grewell finds its sf in a war over territorial and colonisation rights; Swanson places its science in its exposure of false claims in the philosophy of its day; Kingsley Amis credits both its sf and its satire. Its attitude is comic and sceptical: a debunking of credulity, neither alarmed nor enthusiastic about the voyages it invents.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lucian\"", "url": "https://sf-encyclopedia.com/entry/lucian" },
+    { "label": "Wikipedia (en), \"A True Story\"", "url": "https://en.wikipedia.org/wiki/A_True_Story" },
+    { "label": "Wikipedia (en), \"Lucian\"", "url": "https://en.wikipedia.org/wiki/Lucian" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:LucianTrueStoryAndCyranoCoverAmsterdam1787.jpg",
+    "edition": "Amsterdam, 1787 (volume 13 of a collection of imaginary voyages, with Perrot d'Ablancourt's French translation of the True Story, his continuation of it, and Cyrano's États et Empires de la Lune)",
+    "isFirstEdition": false,
+    "notes": "No image of the Greek editio princeps (Florence, 1496) or of any Greek edition of the work was found on Commons. This file, scanned from Gallica and marked public domain, is a French translation and not the original language; the volume is probably Garnier's Voyages imaginaires, songes, visions et romans cabalistiques, but the file page does not name the series or the publisher, and whether the image is the cover or the title page must be checked by eye. Alternatives: File:Harley_MS_5694_Lucian_Pro_Imaginibus_Scholia_by_Arethas_from_the_British_Library.png (a tenth-century Greek codex of Lucian, but the page shows another work); the 1894 William Strang illustrations used in the English Wikipedia infobox (File:William_Strang_spider_battle_in_1894_True_History.svg), which are illustrations, not an edition."
+  },
+  "relationLeads": [
+    {
+      "work": "Of the Wonderful Things Beyond Thule (Antonius Diogenes, 2nd century)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Additionally, they point out that A True Story was written in response to another work that also contained science fictional elements, that is Antonius Diogenes' lost Of the Wonderful Things Beyond Thule, whose protagonist also reached the Moon.",
+      "source": { "label": "Wikipedia (en), \"A True Story\"", "url": "https://en.wikipedia.org/wiki/A_True_Story", "note": "'They' are the SF critics the article cites (Swanson 1976)." }
+    },
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+      "source": { "label": "Wikipedia (en), \"Lucian\"", "url": "https://en.wikipedia.org/wiki/Lucian" }
+    },
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+      "source": { "label": "Wikipedia (en), \"Lucian\"", "url": "https://en.wikipedia.org/wiki/Lucian", "note": "The SFE entry \"Lucian\" agrees without naming the work: 'The tale was influential upon François Rabelais and Jonathan Swift, both of whom clearly found Lucian a bracing model.'" }
+    },
+    {
+      "work": "The Other World: Comical History of the States and Empires of the Moon (Cyrano de Bergerac, 1657)",
+      "corpusId": "the-states-and-empires-of-the-moon",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Lucian's True Story inspired Cyrano de Bergerac, whose writings later served as inspiration for Jules Verne.",
+      "source": { "label": "Wikipedia (en), \"Lucian\"", "url": "https://en.wikipedia.org/wiki/Lucian", "note": "Footnoted to Lionel Casson (1962), p. xvii. The English Wikipedia article on Cyrano's novel states the same ('Inspired by Lucian's proto-science fiction work True History or True Story')." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year: no source read dates the work more closely than the second century CE (Wikipedia) or Lucian's lifetime, c. 125 to after 180 (SFE, Wikipedia 'Lucian'); the corpus year 160 should carry the circa flag. Wikipedia 'Lucian' places nearly all his famous works in his decade in Athens, roughly the 160s to 170s. Author dates are approximate (born c. 125, died after 180); country TR for Samosata (modern Samsat, Adıyaman), whose native tongue was probably Syriac though he wrote in Greek. First edition: the work was first printed inside the Greek editio princeps of Lucian's Opera (Florence, Alopa, 1496), not as a book of its own; this is from a search summary of the Wikipedia list of Greek editiones principes and library catalogue records (Glasgow incunabula, Morgan Library), which call Lascaris only the probable editor. The SFE glosses the title as 'True Histories' and gives no composition date. No awards existed for a work of this period."
+}

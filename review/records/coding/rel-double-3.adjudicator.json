@@ -1,0 +1,163 @@
+{
+  "coder": "rel-double-3 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "o-tragedie-cereasca",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Evidence is thin (the text was not read by anyone; Rodriguez gives only the Venusian witness and the destruction of Earth's people). The extinct sun is coded natural-catastrophe, conventional in the Flammarion/Wells cosmic-collision tradition. nuclear-catastrophe rests on Hobana's passage (intra-atomic power used in war, then renounced by convention), the element criticism singles out; it is backstory, and Hobana's passage may describe another planet's people. Society 0 rather than +1: the 'decent, Positivist' civilisations in Rodriguez refer to Anestin's planets in general, not to this novel."
+    },
+    {
+      "id": "enterprise-stardust",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded as issue 1 only; the criticism (reactionary, fascistoid, expansionist) concerns the series and is reflected only in heroism-leadership as central (a strong man with alien science stands above the Cold War blocs). Society 0 rather than -1: the bloc standoff on the brink of nuclear war is the reader's 1961 world heightened, not a society shown as unjust or decayed. Novum +2: the alien technology is offered as the way to avert nuclear war, with no wariness; the Arkonides' decadence characterises the aliens, not the work's attitude to contact. Horizon +1 rather than +2: the issue ends with the Third Power just founded and its fate open."
+    },
+    {
+      "id": "genocidal-organ",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering covers both the 'grammar of genocide' (language as mind control) and the total identity-based data control of the rich nations; future-war covers the post-9/11 assassination units, privatized military and emotion-adjusted soldiers; the Sarajevo nuke is a backdrop and is not coded. language-communication kept at 2 rather than 3: the grammar is the mechanism, violence and complicity the subject. Society -2 per the dystopian/biopolitical reading (surveilled peace at home bought by engineered genocide abroad); -1 is possible if the comfortable surface of the First World is stressed. Horizon -1 rather than -2: the ending turns genocide on America, but Clavis frames it as taking the burden off the rest of the world."
+    },
+    {
+      "id": "the-coming-race",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "originates" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Vril coded environmental-engineering (an all-purpose energy that lights, powers, controls the weather and destroys; the SFE files it under Power Sources), originates because vril became the archetype taken up by imitators and popular usage; develops would be the cautious alternative given its roots in mesmerism and the odic force. The Vril-ya's divergent evolution is carried by evolution-transcendence rather than a fourth novum (biological-alteration). Society +1: the utopia is admired but its costs (no art or passion, death for intermarriage, extermination of other races) are visible; critics split between utopia (SFE) and satire of democracy, feminism and Darwinism (Wikipedia), which I record here rather than as ambivalent. Novum -1: admiration for vril and the Vril-ya is outweighed by the closing warning that they will supplant humankind; 0 is possible on the admiring reading."
+    },
+    {
+      "id": "the-colour-out-of-space",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Weird boundary agreed: the frame is rational (a meteorite analysed at Miskatonic), the effect is cosmic horror. alien-contact as the encounter with a wholly non-human presence whose awareness cannot be known (Joshi); mode develops, though subverts (Lovecraft's explicit rejection of the all-too-human pulp alien) or originates (the unknowable alien later taken up by Aldiss, King, Annihilation) are both arguable. new-physics for the colour outside the spectrum and the meteorite's impossible matter. otherness kept at 2 so that only one question is central. Horizon -1: the threat is local and a fragment remains in the well, not a fatal outcome for humanity."
+    },
+    {
+      "id": "earth-abides",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Pandemic is the precipitating cause, coded as the codebook asks; the novel's substance is the slow fade of civilization over generations. art-culture for the loss of literacy and the university library, childhood-youth for Ish's failed schooling of the children, religion-faith for the young's reverence for the 'Americans' and the hammer. Novum -1 rather than the usual -2 for a catastrophe: Stewart presents the plague and the collapse with elegiac, ecological detachment rather than alarm. Horizon +1: 'requiem and rebirth', culture lost but a simpler humanity and the Earth endure."
+    },
+    {
+      "id": "flowers-for-algernon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded as the 1959 novelette, not the 1966 novel. Mode develops rather than originates: intelligence enhancement predates it (e.g. Brain Wave, 1954), though Keyes gave the rise-and-fall tragedy its canonical form. embodiment central for intellectual disability and how people treat it; scientific-responsibility for Nemur's use of Charlie; alienation for the estrangement the SFE stresses. Horizon -1 rather than -2: Charlie's decline is irreversible, but the story closes on his tenderness and his choice to leave with dignity."
+    },
+    {
+      "id": "the-moon-is-a-harsh-mistress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "consciousness", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alternative-society for Luna's invented order (rational anarchy, line marriage, TANSTAAFL), coded beside space-colonization because both matter. Society +1: the Loonie culture is presented as freer than the reader's, with visible costs (harshness, summary 'spacing', scarcity of women); the Authority's colonial exploitation pulls toward -1 and is carried by colonialism-empire. Novum +1 rather than +2: the colony and Mike are presented favourably, but the Moon is harsh and its resources are being drained. Horizon +1: independence is won, but Prof dies, Mike falls silent and the new government starts making laws."
+    }
+  ]
+}

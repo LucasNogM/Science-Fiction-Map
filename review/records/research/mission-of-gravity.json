@@ -1,0 +1,51 @@
+{
+  "id": "mission-of-gravity",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Astounding Science Fiction, April to July 1953; Clement's essay on designing the planet, 'Whirligig World', appeared in the June 1953 issue. The first book edition (Doubleday, 1954) was cut; the Ballantine edition of 1978 restored the text.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1954 },
+  "authors": [
+    { "id": "hal-clement", "name": "Hal Clement", "nameOriginal": null, "born": 1922, "died": 2003, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "International Fantasy Award", "category": "Fiction", "year": 1955, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Hal Clement", "url": "https://www.sfadb.com/Hal_Clement" }, "note": "sfadb 'nomination'; Wikipedia calls it the runner-up." },
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Hal Clement", "url": "https://www.sfadb.com/Hal_Clement" }, "note": "1954 Retro Hugo, presented in 2004." },
+    { "award": "Ignotus Award", "category": "Foreign novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Hal Clement", "url": "https://www.sfadb.com/Hal_Clement" }, "note": "Spanish award, for the Spanish translation." }
+  ],
+  "synopsis": "Mesklin is a huge, flattened planet that spins in under eighteen minutes, so that its surface gravity runs from about 3g at the equator to some 700g at the poles; its small, centipede-like natives dread even the shortest fall. A human research rocket carrying valuable recorded data is stranded near a pole, where no human can go. Charles Lackland, at the expedition's equatorial base, meets Barlennan, captain of the trading raft Bree, and they strike a bargain: weather warnings and guidance on the dangerous polar voyage in exchange for recovering the data. Linked to the humans by radio, which other natives take for magic, the crew faces storms, strange peoples and terrain where gravity changes everything; captured by a lower-gravity people who use thrown weapons and gliders, they learn how these work, with human help, and escape. At the rocket, Barlennan, tired of the humans' evasions about their science, threatens to withhold it until they agree to a new bargain: the humans will teach the Mesklinites science. Seeing gravity scientifically, the Mesklinites overcome their fear of it and apply aerodynamics to make the Bree fly.",
+  "readings": "The SFE calls it 'one of the best-loved novels in sf', built on an 'intriguingly plausible' world, and sees Barlennan, 'a born engineer, a lover of knowledge', as Clement's most interesting alien and a 'Competent Man in extremis'; its thought-experiment structure became Clement's model, and the real subject of his work is 'the physical Universe itself'. Gary Westfahl (1993) called it 'the first SF novel built on actual observational data involving another possible solar system', and it is often praised as an early model of hard-SF world-building. Anthony Boucher and J. Francis McComas found it 'a splendid specimen of science fiction in the grandest of grand manners', and McComas also called it 'an astonishing new kind of sea yarn'; some critics find the aliens too human. Its outlook is enthusiastic: knowledge overcomes fear, and trade in science between species is the happy ending.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clement, Hal\"", "url": "https://sf-encyclopedia.com/entry/clement_hal" },
+    { "label": "Wikipedia, Mission of Gravity", "url": "https://en.wikipedia.org/wiki/Mission_of_Gravity", "note": "Plot; reception by Boucher and McComas, McComas (New York Times, 1954), Westfahl (1993) and Barron (1979)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:MissionOfGravity(1stEd).jpg",
+    "edition": "Doubleday, Garden City, New York, 1954, cover by Joseph Mugnaini",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Cover of first edition (hardcover)'; a local non-free file (fair use), not on Commons. The artist comes from the Wikipedia infobox; the file page names none. Commons has only a POV-Ray rendering of Mesklin (File:Mesklin 2 1 1 1.png), not a cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Dragon's Egg (Robert L. Forward, 1980)",
+      "corpusId": "dragons-egg",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Bob Forward writes in the tradition of Hal Clement's Mission of Gravity and carries it a giant step (how else?) forward.",
+      "source": { "label": "Penguin Random House, Dragon's Egg by Robert L. Forward (Isaac Asimov's praise)", "url": "https://www.penguinrandomhouse.com/books/54809/dragons-egg-by-robert-l-forward", "note": "A publisher's blurb by Isaac Asimov." }
+    },
+    {
+      "work": "Star Light (Hal Clement, 1970)",
+      "corpusId": "star-light",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "is a direct sequel to the first",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Clement, Hal\"", "url": "https://sf-encyclopedia.com/entry/clement_hal", "note": "Star Light was serialized in Analog, June to September 1970; book, Ballantine, 1971." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Serial dates, the cut Doubleday 1954 edition and the 1978 restoration agree in the SFE and Wikipedia; sfadb gives the three award entries. Clement (Harry Clement Stubbs) died in Boston according to the SFE. Clement later said his polar gravity was miscalculated (about 250g rather than 700g), per Wikipedia. Locus polls of 1987 and 1998 and Pringle's 100 best are reference lists, left out. The Asimov lead rests on a publisher's blurb rather than criticism."
+}

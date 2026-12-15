@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Science Fiction Map · logo options, round 2</title>
+<style>
+  @font-face { font-family: Poppins; font-weight: 400; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/poppins-400.woff"); }
+  @font-face { font-family: Poppins; font-weight: 700; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/poppins-700.woff"); }
+  @font-face { font-family: Barlow; font-weight: 700; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/barlow-semi-condensed-700.woff"); }
+  @font-face { font-family: Literata; font-style: italic; src: url("file:///C:/Users/lucas.n.morais/OneDrive%20-%20Accenture/Documents/Lucas/Pessoal/Projetos/FC/web/src/fonts/literata-400i.woff"); }
+  :root { --ground: #121a23; --ground2: #18212c; --bar: #07090c; --ink: #e8edf2; --ink3: #8d9aa8; --paper: #ece3d0; --accent: #5ec4c0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1920px; background: var(--ground); color: var(--ink); font: 14px/1.4 Poppins, sans-serif; padding: 40px; }
+  header { margin-bottom: 26px; }
+  header h1 { font: 400 26px/1 Poppins; letter-spacing: 0.24em; text-transform: uppercase; }
+  header h1 b { font-weight: 700; }
+  header p { font: 15px/1.5 Poppins; color: var(--ink3); margin-top: 12px; max-width: 1500px; }
+  .cols { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+  .col h2 { font: 700 15px/1 Barlow, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 12px 4px; color: var(--ink3); }
+  .col h2 i { font-style: normal; color: var(--paper); }
+  .tile { background: var(--ground2); border: 1px solid rgba(232, 237, 242, 0.14); border-radius: 8px; overflow: hidden; margin-bottom: 20px; }
+  .lab { padding: 14px 20px 0; }
+  .lab b { font: 700 14px/1 Barlow, sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
+  .lab b i { font-style: normal; color: var(--accent); margin-right: 8px; }
+  .lab p { font-size: 12.5px; color: var(--ink3); margin-top: 5px; min-height: 34px; }
+  .stage { display: grid; grid-template-columns: 108px 1fr; align-items: center; gap: 14px; padding: 14px 18px 16px; }
+  .fav { display: grid; grid-template-columns: auto auto auto; gap: 12px; align-items: end; }
+  .fav figure { display: grid; justify-items: center; gap: 6px; }
+  .fav figcaption { font: 11px/1 Poppins; color: var(--ink3); }
+  canvas.zoom { width: 80px; height: 80px; image-rendering: pixelated; border-radius: 3px; outline: 1px solid rgba(232, 237, 242, 0.14); }
+  .tabs { display: grid; gap: 6px; margin-top: 12px; }
+  .tab { display: flex; align-items: center; gap: 8px; width: 172px; height: 30px; padding: 0 12px; border-radius: 8px 8px 0 0; font: 12px/1 "Segoe UI", sans-serif; }
+  .tab.light { background: #f1f3f4; color: #202124; }
+  .tab.dark { background: #35363a; color: #e8eaed; }
+  .bar { background: var(--bar); height: 50px; display: flex; align-items: center; gap: 12px; padding: 0 20px; }
+  .bar .wm { font: 400 12px/1 Poppins; letter-spacing: 0.3em; text-transform: uppercase; white-space: nowrap; }
+  .bar .wm b { font-weight: 700; }
+  svg { display: block; overflow: visible; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Science fiction <b>map</b> · round 2</h1>
+  <p>Options 07, 09 and 10, a spaceship (17) and a future city (18), three ways each, in paper and ink only. Each has a favicon drawn for its size rather than shrunk: fewer parts, lines of a pixel and a half or more, on a dark rounded tile so that it holds on a light tab and on a dark one. Shown at 32 and 16 px, the 16 px enlarged five times to show its real pixels, and in a browser tab.</p>
+</header>
+<div class="cols" id="cols"></div>
+<script>
+const INK = "#e8edf2", PAPER = "#ece3d0", PAPER2 = "#c9bea6", TEAL = "#5ec4c0", DARK = "#121a23", G2 = "#18212c";
+const r1 = (v) => Math.round(v * 100) / 100;
+const pol = (cx, cy, r, a) => [r1(cx + r * Math.cos(a)), r1(cy + r * Math.sin(a))];
+const star = (cx, cy, R, r, fill, n = 5) => `<polygon points="${Array.from({ length: 2 * n }, (_, i) => pol(cx, cy, i % 2 ? r : R, -Math.PI / 2 + (i * Math.PI) / n).join(",")).join(" ")}" fill="${fill}"/>`;
+const tile = (fill = DARK) => `<rect x="0" y="0" width="16" height="16" rx="3.5" fill="${fill}"/>`;
+
+// A geometric SF: an S of two arcs and an F of straight strokes; scale 1 fits a 16 grid.
+const SF = (k, color, w) => `<g transform="scale(${k})" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 4.9A2.5 2.25 0 1 0 4.6 8A2.5 2.25 0 1 1 2.2 11.1"/><path d="M9.6 12.4V3.6H13.9M9.6 8H12.9"/></g>`;
+
+// A spiral arm: a band along r growing with the angle, narrowing from the core to its tip.
+function spiralArm(cx, cy, r0, rN, w0, rot, turn, squash) {
+  const N = 48, P = [];
+  for (let i = 0; i <= N; i++) {
+    const t = i / N, a = rot + t * turn, r = r0 + (rN - r0) * Math.pow(t, 0.9);
+    P.push([cx + r * Math.cos(a), cy + r * Math.sin(a) * squash, w0 * Math.pow(1 - t, 0.85) + w0 * 0.04]);
+  }
+  const L = [], R = [];
+  P.forEach(([x, y, w], i) => {
+    const [ax, ay] = P[Math.max(0, i - 1)], [bx, by] = P[Math.min(N, i + 1)];
+    const tx = bx - ax, ty = by - ay, n = Math.hypot(tx, ty) || 1;
+    L.push([x - (ty / n) * w / 2, y + (tx / n) * w / 2]);
+    R.push([x + (ty / n) * w / 2, y - (tx / n) * w / 2]);
+  });
+  return `M${[...L, ...R.reverse()].map(([x, y]) => `${r1(x)} ${r1(y)}`).join("L")}Z`;
+}
+// The galaxy's two arms about a bright core, in a box of the given size.
+const arms = (fill, s = 100) => [0, Math.PI].map((rot) => `<path d="${spiralArm(s / 2, s / 2, s * 0.07, s * 0.46, s * 0.13, rot, Math.PI * 1.25, 0.86)}" fill="${fill}"/>`).join("");
+const spiralDots = (n, step, grow) => {
+  let s = "";
+  for (const arm of [0, Math.PI]) for (let i = 0; i < n; i++) {
+    const a = arm + i * step, r = 9 + i * grow;
+    const [x, y] = [50 + r * Math.cos(a), 50 + r * Math.sin(a) * 0.82];
+    s += `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(2.6 + i * 0.22)}" fill="${PAPER}" fill-opacity="${r1(1 - i * 0.05)}"/>`;
+  }
+  return s;
+};
+
+// A rocket standing up in a 100 box: an ogive body, two fins, a porthole and its nozzle.
+const rocket = (fill, dark) => `
+  <path d="M38 50L24 66V80L38 72Z" fill="${fill}"/><path d="M62 50L76 66V80L62 72Z" fill="${fill}"/>
+  <path d="M50 8C63 20 65 42 62 68H38C35 42 37 20 50 8Z" fill="${fill}"/>
+  <circle cx="50" cy="36" r="9" fill="${PAPER2}"/><circle cx="50" cy="36" r="5.6" fill="${dark}"/>
+  <path d="M42 68H58L55 76H45Z" fill="${PAPER2}"/>`;
+// The same rocket drawn for a 16 grid: thick fins, a porthole of two pixels.
+const favRocket = (fill, dark) => `
+  <path d="M5.6 8.4L3.3 11.2V13.4L5.6 12Z" fill="${fill}"/><path d="M10.4 8.4L12.7 11.2V13.4L10.4 12Z" fill="${fill}"/>
+  <path d="M8 1.4C10.4 3.4 10.8 7.4 10.4 11.6H5.6C5.2 7.4 5.6 3.4 8 1.4Z" fill="${fill}"/>
+  <circle cx="8" cy="6.4" r="1.25" fill="${dark}"/><path d="M6.6 11.6H9.4L8 14.6Z" fill="${PAPER2}"/>`;
+
+// A future city's skyline: towers of a few kinds on a base line, a mast on the tallest.
+function skyline(towers, B, k, fill, [mast, mw]) {
+  let s = "";
+  for (const [x0, x1, h0, kind] of towers) {
+    const h = h0 * k, m = (x0 + x1) / 2, w = x1 - x0;
+    const p =
+      kind === "flat" ? [[x0, B], [x0, B - h], [x1, B - h], [x1, B]]
+      : kind === "right" ? [[x0, B], [x0, B - h * 0.78], [x1, B - h], [x1, B]]
+      : kind === "left" ? [[x0, B], [x0, B - h], [x1, B - h * 0.78], [x1, B]]
+      : kind === "step" ? [[x0, B], [x0, B - h * 0.8], [x0 + w * 0.22, B - h * 0.8], [x0 + w * 0.22, B - h], [x1 - w * 0.22, B - h], [x1 - w * 0.22, B - h * 0.8], [x1, B - h * 0.8], [x1, B]]
+      : kind === "taper" ? [[x0, B], [x0, B - h * 0.74], [m - w * 0.18, B - h], [m + w * 0.18, B - h], [x1, B - h * 0.74], [x1, B]]
+      : [[x0, B], [x0, B - h * 0.5], [x0 + w * 0.25, B - h * 0.66], [m - w * 0.07, B - h], [m + w * 0.07, B - h], [x1 - w * 0.25, B - h * 0.66], [x1, B - h * 0.5], [x1, B]];
+    s += `<polygon points="${p.map(([x, y]) => `${r1(x)},${r1(y)}`).join(" ")}" fill="${fill}"/>`;
+    if (kind === "spire") s += `<line x1="${m}" y1="${r1(B - h)}" x2="${m}" y2="${r1(B - h - mast)}" stroke="${fill}" stroke-width="${mw}" stroke-linecap="round"/>`;
+  }
+  return s;
+}
+const CITY = [[14, 21, 14, "flat"], [21, 29, 22, "right"], [29, 36, 32, "step"], [36, 44, 44, "taper"], [44, 56, 62, "spire"], [56, 64, 40, "taper"], [64, 71, 30, "step"], [71, 79, 20, "left"], [79, 86, 12, "flat"]];
+const CITY16 = [[2.6, 4.6, 3, "flat"], [4.6, 6.6, 5.2, "right"], [6.6, 9.4, 9, "spire"], [9.4, 11.4, 5.6, "left"], [11.4, 13.4, 3.2, "flat"]];
+// Towers standing out from a small world, each along its radius; the one marked tapers to a mast.
+function radialCity(cx, cy, R, towers, [mast, mw]) {
+  return towers.map(([deg, h, w, spire]) => {
+    const a = (deg * Math.PI) / 180, u = [Math.cos(a), Math.sin(a)], v = [-Math.sin(a), Math.cos(a)];
+    const at = (r, s) => [r1(cx + u[0] * r + v[0] * s), r1(cy + u[1] * r + v[1] * s)];
+    const rb = R * 0.9, rt = R + h, shoulder = R + h * (spire ? 0.6 : 1), top = spire ? w * 0.16 : w / 2;
+    const pts = [at(rb, -w / 2), at(shoulder, -w / 2), at(rt, -top), at(rt, top), at(shoulder, w / 2), at(rb, w / 2)];
+    let s = `<polygon points="${pts.map((p) => p.join(",")).join(" ")}" fill="${PAPER}"/>`;
+    if (spire) {
+      const [x1, y1] = at(rt, 0), [x2, y2] = at(rt + mast, 0);
+      s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${PAPER}" stroke-width="${mw}" stroke-linecap="round"/>`;
+    }
+    return s;
+  }).join("");
+}
+
+const MAP_PANELS = (f1, f2, f3, stroke = "none", w = 0) => `
+  <polygon points="10,24 37,15 37,79 10,88" fill="${f1}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round"/>
+  <polygon points="37,15 63,24 63,88 37,79" fill="${f2}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round"/>
+  <polygon points="63,24 90,15 90,79 63,88" fill="${f3}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const FAV_PANELS = (f1, f2, f3) => `
+  <polygon points="2,4.6 6,3 6,12.4 2,14" fill="${f1}"/><polygon points="6,3 10,4.6 10,14 6,12.4" fill="${f2}"/><polygon points="10,4.6 14,3 14,12.4 10,14" fill="${f3}"/>`;
+
+const COLS = [
+  ["07", "Folded map", [
+    ["a", "Outline", "The map in paper lines, the route dotted across its folds to a star.",
+      MAP_PANELS(G2, "#202b38", G2, PAPER, 3) + `<path d="M19 72C30 62 40 68 47 54S64 38 74 35" fill="none" stroke="${PAPER}" stroke-width="3.4" stroke-dasharray="0.5 7" stroke-linecap="round"/>` + star(78, 32, 11, 4.6, PAPER),
+      tile() + FAV_PANELS(PAPER, PAPER2, PAPER) + star(12, 7.4, 2.6, 1.1, DARK)],
+    ["b", "Solid", "The folds told by two tones of paper; the route and the star cut out of it.",
+      MAP_PANELS(PAPER, PAPER2, PAPER) + `<path d="M19 72C30 62 40 68 47 54S64 38 74 35" fill="none" stroke="${DARK}" stroke-width="3.6" stroke-dasharray="0.5 7" stroke-linecap="round"/>` + star(78, 32, 11, 4.6, DARK),
+      tile() + FAV_PANELS(PAPER, PAPER2, PAPER) + `<path d="M3.6 11.6L7.6 8.8" stroke="${DARK}" stroke-width="1.3" stroke-linecap="round"/>` + star(12, 6.8, 2.6, 1.1, DARK)],
+    ["c", "Map and star", "The map folded behind a large star: where the speculation leads.",
+      MAP_PANELS(G2, "#202b38", G2, INK, 2.4) + star(56, 46, 30, 12, PAPER),
+      tile() + `<polygon points="2.4,4.8 6,3.4 6,12.2 2.4,13.6" fill="none" stroke="${INK}" stroke-width="1"/>` + star(9.6, 8.2, 6, 2.5, PAPER)],
+  ]],
+  ["09", "Galaxy", [
+    ["a", "Stars", "The works as the stars of two arms, fading from the core.",
+      spiralDots(11, 0.5, 3.1) + `<circle cx="50" cy="50" r="8" fill="${PAPER}"/>`,
+      tile() + `<circle cx="8" cy="8" r="2.4" fill="${PAPER}"/>` + [[11.6, 5.4, 1.2], [13, 9.4, 1.05], [10.6, 12.6, 0.95], [4.4, 10.6, 1.2], [3, 6.6, 1.05], [5.4, 3.4, 0.95]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${PAPER}"/>`).join("")],
+    ["b", "Arms", "Two arms tapering out of a bright core: one stroke for the whole corpus.",
+      arms(PAPER) + `<circle cx="50" cy="50" r="15" fill="${PAPER}" fill-opacity=".25"/><circle cx="50" cy="50" r="9" fill="${PAPER}"/>`,
+      tile() + arms(PAPER, 16) + `<circle cx="8" cy="8" r="2.2" fill="${PAPER}"/>`],
+    ["c", "In a ring", "The arms inside a ring, as a lens or the edge of a map.",
+      `<circle cx="50" cy="50" r="44" fill="none" stroke="${INK}" stroke-width="2.6"/>` + `<g transform="translate(9 9) scale(0.82)">${arms(PAPER)}</g><circle cx="50" cy="50" r="8" fill="${PAPER}"/>`,
+      tile() + `<circle cx="8" cy="8" r="6.6" fill="none" stroke="${INK}" stroke-width="1.1"/><g transform="translate(2.2 2.2) scale(0.725)">${arms(PAPER, 16)}</g><circle cx="8" cy="8" r="1.8" fill="${PAPER}"/>`],
+  ]],
+  ["10", "Monogram", [
+    ["a", "Serif and orbit", "SF in the italic of the page's texts, an orbit in the accent across it.",
+      `<circle cx="50" cy="50" r="42" fill="none" stroke="${INK}" stroke-width="2.6"/><text x="50" y="63" text-anchor="middle" font-family="Literata" font-style="italic" font-size="40" fill="${PAPER}">SF</text><ellipse cx="50" cy="50" rx="50" ry="13" transform="rotate(-24 50 50)" fill="none" stroke="${TEAL}" stroke-width="3"/>`,
+      tile() + SF(1, PAPER, 1.6) + `<ellipse cx="8" cy="8" rx="8.6" ry="2.4" transform="rotate(-24 8 8)" fill="none" stroke="${TEAL}" stroke-width="1"/>`],
+    ["b", "Drawn", "SF drawn as shapes, an S of two arcs and an F of straight lines, crossed by an orbit.",
+      `<g transform="translate(0 0)">${SF(6.25, PAPER, 1.45)}</g><ellipse cx="50" cy="50" rx="52" ry="14" transform="rotate(-20 50 50)" fill="none" stroke="${INK}" stroke-width="2.4" stroke-opacity=".7"/>`,
+      tile() + SF(1, PAPER, 1.7)],
+    ["c", "Disc", "The drawn SF cut out of a paper disc, ringed by an orbit.",
+      `<ellipse cx="50" cy="50" rx="50" ry="15" transform="rotate(-20 50 50)" fill="none" stroke="${INK}" stroke-width="2.4" stroke-opacity=".6"/><circle cx="50" cy="50" r="36" fill="${PAPER}"/><g transform="translate(19 19) scale(0.62)">${SF(6.25, DARK, 1.5)}</g>`,
+      tile(PAPER) + SF(1, DARK, 1.7)],
+  ]],
+  ["17", "Spaceship", [
+    ["a", "Rocket", "A rocket of the pulp covers, climbing: the genre's oldest emblem, in paper.",
+      `<g transform="rotate(40 50 50)">${rocket(PAPER, DARK)}<path d="M45 79Q50 99 55 79" fill="none" stroke="${PAPER}" stroke-width="2.6" stroke-linecap="round"/></g>`,
+      tile() + `<g transform="rotate(40 8 8)">${favRocket(PAPER, DARK)}</g>`],
+    ["b", "On its route", "The rocket at the end of a dotted course, as a route is drawn on a map.",
+      `<path d="M8 90C26 88 40 78 48 62" fill="none" stroke="${PAPER}" stroke-width="3.2" stroke-dasharray="0.5 7" stroke-linecap="round"/><circle cx="8" cy="90" r="3.6" fill="${INK}"/>` +
+      `<g transform="translate(36 -2) scale(0.62) rotate(40 50 50)">${rocket(PAPER, DARK)}</g>`,
+      tile() + `<circle cx="3" cy="13" r="1.1" fill="${PAPER}"/><circle cx="5.6" cy="11.4" r="0.9" fill="${PAPER}"/><g transform="translate(3 -2.4) scale(0.82) rotate(40 8 8)">${favRocket(PAPER, DARK)}</g>`],
+    ["c", "Saucer", "A flying saucer and its beam: the other side of contact.",
+      `<path d="M38 60L24 92H76L62 60Z" fill="${PAPER}" fill-opacity=".18"/><path d="M32 44A18 16 0 0 1 68 44Z" fill="${PAPER2}"/><ellipse cx="50" cy="50" rx="44" ry="12" fill="${PAPER}"/>` +
+      [24, 37, 50, 63, 76].map((x) => `<circle cx="${x}" cy="${x === 50 ? 53 : x === 37 || x === 63 ? 52.5 : 51}" r="2.8" fill="${DARK}"/>`).join(""),
+      tile() + `<path d="M5 7.6A3 2.8 0 0 1 11 7.6Z" fill="${PAPER2}"/><ellipse cx="8" cy="9" rx="6.6" ry="2.3" fill="${PAPER}"/><path d="M6.4 11.6L5.2 14.4H10.8L9.6 11.6Z" fill="${PAPER}" fill-opacity=".35"/>` + [4.6, 8, 11.4].map((x) => `<circle cx="${x}" cy="9.3" r="0.75" fill="${DARK}"/>`).join("")],
+  ]],
+  ["18", "Future city", [
+    ["a", "Under a dome", "A city of spires under a glass dome, its tallest mast through the top.",
+      `<path d="M8 80A42 42 0 0 1 92 80Z" fill="${INK}" fill-opacity=".06"/>` + skyline(CITY, 80, 0.6, PAPER, [9, 1.8]) +
+      `<rect x="4" y="80" width="92" height="3.6" rx="1.6" fill="${PAPER}"/><path d="M8 80A42 42 0 0 1 92 80" fill="none" stroke="${INK}" stroke-width="2.4"/><path d="M20 58A34 34 0 0 1 36 44" fill="none" stroke="${PAPER}" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>`,
+      tile() + skyline(CITY16, 13, 0.75, PAPER, [1.8, 0.9]) + `<rect x="1.8" y="13" width="12.4" height="1.1" rx="0.5" fill="${PAPER}"/><path d="M2 13A6 6 0 0 1 14 13" fill="none" stroke="${INK}" stroke-width="1.1"/>`],
+    ["b", "In a ring", "The skyline on its horizon inside a ring, the central spire breaking through it; a crescent in its sky.",
+      `<defs><clipPath id="cr"><circle cx="50" cy="50" r="38.4"/><rect x="43" y="0" width="14" height="60"/></clipPath></defs>` +
+      `<path d="M${pol(50, 50, 40, (-78 * Math.PI) / 180).join(" ")}A40 40 0 1 1 ${pol(50, 50, 40, (-102 * Math.PI) / 180).join(" ")}" fill="none" stroke="${INK}" stroke-width="3.2" stroke-linecap="round"/>` +
+      `<circle cx="28" cy="31" r="6.4" fill="${PAPER}"/><circle cx="31.4" cy="28.6" r="5.8" fill="${G2}"/>` +
+      `<g clip-path="url(#cr)">${skyline(CITY, 72, 1, PAPER, [8, 1.8])}</g><path d="M16.6 72H83.4" stroke="${PAPER}" stroke-width="3" stroke-linecap="round"/>`,
+      tile() + `<path d="M${pol(8, 8, 6.4, (-74 * Math.PI) / 180).join(" ")}A6.4 6.4 0 1 1 ${pol(8, 8, 6.4, (-106 * Math.PI) / 180).join(" ")}" fill="none" stroke="${INK}" stroke-width="1.1" stroke-linecap="round"/>` +
+      skyline(CITY16, 11.6, 0.95, PAPER, [1.6, 0.8]) + `<path d="M2.8 11.6H13.2" stroke="${PAPER}" stroke-width="0.9" stroke-linecap="round"/>`],
+    ["c", "On a small world", "Towers rising from the curve of a small planet: a whole civilisation on one world.",
+      radialCity(50, 70, 22, [[-150, 9, 6], [-132, 15, 7], [-114, 22, 7], [-90, 34, 8, 1], [-66, 20, 7], [-48, 13, 6], [-30, 8, 6]], [7, 1.6]) +
+      `<circle cx="50" cy="70" r="22" fill="${G2}" stroke="${INK}" stroke-width="2.4"/><path d="M36 76A15 15 0 0 0 50 85" fill="none" stroke="${INK}" stroke-opacity=".35" stroke-width="1.8" stroke-linecap="round"/>`,
+      tile() + radialCity(8, 11, 4.2, [[-150, 2.2, 1.6], [-120, 3.4, 1.7], [-90, 6, 2, 1], [-60, 3.4, 1.7], [-30, 2.2, 1.6]], [1.2, 0.7]) + `<circle cx="8" cy="11" r="4.2" fill="${G2}" stroke="${INK}" stroke-width="1"/>`],
+  ]],
+];
+
+const svg = (inner, size, box = 100) => `<svg width="${size}" height="${size}" viewBox="0 0 ${box} ${box}">${inner}</svg>`;
+const host = document.getElementById("cols");
+const pending = [];
+COLS.forEach(([n, name, variants]) => {
+  const col = document.createElement("div");
+  col.className = "col";
+  col.innerHTML = `<h2><i>${n}</i> ${name}</h2>`;
+  variants.forEach(([v, vname, why, big, fav]) => {
+    const id = `z${n}${v}`;
+    col.insertAdjacentHTML("beforeend", `
+      <div class="tile">
+        <div class="lab"><b><i>${n}${v}</i>${vname}</b><p>${why}</p></div>
+        <div class="stage">
+          ${svg(big, 108)}
+          <div>
+            <div class="fav">
+              <figure>${svg(fav, 32, 16)}<figcaption>32 px</figcaption></figure>
+              <figure>${svg(fav, 16, 16)}<figcaption>16 px</figcaption></figure>
+              <figure><canvas class="zoom" id="${id}" width="16" height="16"></canvas><figcaption>16 px, ×5</figcaption></figure>
+            </div>
+            <div class="tabs">
+              <div class="tab light">${svg(fav, 16, 16)}Science Fiction Map</div>
+              <div class="tab dark">${svg(fav, 16, 16)}Science Fiction Map</div>
+            </div>
+          </div>
+        </div>
+        <div class="bar">${svg(big, 28)}<span class="wm">Science fiction <b>map</b></span></div>
+      </div>`);
+    // The 16 px favicon drawn as the browser draws it, then shown six times larger.
+    pending.push(new Promise((done) => {
+      const img = new Image();
+      img.onload = () => { document.getElementById(id).getContext("2d").drawImage(img, 0, 0, 16, 16); done(); };
+      img.onerror = done;
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">${fav}</svg>`);
+    }));
+  });
+  host.appendChild(col);
+});
+Promise.all(pending).then(() => (document.body.dataset.ready = "1"));
+</script>
+</body>
+</html>

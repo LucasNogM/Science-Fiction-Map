@@ -1,0 +1,105 @@
+{
+  "coder": "ctx-double-3 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "twilight-country",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources do not give the ending (only that the Dump group ends 'enduring if not flourishing'), so horizon stays 0. Society -1 rather than -2 and novum -1 rather than -2: the failing near-future state is a backdrop of entropic decay to the Dump community, not an examined oppressive order."
+    },
+    {
+      "id": "the-secret-of-two-oceans",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The experimental submarine Pioneer is the invention; its ultrasonic beam and the clash with Japan carry the future-war code. Society +1 rather than +2: Soviet vigilance and collective effort are celebrated, but the society is not set out as a designed model."
+    },
+    {
+      "id": "the-food-of-the-gods",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum +1, not +2, because the food also breeds giant vermin. Horizon +1: SFE says the war's outcome is left in the balance, but the closing vow that growth will go on frames the giants as the future, at the cost of a long struggle."
+    },
+    {
+      "id": "the-night-land",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy: a dead-sun far future with the Earth Current, but soul-destroying Powers and a reincarnation vision frame (supernatural-frame was the alternative kind). Novum -1 rather than -2 because the Redoubt's science shields what the Night Land threatens; horizon 0 because the lovers' return leaves the besieged, dying world unchanged."
+    },
+    {
+      "id": "limbo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "human-nature", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources stop at Martine's resolve to act and do not give the ending, so horizon stays 0. Mode satirizes for the Immob prosthetics follows SFE's 'large and extravagant Satire'; develops is the alternative reading. Novum -1 rather than -2: the prosthetics are shown as a masochistic pathology, no better than lobotomy, more than as a threat."
+    }
+  ]
+}

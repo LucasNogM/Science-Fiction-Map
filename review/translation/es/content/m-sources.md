@@ -1,0 +1,49 @@
+## Fuentes
+
+- **El campo**
+  - Darko Suvin, para el novum.
+- **Obras de referencia**
+  - The Encyclopedia of Science Fiction, para la crítica, la historia y los subgéneros.
+  - La ISFDB, designada para la bibliografía.
+  - La Locus Science Fiction Awards Database, para los premios.
+  - La Science Fiction Awards Database, para los premios.
+  - Los sitios web de los propios premios.
+  - Catálogos de bibliotecas nacionales y de editoriales, para las ediciones brasileñas.
+  - Wikipedia, como guía hacia las fuentes anteriores.
+  - *Billion Year Spree*, de Aldiss, una historia del género.
+  - La historia del género de Roberts.
+  - La historia del género de Luckhurst.
+  - Historias de cada tradición, citadas por su título.
+- **Listas de referencia canónicas**
+  - *Science Fiction: The 100 Best Novels*, de Pringle.
+  - Su continuación, de Broderick y Di Filippo.
+  - Los SF Masterworks.
+  - Las encuestas de todos los tiempos de Locus.
+  - Las encuestas de todos los tiempos de Astounding/Analog.
+  - Las colecciones de la Library of America.
+  - *Anatomy of Wonder*.
+  - *100 Must-Read Science Fiction Novels*, de Andrews y Rennison.
+  - *Essential SF*, de Cowie y Chester.
+  - La biblioteca básica de Gunn.
+  - La biblioteca básica de Del Rey.
+  - El *Science Fiction Hall of Fame* de la SFWA.
+  - Encuestas nacionales, como las encuestas de todos los tiempos de S-F Magazine.
+- **Imágenes**
+  - Wikimedia Commons.
+  - Open Library.
+  - Internet Archive.
+  - Wikipedia en la lengua original.
+  - Catálogos de bibliotecas y de editoriales.
+  - Natural Earth, para el mapamundi.
+- **Método**
+  - Los umbrales de extensión de la SFWA.
+  - ISO 639 para las lenguas e ISO 3166 para los países.
+  - El kappa de Cohen.
+  - El alfa de Krippendorff.
+  - El intervalo de Wilson.
+  - El tamaño muestral efectivo de Kish.
+  - El lift y la información mutua puntual.
+  - La divergencia de Jensen–Shannon.
+  - Barron, Huang, Spang y DeDeo (PNAS, 2018), para la resonancia.
+
+<!-- notes: Reference books keep their English titles, none having a Spanish edition established beyond doubt; Pringle's Science Fiction: The 100 Best Novels may have one ("Ciencia ficción: las 100 mejores novelas", Minotauro, around 1990, as I recall it), unconfirmed here for want of a search, so the English is kept. "named for bibliography" is "designada para la bibliografía", the source the method names (the ISFDB could not be consulted, as Limitations says). "Named histories" is "citadas por su título", as m1 renders "a named history". Series, polls and databases keep their names (SF Masterworks, Locus, Astounding/Analog, Library of America, S-F Magazine); "all-time polls" is "encuestas de todos los tiempos". "the world map" is "el mapamundi", as in the UI strings. -->

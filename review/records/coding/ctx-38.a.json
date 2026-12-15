@@ -1,0 +1,187 @@
+{
+  "coder": "ctx-38 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-paper-menagerie-and-other-stories",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary (other): a mixed collection whose title story is fantasy (paper animals brought to life), beside SF stories. Novum codes follow the SF stories criticism singles out: the once-only view of the past in 'The Man Who Ended History' (time-travel), the generation ships of 'Mono no aware' and 'The Waves', and the transhumanism of 'The Waves' and 'Simulacrum' (mind-uploading); alternate-history ('A Brief History of the Trans-Pacific Tunnel') is left out by the three-code limit. Stance is 0 on all three axes because the stories' societies, attitudes and endings vary; the contents were checked against Wikipedia's bibliography, but story details beyond the research file rest on knowledge of the stories."
+    },
+    {
+      "id": "artificial-condition",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "subverts" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "memory", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Murderbot, a SecUnit construct, is coded robots-androids and ART artificial-intelligence; 'subverts' because the killer-robot premise is turned against itself (the massacre was malware, and the 'murderbot' risks itself for people), though 'develops' is arguable for a second volume. Society -1 for the Corporation Rim's normalized debt servitude (SFE), short of a dystopia; horizon +1 because Murderbot clears its guilt, saves Tapan and frees the ComfortUnit, but leaves alone."
+    },
+    {
+      "id": "exhalation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by the stories criticism singles out: 'Exhalation' and 'Omphalos' (new-physics), 'The Merchant and the Alchemist's Gate' and the future-showing Predictor of 'What's Expected of Us' (time-travel), 'The Lifecycle of Software Objects' (artificial-intelligence); the branching timelines of 'Anxiety Is the Dizziness of Freedom' (parallel-worlds) are left out by the three-code limit. Horizon 0 because endings vary from consolation to the 'inescapable tragedy' of the digients, and plots beyond the SFE's characterizations rest on general knowledge; the collection's accepting, consolatory tone could support +1."
+    },
+    {
+      "id": "the-testaments",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Horizon +1: the leaked documents help bring Gilead down and the 2197 symposium looks back on a regime in ruins (SFE), at the cost of Becka's and Lydia's deaths. Biological-alteration is the fertility collapse behind Gilead's reproductive order, a background convention inherited from The Handmaid's Tale."
+    },
+    {
+      "id": "the-ballad-of-songbirds-and-snakes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society 'develops' because the prequel shows the Games' crude early form and the Capitol's rationale for them; genetic-engineering covers Dr Gaul's laboratory muttations (the arena snakes, jabberjays, mockingjays), a series convention. Horizon -1 rather than -2: Snow's pardon and rise end the book, but Lucy Gray's fate is left open."
+    },
+    {
+      "id": "a-psalm-for-the-wild-built",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "A question code for purpose and fulfilment: what makes an individual life meaningful or worth living (vocation, well-being, whether a life needs a purpose at all), distinct from cosmic-meaning, which is about humanity's place in a vast or indifferent universe. Dex's search for purpose and the robot's question 'what do people need?' are the novella's centre (SFRA Review: 'what makes a life fulfilling and driven by purpose?'); cosmic-meaning is coded as the nearest code."
+      ],
+      "notes": "The ending in the research file (Mosscap's answer at the hermitage, the pair setting off together) is unconfirmed: none of the pages read gives it, so society and horizon rest on the world and its reception instead (SFE 'low-key Far-Future Utopia', SFRA Review 'worlds to strive for', reviewers' hopeful outlook), and horizon +2 matches the protocol's own anchor. Robots-androids could be 'subverts', since the robots' awakening ends in peaceful withdrawal rather than revolt; ecology-nature (rewilding, robots observing nature) was a close call between 2 and 3."
+    },
+    {
+      "id": "the-kaiju-preservation-society",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-worlds covers the kaiju and their nuclear-powered ecology on the parallel Earth, 'develops' for that rationalized biology (SFRA Review), though recasting kaiju as endangered wildlife could read as 'subverts'. The ending in the research file is unconfirmed in detail (Sanders' death); the SFRA Review confirms only that the mission to return Bella and her young succeeds and 'the world survives', enough for horizon +1; society 0 because the tech-billionaire satire targets Sanders within an ordinary present (-1 possible)."
+    },
+    {
+      "id": "some-desperate-glory",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "future-war", "mode": "subverts" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Future-war 'subverts': the military-SF premise of humanity's last enclave training for revenge on the aliens is exposed as fascist indoctrination; the Wisdom's alternate history (parallel-worlds) is left out by the three-code limit. Novum -1 rather than -2 because Gaea's order is an alarm but the Wisdom is dangerous only in the wrong hands; horizon +1 as Kyr frees Gaea's women and children at the cost of Avi's genocide and the station's destruction."
+    },
+    {
+      "id": "sunrise-on-the-reaping",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'conventional' because the novel reuses the trilogy's Panem (a dissenting review finds no new thematic ground); the Capitol's cutting of the broadcast to erase Haymitch's defiance carries the media question. Horizon +1: his losses are crushing, but the book closes on Plutarch giving him a reason to resist, and its epilogue (in Wikipedia's plot, left out of the research synopsis) is set after Snow's fall."
+    }
+  ]
+}

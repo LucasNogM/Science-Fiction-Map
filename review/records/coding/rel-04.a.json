@@ -1,0 +1,207 @@
+{
+  "coder": "rel-04 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "aelita",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "love-desire", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A Burroughs-style planetary romance (dying Mars, its Atlantean history), so alien-worlds is conventional; the Martian technocracy, which Britikov reads as Wells's and Bogdanov's progressive technocracy carried to its deadly end, develops alternative-society. Space-travel left out: the voyage is the means of reaching Mars. Horizon between 0 and -1 (the revolution fails, but Aelita's voice reaches Earth at the end): conservative 0."
+    },
+    {
+      "id": "amphibian-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration: a surgical graft of shark gills ('organ and limb transplants'). Mode develops, not conventional, although its direct model is the 1909 'Chelovek-ryba': Zolotonosov says Belyaev gave it a humanist turn, and Salvator's trial defends ocean settlement. Novum +1 rather than +2: surgery's promise is affirmed, but its outcome cuts Ichthyander off from land. Society -1 for the greed (Zurita), the Church and the colonial treatment of the Indians that Serada stresses."
+    },
+    {
+      "id": "monday-begins-on-saturday",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "organized-science", "mode": "satirizes" },
+        { "code": "artificial-life", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "No question code covers the vocation of science and its betrayal by careerism, demagogy and pseudoscience (Vybegallo as Lysenko); scientific-responsibility covers the ethics of what research does, discovery-wonder the pursuit of knowledge. Widen scientific-responsibility (or discovery-wonder) to the integrity of science and pseudoscience, or add a code for science as an institution and vocation."
+      ],
+      "notes": "Agree with science-fantasy: magic is studied as science. Organized-science (the NIIChaVo institute) is the main novum. Artificial-life covers Vybegallo's laboratory models of the consumer, and time-travel covers the trip through futures 'described in science fiction'. All three are treated comically, though the comedy mocks careerists and philistines more than science itself. Novum +1 rather than +2 because the institute also breeds Vybegallo's monsters. Horizon +2 for the book's 'buoyantly hopeful' faith in work for the future."
+    },
+    {
+      "id": "metro-2033",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration covers the Dark Ones as mutant successors. Psi-powers is also arguable, since they reach out telepathically. The mode is subverts because the ending turns the post-apocalyptic convention of mutants as monsters into a failed contact (Glukhovsky: 'a metaphor of general xenophobia'). Art-culture covers Chernyak's reading of books as relics and the Book that is never found. Horizon between -1 and -2 (the one chance of contact is destroyed, but the metro survives): conservative -1."
+    },
+    {
+      "id": "the-diary-of-a-space-traveller",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Technology-progress follows Mukherjee's reading: a critique of scientism, not of science, seen in the robot's lapses and Shonku's comic failures. Reality-illusion covers the found-diary frame (an indestructible notebook from a meteorite crater, eaten by ants). The playful tone stops short of satire of the ideas themselves, so the modes are conventional rather than satirizes."
+    },
+    {
+      "id": "the-blazing-world",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "organized-science", "mode": "satirizes" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with science-fantasy (spirits, souls and a Cabbala in a natural-philosophy frame). Organized-science covers the Empress's societies of learned beast-men, a satire of the Royal Society and Hooke. Parallel-worlds covers a world joined to ours at the Pole and crossed both ways. Society +1 rather than +2: the absolute monarchy is offered as ideal, but the Empress must dissolve societies and withdraw her religion to keep peace. Art-culture covers the celebration of imagination and authorship (the epilogue on making worlds)."
+    },
+    {
+      "id": "hans-pfaall",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "space-travel", "mode": "develops" }],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops: its contribution to the idea is the technical detail (the condenser and the planned air supply that Verne answered). Satirizes is arguable, since the SFE calls it Poe's most undeniable hoax and the Rotterdam frame is burlesque. Reality-illusion is central because the tale is built as a hoax, matching the code's 'whether testimony and travellers' tales can be believed'. The Lunarians are barely shown, so alien-contact is not coded."
+    },
+    {
+      "id": "rappaccinis-daughter",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration covers Beatrice, and then Giovanni, whose bodies are made poisonous by being raised on poisons. Genetic-engineering covers Rappaccini's garden of artificial hybrid plants, the shrub Beatrice calls her sister. Human-nature covers her last question, whether there was 'more poison in thy nature than in mine', and Liebman's reading of a second Fall. Horizon -1 rather than -2: she dies, but she goes, she says, where the poison 'will pass away like a dream'."
+    },
+    {
+      "id": "the-brick-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "originates" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code names the artificial satellite or space station as such: space-colonization covers 'orbital habitats' only as settlements, and artifacts-megastructures needs a vast object. Add artificial satellites and space stations to space-colonization's includes (or to space-travel's), so that an uninhabited satellite has a home."
+      ],
+      "notes": "Space-colonization, mode originates: the SFE calls it the earliest artificial-satellite story, and the satellite becomes an inhabited orbital habitat. Extraordinary-invention is not added for the same object (rule 3). Alternative-society covers the colonists' small community without government, which Franson reads as a 'Christian Utopia'. Novum +1 rather than +2: the engineering is celebrated, but the launch is an accident told with gentle comedy."
+    },
+    {
+      "id": "erewhon",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "artificial-intelligence", "mode": "originates" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "consciousness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "artificial-intelligence is defined as 'a computer, program or network', which does not fit Butler's steam-age machines evolving a consciousness of their own. Widen the definition to machines of any kind that come to think, or say that such machines belong there."
+      ],
+      "notes": "Satire boundary accepted, though the Book of the Machines is more than a vehicle for satire (the SFE credits it with first imagining a self-evolving mechanical system, mode originates). Ambivalent is arguable: the machine argument is half earnest and half reductio, and Erewhon is 'neither model nor nightmare'. It is left false because the double edge is the satire's irony, not an open pair of readings. Novum -1 for the warning that machinery could be dangerous (Orwell)."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "the-moon-hoax",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Published unsigned in six instalments in The Sun (New York) from 25 August 1835, under the headline 'Great Astronomical Discoveries Lately Made by Sir John Herschel, L.L.D. F.R.S. &c. At the Cape of Good Hope', presented as reprinted from a Supplement to the Edinburgh Journal of Science and announced in the paper on 21 August. In September 1835 the Sun Office reissued it as pamphlets (Great Astronomical Discoveries Lately Made by Sir John Herschel at the Cape of Good Hope, and A Complete Account of the Late Discoveries in the Moon); the Sun admitted the fabrication on 16 September 1835.",
+  "firstEdition": { "publisher": "Sun Office", "place": "New York", "year": 1835 },
+  "authors": [
+    { "id": "richard-adams-locke", "name": "Richard Adams Locke", "nameOriginal": null, "born": 1800, "died": 1871, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Dr Andrew Grant, Sir John Herschel's companion, reports the astronomer's secret discoveries. Herschel's father's telescopes could magnify no further without dimming the image, so Herschel devised a lens 24 feet across, its image lit by a hydro-oxygen microscope and thrown onto a vast canvas; funded by the king, he sails for the Cape of Good Hope in 1834. In January 1835 the instrument shows the Moon in close detail: basalt columns, red flowers, forests, lakes and amethyst crystals, herds of bison-like animals, a blue one-horned goat, tailless beavers that walk upright and use fire, and finally the Vespertilio-homo, winged man-bats judged rational, and a temple of sapphire-like stone in the Vale of the Triads where an improved race of them lives. The great lens, left upright, focuses the sun and sets the observatory on fire, halting work for a week. In March Grant and his colleagues observe ruined triangular temples and a still more beautiful race of man-bats near Mount Atlas. The account closes by deferring to Herschel's forthcoming authenticated natural history of the Moon, and the editor omits some forty pages of illustrations and mathematical notes.",
+  "readings": "The SFE treats it as the famous 'spoof' and 'tall tale' of the Great Moon Hoax, the playful forerunner of hoaxes such as Welles's 1938 War of the Worlds broadcast, and records Thomas M. Disch's argument (The Dreams Our Stuff Is Made Of, 1998) that sf is 'intrinsically wedded to hoax', inspired by Locke and Poe. The English Wikipedia says its likely aims were to sell papers and to mock extravagant astronomical speculation, such as Thomas Dick's claim that the Moon held billions of inhabitants, and cites Sarah Zielinski on its satire of religion's hold on science. Poe admired it as ingenious and claimed it borrowed from his 'Hans Pfaall'. The attitude is satirical and playful: it apes the enthusiasm of popular science to show how readily the public believes it.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Locke, Richard Adams\"", "url": "https://sf-encyclopedia.com/entry/locke_richard_adams" },
+    { "label": "Wikipedia (en), \"Great Moon Hoax\"", "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax", "note": "Headline, dates, content, authorship, aims, Poe's plagiarism claim, later editions and images." },
+    { "label": "Project Gutenberg, The Moon Hoax (New York, William Gowans, 1859; ebook 62779)", "url": "https://www.gutenberg.org/ebooks/62779", "note": "Full text, read for the sequence of discoveries and the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Moon_Hoax_1859_NY_William_Gowans.png",
+    "edition": "William Gowans, New York, 1859 (The Moon Hoax; or, A Discovery that the Moon has a Vast Population of Human Beings)",
+    "isFirstEdition": false,
+    "notes": "No scan of The Sun of 25 August 1835 or of the 1835 Sun Office pamphlets (only one copy known, at the Library of Congress) was found on Commons. This file, from a Google Books scan (ID 4QU3AAAAIAAJ) and described as 'cover of the book', is the earliest English book edition found; public domain; used in the English and Italian Wikipedia articles. Alternatives on Commons: the Sun's own 1835 lithograph 'Lunar animals and other objects Discovered by Sir John Herschel...' (LCCN 2003665049; crop 'Great Moon Hoax - Day 4.jpg'), an illustration rather than an edition, and illustrations of the 1836 Naples, Welsh and English pamphlet editions."
+  },
+  "relationLeads": [
+    {
+      "work": "The Unparalleled Adventure of One Hans Pfaall (Edgar Allan Poe, 1835)",
+      "corpusId": "hans-pfaall",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Poe claimed the story was a plagiarism of his earlier work",
+      "source": { "label": "Wikipedia (en), \"Great Moon Hoax\"", "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax", "note": "Poe's own claim, not an established borrowing; the SFE says the link between Poe's 'Hans Pfaall' (Southern Literary Messenger, June 1835) and Locke's work is 'not entirely clear'. The reviewer should weigh whether to keep it." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1835, author attribution (Locke, admitted in 1840; Nicollet considered doubtful) and the Sun publication agree in the SFE and the English Wikipedia. The SFE's dates are internally inconsistent (series 'began 21 Aug 1835' in the text, 26-31 August in the bibliography); the Wikipedia gives 25 August for the first article and 21 August for the announcement. The SFE also titles the London 1836 edition (Effingham Wilson) with 'Sir Thomas Herschel', an evident slip. Format: the hoax text runs to roughly 15,000-18,000 words by the Gutenberg file (which adds appended matter), close to the novella threshold; the corpus 'short-story' is kept. Not recorded as leads: Franz von Paula Gruithuisen's 1824 paper on lunar inhabitants, suggested as an inspiration (non-fiction); Disch's 1998 study (non-fiction). Locke born East Brent, Somerset, 21 September 1800, died New Brighton, Staten Island, 16 February 1871 (SFE); country US as the country of his career."
+}

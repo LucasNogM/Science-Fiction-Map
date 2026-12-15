@@ -1,0 +1,327 @@
+{
+  "coder": "ctl-15",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "little fuzzy|piper",
+      "title": "Little Fuzzy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Little Fuzzy\"", "url": "https://en.wikipedia.org/wiki/Little_Fuzzy" }
+      ],
+      "notes": "Sapience trial of the native Fuzzies; the court declares them sapient, voiding the Company's charter, read as a hopeful ending (+2)."
+    },
+    {
+      "key": "black easter|blish",
+      "title": "Black Easter",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: black magic and demons from Hell summoned by grimoire ritual, with no scientific frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Black Easter\"", "url": "https://en.wikipedia.org/wiki/Black_Easter" }
+      ],
+      "notes": "Blish treats ceremonial magic with the rigour of a discipline, but the premise is supernatural (demons, Hell, God)."
+    },
+    {
+      "key": "man who folded himself|gerrold",
+      "title": "The Man Who Folded Himself",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Man Who Folded Himself\"", "url": "https://en.wikipedia.org/wiki/The_Man_Who_Folded_Himself" }
+      ],
+      "notes": "The loop closes with Daniel become his own Uncle Jim and the young Daniel deciding whether to use the belt: open ending (0); the belt brings both pleasure and solipsistic loneliness, kept neutral."
+    },
+    {
+      "key": "in the ocean of night|benford",
+      "title": "In the Ocean of Night",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"In the Ocean of Night\"", "url": "https://en.wikipedia.org/wiki/In_the_Ocean_of_Night" },
+        { "label": "SFE, entry \"Benford, Gregory\"", "url": "https://sf-encyclopedia.com/entry/benford_gregory" },
+        { "label": "Kirkus Reviews, \"In the Ocean of Night\"", "url": "https://www.kirkusreviews.com/book-reviews/gregory-benford/in-the-ocean-of-night/" }
+      ],
+      "notes": "No page read gives the ending (summaries stop at the dormant lunar computer and Nigel's pursuit), so horizon kept at 0; society -1 for the polluted, upheaved Earth with rising religious extremism and NASA cover-ups."
+    },
+    {
+      "key": "against infinity|benford",
+      "title": "Against Infinity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Against Infinity\"", "url": "https://en.wikipedia.org/wiki/Against_Infinity" },
+        { "label": "SFE, entry \"Benford, Gregory\"", "url": "https://sf-encyclopedia.com/entry/benford_gregory" },
+        { "label": "EBSCO Research Starter, \"Against Infinity\" (for the ending)", "url": "https://www.ebsco.com/research-starters/literature-and-writing/against-infinity-gregory-benford" }
+      ],
+      "notes": "The Aleph is immobilized but stays unexplained, and a terraforming-induced moonquake nearly destroys the colony: between bleak (-1) and open, kept at 0."
+    },
+    {
+      "key": "great sky river|benford",
+      "title": "Great Sky River",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Great Sky River (novel)\"", "url": "https://en.wikipedia.org/wiki/Great_Sky_River_(novel)" },
+        { "label": "SFE, entry \"Benford, Gregory\"", "url": "https://sf-encyclopedia.com/entry/benford_gregory" },
+        { "label": "Kirkus Reviews, \"Great Sky River\" (for the ending)", "url": "https://www.kirkusreviews.com/book-reviews/gregory-benford/great-sky-river/" }
+      ],
+      "notes": "After losing Cap'n Fanny to the Mantis, Killeen finds an ancient buried ship and escapes Snowglade with a small band: hopeful at a cost (+1); the mech civilization hunting humans is the threat (-2)."
+    },
+    {
+      "key": "nightside the long sun|wolfe",
+      "title": "Nightside the Long Sun",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Nightside the Long Sun\"", "url": "https://en.wikipedia.org/wiki/Nightside_the_Long_Sun" },
+        { "label": "Wikipedia, \"The Book of the Long Sun\"", "url": "https://en.wikipedia.org/wiki/The_Book_of_the_Long_Sun" },
+        { "label": "Kirkus Reviews, \"Nightside the Long Sun\" (for the ending)", "url": "https://www.kirkusreviews.com/book-reviews/gene-wolfe/nightside-the-long-sun/" }
+      ],
+      "notes": "Generation-ship world whose Mainframe gods read as computer-stored minds, but the Outsider's enlightenment and theophanies read as genuinely divine, hence science-fantasy; first volume of four, no page gives a conclusive ending (Silk only buys time from Blood), so horizon kept at 0."
+    },
+    {
+      "key": "king s dragon|elliott",
+      "title": "King's Dragon",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: epic fantasy in a secondary world modelled on medieval Europe, where sorcery decides the war",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Elliott, Kate\"", "url": "https://sf-encyclopedia.com/entry/elliott_kate" },
+        { "label": "Wikipedia, \"Kate Elliott\" (Crown of Stars)", "url": "https://en.wikipedia.org/wiki/Crown_of_Stars_(series)" },
+        { "label": "Kirkus Reviews, \"King's Dragon\" (via search)", "url": "https://kirkusreviews.com/book-reviews/kate-elliott/kings-dragon" }
+      ],
+      "notes": "Neither SFE nor Wikipedia describes the book; its genre comes from the publisher blurb and reviews (Wendar, magic deciding the war, compared to Tad Williams)."
+    },
+    {
+      "key": "declare|powers",
+      "title": "Declare",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Cold War secret history in which djinn-like demonic beings on Mount Ararat have supernatural powers",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Declare\"", "url": "https://en.wikipedia.org/wiki/Declare" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "camouflage|haldeman",
+      "title": "Camouflage",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Camouflage (novel)\"", "url": "https://en.wikipedia.org/wiki/Camouflage_(novel)" }
+      ],
+      "notes": "Two shape-shifting aliens, one grown empathetic and one predatory, so the alien novum is kept neutral; the changeling defeats the chameleon and leaves for home with Russ (+1)."
+    },
+    {
+      "key": "superpowers|schwartz",
+      "title": "Superpowers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [
+        "superpowers: comic-book superhero powers and the superhero figure (flight, strength, speed, invisibility gained by an accident or a substance) as the speculative element; psi-powers covers only part of it and treats powers as innate"
+      ],
+      "sources": [
+        { "label": "Strange Horizons, review of \"Superpowers\"", "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/superpowers-by-david-j-schwartz/" }
+      ],
+      "notes": "Powers from a batch of homebrew beer, never explained but not magic, so in; the summer of crime-fighting ends at 9/11, which the students are as helpless before as anyone: sober, between bleak and open, kept at 0."
+    },
+    {
+      "key": "captain vorpatril s alliance|bujold",
+      "title": "Captain Vorpatril's Alliance",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Captain Vorpatril's Alliance\"", "url": "https://en.wikipedia.org/wiki/Captain_Vorpatril%27s_Alliance" }
+      ],
+      "notes": "Romantic comedy in the Vorkosigan universe; the marriage of convenience becomes real and the Cordonahs become Barrayar's allies, a happy ending kept at +1 because it changes little beyond the couple."
+    },
+    {
+      "key": "updraft|wilde",
+      "title": "Updraft",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world of a floating city grown from living bone, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Wilde, Fran\"", "url": "https://sf-encyclopedia.com/entry/wilde_fran" },
+        { "label": "Wikipedia, \"Fran Wilde (author)\"", "url": "https://en.wikipedia.org/wiki/Fran_Wilde_(author)" }
+      ],
+      "notes": "No overt magic, so the secondary-world clause of alien-worlds could argue a boundary case, but SFE files the sequence as fantasy and neither page gives a science-fictional frame."
+    },
+    {
+      "key": "gods of jade and shadow|garcia",
+      "title": "Gods of Jade and Shadow",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: historical fantasy of Mayan death gods, Xibalba and sorcery in 1920s Mexico",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Gods of Jade and Shadow\"", "url": "https://en.wikipedia.org/wiki/Gods_of_Jade_and_Shadow" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "shigidi and the brass head of obalufon|talabi",
+      "title": "Shigidi and the Brass Head of Obalufon",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: 'godpunk' heist among Yoruba gods and spirits powered by belief, with no scientific frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Shigidi and the Brass Head of Obalufon\"", "url": "https://en.wikipedia.org/wiki/Shigidi_and_the_Brass_Head_of_Obalufon" }
+      ],
+      "notes": ""
+    }
+  ]
+}

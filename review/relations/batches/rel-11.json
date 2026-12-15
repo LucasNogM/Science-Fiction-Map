@@ -1,0 +1,428 @@
+{
+  "batch": "rel-11",
+  "pairs": [
+    {
+      "pair": "the-drowned-world--the-crystal-world",
+      "source": {
+        "id": "the-drowned-world",
+        "title": "The Drowned World",
+        "year": 1962,
+        "authors": [
+          "J. G. Ballard"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-crystal-world",
+        "title": "The Crystal World",
+        "year": 1966,
+        "authors": [
+          "J. G. Ballard"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-crystal-world",
+          "type": "continuation",
+          "quote": "[Merril called the novel the] 'bridge and climax' [of a trilogy with The Drowned World and The Drought].",
+          "source": {
+            "label": "Wikipedia (en), \"The Crystal World\"",
+            "url": "https://en.wikipedia.org/wiki/The_Crystal_World",
+            "note": "Judith Merril, F&SF, 1966. A thematic sequence of disaster novels by the same author, not a narrative continuation; may be too weak to code. Only the quoted phrase is verbatim."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "virus-the-day-of-resurrection--at-the-end-of-the-endless-stream",
+      "source": {
+        "id": "virus-the-day-of-resurrection",
+        "title": "Virus: The Day of Resurrection",
+        "original": "復活の日",
+        "year": 1964,
+        "authors": [
+          "Sakyō Komatsu"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "at-the-end-of-the-endless-stream",
+        "title": "At the End of the Endless Stream",
+        "original": "果しなき流れの果に",
+        "year": 1965,
+        "authors": [
+          "Sakyō Komatsu"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "at-the-end-of-the-endless-stream",
+          "type": "continuation",
+          "quote": "小松は、『日本沈没』と当時は未執筆だったその第二部、そして本作と『復活の日』がつながって自分の小説の大系になると語っていたという。",
+          "source": {
+            "label": "Wikipedia (ja), \"果しなき流れの果に\"",
+            "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E3%81%97%E3%81%AA%E3%81%8D%E6%B5%81%E3%82%8C%E3%81%AE%E6%9E%9C%E3%81%AB",
+            "note": "Komatsu's reported statement that Virus, Japan Sinks, its second part and this novel form one connected system; weaker than the Japan Sinks lead, since no shared content is named."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "at-the-end-of-the-endless-stream--japan-sinks",
+      "source": {
+        "id": "at-the-end-of-the-endless-stream",
+        "title": "At the End of the Endless Stream",
+        "original": "果しなき流れの果に",
+        "year": 1965,
+        "authors": [
+          "Sakyō Komatsu"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "japan-sinks",
+        "title": "Japan Sinks",
+        "original": "日本沈没",
+        "year": 1973,
+        "authors": [
+          "Sakyō Komatsu"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "at-the-end-of-the-endless-stream",
+          "type": "continuation",
+          "quote": "本作には、小松の別作品『日本沈没』で描かれた国土を失った日本人が宇宙へ進出するという未来の描写がある。小松は、『日本沈没』と当時は未執筆だったその第二部、そして本作と『復活の日』がつながって自分の小説の大系になると語っていたという。",
+          "source": {
+            "label": "Wikipedia (ja), \"果しなき流れの果に\"",
+            "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E3%81%97%E3%81%AA%E3%81%8D%E6%B5%81%E3%82%8C%E3%81%AE%E6%9E%9C%E3%81%AB",
+            "note": "The novel shows the later future of the Japanese who lost their homeland in Japan Sinks, written eight years afterwards; Komatsu reportedly said the works join into one system. A shared future history rather than a sequel; the type is a judgement for the reviewer."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "cosmicomics--t-zero",
+      "source": {
+        "id": "cosmicomics",
+        "title": "Cosmicomics",
+        "original": "Le cosmicomiche",
+        "year": 1965,
+        "authors": [
+          "Italo Calvino"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "t-zero",
+        "title": "t zero",
+        "original": "Ti con zero",
+        "year": 1967,
+        "authors": [
+          "Italo Calvino"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "cosmicomics",
+          "type": "continuation",
+          "quote": "Most of these cosmicomics appear in two linked volumes",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Calvino, Italo\"",
+            "url": "https://sf-encyclopedia.com/entry/calvino_italo",
+            "note": "The two volumes named are Le Cosmicomiche (1965) and Ti con zero (1967); the Italian Wikipedia calls Ti con zero the sequel ('seguito') of Le cosmicomiche."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "dune--mundos-en-el-abismo",
+      "source": {
+        "id": "dune",
+        "title": "Dune",
+        "year": 1965,
+        "authors": [
+          "Frank Herbert"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "mundos-en-el-abismo",
+        "title": "Mundos en el abismo",
+        "year": 1988,
+        "authors": [
+          "Juan Miguel Aguilera",
+          "Javier Redal"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "mundos-en-el-abismo",
+          "type": "influence",
+          "quote": "seguras influencias de MUNDO ANILLO y de DUNE",
+          "source": {
+            "label": "Ciencia-ficcion.com, \"Mundos en el abismo\", reader opinions (Gabriel Benitez, 1998)",
+            "url": "https://www.ciencia-ficcion.com/opinion/op00052.htm",
+            "note": "A reader's comment on a fan site, not criticism; a reviewer may drop this lead."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "dune--stations-of-the-tide",
+      "source": {
+        "id": "dune",
+        "title": "Dune",
+        "year": 1965,
+        "authors": [
+          "Frank Herbert"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "stations-of-the-tide",
+        "title": "Stations of the Tide",
+        "year": 1990,
+        "authors": [
+          "Michael Swanwick"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "stations-of-the-tide",
+          "type": "homage",
+          "quote": "Dune gets another obvious homage, as does (more loosely) Asimov's ever-present Laws of Robotics.",
+          "source": {
+            "label": "Russ Allbery, \"Review: Stations of the Tide\", Eagle's Path, 2007",
+            "url": "https://www.eyrie.org/~eagle/reviews/books/0-380-71524-4.html"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "this-immortal--lord-of-light",
+      "source": {
+        "id": "this-immortal",
+        "title": "This Immortal",
+        "year": 1965,
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "lord-of-light",
+        "title": "Lord of Light",
+        "year": 1967,
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "this-immortal",
+          "type": "influence",
+          "quote": "[Conrad is] a prototype for later Zelazny rogues, [such as Corwin in The Chronicles of Amber and Sam in Lord of Light].",
+          "source": {
+            "label": "Wikipedia (en), \"This Immortal\"",
+            "url": "https://en.wikipedia.org/wiki/This_Immortal",
+            "note": "Same author; the claim concerns the protagonist as a character type, so it may be too weak to code. Only part of the sentence was retrieved verbatim."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "rocannons-world--the-winds-twelve-quarters",
+      "source": {
+        "id": "rocannons-world",
+        "title": "Rocannon's World",
+        "year": 1966,
+        "authors": [
+          "Ursula K. Le Guin"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-winds-twelve-quarters",
+        "title": "The Wind's Twelve Quarters",
+        "year": 1975,
+        "authors": [
+          "Ursula K. Le Guin"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-winds-twelve-quarters",
+          "type": "continuation",
+          "quote": "[\"Semley's Necklace\" was first published in Amazing Stories in September 1964,] then as the prologue of the novel Rocannon's World in 1966",
+          "source": {
+            "label": "Wikipedia (en), \"The Wind's Twelve Quarters\"",
+            "url": "https://en.wikipedia.org/wiki/The_Wind%27s_Twelve_Quarters",
+            "note": "Relation of the collection's opening story, not of the book as a whole; only the clause after the bracket is verbatim. SFE adds that \"Vaster than Empires and More Slow\" is set just after the action of Rocannon's World."
+          }
+        }
+      ],
+      "flags": [
+        "direction swapped: the lead's direction contradicts the years"
+      ]
+    },
+    {
+      "pair": "dangerous-visions--again-dangerous-visions",
+      "source": {
+        "id": "dangerous-visions",
+        "title": "Dangerous Visions",
+        "year": 1967,
+        "authors": [],
+        "level": "core"
+      },
+      "target": {
+        "id": "again-dangerous-visions",
+        "title": "Again, Dangerous Visions",
+        "year": 1972,
+        "authors": [],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "again-dangerous-visions",
+          "type": "continuation",
+          "quote": "It is the follow-up to Dangerous Visions (1967), also edited by Ellison.",
+          "source": {
+            "label": "Wikipedia (en), \"Again, Dangerous Visions\"",
+            "url": "https://en.wikipedia.org/wiki/Again,_Dangerous_Visions",
+            "note": "SFE adds that it excluded any writer already in Dangerous Visions."
+          }
+        },
+        {
+          "reportedBy": "dangerous-visions",
+          "type": "continuation",
+          "quote": "The collection was followed by a larger 1972 sequel, Again, Dangerous Visions.",
+          "source": {
+            "label": "Wikipedia (en), \"Dangerous Visions\"",
+            "url": "https://en.wikipedia.org/wiki/Dangerous_Visions",
+            "note": "Same editor; SFE says the first volume's success 'inspired its successors'. The corpus records no series for these anthologies."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "his-masters-voice--robot-snerg",
+      "source": {
+        "id": "his-masters-voice",
+        "title": "His Master's Voice",
+        "original": "Głos Pana",
+        "year": 1968,
+        "authors": [
+          "Stanisław Lem"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "robot-snerg",
+        "title": "Robot",
+        "year": 1973,
+        "authors": [
+          "Adam Wiśniewski-Snerg"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "robot-snerg",
+          "type": "influence",
+          "quote": "z Głosu Pana została zapożyczona narracja z elementami eseistyki",
+          "source": {
+            "label": "Wikipedia (pl), \"Robot (powieść)\", citing Leszek Bugajski (1983)",
+            "url": "https://pl.wikipedia.org/wiki/Robot_(powie%C5%9B%C4%87)",
+            "note": "Cordasco (WLT, 2021) pairs the two novels as taking up 'whether or not we're alone in the universe', without claiming influence."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "nova--neuromancer",
+      "source": {
+        "id": "nova",
+        "title": "Nova",
+        "year": 1968,
+        "authors": [
+          "Samuel R. Delany"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "neuromancer",
+        "title": "Neuromancer",
+        "year": 1984,
+        "authors": [
+          "William Gibson"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "nova",
+          "type": "influence",
+          "quote": "Neuromancer includes allusions to Nova.",
+          "source": {
+            "label": "Wikipedia, Nova (novel)",
+            "url": "https://en.wikipedia.org/wiki/Nova_(novel)",
+            "note": "Same section: 'William Gibson has said he was influenced by Delany'; 'The character Peter Riviera resembles the Mouse in that he also has holographic projection powers'; 'Nova is considered one of the major forerunners of the cyberpunk movement.'"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "nova--take-back-plenty",
+      "source": {
+        "id": "nova",
+        "title": "Nova",
+        "year": 1968,
+        "authors": [
+          "Samuel R. Delany"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "take-back-plenty",
+        "title": "Take Back Plenty",
+        "year": 1990,
+        "authors": [
+          "Colin Greenland"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "take-back-plenty",
+          "type": "influence",
+          "quote": "Michael Moorcock described the novel as 'intelligent, literate space opera' in the tradition of The Stars My Destination, Charles L. Harness's The Paradox Men and Nova.",
+          "source": {
+            "label": "Wikipedia (en), \"Take Back Plenty\"",
+            "url": "https://en.wikipedia.org/wiki/Take_Back_Plenty",
+            "note": "Same blurb as above; paraphrased, not exact wording."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

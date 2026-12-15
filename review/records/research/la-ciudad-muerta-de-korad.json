@@ -1,0 +1,105 @@
+{
+  "id": "la-ciudad-muerta-de-korad",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main",
+      "format"
+    ],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book of verse, La ciudad muerta de Korad, by Ediciones R, Havana, in 1964 (the cover, reproduced in Acosta's 2019 article, reads 'Oscar Hurtado / Ediciones R / La Ciudad Muerta de Korad'); Hurtado discussed it in an interview in Bohemia, 21 August 1964. Reprinted in full in the posthumous anthology Los papeles de Valencia el Mudo, edited and prefaced by Daína Chaviano (La Habana: Letras Cubanas, 1983).",
+  "firstEdition": {
+    "publisher": "Ediciones R",
+    "place": "Havana",
+    "year": 1964
+  },
+  "authors": [
+    {
+      "id": "oscar-hurtado",
+      "name": "Oscar Hurtado",
+      "nameOriginal": null,
+      "born": 1919,
+      "died": 1977,
+      "country": "CU",
+      "gender": "man"
+    }
+  ],
+  "awards": [],
+  "synopsis": "No source read gives a narrative summary or an ending; this description is assembled from accounts of the book. La ciudad muerta de Korad is a long humorous poem, or sequence of poems, set on a Mars borrowed from Edgar Rice Burroughs: Korad, which the editors of the Cuban magazine Korad call 'nuestra primera ciudad marciana', is the dead city of Burroughs's Barsoom. The verse mixes science fiction with Gothic literature, folklore, humour and mythology, and is thick with references to Burroughs's Martian saga, Conan Doyle's Sherlock Holmes novels, children's folk tales and the Iliad. Its sections include 'Invocación del muerto' and 'El banquete de las sombras', and lines such as 'los rayos cósmicos atraviesan la piel del rinoceronte' bring popular science into the poem. Hurtado's first prologue attacked the dullness of Cuban literature and pleaded for a literature of imagination, and he advertised the book as the second sf poem ever written. The magazine Korad calls it the first Cuban novel in verse.",
+  "readings": "The SFE's Cuba entry names it first among the classics with which the acknowledged 'fathers' of Cuban sf launched the genre in 1964, the year of Ángel Arango's first collection. The Spanish Wikipedia calls it one of the founding works of Cuban sf and says its verse and humour set a precedent for a trait of nearly all Cuban sf. Rinaldo Acosta Pérez-Castañeda (Espacio Laical, 2019) finds the poetry prosaic at times but praises sections such as 'Invocación del muerto', and recalls that Hurtado himself called the poem a 'fracaso' while holding that poetry rewards even failure. The Korad editors (2010) praise its fusion of poetry, sf, Gothic, folklore, humour and mythology. The attitude is playful and enthusiastic: imagination, science and pulp Mars are celebrated against the boredom Hurtado saw in Cuban letters.",
+  "contentSources": [
+    {
+      "label": "The Encyclopedia of Science Fiction, entry \"Cuba\"",
+      "url": "https://sf-encyclopedia.com/entry/cuba"
+    },
+    {
+      "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+      "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad",
+      "note": "Verse form and humour, intertextualities, founding-work claim, the 1983 reprint, the ballet."
+    },
+    {
+      "label": "Rinaldo Acosta Pérez-Castañeda, \"En el centenario de Oscar Hurtado: «Salí a buscar un reino…»\", Espacio Laical 3 (2019): 64-70",
+      "url": "https://www.in-cubadora.com/wp-content/uploads/2021/03/064-070-en-el-centenario-de-oscar-hurtado.pdf",
+      "note": "Author's full name and dates, Ediciones R cover, Hurtado's claims and self-assessment, quoted lines and section titles."
+    },
+    {
+      "label": "\"¿Por qué Korad?\", editorial, Korad: Revista digital de literatura fantástica y de ciencia ficción 1 (May-July 2010)",
+      "url": "https://ttrantor.org/des/KORAD01.pdf"
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "A Princess of Mars (Edgar Rice Burroughs, 1912)",
+      "corpusId": "a-princess-of-mars",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[poemas] cargados de intertextualidades con la saga marciana de Edgar Rice Burroughs",
+      "source": {
+        "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+        "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad",
+        "note": "The source names the whole Martian (Barsoom) saga, not one book; A Princess of Mars is chosen because Korad, the dead city of the title, is where John Carter first arrives on Barsoom in it (Erbzine, seen only through a search-result summary). A reviewer may prefer a lead to the series."
+      }
+    },
+    {
+      "work": "The Sherlock Holmes novels (Arthur Conan Doyle, 1887-1915)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[intertextualidades con] las novelas de Sherlock Holmes de Conan Doyle",
+      "source": {
+        "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+        "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad",
+        "note": "Acosta (2019) adds that Hurtado believed in Holmes's real existence and that Holmes stories lifted the tedium of his childhood. The dates of the four novels are from general knowledge."
+      }
+    },
+    {
+      "work": "The Iliad (Homer, c. 8th century BC)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[intertextualidades con] la Ilíada y otras referencias",
+      "source": {
+        "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+        "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad"
+      }
+    },
+    {
+      "work": "Misión Korad (ballet, choreography by Alicia Alonso, 1980)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "inspiró el primer ballet cubano de ciencia ficción, Misión Korad, estrenado en 1980 con coreografía de Alicia Alonso",
+      "source": {
+        "label": "Wikipedia (es), \"La ciudad muerta de Korad\"",
+        "url": "https://es.wikipedia.org/wiki/La_ciudad_muerta_de_Korad",
+        "note": "Quoted in fragments in the fetched text and reassembled. A ballet, not a literary work; premiered by the Ballet Nacional de Cuba to honour the Soviet-Cuban space flight of Arnaldo Tamayo (Acosta 2019 confirms it was 'inspirado en su obra')."
+      }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The format was in doubt between 'poem' (corpus; SFE 'long poem'), 'poemario' or 'cuaderno de poesía' (Spanish Wikipedia, Acosta) and 'novela en verso' (Korad magazine). Acosta's article reports that Hurtado himself called the book his 'poema' and 'the second science-fiction poem ever written', and none of the sources treats it as a collection of separate poems; the separately titled pieces Acosta quotes read as sections of the one poem, so 'poem' stands. Year 1964, Ediciones R, Havana, and the author's dates (8 August 1919 to 23 January 1977) are confirmed by Acosta, whose article reproduces the 1964 cover; the poem's story is still undescribed in any source read, so the synopsis remains a description."
+}

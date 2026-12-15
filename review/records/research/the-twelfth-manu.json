@@ -1,0 +1,45 @@
+{
+  "id": "the-twelfth-manu",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.en",
+      "format"
+    ],
+    "corrections": []
+  },
+  "venue": "other",
+  "firstPublication": "The SFE entry \"Bengal\" dates Premendra Mitra's novel Manudwadash (\"The Twelfth Manu\") to 1964, and Banglapedia lists a novel \"Monudbadash\" of 1964; neither says whether it first appeared as a serial or as a book, nor who published it. An English translation by Tutun Mukherjee appeared in Mindscape (2000).",
+  "firstEdition": null,
+  "authors": [
+    {
+      "id": "premendra-mitra",
+      "name": "Premendra Mitra",
+      "nameOriginal": "প্রেমেন্দ্র মিত্র",
+      "born": 1904,
+      "died": 1988,
+      "country": "IN",
+      "gender": "man"
+    }
+  ],
+  "awards": [],
+  "synopsis": "No source read describes the plot.",
+  "readings": "No source read gives a critical reading.",
+  "contentSources": [
+    {
+      "label": "The Encyclopedia of Science Fiction, entry \"Bengal\"",
+      "url": "https://sf-encyclopedia.com/entry/bengal",
+      "note": "Read through search excerpts only: every direct fetch of sf-encyclopedia.com failed (connection reset). Gives 1964, the title The Twelfth Manu, 'important sf novel', and Tutun Mukherjee's 2000 translation."
+    },
+    {
+      "label": "Wikipedia, \"Premendra Mitra\"",
+      "url": "https://en.wikipedia.org/wiki/Premendra_Mitra",
+      "note": "Author's dates and Bengali name; the novel is not mentioned."
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "No source consulted gives the plot: there is no Wikipedia article on the novel in Bengali or English, the SFE could only be read through search excerpts, and the Maity article in the CETAPS repository did not load (JavaScript-rendered page). Synopsis and readings stay null; a coder will need the Maity article (CETAPS) or Tutun Mukherjee's translation. The Bengali title মনুদ্বাদশ was not confirmed in any source read, so titles.main is not marked as checked; Banglapedia transliterates it 'Monudbadash'. The first venue and publisher are unknown, so venue and firstEdition are null. No cover on Wikimedia Commons (search for the Bengali and Latin titles returned nothing). SFADB has a page for Premendra Mitra with no award records. Wikipedia gives Mitra's death as 2 May 1988 in the infobox and 3 May 1988 in the lead. Reviewer (normalized): the synopsis was empty: no source read describes the plot. Reviewer (normalized): venue was null; set to \"other\" because the first venue was not found."
+}

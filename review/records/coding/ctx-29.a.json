@@ -1,0 +1,191 @@
+{
+  "coder": "ctx-29 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "lest-darkness-fall",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Time travel develops rather than originates: Twain's Connecticut Yankee gave the lone modern man reshaping the past, and de Camp set the pattern for the history-changing novels after him. The changed course of Italian history is coded as alternate history. Society -1 for the decaying Ostrogothic world the premise sets out to save. Novum +1, the conservative choice between +1 and +2, although modern know-how is plainly a promise here. Horizon +2: 'darkness will not fall'."
+    },
+    {
+      "id": "slan",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Telepathic mutants (the codebook's own psi-powers example) as a persecuted successor species. Develops, not originates: the SFE calls it a much-imitated model of the persecuted superman, but Odd John and The Hampdenshire Wonder come before it. Race-racism at 1 rests on Mullen's reading of the slans as a parallel to the Jews in the Third Reich. Society -1, not -2, because the persecuting dictator turns out to be a slan himself. Novum +2: the SFE says the book treats its superior mutants with enthusiasm. Horizon +1: the hero is in line to succeed Gray, at the cost of his mother's death and years in hiding."
+    },
+    {
+      "id": "donovans-brain",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "consciousness", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary horror confirmed: the SFE sees the science as serving a Gothic atmosphere of menace. The brain kept alive in a tank develops the Professor Dowell's Head idea by adding its psychic domination of the scientist. Identity records Cory's self taken over, down to Donovan's signature and limp. Novum -2: the brain is above all a threat. Horizon +1: its hold is broken, at the cost of Schratt's life."
+    },
+    {
+      "id": "killdozer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No code covers ordinary machines that come alive or turn against their users without a built mind (a possessed bulldozer, later killer cars and trucks): robots-androids covers built artificial beings and artificial-intelligence excludes automation with no mind. Here the nearest code is alien-invasion, because an alien energy weapon does the possessing; consider widening robots-androids or adding a 'rogue machines' inclusion."
+      ],
+      "notes": "Gate 1 in, although a horror boundary would be defensible: the threat has an explicit science-fictional basis, a surviving weapon of an alien race of pure energy that took over machines in a prehistoric war. The ancient refuge the bulldozer breaks open is the relic coded as artifacts-megastructures. Reality-illusion records the unbelievable report torn up because 'enemy action' explains everything. Horizon 0: the machine is killed, but five of eight men are dead, one mad, and the truth is buried."
+    },
+    {
+      "id": "a-logic-named-joe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Networked home 'logics' and data 'tanks' as the main novum, a slightly self-aware logic as the second. Develops rather than originates, since no source calls it first (Forster's networked Machine precedes it), though the SFE stresses how far it anticipates. Scientific-responsibility records the switched-off content filters (machine ethics); freedom-control at 1 records unfiltered information against censorship. Novum -1: Kirkus calls it the first computer-paranoia yarn, but the logics stay useful. Horizon 0: switching Joe off restores the status quo."
+    },
+    {
+      "id": "llana-of-gathol",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Late Barsoom planetary romance; extraordinary-invention records the Invaks' invisibility pill, with the million-year preservation and Hin Abtol's frozen army as further props. Wikipedia reports a comic, self-parodic tone, so a reviewer might prefer 'satirizes' for the main novum; I kept conventional because the parody targets the adventure formula more than the alien world. The questions are thin for a string of rescues, so heroism carries the central weight. Horizon +1: Helium crushes Hin Abtol and relieves Gathol; the sources do not say what becomes of Llana and Pan Dan Chee."
+    },
+    {
+      "id": "born-of-man-and-woman",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary horror confirmed: Matheson meant 'a simple terror story', and the mutant child is not explained. Develops: the mutant is told from inside, in its own pidgin diary, so the reader sides with the monster against its parents; 'subverts' is arguable. Society -1 for the cruel household, not a whole society; novum -1 because the child is both victim and threat. Horizon 0: it ends on the child's vow to fight back, which the SFE calls 'a kind of freedom'."
+    },
+    {
+      "id": "to-serve-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The arrival looks like benevolent alien contact until the reveal that the visitors farm humans for food, so it is coded as invasion by gift and deception; the story subverts the benevolent-visitor convention, and a reviewer might prefer alien-contact with mode 'subverts'. The pun turns on translation, hence language-communication at the centre; technology-progress and war-violence record the gifts of power and the device that ends war. Horizon -1: humanity is already disarmed and the exchanges have begun, though two men now know the truth."
+    },
+    {
+      "id": "the-sentinel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops, not originates, because the corpus gives it historical role 1 (no source calls it first), although via 2001 it fixed the form of the alien sentinel artifact; 'originates' is arguable. Religion-faith at 1 follows the SFE's remark that it already intertwines religion and evolutionary transcendence. Stance all 0: the artifact is met with awe, and the expected attention of its makers is left open."
+    },
+    {
+      "id": "limbo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "satirizes" },
+        { "code": "social-engineering", "mode": "satirizes" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: the research sources stop at Martine's decision to act, so the horizon is kept at 0. Voluntary amputation with cybernetic prostheses (Immob) and the lobotomies against aggression are coded as satire, following the SFE's 'large and extravagant Satire'; the computer-run third world war is left out under the three-code limit. Scientific-responsibility records Martine facing what his published notebooks set off. Society -1 is the conservative choice; -2 is plausible for a society organized around a mutilation cult."
+    }
+  ]
+}

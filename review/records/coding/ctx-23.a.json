@@ -1,0 +1,196 @@
+{
+  "coder": "ctx-23 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "paris-in-the-twentieth-century",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "organized-science", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Organized-science for a Paris remade as a whole by science, industry and finance, with its catalogue of anticipated inventions (the SFE stresses the range and accuracy of its predictions). Novum -1 rather than -2: the threat is the utilitarian financial order that has forgotten art, while the machines themselves are described with some admiration, though the 'Demon of Electricity' haunts the end. Horizon -2: the jobless poet collapses in a cemetery above a city 'frozen shut', which Clute reads as undercutting any celebration of progress."
+    },
+    {
+      "id": "the-anomaly",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The duplicated flight is read in the novel as evidence that the world is a simulation; the doubles meeting their originals carry identity, Protocol 42 and the governments' handling carry collective response, and the writer Miesel's novel L'Anomalie and the text dissolving into a calligram make it metafiction (art-culture). Novum 0 and horizon 0 under the conservative rule: the destruction of the third copy and the vanishing text suggest the simulation being shut down, which could support -1 on both axes, but the ending is left ambiguous."
+    },
+    {
+      "id": "the-universal-library",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No code fits mathematical or informational speculation as such: combinatorial thought experiments, universal libraries, infinities, information without meaning. The story's only novum is a library computed, never built, so artifacts-megastructures (vast constructed objects) is a stretch. A novum code such as 'mathematical-speculation' (thought experiments in mathematics, logic or information treated as the speculative element; examples: The Universal Library, The Library of Babel, Flatland's dimensional reasoning) would cover it."
+      ],
+      "notes": "Agree with the boundary marking (other): a conversation piece, a 'scientific fairy tale', in which nothing in the story's world departs from reality; the speculation is a calculation of the library of all possible books. Originates: Erik Born and Borges ('its first exponent') credit it with the first full statement of the universal library. Novum 0: the story plays the idea for comedy and finds it futile rather than threatening; horizon +1 for the closing affirmation that the needed book must be made by work, not found."
+    },
+    {
+      "id": "utopolis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "organized-science", "mode": "conventional" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A classless socialist utopia 'entirely devoted to technical progress' (maglev trains, television, sleep learning, drones, self-driving cars), reached by the classic shipwreck, with satire of Weimar figures such as Stinnes and Hitler (fr Wikipedia). Society and novum +2: the community is offered as a model, and the SFE reads it as a socialist utopia. Horizon +1 rather than +2: the ending rests only on the SFE's one-line summary (the workers defeat the rebellious capitalists), and the utopia survives only after an internal conspiracy is fought off."
+    },
+    {
+      "id": "the-last-day-of-creation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Anachronistic finds in the present prove both that the travel worked and that the plan failed, so the time paradox and a fixed past are central; colonialism-empire for the scheme to take Middle Eastern oil beyond the reach of the region's authorities, which the SFE uses to sum up the novel (could be 3). The superpower war carried into the Pliocene is coded nuclear-catastrophe, not future-war, because it is fought partly with atomic weapons and their use breaks the Gibraltar land bridge. Horizon -1: return is impossible and the chrononauts die or leave for 'Atlantis', with Stanley coming to terms with his fate."
+    },
+    {
+      "id": "the-carpet-makers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "subverts" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Subverts: Clute reads it as rewriting the expansive forms of space opera into a cosmos run as a prison, where lifelong labour serves a dead emperor's revenge for being mocked as bald. The carpet makers' custom (one carpet from the hair of wives and daughters, one son provided for) is the invented culture coded alternative-society. Novum -1 rather than -2 under the conservative rule; horizon 0 because the empire has already fallen to the rebels while the carpet makers, unaware, keep knotting."
+    },
+    {
+      "id": "ausgebrannt",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Peak oil as exhausted resources (ecological-crisis); the father's invention that eases the energy shortage is coded environmental-engineering (new energy), conventional as a rescuing device. Colonialism-empire for the American occupation of Saudi Arabia; state-power for the NSA's killing of the inventor; religion-faith for the oil-free sect in Idaho. Horizon +1: the invention, mass-produced with government help, eases the crisis, but the world economy keeps sliding and society changes fundamentally; Eschbach called for 'MORE community'."
+    },
+    {
+      "id": "qualityland",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "satirizes" },
+        { "code": "artificial-intelligence", "mode": "satirizes" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Platform algorithms that decide what each citizen wants are coded social-engineering; the android president John of Us and Peter's defective machines are artificial-intelligence; the ranking of every citizen from level 1 to 100 is the society built on one changed rule. Society -2 because corporate data control is systematic and central (Clute's 'bleak region'), though the tone is vaudeville; novum -1 rather than -2 because satire mutes the alarm. Horizon -1: the election is 'unlikely to change anything', and the unwanted vibrator is delivered again in the epilogue."
+    },
+    {
+      "id": "mechanopolis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The machines that run the empty city (driverless trains and trams, self-playing instruments, a newspaper that reports on the visitor) are coded robots-androids as automatons; alternative-society subverts because the hygienic, comfortable city of the technical utopia is shown as a dehumanized horror, filed by Liter·Alia under technophobias and dystopias. The waking in the oasis is a dream-like frame, not a boundary case under the protocol. Society -1 (no people are oppressed, the city is emptied of them); horizon 0 under the conservative rule: the visitor escapes to human fellowship and prayer, but believes the machines will rule the earth."
+    },
+    {
+      "id": "a-night-on-the-edge-of-the-empire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "language-communication", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Only two short reviews describe the story: a peacock-like alien ambassador and its mammalian Chriptic companion seek a site for a diplomatic mission, and humans' misreadings of their bond run from comic to tragic, exposing gaps between human cultures. Satirizes for the comic treatment of contact (both reviews call it humorous), though develops is possible given the tragic turn. The title's 'Empire' is not explained by any source, so interstellar-civilization is not coded; the ending is unknown (it 'ends rather abruptly'), so horizon 0."
+    }
+  ]
+}

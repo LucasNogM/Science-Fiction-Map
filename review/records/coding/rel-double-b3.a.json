@@ -1,0 +1,698 @@
+{
+  "coder": "rel-double-b3 a (from the batches first coders)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "o-tragedie-cereasca",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "natural-catastrophe",
+          "mode": "conventional"
+        },
+        {
+          "code": "nuclear-catastrophe",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The novel itself was not read and the sources are thin: Rodriguez (Sci Phi Journal, checked) gives only that a celestial body destroys Earth's inhabitants, seen by an astronomer on Venus, with 'a sense of loss' added to wonder; Hobana and Jurnalul give the atomic war, which may be backstory only, hence nuclear-catastrophe as a second code at 'develops' (an early, not a first, atomic-war motif). The cosmic collision is conventional in the Flammarion 'astronomical novel' tradition. Society 0 rather than +1: the Positivistic future that renounced atomic weapons by convention is attested only indirectly."
+    },
+    {
+      "id": "enterprise-stardust",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "conventional"
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "heroism-leadership",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 1
+        },
+        {
+          "code": "otherness",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Coded as issue 1 only, not the series; the critics' charges of fascism and expansionism concern the series and show here only in heroism-leadership (a strong man takes alien power out of the blocs' hands). Society 0 because the Cold War world on the brink of nuclear war is backdrop rather than examined (-1 possible); horizon +1 rather than +2 because the issue ends with the Third Power just founded and the threat of war unresolved."
+    },
+    {
+      "id": "genocidal-organ",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "language-communication",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "inequality-class",
+          "weight": 1
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Social-engineering covers both the 'grammar of genocide' (language as mind control) and the rich nations' total data surveillance; future-war the post-9/11 world of assassination units, privatized counter-terrorism and engineered civil wars. Inequality-class records the First World's surveilled peace bought with slaughter in poor countries. Horizon between -2 (Clavis starts a civil war in America) and -1 (the act turns the hatred away from the poor world, which Yang reads as autonomy against state control), coded the conservative -1."
+    },
+    {
+      "id": "the-coming-race",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "environmental-engineering",
+          "mode": "originates"
+        },
+        {
+          "code": "unexplored-earth",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 0,
+        "horizon": -1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "environmental-engineering is the nearest code for vril as an all-purpose power source (energy, light, weather, weapon); the mode originates because vril gave the power-source idea a form much imitated. Ambivalent: the book both admires the Vril-ya utopia and finds it sterile and menacing, and critics read it as utopia or as satire; society +1 and novum 0 record that balance, horizon -1 the closing dread of humanity's replacement."
+    },
+    {
+      "id": "the-colour-out-of-space",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "subverts"
+        },
+        {
+          "code": "new-physics",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "limits-of-knowledge",
+          "weight": 3
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "alien-contact subverts because Lovecraft set out to replace pulp sf's all-too-human aliens with one whose mind and motives cannot be known; alien-invasion was weighed but the colour feeds rather than conquers. new-physics for the meteorite and colour that defy analysis. Horizon -1: the contamination lingers in the well and under the coming reservoir."
+    },
+    {
+      "id": "earth-abides",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "pandemic",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 2
+        },
+        {
+          "code": "art-culture",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Art-culture for Ish's failed effort to keep reading and learning alive (Perrin: Joey's death decides whether the new society will be literate); religion-faith for the young people's reverence of the hammer and the old 'Americans'. Novum -1 rather than the usual -2 for a catastrophe: the plague and the fall are told as elegy and as a natural, ecological correction rather than with alarm. Horizon +1: civilization is lost but nature and a simpler humanity endure."
+    },
+    {
+      "id": "flowers-for-algernon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "embodiment",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Mode 'develops', not 'originates': intelligence enhancement predates it (Anderson's Brain Wave, 1954), though this story fixed the rise-and-fall form. embodiment covers intellectual disability; alienation (the SFE's 'estrangement') could also be central. Horizon -1 rather than -2: the decline is certain, but Charlie keeps his dignity and his kindness."
+    },
+    {
+      "id": "the-moon-is-a-harsh-mistress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "space-colonization",
+          "mode": "develops"
+        },
+        {
+          "code": "artificial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "resistance-revolution",
+          "weight": 3
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "consciousness",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "future-war records the catapult turned into a weapon and the bombardment of Earth with rocks; Loonie society (line marriages, near-anarchy) is folded into space-colonization rather than coded alternative-society. Society 0 between two readings: the Authority's penal colony is exploitative (-1), while Loonie society is presented as admirable. Horizon +1: independence is won, but Prof dies and Mike is lost."
+    },
+    {
+      "id": "gravitys-rainbow",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Boundary agreed: a postmodern historical novel whose sf element is Slothrop's power to predict or attract V-2 strikes, perhaps through Jamf's infant conditioning; fabulation is a possible kind. The invented S-Gerät and Imipolex G could add extraordinary-invention. Horizon -2 for the final rocket over the cinema, though Weisenburger reads a theme of anticipated redemption; society -1 rather than -2 because the system of 'They' is paranoid and uncertain rather than a depicted dystopia."
+    },
+    {
+      "id": "on-wings-of-song",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "mind-uploading",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 1
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "Mind-uploading is the nearest code for 'flying', a machine-aided release of the mind from the body in which the body stays behind, empty; its includes could name out-of-body travel by machine explicitly."
+      ],
+      "notes": "Alternative-society for the near-future America split between a fundamentalist heartland that bans flying and decadent coasts; the treatment is satirical, but develops was chosen over satirizes since the satire targets America, not the idea. Society -1 rather than -2: oppressive in Iowa, not totalizing in New York. Horizon -1 rather than -2: Daniel is shot dead and never flies, but Boa does leave her body for good."
+    },
+    {
+      "id": "bloodchild",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "space-colonization",
+          "mode": "subverts"
+        }
+      ],
+      "questions": [
+        {
+          "code": "family-reproduction",
+          "weight": 3
+        },
+        {
+          "code": "embodiment",
+          "weight": 3
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "space-colonization subverts because the human settlers become a hosted, dependent people on the Tlic world, the reversal the SFE reads as an analysis of colonial mentality; race-racism comes from criticism (Donawerth's slavery reading), which Butler's afterword rejects. Ambivalent because the story deliberately holds coercion and tenderness together, hence 0 on novum and horizon."
+    },
+    {
+      "id": "the-child-garden",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "collective-minds",
+          "mode": "develops"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "identity",
+          "weight": 3
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": true
+      },
+      "proposals": [],
+      "notes": "Ambivalent: the society cures cancer and heals the ecology but halves lives and homogenizes; a utopian reading and a gentle-dystopia reading (Boyce's 'shades of 1984', no villains) are both sustained. Society coded -1 from the outsider's view; novum 0 (the viruses cure and condition, the Consensus ends sympathetic). The ending (Milena's death, the Consensus turning outward) rests on reader reviews; the climate-changed London is background, not coded."
+    },
+    {
+      "id": "parable-of-the-sower",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "climate-change",
+          "mode": "conventional"
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3
+        },
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "post-collapse: its definition speaks of life after the fall of civilization, but Parable of the Sower shows a slow collapse still under way (a president, company towns and police still exist) while its people survive on the road and found a new community. Widen post-collapse to include a civilization collapsing gradually, not only one already fallen."
+      ],
+      "notes": "Climate change is the background cause of the collapse (drought, water dearer than fuel, fires) rather than an extrapolated subject, hence conventional; biological-alteration codes Lauren's drug-induced hyperempathy, which drives the empathy question. Moylan's critical dystopia fits society -2 with horizon +1: Acorn and Earthseed answer the collapse."
+    },
+    {
+      "id": "air",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "develops"
+        },
+        {
+          "code": "mind-uploading",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "memory",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1
+        },
+        {
+          "code": "identity",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "colonialism-empire covers conquest and colonial domination but not cultural imperialism, cultural appropriation or economic globalization reaching the periphery, which Melzack makes central to Air (and which also runs through The Windup Girl and The Dervish House). Proposal: widen colonialism-empire to include cultural imperialism and neo-colonial globalization, or add a question code such as 'globalization-modernization' (traditional communities transformed by global markets and new technology)."
+      ],
+      "notes": "Mind-uploading records Mrs Tung's mind and memories carried inside Mae after the failed test of Air. Inequality-class reflects the original title's 'have not / have' digital divide. Novum 0: the network is inevitable, disastrous at first and empowering later ('ambivalent but humane'), so neither threat nor promise; +1 is defensible. Ryman's own 'Mundane fantasy' label and Mae's quasi-miraculous pregnancy are not enough to move it to a boundary case."
+    }
+  ]
+}

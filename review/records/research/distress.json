@@ -1,0 +1,34 @@
+{
+  "id": "distress",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published by Millennium, London, in 1995 (November, per Wikipedia), as Distress; SFE groups it with Quarantine and Permutation City as the Subjective Cosmology sequence.",
+  "firstEdition": { "publisher": "Millennium", "place": "London", "year": 1995 },
+  "authors": [
+    { "id": "greg-egan", "name": "Greg Egan", "nameOriginal": null, "born": 1961, "died": null, "country": "AU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Aurealis Award", "category": "Science Fiction Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } },
+    { "award": "Kurd-Laßwitz-Preis", "category": "Foreign Novel", "year": 2000, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2005, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } }
+  ],
+  "synopsis": "In the mid-21st century the science journalist Andrew Worth, who films through a gut implant, goes to Stateless, an anarchist artificial island held up by engineered microbes and boycotted for ignoring biotech patents, to cover a conference where the South African physicist Violet Mosala will unveil a Theory of Everything, while a mental illness called Distress spreads. Anthrocosmologist cultists believe whoever completes the theory will be the \"Keystone\" who creates the universe; a splinter group infects and kidnaps Worth, and islanders rescue him. A biotech-backed militia invades; Mosala falls ill and dies, leaving an AI to finish her theory; the islanders sink their own city. Worth reads the theory and concludes that all minds together make up the Keystone.",
+  "readings": "SFE reads Distress as an exploration of Near-Future \"Frankenscience\" excesses, set against \"a quasi-Utopia on an artificial Island\" and offering \"an unusual view of the anthropic principle in Cosmology\"; the entry gives no verdict on the novel's outlook.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Egan, Greg\"", "url": "https://sf-encyclopedia.com/entry/egan_greg" },
+    { "label": "Wikipedia, Distress (novel)", "url": "https://en.wikipedia.org/wiki/Distress_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:DistressEgan.jpg",
+    "edition": "Millennium, London, 1995",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (citation use); the infobox caption reads \"First edition (publ. Millennium)\". No cover found on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE (London: Millennium, 1995) and Wikipedia (November 1995, cover captioned as the Millennium first edition) agree; Wikipedia's infobox oddly gives \"George Bell and Sons\" as publisher and Australia as place. Left out: Locus 1997 sf novel 19th place (below 5th) and the 1997 James Tiptree Jr. Award long list (a long list, not the shortlist/honor list). Corpus series is null; SFE's \"Subjective Cosmology\" grouping is a thematic sequence, not a narrative series."
+}

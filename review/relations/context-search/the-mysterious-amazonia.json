@@ -1,0 +1,24 @@
+{
+  "work": "the-mysterious-amazonia",
+  "relations": [
+    {
+      "source": "the-island-of-doctor-moreau",
+      "target": "the-mysterious-amazonia",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Cruls's German scientist Hartmann, conducting secret biological experiments in the Amazon, is modelled on Wells's vivisectionist; the novel itself names Dr. Moreau. Portuguese Wikipedia calls it 'certainly inspired' by Wells, and Giulia Levai reads it as an echo of Wells's book bringing Gothic science to Brazil.",
+      "sources": [
+        { "label": "Wikipedia (pt): Gastão Cruls", "url": "https://pt.wikipedia.org/wiki/Gast%C3%A3o_Cruls", "note": "A Amazônia Misteriosa was 'certamente inspirado em A Ilha do Dr. Moreau, de H. G. Wells' (no footnote)." },
+        { "label": "Giulia Levai (UNICAMP), ASA 2023 conference paper abstract", "url": "https://nomadit.co.uk/conference/asa2023/paper/70163", "note": "Treats the novel as a case of Gothic science arriving in Brazil, echoing Wells's The Island of Doctor Moreau (seen through search result summary)." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (pt): A Amazônia Misteriosa (no article, HTTP 404)", "url": "https://pt.wikipedia.org/wiki/A_Amaz%C3%B4nia_Misteriosa" },
+    { "label": "Wikipedia (pt): Gastão Cruls", "url": "https://pt.wikipedia.org/wiki/Gast%C3%A3o_Cruls" },
+    { "label": "SFE: Cruls, Gastão (HTTP 429)", "url": "https://sf-encyclopedia.com/entry/cruls_gastao" },
+    { "label": "Web search: Amazônia Misteriosa Gastão Cruls Doutor Moreau Wells influência", "url": "https://nomadit.co.uk/conference/asa2023/paper/70163" }
+  ],
+  "notes": "SFE refused the connection (HTTP 429); not retried. No English Wikipedia article on the novel was checked beyond the Portuguese author page. Sources also cite Amazon myths and folklore as sources (no specific work). Conan Doyle's The Lost World (in the index) is a plausible comparison but no source found states a link."
+}

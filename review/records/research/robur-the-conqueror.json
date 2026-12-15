@@ -1,0 +1,30 @@
+{
+  "id": "robur-the-conqueror",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized as Robur-le-Conquérant in the Paris daily Journal des débats politiques et littéraires from 29 June to 18 August 1886, and published as a book by J. Hetzel the same year, in the Voyages extraordinaires; the illustrated edition, with drawings by Léon Benett, is dated 14 October 1886 on Commons. The English translation appeared in 1887, also as The Clipper of the Clouds.",
+  "firstEdition": { "publisher": "J. Hetzel", "place": "Paris", "year": 1886 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Philadelphia the Weldon Institute, a club of balloon enthusiasts, is building the giant dirigible Go-Ahead when the engineer Robur bursts in and declares that the future belongs to heavier-than-air machines. That night he abducts its president, Uncle Prudent, the secretary Phil Evans and their valet, and carries them around the world aboard the Albatross, an electric aircraft lifted by propellers. Over the Chatham Islands the captives escape and blow the ship up. Seven months later, at the Go-Ahead's first flight, a rebuilt Albatross appears; when the balloon bursts at altitude, Robur takes its crew aboard, sets them down, says the nations are not yet ready, and leaves, promising to return with his secret.",
+  "readings": "French Wikipedia, after Samuel Sadaune, sees Verne openly siding with heavier-than-air machines, but finds Robur more aggressive than Nemo and the Albatross warlike throughout, and reads the novel as 'une réflexion assez sombre' on the errors of a man who gains command of a warlike technology.",
+  "contentSources": [
+    { "label": "Wikipédia (fr), \"Robur le Conquérant\"", "url": "https://fr.wikipedia.org/wiki/Robur_le_Conqu%C3%A9rant" },
+    { "label": "Wikipedia, \"Robur the Conqueror\"", "url": "https://en.wikipedia.org/wiki/Robur_the_Conqueror", "note": "Read in place of the SFE entry, which could not be reached (connection reset on every attempt); used for the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "frontispiece",
+    "filePage": "https://commons.wikimedia.org/wiki/File:%27Robur_the_Conqueror%27_by_L%C3%A9on_Benett_01.jpg",
+    "edition": "J. Hetzel, Paris, 1886 (illustrated edition, drawings by Léon Benett)",
+    "isFirstEdition": true,
+    "notes": "Frontispiece by Léon Benett, Robur's Albatross flying over the aeronauts, credited to Hetzel and dated 14 October 1886; source jv.gilead.org.il; public domain. It is the infobox image of the English Wikipedia article. The illustrated grand in-8 followed the serial and may postdate the plain Hetzel volume of 1886; no title page or cover of the first edition was found on Commons (the category's dated scan is a Hetzel edition of 1904). French Wikipedia's infobox uses another Benett plate, Robur_1.jpg, with no edition stated."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "The SFE entry 'Verne, Jules' could not be fetched (connection reset on every attempt); the serial dates come from French Wikipedia and agree with the screening's SFE note (June to 18 August 1886). Sequel: Maître du monde (1904). English Wikipedia links Sven Lindqvist's 'Bombing the Savages' as a political analysis of the book, without summarising it."
+}

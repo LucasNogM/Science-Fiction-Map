@@ -1,0 +1,33 @@
+{
+  "id": "new-tales-of-mr-absurdity",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": [
+      { "field": "year", "corpus": 1905, "found": 1904, "source": { "label": "Wikipedia (sv), \"Mr Absurdity\"", "url": "https://sv.wikipedia.org/wiki/Mr_Absurdity" }, "note": "The sv Wikipedia dates the work 1904, without a source for the date. The SFE dates it 1905, and the National Library of China copy scanned on Commons gives the colophon date 乙巳六月 [June 1905]; the corpus value is probably right." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in June 1905 (乙巳六月) by the Xiaoshuolin society (小說林社), which Xu Nianci helped found, as a one-volume book titled 新法螺先生譚, credited to '小說林社編譯' (National Library of China copy, scanned on Commons); Xu wrote under the pen name Donghai Juewo (東海覺我). The SFE dates it 1905 under 'Xiaoshuo Lin'. Partial English translation by Nathaniel Isaacson as 'New Tales of Mr Braggadocio', Renditions 77/78 (2012).",
+  "firstEdition": { "publisher": "Xiaoshuolin she (小說林社)", "place": null, "year": 1905 },
+  "authors": [
+    { "id": "xu-nianci", "name": "Xu Nianci", "nameOriginal": "徐念慈", "born": 1875, "died": 1908, "country": "CN", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A new Chinese tale of Mr Absurdity (Mr Braggadocio), the boastful Munchausen figure whose adventures Bao Tianxiao had translated from a Japanese imitation of Baron Munchausen. Told in the classical literary language as a fantastic voyage, it has the narrator's soul torn from his body by a typhoon. The soul travels out into space while the body sinks toward the centre of the Earth, and each has a series of separate adventures, some scientific and some like fairy tales. At last body and soul are reunited and continue their journey on Earth. The sources read give no detail of the individual adventures and nothing on how the journey finally ends.",
+  "readings": "The SFE calls it 'another important early work' of Chinese sf, after 'A Tale of Moon Colonists' (1904-1905): a fantastic voyage 'keeping to the classical mode', inspired by a Japanese imitation of Munchausen, in which the title character's body and soul have separate adventures. The SFE says nothing of its attitude.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"China\"", "url": "https://sf-encyclopedia.com/entry/china", "note": "'Xin Falu Xiansheng Tan' ['New Tales of Mr Absurdity'] (1905, Xiaoshuo Lin), inspired by a Japanese Munchausen imitation; body and soul have separate adventures; partial translation by Isaacson in Renditions 77/78 (2012)." },
+    { "label": "Renditions, author note \"Xu Nianci\"", "url": "https://www.cuhk.edu.hk/renditions/authors/xunc.html", "note": "Xu Nianci 徐念慈, also Donghaijuewo 東海覺我, 1875-1908, of Jiangsu; founder of Xiaoshuolinshe and editor of Xiaoshuolin; the work inspired by Bao Tianxiao's translations 'Faluo xiansheng tan' and 'Xu faluo xiansheng tan'. Same text in the notes on authors of Renditions 2012, p. 285." },
+    { "label": "Wikipedia (sv), \"Mr Absurdity\"", "url": "https://sv.wikipedia.org/wiki/Mr_Absurdity", "note": "Plot outline: typhoon separates soul and body; soul to space, body toward the Earth's centre; reunited, they continue on Earth." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:NLC511-027032013014522-16967_%E6%96%B0%E6%B3%95%E8%9E%BA%E5%85%88%E7%94%9F%E8%AD%9A.pdf",
+    "edition": "Xiaoshuolin (小說林), June 1905 (乙巳六月)",
+    "isFirstEdition": true,
+    "notes": "Public-domain scan (83 pages) of the National Library of China copy, in Commons' 'Category:新法螺先生譚'; the image would be taken from the PDF's first page, which the file page does not say is a cover or a title page, so 'kind' may need to change to 'title-page' after a look. Its contents are not listed: it may also hold Bao Tianxiao's two translations. The other Commons hit, 'File:Mr-absurdity.jpg', is a modern 'own work' illustration used on the sv Wikipedia, not an edition image."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "No Wikipedia article on the work exists in Chinese or English, and no SFE entry for Xu Nianci; the pages read were the SFE 'China' entry, the Renditions author note and the sv Wikipedia article (plus the en Wikipedia 'Chinese science fiction', which only names the story). The year rests on the SFE and the NLC scan's colophon (June 1905); the sv Wikipedia's 1904 is recorded as a correction. A search snippet of a scholarly article (Hong Kong Shue Yan University repository) says the story was finished in 1905 and the collection 《新法螺》 appeared in 1906; not read, but a reviewer may check. Format: the corpus has short-story; the sv Wikipedia and that article's English abstract call it a novel, its Chinese abstract a short story; not confirmed. Place of publication is not stated in the sources read (Xiaoshuolin was a Shanghai house, but unconfirmed here). The SFE spells the title 'Xin Falu'. Plot detail and the ending are thin. SFADB not consulted: no award is possible for this work."
+}

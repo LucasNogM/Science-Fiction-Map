@@ -1,0 +1,314 @@
+{
+  "coder": "ctl-22",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "whole man|brunner",
+      "title": "The Whole Man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [{ "code": "psi-powers", "mode": "develops" }],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john" },
+        { "label": "Wikipedia, \"The Whole Man\"", "url": "https://en.wikipedia.org/wiki/The_Whole_Man" },
+        { "label": "James Nicoll, review of The Whole Man (ending)", "url": "https://jamesdavisnicoll.com/mists-of-time/xvii-the-whole-man-by-john-brunner-1964" }
+      ],
+      "notes": "Ends with Howson finding purpose as a telepathic artist and an abrupt cure of his deformity; horizon +1 rather than +2 for the long isolation that precedes it."
+    },
+    {
+      "key": "macroscope|anthony",
+      "title": "Macroscope",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "space-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Anthony, Piers\"", "url": "https://sf-encyclopedia.com/entry/anthony_piers" },
+        { "label": "Wikipedia, \"Macroscope (novel)\"", "url": "https://en.wikipedia.org/wiki/Macroscope_(novel)" }
+      ],
+      "notes": "Ivo wins back his body and Afra, but the book closes on whether humanity is mature enough for the stars; horizon 0 chosen over +1 as the more conservative value."
+    },
+    {
+      "key": "birthgrave|lee",
+      "title": "The Birthgrave",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Lee, Tanith\"", "url": "https://sf-encyclopedia.com/entry/lee_tanith" },
+        { "label": "Wikipedia, \"The Birthgrave\"", "url": "https://en.wikipedia.org/wiki/The_Birthgrave" }
+      ],
+      "notes": "A sorcery-filled planetary romance until a starship's computer explains the heroine's powers and voices as non-magical; SFE counts it as sf by virtue of that ending."
+    },
+    {
+      "key": "kalki|vidal",
+      "title": "Kalki",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "post-collapse", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Vidal, Gore\"", "url": "https://sf-encyclopedia.com/entry/vidal_gore" },
+        { "label": "Wikipedia, \"Kalki (novel)\"", "url": "https://en.wikipedia.org/wiki/Kalki_(novel)" }
+      ],
+      "notes": "Satire of religion with a coherent extinction plot (a man-made plague, then a failed repopulation), so kept in rather than a satire boundary case, though SFE calls it poised between fantasy and sf."
+    },
+    {
+      "key": "frontera|shiner",
+      "title": "Frontera",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Shiner, Lewis\"", "url": "https://sf-encyclopedia.com/entry/shiner_lewis" },
+        { "label": "EBSCO Research Starters, \"Frontera\" (plot and ending; no Wikipedia article)", "url": "https://www.ebsco.com/research-starters/literature-and-writing/frontera-lewis-shiner" }
+      ],
+      "notes": "Ending (the Russian captain's sacrifice, Curtis stopped, the transporter back with the colonists) read as hopeful at a cost; Kane's control implant could also justify cyborgs-body-modification."
+    },
+    {
+      "key": "prentice alvin|card",
+      "title": "Prentice Alvin",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate frontier America where folk magic and 'knacks' work",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Card, Orson Scott\"", "url": "https://sf-encyclopedia.com/entry/card_orson_scott" },
+        { "label": "Wikipedia, \"Prentice Alvin\"", "url": "https://en.wikipedia.org/wiki/Prentice_Alvin" }
+      ],
+      "notes": "Alvin Maker book three, excluded like the earlier volumes: the alternate history only frames a world of working magic (the Maker's knack, a living-gold plow), and it won the Locus Award for Best Fantasy Novel."
+    },
+    {
+      "key": "temporary agency|pollack",
+      "title": "Temporary Agency",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate America where shamanism and spirits really work",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Pollack, Rachel\"", "url": "https://sf-encyclopedia.com/entry/pollack_rachel" }
+      ],
+      "notes": "Sequel to Unquenchable Fire, which the corpus screening excluded at Gate 1 for the same reason; no English Wikipedia article exists for this volume."
+    },
+    {
+      "key": "moonfall|mcdevitt",
+      "title": "Moonfall",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "collective-response", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"McDevitt, Jack\"", "url": "https://sf-encyclopedia.com/entry/mcdevitt_jack" },
+        { "label": "Wikipedia, \"Moonfall (novel)\"", "url": "https://en.wikipedia.org/wiki/Moonfall_(novel)" }
+      ],
+      "notes": "The Moon is destroyed and tsunamis devastate the US, but the last fragment is deflected and the epilogue opens a new space era: hopeful at a cost."
+    },
+    {
+      "key": "other wind|guin",
+      "title": "The Other Wind",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world (Earthsea) with wizards, dragons and a sorcery-made land of the dead",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Other Wind\"", "url": "https://en.wikipedia.org/wiki/The_Other_Wind" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "from the files of the time rangers|bowes",
+      "title": "From the Files of the Time Rangers",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Bowes, Richard\"", "url": "https://sf-encyclopedia.com/entry/bowes_richard" },
+        { "label": "Wikipedia, \"From the Files of the Time Rangers\"", "url": "https://en.wikipedia.org/wiki/From_the_Files_of_the_Time_Rangers" },
+        { "label": "Green Man Review, review of the book", "url": "https://agreenmanreview.com/books/richard-bowess-from-the-files-of-the-time-rangers/" }
+      ],
+      "notes": "Gate 1 doubt: the Greek gods who run the Time Stream are mythic, but SFE reads the book as time travel and alternate history with political satire; ending not found in three pages, so horizon kept at 0."
+    },
+    {
+      "key": "palimpsest|valente",
+      "title": "Palimpsest",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: an otherworldly city reached through sex with those who bear its tattooed map",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Palimpsest (novel)\"", "url": "https://en.wikipedia.org/wiki/Palimpsest_(novel)" }
+      ],
+      "notes": "No scientific frame for the passage to the city; Locus finalist in the fantasy category."
+    },
+    {
+      "key": "golem and the jinni|wecker",
+      "title": "The Golem and the Jinni",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: historical fantasy with a kabbalist's golem and a jinni bound by a sorcerer",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Golem and the Jinni\"", "url": "https://en.wikipedia.org/wiki/The_Golem_and_the_Jinni" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "amberlough|donnelly",
+      "title": "Amberlough",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "no novum: spy noir in an invented Weimar-like country, with neither magic nor a speculative element",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Donnelly, Lara Elena\"", "url": "https://sf-encyclopedia.com/entry/donnelly_lara_elena" }
+      ],
+      "notes": "Gate 1 doubt: SFE files it under Alternate Worlds and Politics, but the invented world only restages 1930s fascism as a backdrop for a thriller, so the departure is ornamental; no English Wikipedia article."
+    },
+    {
+      "key": "harrow the ninth|muir",
+      "title": "Harrow the Ninth",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Harrow the Ninth\"", "url": "https://en.wikipedia.org/wiki/Harrow_the_Ninth" }
+      ],
+      "notes": "Necromantic galactic empire, coded in line with the corpus record of Gideon the Ninth; the cliffhanger ending (John unmasked, Harrow lost, someone waking beside Camilla) kept at 0 rather than -1. SFE refused connections."
+    },
+    {
+      "key": "asunder|hall",
+      "title": "Asunder",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world of soul pacts with monstrous entities, Deathspeaker magic and divine heralds",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Grimdark Magazine, review of Asunder (no Wikipedia article; SFE refused connections)", "url": "https://www.grimdarkmagazine.com/review-asunder-by-kerstin-hall/" }
+      ],
+      "notes": "Reviewers note a technologically advanced aesthetic, but frame the world as fantasy horror with no scientific basis."
+    }
+  ]
+}

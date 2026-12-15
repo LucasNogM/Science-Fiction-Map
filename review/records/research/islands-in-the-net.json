@@ -1,0 +1,47 @@
+{
+  "id": "islands-in-the-net",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Arbor House (an imprint of William Morrow), New York, in 1988, with a jacket by Don Bolognese; 348 pages. Ace Books issued the paperback in 1989.",
+  "firstEdition": { "publisher": "Arbor House", "place": "New York", "year": 1988 },
+  "authors": [
+    { "id": "bruce-sterling", "name": "Bruce Sterling", "nameOriginal": null, "born": 1954, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1989, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" }, "note": "sfadb gives no category; the award is for the best science fiction novel." },
+    { "award": "Hugo Award", "category": "Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" }, "note": "3rd place in the poll." },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Bruce Sterling", "url": "https://www.sfadb.com/Bruce_Sterling" }, "note": "2nd place in a reader poll." }
+  ],
+  "synopsis": "In 2023, in a world bound together by a global data Net, Laura Webster does public relations for Rizome, an 'economic democracy' corporation, and runs its Galveston lodge with her husband David and their baby. Rizome hosts a meeting with the data havens of Grenada, Singapore and Luxembourg, banks that live outside the Net's laws; Grenada's envoy is killed, and a terrorist group, F.A.C.T., claims the murder. Sent to Grenada to prove Rizome's innocence, Laura meets its voodoo-backed regime before Singapore strikes it. In Singapore she sees the prime minister killed by a Grenadian device and the city fall into war. Cut off from the Net, she is abducted, carried aboard the F.A.C.T. submarine Thermopylae and jailed for two years in Mali, which F.A.C.T. has taken over; it fears she knows of its atomic bomb. When Azania invades Mali, Tuareg guerrillas led by the American writer Jonathan Gresham free her; she falls for him and sends her story out over the Net. Back in Galveston she finds David with her best friend Emily and her mother raising her daughter, and returns to work for Rizome, hoping to better the world. F.A.C.T.'s last bomb fails to explode.",
+  "readings": "SFE reads the book as the culmination of Sterling's novels as tours around 'fields of data' by protagonists who witness them for us: a near-future thriller about the growth and complexity of political power in electronic communication networks. Its world of 'economic democracy' corporations, data havens that live by piracy and a weak international order kept by censorship is read in the Wikipedia article as a pessimistic view of globalization, voiced in the in-story 'Lawrence Doctrine' that small nations cannot stay independent of global influence. Krystian Woznicki shows how its deregulated 'islands in the Net' became a metaphor that Hakim Bey developed into pirate enclaves of subversive potential. Kirkus found the second half gripping but the whole marred by preachy passages. The book is neither cyberpunk despair nor celebration: the Net is both the means of control and the means of Laura's rescue.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sterling, Bruce\"", "url": "https://sf-encyclopedia.com/entry/sterling_bruce" },
+    { "label": "Wikipedia (en), \"Islands in the Net\"", "url": "https://en.wikipedia.org/wiki/Islands_in_the_Net", "note": "Plot to the ending and themes; the article carries original-research and over-detailed-plot tags." },
+    { "label": "Krystian Woznicki, \"Islands in the net\", Eurozine (2005)", "url": "https://eurozine.com/islands-in-the-net", "note": "First published in German in springerin 1/2005." },
+    { "label": "Kirkus Reviews, \"Islands in the Net\"", "url": "https://www.kirkusreviews.com/book-reviews/bruce-sterling/islands-in-the-net/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:IslandsInTheNet(1stEd).jpg",
+    "edition": "Arbor House, New York, 1988 (jacket by Don Bolognese, per SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), a cropped AbeBooks scan described as the '1988 Arbor House first edition hardcover'; the infobox captions it 'Cover of first edition (hardcover)'. The artist is SFE's credit, not on the file page. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Temporary Autonomous Zone (Hakim Bey, 1991)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "A few years later, this maritime metaphor was adopted and developed by Hakim Bey.",
+      "source": { "label": "Krystian Woznicki, \"Islands in the net\", Eurozine (2005)", "url": "https://eurozine.com/islands-in-the-net", "note": "Non-fiction; the 'metaphor' is the novel's deregulated 'islands in the Net'. The article's notes cite the novel (1988) and Bey's book (1991)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Arbor House, 1988, agrees in SFE and Wikipedia; no earlier serial found. The ending's last detail (a F.A.C.T. atomic bomb, aimed at Hiroshima according to Wikipedia, that does not explode) rests on Wikipedia alone, whose plot section is tagged; the synopsis keeps it brief. The last sentence of the readings is drawn from the plot, not from a named critic."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "little-know-it-all-roams-the-future",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": [
+      {
+        "field": "titles.main",
+        "corpus": "小靈通漫遊未來",
+        "found": "小灵通漫游未来",
+        "source": {
+          "label": "Wikipedia (zh), 小灵通漫游未来; zh.wikipedia File:小灵通漫游未来1978初版.jpeg",
+          "url": "https://zh.wikipedia.org/wiki/小灵通漫游未来",
+          "note": "Script only. The book was first published in Shanghai in 1978, in mainland China's simplified characters; the Chinese Wikipedia article and the caption of the first-edition cover give the simplified form. The corpus has the traditional form; a reviewer should decide whether the record follows the first edition's script."
+        }
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1961 and rejected then by the Shaonian Ertong Chubanshe (Juvenile and Children's Publishing House), Shanghai, as too bright a future for the years of famine; the same house published it in August 1978 as 小灵通漫游未来.",
+  "firstEdition": { "publisher": "Shaonian Ertong Chubanshe", "place": "Shanghai", "year": 1978 },
+  "authors": [
+    { "id": "ye-yonglie", "name": "Ye Yonglie", "nameOriginal": "叶永烈", "born": 1940, "died": 2020, "country": "CN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "National Children's Literature Creation Awards (second, 1954-1979)", "category": "First prize", "year": 1980, "result": "winner", "source": { "label": "Wikipedia (zh), 小灵通漫游未来", "url": "https://zh.wikipedia.org/wiki/小灵通漫游未来" }, "note": "全国少年儿童文艺创作评奖, the second national awards for children's literature, covering 1954-1979; a first prize, which such awards gave to several works." }
+  ],
+  "synopsis": "Xiao Lingtong ('Little Know-it-All'), a sharp-eyed boy reporter, travels to Future City and reports on what he finds there, in snapshots of the coming age. He rides in flying cars along airborne highways, sees artificial suns and moons that light the night, farms that grow fruit and vegetables in factories, household robots that do the chores, and further marvels such as videophones, contact lenses, rain control and memory transplants. The book is a guided tour rather than a plot with conflict: a cheerful catalogue of a technological future seen through a child's eyes, closing when the reporter's visit ends.",
+  "readings": "The Chinese Wikipedia reports Liu Cixin's view that the book looks only at science's bright side, unlike today's sf, which dwells on technology's dark side, and Han Song's that it pushed China's material and technological desire to an extreme, the 'Chinese Dream' of its era: an enthusiastic, wholly optimistic vision of progress.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ye Yonglie\"", "url": "https://sf-encyclopedia.com/entry/ye_yonglie" },
+    { "label": "Wikipedia (zh), 小灵通漫游未来", "url": "https://zh.wikipedia.org/wiki/小灵通漫游未来" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://zh.wikipedia.org/wiki/File:小灵通漫游未来1978初版.jpeg",
+    "edition": "Shaonian Ertong Chubanshe, Shanghai, 1978",
+    "isFirstEdition": true,
+    "notes": "A local, non-free (fair use) file on the Chinese Wikipedia, captioned as the cover of the 1978 first edition; 281 x 354 px after bot reduction; source an external image on img.thehour.cn; artist not named. Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, publisher and place agree in the SFE and the Chinese Wikipedia. Format not checked: neither page read states the length or calls it a novel explicitly in what was extracted (the corpus note credits the Chinese Wikipedia with 'first original sf novel after the Cultural Revolution'); it is a short children's book, so a reviewer may want to confirm it exceeds 40,000 words. Neither source describes the ending; the synopsis's close (the end of the reporter's visit) follows the tour structure both describe, not a stated ending. The 13th China Book Award (December 2002) went to the combined new edition of the three Xiao Lingtong books, not to this work, and is left out. sfadb has a page for Ye Yonglie with no award records. Copies: about 1.5 million plus 1.5 million of the comic version (zh Wikipedia); the SFE gives three million for the Xiao Lingtong stories as a group. The SFE notes the book largely restates ideas of Gu Junzheng and Zheng Wenguang."
+}

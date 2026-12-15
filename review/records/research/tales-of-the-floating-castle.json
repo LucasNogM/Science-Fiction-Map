@@ -1,0 +1,30 @@
+{
+  "id": "tales-of-the-floating-castle",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized in the Yūbin Hōchi Shinbun (郵便報知新聞), Tokyo, from 16 January to 19 March 1890, under the title 報知異聞 (Hōchi ibun); published as a book in April 1890 by Hōchisha (報知社), Tokyo, as 浮城物語 : 報知異聞 (431 pages).",
+  "firstEdition": { "publisher": "Hōchisha", "place": "Tokyo", "year": 1890 },
+  "authors": [
+    { "id": "ryukei-yano", "name": "Ryūkei Yano", "nameOriginal": "矢野龍渓", "born": 1851, "died": 1931, "country": "JP", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A party of Japanese adventurers sails the southern seas aboard two warships of a new type, the Kaiōmaru and the Ukishiro, the 'floating castle'. In Southeast Asia they take up the cause of a small nation's independence movement and fight Dutch and British colonial forces; in the SFE's summary, they liberate south-east Asian kingdoms from their white colonial rulers. Yano planned a much longer continuation that would carry the adventurers on to Arabia, South America and Antarctica, but gave it up after critics attacked the novel. The sources read give no further detail of the plot or of its last chapters.",
+  "readings": "The Japanese Wikipedia reports that Uchida Roan and Ishibashi Ningetsu faulted the novel for failing to depict human beings; Yano answered that popular fiction exists to delight while teaching about Japan's fortunes, foreign lands and science, and Mori Ōgai ranked it with Robinson Crusoe and Verne. Readers enjoyed it in the mood of southward expansion.",
+  "contentSources": [
+    { "label": "Wikipedia (ja), \"矢野龍渓\"", "url": "https://ja.wikipedia.org/wiki/矢野龍渓", "note": "Serial and book dates, premise, the planned sequel, the Roan and Ningetsu dispute, Ōgai's defence, Yanagida Izumi's verdict, influence on Oshikawa Shunrō; author's dates." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Japan\"", "url": "https://sf-encyclopedia.com/entry/japan", "note": "Not fetched (connection reset on every request); used through the quotation in the batch file: serial January-March 1890 without subtitle, book with full title 1890, adventurers liberating south-east Asian kingdoms from white colonialists." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:NDL885487_%E6%B5%AE%E5%9F%8E%E7%89%A9%E8%AA%9E_-_%E5%A0%B1%E7%9F%A5%E7%95%B0%E8%81%9E_part1.pdf",
+    "edition": "Hōchisha, Tokyo, April 1890",
+    "isFirstEdition": true,
+    "notes": "National Diet Library scan (DOI 10.11501/885487), part 1 of 3 (100 pages), public domain (PD-Japan). The file is a PDF: the cover, title page or frontispiece must be picked from file pages 1-14, which precede the table of contents (page 15); their content was not seen, so the kind may turn out to be cover or frontispiece."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year (1890), author, titles and format agree in the Japanese Wikipedia, the SFE quotation in the batch file and the NDL record on Commons (浮城物語 : 報知異聞, Hōchisha, Meiji 23, 4th month). The corpus 'first' title 報知異聞 matches the serial title. The corpus has no checked source for titles.en ('Tales of the Floating Castle'), which none of the sources read gives. The SFE could not be fetched, and the English Wikipedia has no article on Yano (Yano_Ryūkei and Yano_Fumio both 404); the SFADB was not consulted, since it covers no award of the period. The synopsis gives the premise and the liberation outcome only; a Japanese web search found no fuller plot, and the Commons scan (25 chapters in part 1, the last titled 砲台) could supply it. Born Yano Fumio, 2 January 1851 (Kaei 3, 12th month, 1st day, lunar calendar; the NDL gives 1850), in Saiki, Bungo; died Tokyo, 18 June 1931. The relevance claims (influence on Oshikawa's Undersea Warship, Yanagida's 'first establishment-versus-popular-fiction debate') are confirmed by the Japanese article; no leads recorded, since light records carry none."
+}

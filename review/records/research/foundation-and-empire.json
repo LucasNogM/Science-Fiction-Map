@@ -1,0 +1,32 @@
+{
+  "id": "foundation-and-empire",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Its two parts first appeared in Astounding Science Fiction: \"Dead Hand\" (book title \"The General\") in April 1945 and \"The Mule\" in two instalments, November and December 1945. Gnome Press joined them as Foundation and Empire in 1952; Ace reissued it in 1955 as The Man Who Upset the Universe.",
+  "firstEdition": { "publisher": "Gnome Press", "place": "New York", "year": 1952 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "The 1946 Retro Hugo (for works of 1945), presented at L.A.con III in 1996. sfadb lists the winner as Foundation and Empire with the publication 'Astounding, Nov-Dec 1945'; Wikipedia and the Hugo lists name the winning work \"The Mule\", the serial that forms the book's second half." }
+  ],
+  "synopsis": "The imperial general Bel Riose makes war on the Foundation. The trader Lathan Devers and the patrician Ducem Barr escape him and turn Emperor Cleon II against him; Riose is recalled and executed, and Barr explains that the Empire's structure made the Foundation's victory inevitable. A century later the Empire has fallen and a complacent Foundation rules through trade, until the Mule, a mutant who controls emotions, conquers world after world; Seldon's recorded message fails to foresee him, and Terminus falls. Toran and Bayta Darell, the psychologist Ebling Mis and the clown Magnifico seek the Second Foundation. Bayta, realizing Magnifico is the Mule, kills the dying Mis before he can name its location. The Mule leaves, still searching.",
+  "readings": "The SFE calls the trilogy 'an sf landmark', 'grand in conception', and says this middle volume 'achieves an epic sweep'. Its unknown is the Mule, a mutant whose psi powers Seldon's psychohistory could not foresee, though in creating the hidden Second Foundation Seldon had 'anticipated coping with something of the sort'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, \"Foundation and Empire\"", "url": "https://en.wikipedia.org/wiki/Foundation_and_Empire", "note": "Plot of both parts, including the endings; reviews by Groff Conklin and by Boucher and McComas (January 1953); Retro Hugo results." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Foundation_and_empire.jpg",
+    "edition": "Gnome Press, New York, 1952, jacket by Edd Cartier",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), the infobox image captioned 'Dust-jacket illustration from the first edition'; the file page names Edd Cartier but states no edition. No image of the book found on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Magazine dates and the Gnome Press edition agree in the SFE, sfadb and Wikipedia. The Retro Hugo for Best Novel is recorded because sfadb assigns it to Foundation and Empire, though the award went to the serial \"The Mule\"; a reviewer may prefer to treat it as a component's award. Left out as a component's nomination: \"Dead Hand\", Retro Hugo novella finalist in 1996 (second behind Animal Farm, per Wikipedia). The 1966 Hugo for Best All-Time Series belongs to the Foundation trilogy, not to this volume. As a fix-up, its earliest part dates from April 1945 (firstPartYear)."
+}

@@ -1,0 +1,111 @@
+{
+  "coder": "ctl-27",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "parasite|grant",
+      "title": "Parasite",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Parasite (Grant novel)\"", "url": "https://en.wikipedia.org/wiki/Parasite_(Grant_novel)" },
+        { "label": "SFE, entry \"McGuire, Seanan\"", "url": "https://sf-encyclopedia.com/entry/mcguire_seanan" }
+      ],
+      "notes": "Biotech thriller with horror elements, kept in; the engineered tapeworms both heal and threaten (novum -1), and the book ends on the cliffhanger that Sal is herself a worm while the sleepwalker outbreak spreads, so horizon 0 rather than -1."
+    },
+    {
+      "key": "new york 2140|robinson",
+      "title": "New York 2140",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "collective-response", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"New York 2140\"", "url": "https://en.wikipedia.org/wiki/New_York_2140" },
+        { "label": "Village Voice, review \"In the Post-Climate-Change World of 'New York 2140,' the Big Apple Endures\"", "url": "https://www.villagevoice.com/2017/04/11/in-the-post-climate-change-world-of-new-york-2140-the-big-apple-endures/" },
+        { "label": "SuperSummary, plot summary (ending read from search excerpts; page refused with 429)", "url": "https://www.supersummary.com/new-york-2140/summary/" }
+      ],
+      "notes": "SFE refused (429); the ending (householders' strike after the hurricane, banks nationalized, Congress reshaped) came from summary excerpts, so horizon +2; the drowned city is shown as livable and adaptive, so novum -1 rather than the usual -2 for a catastrophe."
+    },
+    {
+      "key": "galaxy and the ground within|chambers",
+      "title": "The Galaxy, and the Ground Within",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Galaxy, and the Ground Within\"", "url": "https://en.wikipedia.org/wiki/The_Galaxy,_and_the_Ground_Within" },
+        { "label": "SFE, entry \"Chambers, Becky\"", "url": "https://sf-encyclopedia.com/entry/chambers_becky" },
+        { "label": "SFRA Review, review of The Galaxy, and the Ground Within", "url": "https://sfrareview.org/2023/01/18/review-of-the-galaxy-and-the-ground-within/" },
+        { "label": "The Quill to Live, review", "url": "https://thequilltolive.com/2021/02/10/galaxy-ground-within-becky-chambers-review/" }
+      ],
+      "notes": "No page read tells the ending (reviews avoid spoilers and only call the book warm and low-key), so horizon is kept at 0; the multispecies Galactic Commons is shown warmly but with the Akarak's exclusion and Quelin exile as costs, hence society +1."
+    },
+    {
+      "key": "service model|tchaikovsky",
+      "title": "Service Model",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "satirizes" },
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "labor-automation", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Service Model\"", "url": "https://en.wikipedia.org/wiki/Service_Model" }
+      ],
+      "notes": "Satire carried by a coherent post-collapse frame, so in; the collapse is blamed on humans failing displaced workers, not on the machines (novum 0), and Uncharles strips the justice AI of its power to build a new society with the survivors (horizon +1)."
+    }
+  ]
+}

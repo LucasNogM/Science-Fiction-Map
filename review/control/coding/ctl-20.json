@@ -1,0 +1,346 @@
+{
+  "coder": "ctl-20",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "davy|pangborn",
+      "title": "Davy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Davy (novel)\"", "url": "https://en.wikipedia.org/wiki/Davy_(novel)" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); picaresque memoir of a bond-servant in a medieval post-atomic America ruled by the Holy Murcan Church; the reformers are overthrown but escape to found a settlement on an Atlantic island, read as hopeful at a cost."
+    },
+    {
+      "key": "isle of the dead|zelazny",
+      "title": "Isle of the Dead",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Isle of the Dead (Zelazny novel)\"", "url": "https://en.wikipedia.org/wiki/Isle_of_the_Dead_(Zelazny_novel)" }
+      ],
+      "notes": "Far-future world-building (worldscaping) and recall of the dead from stored records, but the climax is a duel of apparently real Pei'an gods, hence science fantasy; Sandow survives maimed with a renewed sense of purpose."
+    },
+    {
+      "key": "godwhale|bass",
+      "title": "The Godwhale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Godwhale\"", "url": "https://en.wikipedia.org/wiki/The_Godwhale" },
+        { "label": "James Nicoll, \"Lost Voices 4: The Godwhale by T. J. Bass\" (ending)", "url": "https://jamesdavisnicoll.com/mists-of-time/lost-voices-4-the-godwhale-by-t-j-bass" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); novum attitude -1 rather than -2 because the work dreads the overpopulated Hive but sympathizes with its cyborgs; the ending (sea life reseeded, the Hive stalled, the Benthics stronger) leans hopeful."
+    },
+    {
+      "key": "blind voices|reamy",
+      "title": "Blind Voices",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Reamy, Tom\"", "url": "https://sf-encyclopedia.com/entry/reamy_tom" },
+        { "label": "Wikipedia, \"Blind Voices\"", "url": "https://en.wikipedia.org/wiki/Blind_Voices" }
+      ],
+      "notes": "Gate 1 doubt: SFE calls it elegiac fantasy and its genetic engineering of legendary creatures 'no more than an sf pretext', so boundary rather than out; the ending is only described as 'tentative and elegiac' and a search found no summary, so horizon kept at 0."
+    },
+    {
+      "key": "void captain s tale|spinrad",
+      "title": "The Void Captain's Tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Void Captain's Tale\"", "url": "https://en.wikipedia.org/wiki/The_Void_Captain%27s_Tale" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); horizon 0 rather than -1: the captain's unplotted jump frees the pilot into transcendent union but strands the ship and its passengers in the void."
+    },
+    {
+      "key": "healer s war|scarborough",
+      "title": "The Healer's War",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: a holy man's magic healing amulet in a realist Vietnam War novel, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Healer's War\"", "url": "https://en.wikipedia.org/wiki/The_Healer%27s_War" }
+      ],
+      "notes": "Wikipedia labels it science fiction, but the amulet's aura sight and healing are never rationalized and contemporary reviews call it fantasy-memoir."
+    },
+    {
+      "key": "mother of storms|barnes",
+      "title": "Mother of Storms",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mother of Storms\"", "url": "https://en.wikipedia.org/wiki/Mother_of_Storms" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); a nuclear blast releases seabed clathrates and spawns hypercanes that kill a billion, until two computer-amplified minds steer a comet to cool the planet: hopeful at a heavy cost."
+    },
+    {
+      "key": "how few remain|turtledove",
+      "title": "How Few Remain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"How Few Remain\"", "url": "https://en.wikipedia.org/wiki/How_Few_Remain" }
+      ],
+      "notes": "The Confederacy wins a second war in 1881-82 and the humiliated United States turns revanchist and Prussian-style militarist, setting up the later world wars of the series: bleak horizon."
+    },
+    {
+      "key": "bones of the earth|swanwick",
+      "title": "Bones of the Earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Bones of the Earth\"", "url": "https://en.wikipedia.org/wiki/Bones_of_the_Earth" }
+      ],
+      "notes": "Novum attitude 0 rather than +1: time travel opens the Mesozoic to science but its paradoxes make the far-future avian benefactors withdraw it; what survives the erasure is 'a love of the world', read as hopeful at a cost."
+    },
+    {
+      "key": "polaris|mcdevitt",
+      "title": "Polaris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Polaris (novel)\"", "url": "https://en.wikipedia.org/wiki/Polaris_(novel)" },
+        { "label": "Worlds Without End, review of Polaris (ending)", "url": "https://worldswithoutend.com/novel_review.asp?ID=5407" },
+        { "label": "kara.reviews, \"Polaris\" (ending)", "url": "https://kara.reviews/polaris/" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); Gate 1 doubt (mystery boundary): a mystery in an interstellar setting whose clues turn on an immortality breakthrough and the protests against it, so kept in; no source tells the ending, so horizon kept at 0."
+    },
+    {
+      "key": "julian comstock|wilson",
+      "title": "Julian Comstock: A Story of 22nd-Century America",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Wilson, Robert Charles\"", "url": "https://sf-encyclopedia.com/entry/wilson_robert_charles" },
+        { "label": "Wikipedia, \"Julian Comstock\"", "url": "https://en.wikipedia.org/wiki/Julian_Comstock" }
+      ],
+      "notes": "Society -1 rather than -2: a theocratic, indentured post-oil oligarchy shown in 'fragile recovery' through a genial narrator; Julian's reforms end in a Dominion and army revolt and his death from the Pox, the narrator surviving in exile to write his life: bleak with a faint possibility."
+    },
+    {
+      "key": "throne of the crescent moon|ahmed",
+      "title": "Throne of the Crescent Moon",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Arabian Nights-inspired secondary world of ghul hunters, sorcerers and shapeshifters",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Throne of the Crescent Moon\"", "url": "https://en.wikipedia.org/wiki/Throne_of_the_Crescent_Moon" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "everfair|shawl",
+      "title": "Everfair",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Shawl, Nisi\"", "url": "https://sf-encyclopedia.com/entry/shawl_nisi" },
+        { "label": "Reading the End, review of Everfair (ending)", "url": "https://readingtheend.com/2016/09/19/review-everfair-nisi-shawl" }
+      ],
+      "notes": "No English Wikipedia article found (404); steampunk alternate-history utopia in which Fabian settlers, refugees and a Congolese king drive out Leopold's forces with steam machines and airships; over thirty years the nation survives, its rival interests reaching a common ground the reviewer finds 'slightly too neat'."
+    },
+    {
+      "key": "ten thousand doors of january|harrow",
+      "title": "The Ten Thousand Doors of January",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: portal fantasy of magical Doors to other worlds and reality-bending writing",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Ten Thousand Doors of January\"", "url": "https://en.wikipedia.org/wiki/The_Ten_Thousand_Doors_of_January" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "witch king|wells",
+      "title": "Witch King",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world of demons, witches and expositor magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Witch King (novel)\"", "url": "https://en.wikipedia.org/wiki/Witch_King_(novel)" }
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "perfect-society",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1965",
+      "decision": "keep",
+      "value": "1965",
+      "reason": "The conflict stands: the SFE, the Korean Wikipedia and a 2018 Money Today report on the Arzak reissue say the novel debuted by winning Jugan Hanguk's 1965 anniversary contest for full-length mystery novels and was 'published twice', by Sudo Munhwasa in 1967 and Hungsadan in 1985, while LTI Korea calls it a 1965 work and the SF critic Go Jang-won (Weekly Kyunghyang, 2018) dates its first publication to 1965; no source says whether the winning novel was printed or serialized in Jugan Hanguk in 1965, and the National Library of Korea catalogue could not be reached, so the corpus value is kept (it becomes 1967, with no bookYear, if the contest win turns out to have had no printing).",
+      "sources": [
+        {
+          "label": "Money Today, \"한국최초 장편SF '완전사회' 50여년만에 재출간\" (9 June 2018)",
+          "url": "https://www.mt.co.kr/culture/2018/06/09/2018060912423088783"
+        },
+        {
+          "label": "Go Jang-won, \"문윤성의 <완전사회>\", Weekly Kyunghyang (August 2018)",
+          "url": "https://weekly.khan.co.kr/article/201808061502161"
+        },
+        {
+          "label": "LTI Korea Library, Writers ABC List, Mun Yunseong",
+          "url": "https://library.ltikorea.or.kr/writer/404067"
+        },
+        {
+          "label": "Ridibooks, 완전사회 (Arzak, 2018): publisher's description (1965 contest) and author field (contest dated 1967)",
+          "url": "https://ridibooks.com/books/2119000049"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"",
+          "url": "https://sf-encyclopedia.com/entry/south_korea"
+        }
+      ]
+    },
+    {
+      "field": "author:moon-yun-seong.born",
+      "corpus": "1916",
+      "decision": "keep",
+      "value": "1916",
+      "reason": "LTI Korea (문윤성(김종안, 1916~2000)), the Arzak edition's author note and the Korean Wikipedia's text all give 1916; only the Korean Wikipedia infobox gives 30 November 1915, a lone and unsourced date (possibly a lunar-calendar birthday, which would fall in early 1916), so 1916 stands.",
+      "sources": [
+        {
+          "label": "LTI Korea Library, Writers ABC List, Mun Yunseong",
+          "url": "https://library.ltikorea.or.kr/writer/404067"
+        },
+        {
+          "label": "Ridibooks, 완전사회 (Arzak, 2018), author introduction",
+          "url": "https://ridibooks.com/books/2119000049"
+        }
+      ]
+    }
+  ],
+  "verified": ["authors", "titles.main", "format"],
+  "confidence": "low",
+  "note": "The year is still in doubt: the novel won Jugan Hanguk's 1965 contest and its first documented printing is the 1967 Sudo Munhwasa book (SFE, Korean Wikipedia, Money Today), but LTI Korea and Go Jang-won date it 1965, and no source says whether the 1965 winner was printed or serialized in the magazine; the corpus 1965 is kept until the 1965-66 issues of Jugan Hanguk or the National Library of Korea catalogue settle it. The author's birth year 1916 is confirmed by LTI Korea against the Korean Wikipedia infobox's 1915; his death in 2000 is not in doubt."
+}

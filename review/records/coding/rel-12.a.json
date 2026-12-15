@@ -1,0 +1,182 @@
+{
+  "coder": "rel-12 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "falling-free",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "labor-automation", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "space-colonization is for the orbital habitat the quaddies turn into a colony ship to found their own free-fall society. Novum 0: the quaddies' engineered bodies suit them and are not condemned, only their ownership by GalacTech. Horizon between +1 and +2: the quaddies win their autonomy, but as fugitives jumping into the unknown; coded +1 as the more conservative value. scientific-responsibility only 1 because reviewers note the ethics of engineering people give way to an action plot."
+    },
+    {
+      "id": "replay",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "originates" },
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "time-travel coded originates because Damien Broderick credits the novel with founding the 'Replay' trope (reliving one's own life with adult memory, without a machine); time loops existed before (Kirkus saw a recycling of tropes), so develops is the alternative. alternate-history for the SFE's reading that each replay generates an alternate world, in sequence rather than in parallel. Gate 1: the SFE calls it a 'Time Loop fantasy' and it won the World Fantasy Award, but the replays are unexplained, not magical, so it stays in."
+    },
+    {
+      "id": "the-jaguar-hunter",
+      "gate1": "boundary",
+      "boundaryKind": "magic-realism",
+      "novum": [
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by the stories criticism singles out: the only clear novum is the near-future, high-tech American jungle war of 'Salvador' and 'R & R' (a Vietnam War 'in the Western Hemisphere', SFE); the title story, 'Griaule' and 'The Night of White Bhairab' are magic-realist, fantasy or ghost stories, so the boundary mark is right. The combat drugs of the war stories might add social-engineering or biological-alteration, but the sources read do not describe them. colonialism-empire and otherness are for the recurring clash of American and Central American cultures, and of tradition and modernization; stance values are for the collection as a whole, dark in mood."
+    },
+    {
+      "id": "islands-in-the-net",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alternative-society is for the near-future world order of 'economic democracy' corporations, data havens and a peace kept by censorship. nation-nationalism for the 'Lawrence Doctrine' that small nations cannot stay independent of global influence; good-society for Rizome's economic democracy as a reformist model. Society between -1 and 0 (a stable core, a chaotic periphery; Wikipedia reads a pessimistic view of globalization): coded 0 as the more conservative value. Novum 0: the Net is both the means of control and the means of Laura's rescue."
+    },
+    {
+      "id": "patterns",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by the stories criticism singles out and by what recurs, 'the relationship between the human mind and technology': mind-uploading for 'Pretty Boy Crossover', networks-cyberspace for the cyberpunk pieces ('Rock On', reprinted in Mirrorshades). Other stories are horror or fantasy (vampires in 'The Power and the Passion'), and one turns on telepathy ('Two'); sf predominates in its reputation, so in rather than boundary. Contents beyond the stories named in the research were not verified."
+    },
+    {
+      "id": "jurassic-park",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode between develops and originates: the SFE's Dinosaurs entry places the cloning of dinosaurs from ancient DNA in an established theme (Robinson 1951, Zelazny 1979, Carnosaur 1984), though this novel gave de-extinction the form popular culture took up; coded develops. limits-of-knowledge for Malcolm's chaos theory and creators who make what they do not understand; corporate-power for research 'done in secret, and in haste, and for profit'. Horizon -1: the island is napalmed, but unidentified animals are moving through the mainland jungle."
+    },
+    {
+      "id": "take-back-plenty",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending was not in the research file; Ian Sales's review says the resolution 'reeks of old sf serials', with a rescue ('The cavalry arrive'), which supports horizon +1, but the outcome remains thinly attested. Nova coded conventional: a 'reworking of, and homage to, pulp sf tropes', 'celebratory ... without being ironic' (Hebblethwaite), so not satirizes; the SFE's 'parodies accomplished with love' argues for satirizes as an alternative. artifacts-megastructures for Plenty, a Frasque-built world; alien-contact for a solar system shared with many alien species behind the Capellans' barrier. heroism-leadership 3 for deflated heroism, Tabitha 'an ordinary, fallible human being', the weakest-supported central weight in the batch."
+    },
+    {
+      "id": "the-vor-game",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "heroism-leadership 3 for conscience against obedience (Miles refuses a criminal order) and for the burden of rule (Gregor runs from his duties): 'the responsibility of leaders and of their followers'. embodiment 1 for Miles's disability, present but not foregrounded in this volume. Society 0: Barrayar's militarist aristocracy is the hero's home and not examined here."
+    },
+    {
+      "id": "stations-of-the-tide",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code for the deliberate control of technology's spread between worlds: here a Department of Technology Transfer that quarantines advanced technology from 'backward' planets, the premise of the hunt. It is neither social-engineering (which shapes people, not the flow of technology) nor interstellar-civilization as such; carried here only by the question state-power."
+      ],
+      "notes": "biological-alteration for the forbidden shaping agents that turn people into sea creatures, Gregorian's promise and the protagonist's final transformation; alien-worlds for Miranda, its Jubilee Tides and its extinct shape-changing haunts; mind-uploading for the copies of the bureaucrat that work in the network (Clute's 'computer-run copies of people'). Gate 1: magic and technology fuse (Allbery), but the 'magician' trades in stolen technology, so in rather than science-fantasy. Novum and horizon between 0 and +1: the closing transformation reads as a liberation, shedding power and servants, but also as an exit from the human; coded 0 as the more conservative value."
+    }
+  ]
+}

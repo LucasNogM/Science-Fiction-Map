@@ -1,0 +1,37 @@
+{
+  "id": "redshirts",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel, Redshirts: A Novel with Three Codas, by Tor Books, New York, on 5 June 2012, with a cover by Peter Lutjen.",
+  "firstEdition": { "publisher": "Tor", "place": "New York", "year": 2012 },
+  "authors": [
+    { "id": "john-scalzi", "name": "John Scalzi", "nameOriginal": null, "born": 1969, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 2013, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John Scalzi", "url": "https://www.sfadb.com/John_Scalzi" } },
+    { "award": "Locus Award", "category": "SF novel", "year": 2013, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John Scalzi", "url": "https://www.sfadb.com/John_Scalzi" } },
+    { "award": "Deutscher Phantastik Preis", "category": "Foreign novel", "year": 2013, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, John Scalzi", "url": "https://www.sfadb.com/John_Scalzi" }, "note": "4th place; for the German translation." },
+    { "award": "SF Site Readers Poll", "category": "SF/fantasy book", "year": 2013, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, John Scalzi", "url": "https://www.sfadb.com/John_Scalzi" }, "note": "4th place in a reader poll without a shortlist; kept under the places 1 to 5 rule." },
+    { "award": "Seiun Award", "category": "Translated novel", "year": 2015, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, John Scalzi", "url": "https://www.sfadb.com/John_Scalzi" }, "note": "For the Japanese translation." },
+    { "award": "Geffen Award", "category": "Translated science fiction novel", "year": 2016, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John Scalzi", "url": "https://www.sfadb.com/John_Scalzi" }, "note": "For the Hebrew translation; sfadb gives the category as 'sf book', Wikipedia as best translated science fiction novel." }
+  ],
+  "synopsis": "Ensign Andrew Dahl joins the Intrepid, flagship of the Universal Union, and finds that junior crew die absurdly on away missions while senior officers survive. A disturbed crewman, Jenkins, explains that their reality is shaped by 'the Narrative' of a badly written television show from an earlier era, whose writers kill extras for drama. Dahl and his friends travel back in time, meet the actors who play them, and persuade the producer and head writer to stop the deaths, in exchange for saving the producer's comatose son, double of their crewmate Hester. Back aboard, Dahl survives a mortal wound, is promoted and wonders whose story he is in. Three codas follow the writer, the son and an actress.",
+  "readings": "The SFE reads it as an 'overt Parody of Star Trek', seen through Galaxy Quest from 'the viewpoints of hapless Red Shirts characters', which turns into 'a quest for the nature of reality and/or reincarnation and/or reruns' and 'comes close to genuine metafiction'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Scalzi, John\"", "url": "https://sf-encyclopedia.com/entry/scalzi_john" },
+    { "label": "Wikipedia (en), Redshirts (novel)", "url": "https://en.wikipedia.org/wiki/Redshirts_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Redshirts_Cover.jpg",
+    "edition": "Tor, New York, 2012",
+    "isFirstEdition": true,
+    "notes": "Fair-use file in the English Wikipedia infobox; the infobox gives the Tor hardcover ISBN 978-0-7653-1699-8 (317 pages) but does not say which edition the image shows. The SFE credits Peter Lutjen for the 2012 Tor hardcover; first edition likely. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in the SFE (New York: Tor, 2012) and the English Wikipedia (Tor, 5 June 2012, 317 pages); Wikipedia gives the full original title Redshirts: A Novel with Three Codas, which the corpus main title shortens. The SFE files it among Scalzi's standalone works as space opera and notes it was his first Hugo for fiction."
+}

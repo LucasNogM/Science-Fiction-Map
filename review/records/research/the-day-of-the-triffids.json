@@ -1,0 +1,49 @@
+{
+  "id": "the-day-of-the-triffids",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published as 'Revolt of the Triffids', serialized in Collier's Weekly from 6 January to 3 February 1951 in a version rewritten by the magazine's editors and cut by some 40%, in which the triffids come from Venus. The book followed the same year from Doubleday (Garden City, New York), also cut from the manuscript, and from Michael Joseph (London), whose restored text the SFE calls the preferred one.",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1951 },
+  "authors": [
+    { "id": "john-wyndham", "name": "John Wyndham", "nameOriginal": null, "born": 1903, "died": 1969, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "International Fantasy Award", "category": "Fiction", "year": 1952, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, John Wyndham", "url": "https://www.sfadb.com/John_Wyndham" }, "note": "Listed by sfadb as a nomination (Doubleday; Michael Joseph); Wikipedia also records the 1952 nomination." }
+  ],
+  "synopsis": "Triffids, walking carnivorous plants with a venomous sting and of uncertain origin, are farmed worldwide for their oil. Bill Masen, a triffid biologist stung in the eyes, is in a London hospital with bandaged eyes on the night a spectacular green meteor shower blinds nearly everyone who watched it. Unbandaging himself, he finds society collapsing; he rescues the novelist Josella Playton, and they join Beadley's group of sighted survivors, who plan a rural colony. The agitator Coker seizes sighted people, Bill and Josella among them, and chains each to a gang of the blind to scavenge for them, until a plague breaks the gangs up. Bill searches the countryside for Josella with the reformed Coker, takes in a sighted girl, Susan, and finds Josella at a farm in Sussex. For years the household survives there behind fences while triffids mass outside. When an armed party from a self-appointed regime arrives to take over the farm under a feudal scheme, the family escapes at night, leaving the gates open for the triffids, and joins Beadley's colony on the Isle of Wight, resolved one day to destroy the triffids and reclaim the land.",
+  "readings": "The SFE says the novel combines 'a succession of calamities' 'with surprising plausibility', notes that its monsters 'gave a word to our language', and links the farming of triffids for oil to Imperialism. Brian Aldiss made it his example of the 'cosy catastrophe', in which a few survivors live comfortably after the fall, and called it 'totally devoid of ideas'; Margaret Atwood answered that calling it cosy is like calling the Second World War cosy. Jerry Määttä reads it as 'a symbolic negotiation of the British situation' after the war, with triffids as warped figures of colonised peoples; Colin Manlove sees it questioning individualism; Michael Douglas Green calls the collapse a man-made 'compound disaster'. It is alarmed at human tampering with nature, yet hopeful at a cost: the survivors regroup to reclaim the world.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wyndham, John\"", "url": "https://sf-encyclopedia.com/entry/wyndham_john" },
+    { "label": "Wikipedia, The Day of the Triffids", "url": "https://en.wikipedia.org/wiki/The_Day_of_the_Triffids", "note": "Plot, reception (Boucher and McComas, Ackerman, Conklin, Aldiss, Atwood, Clute, Philmus) and themes (Määttä, Yeates, Manlove, Green)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:JohnWyndham_TheDayOfTheTriffids.jpg",
+    "edition": "Michael Joseph, London, 1951 (first UK edition, dust jacket)",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia (fair use, 252 x 378 px), the infobox image captioned 'First edition hardback cover' and described as the '1951 Michael Joseph first edition hardcover'; artist not named. It is the first edition with the original text, but probably not the first book edition: the SFE lists the Doubleday edition (Garden City, 1951) first, and a bookseller (Lycanthia Books) calls the New York printing the 'true first in book form'; Wikipedia dates the Michael Joseph edition to December 1951. No Doubleday jacket and no Collier's issue of January 1951 was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The War of the Worlds (H. G. Wells, 1897)",
+      "corpusId": "the-war-of-the-worlds",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Wyndham frequently acknowledged the influence of H. G. Wells' The War of the Worlds (1897) on The Day of the Triffids.",
+      "source": { "label": "Wikipedia, The Day of the Triffids", "url": "https://en.wikipedia.org/wiki/The_Day_of_the_Triffids", "note": "Robert M. Philmus 'called it derivative of better books by H. G. Wells', without naming them." }
+    },
+    {
+      "work": "The Night of the Triffids (Simon Clark, 2001)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Simon Clark wrote a sequel The Night of the Triffids (2001).",
+      "source": { "label": "Wikipedia, The Day of the Triffids", "url": "https://en.wikipedia.org/wiki/The_Day_of_the_Triffids", "note": "The article also lists later sequels by other hands: Simon Gould, The Land of the Triffids (2016), and John Whitbourn, The Age of the Triffids (2020)." }
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Year (Collier's, January 1951), first title and author agree in the SFE and Wikipedia. Doubt: which 1951 book edition came first; the SFE lists Doubleday before Michael Joseph and a bookseller calls Doubleday the true first, so firstEdition follows them, but no source gives the Doubleday month. Wyndham's birth year is given by the SFE as '?1903' (David Ketterer suggests a year earlier); country GB is the author's, while the corpus country US is right for the work, first printed in Collier's. The SFE's statement that John Christopher, Aldiss, M. John Harrison and Christopher Priest were affected by Wyndham's example concerns his work as a whole, not this novel, so it is not recorded as a lead; nor are the films and series (1963, 1981, 2009), or Danny Boyle's account that the opening inspired 28 Days Later (2002)."
+}

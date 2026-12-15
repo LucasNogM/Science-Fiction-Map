@@ -1,0 +1,191 @@
+{
+  "coder": "core-04 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "fahrenheit-451",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering stands for the parlour walls, seashell radios and Mechanical Hound that pacify and hunt people. state-power kept at 1 because Beatty says censorship 'didn't come from the Government down', though critics read the book as a warning against state censorship. Horizon +1: the city is bombed, but the book people set out to rebuild."
+    },
+    {
+      "id": "i-am-legend",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "pandemic", "mode": "originates" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "post-collapse", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "pandemic 'originates' for the scientifically explained plague that turns humanity into monsters (the germ theory of vampirism, Romero's debt); 'develops' if The Last Man is taken as the form. post-collapse 'subverts': the last survivor, usually the bearer of continuity, ends as the monster of the society that replaces his. Society -1 because the ruined world and the brutal new order are sketched rather than examined; horizon -1 because humanity ends but a new species inherits the world."
+    },
+    {
+      "id": "the-stars-my-destination",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "psi-powers stands for jaunting, teleportation by will, whose social consequences Bester works out; cyborgs-body-modification for Foyle's rewired combat body; future-war for the Inner Planets-Outer Satellites war and PyrE. Novum 0 because jaunting reshapes society for good and ill; the closing space-jaunte offered to humanity would support +1. Society -1: a decadent, clan-ruled world, not a totalizing dystopia."
+    },
+    {
+      "id": "a-canticle-for-leibowitz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "biological-alteration for the radiation-born mutants, Mrs Grales and Rachel among them; mortality for Zerchi's fight against euthanasia. Horizon -1: Earth burns again and only the starship and Rachel leave a faint possibility; the SFE's reading that the cycle 'reads as anything but defeatist', through faith, would support 0. The recurring wanderer (the Wandering Jew) is left ambiguous and does not change Gate 1."
+    },
+    {
+      "id": "starship-troopers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "originates" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No question code covers coming of age: growing up, education and moral maturation. This novel makes military service the route to 'earned adulthood'; the same question runs through the final chapter of A Clockwork Orange and through A Wrinkle in Time. Propose a question code 'coming-of-age' (Identity and belonging): adolescence, education and the passage to adulthood, and what the speculative premise does to them."
+      ],
+      "notes": "future-war 'originates' because the novel gave military sf and powered armour the form the genre took up (Suvin's 'ancestral text' of US sf militarism); 'develops' if the older future-war tradition is counted. Stance records the work's own endorsement: society +1 rather than +2 because floggings, a hanging and war deaths are shown as its costs, and novum +1 rather than +2 because war is presented as necessary, not as a promise; critics who read fascism or irony would code otherwise. good-society kept at 2 (conservative), though the veterans-only franchise is the book's most debated feature."
+    },
+    {
+      "id": "stranger-in-a-strange-land",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 kept 'in', but the heavenly epilogue (Mike as the Archangel Michael, Foster in heaven) and the Martian Old Ones read as fantasy, as the SFE remarks; science-fantasy would be the alternative. alien-contact stands for Martian culture and thought (grokking) carried to Earth by Mike; language-communication for the Martian language as the key to grokking and to the powers. Novum +1 rather than +2 because the Martians may yet judge and destroy Earth; society -1 for the satirized near-future America of commercial religion and political manipulation."
+    },
+    {
+      "id": "a-clockwork-orange",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers an invented future language, though Nadsat is the novel's most original speculative element (as Newspeak is in Nineteen Eighty-Four and the future English of Riddley Walker). Propose a novum code 'future-language' (Other speculative elements): languages of the future or invented for the work's world, when the language itself is a speculation; or an includes note under alternative-society. Nothing was coded for it here."
+      ],
+      "notes": "freedom-control carries the moral freedom the Ludovico Technique removes; determinism-free-will at 2 for the explicit question of choice ('When a man cannot choose he ceases to be a man'), which could be argued central. war-violence for the ethics of Alex's ultra-violence; art-culture for Beethoven and violence. Society -1: a decayed near-future state with gangs and a manipulative government, not totalizing. Horizon +1 follows the original 21-chapter text, where Alex outgrows violence; the 20-chapter US text and Kubrick's film end bleakly."
+    },
+    {
+      "id": "a-wrinkle-in-time",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "space-travel for tessering across the universe through the fifth dimension; parallel-worlds (higher dimensions) is the nearest alternative. alternative-society for Camazotz's enforced sameness; psi-powers for IT's telepathic control and Charles Wallace's mind-reading (social-engineering if IT's control is read as technology). The Mrs W's read as angels, hence the boundary. Society -1 rather than -2 because Camazotz is one stage of the journey, not the world of the whole story; novum 0 because tessering is a means of travel, both wondrous and dangerous. family-reproduction carries the family love that frees Charles Wallace."
+    },
+    {
+      "id": "the-man-in-the-high-castle",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "parallel-worlds for Tagomi's brief crossing into a San Francisco like ours and for the I Ching's 'Inner Truth' that the Axis lost, which puts the novel's own history in doubt; for the same reason alternate-history could be read as 'subverts'. art-culture for forgery and authenticity, Frink's jewellery and the banned novel within the novel; colonialism-empire for life under Japanese occupation. Novum -1: the Axis victory is a darker world, presented more as setting than as threat. Horizon 0: which world is real is left open, though Tagomi's and Juliana's acts give small hope."
+    }
+  ]
+}

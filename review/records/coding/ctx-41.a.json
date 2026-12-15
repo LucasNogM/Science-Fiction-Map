@@ -1,0 +1,200 @@
+{
+  "coder": "ctx-41 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "2066-red-star-over-america",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Sources give only a short synopsis. The Martians who make Amando fail are left uncoded because the sources do not say whether they come as invaders; alternative-society could be 'subverts' (the AI-run utopia ends as a 'Land of Promise' that also means a cemetery), kept at develops for lack of detail. Horizon between -1 and -2 (the frame is narrated from 2126, after Earth's civilisation has ended); the conservative -1 chosen because how that end comes is not given."
+    },
+    {
+      "id": "the-fat-years",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The SFE judges the drugged-contentment premise derivative of Huxley, which could argue for 'conventional' on social-engineering; kept at develops because the work joins it to an engineered collective amnesia of a month in a near-future China. The ending is known (the captors fail to convert He Dongsheng, release him and part at dawn), hence a bleak but not closed horizon."
+    },
+    {
+      "id": "the-man-with-the-compound-eyes",
+      "gate1": "boundary",
+      "boundaryKind": "magic-realism",
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The only speculative element is the Pacific trash vortex striking Taiwan; the compound-eyed being and the mythic island of Wayo Wayo are the magic-realist side. Wikipedia mentions climate change, but the synopsis shows no climate novum, so climate-change is not coded. Horizon -1: Wayo Wayo is destroyed by a tsunami and the book is read as deeply sad, with only Alice's turn to writing as a faint opening."
+    },
+    {
+      "id": "the-last-man-grainville",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "originates" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary kind could equally be supernatural-frame (a spirit in a Syrian grotto shows the vision), but God, Adam and the Last Judgement also act inside the plot, so science-fantasy is kept. Deep-time as originates rests on its standing as the first modern novel of the end of the world; biological-alteration codes the species-wide loss of fertility (the airship to Brazil is ornamental and not coded)."
+    },
+    {
+      "id": "the-mysterious-island",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "The scientific Robinsonade (castaways rebuilding industrial technology from nothing by applied knowledge) has no code of its own; organized-science, read as 'a programme of discovery and invention and the scientist who runs it', is the nearest, but its definition could name the rebuilding of technology by a stranded group explicitly."
+      ],
+      "notes": "Organized-science codes Cyrus Smith's programme of rebuilding fire, iron, explosives and the telegraph; extraordinary-invention is the Nautilus, carried over from Vingt mille lieues. Novum +1 rather than +2 because the work marks a limit to science at the eruption, where 'toute leur science' can do nothing; horizon +1 since the island is lost but the colonists are rescued and found a colony in Iowa."
+    },
+    {
+      "id": "robur-the-conqueror",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum +1 rather than +2: Verne openly backs heavier-than-air flight, but critics (Sadaune) find the Albatross warlike and the book a sombre reflection on a man commanding warlike technology. Horizon between 0 and +1 (Robur withholds his secret until the nations are ready and promises to return); the conservative 0 chosen. Colonialism-empire at 1 rests on Lindqvist's reading in Bombing the Savages, which the sources link but do not summarise."
+    },
+    {
+      "id": "doctor-lerne",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "mind-uploading", "mode": "originates" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mind-uploading (surgical brain swaps, Lerne projecting his mind into other bodies, Klotz's mind passing into a car) as originates rests on the work being credited with the first human mind taken over into a machine; biological-alteration covers the cross-species grafts after Moreau. Novum between -1 and -2: the experiments end in ruin, but critics find Lerne as ridiculous as dangerous and the SFE calls the book more comic than Moreau, so the conservative -1. Nation-nationalism at 1 follows Bauduin's reading of Klotz as Germany seizing French science."
+    },
+    {
+      "id": "the-blue-peril",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Sarvants live at the top of Earth's own atmosphere and come from no other world, so terrestrial-intelligence is coded rather than alien-contact, which critics' language of superior non-anthropomorphic beings might suggest; a reviewer may prefer alien-contact. Novum between -1 and 0: the beings are a deadly peril until they learn their specimens think and suffer and stop, proving more humane than humans; the conservative 0. The heroine's fate is not given by the sources."
+    },
+    {
+      "id": "ceux-de-nulle-part",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is not in the sources (the pages read stop before the outcome of the war), so the horizon is kept at 0. Alien-invasion codes the Misliks, cold metallic beings who occupy star systems and put out their suns, an idea later reused by Jeury; the League of Human Worlds is interstellar-civilization and the 'ahun' leading to another universe is parallel-worlds. Life among the League's humanities (Clair marries the Sinzu Ulna) could also justify alien-contact. Novum -1: the Misliks are an absolute threat, but the space opera itself, the travel and the League are presented favourably."
+    },
+    {
+      "id": "chronolysis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is not in the sources (French Wikipedia and Kirkus stop at the premise), so the horizon is kept at 0. Time-travel codes chronolysis, travel in time by psychotropic drugs that dissolve the perception of time, with loops and variations that critics compare to Ubik; alternative-society covers the corporate-dominated 1980s and the HKH Empire set against Garichankar. Novum 0 between 0 and -1 (Diersant is trapped and used as a pawn, but both camps wield chronolysis as a tool)."
+    }
+  ]
+}

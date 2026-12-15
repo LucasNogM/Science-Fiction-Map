@@ -1,0 +1,352 @@
+{
+  "coder": "ctl-25",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "dr bloodmoney|dick",
+      "title": "Dr. Bloodmoney",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dr. Bloodmoney\"", "url": "https://en.wikipedia.org/wiki/Dr._Bloodmoney" },
+        { "label": "SFE, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" }
+      ],
+      "notes": "Novum -1 rather than -2 because the bomb is a threat but post-war Marin life is shown as a workable, even warm community; the would-be tyrant Hoppy is killed and Walt's broadcasts recover, hence horizon +1."
+    },
+    {
+      "key": "fourth mansions|lafferty",
+      "title": "Fourth Mansions",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Fourth Mansions\"", "url": "https://en.wikipedia.org/wiki/Fourth_Mansions" },
+        { "label": "SFE, entry \"Lafferty, R A\"", "url": "https://sf-encyclopedia.com/entry/lafferty_r_a" },
+        { "label": "Worlds Without End, \"Fourth Mansions\"", "url": "https://worldswithoutend.com/novel.asp?ID=290" }
+      ],
+      "notes": "Boundary science-fantasy: secret cabals (a blended telepathic group aspiring to a higher humanity, a virus plot) sit beside reincarnating Returnees and a Teresian allegory of Good against Evil, and the book is also on Pringle's Modern Fantasy list; no page read gives the ending, so horizon stays 0."
+    },
+    {
+      "key": "exile waiting|mcintyre",
+      "title": "The Exile Waiting",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"McIntyre, Vonda N\"", "url": "https://sf-encyclopedia.com/entry/mcintyre_vonda_n" },
+        { "label": "Wikipedia, \"Vonda N. McIntyre\"", "url": "https://en.wikipedia.org/wiki/Vonda_N._McIntyre" }
+      ],
+      "notes": "No Wikipedia article for the novel and SFE is brief, so the coding is light: an empathic young thief in Earth's decaying last city escapes offworld with a poet and a good pseudosib (engineered sibling) after the evil one dies; society -1 rather than -2 for want of detail."
+    },
+    {
+      "key": "jem|pohl",
+      "title": "Jem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Pohl, Frederik\"", "url": "https://sf-encyclopedia.com/entry/pohl_frederik" },
+        { "label": "Wikipedia, \"Frederik Pohl\" (Jem redirects there)", "url": "https://en.wikipedia.org/wiki/Jem_(novel)" },
+        { "label": "Marzaat, review \"Jem\"", "url": "https://marzaat.com/2023/11/22/jem/" }
+      ],
+      "notes": "Three Earth blocs (Fuel, Food, People) colonize Jem, arm its three native species and fight there; the epilogue's descendant utopia is read as ambivalent (desirable but withdrawing from technology), so horizon 0 rather than +1."
+    },
+    {
+      "key": "peace war|vinge",
+      "title": "The Peace War",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "new-physics", "mode": "originates" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Peace War\"", "url": "https://en.wikipedia.org/wiki/The_Peace_War" },
+        { "label": "Libertarian Futurist Society, Prometheus newsletter 5.4, \"The Peace War ending\"", "url": "https://lfs.org/newsletter/05/04/PeaceWarEnding.shtml" }
+      ],
+      "notes": "The bobble (a stasis field) coded as new-physics, with its one-way jump of the spaceplane crew into the future as time-travel; society -1 rather than -2 because the Peace Authority bans progress but Tinker life thrives in its gaps; the Tinkers topple the Authority, with Allison Parker's closing wish for a 20th-century government left as an open question. SFE refused the connection (HTTP 429)."
+    },
+    {
+      "key": "mary reilly|martin",
+      "title": "Mary Reilly",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mary Reilly (novel)\"", "url": "https://en.wikipedia.org/wiki/Mary_Reilly_(novel)" },
+        { "label": "Kirkus Reviews, \"Mary Reilly\"", "url": "https://www.kirkusreviews.com/book-reviews/valerie-martin-3/mary-reilly/" }
+      ],
+      "notes": "Boundary horror: a retelling of Jekyll and Hyde from a housemaid's diary, where Jekyll's transforming drug is inherited background and the focus is Mary's divided inner life and Victorian class; novum -1 rather than -2 because Hyde's violence stays mostly off the page. SFE refused the connection (HTTP 429)."
+    },
+    {
+      "key": "celestis|park",
+      "title": "Celestis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Park, Paul\"", "url": "https://sf-encyclopedia.com/entry/park_paul" }
+      ],
+      "notes": "A stranded Earth official and a native woman altering herself to pass as human fall in love on a run-down colony world whose native culture humans torment; the romance ends in tragedy, read by SFE as imperialism seen from a Third World standpoint. No Wikipedia article for the novel."
+    },
+    {
+      "key": "clash of kings|martin",
+      "title": "A Clash of Kings",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with magic and dragons",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Clash of Kings\"", "url": "https://en.wikipedia.org/wiki/A_Clash_of_Kings" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "blind lake|wilson",
+      "title": "Blind Lake",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Blind Lake (novel)\"", "url": "https://en.wikipedia.org/wiki/Blind_Lake_(novel)" },
+        { "label": "SFE, entry \"Wilson, Robert Charles\"", "url": "https://sf-encyclopedia.com/entry/wilson_robert_charles" }
+      ],
+      "notes": "Quantum-computer telescopes beyond human understanding watch a lobster-like alien, the facility is quarantined, and the twist is that the alien has been watching back; the pages give the twist and a turn toward transcendence but not the characters' outcome, so horizon stays 0."
+    },
+    {
+      "key": "privilege of the sword|kushner",
+      "title": "The Privilege of the Sword",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy of manners: invented city with no speculative novum",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Privilege of the Sword\"", "url": "https://en.wikipedia.org/wiki/The_Privilege_of_the_Sword" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "cryoburn|bujold",
+      "title": "Cryoburn",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Cryoburn\"", "url": "https://en.wikipedia.org/wiki/Cryoburn" },
+        { "label": "SFE, entry \"Bujold, Lois McMaster\"", "url": "https://sf-encyclopedia.com/entry/bujold_lois_mcmaster" }
+      ],
+      "notes": "Cryonics coded as longevity-immortality (death deferred) rather than time-travel's long sleep, since Bujold calls the book a meditation on death; Miles solves the cryocorps' scandal and political scheme, but critics note the economic injustice is left unfixed, hence horizon +1."
+    },
+    {
+      "key": "ocean at the end of the lane|gaiman",
+      "title": "The Ocean at the End of the Lane",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: supernatural beings and magic from another realm in rural England",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Ocean at the End of the Lane\"", "url": "https://en.wikipedia.org/wiki/The_Ocean_at_the_End_of_the_Lane" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "jade city|lee",
+      "title": "Jade City",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world where jade grants magical powers",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Jade City (novel)\"", "url": "https://en.wikipedia.org/wiki/Jade_City_(novel)" }
+      ],
+      "notes": "Lee says she treats jade magic 'almost in a science fictional way' (genetic aptitude, a tolerance drug), but the book presents it as magic in an invented country, so it stays out."
+    },
+    {
+      "key": "relentless moon|kowal",
+      "title": "The Relentless Moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternate-history", "mode": "conventional" },
+        { "code": "natural-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Relentless Moon\"", "url": "https://en.wikipedia.org/wiki/The_Relentless_Moon" },
+        { "label": "Kara.reviews, \"The Relentless Moon\"", "url": "https://kara.reviews/the-relentless-moon/" },
+        { "label": "Sea Lion Press, review \"The Relentless Moon\"", "url": "https://www.sealionpress.co.uk/post/relentless_moon" }
+      ],
+      "notes": "Lunar-colony molehunt against Earth First saboteurs, who resent who gets a future off a doomed Earth, plus a polio quarantine and Nicole's eating disorder; no page read gives the ending (SFE refused, HTTP 429), so horizon stays 0."
+    },
+    {
+      "key": "rakesfall|chandrasekera",
+      "title": "Rakesfall",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Vajra Chandrasekera\" (Rakesfall redirects there)", "url": "https://en.wikipedia.org/wiki/Rakesfall" },
+        { "label": "Vajra Chandrasekera, book page \"Rakesfall\" (review and jury excerpts)", "url": "https://vajra.me/books/rakesfall/" }
+      ],
+      "notes": "Boundary science-fantasy: two souls reincarnate among ghosts and war from mythic past through post-war Sri Lanka to a far-future Earth abandoned by humanity and the heat death of the universe; horizon +1 from the Le Guin Prize jury's 'grief, loss, and ultimately hope', since no page gives the ending in detail. SFE refused the connection (HTTP 429)."
+    }
+  ]
+}

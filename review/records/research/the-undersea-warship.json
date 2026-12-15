@@ -1,0 +1,35 @@
+{
+  "id": "the-undersea-warship",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book in Tokyo by Bunbudō in 1900 (Meiji 33), under the full title 海島冒険奇譚 海底軍艦 (Kaitō bōken kitan: Kaitei gunkan, 'Undersea Warship: A Fantastic Tale of Island Adventure'), written while the author was a law student at Tōkyō Senmon Gakkō (now Waseda); Hakubunkan handled sales, and a reprint followed the next year. It opened a six-volume series that ran to Tōyō bukyōdan (1907).",
+  "firstEdition": { "publisher": "Bunbudō", "place": "Tokyo", "year": 1900 },
+  "authors": [
+    { "id": "shunro-oshikawa", "name": "Shunrō Oshikawa", "nameOriginal": "押川春浪", "born": 1876, "died": 1914, "country": "JP", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A Japanese castaway, who narrates the story, reaches a remote island in the Indian Ocean; a boy, Hideo, is among the main characters. On the island he meets Captain Sakuragi, a scientist and naval officer who has lost faith in the government's will to resist the European powers preying on Asia and expects a war 'between the yellow and the white races', with Russia as the enemy. Sakuragi has left the navy and, with a handpicked crew of patriotic sailors, is secretly building a submarine of his own, the Denkōtei ('Lightning Ship'): a streamlined vessel with a spinning three-pronged ram at the bow, torpedo tubes, and a new chemical fuel that gives it enormous speed. After troubles over supplies and adventures in which the Japanese flag is planted, the submarine is completed. The narrator sails home with Sakuragi and his crew, and the Denkōtei arrives just in time to rescue a Japanese warship under attack by pirates, ready for the coming war that the later volumes of the series go on to tell.",
+  "readings": "The SFE ranks Oshikawa with Unno Jūza among the fathers of Japanese sf but calls the series strongly derivative of Verne's Vingt mille lieues sous les mers and its prose turgid; its Japan entry reads the book as Verne adapted for a Japanese audience, with Edisonades and patriotic scientists, in a literature bent on dragging Japan into the modern world by carving out colonies. Leigh Husband Kimmel (EBSCO) sees Sakuragi as a Nemo figure and the novel as a story of resistance to Western power and of modernizing without ceasing to be Japanese. Wikipedia notes that it foreshadowed the Russo-Japanese War and spread nationalist and patriotic themes among young readers; the SFE adds that the later volumes fed the future-war genre amid 'national hysteria'. The attitude is enthusiastic: the lone patriotic inventor and his war machine are celebrated, and the coming war is awaited, not feared.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Oshikawa Shunrō\"", "url": "https://sf-encyclopedia.com/entry/oshikawa_shunro", "note": "Bibliography (all six volumes Tokyo: Bunbudō), plot outline, Verne derivation, film adaptations." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Japan\"", "url": "https://sf-encyclopedia.com/entry/japan" },
+    { "label": "Leigh Husband Kimmel, \"Shunro Oshikawa\", EBSCO Research Starters (2024)", "url": "https://ebsco.com/research-starters/history/shunro-oshikawa" },
+    { "label": "Wikipedia (ja), \"海底軍艦\"", "url": "https://ja.wikipedia.org/wiki/海底軍艦", "note": "Series list, Denkōtei specifications, Russia as the enemy, adaptations." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Twenty Thousand Leagues Under the Seas (Jules Verne, 1869)",
+      "corpusId": "twenty-thousand-leagues",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Shunrō Oshikawa (1876-1914) imitated elements of Verne's Vingt mille lieues sous les mers [...] for a Japanese audience as Kaitō Bōken Kitan: Kaitei Gunkan",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Japan\"", "url": "https://sf-encyclopedia.com/entry/japan", "note": "The SFE author entry also calls the series 'strongly derivative' of Verne's novel, and Kimmel (EBSCO) writes that 'Captain Sakuragi, is modeled upon Verne's Captain Nemo'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE, both Wikipedias and the UPenn catalogue record of the 1972 facsimile of the Bunbudō edition of Meiji 33 (1900). The Japanese Wikipedia biography is inconsistent on the publisher (body text 文武社, bibliography 文武堂 with 博文館 as seller); the SFE gives Bunbudō. The English Wikipedia romanizes the subtitle 'Kidan', the SFE 'Kitan'. The synopsis rests on the SFE's outline and on EBSCO; no source read gives the castaway's name or a fuller account of the ending, and the Hideo detail comes from a search excerpt of a Ritsumeikan doctoral abstract and the Japanese Wikipedia (which mentions an unnamed boy as a main character). Sources disagree on weapons: the SFE and the Japanese Wikipedia give the Denkōtei torpedoes, the English Wikipedia says its warfare is ramming-based with no mention of torpedoes. No award: the 1988 Nihon SF Taisho went to Yokota and Aizu's biography of Oshikawa, not to the work. Film adaptations (Nikkatsu's Tōyō bukyōdan, 1927; Toho's Kaitei gunkan / Atragon, 1963, 'almost a different work'; the anime Shin kaitei gunkan, 1995) are not recorded as relation leads. No image of the 1900 edition was found on Commons (searches for 海底軍艦, 押川春浪, Kaitei Gunkan) or in the ja/en Wikipedia articles; a fan wiki shows an 'original (?) cover' of uncertain origin, not usable."
+}

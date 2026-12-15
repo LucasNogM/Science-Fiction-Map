@@ -1,0 +1,38 @@
+{
+  "id": "frankenstein-in-baghdad",
+  "conflicts": [
+    {
+      "field": "country",
+      "corpus": "LB",
+      "decision": "keep",
+      "value": "LB",
+      "reason": "The imprint page of the first edition ('الطبعة الأولى'), read in a digitized copy, names the publisher as منشورات الجمل with its seat ('مقر منشورات الجمل') in Beirut and Baghdad, gives a Beirut P.O. box ('بيروت - لبنان') as its address and carries '© Al-Kamel Verlag 2013' with a German postal address in Freiberg am Neckar, not Cologne; the book was thus issued from Beirut by the Beirut-Baghdad branch of the German-founded house, as the library catalogue record used for the corpus says, and the SFE's 'Cologne, Germany: Al Kamel Publishing' names the house's legal origin rather than the place of this edition.",
+      "sources": [
+        {
+          "label": "Ahmed Saadawi, فرانكشتاين في بغداد, 1st ed. (منشورات الجمل / Al-Kamel Verlag, 2013), title and imprint pages, OCR text of a digitized copy on the Internet Archive",
+          "url": "https://archive.org/details/febaghdad"
+        }
+      ]
+    },
+    {
+      "field": "year",
+      "corpus": "2013",
+      "decision": "keep",
+      "value": "2013",
+      "reason": "The first edition's imprint reads '© Al-Kamel Verlag 2013', matching the SFE and the catalogue record; the 2014 in Booker & Daraiseh is the year the novel won the International Prize for Arabic Fiction (announced 29 April 2014), not its publication year.",
+      "sources": [
+        {
+          "label": "Ahmed Saadawi, فرانكشتاين في بغداد, 1st ed., imprint page (Internet Archive digitized copy)",
+          "url": "https://archive.org/details/febaghdad"
+        },
+        {
+          "label": "ArabLit, 'Ahmed Saadawi Wins International Prize for Arabic Fiction for Frankenstein in Baghdad' (29 April 2014)",
+          "url": "https://arablit.org/2014/04/29/ahmed-saadawi-wins-international-prize-for-arabic-fiction-for-frankenstein-in-baghdad/"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "titles.en", "format"],
+  "confidence": "high",
+  "note": "The place of first publication was in doubt between Beirut (a library catalogue record: منشورات الجمل, 2013, 354 pp.) and Cologne (SFE: Al Kamel Publishing). The first edition's own imprint page gives the publisher's seat as Beirut-Baghdad with a Beirut postal address, and the copyright to Al-Kamel Verlag 2013 with a German address (Freiberg am Neckar), so country stays LB and year 2013; the 2014 sometimes given is the year of the International Prize for Arabic Fiction. The front matter opens with an epigraph from Mary Shelley's Frankenstein, which supports the Frankenstein relation the record draws from critics."
+}

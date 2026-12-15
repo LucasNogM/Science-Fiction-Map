@@ -1,0 +1,57 @@
+{
+  "id": "do-androids-dream-of-electric-sheep",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1966 and published in hardcover by Doubleday and Company, Garden City, New York, in 1968 (jacket by Harry Sehring). Reissued in 1982 by Ballantine/Del Rey under the variant title Blade Runner.",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1968 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1969, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" } }
+  ],
+  "synopsis": "After World War Terminus has left Earth radioactive and most animals extinct, a live animal is a mark of status and the poor keep electric copies; emigrants to Mars get android servants that only an empathy test can tell from humans. Rick Deckard, a San Francisco bounty hunter who owns an electric sheep, is sent to 'retire' six escaped Nexus-6 androids. In Seattle his test exposes Rachael Rosen, of the company that makes them, as an android. Back home he kills an android posing as a Soviet policeman, is arrested while hunting an android opera singer, and is taken to a false police station run by androids, where he meets Phil Resch, a bounty hunter who proves human but cold. With his bounties he buys a real goat. Rachael sleeps with him, then admits she seduces bounty hunters to stop them. The last three androids hide with John Isidore, a radiation-damaged 'chickenhead', and torment a spider; Mercer, messiah of the empathy religion, is exposed as a fake, yet a vision of him guides Deckard as he kills them. Rachael kills the goat. In the desert Deckard finds a toad thought extinct; it proves electric, and his wife Iran cares for it anyway.",
+  "readings": "For the SFE entry the novel 'effectively climaxed' Dick's series of novels about simulacra of human beings: in its depleted, 'derelict Ruined Earth' the decaying, fraudulent world may mirror the hunter's own state, and the trade in electric animals eases guilt over real extinction; the films, it adds, miss 'the compulsive everydayness of his nightmare worlds'. Critics cited by Wikipedia make empathy the line between human and android, a line the book blurs as the androids prove no colder than their hunters. Jill Galvan reads it as a 'bildungsroman of the cybernetic age', in which Deckard comes to terms with a quasi-alive environment; Sherryl Vint shows the boundary that denies ethical standing to animals and 'animalized' humans to be artificial. The attitude is bleak and ambiguous, ending in a weary acceptance of the artificial.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia (en), \"Do Androids Dream of Electric Sheep?\"", "url": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F", "note": "Plot; themes; Galvan (1997), Palmer (2003), Rickman (1995), Benesch (1999), Vint (2007)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:DoAndroidsDream.png",
+    "edition": "Doubleday and Company, Garden City, New York, 1968, hardcover (jacket by Harry Sehring)",
+    "isFirstEdition": true,
+    "notes": "On Wikimedia Commons, tagged public domain in the US (published 1931-1977 without a copyright notice; no notice on the jacket and no registration found), with a warning that it may still be protected in some other countries. Described as the first-edition hardcover; SFE credits the jacket to Harry Sehring, as does the file page."
+  },
+  "relationLeads": [
+    {
+      "work": "More Than Human (Theodore Sturgeon, 1953)",
+      "corpusId": "more-than-human",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Another influence on Dick was author Theodore Sturgeon, writer of More Than Human, a surrealistic story of humanity broken into different tiers, one controlling another through telepathic means.",
+      "source": { "label": "Wikipedia (en), \"Do Androids Dream of Electric Sheep?\"", "url": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F", "note": "The sentence names Sturgeon as an influence on Dick and cites More Than Human; it does not say exactly what the novel took from it." }
+    },
+    {
+      "work": "We Can Build You (Philip K. Dick, 1972)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Gregg Rickman cites another, earlier, and lesser-known Dick novel that also deals with androids, We Can Build You, asserting that Do Androids Dream of Electric Sheep? can be read as a sequel.",
+      "source": { "label": "Wikipedia (en), \"Do Androids Dream of Electric Sheep?\"", "url": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F", "note": "We Can Build You was written about 1962 but first published as a serial in 1969-1970 and as a book in 1972, after this novel; same author, so the type is uncertain." }
+    },
+    {
+      "work": "Blade Runner 2: The Edge of Human (K. W. Jeter, 1995)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Three novels intended as sequels to both Do Androids Dream of Electric Sheep? and Blade Runner [...] These official and authorized sequels were written by Dick's friend K. W. Jeter.",
+      "source": { "label": "Wikipedia (en), \"Do Androids Dream of Electric Sheep?\"", "url": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F", "note": "Followed by Replicant Night (1996) and Eye and Talon (2000); the sequels continue the film as much as the novel." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (Garden City, New York: Doubleday, 1968) and Wikipedia (Doubleday, 1968). Neither gives the month. The 1998 Locus all-time poll (51st place) is a list, not an award, and is left out. Film adaptations (Blade Runner, 1982; Blade Runner 2049, 2017) are not recorded as relations."
+}

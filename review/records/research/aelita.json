@@ -1,0 +1,73 @@
+{
+  "id": "aelita",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized as \"Aelita (Zakat Marsa)\" ('Aelita: Sunset of Mars') in the Moscow literary monthly Krasnaya Nov', from no. 6 of 1922 to the double issue 1-2 of 1923; begun by Tolstoy in Berlin emigration in 1921. Two book editions followed in 1923, one from the State Publishing House (Moscow-Petrograd) and one from I. P. Ladyzhnikov in Berlin.",
+  "firstEdition": { "publisher": "Gosudarstvennoe izdatel'stvo", "place": "Moscow-Petrograd", "year": 1923 },
+  "authors": [
+    { "id": "aleksey-tolstoy", "name": "Aleksey Tolstoy", "nameOriginal": "Алексей Николаевич Толстой", "born": 1883, "died": 1945, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Petrograd in August 1921 the engineer Mstislav Los, still grieving for his dead wife Katya, posts a notice seeking a companion for a flight to Mars; the demobilised Red Army soldier Aleksei Gusev signs on. Their egg-shaped craft lands among the cactus fields of a dying Mars, called Tuma, ruled from the city of Soatsera by the engineer Tuskub. His daughter Aelita teaches the visitors the language and tells them the planet's history: the Magatsitly, Atlanteans who fled their sinking continent, conquered the native Aolo, and their descendants became the ruling Martians. Tuskub, convinced that civilisation is doomed, means to destroy the city; the workers' leader Gor rises against him, and Gusev joins the revolt, while Los falls in love with Aelita and marries her by an ancient rite. Tuskub's forces crush the uprising from the underground labyrinth, Gor dies, Aelita is seized, and the wounded Los escapes with Gusev. Their craft comes down on Lake Michigan in 1925, four years having passed on Earth. Gusev tours with tall tales; Los returns to engineering. One winter evening radio stations catch a signal from Mars, and Los recognises Aelita's voice calling: 'Where are you, where are you?'",
+  "readings": "The SFE's Russia entry calls the book a 'landmark of early Soviet sf, inspired by Edgar Rice Burroughs', and its Tolstoy entry praises the 1920s text's 'narrative gusto' against the more compliant revision of 1939. Early critics (Bunin, Chukovsky, Shklovsky, Tynyanov) found it derivative and lightweight; Chukovsky held that the Martian revolution matters less than the love story, with Gusev as the lover's comic servant. Anatoly Britikov reads it as carrying the enlightened technocracy that Wells and Bogdanov had cast as progressive to its logical, deadly end; Elena Tolstaya and Omri Ronen read its moral against both Eurasianism and Smenovekhovstvo; Khadil Khalil notes its prediction of drug-based social control and of television. The attitude is ambivalent: revolution is hoped for and fails, Martian civilisation is decadent and doomed, and the love between worlds closes the book on longing.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Tolstoy, Alexei\"", "url": "https://sf-encyclopedia.com/entry/tolstoy_alexei" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Russia\"", "url": "https://sf-encyclopedia.com/entry/russia" },
+    { "label": "Википедия (ru), \"Аэлита (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Publication history, plot of the 1923 text, reception, sources and editions list." },
+    { "label": "Wikipedia (en), \"Aelita (novel)\"", "url": "https://en.wikipedia.org/wiki/Aelita_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Aelita_(cover_by_Shillingovsky).jpg",
+    "edition": "Gosudarstvennoe izdatel'stvo, Leningrad, 1927 (Collected Works, vol. 7), woodcut cover by Pavel Shillingovsky",
+    "isFirstEdition": false,
+    "notes": "No image of the 1923 Moscow-Petrograd or Berlin editions, nor of the Krasnaya Nov' issues, was found on Wikimedia Commons. This 1927 cover is the earliest Russian edition found, used in the Russian Wikipedia infobox; tagged PD-Russia-expired and PD in the US (published before 1931); artist Pavel Shillingovsky (1881-1942). The English Wikipedia infobox uses a non-free Fredonia Books cover (2001), not usable. Commons also holds 'Tolsztoj - Aelita (1926).jpg', apparently a Hungarian edition, not checked."
+  },
+  "relationLeads": [
+    {
+      "work": "A Princess of Mars (Edgar Rice Burroughs, 1912)",
+      "corpusId": "a-princess-of-mars",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "a landmark of early Soviet sf, inspired by Edgar Rice Burroughs",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Russia\"", "url": "https://sf-encyclopedia.com/entry/russia", "note": "The SFE names Burroughs, not a single book; the Russian Wikipedia cites Tynyanov on 'явные параллели с марсианскими романами Э. Берроуза' (clear parallels with Burroughs's Martian novels). The link to A Princess of Mars as the series' first volume is an assumption for the reviewer to confirm." }
+    },
+    {
+      "work": "The War of the Worlds (H. G. Wells, 1897)",
+      "corpusId": "the-war-of-the-worlds",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Ещё Юрий Тынянов обращал внимание на заимствования из «Войны миров» Уэллса, и явные параллели с марсианскими романами Э. Берроуза.",
+      "source": { "label": "Википедия (ru), \"Аэлита (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Attributed to Yury Tynyanov; the article reads the Martian cry 'улла' as an allusion to Wells." }
+    },
+    {
+      "work": "L'Atlantide (Pierre Benoit, 1919)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Непосредственным предшественником «Аэлиты» Е. Толстая называла «Атлантиду» Пьера Бенуа, за которую её автор удостоился Гонкуровской премии.",
+      "source": { "label": "Википедия (ru), \"Аэлита (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Attributed to Elena Tolstaya. (Benoit's novel in fact won the Grand Prix of the Académie française, not the Goncourt; the article's wording is quoted as is.)" }
+    },
+    {
+      "work": "Zemlya (Valery Bryusov, 1904)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Многие критики, включая западных, отмечали, что ключевой для марсианских глав «Аэлиты» конфликт [...] явно восходит к утопической драме Брюсова «Земля» 1904 года.",
+      "source": { "label": "Википедия (ru), \"Аэлита (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "The omitted clause names the Tuskub-Gor conflict." }
+    },
+    {
+      "work": "Andromeda: A Space-Age Tale (Ivan Yefremov, 1957)",
+      "corpusId": "andromeda",
+      "type": "influence",
+      "direction": "later",
+      "quote": "прямым продолжением «Аэлиты» называла «Туманность Андромеды»",
+      "source": { "label": "Википедия (ru), \"Аэлита (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "Attributed to Galina Stefan (University of Southern California), who calls Andromeda a 'direct continuation' of Aelita in a figurative sense, not a sequel; hence 'influence'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE Tolstoy entry (Krasnaya Nov' #6 1922 to #1-2 1923) and the Russian Wikipedia (no. 6, 1922 to no. 2, 1923). First book edition: two 1923 editions exist, Gosizdat (Moscow-Petrograd, 272 pp., series 'Biblioteka sovremennoi russkoi literatury', subtitled 'Zakat Marsa') and I. P. Ladyzhnikov (Berlin, printed in Leipzig, 236 pp., old orthography); which came first was not established, and the Russian Wikipedia lead says Petrograd. The text was revised in 1935-1938 for Detizdat (SFE dates the revision 1939), cutting the political and mystical passages; Bouis's 1981 English translation follows the revision, Flaxman (1950) and Fetzer (1985) the magazine text. Other relations stated in the Russian Wikipedia and not recorded as leads: Frederick Spencer Oliver's A Dweller on Two Planets (1894) as source of the Atlanteans' flight to Mars; Flaubert's Salammbô and Blavatsky/Scott-Elliott on Atlantis; Tolstoy's own Union of Five (1925) names engineer Los; later fan continuations (Potapov 1985, Andreev 1987, Bulychev's 'Tebe, prostoi marsianin' 1992, Golovachev's 'Magatsitly' 2004); the US film Flight to Mars (1951) alludes to it. Name given as 'Aleksei' in the novel; SFE spells the author 'Alexei Tolstoy'."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "the-makropulos-affair",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1922 by Aventinum in Prague as Věc Makropulos: Komedie o třech dějstvích (a comedy in three acts), with a cover by Josef Čapek, and first performed at the Vinohrady Theatre, Prague, on 21 November 1922. Which came first within 1922 was not established; both give the year 1922.",
+  "firstEdition": { "publisher": "Aventinum", "place": "Prague", "year": 1922 },
+  "authors": [
+    { "id": "karel-capek", "name": "Karel Čapek", "nameOriginal": null, "born": 1890, "died": 1938, "country": "CZ", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Prague, 1913. The century-old inheritance suit Gregor v. Prus is about to be lost when the famous singer Emilia Marty shows uncanny knowledge of it: she tells the lawyer Kolenatý where a lost will lies in the Prus house, and it is found there. What she wants is a sealed document left with the old baron. Cold to everyone, she rebuffs Albert Gregor, Jaroslav Prus and his son Janek, while the aged Count Hauk-Šendorf recognizes in her a Spanish lover of fifty years before. Prus gives her the envelope in exchange for a night with her; Janek, in love with her, kills himself, and she is indifferent. Signatures with the same initials, E. M., across three centuries lead to a mock trial, where she confesses that she is Elina Makropulos, born in Crete in 1585, daughter of Rudolf II's physician, who tested on her an elixir giving 300 years of life. Now 337 and ageing, she came to recover the formula, but says her endless life has left her bored, cynical and afraid of death. The men argue over its use, then each declines it; the young singer Kristina burns it over a candle, and Emilia, dying, laughs at the end of immortality.",
+  "readings": "The SFE says the play 'cloaks in comic routines the terrifying story' of an alluring, world-weary 300-year-old woman, ending in her 'ambivalently conceived death'. Čapek called it a comedy, drew on Metchnikoff's theory of ageing as self-poisoning, and in his preface held that a life of sixty years is 'adequate and good enough', against Shaw's optimism in Back to Methuselah; he rejected charges of pessimism. David B. Hogan (Hektoen International, 2026) reads its central idea as mortality giving life its worth, and its debate on who should own the elixir as still relevant. Ivan Klíma read it as urging people to live fully within their span, though he found the final lines contrived. Bernard Williams (1973) made Elina's case an argument that immortality would be tedious and undesirable. The work is sceptical of its novum.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Čapek, Karel\"", "url": "https://sf-encyclopedia.com/entry/capek_karel" },
+    { "label": "Wikipedia (cs), Věc Makropulos", "url": "https://cs.wikipedia.org/wiki/Věc_Makropulos" },
+    { "label": "Wikipedia (en), The Makropulos Affair", "url": "https://en.wikipedia.org/wiki/The_Makropulos_Affair" },
+    { "label": "David B. Hogan, \"Věc Makropulos and the ownership of immortality\", Hektoen International, Summer 2026", "url": "https://hekint.org/2026/07/06/vec-makropulos-and-the-ownership-of-immortality/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Josef_Čapek_-_Karel_Čapek,_Věc_Makropulos_(obálka_knihy,_1922).jpg",
+    "edition": "Aventinum, Prague, 1922",
+    "isFirstEdition": true,
+    "notes": "Commons file, 357 x 540 px, cover by Josef Čapek dated 1922, public domain (Josef Čapek died 1945), source the Společnost bratří Čapků site; used as the English Wikipedia infobox image with the caption 'First edition of Věc Makropulos (1922)'. The Commons page names no publisher, but the SFE confirms that the Aventinum 1922 edition had a hardback cover by Josef Čapek. Small image."
+  },
+  "relationLeads": [
+    {
+      "work": "Back to Methuselah (George Bernard Shaw, 1921)",
+      "corpusId": "back-to-methuselah",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "[The play] was initially seen as a response to Back to Methuselah, a series of five plays by George Bernard Shaw published in 1921. Čapek denied this link.",
+      "source": { "label": "David B. Hogan, \"Věc Makropulos and the ownership of immortality\", Hektoen International, Summer 2026", "url": "https://hekint.org/2026/07/06/vec-makropulos-and-the-ownership-of-immortality/", "note": "Contested lead: the source reports the reading and Čapek's denial. A German-language study in Bohemia (seen as a search excerpt) says Čapek's preface dates the idea three or four years before R.U.R. and says he knew Shaw's work only from an excerpt; the English Wikipedia says only that the two plays appeared at about the same time with very different conclusions. A reviewer should decide whether to keep it." }
+    },
+    {
+      "work": "The Makropulos Case: Reflections on the Tedium of Immortality (Bernard Williams, 1973)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "In his essay, Williams utilizes the case of Elina Makropulos to argue that an immortal life should not be desirable.",
+      "source": { "label": "Wikipedia (en), The Makropulos Affair", "url": "https://en.wikipedia.org/wiki/The_Makropulos_Affair", "note": "A philosophy essay, not fiction." }
+    },
+    {
+      "work": "Věc Makropulos, opera (Leoš Janáček, 1926)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "The work is most familiar as the basis of a 1926 opera by the great Czech composer Leoš Janáček (1854-1928).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Čapek, Karel\"", "url": "https://sf-encyclopedia.com/entry/capek_karel", "note": "An operatic adaptation; recorded as rewriting for want of an adaptation type." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and premiere agree in the SFE (Aventinum, Prague, 1922; first performed 21 November 1922, Vinohrady Theatre) and both Wikipedias. The corpus relevance note says the play treats longevity 'in reply to Shaw'; Hogan reports that Čapek denied the link, so the Shaw lead is recorded as contested. The ending: Wikipedia ends with Kristina burning the formula and Emilia laughing; the SFE speaks of 'her ambivalently conceived death', so the synopsis says she is dying; Hogan does not say whether she dies. English titles: The Makropoulos Secret (Burrell's unauthorized novel version, 1925), The Macropulos Secret (Selver, 1927), The Makropulos Affair (Jones and Graff, 1990)."
+}

@@ -1,0 +1,31 @@
+{
+  "reviewer": "project owner, phase 2 gate",
+  "changes": [
+    {
+      "id": "the-left-hand-of-darkness",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "reason": "biological-alteration, widened in 1.0 to humans whose biology differs from ours in sex, replaces alien-worlds"
+    },
+    {
+      "id": "the-time-machine",
+      "novum": [
+        { "code": "time-travel", "mode": "originates" },
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "reason": "biological-alteration, widened in 1.0 to the divergent evolution of humanity, added for the Eloi and Morlocks"
+    },
+    {
+      "id": "planet-of-the-apes",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "reason": "the ape society is built seriously in order to satirize humans, so its mode is develops, not satirizes"
+    }
+  ]
+}

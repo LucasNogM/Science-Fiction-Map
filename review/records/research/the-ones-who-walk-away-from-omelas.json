@@ -1,0 +1,74 @@
+{
+  "id": "the-ones-who-walk-away-from-omelas",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in October 1973 in New Dimensions 3, an original anthology edited by Robert Silverberg (Nelson Doubleday/Science Fiction Book Club hardcover; Signet paperback as New Dimensions III, February 1974); collected in Le Guin's The Wind's Twelve Quarters (New York: Harper and Row, 1975).",
+  "firstEdition": { "publisher": "Creative Education", "place": "Mankato, Minnesota", "year": 1993 },
+  "authors": [
+    { "id": "ursula-k-le-guin", "name": "Ursula K. Le Guin", "nameOriginal": null, "born": 1929, "died": 2018, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Short Story", "year": 1974, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Jupiter Award", "category": "Short Story", "year": 1974, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } }
+  ],
+  "synopsis": "A narrator describes the Festival of Summer in Omelas, a radiant seaside city of bells, processions and a horse race of young riders. Its people are neither simple nor dull: they have no king, soldiers, clergy or slaves, and their technology is modest. The narrator admits not knowing many details and invites the reader to imagine the city as he or she likes, then, sensing disbelief, tells one more thing. In a locked, filthy cellar under one of the buildings sits a neglected, feeble-minded child, who begs to be let out and is never answered. Everyone in Omelas knows that the city's happiness, beauty and abundance depend entirely on this child's misery, and that a single kind word to it would end them. Young people who are taken to see the child are horrified and weep, but most come to accept the bargain and return to their lives. A few, young and old, see the child and do not go home. Each walks alone out through the city gates toward the mountains. The narrator cannot describe where they go and says the place may not exist, but they seem to know where they are going.",
+  "readings": "The SFE calls it 'a bitter, deft sf/fantasy/fairytale parable about the cost of the good life', set in a town whose prosperity hinges on the 'unending misery of one small child'. Critics read it as a test of utilitarian ethics: Le Guin credited William James's 1891 image of a happiness bought by the suffering of 'a certain lost soul on the far-off edge of things', and noted that teachers use it to make students argue about morality. The ending is open: N. K. Jemisin argued that readers wrongly take Le Guin to mean that leaving is the only way to a better society, when the story asks one to 'fix' it, 'especially when there's nowhere to walk away to'. The attitude is morally alarmed: it questions any utopia built on hidden suffering and refuses to picture a better alternative.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Le Guin, Ursula K\"", "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k" },
+    { "label": "Wikipedia (en), \"The Ones Who Walk Away from Omelas\"", "url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas", "note": "Plot and ending; William James and Dostoevsky as sources; Spivack (1984); Jemisin in The Paris Review (2018); later responses." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:New_Dimensions_3.jpg",
+    "edition": "New Dimensions 3, ed. Robert Silverberg, Nelson Doubleday/Science Fiction Book Club, Garden City, New York, 1973, hardcover (cover by Dennis Anderson)",
+    "isFirstEdition": true,
+    "notes": "Cover of the anthology in which the story first appeared, as the cover rule for stories requires. Non-free file on English Wikipedia (fair use), captioned 'Cover of first edition' in the New Dimensions 3 article; source cited as an ISFDB record. Nothing on Commons. The story's own Wikipedia infobox shows the 1993 Creative Education single-story edition (File:TheOnesWhoWalkAwayFromOmelas.jpg), which is not the first appearance."
+  },
+  "relationLeads": [
+    {
+      "work": "The Moral Philosopher and the Moral Life (William James, 1891)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Le Guin gave credit to William James, who mentioned the idea in 1891, and she later wrote:",
+      "source": { "label": "Wikipedia (en), \"The Ones Who Walk Away from Omelas\"", "url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas", "note": "Philosophical essay, not fiction. The same section notes the scapegoat idea in Dostoevsky's The Brothers Karamazov (1880), which Le Guin said she had 'simply forgotten'; that is not recorded as a lead." }
+    },
+    {
+      "work": "The Ones Who Stay and Fight (N. K. Jemisin, 2018)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "N. K. Jemisin's 2018 collection How Long 'til Black Future Month? opens with a piece titled 'The Ones Who Stay and Fight', which is a direct response to Le Guin's story.",
+      "source": { "label": "Wikipedia (en), \"The Ones Who Walk Away from Omelas\"", "url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas" }
+    },
+    {
+      "work": "Why Don't We Just Kill the Kid in the Omelas Hole (Isabel J. Kim, 2024)",
+      "corpusId": "why-dont-we-just-kill-the-kid-in-the-omelas-hole",
+      "type": "response",
+      "direction": "later",
+      "quote": "Isabel J. Kim's short story 'Why Don't We Just Kill the Kid In the Omelas Hole' published in Clarkesworld Magazine in February 2024, is set after the events of Le Guin's story.",
+      "source": { "label": "Wikipedia (en), \"The Ones Who Walk Away from Omelas\"", "url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas", "note": "The next sentence: 'It discusses a third option besides staying in Omelas or walking away: killing the suffering child'. Excluded from the corpus." }
+    },
+    {
+      "work": "The Scholomance trilogy (Naomi Novik, 2020)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The Scholomance Trilogy builds a world based on Le Guin's short story.",
+      "source": { "label": "Wikipedia (en), \"The Ones Who Walk Away from Omelas\"", "url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas", "note": "Novik is named only in the cited Reactor essay (Elyse Martin, 2023), which reads the series as an answer to Le Guin. First volume: A Deadly Education (2020)." }
+    },
+    {
+      "work": "The World We Make (N. K. Jemisin, 2022)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Jemisin's 2022 novel The World We Make alludes to the story as well, using the descriptor 'Omelasian' in reference to children held captive in a basement.",
+      "source": { "label": "Wikipedia (en), \"The Ones Who Walk Away from Omelas\"", "url": "https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in SFE and Wikipedia (New Dimensions 3, 1973). The Locus 1974 short fiction poll placed it 6th, below the places recorded. firstEdition is the 31-page single-story hardcover for young readers (Creative Education, 1993), the only book of its own; Creative Education's place (Mankato, Minnesota) is from general knowledge of the publisher, not from a source read. Adaptations and echoes in other media (Star Trek: Discovery, Strange New Worlds, Dishonored, BTS's 'Spring Day', Jordan Peele's Us) are noted in Wikipedia but not recorded as leads."
+}

@@ -1,0 +1,183 @@
+{
+  "coder": "ctx-32 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "mrs-frisby-and-the-rats-of-nimh",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary (other): an animal fantasy in which mice, crows and an owl talk by convention, framing a science-fictional laboratory uplift that SFE reads under Uplift; the rats' long life is a side effect of the injections and is not coded separately. Society +1 rather than 0 because the rats' self-reliant colony, which refuses to live off people, is the society the book examines and favours, at the cost of two deaths and exile."
+    },
+    {
+      "id": "dying-inside",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "psi-powers", "mode": "develops" }],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops, with subverts arguable: the telepath as superman becomes a lonely, failing ordinary man whose fading gift stands for ageing and lost creative joy (SFE). Novum 0 because the gift both isolates Selig and is grieved as it goes; horizon 0 because the ending is a quiet reconciliation with Judith, his future left open."
+    },
+    {
+      "id": "the-sheep-look-up",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "ecological-crisis", "mode": "develops" }],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than originates: Make Room! Make Room! and the pollution debate came first, though the book became the reference pollution dystopia. Horizon -2: the closing image of America burning, seen from Ireland, forecloses hope within the book, even if critics read it as a warning."
+    },
+    {
+      "id": "the-embedding",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers speculative linguistics: invented or artificial languages and experiments on language and cognition (the Whorfian hypothesis), as in The Languages of Pao, Babel-17, The Embedding, Native Tongue and Story of Your Life. A novum code such as 'speculative-linguistics', or a widening of social-engineering to name language engineered to remake thought, would fit; here Sole's embedded-language experiment on orphan children is coded social-engineering (conditioning) as the nearest."
+      ],
+      "notes": "The question language-communication carries the book's central linguistic speculation that no novum code names (see proposal). Society -1 for great-power greed (the US-backed dam, the small nuclear device, the alien craft shot down) without a totalizing order; novum -1 because the breakthroughs excite but cost a cruel experiment on children and betrayals (SFE)."
+    },
+    {
+      "id": "the-continuous-katherine-mortenhoe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: no source read (SFE, the Wikipedia stub, the Nicoll review, Ian Sales on the film, a Goodreads thread, two web searches) says how Katherine's story ends, so horizon stays 0. Main novum is the society that has almost abolished early death and consumes a dying woman's pain as spectacle, with Roddie's camera eyes second; novum -1 for wariness of a camera 'without mind and therefore without compassion' rather than outright alarm."
+    },
+    {
+      "id": "high-rise",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [{ "code": "alternative-society", "mode": "develops" }],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "good-society", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary (other), as in the corpus: an 'urban disaster novel set in the present' (SFE) whose only departure is the self-contained tower and its residents' regression; good-society records the tower as architecture that gives the social order its form. Not marked ambivalent, but Ballard presents the collapse as something the residents secretly want, which keeps novum and horizon at -1 rather than -2 (Laing settles contentedly in the ruins, Wilder joins the children on the roof)."
+    },
+    {
+      "id": "z-for-zachariah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Post-collapse develops: the Last Man theme becomes a morally complex struggle in which Ann refuses the role Loomis would impose (subverts is arguable for the Adam-and-Eve convention). Horizon +1: Ann leaves the valley wounded but hoping to find other survivors; SFE calls her victory ambiguous."
+    },
+    {
+      "id": "man-plus",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum 0: SFE calls the novel cynical and the rebuilt body detaches Roger from feeling and from Earth, but it works and he comes to belong on Mars; the networked computers that narrate and steer events add wariness that keeps it from +1. Horizon 0: the colony stands, but the world stays near war and the machines' projections end in something they cannot identify."
+    },
+    {
+      "id": "triton",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Ambivalent: the subtitle 'An Ambiguous Heterotopia' answers The Dispossessed's 'An Ambiguous Utopia', and the book deliberately sustains both readings of a society whose near-total freedom cannot cure its hero; society +1 for that free, plural order with visible costs (the war). Mode develops, with subverts arguable, since the admiring visitor of the utopian tradition gives way to an unhappy native; biological-alteration codes changes of sex and orientation on demand."
+    },
+    {
+      "id": "a-scanner-darkly",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "social-engineering", "mode": "develops" }],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering covers both Substance D, an engineered drug grown by the New-Path rehabilitation network, and the surveillance apparatus (holo-scanners, scramble suit); the drug's splitting of Arctor's brain is not coded again as biological-alteration. Society -2 for a near-future surveillance state that preys on addicts (-1 defensible, as the book's focus is the users' lives); horizon -1 because Bruce hides a blue flower for his friends."
+    }
+  ]
+}

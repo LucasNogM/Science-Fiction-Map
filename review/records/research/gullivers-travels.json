@@ -1,0 +1,103 @@
+{
+  "id": "gullivers-travels",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published anonymously in London on 28 October 1726 by Benjamin Motte, in two volumes, as Travels into Several Remote Nations of the World. In Four Parts. By Lemuel Gulliver, First a Surgeon, and Then a Captain of Several Ships. A revised text appeared in George Faulkner's Dublin edition of Swift's works in 1735; the short title Gulliver's Travels first appeared in that edition's prefatory material, not on its title page.",
+  "firstEdition": { "publisher": "Benjamin Motte", "place": "London", "year": 1726 },
+  "authors": [
+    { "id": "jonathan-swift", "name": "Jonathan Swift", "nameOriginal": null, "born": 1667, "died": 1745, "country": "IE", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Lemuel Gulliver, a ship's surgeon, tells of four voyages. Shipwrecked on Lilliput, he is captured by people six inches tall, serves their emperor by hauling away the fleet of rival Blefuscu, is condemned on charges that include putting out a palace fire by urinating on it, and escapes home. In Brobdingnag, a land of giants, he is exhibited by a farmer, sold to the queen, and dismays the king with his praise of Europe and its gunpowder before an eagle drops his travelling box into the sea. On the third voyage he visits the flying island of Laputa, whose abstracted savants crush rebel cities below, the Academy of Lagado and its absurd projects, an island where he summons the dead, and Luggnagg, whose immortal Struldbruggs age without end. Finally, set adrift by mutineers, he reaches the land of the Houyhnhnms, rational horses who share it with brutish humanlike Yahoos; coming to see all humans as Yahoos, he wants to stay, but the horses' assembly expels him. Rescued by a kind Portuguese captain he can barely endure, he returns to England, where he shuns his family and spends his days talking to his horses.",
+  "readings": "The SFE entry calls it perhaps the most important of all proto-sf, in part pure sf that uses and invents narrative strategies of verisimilitude basic to the genre; its satire of Royal Society-style experiments, many of which became staples of later sf, gives the first characteristic appearance of the mad scientist, though Swift has sympathy for the projectors' imaginative enthusiasm, and its deadpan advocacy of outrageous proposals has shaped dystopian fiction. Wikipedia names its themes as satire of European government and religious quarrels, whether humans are born or become corrupt, and ancients against moderns: Arthur Case, R. S. Crane and Edward Stone read Gulliver's final misanthropy as comic exaggeration or madness rather than Swift's own; Warren Montag reads it as a rebuttal of Defoe's optimism about the individual; Allan Bloom sees Laputa as an early doubt about the costs of scientific enthusiasm. Its outlook is satirical and sceptical of human pride and of science's pretensions.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Swift, Jonathan\"", "url": "https://sf-encyclopedia.com/entry/swift_jonathan" },
+    { "label": "Wikipedia (en), \"Gulliver's Travels\"", "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Gullivers_travels.jpg",
+    "edition": "Benjamin Motte, London, 1726",
+    "isFirstEdition": true,
+    "notes": "Described as 'Title page of first edition of Gulliver's Travels by Jonathan Swift'; Public Domain Mark; no source or photographer recorded (a metadata keyword mentions Armagh Public Library). The image is landscape (2,311 × 1,777 px), so it probably shows the opening spread, with the frontispiece portrait of Gulliver facing the title page; check by eye. A cropped version exists (File:Gullivers_travels_(cropped).jpg). Used in the English Wikipedia infobox with the caption 'First edition of Gulliver's Travels, printed in London (1726)'."
+  },
+  "relationLeads": [
+    {
+      "work": "A True Story (Lucian of Samosata, 160)",
+      "corpusId": "a-true-story",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Lucian's True Story inspired both Sir Thomas More's Utopia (1516) and Jonathan Swift's Gulliver's Travels (1726).",
+      "source": { "label": "Wikipedia (en), \"Lucian\"", "url": "https://en.wikipedia.org/wiki/Lucian", "note": "The SFE entry \"Lucian\" says of the True History: 'The tale was influential upon François Rabelais and Jonathan Swift, both of whom clearly found Lucian a bracing model.'" }
+    },
+    {
+      "work": "New Atlantis (Francis Bacon, 1626)",
+      "corpusId": "new-atlantis",
+      "type": "subversion",
+      "direction": "earlier",
+      "quote": "New Atlantis and other writings of Bacon inspired the formation of the Royal Society. Jonathan Swift parodied them both in book III of Gulliver's Travels.",
+      "source": { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis", "note": "Marked 'citation needed'. The SFE entry \"Swift, Jonathan\" says the Royal Society's projects are satirized in Part III, without naming New Atlantis." }
+    },
+    {
+      "work": "The Man in the Moone (Francis Godwin, 1638)",
+      "corpusId": "the-man-in-the-moone",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The Laputan language of Jonathan Swift, who was a distant relation of Godwin's, may have been influenced by The Man in the Moone, either directly or through Cyrano de Bergerac.",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone", "note": "Hedged ('may have been')." }
+    },
+    {
+      "work": "The Other World: Comical History of the States and Empires of the Moon (Cyrano de Bergerac, 1657)",
+      "corpusId": "the-states-and-empires-of-the-moon",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "went on to influence many other works seen as early science fiction, [including] Jonathan Swift's novel Gulliver's Travels",
+      "source": { "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"", "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon", "note": "Taken from the research file for the-states-and-empires-of-the-moon, not re-read here." }
+    },
+    {
+      "work": "Robinson Crusoe (Daniel Defoe, 1719)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Published seven years after Daniel Defoe's successful Robinson Crusoe, Gulliver's Travels may be read as a systematic rebuttal of Defoe's optimistic account of human capability.",
+      "source": { "label": "Wikipedia (en), \"Gulliver's Travels\"", "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels", "note": "The article cites Warren Montag, The Unthinkable Swift, for Swift's refutation of the notion, which Defoe's work seems to suggest, that the individual precedes society." }
+    },
+    {
+      "work": "The Island of Doctor Moreau (H. G. Wells, 1896)",
+      "corpusId": "the-island-of-doctor-moreau",
+      "type": "influence",
+      "direction": "later",
+      "quote": "over and above the very numerous Gulliver spinoffs, its influence on subsequent sf, both direct and indirect, has been enormous, as for example on H G Wells's The Island of Dr Moreau (1896) and, even more directly, on his late satire Mr Blettsworthy on Rampole Island (1928).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Swift, Jonathan\"", "url": "https://sf-encyclopedia.com/entry/swift_jonathan" }
+    },
+    {
+      "work": "Mr Blettsworthy on Rampole Island (H. G. Wells, 1928)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "over and above the very numerous Gulliver spinoffs, its influence on subsequent sf, both direct and indirect, has been enormous, as for example on H G Wells's The Island of Dr Moreau (1896) and, even more directly, on his late satire Mr Blettsworthy on Rampole Island (1928).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Swift, Jonathan\"", "url": "https://sf-encyclopedia.com/entry/swift_jonathan" }
+    },
+    {
+      "work": "Voyage to Faremido (Frigyes Karinthy, 1916)",
+      "corpusId": "voyage-to-faremido",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Hungarian writer Frigyes Karinthy wrote two satirical novels with Gulliver as the protagonist. The first, Voyage to Faremido (1916), is about artificial intelligence, and the second, Capillaria (1921), describes an underwater world inhabited by women and the result of the first sexual encounter between men and women.",
+      "source": { "label": "Wikipedia (en), \"Gulliver's Travels\"", "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels", "note": "Typed as continuation because Karinthy's novels take Gulliver as their protagonist; the source does not use the word sequel." }
+    },
+    {
+      "work": "Capillaria (Frigyes Karinthy, 1921)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Hungarian writer Frigyes Karinthy wrote two satirical novels with Gulliver as the protagonist. The first, Voyage to Faremido (1916), is about artificial intelligence, and the second, Capillaria (1921), describes an underwater world inhabited by women and the result of the first sexual encounter between men and women.",
+      "source": { "label": "Wikipedia (en), \"Gulliver's Travels\"", "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE and Wikipedia: London, Benjamin Motte, 28 October 1726, anonymous, two volumes, original title as in the corpus (the SFE gives the full title through 'Captain of Several Ships'). Swift was born and died in Dublin, so his country is given as IE although the book was first published in London (corpus country GB, which is correct for the place of publication). The SFE entry is signed JC/MA/PN. Wikipedia also lists later works with flying islands (Asimov's 'Shah Guido G', Heinlein's Starman Jones), Borges's 'El informe de Brodie' (inspired by the last voyage) and the anonymous sequel Memoirs of the Court of Lilliput; not recorded as leads because only fragments of those sentences were seen. No awards existed for a work of this period."
+}

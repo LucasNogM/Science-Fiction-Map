@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "edisons-conquest-of-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "future-war",
+          "mode": "develops"
+        },
+        {
+          "code": "space-travel",
+          "mode": "develops"
+        },
+        {
+          "code": "organized-science",
+          "mode": "originates"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 2
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 2,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "dropped alien-invasion (A); kept organized-science (B, C)"
+    }
+  ]
+}

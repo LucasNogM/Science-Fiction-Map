@@ -1,0 +1,49 @@
+{
+  "id": "crash",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Jonathan Cape, London, in June 1973, as Crash (jacket designed by Bill Botten). The idea had been aired in a chapter of The Atrocity Exhibition (1970) and in Harley Cokeliss's short film Crash! (1971), in which Ballard appears.",
+  "firstEdition": { "publisher": "Jonathan Cape", "place": "London", "year": 1973 },
+  "authors": [
+    { "id": "j-g-ballard", "name": "J. G. Ballard", "nameOriginal": null, "born": 1930, "died": 2009, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The narrator, who shares the author's name, James Ballard, begins by announcing that Vaughan has died in his last car crash, and tells what led to it. Ballard is badly hurt in a collision near London Airport that kills the other driver; after his recovery he starts an affair with the dead man's widow, Helen, who was in the car, while keeping up an open marriage with his wife Catherine. He falls under the spell of Robert Vaughan, a former television scientist who photographs crashes and their victims and leads a circle of crash survivors, among them the stunt driver Seagrave and the crippled Gabrielle. They restage the fatal crashes of stars such as James Dean and Jayne Mansfield and seek sexual release in wrecked cars and wounds, 'a new sexuality, born from a perverse technology'. Ballard's fixation on Vaughan ends in sex between them under LSD. Vaughan dreams of dying in a head-on collision with Elizabeth Taylor; trying to stage it, he is killed when his car leaves an airport flyover and crashes onto a bus. Afterwards Ballard returns to Catherine and begins to plan the crash that will kill him.",
+  "readings": "The SFE calls it 'Perhaps the best example of \"pornographic\" sf', 'Brightly lit and powerfully written' but 'difficult for many readers to come to terms' with: it dwells on 'the psychological satisfactions of danger, mutilation and death on the roads' and, with Concrete Island and High-Rise, on how 'the technological landscape may be fulfilling and reflecting our own ambiguously \"worst\" desires'. Jean Baudrillard hailed it as 'the first great novel of the universe of simulation', in which technology, sex and death fuse and no moral verdict is passed. Ballard first called it 'a warning against that brutal, erotic and overlit realm', later 'a psychopathic hymn' with a point; for Zadie Smith it is 'an existential book about how everybody uses everything'. Its attitude is deliberately ambiguous: fascinated rather than alarmed, a cautionary tale that refuses to condemn.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ballard, J G\"", "url": "https://sf-encyclopedia.com/entry/ballard_j_g" },
+    { "label": "Wikipedia (en), \"Crash (Ballard novel)\"", "url": "https://en.wikipedia.org/wiki/Crash_(Ballard_novel)", "note": "Plot outline; Ballard's statements; Baudrillard, Zadie Smith; the 1971 film and The Atrocity Exhibition." },
+    { "label": "Wikipedia (de), \"Crash (Roman)\"", "url": "https://de.wikipedia.org/wiki/Crash_(Roman)", "note": "Fuller plot, including Vaughan's death and the ending; Lehmkuhl, Uthoff, Nünning." },
+    { "label": "Joshua Glenn, \"New Wave Sci-Fi 75 (46)\", HiLoBrow (2018)", "url": "https://www.hilobrow.com/2018/08/19/new-wave-sci-fi-75-46/", "note": "Characters of Vaughan's circle; reading as an ironic picaresque." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Crash(1stEd).jpg",
+    "edition": "Jonathan Cape, London, 1973, hardcover (jacket by Bill Botten)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the 1973 Jonathan Cape first edition and captioned 'Cover of first edition (hardcover) by Bill Botten'; SFE also credits Bill Botten. Nothing on Commons for the novel."
+  },
+  "relationLeads": [
+    {
+      "work": "The Atrocity Exhibition (J. G. Ballard, 1970)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "In 1971, Harley Cokeliss directed a short film entitled Crash! based on a chapter in J. G. Ballard's book The Atrocity Exhibition, where Ballard is featured, talking about the ideas in his book. Ballard later developed the idea, resulting in Crash.",
+      "source": { "label": "Wikipedia (en), \"Crash (Ballard novel)\"", "url": "https://en.wikipedia.org/wiki/Crash_(Ballard_novel)", "note": "The author's own earlier book; the chain runs through the 1971 film. Not in the corpus index." }
+    },
+    {
+      "work": "On the Road (Jack Kerouac, 1957)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "a pessimistic, avant-garde response to the all-American optimism of Kerouac's On the Road",
+      "source": { "label": "Joshua Glenn, \"New Wave Sci-Fi 75 (46)\", HiLoBrow (2018)", "url": "https://www.hilobrow.com/2018/08/19/new-wave-sci-fi-75-46/", "note": "A critic's reading, not the author's statement; not sf." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (Jonathan Cape, London, 1973; Wikipedia gives June). sfadb lists no award or poll place for the novel. The ending (Ballard planning his own fatal crash) comes from the German Wikipedia; the English article does not describe it. Later works inspired by the novel (The Normal's 'Warm Leatherette', 1978; Cronenberg's film, 1996) are adaptations or songs, not recorded as leads."
+}

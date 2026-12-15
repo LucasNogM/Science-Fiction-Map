@@ -1,0 +1,37 @@
+{
+  "note": "The coordinator's decisions on the two readings, applied after them. One rule for the whole project: what a work's own record states without a spoiler mark (its significance, its premise, its discussion) is not hidden in a lineage either, whether the step is the work's own or names it. The first reading marked these famous outlines; the records leave them unmarked. One exception, the reader's decision of 2026-11-02: that Morel's visitors are recordings, the central revelation of The Invention of Morel, is hidden wherever a lineage text tells it, although the record states it.",
+  "lineages": {
+    "deep-time": {
+      "summary": { "spoiler": false, "why": "Rewritten without the endings it told (review/context/curation.json), at the reader's request of 2026-11-02 that no summary need the spoiler switch." }
+    },
+    "empire-and-colony": {
+      "summary": { "spoiler": false, "why": "Rewritten without the final episode of Niels Klim (review/context/curation.json), at the reader's request of 2026-11-02." }
+    },
+    "first-contact": {
+      "summary": { "spoiler": false, "why": "Rewritten without the dark-forest law (review/context/curation.json), at the reader's request of 2026-11-02." }
+    },
+    "networks-and-simulations": {
+      "summary": { "spoiler": false, "why": "Rewritten without the revelation of The Invention of Morel (review/context/curation.json), at the reader's request of 2026-11-02 that no summary need the spoiler switch." },
+      "steps": [
+        { "work": "the-invention-of-morel", "spoiler": true, "why": "It tells that the visitors are recordings Morel's machine replays, the novel's central revelation (the reader's decision of 2026-11-02)." },
+        { "work": "time-out-of-joint", "spoiler": true, "why": "'Morel's images overlay one island' gives away The Invention of Morel's revelation." }
+      ]
+    },
+    "altered-body": {
+      "steps": [
+        { "work": "dr-jekyll-and-mr-hyde", "spoiler": false, "why": "The record states the split into Jekyll and Hyde without a spoiler mark." },
+        { "work": "the-island-of-doctor-moreau", "spoiler": false, "why": "Marked only for naming Jekyll's drug, which the Jekyll record states openly." },
+        { "work": "the-girl-who-was-plugged-in", "spoiler": false, "why": "Marked only for naming Jekyll's second body, which the Jekyll record states openly." },
+        { "work": "zoo-city", "spoiler": false, "why": "Marked only for naming Jekyll's vices given a body, which the Jekyll record states openly." },
+        { "work": "never-let-me-go", "spoiler": false, "why": "The record states the donations and that the clones never revolt without a spoiler mark." }
+      ]
+    },
+    "creature-and-creator": {
+      "summary": { "spoiler": false, "why": "The R.U.R. record states the Robots' revolt without a spoiler mark." },
+      "steps": [
+        { "work": "frankenstein", "spoiler": false, "why": "The record states the creation that turns on its creator without a spoiler mark." },
+        { "work": "rur", "spoiler": false, "why": "The record states the revolt against the makers without a spoiler mark." }
+      ]
+    }
+  }
+}

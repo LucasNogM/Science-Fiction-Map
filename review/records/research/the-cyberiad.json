@@ -1,0 +1,49 @@
+{
+  "id": "the-cyberiad",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as the collection Cyberiada by Wydawnictwo Literackie, Kraków, in 1965, in paperback with a cover by Daniel Mróz. It gathered the stories of the robot constructors Trurl and Klapaucius: three of them ('Jak ocalał świat', 'Maszyna Trurla', 'Wielkie lanie') had appeared in Bajki robotów (1964), while the seven sallies and the tale of King Genius's storytelling machines appeared here first.",
+  "firstEdition": { "publisher": "Wydawnictwo Literackie", "place": "Kraków", "year": 1965 },
+  "authors": [
+    { "id": "stanis-aw-lem", "name": "Stanisław Lem", "nameOriginal": null, "born": 1921, "died": 2006, "country": "PL", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Trurl and Klapaucius, rival and friendly robot 'constructors', build marvellous machines in a pseudo-medieval cosmos peopled by machines, where humans are a legend. Trurl makes a machine that can create anything beginning with N; ordered to make Nothing, it starts erasing the universe, which stays full of holes. Another machine insists that two and two make seven and ravages the land until destroyed. On their seven sallies the pair end a war by linking two armies into one peaceable mind; build an Electronic Bard so perfect that it must be exiled to a distant star; trap a tyrant's hunt with three policemen who arrest him; release dragons of probability; and bury the pirate Pugg under a demon that pours out endless facts. In the seventh sally Trurl builds a miniature kingdom for an exiled tyrant; Klapaucius convinces him that its tiny subjects truly suffer, and when they go back the little people have become a spacefaring civilization and cast the tyrant out. The book ends with the tale of the three storytelling machines Trurl builds for King Genius: nested fables, the last of a solipsistic robot born and destroyed by chance, which so please the king that he spares Trurl's life.",
+  "readings": "The SFE places the Trurl-Klapaucius cycle among Lem's grotesque stories, 'informed by such humanizing fun, black Satire or allegorical Iconoclasm'. Lem's official site reads them as fables in which constructors replace wizards and miracles are feats of engineering: cruel, power-hungry kings mirror those of human history, and naive reformers who believe one good idea can save the world see their schemes end badly. Leslie Fiedler found the book 'truly amusing and profoundly disturbing at the same time'; the New York Review of Books said it 'can be read on two levels', and later scholars (Barresi, 1987; Bartolotta, 2023) stress its political messages and its critique of anthropocentrism. German Wikipedia reads the cycle as critical of technology: attempts to create or improve worlds fail, and its theme is the clash of ethics and technique and the failure of blind faith in progress. The attitude is comic and satirical, sceptical of perfectibility rather than despairing.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lem, Stanisław\"", "url": "https://sf-encyclopedia.com/entry/lem_stanislaw" },
+    { "label": "Stanisław Lem official site, \"The Cyberiad\"", "url": "https://english.lem.pl/works/novels/the-cyberiad" },
+    { "label": "Wikipedia (de), \"Kyberiade\"", "url": "https://de.wikipedia.org/wiki/Kyberiade" },
+    { "label": "Wikipedia (en), \"The Cyberiad\"", "url": "https://en.wikipedia.org/wiki/The_Cyberiad" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheCyberiad.jpg",
+    "edition": "Wydawnictwo Literackie, Kraków, 1965; cover by Daniel Mróz",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, 250 x 408 px, captioned 'First edition (Polish)'; source given as Lemopedia, lem.pl/lemopedia/Cyberiad_Polish_WL_1965. License would be 'citation'; credit Daniel Mróz (SFE bibliography: 'pb/Daniel Mróz'). No Cyberiada cover on Wikimedia Commons (search returned nothing); the Polish article has no infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "SimCity (Will Wright, 1989)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "was also an inspiration of the game SimCity",
+      "source": { "label": "Wikipedia (en), \"The Cyberiad\"", "url": "https://en.wikipedia.org/wiki/The_Cyberiad", "note": "Said of 'The Seventh Sally', in which Trurl creates a miniature mechanical kingdom for a tyrant to play with. A video game, not in the corpus." }
+    },
+    {
+      "work": "Victim of the Brain (Piet Hoenderdos, 1988)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Expedition Seven was adapted as part of the script for the film Victim of the Brain (1988)",
+      "source": { "label": "Wikipedia (pl), \"Cyberiada\"", "url": "https://pl.wikipedia.org/wiki/Cyberiada", "note": "Paraphrase of the Polish article; English Wikipedia says the same, calling the segment 'The Perfect Imitation'. A film adaptation of one story; the director's name is from general knowledge, not from the source." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1965, Wydawnictwo Literackie (Kraków), title and format agree in the SFE bibliography, English and Polish Wikipedia, Lem's official site and the SFADB title list ('Seabury Press, 1974; Poland 1965'). Contents grew over later editions: 'Altruizyna' (first in Polowanie, 1965) closes the English Cyberiad (trans. Michael Kandel, The Cyberiad: Fables for the Cybernetic Age, Seabury Press, New York, 1974; Secker & Warburg, 1975), and 'Kobyszczę' (1971), 'Edukacja Cyfrania' (1976) and 'Powtórka' (1979) joined later Polish editions; German Wikipedia counts 15 stories written 1957-1971. The synopsis follows the 1965 order as given in Polish Wikipedia, ending with the tale of King Genius's machines; plot details are from German Wikipedia, which does not use Kandel's English names (Pugg is from English Wikipedia). No award for this book on SFADB; English Wikipedia's claim that Kandel 'was nominated for numerous awards' is tagged as needing a citation, and a search found no confirmation of a National Book Award nomination. German Wikipedia also says the cycle parodies Voltaire-style philosophical tales, a general relation not recorded as a lead. Lem: born Lwów (now Lviv, Ukraine) 12 September 1921, died Kraków 27 March 2006 (SFE)."
+}

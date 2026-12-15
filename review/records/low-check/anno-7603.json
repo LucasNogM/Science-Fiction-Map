@@ -1,0 +1,33 @@
+{
+  "id": "anno-7603",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1781",
+      "decision": "keep",
+      "value": "1781",
+      "reason": "The National Library of Norway catalogues and has digitized an edition 'Anno 7603 : Skuespil i sex Acter', Kjøbenhavn, [Trykt paa Gyldendals Forlag], 1781, 119 pp., in Gyldendal's series 'Nye Originale Skuespil'; it also holds a separate later printing, 'Anno 7603', Kiøbenhavn 1785, 'Trykt hos P. Horrebow', which is the text the Arkiv for Dansk Litteratur and Project Gutenberg reproduce, so the SFE's 1785 most likely reflects that reprint (or Wessel's death year), not the first edition.",
+      "sources": [
+        {
+          "label": "Nasjonalbiblioteket (National Library of Norway), catalogue record and digitized copy of the 1781 Gyldendal edition (URN:NBN:no-nb_digibok_2019041226001)",
+          "url": "https://api.nb.no/catalog/v1/items?q=urn:%22URN:NBN:no-nb_digibok_2019041226001%22"
+        },
+        {
+          "label": "Nasjonalbiblioteket, catalogue search 'Anno 7603' (lists both the 1781 Gyldendal edition and the 1785 Horrebow printing)",
+          "url": "https://api.nb.no/catalog/v1/items?q=%22Anno%207603%22&searchType=FULL_TEXT_SEARCH"
+        },
+        {
+          "label": "Project Gutenberg eBook #48962, title page of the 1785 Horrebow printing (from Arkiv for Dansk Litteratur scans)",
+          "url": "https://www.gutenberg.org/cache/epub/48962/pg48962-images.html"
+        },
+        {
+          "label": "Wikipedia (no), Anno 7603",
+          "url": "https://no.wikipedia.org/wiki/Anno_7603"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "The year was in doubt between 1781 (corpus, Norwegian Wikipedia) and 1785 (SFE entries Time Travel and Denmark). The National Library of Norway holds and has digitized the 1781 Copenhagen edition printed for Gyldendal ('Skuespil i sex Acter', 119 pp., series 'Nye Originale Skuespil'), and catalogues the 1785 Horrebow printing separately, so 1781 is the first edition and the SFE's 1785 is a later printing. The play was never staged, so no premiere precedes 1781."
+}

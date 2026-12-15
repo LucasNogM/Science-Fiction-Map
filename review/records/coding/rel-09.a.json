@@ -1,0 +1,187 @@
+{
+  "coder": "rel-09 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-science-fiction-hall-of-fame-volume-one",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Codes summarize 26 stories by what recurs: alien contact (Weinbaum, Brown, Leinster, Bradbury, Zelazny), robots and androids (del Rey, Simak, Boucher, Bester), mutation and enhancement (Merril, Matheson, Bixby, Keyes); time travel (Campbell, Kuttner and Moore, Kornbluth) is an equally plausible third code. Mode develops for the book as a whole, though some stories gave their idea its form (Weinbaum's sympathetic alien, Leinster's first contact). Religion-faith records Boucher, Clarke, Zelazny and Asimov's cultists; survival Godwin, Brown and Blish. Stance averages mixed attitudes; the book's celebratory attitude is to the canon, not to any novum."
+    },
+    {
+      "id": "334",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ecological-crisis records overpopulation (Shippey's reading); social-engineering the MODICUM rating that licenses marriage and children; state-power its bureaucratic indifference. Society -1 rather than -2 by the conservative rule: the administered city is degraded and unjust but not totalitarian, and Clute reads it as our present made more straitened. Horizon -1: endurance without escape, though Shippey notes it refuses plain doom."
+    },
+    {
+      "id": "beyond-apollo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Venusians are one more unverified version of events, so alien-contact is not coded. Novum -2 rather than -1: critics agree on the book's hostility to spaceflight (SFE's 'sarcastic and negative attitude', Boaz's 'virulent critique'), which drives its astronaut to madness. Alienation (SFE's 'archetypes of alienated contemporary humanity') is close to central, kept at 2. Art-culture records the metafiction of Evans's novel and the publisher's letter; heroism-leadership the dismantled astronaut-hero; horizon -1 rather than -2 by the conservative rule."
+    },
+    {
+      "id": "the-stepford-wives",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops; subverts is defensible, since the book turns the old fantasy of the perfect artificial wife into the murder of real women. Family-reproduction records Arrow's 'savage view of heterosexual marriage'; Ruthanne Hendry as the next victim touches on race, not coded. Society -2: Stepford itself is a totalized patriarchal order, though the wider 1970s America around it is ordinary."
+    },
+    {
+      "id": "crash",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": true },
+      "proposals": [
+        "No novum code fits a speculation that invents no device but extrapolates the psychology that existing technology produces (Ballard's 'technological landscape' of cars, motorways and media): Crash's novum is 'a new sexuality, born from a perverse technology'. Cyborgs-body-modification is the nearest (bodies fused with machines, wounds, prostheses). Suggest a code such as 'technological-psyche' (present-day technology remaking desire, perception and behaviour; examples Crash and The Atrocity Exhibition), or widening cyborgs-body-modification to bodies merged with machines in use or in accident."
+      ],
+      "notes": "Boundary other agreed: a near-present setting with no new technology, whose sf status rests on extrapolating the psychology of the technological landscape (Ballard called it sf, then withdrew the claim). Ambivalent: Ballard's 'warning' and 'psychopathic hymn', and Baudrillard's book that passes no moral verdict, are both sustained, hence novum 0. Love-desire rather than gender-sexuality for the eroticized crash; media-consumerism records the restaged celebrity deaths."
+    },
+    {
+      "id": "inverted-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "subverts" },
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "New-physics subverts: the hyperboloid world, described in hard-sf terms, turns out to be a perception warped by Destaine's energy process (SFE's 'Conceptual Breakthrough'); simulated-reality records that illusion, with biological-alteration (heritable damage to perception and DNA) the alternative. Post-collapse is the energy 'Crash' behind it; family-reproduction the shortage of girls that makes the city hire village women; freedom-control the guild secrecy that shapes how citizens see their world. Society -1 for that secretive guild order and its exploitation of the villages; horizon +1: the city opens its gates, at the cost of Helward's world."
+    },
+    {
+      "id": "the-ones-who-walk-away-from-omelas",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alternative-society", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The link between the child's misery and the city's happiness is never explained, so the sf frame is slight; boundary fabulation agreed. Society +1: Omelas is offered as genuinely better, with a visible and intolerable cost; novum -1 for the story's suspicion of any utopia built on hidden suffering. Not marked ambivalent, though the open choice between staying and walking away (Jemisin's reading) comes close. Justice-vengeance records the question of complicity and what justice demands; art-culture the narrator's invitation to imagine the city."
+    },
+    {
+      "id": "flow-my-tears-the-policeman-said",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Parallel-worlds: in Wikipedia's account the 'reality-warping' drug KR-3 moved Taverner into a parallel universe where he did not exist; simulated-reality is the alternative reading. The police state is coded conventional after SFE's 'mainly retreads old ground'; the engineered Sixes are background. Empathy and mortality record the grief and Buckman's embrace of a stranger. Horizon +1: the epilogue clears Taverner, abandons KR-3 and closes the camps, at the cost of Buckman's murder."
+    },
+    {
+      "id": "the-best-of-fritz-leiber",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Codes what recurs across 22 stories and what criticism singles out: satirical future societies (Sanity, Coming Attraction, Poor Superman, The Good New Days, America the Beautiful) and nuclear war (Coming Attraction, The Big Trek, The Foxholes of Mars); time travel (Try and Change the Past) and A Pail of Air's natural catastrophe are single stories. Boundary other agreed: an sf collection that also holds fantasy and horror (Gonna Roll the Bones, Little Old Miss Macbeth). Novum -1 rather than -2: nuclear war is mostly a backdrop for social satire; nation-nationalism records the two British visitors' views of the United States. Stance averages mixed stories."
+    }
+  ]
+}

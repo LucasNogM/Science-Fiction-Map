@@ -1,0 +1,135 @@
+{
+  "coder": "core-double b",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "gullivers-travels",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "unexplored-earth", "mode": "satirizes" },
+        { "code": "longevity-immortality", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Question: no code covers human nature as such (whether humans are born or become corrupt, human pride, misanthropy), the theme Wikipedia's sources put at the centre of the book; personhood (the Yahoo/Houyhnhnm line, Crane's inversion of 'animal rationale') is the nearest and was coded instead. A 'human-nature' code, or widening personhood to include what being human amounts to morally, would fit Swift and many satirical and utopian works.",
+        "Novum: no code covers science and scientists themselves as the speculative object (a scientific academy and its projects, the projector or mad scientist), which the SFE treats as the book's main legacy to sf; extraordinary-invention is for a single invention. The Lagado projects are carried here only by the question technology-progress."
+      ],
+      "notes": "Agree with boundary/satire: each voyage serves the satire. The third novum was a close call: the Laputan flying island (lodestone levitation) could be new-physics or artifacts-megastructures; the Struldbruggs were preferred as the clearer speculative element, read as subverting the wish for immortality. Horizon -1 rather than 0 because the book ends on Gulliver's estrangement from humanity, though critics who read his misanthropy as comic madness would support 0; the hard/soft-school debate over Book IV was not taken as deliberate ambivalence. Colonialism-empire (the final chapter's attack on colonies, Lindalino as Dublin) is present but left out for the six-code limit."
+    },
+    {
+      "id": "looking-backward",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "Novum: time-travel includes 'involuntary displacement in time', but the long sleep or suspended animation that carries a sleeper into the future (Bellamy, Mercier, Wells's When the Sleeper Wakes) is not named; adding it to the includes of time-travel would make this frequent utopian device codable without doubt."
+      ],
+      "notes": "Mode develops rather than originates for the society: the future-state utopia precedes Bellamy (Mercier, Cabet), though his regimented cooperative state became the model some 200 replies took up, so originates is arguable. The mesmeric sleep is coded time-travel (conventional) as the frame device. Inequality-class could be read as central (the coach parable, the nightmare return to 1887); kept at 2 under the conservative rule."
+    },
+    {
+      "id": "war-with-the-newts",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "future-war", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Novum: no code fits an intelligent non-human species native to Earth that is neither extraterrestrial nor uplifted (Čapek's newts, Swift's Houyhnhnms); alien-contact ('non-human intelligence') was used as nearest, but its label, includes and examples are all about aliens. Either widen alien-contact's includes to terrestrial non-human intelligences or add a code for them."
+      ],
+      "notes": "Gate 1 in, not satire boundary: the satire is carried by a coherent, extrapolated sf frame (like Planet of the Apes). The newts' conquest could also be coded alien-invasion ('replacement of humans'), but they do not arrive from elsewhere, they are bred and armed by humans, so the encounter is coded alien-contact and the newt-human war, with its arms race, future-war. Novum -2 by analogy with R.U.R.: the exploited species becomes above all a threat, though the fault lies with human greed. History-civilization (civilization's fragility) is also present but left out for the six-code limit."
+    },
+    {
+      "id": "a-canticle-for-leibowitz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Memory stands for the preservation of the Memorabilia against the Simplification (collective remembrance and forgetting); art-culture ('the survival of books') was the alternative. Mortality covers the euthanasia debate and Zerchi's death. Horizon -1: Earth burns a second time and hope survives only through the starship and the grace signalled by Rachel; the SFE reads the cycle as anything but defeatist, so 0 is defensible. State-power (Hannegan's use of Thon Taddeo's science) is present but left out for the six-code limit."
+    },
+    {
+      "id": "the-dispossessed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": true },
+      "proposals": [],
+      "notes": "The critical utopia is read as develops (it rethinks the static blueprint utopia while keeping the utopian impulse); subverts was considered. New-physics is Shevek's General Temporal Theory, which makes the ansible possible; scientific-responsibility records his choice to give it to all worlds rather than to A-Io. Freedom-control (Anarres's creeping conformity, Sabul's control of publication) could be read as central; kept at 2 under the conservative rule. Ambivalent per the subtitle and the protocol's own example."
+    },
+    {
+      "id": "the-handmaids-tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "embodiment", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering records Gilead's apparatus of control over women (the Red Centre conditioning, the Eyes, the state allocation of fertile women), coded alongside the society as the codebook allows; ecological-crisis is the pollution-driven collapse of fertility behind the premise. Horizon -1, not -2: Offred's fate is left open and the Historical Notes show Gilead fell, though their academic complacency hints the pattern can return. Family-reproduction could be central too; kept at 2. Resistance (Mayday) and storytelling (the tapes, the Notes) are present but left out for the six-code limit."
+    }
+  ]
+}

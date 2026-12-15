@@ -1,0 +1,79 @@
+{
+  "id": "new-atlantis",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published posthumously in London in 1626 by Bacon's chaplain and secretary William Rawley, bound in at the end of Bacon's natural history Sylva Sylvarum (printed for William Lee; Stationers' Register, 4 July 1626) on its own title leaf, as New Atlantis: A Worke Unfinished, with separate pagination; some copies of the volume are dated 1627. The SFE records a separate printing in 1627; Rawley's Latin version appeared in Operum moralium et civilium tomus (1638).",
+  "firstEdition": { "publisher": "John Haviland for William Lee", "place": "London", "year": 1626 },
+  "authors": [
+    { "id": "francis-bacon", "name": "Francis Bacon", "nameOriginal": null, "born": 1561, "died": 1626, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Sailing from Peru for China and Japan, a European ship is driven off course in the South Sea until, short of food and with many sick, the crew sight an unknown island. Its people ask whether they are Christians and lodge them in the Strangers' House. The governor tells how the land of Bensalem received the Gospel in an ark of cedar, with the scriptures and a letter from St Bartholomew, that rose from the sea in a pillar of light, and how its lawgiver King Solamona closed it to foreigners while sending out secret 'merchants of light' to gather the world's knowledge. The narrator watches the Feast of the Family and hears from the merchant Joabin of the island's chastity, contrasted with Europe's vices. At last a Father of Salomon's House, the state college devoted to 'the knowledge of causes, and secret motions of things', describes its caves, towers, laboratories, furnaces, sound-houses, engines, submarines and flying machines and the ranks of its fellows, then blesses the narrator and gives him leave to publish the account for the good of other nations. There the unfinished text ends.",
+  "readings": "The SFE (Brian Stableford and John Clute) calls it Bacon's important contribution to proto-sf, a speculative account of technological progress with little story, probably propaganda for a Royal College of Science he hoped James I would fund, and 'a remarkably accurate assessment of the potential of the scientific renaissance'. Wikipedia presents Bensalem as an ideal of generosity, enlightenment, piety and public spirit whose Salomon's House prefigured the modern research university. It also reports darker readings: Jerry Weinberger finds the island's miraculous conversion incredible and asks whether Joabin is its real ruler, and Renaker suggests Salomon's House may have staged the miracle, since it boasts of imposing on men's senses; the House itself chooses which findings to disclose and which to conceal from the State. The work's attitude is enthusiastic and hopeful about organised, state-funded science joined to Christian piety.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bacon, Francis\"", "url": "https://sf-encyclopedia.com/entry/bacon_francis" },
+    { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis" }
+  ],
+  "coverCandidate": {
+    "kind": "frontispiece",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Houghton_STC_1168_-_Bacon,_Sylva_sylvarum.jpg",
+    "edition": "John Haviland for William Lee, London, 1626 (Sylva Sylvarum, with New Atlantis bound in)",
+    "isFirstEdition": true,
+    "notes": "Engraved frontispiece (by Thomas Cecill) of the first edition of Sylva Sylvarum, STC 1168, Houghton Library, Harvard; Public Domain Mark, credit 'STC 1168, Houghton Library, Harvard University'. The file is dated 1626 in its description and 1627 in its date field, matching the split dating of copies. It shows the volume in which New Atlantis first appeared, not New Atlantis's own title leaf; no image of that leaf in the first edition was found. The English Wikipedia infobox uses File:Bacon_1628_New_Atlantis_title_page.png, New Atlantis's own title page in the second edition of Sylva Sylvarum (William Lee, London, 1628), Public Domain Mark: the better image of the work itself, but not the first edition. Also available: an illustration from a 1627 copy (File:Sylva_sylvarvm_-_or,_A_naturall_historie,_in_ten_centuries_(1627)_(14597817190).jpg, Internet Archive Book Images, leaf 6)."
+  },
+  "relationLeads": [
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "some of the early works that owe a debt to Utopia must include The City of the Sun by Tommaso Campanella, Description of the Republic of Christianopolis by Johannes Valentinus Andreae, New Atlantis by Francis Bacon and Candide by Voltaire.",
+      "source": { "label": "Wikipedia (en), \"Utopia (book)\"", "url": "https://en.wikipedia.org/wiki/Utopia_(book)" }
+    },
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Here Bacon alludes to Sir Thomas More's Utopia (1516), where More describes a similar ritual.",
+      "source": { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis", "note": "On the Adam and Eve pools, where friends of the couple see them naked instead of the couple themselves; Joabin refers to 'a book of one of your men, of a Feigned Commonwealth'. The SFE entry \"More, Sir Thomas\" says the Utopian custom of displaying women naked to their potential husbands was 'a practice satirized by Francis Bacon in his own utopia, New Atlantis'." }
+    },
+    {
+      "work": "New Atlantis. Begun by the Lord Verulam, Viscount St Albans: And Continued by R.H. Esquire (R. H., 1660)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1659 Thomas Bushell referred to the work in his Mineral Prosecutions, while in 1660 a certain R. H. published a continuation of New Atlantis and, in 1662, an explicitly Rosicrucian version appeared as the preface to John Heydon's Holy Guide.",
+      "source": { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis", "note": "The SFE entry \"Bacon, Francis\" names it: 'A later Sequel by Another Hand is New Atlantis. Begun by the Lord Verulam, Viscount St Albans: And Continued by R.H. Esquire (1660)'." }
+    },
+    {
+      "work": "The Holy Guide (John Heydon, 1662)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "In 1659 Thomas Bushell referred to the work in his Mineral Prosecutions, while in 1660 a certain R. H. published a continuation of New Atlantis and, in 1662, an explicitly Rosicrucian version appeared as the preface to John Heydon's Holy Guide.",
+      "source": { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis" }
+    },
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "subversion",
+      "direction": "later",
+      "quote": "New Atlantis and other writings of Bacon inspired the formation of the Royal Society. Jonathan Swift parodied them both in book III of Gulliver's Travels.",
+      "source": { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis", "note": "The Swift sentence is marked 'citation needed' in the article; 'them both' are New Atlantis and the Royal Society." }
+    },
+    {
+      "work": "Walden Two (B. F. Skinner, 1948)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "In recent years, New Atlantis influenced B. F. Skinner's 1948 Walden Two.",
+      "source": { "label": "Wikipedia (en), \"New Atlantis\"", "url": "https://en.wikipedia.org/wiki/New_Atlantis", "note": "Citing Rutherford (2017): Skinner's ideal of science was 'rooted in his early exposure to Baconian philosophy and his reading of Bacon's utopian vision in the New Atlantis'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author and title agree in the SFE and Wikipedia (posthumous, 1626, bound in with Sylva Sylvarum). Imprint details are less settled: the Morgan Library record (seen as a search snippet) gives London, John Haviland for William Lee at the Turk's Head, 1627, and other catalogues give 1626 for the letterpress title and 1627 for the engraved title; McKerrow (via Wikipedia) thought New Atlantis 'perhaps printed by Mathewes', and the Toronto record names both Haviland and Augustine Mathewes. The SFE's '1627 chap' separate printing was not traced. Format: the Project Gutenberg text (eBook #2434) is 105 kB of plain text, roughly 15,000 words without the boilerplate, which agrees with the corpus's 15,696-word count, so short-story stands, although Wikipedia's lead calls it a 'utopian novel'. The SFE dates composition before 1617 by some accounts but notes a passage alluding to Bacon's fall in 1621. No awards existed for a work of this period."
+}

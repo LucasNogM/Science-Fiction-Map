@@ -1,0 +1,44 @@
+{
+  "id": "replay",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Arbor House, New York, with a jacket by Larry Ratzkin; the book is dated 1986 but was published in January 1987 (SFE). The British edition (Grafton) followed and was shortlisted for the Arthur C. Clarke Award.",
+  "firstEdition": { "publisher": "Arbor House", "place": "New York", "year": 1987 },
+  "authors": [
+    { "id": "ken-grimwood", "name": "Ken Grimwood", "nameOriginal": null, "born": 1944, "died": 2003, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "World Fantasy Award", "category": "Novel", "year": 1988, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ken Grimwood", "url": "https://www.sfadb.com/Ken_Grimwood" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1988, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ken Grimwood", "url": "https://www.sfadb.com/Ken_Grimwood" }, "note": "For the British edition (Grafton); the award is for the best sf novel published in the UK." }
+  ],
+  "synopsis": "In 1988 Jeff Winston, a 43-year-old radio journalist, dies of a heart attack and wakes in 1963 in his 18-year-old body, a student at Emory University, with all his memories. Using his knowledge of the future he grows immensely rich by betting and investing, makes a loveless marriage, and dies again in 1988 at the same moment, only to wake once more, a little later in 1963. In later replays he tries a quiet family life with a daughter he adores, fails to stop the Kennedy assassination and lives for pleasure. Through Starsea, a film that never existed before, he finds Pamela Phillips, another replayer; they fall in love, but her replays begin later than his. Searching for others, they find only a killer in an asylum who blames sadistic aliens. When they go public with their predictions, the government detains them and uses their forecasts, changing history without improving it. The replays shrink until the two relive their deaths in quick succession; then Jeff survives his heart attack, calls Pamela, who has survived too, and looks forward to an unknown future. An epilogue shows a Norwegian man waking young in 1988, beginning his own replay.",
+  "readings": "SFE calls the premise classic wish-fulfilment, but finds the heart of the tale in the swift sophistication of its unpacking of the great dream; each replay generates an alternate world branching from rethought decisions, in sequence rather than in parallel. Damien Broderick credits it with founding the 'Replay' trope, time travel without any machine. Anthony Campbell reads it as a metaphysical novel that avoids metaphysics, with echoes of reincarnation, eternal recurrence and many-worlds, leaving the meaning of existence open ('We're here, and we don't know why') and ending on a positive if elegiac note. Samuel Berglund sees a postmodern rejection of any universal meaning of life. A 1986 Kirkus review found it an episodic recycling of time-travel and reincarnation tropes. Its outlook moves from fantasies of gain and power to acceptance of an open, unknown future.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Grimwood, Ken\"", "url": "https://sf-encyclopedia.com/entry/grimwood_ken" },
+    { "label": "Wikipedia (en), \"Replay (Grimwood novel)\"", "url": "https://en.wikipedia.org/wiki/Replay_(Grimwood_novel)", "note": "Plot to the epilogue; cites Damien Broderick, 'Looping Time' (2019), and Samuel Berglund (2023)." },
+    { "label": "Anthony Campbell, review of Replay (2003)", "url": "https://acampbell.org.uk/bookreviews/r/grimwood1.html" },
+    { "label": "Kirkus Reviews, \"Replay\"", "url": "https://www.kirkusreviews.com/book-reviews/ken-grimwood-2/replay-2", "note": "Contemporary review; plot stages of the replays." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Replay4166ZHz9Sb.jpg",
+    "edition": "Arbor House, New York, 1987 (jacket by Larry Ratzkin, per SFE)",
+    "isFirstEdition": true,
+    "notes": "On Wikimedia Commons, described as 'first edition cover' and used in the English Wikipedia infobox ('First edition cover'). Licensed PD-textlogo (below the threshold of originality), but the upload still carries a non-free use rationale and gives an Amazon image as source with no author: the free licence is doubtful and should be checked; treat as citation if in doubt. The edition and artist come from SFE, not from the file page."
+  },
+  "relationLeads": [
+    {
+      "work": "Groundhog Day (Harold Ramis, 1993)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Its time-loop concept has been referenced as a precursor of Harold Ramis's comedy-drama Groundhog Day (1993).",
+      "source": { "label": "Wikipedia (en), \"Replay (Grimwood novel)\"", "url": "https://en.wikipedia.org/wiki/Replay_(Grimwood_novel)", "note": "A film, not a literary work; the sentence has no citation in the article. Wikipedia also cites Broderick's claim that the novel introduced the 'Replay' trope, and mentions Richard A. Lupoff's '12:01' (1973) only as a similar premise." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and Wikipedia agree on Arbor House, January 1987, though the book carries a 1986 date and Kirkus lists a 1986 release; corpus year 1987 kept. sfadb also lists 31st place in the 1988 Locus poll, left out under the places-1-to-5 rule. The synopsis's middle replays (daughter, Kennedy, hedonism) follow Kirkus and Campbell."
+}

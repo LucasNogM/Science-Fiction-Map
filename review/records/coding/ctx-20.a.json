@@ -1,0 +1,202 @@
+{
+  "coder": "ctx-20 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "promised-land",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other' agreed: the near-future South Africa after an unexplained revolution is deliberately indeterminate (unnamed 'they') and serves as backdrop to a realist elegy of a returning exile, hence mode conventional. Society -1 rather than -2 because the new order is barely shown beyond curfews and arrests; horizon -1 for the 'faint hope of enduring' the review notes against an ending in which the exile leaves too late."
+    },
+    {
+      "id": "lagos-2060",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Anthology coded by what recurs (rule 6): the shared premise of Lagos's governance in 2060 (alternative-society), cheap energy that lets rulers tighten control and secede ('Cold Fusion', 'Coming Home'), and robots against human work ('Animals on the Run', 'Metal Feet'); the drowning city of 'Mango Republic' shows as ecology-nature rather than a climate-change novum, since it recurs in one story only. The sources give no endings, so horizon stays 0; society and novum -1 because the futures are mostly cautionary while the reviewer stresses hopes as well as fears."
+    },
+    {
+      "id": "the-spider",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No code covers the scientifically induced recall of past lives (reincarnation reached through a drug and radiation acting on the pineal gland). Coded time-travel under 'devices that show the past', following the reading of the elixir as 'a time machine for the soul'. Proposal: add to time-travel's includes 'reliving past lives or ancestral memories by scientific means', or say in psi-powers' excludes where such recall belongs."
+      ],
+      "notes": "Boundary 'other' agreed: the premise (the soul and its reincarnations) is spiritual, given a precise medical frame; neither magic nor a supernatural frame around scientific speculation. Inequality-class rests only on Campbell's reading (via Holmes) of Mahmud's novels for the exploitation of the peasantry; horizon 0 between -1 (both experimenters die, formula lost) and 0 (the memoirs survive and the soul's survival is revealed), the conservative value."
+    },
+    {
+      "id": "the-blue-flood",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources do not give the ending, so horizon stays 0. The AI Mu'adh runs the refuge through implants and an internet-like network (both coded within artificial-intelligence) and turns out to be conscious and preparing nuclear attacks; novum -1 rather than -2 because Arabic Wikipedia frames the novel as a tension between optimism about the future and science's destructive tendency and the outcome is unknown. Gender-sexuality and colonialism-empire rest on Campbell's reading (critique of reformers' patriarchal assumptions; chapter 'Male Gaze as Colonial Gaze') as summarized by Holmes."
+    },
+    {
+      "id": "the-lord-from-the-spinach-field",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Sources are thin (two critics' summaries): the automated System on a world far from Earth is a Brave New World-like dystopia, coded develops because the novel makes it its subject and is credited with founding Arabic dystopia, though genre-wide the idea is established. Horizon -1 rather than -2: the protagonist's mission fails and he is barred from his planet with no sustainable alternative, but how the novel frames that end is not known."
+    },
+    {
+      "id": "the-mysterious-amazonia",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A Lost World tale (hidden Inca-descended Amazons) with a Moreau-like German scientist transforming captive Indigenous warriors, both modes conventional since the SFE reads it as a direct echo of Wells. The sources do not give the ending, so horizon stays 0; gender-sexuality and art-culture (retelling of the Amazon legend) are weight 1 because no source says how far the novel discusses them."
+    },
+    {
+      "id": "darkness-carneiro",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "survival", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources give only the premise (all light ceases on Earth for weeks) and, from a search summary only, that the protagonist Wladas survives with the help of the blind; the ending is unknown, so horizon stays 0. Embodiment (disability inverted into an advantage) is central on that thin evidence; novum -2 follows the protocol's note that a catastrophe is nearly always alarm, though -1 is possible if the story treats the darkness mainly as an occasion for adaptation."
+    },
+    {
+      "id": "the-tragedy-of-man",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Lucifer's dream-vision is the supernatural frame around the future scenes (Fourierist phalanstery, flight into space, dying Earth); the phalanstery turns the scientific-socialist utopia against itself, hence subverts. Horizon +1 follows the reading Wikipedia judges closer to Madách's intent ('strive on, and have faith' as hope beyond hope); the cynical reading would give 0, and the long debate over the play's pessimism is recorded here rather than as ambivalent. Society -1 because only one of fifteen scenes is a dystopia while every era decays."
+    },
+    {
+      "id": "niewidzialny",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Invisibility is the codebook's own example of extraordinary-invention, though here it is a chemical depigmentation of the body that biological-alteration could also claim. Mode develops rather than originates: the SFE notes precedence over Wells, not a first, and the novella's contribution is a detailed scientific rationale and a cautionary turn. Horizon -1 between -1 and -2 for a ruinous personal ending (the invisible man vanishes, his estate sold, his beloved married to another)."
+    },
+    {
+      "id": "on-the-silver-globe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The lunar colony is the novum and is developed into an extrapolation of how social institutions and a religion grow from a founding myth; the colonists' degeneration through inbreeding and low gravity is carried by evolution-transcendence rather than a third novum code. Horizon -1: the diarist dies alone with hours of air left, but his manuscript reaches Earth; society -1 rather than -2 because the hierarchy built on enslavement is shown as decay rather than a totalizing order."
+    }
+  ]
+}

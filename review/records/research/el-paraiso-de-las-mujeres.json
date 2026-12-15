@@ -1,0 +1,32 @@
+{
+  "id": "el-paraiso-de-las-mujeres",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      { "field": "year", "corpus": 1922, "found": 1928, "source": { "label": "Wikipedia (es), \"Ciencia ficción en España\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola" }, "note": "Almost certainly an error in the article: the Prometeo edition scanned on Commons is dated 1922, the Project Gutenberg text carries 'Copyright 1922' and a prologue dated February 1922, and the es Wikipedia article 'Novela científica' gives 1922. The corpus value should stand." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Written about 1921 at the request of a New York film company that wanted a story for the screen, and published as a novel, El paraíso de las mujeres, by the Sociedad Editorial Prometeo, Valencia, in 1922; the author's prologue is dated Menton, February 1922.",
+  "firstEdition": { "publisher": "Sociedad Editorial Prometeo", "place": "Valencia", "year": 1922 },
+  "authors": [
+    { "id": "vicente-blasco-ibanez", "name": "Vicente Blasco Ibáñez", "nameOriginal": null, "born": 1867, "died": 1928, "country": "ES", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Edwin Gillespie, a New York engineer wounded in the Great War, is rejected by the mother of the heiress Margaret Haynes and sails for Australia to make his fortune. Shipwrecked, he wakes bound by people a few inches tall: Swift's Lilliput, now a technically advanced republic where women govern, fight and teach and men are subordinate labourers. Spared at Professor Flimnap's urging, he lives among them, fond of the girl Popito. When he breaks away by sea, sinking a warship, Popito is killed by an arrow; diving after her coffin, he wakes in an armchair on his liner: it was a dream. A telegram from Margaret, who feigned illness until her mother consented, calls him home.",
+  "readings": "Spanish Wikipedia's history of Spanish science fiction calls it the most successful Spanish science-fiction novel before the Civil War, one that treats the relationship between men and women with a cinematic structure and a diffuse plot, and adds that it can be somewhat hard to read today.",
+  "contentSources": [
+    { "label": "Project Gutenberg, El paraíso de las mujeres (eBook #10822), prologue and closing chapter", "url": "https://www.gutenberg.org/ebooks/10822", "note": "Read in the plain-text file https://www.gutenberg.org/cache/epub/10822/pg10822.txt; used because neither es nor en Wikipedia has an article on the novel." },
+    { "label": "Wikipedia (es), \"Ciencia ficción en España\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:El_para%C3%ADso_de_las_mujeres_(1922).djvu",
+    "edition": "Sociedad Editorial Prometeo, Valencia, 1922",
+    "isFirstEdition": true,
+    "notes": "DjVu scan of the whole book (348 pages) from the Internet Archive (elparasodelamuje00blas), public domain, used by es Wikisource; the page to extract (printed cover if the scan has one, otherwise the title page) must be chosen. Presumed first edition: Prometeo was the author's own house and the scan is dated 1922, but no source read calls it the first."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Record marked 'light'. The SFE entry (sf-encyclopedia.com/entry/blasco_ibanez_vicente) could not be reached (connection reset on every attempt in this session); the sfadb was not consulted (no sf awards for the author's lifetime); neither es nor en Wikipedia has an article on the novel (a search of es Wikipedia found it only in 'Novela científica' and 'Ciencia ficción en España'). Sources used instead: the Project Gutenberg text, the Commons file page of the 1922 scan (publisher, place, year; the author's dates 1867-1928, born Valencia, died Menton) and the es Wikipedia national-history article. The es Wikipedia birth date, 29 January 1867, appears in a search snippet of the article on the author. In the prologue Blasco says he wrote the novel in twenty-one afternoons for a New York film company, that the film was never made, and that some readers wrongly take it as a satire of American feminism; he presents it as a sequel to his boyhood reading of Gulliver. The footnote of the es Wikipedia sentence (19, apparently Díez and Moreno 2014) could not be confirmed, as the reference list lies beyond the part of the page read."
+}

@@ -1,0 +1,107 @@
+{
+  "coder": "ctx-double-5 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "one-extinguished-star",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Spirit-guided (Laplace) dream voyage: supernatural-frame. The extinct civilization of Arudza-Dari (climate control, solar energy) is a model set against Earth's 'animality', but it is gone: society +1, not +2. The ending (waking, unsure if it was a dream) is open: horizon 0."
+    },
+    {
+      "id": "i-burn-paris",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Plague deliberately loosed on Paris; survivors build a communist state on the ruins. Criticism says the mass death is presented as justice, so the usual alarm reading of a catastrophe does not hold: novum 0 between alarm and approval. The ending heralds revolution but over a dead city: horizon +1 rather than +2."
+    },
+    {
+      "id": "the-mysterious-island",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the engineer's programme of rebuilding industry from nothing (scientific Robinsonade); the Nautilus is carried over from Twenty Thousand Leagues. Confidence in science meets a limit at the eruption: novum +1, not +2. The castaway band is admirable but too small to read as a social order: society 0 rather than +1."
+    },
+    {
+      "id": "grime",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "networks-cyberspace", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Near-future Britain where a basic income is tied to surveillance and social scoring; the hackers are setting more than novum. Ending: a new government absorbs the four into society, which isolates them from one another; their fates beyond that are not given, so horizon -1 rather than -2."
+    },
+    {
+      "id": "natural-histories",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "organized-science", "mode": "satirizes" },
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Collection coded by what recurs: a catalogue of inventions (NATCA's devices sold by Simpson), treated with irony; the second and third codes are the Mimete duplicator and the Torec sensation recorder; the verse-writing machine (artificial-intelligence) is left out. No single ending: several stories end badly (Torec addiction), but the tone is ironic, not fatalistic, so horizon 0 rather than -1."
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "coder": "rel-18 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "sannikov-land",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode conventional: a geologically plausible lost world built on the pattern of Plutonia, Verne and Doyle rather than a rethinking of it. Horizon -1 because the land and its people are destroyed and science is left without proof; religion-faith for the shaman and the primitive-versus-scientific worldview reading (Bulycheva)."
+    },
+    {
+      "id": "hard-to-be-a-god",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No question code covers the ethics of intervention by a more advanced civilization in another's development (observers, progressors, non-interference rules, uplift), the core dilemma here; history-civilization (can history be forced) and colonialism-empire are the nearest. A question code such as 'intervention' would serve this work and its kind."
+      ],
+      "notes": "alien-contact for the Earth observer living among a humanoid feudal people, where intervention is at stake; social-engineering for the Institute of Experimental History and its theory of historical stages, which fails to foresee Reba. Society -2 for Arkanar's slide into theocratic fascism (Earth's utopia is only the frame); novum 0 because the work leaves the case for and against intervention open."
+    },
+    {
+      "id": "heart-of-a-dog",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "satirizes" },
+        { "code": "longevity-immortality", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "personhood", "weight": 2 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The gland transplant that turns a dog into a man serves the satire on the revolution's project of remaking mankind; longevity-immortality for Preobrazhensky's Voronoff-style rejuvenation practice, which the experiment was meant to serve. Novum -1 rather than -2: the experiment is a mistake to be undone, treated comically; horizon 0 because the reversal restores the status quo."
+    },
+    {
+      "id": "runaway-cyclone",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "environmental-engineering", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "environmental-engineering is the nearest code for a cyclone stilled by oil thrown on the sea, though the effect on the weather is accidental, not on purpose; the mode could be read as originates (an early butterfly effect), but the tale treats the idea comically, as a hair-oil contest entry. Coded on the 1896 text and its reception; the 1921 revision adds a dream origin for the oil and drops the imperial references."
+    },
+    {
+      "id": "the-calcutta-chromosome",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "organized-science", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No question code covers the politics of knowledge: whose science counts, suppressed or subaltern knowledge, and how the history of science is written. Here colonialism-empire and limits-of-knowledge are the nearest; a code such as 'knowledge-power' would also serve works on science as a social practice."
+      ],
+      "notes": "mind-uploading for the transfer of a person into new bodies through an altered malaria parasite (survival through the mind's transfer, so not longevity-immortality); organized-science subverts for the counter-science that secretly steers Ross's research. Stance neutral on all axes: the immortality cult is uncanny rather than threatening, and the ending, with Antar invited to cross over, stays open."
+    },
+    {
+      "id": "the-last-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "originates" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "technology-progress for the challenge to the Romantic faith in political and moral progress (Paley, Lokke); collective-response for Adrian's government through the plague years (Botting). Horizon -2 rather than -1: Lionel's final voyage in search of survivors is a gesture, not a hope the novel sustains."
+    },
+    {
+      "id": "the-moon-hoax",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alien-worlds", "mode": "satirizes" },
+        { "code": "extraordinary-invention", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other': a hoax presented as a factual newspaper report; 'satire' would also fit, since it mocks extravagant astronomical speculation such as Thomas Dick's. extraordinary-invention for Herschel's giant telescope, a separate element from the lunar life. Novum 0 between the text's earnest wonder (+1) and the spoof's mockery: chosen as the conservative value."
+    },
+    {
+      "id": "the-diamond-lens",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers changes of scale: microcosms, shrinking and giant worlds (the SFE's 'Great and Small'). Here extraordinary-invention, for the lens, is the nearest, but the microcosm it reveals is the real speculation; alien-worlds does not fit a world inside a drop of water. A code such as 'microcosm-scale' would serve this story, The Girl in the Golden Atom and The Shrinking Man."
+      ],
+      "notes": "Gate 1: the recipe for the lens comes through a spiritualist medium channelling Leeuwenhoek, but the lens and the microcosm are framed scientifically, so 'in' is kept; a reviewer could consider supernatural-frame. scientific-responsibility for the would-be genius who murders for his instrument; reality-illusion for the closing hint that the narrator is mad."
+    },
+    {
+      "id": "the-coming-race",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "environmental-engineering", "mode": "originates" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": -1, "ambivalent": true },
+      "proposals": [],
+      "notes": "environmental-engineering is the nearest code for vril as an all-purpose power source (energy, light, weather, weapon); the mode originates because vril gave the power-source idea a form much imitated. Ambivalent: the book both admires the Vril-ya utopia and finds it sterile and menacing, and critics read it as utopia or as satire; society +1 and novum 0 record that balance, horizon -1 the closing dread of humanity's replacement."
+    },
+    {
+      "id": "after-london",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "originates" },
+        { "code": "ecological-crisis", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode originates for the lived-in relapse into a quasi-medieval England, the form later ruined-earth fiction took up (develops is the alternative, given Shelley and Grainville); ecological-crisis for the poisoned swamp of London and the industrial age's deadly legacy, the cause of the catastrophe itself being unexplained. Horizon 0 between -1 (only Felix's private quest offers hope) and 0 (the ending is inconclusive): chosen as the conservative value."
+    }
+  ]
+}

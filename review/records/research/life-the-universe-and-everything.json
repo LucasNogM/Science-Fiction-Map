@@ -1,0 +1,30 @@
+{
+  "id": "life-the-universe-and-everything",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Pan Books, London, in August 1982, as the third novel of The Hitchhiker's Guide to the Galaxy, developed from Adams's unmade Doctor Who story 'Doctor Who and the Krikkitmen'; Harmony Books published the US edition, censored of its profanity.",
+  "firstEdition": { "publisher": "Pan Books", "place": "London", "year": 1982 },
+  "authors": [
+    { "id": "douglas-adams", "name": "Douglas Adams", "nameOriginal": null, "born": 1952, "died": 2001, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Ford rescues Arthur from prehistoric Earth through a time eddy, and they land at Lord's cricket ground just before Earth's destruction, as robots steal the Ashes. Slartibartfast enlists them: the robots belong to Krikkit, a planet sealed in Slo-Time after waging xenophobic wars on the universe, and are gathering the pieces of the key that will free it. Arthur escapes the vengeful Agrajag and learns to fly; the robots complete the key, but on Krikkit the friends discover that the war was engineered by Hactar, a pulverized supercomputer. Back at Lord's, Arthur nearly bowls Hactar's planted supernova bomb but throws it clear. Prak, who has told every truth, dies before revealing where God's final message lies, and Arthur settles on Krikkit.",
+  "readings": "Wikipedia, citing Nick Webb's biography Wish You Were Here (2003), says Adams saw the xenophobic Krikkitmen as he saw people who 'resolutely decline to learn what science can tell us' about the universe: a comic satire of wilful ignorance, which also makes cricket a cosmic joke and, in the US edition, mocks censorship.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Adams, Douglas\"", "url": "https://sf-encyclopedia.com/entry/adams_douglas" },
+    { "label": "Wikipedia, Life, the Universe and Everything", "url": "https://en.wikipedia.org/wiki/Life,_the_Universe_and_Everything" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Life,_The_Universe_and_Everything_cover.jpg",
+    "edition": "Pan Books, London, 1982; cover by David Scutt",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'First edition (UK)'; a file on English Wikipedia, so probably non-free (citation). A Wikimedia Commons search found no cover of the novel. The file page itself was not opened."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, publisher and title agree in the SFE (London: Pan Books, 1982) and Wikipedia (Pan Books, August 1982). sfadb records only a tenth place in the 1983 Locus poll (sf novel), below the places 1 to 5 the brief records, so no award is listed. The SFE says volumes three and four 'carry on into new territory' and 'must have seemed punitively unamused by the human condition' to fans who had laughed through the first two; this darker reading may help the coders alongside Webb's."
+}

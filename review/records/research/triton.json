@@ -1,0 +1,33 @@
+{
+  "id": "triton",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Books, New York, in 1976, as Triton (369 pages; cover by Mitchell Hooks); the editor, Frederik Pohl, had Delany shorten his title. Reissued by Wesleyan University Press in 1996 as Trouble on Triton: An Ambiguous Heterotopia.",
+  "firstEdition": { "publisher": "Bantam Books", "place": "New York", "year": 1976 },
+  "authors": [
+    { "id": "samuel-r-delany", "name": "Samuel R. Delany", "nameOriginal": null, "born": 1942, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1977, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Samuel R. Delany", "url": "https://www.sfadb.com/Samuel_R_Delany" } },
+    { "award": "James Tiptree Jr. Memorial Award", "category": "Retrospective award", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Samuel R. Delany", "url": "https://www.sfadb.com/Samuel_R_Delany" }, "note": "Retrospective short list; Wikipedia dates it 1995. The award is now the Otherwise Award." }
+  ],
+  "synopsis": "On Triton, a moon of Neptune, an independent society lets its citizens change their appearance, sex, sexual orientation and even their tastes at will, and keeps a zone where no laws apply. Bron Helstrom, once a sex worker on Mars, has everything this 'ambiguous heterotopia' can offer and is still unhappy, self-centred, insensitive and quick to blame others. He pursues the Spike, a gifted young woman, in a relationship that ends in disaster, while tension between Triton and Earth erupts into a devastating interplanetary war, which serves mostly as background to his private troubles. At the end Bron, who began with a traditional machismo, chooses to become a woman, but remains as alienated as before.",
+  "readings": "The SFE entry calls Triton 'more traditionally structured, but ... in some ways more sophisticated': an 'ambiguous heterotopia' with 'a bewildering variety of available lifestyles' that 'poses interesting questions about sexuality, and also about freedom of choice'. Its attitude is ironic: even near-total freedom cannot cure its macho hero's alienation.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Delany, Samuel R\"", "url": "https://sf-encyclopedia.com/entry/delany_samuel_r" },
+    { "label": "Wikipedia (en), \"Triton (novel)\"", "url": "https://en.wikipedia.org/wiki/Trouble_on_Triton", "note": "Setting, Bron, the Spike and the war; Lupoff and Walton; Foucault's heterotopia; dialogue with Le Guin's The Dispossessed; title history." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Triton_delany_first.jpg",
+    "edition": "Bantam Books, New York, 1976, paperback original (cover by Mitchell Hooks)",
+    "isFirstEdition": true,
+    "notes": "Non-free file in the English Wikipedia infobox, captioned 'Cover of the first edition'; SFE also credits the cover to Mitchell Hooks. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE ('New York: Bantam Books, 1976') and Wikipedia. The Wikipedia article now treats Trouble on Triton (1996) as the main title; the corpus keeps the first-edition title, Triton. The Locus poll placed it 14th in 1977; below the top five, it is not recorded. The ending (the choice to become a woman, still alienated) comes from SFE; Wikipedia does not describe it. SFE gives Delany's birth as 1 April 1942, New York (Harlem), with no death date."
+}

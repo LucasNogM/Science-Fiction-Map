@@ -1,0 +1,41 @@
+{
+  "id": "cat-country",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in the Shanghai literary monthly Xiandai (現代, Les Contemporains), edited by Shi Zhecun, who had commissioned it, from August 1932 to April 1933, under the title 貓城記. Published as a book by Xiandai Shuju, Shanghai, in August 1933; a revised edition followed in 1947. English translations by James E. Dew (City of Cats, 1964) and William A. Lyell (Cat Country, Ohio State University Press, 1970).",
+  "firstEdition": { "publisher": "Xiandai Shuju (現代書局)", "place": "Shanghai", "year": 1933 },
+  "authors": [
+    { "id": "lao-she", "name": "Lao She", "nameOriginal": "老舍", "born": 1899, "died": 1966, "country": "CN", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A nameless Chinese narrator's spaceship crashes on Mars, killing his friend. He is captured by the planet's cat people, human in form but cat-faced, and taken up by Scorpion, a landowner whose plantations grow reverie leaves, an opium-like drug to which the whole population is addicted; Scorpion sets him to guard the crop. Learning Felinese, he follows Scorpion to the capital, Cat City, where with Scorpion's son, Young Scorpion, he observes a civilization long past its peak: women mistreated, filth, buildings that collapse at a gunshot, schools that grant degrees on the first day, museums whose collections have been sold to foreigners, and politics reduced to 'brawls' among parties copied from abroad, led by Everybody Shareskyism, whose slogans mimic Russian. A revolution kills many. Then a foreign army invades: Big Eagle kills himself so that Young Scorpion can lead the army, Young Scorpion and his lover shoot themselves, and the elder Scorpion surrenders and is killed. The invaders cage the last survivors, who kill one another with their teeth. Months later a passing French spaceship rescues the narrator and carries him back to Earth.",
+  "readings": "Criticism reads the novel as a dystopian satire of Republican China disguised as a Martian voyage, written in reaction to Japanese aggression in Manchuria (1931) and Shanghai (1932). C. T. Hsia (夏志清) called it the most merciless critique of their own society by a Chinese writer; Cyril Birch (1961) found it an examination of supposed flaws in the national character that mocks conservatives as much as radicals, and Ranbir Vohra (1974) saw its 'brawls' aimed at both the Kuomintang and the Communists. Ending in the cats' extinction, it is a fatalistic warning, not a hopeful one. Its status as sf is debated: it shows little interest in technology (Raphals), yet it is seen as the most prominent Chinese sf of 1910 to 1949 (Isaacson). Lao She himself judged the satire a failure.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"China\"", "url": "https://sf-encyclopedia.com/entry/china", "note": "'Maocheng Ji (1933; rev 1947; trans James Dew as City of Cats 1964; trans W A Lyell as Cat Country 1970) remains one of the most significant Chinese sf novels. This Dystopia about the Cat-like residents of Mars disguised a Satire of the Old China and reactionary rule.'" },
+    { "label": "Wikipedia (zh), \"貓城記\"", "url": "https://zh.wikipedia.org/wiki/%E8%B2%93%E5%9F%8E%E8%A8%98", "note": "Serialization dates, plot ending (Big Eagle, Young Scorpion, return on a French aircraft), C. T. Hsia's judgement." },
+    { "label": "Wikipedia (en), \"Cat Country\"", "url": "https://en.wikipedia.org/wiki/Cat_Country", "note": "Publication history, plot, critics (Birch, Vohra, Tang Tao, Ho, Raphals, Isaacson, Fokkema)." },
+    { "label": "Wikipedia (en), \"Lao She\"", "url": "https://en.wikipedia.org/wiki/Lao_She", "note": "Author's dates; the novel as a reaction to Japanese aggression in 1931 and 1932." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Cat_Country_%E8%B2%93%E5%9F%8E%E8%A8%98_circa_1947.png",
+    "edition": "Chinese edition of circa 1947 (publisher not named on the file page)",
+    "isFirstEdition": false,
+    "notes": "Non-free file local to the English Wikipedia (fair use, citation); 272 x 367 px, sourced from kuaibao.qq.com; caption '1947 Chinese edition', probably the revised edition of 1947. No image of the 1933 Xiandai Shuju first edition was found: Commons has nothing under 貓城記 / 猫城记 老舍, and the zh Wikipedia infobox uses a local non-free cover ('File:Catbooks.jpg', described only as '其中一個出版的封面', edition unidentified)."
+  },
+  "relationLeads": [
+    {
+      "work": "The First Men in the Moon (H. G. Wells, 1900)",
+      "corpusId": "the-first-men-in-the-moon",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "While the setting on Mars, the acknowledged influence of H. G. Wells' The First Men in the Moon and the dystopian content have led to Cat Country being classified as science fiction",
+      "source": { "label": "Wikipedia (en), \"Cat Country\"", "url": "https://en.wikipedia.org/wiki/Cat_Country" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year (serial from August 1932), author, title and format agree in the en and zh Wikipedias; the SFE dates it 1933, the book year, which fits the rule that a serial counts from its first instalment. The first-edition publisher (Xiandai Shuju, Shanghai, August 1933) rests on the en Wikipedia only; the zh Wikipedia gives August 1933 without a publisher. The Dew translation (City of Cats, 1964) and the 1947 revision come from the SFE entry \"China\"; the en Wikipedia lists only Lyell (1970) and the alternative title 'City of Cats'. The en Wikipedia also says the novel 'is reminiscent of Jonathan Swift's Gulliver's Travels' (Fokkema 2011) and 'shows the influence of European utopian literature': a resemblance, not recorded as a lead (Gulliver's Travels is corpus id gullivers-travels). Lao She was born Shu Qingchun (舒慶春) in Beijing on 3 February 1899 and died in Beijing on 24 August 1966; the SFE's own 'Lao She' entry is only a cross-reference. No award found."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "micromegas",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in 1752 as a small book, Le Micromégas de Mr. de V***, under the false imprint 'À Londres'; the French National Library takes the undated 'À Londres' edition, probably printed in Paris by Michel Lambert, as the original, while other scholars attribute the 'Londres, 1752' edition to printers in Gotha or Dresden. An enlarged edition of the same year added an 'Histoire des croisades' and a 'Nouveau plan de l'histoire de l'esprit humain'. A version may go back to 1738-1739 (the lost 'Voyage du baron de Gangan').",
+  "firstEdition": { "publisher": "Michel Lambert (false imprint 'À Londres')", "place": "Paris", "year": 1752 },
+  "authors": [
+    { "id": "voltaire", "name": "Voltaire", "nameOriginal": null, "born": 1694, "died": 1778, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Micromégas, a young giant some eight leagues tall from a planet circling Sirius, is banished from court after a mufti condemns his book on insects as heretical. He travels from world to world, steering by gravitation, and on Saturn befriends the secretary of its Academy, a 'dwarf' by his standards though thousands of feet tall; after a year on Jupiter the two pass Mars and in July 1737 land on Earth, in the Baltic. Thinking the planet uninhabited, they discover through a diamond used as a microscope a whale and then a ship of philosophers returning from the Arctic. Talking with these mites through an ear trumpet made of fingernail parings, the giants are amazed that they measure their visitors and the heavens exactly, then disgusted by their wars and their quarrels over the soul: only a follower of Locke wins Micromégas's approval, and a Sorbonne doctor who claims the universe was made for man sets them laughing. Moved to pity, Micromégas promises them a book of philosophy showing the end of things; delivered to the Academy of Sciences in Paris, it turns out to be entirely blank.",
+  "readings": "The SFE treats the tale as 'of interest as Proto SF', whose satire suggests that 'our species may not be so very important in the context of the much larger physical Universe'. Adam Roberts notes that Voltaire reuses Swift's giants and midgets but reverses the usual scheme: 'he imagines aliens coming to Earth, the first such story'. French Wikipedia calls the book 'une leçon de relativisme', the source of the 'point de vue de Sirius': the blank book says that final causes will always escape us and that metaphysics is vain, while the tale celebrates Newton's physics and Locke's experimental reason and mocks war and human vanity. Its tone, following Pope's optimism, 'respire une sorte d'allégresse cosmique' (Jacques Van den Heuvel): man is small but in his place in nature. The attitude is ironic and confident in science, sceptical only of metaphysics and pride.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Voltaire\"", "url": "https://sf-encyclopedia.com/entry/voltaire" },
+    { "label": "Wikipedia (fr), \"Micromégas\"", "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas" },
+    { "label": "Wikipedia (en), \"Micromégas\"", "url": "https://en.wikipedia.org/wiki/Microm%C3%A9gas" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Microm%C3%A9gas.png",
+    "edition": "Le Micromégas de Mr. de Voltaire, avec une histoire des croisades & un nouveau plan de l'histoire de l'esprit humain, 'Londres', 1752, in-12, 257 pp.",
+    "isFirstEdition": false,
+    "notes": "Public domain, 437 x 812 px, uploaded 2024 from the bookseller Camille Sourget, whose listing calls the copy the 'rare seconde édition', issued a few weeks after the unobtainable original (a 92-page edition mentioned in March-April 1752). The file page does not describe the image; that it is the title page is inferred from the source listing and should be checked by eye. It is the only file in Commons' category 'Micromégas' and is used in the English Wikipedia infobox. Commons also holds a fleuron from the same enlarged edition (File:Le micromégas de Mr. de Voltaire, … Fleuron T137641-5.png), not usable as a cover. No image of the first 92-page edition was found."
+  },
+  "relationLeads": [
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Critics have noted how Voltaire's fable re-uses the trope of giants and midgets from Swift's Travels.",
+      "source": { "label": "Wikipedia (en), \"Micromégas\", quoting Adam Roberts, The History of Science Fiction (2016), p. 98", "url": "https://en.wikipedia.org/wiki/Microm%C3%A9gas", "note": "French Wikipedia: 'Micromégas rappelle pourtant, dans ce qui concerne les affabulations, Les Voyages de Gulliver de Swift'; it also says Voltaire reverses Swift's approach, with an outsider studying humans." }
+    },
+    {
+      "work": "Conversations on the Plurality of Worlds (Bernard le Bovier de Fontenelle, 1686)",
+      "corpusId": "conversations-on-the-plurality-of-worlds",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "il reprend dans Micromégas les idées des Entretiens",
+      "source": { "label": "Wikipedia (fr), \"Micromégas\"", "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas", "note": "The sources paragraph names the Entretiens as the chief model ('mais surtout aux Entretiens sur la pluralité des mondes de Fontenelle') and adds that the tale teases Fontenelle, who is 'sans le moindre doute' the Saturnian dwarf; the relation is partly satirical. The Fontenelle record is marked excluded in the corpus index." }
+    },
+    {
+      "work": "A True Story (Lucian of Samosata, c. 160)",
+      "corpusId": "a-true-story",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Le conte fait penser aussi aux livres qui ont pu inspirer Swift : l'Histoire véritable de Lucien",
+      "source": { "label": "Wikipedia (fr), \"Micromégas\"", "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas", "note": "Weak lead: the article says the tale 'calls to mind' the books that may have inspired Swift, not that Voltaire drew on Lucian." }
+    },
+    {
+      "work": "The Other World: Comical History of the States and Empires of the Moon (Cyrano de Bergerac, 1657)",
+      "corpusId": "the-states-and-empires-of-the-moon",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "l'Histoire comique des États et Empires de la Lune de Cyrano de Bergerac",
+      "source": { "label": "Wikipedia (fr), \"Micromégas\"", "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas", "note": "Fragment of the same sentence as the Lucian lead; same weakness." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1752 agrees in the SFE, French and English Wikipedia; English Wikipedia reports Peter Lester Smith's case (1975) for a late-1751 edition, and French Wikipedia says Lambert printed the tale in 1751 but Voltaire withdrew it after Fontenelle complained, and a pirated Grangé edition was destroyed. The first edition's printer and place are disputed: the SFE gives 'London: J Robinson, 1752' for the enlarged edition with the Histoire des croisades; English Wikipedia glosses 'A Londres' as Paris, Michel Lambert; French Wikipedia reports Fontius and Pomeau (German printing, Gotha or Dresden, March 1752) against Goulemot and the BnF (undated edition, probably Lambert, Paris). English translation by Tobias Smollett, Micromegas: A Comic Romance (London: D. Wilson and T. Durham, 1753). Format: a conte philosophique of a few thousand words, a short story under the protocol. Voltaire (François-Marie Arouet): born Paris 21 November 1694, died Paris 30 May 1778 (SFE). No award. Later echoes stated by French Wikipedia (themes taken up in Zadig and Candide; the expression 'point de vue de Sirius', per Pierre Hadot, may come from this tale) are not recorded as leads."
+}

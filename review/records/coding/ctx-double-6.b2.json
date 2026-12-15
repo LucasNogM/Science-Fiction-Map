@@ -1,0 +1,84 @@
+{
+  "coder": "ctx-double-6 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "distress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society 0 balances the anarchist quasi-utopia of Stateless (+1) against the biotech-patent world that boycotts and invades it (-1). Horizon +1: Stateless is sunk and Mosala dies, but the theory is finished and the Keystone turns out to be all minds together."
+    },
+    {
+      "id": "ready-player-one",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society -1, not -2: the depleted 2045 world is mostly a backdrop to the OASIS. Novum +1 rather than +2, since Wade ends no longer tempted by the virtual world; critics split on whether the pop-culture nostalgia is celebrated or merely indulged."
+    },
+    {
+      "id": "the-mountain-in-the-sea",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "language-communication", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources (research file, SFE via it, Metaphorosis review) do not give the final events, only a saddened realisation that humanity is poor at first contact and an epilogue joining the strands, so horizon is kept at 0. Ecological-crisis covers the poached reserve and overfishing ship; the climate damage is backdrop."
+    },
+    {
+      "id": "market-forces",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than satirizes: the corporate-duel society is extrapolated as a violent thriller, not played for comedy. Horizon -2: Chris refuses escape, kills his friend and becomes a partner who goes on backing coups, with no counter-force left standing."
+    }
+  ]
+}

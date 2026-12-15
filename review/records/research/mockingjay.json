@@ -1,0 +1,51 @@
+{
+  "id": "mockingjay",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover as Mockingjay by Scholastic Press, New York, on 24 August 2010 in the United States and Canada (25 August in Britain, Australia and New Zealand), with a first printing raised to 1.6 million copies and a cover illustrated by Tim O'Brien; third volume of The Hunger Games trilogy.",
+  "firstEdition": { "publisher": "Scholastic Press", "place": "New York", "year": 2010 },
+  "authors": [
+    { "id": "suzanne-collins", "name": "Suzanne Collins", "nameOriginal": null, "born": 1962, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Andre Norton Award", "category": "Young Adult SF/Fantasy Book", "year": 2011, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Suzanne Collins", "url": "https://www.sfadb.com/Suzanne_Collins" }, "note": "sfadb gives no category; the Norton is a single award for young-adult sf and fantasy." },
+    { "award": "Locus Award", "category": "Young Adult Book", "year": 2011, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Suzanne Collins", "url": "https://www.sfadb.com/Suzanne_Collins" }, "note": "3rd place." },
+    { "award": "Geffen Award", "category": "YA SF or Fantasy Book", "year": 2013, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Suzanne Collins", "url": "https://www.sfadb.com/Suzanne_Collins" }, "note": "Israeli award, for the Hebrew translation." }
+  ],
+  "synopsis": "Rescued from the arena, Katniss lives underground in District 13 with District 12's survivors. She agrees to become the 'Mockingjay', the rebellion's propaganda symbol, if President Alma Coin will pardon the captured victors, Peeta among them. After the Capitol bombs a hospital she is visiting in District 8, her defiant speech goes out across Panem. Peeta is rescued but tries to strangle her: the Capitol has 'hijacked' his memories to make him see her as evil. In District 2 she is shot and troubled by the rebels' ruthless tactics. Sent into the Capitol with a propaganda squad that includes Peeta, she suspects Coin wants her dead and sets out to kill Snow; many of the squad die, Finnick among them. Near Snow's mansion a Capitol hovercraft drops parachutes that explode among child refugees and then among the rebel medics, killing Katniss's sister Prim. The Capitol falls. Snow tells Katniss that Coin staged the bombing, and Coin proposes a last Hunger Games for Capitol children. At Snow's execution Katniss shoots Coin instead. Judged insane and freed, she returns to District 12, rebuilds a life with Peeta and, twenty years later, has two children, though her nightmares remain.",
+  "readings": "The SFE sees the trilogy close on 'a climax in which, very tentatively, a revolution against the tyranny may have some chance of succeeding'. Reviewers read the last volume as a war novel: Yvonne Zipp (Christian Science Monitor) notes that 'Collins doesn't take war lightly' and calls it the most brutal of the three; Susan Carpenter (Los Angeles Times) likens its battles to Iraq and describes a world where 'presumed loyalties are repeatedly stood on their head', as Katniss learns she cannot trust the rebel leader Coin; Nancy Knight (Baltimore Sun) says it 'ends on an ostensibly happy note, but the heartbreaking effects of war and loss aren't sugar-coated'; Bob Minzesheimer (USA Today) finds that 'Hope emerges from despair'. Collins ties its themes of poverty, oppression and the effects of war to her father's service in Vietnam. Its attitude is anti-war and sceptical of revolutionary power, with a guarded, scarred hope.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Collins, Suzanne\"", "url": "https://sf-encyclopedia.com/entry/collins_suzanne" },
+    { "label": "Wikipedia (en), \"Mockingjay\"", "url": "https://en.wikipedia.org/wiki/Mockingjay", "note": "Publication, plot and epilogue, themes, and reviews by Yvonne Zipp, Susan Carpenter, Nancy Knight, Bob Minzesheimer, Katie Roiphe and others." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Mockingjay.JPG",
+    "edition": "Scholastic Press, New York, 2010, hardcover, cover illustration by Tim O'Brien",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 256 x 387 px), captioned 'North American first edition cover' in the infobox; its source is a Barnes & Noble image for EAN 9780439023511, the 2010 Scholastic Press hardcover. The file page credits no artist; the infobox names Tim O'Brien. Not on Commons: license would be citation."
+  },
+  "relationLeads": [
+    {
+      "work": "Catching Fire (Suzanne Collins, 2009)",
+      "corpusId": "catching-fire",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "The sequence for which Collins has become best known ... comprising The Hunger Games (2008), Catching Fire (2009) and Mockingjay (2010)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Collins, Suzanne\"", "url": "https://sf-encyclopedia.com/entry/collins_suzanne" }
+    },
+    {
+      "work": "The Ballad of Songbirds and Snakes (Suzanne Collins, 2020)",
+      "corpusId": "the-ballad-of-songbirds-and-snakes",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Ballad of Songbirds and Snakes (2020) ... prequel to the above three",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Collins, Suzanne\"", "url": "https://sf-encyclopedia.com/entry/collins_suzanne", "note": "A prequel set decades before the trilogy, published after it; the statement concerns all three volumes." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (New York: Scholastic Press, 2010) and the English Wikipedia (Scholastic, 24 August 2010). The Wikipedia article lists no awards for the novel; all three come from sfadb (the Norton for books of 2010, presented in 2011). The SFE's statements on the myth of Theseus and on Spartacus, and Collins's naming of Theseus and the Roman games as the series' sources in Wikipedia, concern the trilogy as a whole and are already a lead in the first volume's record; not repeated here."
+}

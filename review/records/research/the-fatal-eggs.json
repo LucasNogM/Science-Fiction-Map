@@ -1,0 +1,30 @@
+{
+  "id": "the-fatal-eggs",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1924 and first published in the literary almanac Nedra, no. 6 (Moscow, 1925). An abridged version ran the same year in the illustrated weekly Krasnaya panorama, 1925, nos. 19-22, as 'Луч жизни' (the last instalment already titled 'Роковые яйца'). It then dominated Bulgakov's collection Diavoliada (Nedra, Moscow, 1925).",
+  "firstEdition": { "publisher": "Nedra", "place": "Moscow", "year": 1925 },
+  "authors": [
+    { "id": "mikhail-bulgakov", "name": "Mikhail Bulgakov", "nameOriginal": "Михаил Афанасьевич Булгаков", "born": 1891, "died": 1940, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Moscow in 1928 the zoologist Vladimir Persikov discovers a red ray that makes embryos grow fast, huge, aggressive and prolific. When a plague wipes out the country's chickens, Aleksandr Rokk, a former commissar running the state farm 'Red Ray', requisitions the irradiation chambers on orders from above. The imported eggs are switched, and Rokk irradiates the snake, crocodile and ostrich eggs Persikov had ordered. Giant reptiles hatch, kill Rokk's wife and two GPU agents, multiply and march on Moscow; the Red Army cannot stop them, and a mob storms the institute and kills Persikov. A sudden frost in August kills the reptiles, and Persikov's former assistant never manages to recreate the ray.",
+  "readings": "The SFE reads the tale as an 'assault on the toxic relationship between science and power': a feverish satire, in feuilleton style, of the irresponsible use of science once the state takes it over, whose intensity conveys the 'savagery of the loss' Soviet rule inflicted on its people. It compares it with Čapek's sf of the same years.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bulgakov, Mikhail\"", "url": "https://sf-encyclopedia.com/entry/bulgakov_mikhail", "note": "Nedra no. 6, 1925; Diavoliada (Nedra, Moscow, 1925); 'his most significant sf tale'; English in Diaboliad and Other Stories (Indiana University Press, 1972, trans. Carl R. Proffer) and later editions." },
+    { "label": "Википедия (ru), \"Роковые яйца\"", "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D1%8F%D0%B9%D1%86%D0%B0", "note": "Writing and publication history, full plot with the ending, the lost alternative ending, criticism (Stepanov, Sokolov, Golubkov, Bulychev)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5_%D1%8F%D0%B9%D1%86%D0%B0_(%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%91%D1%83%D0%BB%D0%B3%D0%B0%D0%BA%D0%BE%D0%B2).jpeg",
+    "edition": "Nedra, Moscow (dated 1924 on the file page)",
+    "isFirstEdition": false,
+    "notes": "On Wikimedia Commons, tagged PD-Russia-expired, and used in the Russian Wikipedia infobox with the caption 'Обложка первого издания'. The file page describes it as the cover of the first edition, published by Nedra, Moscow, 1924, with no artist named. Doubts: the work was first published in 1925 (both sources), so the 1924 date cannot be right for a first edition; the source is a sale listing whose URL contains 'samizdat'; and the file history carries a fair-use rationale that conflicts with the public-domain tag. It may show the 1925 Nedra almanac or Diavoliada, or a later separate edition. Marked as not the first edition until a reviewer identifies it."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE and the Russian Wikipedia (Nedra no. 6, 1925; povest' / 'short novel'). The Russian Wikipedia lists no separate first book edition; firstEdition records Diavoliada (Nedra, Moscow, 1925), a collection named after another story that the SFE says this tale dominates; the first book under its own title the Russian article names is 'Роковые яйца' (Literatura, Riga, 1928). Not recorded as a relation lead (light record), but both sources state the tale takes off from Wells's 'The Food of the Gods' (1904): the SFE says it 'explicitly takes off from' it, and the Russian Wikipedia that Bulgakov borrows plot devices from it. Bulgakov was born in Kiev (now Ukraine) but is associated with Russian literature, so RU. SFADB: no awards records."
+}

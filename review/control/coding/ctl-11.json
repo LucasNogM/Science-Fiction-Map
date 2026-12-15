@@ -1,0 +1,356 @@
+{
+  "coder": "ctl-11",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "planet of the damned|harrison",
+      "title": "Sense of Obligation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Planet of the Damned\"", "url": "https://en.wikipedia.org/wiki/Planet_of_the_Damned" },
+        { "label": "SFE, entry \"Harrison, Harry\"", "url": "https://sf-encyclopedia.com/entry/harrison_harry" }
+      ],
+      "notes": "Dark planetary romance: Dis's dystopian caste is driven by an alien parasite; Brandd disarms the cobalt bombs and averts genocide at the cost of Ihjel's life, so horizon +1; society -1 because the other worlds are not oppressive."
+    },
+    {
+      "key": "butterfly kid|anderson",
+      "title": "The Butterfly Kid",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "satirizes" },
+        { "code": "alien-invasion", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [
+        "A code for mind-altering drugs whose effect is the speculative element (here alien 'Reality Pills' that make hallucinations physically real); psi-powers coded as nearest for the power to materialize thoughts."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"The Butterfly Kid\"", "url": "https://en.wikipedia.org/wiki/The_Butterfly_Kid" },
+        { "label": "James Nicoll Reviews, \"Panicky Teenyboppers\" (teaser)", "url": "https://jamesdavisnicoll.com/review/panicky-teenyboppers" }
+      ],
+      "notes": "Comic counterculture romp in a near-future Greenwich Village; the hippie cast saves the planet from the blue lobster-like aliens, so horizon +1 (conservative over +2 for a breezy happy ending); SFE refused connections (429)."
+    },
+    {
+      "key": "choice of gods|simak",
+      "title": "A Choice of Gods",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Simak, Clifford D\"", "url": "https://sf-encyclopedia.com/entry/simak_clifford_d" },
+        { "label": "Science Fiction Ruminations, review of A Choice of Gods", "url": "https://sciencefictionruminations.com/2012/08/06/book-review-a-choice-of-gods-christopher-simak-1971/" },
+        { "label": "James Nicoll Reviews, \"Gone Away\"", "url": "https://jamesdavisnicoll.com/review/gone-away" }
+      ],
+      "notes": "Elegiac pastoral: the depopulated Earth's immortal, psychic survivors and liberated robots are favoured over the returning technological humans; the reunion sours and the ending is ambiguous, so horizon 0 (no source gave the resolution in detail; Wikipedia has no article)."
+    },
+    {
+      "key": "shadrach in the furnace|silverberg",
+      "title": "Shadrach in the Furnace",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Shadrach in the Furnace\"", "url": "https://en.wikipedia.org/wiki/Shadrach_in_the_Furnace" }
+      ],
+      "notes": "Plague-ravaged world under Genghis II Mao IV, whose Avatar project would take Shadrach's body; Shadrach spares the tyrant and wins control of the antidote's distribution, so horizon +1 with the dictatorship intact; the detailed Wikipedia article sufficed."
+    },
+    {
+      "key": "courtship rite|kingsbury",
+      "title": "Courtship Rite",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Courtship Rite\"", "url": "https://en.wikipedia.org/wiki/Courtship_Rite" },
+        { "label": "Black Gate, \"Vintage Treasures: Courtship Rite by Donald Kingsbury\"", "url": "https://blackgate.com/?p=500461" }
+      ],
+      "notes": "Lost colony on toxic Geta whose clans live by ritual cannibalism, kalothi culling and group marriage, built with logical rigour (Clute: Kingsbury 'rigs' the society for his politics), so society and novum 0 between 0 and +1; no source gave the ending (SFE refused connections), so horizon kept at 0."
+    },
+    {
+      "key": "soldier of the mist|wolfe",
+      "title": "Soldier of the Mist",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "historical fantasy: an amnesiac mercenary in 479 BC Greece sees and deals with real gods, ghosts and the risen dead",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Soldier of the Mist\"", "url": "https://en.wikipedia.org/wiki/Soldier_of_the_Mist" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "steel beach|varley",
+      "title": "Steel Beach",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "consciousness", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Steel Beach\"", "url": "https://en.wikipedia.org/wiki/Steel_Beach" },
+        { "label": "SFE, entry \"Varley, John\"", "url": "https://sf-encyclopedia.com/entry/varley_john" }
+      ],
+      "notes": "Near-utopian Luna run by a Central Computer that secretly experiments on citizens, seen through a suicidal, sex-changing narrator; neither page tells the ending in detail, but SFE stresses the novel's 'underlying hopefulness that engineering solutions may pry us out of hell', so horizon +1."
+    },
+    {
+      "key": "city on fire|williams",
+      "title": "City on Fire",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "environmental-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"City on Fire (Williams novel)\"", "url": "https://en.wikipedia.org/wiki/City_on_Fire_(Williams_novel)" },
+        { "label": "SFE, entry \"Williams, Walter Jon\"", "url": "https://sf-encyclopedia.com/entry/williams_walter_jon" }
+      ],
+      "notes": "Far-future world-city under the Shield whose power source, plasm, is engineered by building geometry yet worked as magic (SFE: 'Science Fantasy terms involving Magic'); the book ends with the revolution surviving and Aiah seeking a way through the Shield, the trilogy unfinished, so horizon 0 (open)."
+    },
+    {
+      "key": "chronoliths|wilson",
+      "title": "The Chronoliths",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Chronoliths\"", "url": "https://en.wikipedia.org/wiki/The_Chronoliths" }
+      ],
+      "notes": "Monuments sent back from the future breed fatalism, Kuinist cults and war; Kuin never materializes, the movement collapses and the chronolith research ends in an interstellar probe launch, so horizon +1 after decades of war; SFE refused connections (429)."
+    },
+    {
+      "key": "jonathan strange and mr norrell|clarke",
+      "title": "Jonathan Strange & Mr Norrell",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "historical fantasy: English magic revived in the Napoleonic era, with Faerie and its fairy lords",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Jonathan Strange & Mr Norrell\"", "url": "https://en.wikipedia.org/wiki/Jonathan_Strange_%26_Mr_Norrell" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "graveyard book|gaiman",
+      "title": "The Graveyard Book",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "children's dark fantasy: a boy raised by ghosts in a graveyard, with a werewolf, ghouls and supernatural powers",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Graveyard Book\"", "url": "https://en.wikipedia.org/wiki/The_Graveyard_Book" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "leviathan wakes|corey",
+      "title": "Leviathan Wakes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Leviathan Wakes\"", "url": "https://en.wikipedia.org/wiki/Leviathan_Wakes" },
+        { "label": "SFE, entry \"Corey, James S A\" (pseudonym stub only)", "url": "https://sf-encyclopedia.com/entry/corey_james_s_a" }
+      ],
+      "notes": "Settled Solar System where Earth and Mars exploit the Belt; Protogen unleashes the alien protomolecule on Eros, and Miller and the infected Julie Mao steer it into Venus, saving Earth while the protomolecule starts building there, so horizon 0 (open, between 0 and +1); novum -1 weighs a neutral colonized system against the alarming protomolecule."
+    },
+    {
+      "key": "aeronaut s windlass|butcher",
+      "title": "The Aeronaut's Windlass",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "steampunk fantasy: secondary world of spire-cities with etherealist wizards, crystal-lifted airships and sapient cats, no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Aeronaut's Windlass\"", "url": "https://en.wikipedia.org/wiki/The_Aeronaut%27s_Windlass" }
+      ],
+      "notes": "Gate 1 doubt: the vat-grown crystal technology reads as engineering, but the world, its etherealists and warrior-born are never framed as science fiction (no far-future or lost-technology frame; SFE has no Butcher entry), so out."
+    },
+    {
+      "key": "spinning silver|novik",
+      "title": "Spinning Silver",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fairy-tale fantasy: a Rumpelstiltskin retelling with fae Staryk and a demon in a Slavic-like kingdom",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Spinning Silver\"", "url": "https://en.wikipedia.org/wiki/Spinning_Silver" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "nona the ninth|muir",
+      "title": "Nona the Ninth",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Nona the Ninth\"", "url": "https://en.wikipedia.org/wiki/Nona_the_Ninth" }
+      ],
+      "notes": "Necromantic interstellar empire founded by John Gaius, who destroyed a dying Earth to become God (flashbacks); Nona proves to be Alecto, returns to her body and pierces John's chest on a cliffhanger, so horizon 0; society -1 (conservative over -2) for a besieged planet split between the empire and a militant resistance."
+    },
+    {
+      "key": "sour cherry|theodoridou",
+      "title": "Sour Cherry",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "gothic fairy tale: a Bluebeard retelling with a cursed lord and his murdered wives' ghosts",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Associated Press review via News Tribune, \"Review: 'Sour Cherry' shows debut author's stunning talent\"", "url": "https://www.newstribune.com/news/2025/apr/06/review-sour-cherry-shows-debut-authors-stunning/" }
+      ],
+      "notes": "No SFE entry or Wikipedia article was consulted for this 2025 novel; the review finds no science-fictional element."
+    }
+  ]
+}

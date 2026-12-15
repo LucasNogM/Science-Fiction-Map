@@ -1,0 +1,43 @@
+{
+  "id": "flowers-for-algernon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Published as the lead story of The Magazine of Fantasy & Science Fiction, April 1959, under the same title, after Keyes refused Galaxy editor Horace Gold's request for a happy ending. Its first book appearances were the anthologies The Best from Fantasy and Science Fiction, Ninth Series and The Fifth Annual of the Year's Best S-F (both 1960); Keyes expanded it into the 1966 novel of the same title.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "daniel-keyes", "name": "Daniel Keyes", "nameOriginal": null, "born": 1927, "died": 2014, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Short Fiction", "year": 1960, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Daniel Keyes", "url": "https://www.sfadb.com/Daniel_Keyes" } }
+  ],
+  "synopsis": "The story is told in the 'progress reports' of Charlie Gordon, a 37-year-old factory janitor with an IQ of 68, whose spelling and syntax mirror his mind. Eager to learn in Miss Alice Kinnian's adult reading class, Charlie is chosen for an experimental operation already performed on a laboratory mouse, Algernon, which at first beats him at maze races. After the surgery his intelligence rises until it triples, and his prose becomes fluent and complex. He realizes that his co-workers Joe Carp and Frank Reilly, whom he thought friends, had been mocking him; they petition to have him fired. He sees Dr. Nemur using him for professional gain, falls in love with Alice, and, ashamed, defends a mentally disabled dishwasher he had once laughed at. When Algernon grows erratic and dies, Charlie, now a researcher himself, discovers the flaw he names the 'Algernon-Gordon Effect': the gain is temporary and will reverse. His reports decay back into misspelled fragments. He returns to his old job, cannot bear people's pity, decides to go away from New York, and in a final postscript asks that someone put flowers on Algernon's grave.",
+  "readings": "The SFE treats the story and novel as one work, 'arguably the most popular sf novel ever published', centred on Charlie's 'profound sense of estrangement' among ordinary people, a bitterness 'reminiscent of the anguish of the Frankenstein Monster', and on the scientists' treatment of him, which exposes 'deficiencies in the scientific method as applied to human beings'. Keyes said he set out to test Aristotle's dictum that tragedy belongs to the highborn and aimed at 'a classic tragedy'; the form, prose that rises and falls with Charlie's mind, carries the theme. Wikipedia stresses how society treats people with intellectual disabilities and the cost of intellect divorced from emotion. The attitude is tragic and sceptical of scientific enhancement, humane towards its subject; Keyes refused the happy ending an editor asked for.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Keyes, Daniel\"", "url": "https://sf-encyclopedia.com/entry/keyes_daniel", "note": "Quotations as read for the companion record flowers-for-algernon-1966; the entry could not be re-read for this record (HTTP 429)." },
+    { "label": "Wikipedia, Flowers for Algernon", "url": "https://en.wikipedia.org/wiki/Flowers_for_Algernon", "note": "Publication history, the novelette's plot and its differences from the novel, Keyes's inspirations, anthology appearances." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Flowers for Algernon (Daniel Keyes, 1966)",
+      "corpusId": "flowers-for-algernon-1966",
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "Flowers for Algernon is a short novelette by American author Daniel Keyes, which he later expanded into a novel…",
+      "source": { "label": "Wikipedia, Flowers for Algernon", "url": "https://en.wikipedia.org/wiki/Flowers_for_Algernon", "note": "The author's own expansion (section 5 of the protocol treats it as a separate work); the novel adds Charlie's family, Fay Lillman, the flight to Chicago and the Warren State Home ending." }
+    },
+    {
+      "work": "Poetics (Aristotle, c. 335 BCE)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Keyes said that he was] inspired by Aristotle's dictum in the Poetics, which states that a tragedy can only occur for the highborn...",
+      "source": { "label": "Wikipedia, Flowers for Algernon", "url": "https://en.wikipedia.org/wiki/Flowers_for_Algernon", "note": "Non-fiction; Keyes's response was 'let's test that'. Wikipedia presents the inspirations as those of the whole work, whose first version is this novelette." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "F&SF, April 1959, agrees in sfadb and Wikipedia (and the SFE as read for the novel's record). Format: a novelette, a short story under the protocol's thresholds. No cover: the F&SF issue of April 1959 is not on Commons (only November 1959 is) nor in any Wikipedia article; the Wikipedia infobox shows the 1966 novel's jacket, so coverCandidate is null. Left out of awards: the 1967 Nebula and Hugo nomination, which belong to the novel; the SFWA vote for The Science Fiction Hall of Fame (third of 132 stories) and the Locus and Analog all-time polls, as reference lists. Wikipedia names Charlie's co-workers Joe Carp and Frank Reilly and gives his age as 37 in the novelette (32 in the novel). The 1961 television play The Two Worlds of Charlie Gordon (US Steel Hour) adapted it; not a literary work, so not a lead."
+}

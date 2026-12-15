@@ -1,0 +1,35 @@
+{
+  "id": "ready-player-one",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as Ready Player One by Crown Publishers (Random House), New York, on 16 August 2011, in hardcover, with an audiobook read by Wil Wheaton released the same day.",
+  "firstEdition": { "publisher": "Crown Publishers", "place": "New York", "year": 2011 },
+  "authors": [
+    { "id": "ernest-cline", "name": "Ernest Cline", "nameOriginal": null, "born": 1972, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Prometheus Award", "category": "Novel", "year": 2012, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ernest Cline", "url": "https://www.sfadb.com/Ernest_Cline" }, "note": "Tie. Wikipedia's text says '2011 Prometheus Award', its navbox 2012; sfadb dates it 2012." },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 2012, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ernest Cline", "url": "https://www.sfadb.com/Ernest_Cline" } },
+    { "award": "Locus Award", "category": "First Novel", "year": 2012, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ernest Cline", "url": "https://www.sfadb.com/Ernest_Cline" }, "note": "5th place." },
+    { "award": "Alex Award", "category": "Adult book for young adults", "year": 2012, "result": "winner", "source": { "label": "Wikipedia, \"Ready Player One\"", "url": "https://en.wikipedia.org/wiki/Ready_Player_One" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2015, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ernest Cline", "url": "https://www.sfadb.com/Ernest_Cline" } }
+  ],
+  "synopsis": "In 2045, amid energy crisis and environmental collapse, most people escape into the OASIS, a virtual universe. Its late creator, James Halliday, has willed his fortune and control of the OASIS to whoever finds an Easter egg hidden behind three keys and three gates, puzzles steeped in 1980s pop culture. Wade Watts, a teenager from the trailer 'stacks' of Oklahoma City, finds the first key and, with fellow hunters Art3mis, Aech and Shoto, races the corporation IOI, which kills to win, murdering his aunt. Wade infiltrates IOI, exposes its crimes and rallies avatars to storm Halliday's castle. Surviving IOI's doomsday device, he finds the egg and inherits the OASIS; meeting Art3mis in person, he finds the virtual world no longer tempts him.",
+  "readings": "Wikipedia records a split over its nostalgia: NPR's Michael Schaub found it 'ridiculously fun and large-hearted', while Nick Shager (The Daily Beast) called it 'an unbearable celebration of nostalgic juvenilia', and Constance Grady (Vox) read it as affirmation for gamer culture in which 'only things that affect straight white dudes really matter'.",
+  "contentSources": [
+    { "label": "Wikipedia, \"Ready Player One\"", "url": "https://en.wikipedia.org/wiki/Ready_Player_One" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Ready_Player_One_cover.jpg",
+    "edition": "Trade paperback edition (publisher and year not stated)",
+    "isFirstEdition": false,
+    "notes": "English Wikipedia infobox, captioned 'Trade Paperback Edition'; non-free file. The first edition is the Crown hardcover of 2011; no image of it was found on Commons or in the infobox."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE (sf-encyclopedia.com) kept answering HTTP 429, so the author's dates come from the English Wikipedia article 'Ernest Cline' (born Ashland, Ohio, 29 March 1972). Left out of awards: SF Site Readers Poll 2012, 7th place; the 2021 Dragon Award entry belongs to the sequel."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "xyz",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main",
+      "format"
+    ],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in Lima in 1934 as a book, XYZ, subtitled 'Novela grotesca', Clemente Palma's only finished novel. Reissued by the Pontificia Universidad Católica del Perú in its 2006 edition of Palma's narrative works.",
+  "firstEdition": null,
+  "authors": [
+    {
+      "id": "clemente-palma",
+      "name": "Clemente Palma",
+      "nameOriginal": null,
+      "born": 1872,
+      "died": 1946,
+      "country": "PE",
+      "gender": "man"
+    }
+  ],
+  "awards": [],
+  "synopsis": "The architect Billy Perkins tells the life of his old classmate Rolland Poe, 'Dr XYZ', a brilliant algebraist grown rich in industry. In Los Angeles Poe turns to sound film and three-dimensional vision, then leases a Pacific island, Rollandia, where he makes short-lived replicas of Hollywood stars (Greta Garbo, Joan Crawford, Jeanette MacDonald, Rudolph Valentino) from albumin and radium, each with its model's memories and personality, and falls for those with an inner life. When they form their own community, MGM sends an expedition: a first raid kills Valentino's double and wrecks the laboratory, a second, disguised as a film shoot, seizes them. Poe watches his creations dissolve in public in a cinema, then shoots himself; a last letter leaves his estate to an unknown illegitimate son.",
+  "readings": "Mónica Belevan casts Poe as a Promethean scientist-magician, free to play with fire but doomed to pay: his real failure is reproducing types, not persons, so his sterile, short-lived creatures and his conditional love stay bound to Hollywood's 'Movie Type'. The novel closes bleakly; she ranks it below Bioy Casares's Morel but credits it with something its own.",
+  "contentSources": [
+    {
+      "label": "The Encyclopedia of Science Fiction, entry \"Peru\"",
+      "url": "https://sf-encyclopedia.com/entry/peru"
+    },
+    {
+      "label": "Mónica Belevan, \"Untranslated: XYZ by Clemente Palma\", Minor Literature[s] (2017)",
+      "url": "https://minorliteratures.com/2017/05/12/untranslated-xyz-by-clemente-palma-monica-belevan/"
+    },
+    {
+      "label": "Spanish Wikipedia, \"Clemente Palma\"",
+      "url": "https://es.wikipedia.org/wiki/Clemente_Palma"
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year: SFE (Peru) and Belevan give 1934, Spanish Wikipedia's article on Palma gives 1935 (Lima); the corpus value 1934 is kept. Publisher of the first edition not established: Belevan cites a 'Luis Vives Editorial' edition without a date, which may not be the first. SFE has no entry for Palma (the slug palma_clemente returns 404) and there is no Wikipedia article on the novel. Palma born 3 December 1872, died 13 September 1946, both in Lima. No cover on Commons. Reviewer (normalized): firstEdition set to null because its publisher or year was not found (known: Lima, 1934)."
+}

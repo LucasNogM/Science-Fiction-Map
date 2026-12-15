@@ -1,0 +1,26 @@
+{
+  "id": "star-sapphire",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel in 1985 by Times Books International, Singapore, under the pseudonym Han May ('Han' for the Mandarin reading of her surname, 'May' for Mary, mother of Jesus). Hon conceived it in 1982 and finished the first draft in eight months.",
+  "firstEdition": { "publisher": "Times Books International", "place": "Singapore", "year": 1985 },
+  "authors": [
+    { "id": "joan-hon", "name": "Joan Hon", "nameOriginal": null, "born": 1943, "died": null, "country": "SG", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "National Book Development Council of Singapore Book Awards", "category": "Fiction in English", "year": 1986, "result": "finalist", "note": "Highly commended, not a win; recorded as finalist because the schema has no commendation result. A reviewer should decide whether a high commendation counts.", "source": { "label": "Nadia Arianna Ramli, \"Sci-Fi in Singapore: 1970s to 1990s\", BiblioAsia 13:2 (2017)", "url": "https://biblioasia.nlb.gov.sg/vol-13/issue-2/jul-sep-2017/sci-fi-in-singapore/" } }
+  ],
+  "synopsis": "A young Asian scientist, Yva Yolan, takes up a post aboard the Star Sapphire, a massive intergalactic spacecraft that gives the novel its title. The book follows her coming of age on the voyage as a bildungsroman: her work among the crew and her growth as a scientist and as a woman, as she finds herself entangled in a love triangle with two of the ship's crew members. The sources read describe only this premise; they say nothing of how the voyage or the love triangle ends.",
+  "readings": "Nadia Arianna Ramli (BiblioAsia) calls it 'arguably the first Singaporean sci-fi novel' and reads it as a bildungsroman centred on a young Asian woman scientist in space. Her survey gives no judgement of its outlook; contemporary reviews quoted by Wikipedia praised it as a 'stellar maiden effort' with a 'sensitive, fetching' heroine.",
+  "contentSources": [
+    { "label": "Nadia Arianna Ramli, \"Sci-Fi in Singapore: 1970s to 1990s\", BiblioAsia 13:2 (July-September 2017)", "url": "https://biblioasia.nlb.gov.sg/vol-13/issue-2/jul-sep-2017/sci-fi-in-singapore/", "note": "Publisher, pen name, premise, bildungsroman form, 1986 commendation, cover of the first edition shown." },
+    { "label": "Wikipedia, \"Joan Hon\"", "url": "https://en.wikipedia.org/wiki/Joan_Hon", "note": "Author's birth (1943, Balik Pulau, Penang), pen name, love-triangle premise, reviews of 1985." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in BiblioAsia and Wikipedia, but Wikipedia depends partly on BiblioAsia, so the identity rests on little more than one source. The SFE has no entry for the author under 'Hon, Joan' or 'Han May'; sfadb was not consulted for her, as she has no recorded sf awards, and BiblioAsia was read in place of the SFE. The ending of the novel is not given by any source read, so the synopsis covers only the premise; the coders cannot judge its outlook from it. Joan Hon was born in Penang (Malaysia) in 1943 and is a Singaporean writer and former educator; no death date is recorded (Wikipedia lists her as living). No Chinese-script name was found. BiblioAsia reproduces the cover of the first edition (1985), credited 'Available via PublicationSG', but no image exists on Wikimedia Commons and the Wikipedia article has no infobox image, so coverCandidate is null."
+}

@@ -1,0 +1,110 @@
+{
+  "coder": "core-01 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "a-true-story",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "space-travel", "mode": "satirizes" },
+        { "code": "future-war", "mode": "satirizes" },
+        { "code": "alien-worlds", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No question code covers truth, lying and credulity in accounts of the marvellous: A True Story is above all about lying travellers, poets and historians and the reader's credulity (Gulliver's Houyhnhnms, who have no word for a lie, raise the same question). art-culture (metafiction) is the nearest, while reality-illusion is limited to perception and simulation. Either add a code such as 'truth-deception' (lies, hoaxes, unreliable testimony, credulity) or widen reality-illusion to include deception and the reliability of accounts."
+      ],
+      "notes": "Gate 1 boundary/satire agreed: the speculation serves the parody of travellers' tales. Mode satirizes rather than originates for space-travel, although it is the earliest surviving space voyage: it answers Antonius Diogenes's earlier lunar voyage and its whirlwind is not a method the genre took up. future-war is used for the Moon-Sun war, interplanetary but not set in the future; the colony on the Morning Star that causes it shows only as colonialism-empire. discovery-wonder kept at 1, not 2, by the conservative rule."
+    },
+    {
+      "id": "utopia",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Ambivalent because the book builds its undercutting into the text (Hythloday as 'dispenser of nonsense', the 'nowhere' place names, More's closing doubts) and critics split between ideal and satire; society +1 rather than +2 by the conservative rule and for visible costs (slavery, regimentation). Horizon 0: More wishes rather than expects to see Utopian customs in Europe. inequality-class (private property, enclosures) is a near-central 2. Present but left out at the six-code limit: the colonization of the mainland (Bruce's settler-colonial reading) and the organization of labour (six-hour day)."
+    },
+    {
+      "id": "new-atlantis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [
+        "No novum code covers organized science as such: Salomon's House, a state research college whose programme produces a whole catalogue of inventions (flying machines, submarines, sound-houses, weather-making, new species by crossing, life-prolonging waters), is the work's main speculative element. extraordinary-invention is the nearest, but it is defined as a single invention that drives the story. Either add a code such as 'organized-science' (research institutions, programmes of technological progress, societies remade by science as a whole), under which New Atlantis would originate the idea, or widen extraordinary-invention to cover catalogues of anticipated inventions."
+      ],
+      "notes": "extraordinary-invention is a stretch (see proposal); develops, not originates, because flying machines and submarines were not new ideas in 1626, while what Bacon did originate, invention as the product of an institution, has no code. good-society 2 rather than 3 because Rawley's preface says the fable exists to describe the college and the planned frame of laws was never written. Genetic engineering (new species by crossing) and longevity appear only as items in the catalogue and are not coded. Stance follows the work's own enthusiasm; Weinberger's and Renaker's darker readings (secrecy, a staged miracle) are critics', not the work's."
+    },
+    {
+      "id": "the-man-in-the-moone",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "originates" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in: the devils met in flight are an episode, not the means of travel, which is the trained gansas plus Godwin's magnetic theory of the Earth; not a supernatural-frame case like Somnium. space-travel originates as the first Moon voyage by natural and mechanical means, the form Wilkins, Cyrano and Behn took up; develops is the alternative given Lucian and Kepler's Somnium. The Lunar paradise is coded alternative-society (conventional) rather than alien-contact; the musical language and Gonsales's signalling systems are carried by language-communication. Novum +1 and horizon 0 rather than +2 and +1 by the conservative rule: the book is curious and enthusiastic about the new astronomy, and ends with Gonsales still in China, hoping to return."
+    },
+    {
+      "id": "gullivers-travels",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "longevity-immortality", "mode": "subverts" },
+        { "code": "extraordinary-invention", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No question code covers human nature as such: whether humankind is corrupt by nature or becomes so, its pride, and misanthropy, the question the four voyages build to (Brobdingnag's king, the Yahoos). personhood is the nearest and fits Book IV's line between Yahoo, Houyhnhnm and Gulliver, but its definition is about who counts as a person, not what humanity is worth. Either add a code such as 'human-nature' or widen personhood to include the nature and worth of humankind seen from a non-human vantage."
+      ],
+      "notes": "Gate 1 boundary/satire agreed (the protocol's own example); Glubbdubdrib's necromancy is a supernatural episode. The Struldbruggs subvert immortality (endless ageing as a curse). Laputa, the flying island moved by a lodestone, is coded extraordinary-invention; artifacts-megastructures is the alternative. personhood also covers Brobdingnag's scholars debating what Gulliver is. Colonialism (Laputa over Balnibarbi as England over Ireland, the anti-colonial close of Book IV) is present but left out at the six-code limit. Ambivalent false despite the hard/soft debate over the Houyhnhnms, since the satire of human society is not in doubt; horizon -1 rather than -2 because critics read Gulliver's final misanthropy as comic exaggeration and the Portuguese captain is decent."
+    }
+  ]
+}

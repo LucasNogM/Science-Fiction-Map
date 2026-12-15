@@ -1,0 +1,55 @@
+{
+  "id": "the-shadow-of-the-torturer",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Simon and Schuster, New York, in May 1980, with cover art by Don Maitz, as the first volume of The Book of the New Sun; the UK edition followed from Sidgwick & Jackson.",
+  "firstEdition": { "publisher": "Simon and Schuster", "place": "New York", "year": 1980 },
+  "authors": [
+    { "id": "gene-wolfe", "name": "Gene Wolfe", "nameOriginal": null, "born": 1931, "died": 2019, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "World Fantasy Award", "category": "Novel", "year": 1981, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "Third place in the jury's ranking." },
+    { "award": "Locus Award", "category": "Fantasy Novel", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "2nd place in the Locus poll." },
+    { "award": "Balrog Award", "category": "Novel", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 1982, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } }
+  ],
+  "synopsis": "On Urth, aeons in the future under a dying sun, Severian, an orphan raised by the guild of torturers in the Citadel at Nessus, narrates his life from a later vantage. As an apprentice he nearly drowns in the river Gyoll and, in a necropolis, saves the rebel Vodalus, who gives him a coin. About to become a journeyman, he falls in love with Thecla, an aristocratic prisoner held because her half-sister Thea is Vodalus's lover; when she is condemned, Severian breaks his oath and gives her a knife, and she kills herself. Instead of being executed, he is exiled as executioner to the distant city of Thrax, carrying the great sword Terminus Est. Crossing the decaying city, he meets the giant Baldanders and the showman Dr Talos; is drawn into a duel with poisonous avern leaves by the shop-keeper Agia and her brother, who covet his sword; finds Dorcas, a young woman risen from a lake of the dead; and discovers he carries the Claw of the Conciliator, a relic Agia stole. After executing Agia's brother, he joins Talos's troupe in a play, and at the gate of Nessus's Wall the book breaks off amid a commotion.",
+  "readings": "The SFE entry reads The Book of the New Sun as 'a single sustained four-volume novel' and 'a synthesizing work of fiction' in which 'sf and Catholicism breed together': under the seeming sword-and-sorcery lie abundant sf clues ('the Towers are in fact ancient Spaceships'), and Severian, who claims an infallible memory but narrates in 'unreliable Recursive retrospect', combines Apollo and Christ in 'a secular rendering of the parousia'; Jack Vance's work 'clearly helps shape' its Dying Earth figures. Peter Wright calls the series an 'apotheosis' of the Dying Earth tradition, while Wolfe described Severian as 'a Christian figure' rather than a Christ figure. Le Guin's 'Wolfe is our Melville' is cited for its scope. Its outlook is elegiac and morally searching, a tale of decline, cruelty and memory that holds out the promise of renewal.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wolfe, Gene\"", "url": "https://sf-encyclopedia.com/entry/wolfe_gene" },
+    { "label": "Wikipedia (en), \"The Shadow of the Torturer\"", "url": "https://en.wikipedia.org/wiki/The_Shadow_of_the_Torturer", "note": "Plot, publication, reception and awards." },
+    { "label": "Wikipedia (en), \"The Book of the New Sun\"", "url": "https://en.wikipedia.org/wiki/The_Book_of_the_New_Sun", "note": "Themes and criticism (Peter Wright, Douglas Barbour, Robert Borski); Wolfe on Severian as a Christian figure." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Shadow_of_the_torturer.jpg",
+    "edition": "Simon and Schuster, New York, 1980, hardcover, cover art by Don Maitz",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of the first edition' in the infobox (ISBN 0-671-25325-5, Simon & Schuster, May 1980); the file page itself names no edition but is filed under book covers by Don Maitz, whom the SFE credits with the first edition's cover. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Dying Earth (Jack Vance, 1950)",
+      "corpusId": "the-dying-earth",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "clearly helps shape some of the Dying Earth figurations",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wolfe, Gene\"", "url": "https://sf-encyclopedia.com/entry/wolfe_gene", "note": "Said of Jack Vance's work and The Book of the New Sun as a whole; the entry ties the book to the Dying Earth strand of planetary romance that Vance began. Wikipedia cites Peter Wright calling the series an 'apotheosis' of the Dying Earth tradition." }
+    },
+    {
+      "work": "The Claw of the Conciliator (Gene Wolfe, 1981)",
+      "corpusId": "the-claw-of-the-conciliator",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Followed by: The Claw of the Conciliator",
+      "source": { "label": "Wikipedia (en), \"The Shadow of the Torturer\"", "url": "https://en.wikipedia.org/wiki/The_Shadow_of_the_Torturer", "note": "Infobox; the SFE calls the four volumes 'a single sustained four-volume novel'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Simon and Schuster, New York, 1980) and Wikipedia (Simon & Schuster, May 1980). The Book of the New Sun article states that Sidgwick & Jackson published the tetralogy in the UK from 1980, but both sources give the US edition of May 1980 as the first. Wikipedia also says Wolfe was strongly affected as a teenager by John W. Campbell's 'Twilight' (corpus id twilight) and that a scene with man-apes mirrors The Time Machine, but both concern later volumes of the series, so they are not recorded as leads for this one. A 1987 Locus all-time fantasy poll (4th) is a list, not an award; Neil Gaiman's ranking is a personal list."
+}

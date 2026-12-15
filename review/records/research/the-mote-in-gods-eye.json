@@ -1,0 +1,37 @@
+{
+  "id": "the-mote-in-gods-eye",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel in hardcover by Simon and Schuster, New York, in 1974; no earlier serialization is recorded.",
+  "firstEdition": { "publisher": "Simon and Schuster", "place": "New York", "year": 1974 },
+  "authors": [
+    { "id": "larry-niven", "name": "Larry Niven", "nameOriginal": null, "born": 1938, "died": null, "country": "US", "gender": "man" },
+    { "id": "jerry-pournelle", "name": "Jerry Pournelle", "nameOriginal": null, "born": 1933, "died": 2017, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" }, "note": "2nd place in the reader poll." },
+    { "award": "Jupiter Award", "category": "Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" }, "note": "Listed by sfadb as a nomination." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1976, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Larry Niven", "url": "https://www.sfadb.com/Larry_Niven" }, "note": "sfadb dates the nomination 1976; Wikipedia gives 1975 (the award year named for the works)." }
+  ],
+  "synopsis": "In 3017 the Second Empire of Man sends the battlecruiser MacArthur, under Commander Rod Blaine, after an alien probe to its source, the Mote, a star near the red supergiant Murcheson's Eye. The Moties, specialised castes of Masters, Engineers and Mediators, seem friendly, but stowaway Watchmakers overrun the MacArthur, which must be destroyed. Midshipmen stranded on the Motie homeworld learn the truth: the Moties must breed or die, and their civilisation has collapsed in war again and again for hundreds of millennia; those who hope to break the cycle are called 'Crazy Eddies'. The midshipmen die. Motie envoys hide the secret from the Empire, but it is exposed, and instead of war the Empire blockades the Mote's only jump point.",
+  "readings": "The SFE calls it 'a giant, spectacular Space-Opera epic', a First Contact with aliens 'having unhealthy proclivities they must keep hidden'. Critics have faulted its 'human chauvinism', 'old-fashioned characterization' and 'conservative political stance', but the SFE finds Pournelle's plotting and Niven's 'conceptual ingenuity' make 'an enticing book'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Niven, Larry\"", "url": "https://sf-encyclopedia.com/entry/niven_larry", "note": "Born Los Angeles, California, 30 April 1938. New York: Simon and Schuster, 1974, hardback cover by Robert Anthony; 'essentially a development of Pournelle's CoDominium series'; critical assessment." },
+    { "label": "Wikipedia (en), \"The Mote in God's Eye\"", "url": "https://en.wikipedia.org/wiki/The_Mote_in_God%27s_Eye", "note": "Simon & Schuster, 1974; plot including the blockade ending; Heinlein, Sturgeon, Aldiss and Wingrove on the book." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Pournelle, Jerry\"", "url": "https://sf-encyclopedia.com/entry/pournelle_jerry", "note": "Only for Pournelle's dates: born Shreveport, Louisiana, 7 August 1933; died Studio City, California, 8 September 2017; 'US author'." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Mote_In_God%27s_Eye_-_original_hardcover_edition.jpg",
+    "edition": "Simon and Schuster, New York, 1974, hardcover, cover by Robert Anthony",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, described as the 'original hardcover edition' published by Simon and Schuster and captioned 'First edition (hardcover)' in the infobox; the uploader's own scan, lightly retouched; the jacket carries a Heinlein quotation. The artist comes from the SFE, not the file page. A Wikimedia Commons search found no cover. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, authors, title, format and first edition agree in the SFE (New York: Simon and Schuster, 1974) and Wikipedia (Simon & Schuster, 1974). Wikipedia's unsourced claim that the book was first titled 'Motelight' and cut by 60,000 words is not used. Niven is living (SFE gives no death date). A fourth page, the SFE entry for Pournelle, was read only for the co-author's dates. The 1987, 1998 and 2012 Locus all-time polls are reference lists and are left out."
+}

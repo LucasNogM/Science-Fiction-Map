@@ -1,0 +1,455 @@
+{
+  "coder": "ctx-double-2 a (from the batches first coders)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-long-tomorrow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "develops"
+        },
+        {
+          "code": "nuclear-catastrophe",
+          "mode": "conventional"
+        },
+        {
+          "code": "organized-science",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Organized-science stands for Bartorstown, the hidden research enclave that keeps nuclear power and a computer working on a defence against atomic weapons; the rural anti-technology America is rendered warmly but shown stoning, whipping and burning a town, hence society -1. Novum -1 weighs the remembered war and Len's horror at nuclear power against the novel's cautious endorsement of recovering science, which shows in the horizon."
+    },
+    {
+      "id": "now-wait-for-last-year",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "time-travel",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "conventional"
+        },
+        {
+          "code": "parallel-worlds",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "love-desire",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 2
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 1
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The time-travelling drug JJ-180 is the main novum; the interstellar war and the alternate futures and parallel Molinaris are frame. Love-desire is the failing marriage at the centre, and empathy the ethic of what people refrain from doing that ends with Eric staying with brain-damaged Kathy; horizon +1 because Earth will escape Lilistar and Eric chooses care, at the cost of Kathy's irreversible damage (0 is arguable)."
+    },
+    {
+      "id": "the-iron-dream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternate-history",
+          "mode": "develops"
+        },
+        {
+          "code": "post-collapse",
+          "mode": "satirizes"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "heroism-leadership",
+          "weight": 3
+        },
+        {
+          "code": "art-culture",
+          "weight": 3
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Satire, but carried by a coherent alternate-history frame, so in rather than a satire boundary. social-engineering covers Feric's eugenic policy (camps for mutants, sterilization, cloned SS) and the Dominators' mind control; post-collapse is the post-holocaust heroic adventure the inner novel parodies. Stance is the work's, not Lord of the Swastika's: Heldon is offered as a horror; novum -1 splits the neutral frame device from the inner novel's alarming nova; horizon -1 because the inner book ends in fascist triumph and the afterword's critic misreads it, a faint warning rather than a closed future."
+    },
+    {
+      "id": "the-many-colored-land",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "time-travel",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "displacement-exile",
+          "weight": 3
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "art-culture",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 1
+        },
+        {
+          "code": "alienation",
+          "weight": 1
+        },
+        {
+          "code": "otherness",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Alien-contact rather than alien-invasion: the Tanu and Firvulag were on Earth before the exiles and the book is about living among them, though the Tanu enslave humans (colonialism-empire at 1). art-culture for the aliens as the source of Celtic myth; the mind-amplifying torcs are part of psi-powers. Horizon between 0 and +1: the Lowlives and Firvulag destroy Finiah, but the party is split and some rise in Tanu society, so 0. Society -1 for the Tanu slave order, not the benign Milieu the exiles leave."
+    },
+    {
+      "id": "the-mountains-of-mourning",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "conventional"
+        },
+        {
+          "code": "space-colonization",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "embodiment",
+          "weight": 3
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "personhood",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "No code fits a work whose speculation is a lost colony regressed to a feudal society: alternative-society and space-colonization each catch half of it. A clarifying note under space-colonization (colonies cut off and regressed) would help."
+      ],
+      "notes": "The ending was checked in Reactor's Vorkosigan reread, since the research file lacks it: Harra's mother killed the baby, and two of her own, as a 'mutant'; Miles commutes the death sentence and puts the mother's life and property in Harra's hands. The novum is weak and conventional: Barrayar's backcountry, a lost colony that kills its 'mutants', is the setting for a story about disability, justice and the coming of modern medicine and schooling. Horizon +1: change comes through Harra and Lem, at the cost of a dead child and an unsettling sentence."
+    },
+    {
+      "id": "green-mars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "space-colonization",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "longevity-immortality",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "ecology-nature",
+          "weight": 3
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 3
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Society 0 between two readings: the metanat order that rules Mars and Earth is oppressive, while the underground's Dorsa Brevia agreement sketches a better one. Novum +1 follows the SFE's 'comes down on the side of planetary transformation', with the Reds' case argued; horizon +1 for independence won with few deaths, at the cost of drowned Burroughs and a flooded Earth."
+    },
+    {
+      "id": "the-moon-and-the-sun",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        {
+          "code": "terrestrial-intelligence",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        },
+        {
+          "code": "language-communication",
+          "weight": 1
+        },
+        {
+          "code": "otherness",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Historical romance at Louis XIV's court that the SFE calls a fantasy; kept as boundary 'other' because its one novum, an intelligent sea people studied as a species of natural history, is not magical, while the immortality their flesh is said to grant stays a rumour and is not coded. Novum +1: Sherzad is presented as a wronged person, not a threat; horizon +1 because she is freed at the price of the lovers' exile."
+    },
+    {
+      "id": "children-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        },
+        {
+          "code": "space-colonization",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "empathy",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Uplift 'develops': told from inside the spiders' evolving society over generations; space-colonization for the ark Gilgamesh and the terraformed world. Horizon +1 rather than +2 (conservative): the spiders' empathy virus lets the two species settle together, after humanity's near-extinction; gender-sexuality 1 is for the spiders' subordination of males, a strand of the novel the research file does not mention."
+    },
+    {
+      "id": "a-prayer-for-the-crown-shy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "robots-androids",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "alienation",
+          "weight": 1
+        },
+        {
+          "code": "religion-faith",
+          "weight": 1
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 2,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [
+        "No question code covers the purpose or meaning of an individual life (vocation, rest, what a person needs to live well), which this novella asks through Mosscap's question 'What do people need?' and Dex's restlessness; good-society covers it only at the level of the social order, cosmic-meaning only at the scale of the universe, and alienation only as loss. Consider a code such as 'meaning-purpose' or an inclusion note."
+      ],
+      "notes": "The ending is not established in the sources (research file, Reactor review, a search): they give only the visit to Dex's family, where the question is turned back on Mosscap, and an open, shared questioning in a 'gentle, hopeful' tone, so horizon stays 0, though the shared world of A Psalm for the Wild-Built would support +1 or +2 once the close is confirmed. Novum +1 between +1 and +2 (robots and Panga both shown favourably); Dex's restlessness is coded alienation as the nearest code."
+    }
+  ]
+}

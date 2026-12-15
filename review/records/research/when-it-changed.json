@@ -1,0 +1,60 @@
+{
+  "id": "when-it-changed",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in Again, Dangerous Visions, the original anthology edited by Harlan Ellison (Doubleday, Garden City, New York, March 1972), with an afterword by Russ.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "joanna-russ", "name": "Joanna Russ", "nameOriginal": null, "born": 1937, "died": 2011, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Short Story", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joanna Russ", "url": "https://www.sfadb.com/Joanna_Russ" }, "note": "Nebula for 1972, presented in 1973 (SFE: 'the 1972 Nebula')." },
+    { "award": "Hugo Award", "category": "Short Story", "year": 1973, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joanna Russ", "url": "https://www.sfadb.com/Joanna_Russ" } },
+    { "award": "James Tiptree Jr. Award", "category": "Retrospective", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joanna Russ", "url": "https://www.sfadb.com/Joanna_Russ" }, "note": "Retrospective award, shared with The Female Man; the award is now the Otherwise Award." }
+  ],
+  "synopsis": "Janet Evason, the narrator, lives on Whileaway, a colony where only women have lived since a plague killed all the men some thirty generations before; its people reproduce by merging ova, and Janet has a wife and a daughter. A ship from Earth lands with a crew of men, the first men Whileaway has seen in centuries. They are curious and condescending, and explain that Earth's people have become genetically deficient: they want to have children with Whileaway's women, and they speak of restoring the equality of the sexes. Janet's wife, who sees the threat at once, tries to kill the visitors, and Janet stops her. In the end Janet understands that the mere arrival of these powerful men has already changed everything: more will come, Whileaway will be drawn into Earth's society, and the life her people built will not survive. The story closes on her grief for the meaning of that life, about to be taken away.",
+  "readings": "The SFE describes a Whileaway 'flourishing in the absence of men' whose culture is 'ruthlessly depicted' being mutilated by 'an astonishingly intolerant male crew'. Russ's afterword says she wrote it to challenge how male writers imagined societies without men, either lustful women who 'slink about writhing with lust' or a 'static, beelike society'. Veronica Hollinger (1999) reads it queerly: it loosens fixed ideas of womanhood, and its ending shows 'masculine/heterosexual forces' threatening such lives; Bülent Somay (1984) notes how the visitors' language equates 'people' with men. Its attitude is elegiac and angry, a utopia ended not by its own failure but by patriarchal contact.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Russ, Joanna\"", "url": "https://sf-encyclopedia.com/entry/russ_joanna" },
+    { "label": "Wikipedia (en), \"When It Changed\"", "url": "https://en.wikipedia.org/wiki/When_It_Changed", "note": "Plot, Russ's afterword, Hollinger (1999) and Somay (1984) readings, awards." },
+    { "label": "Wikipedia (fr), \"Lorsque tout changea\"", "url": "https://fr.wikipedia.org/wiki/Lorsque_tout_changea", "note": "Plot; first publication March 1972; French translations." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:AgainDangerousVisions(1stEd).jpg",
+    "edition": "Again, Dangerous Visions, ed. Harlan Ellison, Doubleday, Garden City, New York, 1972, hardcover (cover by Ed Emshwiller)",
+    "isFirstEdition": true,
+    "notes": "The anthology in which the story first appeared. Non-free file on English Wikipedia (fair use), from the article on the anthology; the story's own Wikipedia articles (en, fr) have no image. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "The Left Hand of Darkness (Ursula K. Le Guin, 1969)",
+      "corpusId": "the-left-hand-of-darkness",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Russ also mentions Ursula K. Le Guin's novel The Left Hand of Darkness as an influence on the story.",
+      "source": { "label": "Wikipedia (en), \"When It Changed\"", "url": "https://en.wikipedia.org/wiki/When_It_Changed", "note": "From Russ's afterword in Again, Dangerous Visions." }
+    },
+    {
+      "work": "War Against the Yukks (Keith Laumer, 1965)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "(Keith Laumer wrote a charming, funny one called \"The War with the Yukks\") [...] These stories are written by men.",
+      "source": { "label": "Wikipedia (en), \"When It Changed\"", "url": "https://en.wikipedia.org/wiki/When_It_Changed", "note": "Russ's afterword, quoted in the article: she wrote the story to challenge male writers' all-female societies and names Laumer's story as an example of the lustful type; the article notes its real title is 'War Against the Yukks'. Laumer's year from memory, not checked." }
+    },
+    {
+      "work": "The Female Man (Joanna Russ, 1975)",
+      "corpusId": "the-female-man",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Set on a different version of Whileaway [...]",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Russ, Joanna\"", "url": "https://sf-encyclopedia.com/entry/russ_joanna", "note": "SFE presents the story's Whileaway as a variant of the 'female Utopia of the planet Whileaway' of The Female Man, and the two shared the 1996 retrospective Tiptree award. The type is uncertain (a shared, varied setting); reviewer to judge." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, venue and format agree in SFE (Nebula 1972, short story), English Wikipedia (Again, Dangerous Visions, Doubleday, 1972) and French Wikipedia (March 1972); sfadb credits all its awards to that anthology. The Locus 1973 short fiction poll placed it 6th, below the places 1 to 5 recorded, so it is left out. Wikipedia lists the Nebula as both 1972 and 1973 (year of the stories versus year presented); 1973 is used here. Russ was born in New York on 22 February 1937 and died in Tucson, Arizona, on 29 April 2011 (SFE). The synopsis's ending rests on the Wikipedia summaries, which stop at Janet's realization; neither names the wife (Katy in the text, from memory, not used)."
+}

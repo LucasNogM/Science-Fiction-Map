@@ -1,0 +1,643 @@
+{
+  "batch": "recal-above-01",
+  "entries": [
+    {
+      "id": "julys-people",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Gordimer entry only identifies it as her one novel of sf interest, set in a 'disarrayed' near future; no history or survey of African SF found that states its standing in the tradition." }
+      ],
+      "justification": "No genre award or list-B presence; acclaim kept at 1 for its steady critical discussion. Translated into German (July's Leute, 1982), Spanish, Portuguese and others; Gordimer's work is in over 30 languages. SFE notes it only as her one novel of sf interest; no named history of African SF gives its standing.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Gordimer, Nadine\"", "url": "https://sf-encyclopedia.com/entry/gordimer_nadine", "note": null },
+        { "label": "Wikipedia (de), \"Nadine Gordimer\"", "url": "https://de.wikipedia.org/wiki/Nadine_Gordimer", "note": "German edition July's Leute (S. Fischer, 1982); work translated into over 30 languages" }
+      ],
+      "notes": "Acclaim 1 rests on critical discussion, not on a table item; it could be 0 under a strict reading. The fifth translation is inferred from the author's 30+ languages, not named."
+    },
+    {
+      "id": "poison",
+      "evidence": {
+        "awards": [
+          { "award": "Caine Prize for African Writing", "category": "short story", "year": 2008, "result": "winner" },
+          { "award": "HSBC/SA PEN Literary Award", "category": null, "year": 2007, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 1, "reason": "The Caine Prize is not on list A (a continental short-fiction prize, not a principal prize of a national literature or a genre award); the HSBC/SA PEN award is minor. Wins of non-list-A awards count 1." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No SFE entry, history or survey of African SF found that discusses the story; the sources are prize news items." }
+      ],
+      "justification": "Won the 2008 Caine Prize and the 2007 HSBC/SA PEN award, neither on list A, so acclaim is 1. First printed in African Pens (2007), reprinted in the Caine anthologies; no translations documented. No named history of African SF discusses it.",
+      "sources": [
+        { "label": "UCT News, \"Rose-Innes on the winning trail with Poison\" (2008)", "url": "https://news.uct.ac.za/article/-2008-07-22-rose-innes-on-the-winning-trail-with-poison", "note": null },
+        { "label": "Mail & Guardian, \"Unlike lightning, Poison has struck twice\" (2008)", "url": "https://mg.co.za/friday/2008-07-23-unlike-lightning-poison-has-struck-twice/", "note": null }
+      ],
+      "notes": "National/continental award not on list A: Caine Prize for African Writing (counted 1). If a reviewer treats the Caine as a principal literary prize of African literature, acclaim returns to 2, but the work would still have only one score of 2."
+    },
+    {
+      "id": "moxyland",
+      "evidence": {
+        "awards": [
+          { "award": "Sunday Times Fiction Prize", "category": "fiction", "year": null, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Beukes entry mentions Moxyland in one sentence with Zoo City ('suggest en passant sf readings'); the journal studies (Bethlehem 2014, Wilkinson and Stobie 2017) analyse it but give no standing phrase ('remarkable' is a quality judgement)." }
+      ],
+      "justification": "No genre award on sfadb; a Sunday Times Fiction Prize nomination (not list A). Studied as South African cyberpunk by Bethlehem (Journal of Postcolonial Writing, 2014) and Wilkinson and Stobie (2017), but neither they nor the SFE Beukes entry, which pairs it with Zoo City in one sentence, state its standing in African SF.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Beukes, Lauren\"", "url": "https://sf-encyclopedia.com/entry/beukes_lauren", "note": null },
+        { "label": "SFADB, Lauren Beukes", "url": "https://www.sfadb.com/Lauren_Beukes", "note": "no award entries for Moxyland" },
+        { "label": "Bethlehem, \"Lauren Beukes's post-apartheid dystopia: Inhabiting Moxyland\", Journal of Postcolonial Writing 50.5 (2014)", "url": "https://cris.huji.ac.il/en/publications/lauren-beukess-post-apartheid-dystopia-inhabiting-moxyland-2/", "note": null },
+        { "label": "Wilkinson and Stobie, Journal of Literary Studies 33.2 (2017)", "url": "https://unisapressjournals.co.za/index.php/jls/article/view/11811", "note": null }
+      ],
+      "notes": "Sunday Times Fiction Prize (South African literary prize, not on list A); acclaim 1 kept for that nomination, though a nomination for a non-list-A prize could be read as 0."
+    },
+    {
+      "id": "afrosf",
+      "evidence": {
+        "awards": [
+          { "award": "Locus Award", "category": "anthology", "year": 2013, "result": "16th place" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first science fiction anthology of work by African authors", "source": "Mazi Nwonwu, \"Speculative Fiction in Nigeria: A New Journey Begins\", Omenana (2014); Maria Velazquez, Strange Horizons review (2013)", "contested": false }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 2, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE 'Afrofuturism' entry only says the AfroSF sequence 'has proved increasingly useful' (a thematic-entry mention); Omenana gives it one sentence and Strange Horizons is a review. No standing phrase in a history, survey or SFE author entry (none exists)." }
+      ],
+      "justification": "Locus Award poll, 16th place (2013). Omenana's history of Nigerian SF says Lagos_2060 'lost that pride of place to Ivor Hartmann's AfroSF' as Africa's first SF anthology, and Strange Horizons calls it 'the first science fiction anthology focused on work produced by African authors'. SFE's Afrofuturism entry only mentions the series in passing.",
+      "sources": [
+        { "label": "Omenana, Mazi Nwonwu, \"Speculative Fiction in Nigeria: A New Journey Begins\" (2014)", "url": "https://omenana.com/2014/12/01/speculative-fiction-in-nigeria-a-new-journey-begins/", "note": null },
+        { "label": "Strange Horizons, review of AfroSF by Maria Velazquez (2013)", "url": "https://strangehorizons.com/non-fiction/reviews/afrosf-edited-by-ivor-w-hartmann/", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Afrofuturism\"", "url": "https://sf-encyclopedia.com/entry/afrofuturism", "note": null },
+        { "label": "SFADB, Ivor W. Hartmann", "url": "https://www.sfadb.com/Ivor_W_Hartmann", "note": "Locus Awards 2013, anthology, 16th place" }
+      ],
+      "notes": "Historical role 2 rests on Omenana's short historical essay; if only histories or encyclopedias in the strict sense count, it is 1 (a first stated only by a review and a magazine essay). Acclaim 1 for a 16th-place Locus poll result is generous: it is below the finalist places."
+    },
+    {
+      "id": "fever",
+      "evidence": {
+        "awards": [
+          { "award": "Nommo Award", "category": "novel", "year": 2018, "result": "finalist" },
+          { "award": "Kitschies", "category": "Red Tentacle (novel)", "year": 2018, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 5,
+        "traditionSource": { "source": "SFE, entry \"Afrikaans SF\"", "quote": "Deon Meyer's Koors (2016; trans K L Seegers as Fever 2017) imagines a similar hellish landscape ... only here AIDS has become an airborne Pandemic and killed off most of the world" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "Nommo 2018 novel shortlist and Kitschies Red Tentacle nomination, no win. Translated into English, French (L'Année du lion), German, Dutch (Koorts) and Czech (Horečka). SFE's 'Afrikaans SF' entry gives it a full paragraph as one of only four Afrikaans SF texts in English.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Afrikaans SF\"", "url": "https://sf-encyclopedia.com/entry/afrikaans_sf", "note": null },
+        { "label": "Wikipedia, \"Nommo Award\"", "url": "https://en.wikipedia.org/wiki/Nommo_Award", "note": "2018 novel shortlist" },
+        { "label": "Wikipedia (fr), \"Deon Meyer\"", "url": "https://fr.wikipedia.org/wiki/Deon_Meyer", "note": "L'Année du lion (Seuil, 2017)" },
+        { "label": "Databáze knih, Deon Meyer", "url": "https://www.databazeknih.cz/vydane-knihy/deon-meyer-6541", "note": "Czech edition Horečka (2018); German Fever (Rütten & Loening, 2017) per de.wikipedia; Dutch Koorts (2017) per bol.com" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "memoirs-of-the-twentieth-century",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first text to locate its narrative in a specific future period; earliest English fiction with time travel", "source": "SFE, entry \"Madden, Samuel\" ('may be the first such text'); Paul Alkon, Origins of Futuristic Fiction (1987); Michio Kaku ('arguably')", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The SFE hedges the priority claim ('may be the first such text, however, to locate its narrative in a specific period'); Alkon's 'earliest in English to feature time travel' is a first of a device, already counted under innovation, and Kaku says 'arguably'." }
+      ],
+      "justification": "SFE calls it a proto-sf novel that 'may be the first such text' to set its narrative in a specific future period; Alkon calls it the earliest English fiction with time travel. Qualified firsts make historical role 1. Most copies destroyed; no translations; a 2023 Brepols critical edition. Acclaim 1 for its place in Alkon's history.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Madden, Samuel\"", "url": "https://sf-encyclopedia.com/entry/madden_samuel", "note": null },
+        { "label": "Wikipedia, \"Memoirs of the Twentieth Century\"", "url": "https://en.wikipedia.org/wiki/Memoirs_of_the_Twentieth_Century", "note": "pointer to Alkon (1987) and Kaku (2008)" }
+      ],
+      "notes": "Acclaim 1 rests on discussion in a named history (Alkon), not on a table item; a strict reading gives 0. Either way the work keeps a single score of 2."
+    },
+    {
+      "id": "the-reign-of-george-vi",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "earliest known future-war novel", "source": "SFE, entry \"Anonymous SF Authors\" (per recorded justification); I. F. Clarke, Voices Prophesying War: Future Wars 1763-3749, which opens its history with it", "contested": false }
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 2, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "SFE calls it the earliest known future-war novel, and I. F. Clarke's history of the form starts at 1763 with it ('the first of a long line of fiction forecasting the shape of wars to come'); SFE's 'Future War' entry cites it as the antique example. Reprinted by Charles Oman in 1899; no translations.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Anonymous SF Authors\"", "url": "https://sf-encyclopedia.com/entry/anonymous_sf_authors", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Future War\"", "url": "https://sf-encyclopedia.com/entry/future_war", "note": "'Antique futuristic fictions such as the anonymous Reign of George VI, 1900-25 (1763)'" },
+        { "label": "I. F. Clarke, Voices Prophesying War: Future Wars 1763-3749 (Oxford UP, 1992)", "url": "https://www.abebooks.com/9780192123022/Voices-Prophesying-Future-Wars-1763-3749-0192123025/plp", "note": "publisher's description of the history" }
+      ],
+      "notes": "The SFE 'Future War' entry itself makes no priority claim and credits Chesney's Battle of Dorking (1871) with the debate that launched the subgenre; the 'earliest known' wording comes from the recorded justification's SFE source, which could not be refetched (HTTP 429)."
+    },
+    {
+      "id": "a-voyage-to-the-moon-tucker",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Atterley, Joseph\"", "quote": "a central precursor of American sf" },
+        "first": { "claim": "first American science fiction novel; earliest US story of interplanetary travel", "source": "Anatomy of Wonder (1981): 'the initial American venture into the field'; disputed by Moskowitz (1959), who points to George Fowler's 1813 novel", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The 'first American sf novel' claim is made only 'by some accounts' and Moskowitz names an earlier US interplanetary voyage (Fowler, 1813); the firsts SFE states without hedge concern the antigravity metal, already counted under innovation." },
+        { "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "The SFE author entry states its standing in the tradition: 'a central precursor of American sf'." }
+      ],
+      "justification": "SFE calls it 'a central precursor of American sf' and lunarium the first antigravitic metal in fiction. Its claim to be the first American sf novel is contested (Moskowitz cites Fowler's 1813 voyage), so historical role is 1. Reprinted by Gregg Press (1975) with Hartwell's introduction; no translations found.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Atterley, Joseph\"", "url": "https://sf-encyclopedia.com/entry/atterley_joseph", "note": "quote taken from the indexed entry text; direct fetch returned HTTP 429" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Antigravity\"", "url": "https://sf-encyclopedia.com/entry/antigravity", "note": null },
+        { "label": "Wikipedia, \"A Voyage to the Moon (Tucker novel)\"", "url": "https://en.wikipedia.org/wiki/A_Voyage_to_the_Moon_(Tucker_novel)", "note": "pointer to Barron (1981) and Moskowitz (1959)" }
+      ],
+      "notes": "'Central precursor' is read as a standing phrase (an important work of American sf), scored 2 rather than 3 because it does not call the work founding or a classic."
+    },
+    {
+      "id": "the-mummy",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "earliest sf story featuring a revived Egyptian mummy", "source": "SFE, entry \"Loudon, Jane Webb\" ('may be'); Richard Freeman, European Journal of American Studies (2009)", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The SFE hedges the claim (it 'may be' the earliest sf story with a revived Egyptian), and a first of a motif is innovation, not the first work of a tradition or market; 'pioneering work of the genre' has no named source." }
+      ],
+      "justification": "SFE describes a Gothic-anticipatory hybrid and says it may be the earliest sf story of a revived Egyptian; its near-future entry lists it among early futuristic works. The hedged motif first is counted under innovation. Critical editions 1994 and 2021 (Moody and Sawyer); no translations or adaptations found.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Loudon, Jane Webb\"", "url": "https://sf-encyclopedia.com/entry/loudon_jane", "note": "read through the indexed entry text; direct fetch returned HTTP 429" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Ancient Egypt in SF\"", "url": "https://sf-encyclopedia.com/entry/ancient_egypt_in_sf", "note": null },
+        { "label": "Wikipedia, \"The Mummy! A Tale of the Twenty-Second Century\"", "url": "https://en.wikipedia.org/wiki/The_Mummy!_A_Tale_of_the_Twenty-Second_Century", "note": null }
+      ],
+      "notes": "Acclaim 1 kept for scholarly discussion (Hopkins 2003, Freeman 2009, critical editions), not for a table item; a strict reading gives 0."
+    },
+    {
+      "id": "the-birth-mark",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "No award or list-B presence (not in the csfquery citation database); acclaim kept at 1 for steady critical discussion. Reprinted continuously since 1843 in Mosses from an Old Manse and American literature anthologies, retranslated in Brazil, and set for the US President's Council on Bioethics (2002), so reach 2.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Hawthorne, Nathaniel\"", "url": "https://sf-encyclopedia.com/entry/hawthorne_nathaniel", "note": null },
+        { "label": "Reason, \"Birthmarks and Bioethics\" (2002)", "url": "https://reason.com/2002/01/18/birthmarks-and-bioethics/", "note": null },
+        { "label": "Belas Infiéis (UnB), study of Brazilian translations", "url": "https://periodicos.unb.br/index.php/belasinfieis/article/download/11234/9883/20242", "note": null }
+      ],
+      "notes": "Acclaim 1 rests on critical discussion, not a table item. Tradition standing not rechecked against the SFE Hawthorne entry (rate-limited); the recorded justification cites it only as a thematic example."
+    },
+    {
+      "id": "frank-reade-and-his-steam-man-of-the-plains",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first Frank Reade story, opening the Frank Reade series", "source": "SFE, entries \"Frank Reade Library\" and \"Enton, Harry\"; SFE credits Ellis's The Steam Man of the Prairies (1868) as the earlier dime-novel sf", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 0, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "It is the first story of a series, commissioned as an imitation of Ellis's 1868 Steam Man; SFE gives the earlier claim to dime-novel sf to Ellis, so it is not the first or defining work of a tradition or market." }
+      ],
+      "justification": "Commissioned by Tousey as an imitation of Ellis's Steam Man of the Prairies (1868), which SFE credits as the earlier dime-novel sf; it opened the Frank Reade series that Senarens continued, and SFE calls the first three Reade stories very early Edisonades. A series first, not a tradition first: historical role 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Frank Reade Library\"", "url": "https://sf-encyclopedia.com/entry/frank_reade_library", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Enton, Harry\"", "url": "https://sf-encyclopedia.com/entry/enton_harry", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Dime-Novel SF\"", "url": "https://sf-encyclopedia.com/entry/dime-novel_sf", "note": null }
+      ],
+      "notes": "SFE entries read through indexed text (direct fetches returned HTTP 429). SFE calls the series important; by analogy with the list rule, that standing belongs to the series, not to this first story."
+    },
+    {
+      "id": "the-food-of-the-gods",
+      "evidence": {
+        "awards": [],
+        "lists": [
+          { "list": "Gollancz SF Masterworks", "rank": null },
+          { "list": "Anatomy of Wonder, 1st edition (1976)", "rank": null }
+        ],
+        "adaptations": [
+          { "medium": "film", "title": "Village of the Giants", "year": 1965, "wide": true },
+          { "medium": "film", "title": "The Food of the Gods", "year": 1976, "wide": true }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 2, "reason": "Two canonical lists: Gollancz SF Masterworks (hardcover 2010, paperback 2017) and Anatomy of Wonder, 1st edition (per the csfquery citation database)." }
+      ],
+      "justification": "In Gollancz SF Masterworks and Anatomy of Wonder (1976), two list-B entries, so acclaim 2. Filmed as Village of the Giants (1965) and The Food of the Gods (AIP, 1976), both theatrical releases; Brazilian editions 1949 and 1984. SFE ranks it just below Wells's great romances, a quality judgement only.",
+      "sources": [
+        { "label": "Wikipedia, \"SF Masterworks\"", "url": "https://en.wikipedia.org/wiki/SF_Masterworks", "note": "hardcover 2010, ISBN 978-0-575-09518-2; paperback ISBN 978-1-4732-1801-7" },
+        { "label": "Classics of Science Fiction citation database (csfquery)", "url": "https://csfquery.com/SearchResult?person=&title=Food%20of%20the%20Gods&yrbegin=1900&yrend=1910&mincite=1&category=book&13=Search", "note": "cites Anatomy of Wonder 1st ed. and SF Masterworks" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g", "note": null }
+      ],
+      "notes": "The Anatomy of Wonder citation comes from csfquery, which does not state whether it records the guide's best-book designations or all annotated titles."
+    },
+    {
+      "id": "the-scarlet-plague",
+      "evidence": {
+        "awards": [],
+        "lists": [
+          { "list": "Anatomy of Wonder, 1st edition (1976)", "rank": null },
+          { "list": "James Gunn's Basic Science Fiction Library (Gunn Center, 2016)", "rank": null }
+        ],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 0, "to": 2, "reason": "Two canonical lists: Anatomy of Wonder, 1st edition, and the Gunn Center's Basic Science Fiction Library (per the csfquery citation database)." }
+      ],
+      "justification": "Listed in Anatomy of Wonder (1976) and the Gunn Center's Basic Science Fiction Library, so acclaim 2. Reprinted and translated for a century, with new Brazilian, Portuguese and Spanish editions in 2021-22. SFE's 'Disaster' entry opens its pandemic list with it, a thematic example that does not set tradition standing.",
+      "sources": [
+        { "label": "Classics of Science Fiction citation database (csfquery)", "url": "https://csfquery.com/SearchResult?person=&title=Scarlet%20Plague&yrbegin=1910&yrend=1920&mincite=1&category=book&13=Search", "note": "cites Anatomy of Wonder 1st ed. and the Gunn Center Basic SF Library" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Disaster\"", "url": "https://sf-encyclopedia.com/entry/disaster", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"London, Jack\"", "url": "https://sf-encyclopedia.com/entry/london_jack", "note": null }
+      ],
+      "notes": "The Anatomy of Wonder citation comes from csfquery, which does not state whether it records best-book designations or all annotated titles."
+    },
+    {
+      "id": "anthem",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "novella", "year": 2014, "result": "finalist" },
+          { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1987, "result": "winner" }
+        ],
+        "lists": [
+          { "list": "Anatomy of Wonder, 3rd edition (1987)", "rank": null }
+        ],
+        "adaptations": [
+          { "medium": "stage", "title": "Anthem", "year": 1991, "wide": false },
+          { "medium": "stage", "title": "Anthem", "year": 2013, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Retro Hugo novella finalist (presented 2014), Prometheus Hall of Fame (counts 1) and Anatomy of Wonder (1987), a single list: acclaim 1. Over 3.5 million copies of the revised 1946 text, staged in 1991 and 2013, graphic novels, and the source Neil Peart credited for Rush's 2112: reach 2.",
+      "sources": [
+        { "label": "SFADB, Ayn Rand", "url": "https://www.sfadb.com/Ayn_Rand", "note": "Retro Hugo 2014 novella nomination; Prometheus Hall of Fame 1987" },
+        { "label": "Classics of Science Fiction citation database (csfquery)", "url": "https://csfquery.com/SearchResult?person=&title=Anthem&yrbegin=1930&yrend=1950&mincite=1&category=book&13=Search", "note": "cites Anatomy of Wonder 3rd ed." },
+        { "label": "Wikipedia, \"Anthem (novella)\"", "url": "https://en.wikipedia.org/wiki/Anthem_(novella)", "note": null }
+      ],
+      "notes": "Prometheus Hall of Fame is a specialist award (counts 1)."
+    },
+    {
+      "id": "black-destroyer",
+      "evidence": {
+        "awards": [],
+        "lists": [
+          { "list": "Locus all-time poll, novelette (1999)", "rank": null }
+        ],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "cover story of the July 1939 Astounding, the issue conventionally taken as the start of the Golden Age", "source": "SFE, entry \"van Vogt, A E\" (van Vogt 'one of the creators and main figures of Golden Age of SF', 'starting with Black Destroyer'); other sources hedge ('many say')", "contested": true }
+      },
+      "scores": { "influence": 2, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "No named history or encyclopedia calls the story the first or defining work of the Golden Age: SFE credits van Vogt, starting with it, as one of the Golden Age's creators, and the start date is attached to the whole July 1939 issue (shared with Asimov's 'Trends') and hedged ('many say')." }
+      ],
+      "justification": "Van Vogt's first sf story, cover of the July 1939 Astounding; SFE makes van Vogt, 'starting with Black Destroyer', one of the Golden Age's creators, but credits no single story with starting it. In the 1999 Locus all-time poll (one list). Reworked into The Voyage of the Space Beagle; Fox settled the Alien plagiarism suit.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"van Vogt, A E\"", "url": "https://sf-encyclopedia.com/entry/van_vogt_a_e", "note": null },
+        { "label": "Classics of Science Fiction citation database (csfquery)", "url": "https://csfquery.com/SearchResult?person=&title=Black%20Destroyer&yrbegin=1939&yrend=1939&mincite=1&category=story&13=Search", "note": "cites the 1999 Locus All Time Poll; not in the 2012 top 50" },
+        { "label": "SFADB, A. E. van Vogt", "url": "https://www.sfadb.com/A_E_van_Vogt", "note": "no award entries for the story" },
+        { "label": "Wikipedia, \"Black Destroyer\"", "url": "https://en.wikipedia.org/wiki/Black_Destroyer", "note": null }
+      ],
+      "notes": "The 1999 Locus place could not be verified as top 50 (locusmag.com refuses automated access); acclaim is 1 with it and 0 without. The Golden Age role belongs to the issue as a whole; a reviewer reading the July 1939 issue as a turning point could argue for historical role 2."
+    },
+    {
+      "id": "the-roads-must-roll",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "novelette", "year": 2016, "result": "winner" }
+        ],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume One", "rank": null },
+          { "list": "Locus All-Centuries poll, 20th-century novelette (2012)", "rank": 41 }
+        ],
+        "adaptations": [
+          { "medium": "radio", "title": "Dimension X, \"The Roads Must Roll\"", "year": 1950, "wide": false },
+          { "medium": "radio", "title": "X Minus One, \"The Roads Must Roll\"", "year": 1956, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 3, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 3, "reason": "A major win (1941 Retro Hugo, novelette) plus two canonical lists: The Science Fiction Hall of Fame, Volume One, and the 2012 Locus All-Centuries poll (41st, tied, 20th-century novelette)." }
+      ],
+      "justification": "Won the 1941 Retro Hugo for best novelette (presented 2016); chosen for The Science Fiction Hall of Fame, Volume One, and placed 41st in Locus's 2012 20th-century novelette poll: a win plus two lists, acclaim 3. Dramatized on Dimension X (1950) and X Minus One (1956), minor adaptations.",
+      "sources": [
+        { "label": "SFADB, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein", "note": "Retro Hugo 2016, novelette, winner" },
+        { "label": "Wikipedia, \"The Science Fiction Hall of Fame, Volume One, 1929-1964\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_One,_1929%E2%80%931964", "note": null },
+        { "label": "David M. Switzer, \"Comments on Locus All-Centuries Poll: Shorts\" (reproduces the 2012 results)", "url": "https://www.davidmswitzer.com/blog/?p=2036", "note": "41st (tied) in 20th-century novelette; Locus's own page refuses automated access" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "mimsy-were-the-borogoves",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "novelette", "year": 2019, "result": "winner" }
+        ],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume One", "rank": null },
+          { "list": "Locus All-Centuries poll, 20th-century novelette (2012)", "rank": 28 },
+          { "list": "Locus all-time poll, novelette (1999)", "rank": null }
+        ],
+        "adaptations": [
+          { "medium": "television", "title": "French television film (per recorded justification)", "year": 1970, "wide": false },
+          { "medium": "film", "title": "The Last Mimzy", "year": 2007, "wide": true }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 3, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 3, "reason": "A major win (1944 Retro Hugo, novelette, presented 2019) plus two or more canonical lists: The Science Fiction Hall of Fame, Volume One, the 2012 Locus All-Centuries poll (28th) and the 1999 Locus all-time poll." }
+      ],
+      "justification": "Won the 1944 Retro Hugo for best novelette (presented 2019); in The Science Fiction Hall of Fame, Volume One, 28th in Locus's 2012 20th-century novelette poll and cited in the 1999 Locus all-time poll: acclaim 3. Loosely filmed as The Last Mimzy (New Line, 2007), a wide release; French television version (1970).",
+      "sources": [
+        { "label": "SFADB, C. L. Moore", "url": "https://www.sfadb.com/C_L_Moore", "note": "Retro Hugo 2019, novelette, winner" },
+        { "label": "Wikipedia, \"The Science Fiction Hall of Fame, Volume One, 1929-1964\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_One,_1929%E2%80%931964", "note": null },
+        { "label": "David M. Switzer, \"Comments on Locus All-Centuries Poll: Shorts\" (reproduces the 2012 results)", "url": "https://www.davidmswitzer.com/blog/?p=2036", "note": "28th in 20th-century novelette" },
+        { "label": "Classics of Science Fiction citation database (csfquery), Locus All Time Poll 1999", "url": "https://csfquery.com/cworks?cid=45&sortby=2", "note": "1999 rank not verified" }
+      ],
+      "notes": "The 3 holds on the 2012 Locus place and the Hall of Fame alone; the 1999 Locus rank is unverified. The SFE Moore entry was not checked for this story's standing; tradition standing left at 1."
+    },
+    {
+      "id": "arena",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "novelette", "year": 2020, "result": "finalist" }
+        ],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume One", "rank": null },
+          { "list": "Locus All-Centuries poll, 20th-century novelette (2012)", "rank": 20 },
+          { "list": "Locus all-time poll (1999)", "rank": null }
+        ],
+        "adaptations": [
+          { "medium": "television", "title": "Star Trek, \"Arena\"", "year": 1967, "wide": true },
+          { "medium": "comics", "title": "Marvel, Worlds Unknown #4", "year": 1973, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 2, "reason": "Two or more canonical lists: The Science Fiction Hall of Fame, Volume One, and the 2012 Locus All-Centuries poll (20th, 20th-century novelette), also cited in the 1999 Locus poll. No win (Retro Hugo finalist), so not 3." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Brown entry records the plot, the Star Trek adaptation and the Hall of Fame selection but no standing phrase; lists and adaptations belong to acclaim and reach." }
+      ],
+      "justification": "In The Science Fiction Hall of Fame, Volume One, 20th in Locus's 2012 20th-century novelette poll and cited in the 1999 Locus poll: two-plus lists, acclaim 2; Retro Hugo finalist (2020), no win. Adapted with credit as the Star Trek episode 'Arena' (1967), a widely broadcast series, and as a Marvel comic (1973).",
+      "sources": [
+        { "label": "SFADB, Fredric Brown", "url": "https://www.sfadb.com/Fredric_Brown", "note": "Retro Hugo 2020, novelette, nomination" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Brown, Fredric\"", "url": "https://sf-encyclopedia.com/entry/brown_fredric", "note": "Star Trek adaptation; Science Fiction Hall of Fame selection" },
+        { "label": "David M. Switzer, \"Comments on Locus All-Centuries Poll: Shorts\" (reproduces the 2012 results)", "url": "https://www.davidmswitzer.com/blog/?p=2036", "note": "20th in 20th-century novelette" },
+        { "label": "Classics of Science Fiction citation database (csfquery), \"Arena\"", "url": "https://csfquery.com/SearchResult?person=&title=Arena&yrbegin=1940&yrend=1950&mincite=1&category=story&13=Search", "note": "cites the 1999 Locus All Time and 2012 All Centuries polls" }
+      ],
+      "notes": "Retro Hugo eligibility is read as bringing the story within the awards' reach, so the pre-award route to a 3 is not used. The SFE Brown entry mentions only the Star Trek adaptation and the Hall of Fame selection, with no standing phrase."
+    },
+    {
+      "id": "no-woman-born",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "novelette", "year": 2020, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "often called the first cyborg story", "source": "Wikipedia, unattributed", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Moore entry only summarizes the plot ('a badly burned dancer who is given a Robot body and becomes a Cyborg'), with no standing phrase; no history or scholarly study with such a phrase was found." }
+      ],
+      "justification": "Retro Hugo novelette finalist (presented 2020), no win and no list-B presence (not in the Hall of Fame or the Locus polls): acclaim 1. The SFE Moore entry summarizes it without a standing phrase; 'often called the first story on cyborgs' is unattributed. Reprinted in Women of Wonder and the SFRA anthology.",
+      "sources": [
+        { "label": "SFADB, C. L. Moore", "url": "https://www.sfadb.com/C_L_Moore", "note": "Retro Hugo 2020, novelette, nomination" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Moore, C L\"", "url": "https://sf-encyclopedia.com/entry/moore_c_l", "note": null },
+        { "label": "Classics of Science Fiction citation database (csfquery), \"No Woman Born\"", "url": "https://csfquery.com/SearchResult?person=&title=No%20Woman%20Born&yrbegin=1944&yrend=1944&mincite=1&category=story&13=Search", "note": "six citations, all anthologies" }
+      ],
+      "notes": "It is much studied in feminist and cyborg criticism; a scholarly study calling it frequently discussed or a classic would restore tradition standing 2 and keep the work. None was found within the search budget."
+    },
+    {
+      "id": "in-hiding",
+      "evidence": {
+        "awards": [],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume Two B", "rank": null }
+        ],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Shiras entry only records that she 'began publishing sf with In Hiding' and that it opens Children of the Atom; 'became a classic at once' has no named source." }
+      ],
+      "justification": "In The Science Fiction Hall of Fame, Volume Two B, a single canonical list; not in the 1999 or 2012 Locus polls; no award. Reprinted in The Best Science Fiction Stories 1949, Great SF Stories 10 and Yaszek's The Future Is Female! (2018). The SFE Shiras entry gives no standing phrase.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Shiras, Wilmar H\"", "url": "https://sf-encyclopedia.com/entry/shiras_wilmar_h", "note": null },
+        { "label": "Wikipedia, \"The Science Fiction Hall of Fame, Volume Two\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_Two", "note": null },
+        { "label": "Classics of Science Fiction citation database (csfquery), \"In Hiding\"", "url": "https://csfquery.com/SearchResult?person=&title=In%20Hiding&yrbegin=1948&yrend=1948&mincite=1&category=story&13=Search", "note": "also cites a 1971 WSFA Journal poll, not counted" }
+      ],
+      "notes": "csfquery also cites a '1971 WSFA-Analog Poll of Best Modern SF Short Stories' (Michael T. Shoemaker, WSFA Journal). It is a fan-club poll, not the Astounding/Analog all-time polls of list B, so it is not counted; counting it would make acclaim 2 and keep the work."
+    },
+    {
+      "id": "born-of-man-and-woman",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "short story", "year": 2001, "result": "finalist" }
+        ],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume One", "rank": null }
+        ],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Matheson, Richard\"", "quote": "he had regarded his first (and still most famous single) tale as a simple terror story but, on finding it praised as sf ... decided to cash in on the then-current sf boom" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "In The Science Fiction Hall of Fame, Volume One (one list; not in the 1999 or 2012 Locus polls) and a Retro Hugo short-story finalist: acclaim 1. The SFE Matheson entry calls it 'his first (and still most famous single) tale', whose praise as sf turned him to the genre: tradition standing 2. Title story of his 1954 collection.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Matheson, Richard\"", "url": "https://sf-encyclopedia.com/entry/matheson_richard", "note": null },
+        { "label": "SFADB, Richard Matheson", "url": "https://www.sfadb.com/Richard_Matheson", "note": "Retro Hugo 2001, short story, nomination" },
+        { "label": "Wikipedia, \"The Science Fiction Hall of Fame, Volume One, 1929-1964\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_One,_1929%E2%80%931964", "note": null }
+      ],
+      "notes": "'Most famous single tale' is read as 'best-known work' (standing), scored 2, not 3."
+    },
+    {
+      "id": "coming-attraction",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "short story", "year": 2001, "result": "finalist" }
+        ],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume One", "rank": null },
+          { "list": "Locus All-Centuries poll, 20th-century short story (2012)", "rank": 45 }
+        ],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 2, "reason": "Two canonical lists: The Science Fiction Hall of Fame, Volume One, and the 2012 Locus All-Centuries poll (45th, tied, 20th-century short story)." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE's 'paramount among Leiber's notable Galaxy satires' ranks it within the author's work, a judgement of quality, not a statement of its standing in the tradition." }
+      ],
+      "justification": "In The Science Fiction Hall of Fame, Volume One, and 45th in Locus's 2012 20th-century short-story poll: two lists, acclaim 2; Retro Hugo finalist (2001). Anthologized and collected at least 25 times. SFE calls it paramount among Leiber's Galaxy satires, a quality ranking, so tradition standing is 1.",
+      "sources": [
+        { "label": "SFADB, Fritz Leiber", "url": "https://www.sfadb.com/Fritz_Leiber", "note": "Retro Hugo 2001, short story, nomination" },
+        { "label": "David M. Switzer, \"Comments on Locus All-Centuries Poll: Shorts\" (reproduces the 2012 results)", "url": "https://www.davidmswitzer.com/blog/?p=2036", "note": "45th (tied) in 20th-century short story" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Leiber, Fritz\"", "url": "https://sf-encyclopedia.com/entry/leiber_fritz", "note": "phrase taken from the recorded justification; refetch returned HTTP 429" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "scanners-live-in-vain",
+      "evidence": {
+        "awards": [
+          { "award": "Retro Hugo", "category": "novelette", "year": 2001, "result": "finalist" }
+        ],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume One", "rank": null },
+          { "list": "Locus all-time poll, novelette (1999)", "rank": 19 },
+          { "list": "Locus All-Centuries poll, 20th-century novelette (2012)", "rank": 35 }
+        ],
+        "adaptations": [],
+        "translations": 6,
+        "traditionSource": { "source": "Robert Silverberg, Science Fiction 101: Robert Silverberg's Worlds of Wonder (2001)", "quote": "one of the classic stories of science fiction" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 3 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 2, "reason": "Three canonical lists (Science Fiction Hall of Fame Vol. One; Locus 1999 novelette, 19th; Locus 2012 20th-century novelette, 35th) but no major win (Retro Hugo finalist), so 2." },
+        { "dimension": "reach", "from": 1, "to": 2, "reason": "Translated into six languages: Hebrew, Italian, French, Croatian, German and Dutch." },
+        { "dimension": "traditionStanding", "from": 2, "to": 3, "reason": "Silverberg's critical study Science Fiction 101 calls it 'one of the classic stories of science fiction'. Clute's 'one of his finest works' (SFE) is a quality judgement and is not relied on." }
+      ],
+      "justification": "In The Science Fiction Hall of Fame, Volume One, 19th in Locus's 1999 all-time novelette poll and 35th in its 2012 poll: acclaim 2, no win (Retro Hugo finalist). Translated into six languages. Silverberg's Science Fiction 101 calls it 'one of the classic stories of science fiction'.",
+      "sources": [
+        { "label": "SFADB, Cordwainer Smith", "url": "https://www.sfadb.com/Cordwainer_Smith", "note": "Retro Hugo 2001, novelette, nomination" },
+        { "label": "David M. Switzer, \"Comments on Locus All-Centuries Poll: Shorts\" (reproduces the 2012 results)", "url": "https://www.davidmswitzer.com/blog/?p=2036", "note": "35th (tied) in 20th-century novelette; 1999 place (19th, 36 points) from locusmag.com/1999/Polls/Poll2Results6.html via search index" },
+        { "label": "Wikipedia, \"Scanners Live in Vain\"", "url": "https://en.wikipedia.org/wiki/Scanners_Live_in_Vain", "note": "pointer to Silverberg (2001) and to six translations" }
+      ],
+      "notes": "Two judgement calls: (1) Silverberg's Science Fiction 101 reprints the story with his critical essay; if a reviewer treats it as an anthology headnote rather than a study, tradition standing falls to 1. (2) Read as a pre-award work, three lists could make acclaim 3; it is held at 2 because the Retro Hugo brought it within the awards' reach."
+    },
+    {
+      "id": "the-illustrated-man",
+      "evidence": {
+        "awards": [
+          { "award": "International Fantasy Award", "category": "fiction", "year": 1952, "result": "finalist" }
+        ],
+        "lists": [
+          { "list": "Astounding all-time polls (1952, 1956)", "rank": null },
+          { "list": "Anatomy of Wonder, 3rd edition (1987)", "rank": null },
+          { "list": "James Gunn's Basic Science Fiction Library (Gunn Center, 2016)", "rank": null }
+        ],
+        "adaptations": [
+          { "medium": "film", "title": "The Illustrated Man (Warner Bros., dir. Jack Smight)", "year": 1969, "wide": true },
+          { "medium": "film", "title": "Vel'd (from 'The Veldt')", "year": 1987, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 3, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 3, "reason": "A 1951 book outside the reach of list-A awards (Hugos began in 1953; no Retro Hugo covers 1951), with a constant presence in three canonical lists from 1952 to 2016: the Astounding all-time polls, Anatomy of Wonder and Gunn's Basic Science Fiction Library." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Bradbury entry places it in his 'vintage years' and judges those collections superior in quality; no phrase states the book's standing." }
+      ],
+      "justification": "Outside the awards' reach (1951; International Fantasy Award nominee), it appears in the Astounding all-time polls (1952, 1956), Anatomy of Wonder (1987) and Gunn's Basic SF Library: acclaim 3. Filmed by Jack Smight (Warner Bros., 1969), with 'The Veldt' filmed in the USSR (1987). SFE praises the vintage-years collections on quality only.",
+      "sources": [
+        { "label": "Classics of Science Fiction citation database (csfquery), The Illustrated Man", "url": "https://csfquery.com/SearchResult?person=&title=Illustrated%20Man&yrbegin=1940&yrend=1960&mincite=1&category=book&13=Search", "note": "cites Astounding 1952 and 1956 polls, Anatomy of Wonder 3rd ed., Gunn Center Basic SF Library" },
+        { "label": "SFADB, Ray Bradbury", "url": "https://www.sfadb.com/Ray_Bradbury", "note": "International Fantasy Awards 1952, fiction, nomination" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Bradbury, Ray\"", "url": "https://sf-encyclopedia.com/entry/bradbury_ray", "note": null }
+      ],
+      "notes": "Acclaim 3 uses the table's route for works outside the awards' reach; three lists counted once each (the two Astounding polls count as one). If three lists are judged short of 'constant presence', acclaim is 2. The NPR 2011 poll and the Cambridge Companion are not counted."
+    },
+    {
+      "id": "the-marching-morons",
+      "evidence": {
+        "awards": [],
+        "lists": [
+          { "list": "The Science Fiction Hall of Fame, Volume Two A", "rank": null },
+          { "list": "Locus All-Centuries poll, 20th-century novelette (2012)", "rank": 43 }
+        ],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 2, "reason": "Two canonical lists: The Science Fiction Hall of Fame, Volume Two A, and the 2012 Locus All-Centuries poll (43rd, 20th-century novelette)." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "SFE calls it 'Kornbluth's controversial satire' and an early version of The Space Merchants; neither phrase states its standing in the tradition, and comparisons with Idiocracy are not a named history." }
+      ],
+      "justification": "In The Science Fiction Hall of Fame, Volume Two A, and 43rd in Locus's 2012 20th-century novelette poll: two lists, acclaim 2; no award (no Retro Hugo was held for 1951). SFE calls it Kornbluth's controversial satire and an early version of The Space Merchants, which gives no standing phrase.",
+      "sources": [
+        { "label": "Wikipedia, \"The Science Fiction Hall of Fame, Volume Two\"", "url": "https://en.wikipedia.org/wiki/The_Science_Fiction_Hall_of_Fame,_Volume_Two", "note": null },
+        { "label": "David M. Switzer, \"Comments on Locus All-Centuries Poll: Shorts\" (reproduces the 2012 results)", "url": "https://www.davidmswitzer.com/blog/?p=2036", "note": "43rd in 20th-century novelette" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Kornbluth, C M\"", "url": "https://sf-encyclopedia.com/entry/kornbluth_c_m", "note": "phrases taken from the recorded justification; refetch not attempted (HTTP 429 on SFE)" },
+        { "label": "SFADB, C. M. Kornbluth", "url": "https://www.sfadb.com/C_M_Kornbluth", "note": "no award entries for the story" }
+      ],
+      "notes": null
+    }
+  ]
+}

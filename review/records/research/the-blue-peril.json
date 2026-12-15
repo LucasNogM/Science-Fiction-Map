@@ -1,0 +1,32 @@
+{
+  "id": "the-blue-peril",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      { "field": "year", "corpus": 1911, "found": 1910, "source": { "label": "Wikipedia, \"The Blue Peril\"", "url": "https://en.wikipedia.org/wiki/The_Blue_Peril" }, "note": "Not adopted here: French Wikipedia dates the first edition to 10 December 1911 and the Commons file of the original cover gives 1911; the English article's infobox year looks like an error." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book, Le Péril bleu, by the Éditions Louis-Michaud on 10 December 1911, with a cover credited to Géo Dorival; no earlier serial is recorded, and the novel was serialized only later, in L'Intransigeant (17 April to 1 July 1919). Brian Stableford's English translation, The Blue Peril, appeared from Black Coat Press in 2010.",
+  "firstEdition": { "publisher": "Louis-Michaud", "place": "Paris", "year": 1911 },
+  "authors": [
+    { "id": "maurice-renard", "name": "Maurice Renard", "nameOriginal": null, "born": 1875, "died": 1939, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the Bugey, near the Grand Colombier, nights bring vandalised monuments, beheaded trees, vanishing animals and people, and human remains scattered across the countryside. Peasants blame the Sarvants, sprites of local folklore, and the police are at a loss. The story, opening like a detective tale that mocks Sherlock Holmes, follows a scholarly family after an astronomer's daughter is abducted and her suitors set out to find her. A note found on one body, written by a captive who killed himself, reveals the truth: the Sarvants are invisible beings living at the top of the atmosphere, who fish up Earth's creatures to dissect, classify and display. When they discover by chance that their specimens think and suffer, they magnanimously end their experiments.",
+  "readings": "French Wikipedia singles out its beings more advanced than humans and its non-anthropomorphic creatures, like invisible spiders; in the end the Sarvants prove more humane than humans, and the novel turns the question back on mankind's treatment of other species and on vivisection.",
+  "contentSources": [
+    { "label": "Wikipédia (fr), \"Le Péril bleu\"", "url": "https://fr.wikipedia.org/wiki/Le_P%C3%A9ril_bleu" },
+    { "label": "Wikipedia, \"The Blue Peril\"", "url": "https://en.wikipedia.org/wiki/The_Blue_Peril", "note": "Read in place of the SFE entry, which could not be reached (connection reset on every attempt); used for the captive's note and the English translation." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Maurice_Renard_-_P%C3%A9ril_bleu.jpg",
+    "edition": "Louis-Michaud, Paris, 1911",
+    "isFirstEdition": true,
+    "notes": "Described on Commons as the cover of the original edition (Société des éditions Louis-Michaud, 1911), with Géo Dorival in the author field, presumably as cover artist; it is the infobox image of the English Wikipedia article. Tagged PD mark 1.0, but in 'Images without source', and Commons asks for a US tag: Dorival's dates are not given, so the license needs a check. The French Wikipedia infobox shows the Crès edition of 1922. Commons also holds a full scan of a 1911 edition (Renard - Le Péril Bleu, 1911.djvu)."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry 'Renard, Maurice' could not be fetched (connection reset on every attempt); Renard's dates (1875-1939) follow the screening's SFE note. Year conflict: English Wikipedia (and the Commons category's metadata) date the Michaud edition to 1910, French Wikipedia to 10 December 1911, the Commons cover file to 1911; the corpus year 1911 is kept. The place Paris is the publisher's seat, not stated in the pages read. The heroine's fate is not given by either article. The 1975 Antenne 2 film was adapted by Claude Veillot and directed by Jean-Christophe Averty. English Wikipedia cites Arthur B. Evans on the novel's early 'anti-anthropomorphic' superior beings, and John J. Pierce for its possible influence on Eric Frank Russell's Sinister Barrier (1939); J. N. Raphael's Up Above (Pearson's Magazine, 1912) drew on it with permission."
+}

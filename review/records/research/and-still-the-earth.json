@@ -1,0 +1,37 @@
+{
+  "id": "and-still-the-earth",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a novel, Não verás país nenhum, subtitled 'memorial descritivo', by Codecri in 1981; it grew out of the author's earlier short story 'O homem do furo na mão'. The English translation by Ellen Watson, And Still the Earth, followed from Avon Books in 1985.",
+  "firstEdition": { "publisher": "Codecri", "place": "Rio de Janeiro", "year": 1981 },
+  "authors": [
+    { "id": "ignacio-de-loyola-brandao", "name": "Ignácio de Loyola Brandão", "nameOriginal": null, "born": 1936, "died": null, "country": "BR", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Prêmio IILA (Istituto Italo-Latino Americano)", "category": "Latin American book published in Italy (Italian translation)", "year": 1984, "result": "winner", "source": { "label": "Wikipedia (en), Ignácio de Loyola Brandão", "url": "https://en.wikipedia.org/wiki/Ign%C3%A1cio_de_Loyola_Brand%C3%A3o" }, "note": "The English Wikipedia dates the prize 1984 for the novel 'published in Italian'; the Portuguese Wikipedia says it was the prize for the best Latin American book published in Italy in 1983, so the year of presentation may be 1983 or 1984." }
+  ],
+  "synopsis": "In a near-future São Paulo, after the Amazon has been turned into a desert spreading toward the sea and the rivers have dried, Brazil is reduced to a hot, stinking, overcrowded city run by the System, a technocratic military regime: water is rationed by coupons, movement by permits, the Civiltares patrol the streets and misfits are sent to Isolation. Souza, a history professor forcibly retired under the security law, checks figures in a bureaucratic job and lives a dull routine with his wife Adelaide, whose nephew serves the regime. A perfectly symmetrical hole that opens in his hand sets him asking how things came to this. He loses his job, Adelaide vanishes, the nephew fills his flat with lodgers, and an old friend shows him the city's hidden side, its vast car graveyards. Haunted by his failure to stand by a persecuted scientist colleague, he ends among the crowds under the Great Marquises, shelters promised against the sun that are really a vast shed where people wait to die. There he sees a sprout break through the concrete and seems to smell rain; the novel leaves open whether either is real.",
+  "readings": "The SFE places this 'famous' novel in the 1971-1982 wave of Brazilian utopias and dystopias criticizing the military regime and its technocracy. Ana Carolina Monay (História da Historiografia, 2018) reads it as a working-through of the dictatorship's trauma, where 'the exception became normality', and of the perplexity that froze its witnesses, with ecological ruin made a physical atmosphere; its hope is opaque, glimpsed only in the unconfirmed sprout and rain, and Brandão himself, a declared optimist, called it the projection of a future he did not want. The Modern Novel's reviewer calls it 'Brazil's' dystopia, grim and unsparing, whose climate collapse, drought, overcrowding, corruption and inequality now read as present concerns. Its outlook is alarmed and bleak, with a faint possibility left open.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brazil\"", "url": "https://sf-encyclopedia.com/entry/brazil" },
+    { "label": "Ana Carolina Monay, \"As cabecinhas estourando, a prisão do cientista e o cheiro da chuva: trauma, perplexidade e esperança em Não Verás País Nenhum\", História da Historiografia 11 (26), 2018", "url": "https://www.redalyc.org/journal/5977/597770440010/html/" },
+    { "label": "The Modern Novel, \"Ignácio de Loyola Brandão: Não verás país nenhum (And Still the Earth)\"", "url": "https://www.themodernnovel.org/?p=28283" },
+    { "label": "Wikipedia (pt), Não Verás País Nenhum", "url": "https://pt.wikipedia.org/wiki/N%C3%A3o_Ver%C3%A1s_Pa%C3%ADs_Nenhum" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "O homem do furo na mão (Ignácio de Loyola Brandão, before 1981)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Não verás país nenhum começou como um conto, O homem do furo na mão, e se transformou em um romance.",
+      "source": { "label": "Wikipedia (pt), Não Verás País Nenhum", "url": "https://pt.wikipedia.org/wiki/N%C3%A3o_Ver%C3%A1s_Pa%C3%ADs_Nenhum", "note": "The novel is the author's expansion of his own earlier story; the story's date was not found." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1981 agrees in the SFE, both Wikipedias and The Modern Novel; the publisher, Codecri (the Pasquim press of Rio de Janeiro), rests on The Modern Novel alone, and the place is inferred from Codecri's seat, so a reviewer may want a catalogue check (Biblioteca Nacional). No cover image on Wikimedia Commons; the Portuguese Wikipedia has no infobox image and there is no English article. The Prêmio IILA went to the Italian edition; its year is 1984 (en.wikipedia) or 1983 (pt.wikipedia). The ending follows Monay's account of the closing scene; the novel's last pages also return to Galileo's 'eppur si muove' (seen only in a search excerpt)."
+}

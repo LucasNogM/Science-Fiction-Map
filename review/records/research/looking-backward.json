@@ -1,0 +1,72 @@
+{
+  "id": "looking-backward",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book, Looking Backward: 2000-1887, by Ticknor and Company, Boston, in January 1888. After Houghton, Mifflin & Co. bought Ticknor, a second edition with slight emendations by Bellamy appeared under the Houghton Mifflin imprint in September 1889.",
+  "firstEdition": { "publisher": "Ticknor and Company", "place": "Boston", "year": 1888 },
+  "authors": [
+    { "id": "edward-bellamy", "name": "Edward Bellamy", "nameOriginal": null, "born": 1850, "died": 1898, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Julian West, a rich young Bostonian living on inherited capital, cannot marry his fiancée Edith Bartlett because strikes have halted work on their house. On 30 May 1887, sleepless, he has a mesmerist put him into a trance in his soundproof underground bedroom; that night the house burns and he is presumed dead. In September 2000 Dr Leete, digging in his garden, finds the vault and revives him. Leete and his daughter Edith show him a Boston without poverty, crime or competition: the nation owns all industry, every citizen serves in an industrial army until forty-five and receives an equal share of credit on a card, harder work earns shorter hours, goods come from central stores and meals from public kitchens, and money and lawyers have vanished. West falls in love with Edith, who proves to be the great-granddaughter of Edith Bartlett, and she returns his love. In a final nightmare he is back in 1887, sees the waste and squalor of the old city, pleads for the poor at the Bartletts' dinner table and is thrown out as a madman. He wakes in 2000 and, in shame, kneels before Edith, confessing that he is unworthy of her age.",
+  "readings": "The SFE calls the book 'extraordinarily influential, especially in the US', its 'guild socialism' of equal pay and guaranteed necessities prefiguring much twentieth-century social reform; Bellamy was 'a serious and coherent arguer for his utopian premises'. Yet it finds an 'uneasy work of fiction': its citizens are 'devoid of irrational passions', and behind their reasonableness lies 'an impulse of deep violence' and 'an intense longing for a world in which reasoned arguments change minds'. Erich Fromm saw it as one of the few books that 'created almost immediately on its appearance a political mass movement', the Nationalist clubs; R. L. Shurter called it little more than a fictionalized version of Laurence Gronlund's The Co-operative Commonwealth. William Morris was 'appalled by the bureaucratic and machine-like side' of its utopia, and most of the some 200 replies were hostile. The novel itself is hopeful and enthusiastic, an argument for a regimented, cooperative state.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bellamy, Edward\"", "url": "https://sf-encyclopedia.com/entry/bellamy_edward" },
+    { "label": "Wikipedia (en), \"Looking Backward\"", "url": "https://en.wikipedia.org/wiki/Looking_Backward" },
+    { "label": "Project Gutenberg, Looking Backward, 2000-1887 (text)", "url": "https://www.gutenberg.org/cache/epub/624/pg624.txt", "note": "Read for chapters 1 to 4 and 27 to 28 (the falling asleep, Edith's ancestry, the nightmare and the ending)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Looking_Backward.jpg",
+    "edition": "Ticknor and Company, Boston, 1888",
+    "isFirstEdition": true,
+    "notes": "Doubt: the English Wikipedia infobox captions this file 'Cover of the Ticknor & Co. first edition of Looking Backward, 2000-1887', but the Commons page describes it as a 'dust-jacket' and gives the publisher as Houghton Mifflin, date 1888 (Houghton Mifflin took over Ticknor only in 1889). The image (350 x 511 px, scan of the printed item) must be checked by eye for the imprint. Tagged public domain in the US only (pre-1931 publication). No other 1888 Ticknor cover or title page was found on Commons; there are Dutch (1890), Bulgarian (1892) and German Reclam (c. 1919) covers."
+  },
+  "relationLeads": [
+    {
+      "work": "News from Nowhere (William Morris, 1890)",
+      "corpusId": "news-from-nowhere",
+      "type": "response",
+      "direction": "later",
+      "quote": "...was partly written in reaction to Bellamy's utopia, which Morris did not find congenial.",
+      "source": { "label": "Wikipedia (en), \"Looking Backward\"", "url": "https://en.wikipedia.org/wiki/Looking_Backward", "note": "Said of News from Nowhere. The SFE entry \"Bellamy, Edward\" says Morris was 'appalled by the bureaucratic and machine-like side of Bellamy's utopia' and described an ideal world of a very different sort." }
+    },
+    {
+      "work": "The Future of New China (Liang Qichao, 1902)",
+      "corpusId": "the-future-of-new-china",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Looking Backward influenced the novel Future of a New China by Liang Qichao.",
+      "source": { "label": "Wikipedia (en), \"Looking Backward\"", "url": "https://en.wikipedia.org/wiki/Looking_Backward" }
+    },
+    {
+      "work": "Equality (Edward Bellamy, 1897)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1897 Bellamy wrote a sequel, Equality, dealing with women's rights, education, and many other issues.",
+      "source": { "label": "Wikipedia (en), \"Looking Backward\"", "url": "https://en.wikipedia.org/wiki/Looking_Backward", "note": "A sequel by the same author; the SFE says it 'continues the arguments of Looking Backward' and is 'almost totally without narrative content'." }
+    },
+    {
+      "work": "Looking Backward, from the Year 2000 (Mack Reynolds, 1973)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "...did explicitly reflect on his mentor...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Bellamy, Edward\"", "url": "https://sf-encyclopedia.com/entry/bellamy_edward", "note": "Fragment, said of Mack Reynolds. Wikipedia cites Matthew Kapell (2003) on Reynolds's 'rewrite', dated there 1974." }
+    },
+    {
+      "work": "The Great Romance (anonymous, 'The Inhabitant', 1881)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...may have been directly influenced by Part One of the novel...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Bellamy, Edward\"", "url": "https://sf-encyclopedia.com/entry/bellamy_edward", "note": "Dominic Alessio's suggestion (New Zealand novel, ed. 2008); the SFE finds it intriguing but notes it requires Bellamy to have known 'an extremely obscure text'. Alessio and others also suggest, more cautiously, The Diothas (Ismar Thiusen, 1883). Weak evidence." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on Ticknor and Company, Boston, 1888 (Wikipedia: January 1888); the main title carries an en dash in the corpus ('2000–1887') and a hyphen in SFE. SFADB has no award records for Bellamy. Wikipedia gives US sales of over 400,000 by 1897 and says only Uncle Tom's Cabin sold more in its first years in nineteenth-century America. Wikipedia names further precursors (The Co-operative Commonwealth, 1884; Bebel's Woman in the Past, Present and Future, 1886) as works with 'relationships and resemblances', not as stated sources, and calls Nineteen Eighty-Four a dystopian counterpoint to the utopian genre in general; neither was recorded as a lead."
+}

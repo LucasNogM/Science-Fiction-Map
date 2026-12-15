@@ -1,0 +1,33 @@
+{
+  "id": "the-incomplete-enchanter",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Its two novellas first appeared in Unknown: \"The Roaring Trumpet\" in May 1940 and \"The Mathematics of Magic\" in August 1940. They were joined as The Incomplete Enchanter by Henry Holt in 1941.",
+  "firstEdition": { "publisher": "Henry Holt and Company", "place": "New York", "year": 1941 },
+  "authors": [
+    { "id": "l-sprague-de-camp", "name": "L. Sprague de Camp", "nameOriginal": null, "born": 1907, "died": 2000, "country": "US", "gender": "man" },
+    { "id": "fletcher-pratt", "name": "Fletcher Pratt", "nameOriginal": null, "born": null, "died": 1956, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Psychologist Reed Chalmers theorizes that symbolic logic can carry a mind into parallel worlds. His colleague Harold Shea tries it, aiming at Irish legend, but lands in the Norse world on the eve of Ragnarök, where matches fail and magic works. He helps Thor and Loki recover Thor's hammer from the giant Utgardaloki, is jailed with Heimdall by fire giants, escapes by a spell that unexpectedly works, and brings Heimdall to Odin, who orders the trumpet sounded; a seeress's spell throws Shea home. Shea and Chalmers then enter Spenser's Faerie Queene, infiltrate a cabal of evil enchanters and help the knights destroy it. A magician's spell hurls Shea and the huntress Belphebe home, where she agrees to marry him.",
+  "readings": "Reviewers cited by Wikipedia read it as comic fantasy disciplined by logic: Boucher and McComas called it 'a high point in the application of sternest intellectual logic to screwball fantasy', and P. Schuyler Miller held that its 'fiendishly clever application of symbolic logic' had 'annexed the entire realm of \"pure\" fantasy to science fiction'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"de Camp, L Sprague\"", "url": "https://sf-encyclopedia.com/entry/de_camp_l_sprague" },
+    { "label": "Wikipedia, \"The Incomplete Enchanter\"", "url": "https://en.wikipedia.org/wiki/The_Incomplete_Enchanter", "note": "Publication history and reception (Boucher and McComas, Knight, P. Schuyler Miller, Bester, Lupoff); no plot summary." },
+    { "label": "Wikipedia, \"The Roaring Trumpet\"", "url": "https://en.wikipedia.org/wiki/The_Roaring_Trumpet", "note": "Plot of the first novella, including the ending." },
+    { "label": "Wikipedia, \"The Mathematics of Magic\"", "url": "https://en.wikipedia.org/wiki/The_Mathematics_of_Magic", "note": "Plot of the second novella, including the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Incomplete_enchanter.jpg",
+    "edition": "Henry Holt and Company, New York, 1941",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), the article's infobox image, captioned 'Dust-jacket illustration for The Incomplete Enchanter'; the infobox names Boris Artzybasheff as cover artist. The file page does not state the edition, so its being the 1941 Holt jacket rests on the infobox, which describes the Holt first edition. A Wikimedia Commons search found no image of the book (only a PDF of The Castle of Iron)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, the two Unknown appearances and the Holt edition agree in the SFE and Wikipedia; the SFE gives the place, New York. Two extra Wikipedia pages (the articles on the two novellas) were read because the book's article has no plot summary. Pratt's birth year is not given in the pages read (the SFE de Camp entry gives only his death in 1956); it is commonly given as 1897 but was not checked, so born is null. Both novellas were Retro Hugo novella finalists in 2016 (the 1941 Retro Hugos, sfadb, Fletcher Pratt); they are the stories' nominations, not the book's, and are left out, as for other fix-ups. Later variant title: The Incompleat Enchanter (Sphere, London, 1979)."
+}

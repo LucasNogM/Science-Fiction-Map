@@ -1,0 +1,63 @@
+{
+  "id": "the-snow-queen-vinge",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by The Dial Press, New York, in 1980 (471 pages, jacket by Leo and Diane Dillon); a revised paperback followed from Warner Books/Questar in 1989.",
+  "firstEdition": { "publisher": "The Dial Press", "place": "New York", "year": 1980 },
+  "authors": [
+    { "id": "joan-d-vinge", "name": "Joan D. Vinge", "nameOriginal": null, "born": 1948, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1981, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joan D. Vinge", "url": "https://www.sfadb.com/Joan_D_Vinge" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1981, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joan D. Vinge", "url": "https://www.sfadb.com/Joan_D_Vinge" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joan D. Vinge", "url": "https://www.sfadb.com/Joan_D_Vinge" } },
+    { "award": "Balrog Award", "category": "Novel", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joan D. Vinge", "url": "https://www.sfadb.com/Joan_D_Vinge" } },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1981, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joan D. Vinge", "url": "https://www.sfadb.com/Joan_D_Vinge" } }
+  ],
+  "synopsis": "Tiamat, an ocean world, is linked to the off-world Hegemony through a black hole that a third sun closes every 150 years. While it is open the Winter clan rules, selling the 'water of life', a near-immortality drawn from the blood of the sea-dwelling mers, for technology; when it closes, the off-worlders leave and destroy their machines, and the Snow Queen is ritually killed at the festival of the Change to make way for a Summer Queen. To outlive her death, the Snow Queen Arienrhod has had clones of herself born to Summer women. Only Moon Dawntreader survives. She becomes a sibyl, a seer who answers questions in trance, while her cousin and lover Sparks goes to the capital, Carbuncle, as Arienrhod's consort and hunter of mers. Kidnapped off-world, Moon learns on Kharemough that the sibyls draw on a databank of the Old Empire and that fear of them is fostered to keep Tiamat backward. She returns illegally, five years later in Tiamat's time, and foils Arienrhod's plan to kill off the Summers with a plague. Chosen Summer Queen, she begins to prepare Tiamat to face the Hegemony as an equal when the gate reopens.",
+  "readings": "The SFE entry calls the novel \"an essay in Anthropology\" whose romantic sweep \"carried most doubters with it\", but places its power in \"generic dexterity\" rather than \"conceptual strength\"; it rests much of its world on Robert Graves's mythic ideas and takes its title and parts of its story from Andersen, and \"remains her finest work to date\". Later reviewers praise its world-building, a \"carefully crafted universe\" (Mark Aragona) and \"impeccable and expansive\" (Tia Mansouri), while Aragona found its love story predictable to readers of Andersen. Its central questions are the exploitation of a planet kept dependent by an empire, the manufacture of belief to serve power, and the clash of tradition and progress; a reader at Worlds Without End stresses its gender-role reversals. The attitude is critical of imperial exploitation but hopeful: knowledge passes into the hands of a heroine who means to free her world.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vinge, Joan D\"", "url": "https://sf-encyclopedia.com/entry/vinge_joan_d" },
+    { "label": "Wikipedia (en), \"The Snow Queen (Vinge novel)\"", "url": "https://en.wikipedia.org/wiki/The_Snow_Queen_(Vinge_novel)", "note": "Setting, plot including the ending, reception (Aragona, Mansouri), sources and sequels." },
+    { "label": "Patrick Cash, \"Schlobin Selections #7: The Snow Queen by Joan D. Vinge\", East Carolina University Special Collections, 16 March 2023", "url": "https://library.ecu.edu/specialcollections/2023/03/16/schlobin-selections-7-the-snow-queen-by-joan-d-vinge/" },
+    { "label": "jfrantz, review of The Snow Queen, Worlds Without End, 15 November 2012", "url": "https://worldswithoutend.com/novel_review.asp?ID=2411" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheSnowQueen(1stEd).jpg",
+    "edition": "The Dial Press, New York, 1980, hardcover (jacket by Leo and Diane Dillon)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of first edition (hardcover)'; cropped from a bookseller image and filed under the Dillons' book covers. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Snow Queen (Hans Christian Andersen, 1844)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Based on the 1844 fairy tale of the same name by Hans Christian Andersen, The Snow Queen takes place on a mostly oceanic planet called Tiamat.",
+      "source": { "label": "Wikipedia (en), \"The Snow Queen (Vinge novel)\"", "url": "https://en.wikipedia.org/wiki/The_Snow_Queen_(Vinge_novel)", "note": "SFE: Andersen supplies the title and parts of the storyline. Not in the corpus index." }
+    },
+    {
+      "work": "The White Goddess (Robert Graves, 1948)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The Snow Queen was influenced by the poet Robert Graves's 1948 study of mythology, The White Goddess.",
+      "source": { "label": "Wikipedia (en), \"The Snow Queen (Vinge novel)\"", "url": "https://en.wikipedia.org/wiki/The_Snow_Queen_(Vinge_novel)", "note": "Non-fiction. SFE likewise says much of the novel rests on Graves's mythic ideas." }
+    },
+    {
+      "work": "The Summer Queen (Joan D. Vinge, 1991)",
+      "corpusId": "the-summer-queen",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Vinge wrote a sequel to The Snow Queen called The Summer Queen (1991), with a shorter novel, World's End (1984), linking the two.",
+      "source": { "label": "Wikipedia (en), \"The Snow Queen (Vinge novel)\"", "url": "https://en.wikipedia.org/wiki/The_Snow_Queen_(Vinge_novel)", "note": "The same sentence covers World's End (worlds-end-vinge); the next names the prequel Tangled Up in Blue (2000, tangled-up-in-blue). All three are volumes of the series." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (The Dial Press, New York, 1980). Vinge is living (born 2 April 1948, Baltimore, per SFE). None of the sources read says what becomes of Arienrhod and Sparks at the Change, nor covers the off-world police officers Jerusha PalaThion and BZ Gundhalinu, so the synopsis ends with Moon's choice as Summer Queen, where Wikipedia's plot ends."
+}

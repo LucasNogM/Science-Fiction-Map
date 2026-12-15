@@ -1,0 +1,31 @@
+{
+  "id": "dolly-city",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel by Zmora-Bitan in 1992 (editor Haim Pesach), with a cover after a painting by R. B. Kitaj; a revised edition followed in 2007. English translation by Dalya Bilu (Loki Books, 1997; Dalkey Archive, 2010).",
+  "firstEdition": { "publisher": "Zmora-Bitan", "place": null, "year": 1992 },
+  "authors": [
+    { "id": "orly-castel-bloom", "name": "Orly Castel-Bloom", "nameOriginal": "אורלי קסטל-בלום", "born": 1960, "died": null, "country": "IL", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "Dolly, a doctor trained in Kathmandu, lives on the 37th floor of a 400-storey tower in Dolly City, a nightmarish metropolis. After burying her dog she finds a wounded baby in a rubbish bag, takes him in and names him Ben. Obsessed with his health, she cuts him open again and again, implants a kidney taken from another child, gives him needless chemotherapy and carves on his back the map of the Land of Israel she knows from the Bible. Fleeing a psychiatrist, she has him glued to her back; later her sister takes him. At thirteen the map shows the 1967 borders. Grown up, he joins the navy, rescues her when she jumps from a bridge, puts her in an old people's home, and at last tries to hijack a plane to Luxembourg and escapes.",
+  "readings": "The Hebrew Wikipedia gathers the readings: a 'grotesque reflection of Tel Aviv' (Orzion Bartana); the city as Dolly's anxious mind (Moti Neiger); the carved map as a call to withdraw to the 1967 lines; a parody of Israeli motherhood (Smadar Shifman) and of sacred myths, from the Binding of Isaac to the Holocaust. The outlook is nightmarish, satirical and despairing.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Israel\"", "url": "https://sf-encyclopedia.com/entry/israel", "note": "Cited from the batch: 'the nightmarish Dolly City ... really came first'; not re-read here (SFE was rate-limiting)." },
+    { "label": "Wikipedia (he), \"דולי סיטי\"", "url": "https://he.wikipedia.org/wiki/דולי_סיטי", "note": "Publisher, structure, full plot with ending, critical readings, nine translations, stagings of 2006 and 2013." },
+    { "label": "Wikipedia (en), \"Orly Castel-Bloom\"", "url": "https://en.wikipedia.org/wiki/Orly_Castel-Bloom", "note": "Birth (1960, Tel Aviv), Hebrew name, English translations, UNESCO Collection of Representative Works." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://he.wikipedia.org/wiki/קובץ:Dolly_City.jpg",
+    "edition": "Zmora-Bitan, 1992",
+    "isFirstEdition": true,
+    "notes": "Hosted locally on the Hebrew Wikipedia as a fair-use book cover, not on Commons: license 'citation'. Credit: cover painting 'If Not, Not' by R. B. Kitaj; design by Andrea Lempel (name given in Hebrew on the file page). The file page dates it 1992 and names Zmora-Bitan; the article also shows a 2007 cover (Dolly_City_2007.jpg)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and form agree in the Hebrew and English Wikipedias (and in the batch's SFE quote). A footnote in the Hebrew article dates the first edition 1982, against 1992 in its lead, the English Wikipedia and the UNESCO listing; 1982 is a slip. The place of publication is not stated (Zmora-Bitan was based in Tel Aviv, not confirmed here). No award is tied to the novel; the author's prizes (Prime Minister's Prize 2001 and 2011, Sapir Prize 2015 for An Egyptian Novel) are for her career or other books. The SFADB has no page for her."
+}

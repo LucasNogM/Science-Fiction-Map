@@ -1,0 +1,41 @@
+{
+  "id": "ecotopia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1975 by the author's own imprint, Banyan Tree Books, Berkeley, California, as Ecotopia: The Notebooks and Reports of William Weston, after several established publishers turned it down. A shorter version had appeared as \"First Days in Ecotopia\" in American Review 19, January 1974; Bantam reissued the novel in 1977.",
+  "firstEdition": { "publisher": "Banyan Tree Books", "place": "Berkeley", "year": 1975 },
+  "authors": [
+    { "id": "ernest-callenbach", "name": "Ernest Callenbach", "nameOriginal": null, "born": 1929, "died": 2012, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1999, nearly twenty years after Northern California, Oregon and Washington seceded from the United States in an economic crisis, holding off invasion with the threat of atomic bombs hidden under American cities, William Weston of the New York Times-Post becomes the first American reporter allowed into Ecotopia. His dispatches for the paper and his private diary run side by side. Sceptical at first, he reports a stable-state society: no private cars, fast trains, universal recycling, waste returned to the soil, small worker-owned firms, decentralized towns and a government led by women under President Vera Allwen. He also meets free sexual mores and ritual war games, in one of which he is speared. His diary records his affair with an Ecotopian woman, Marissa Brightcloud, and his growing doubts about the life he left in New York. Near the end Ecotopians whisk him away to a hot-springs retreat, where his resistance dissolves and he decides to stay in Ecotopia with Marissa, as a go-between with the outside world. An editors' epilogue states that the Times-Post has published his complete diary alongside his reports, at his request.",
+  "readings": "The SFE entry explains the book's success by its \"reasoned seductiveness\" and judges its \"ultimately pragmatic\" approach to sustainability to be \"more than a pipedream\". Ralph Nader praised it because none of its happy conditions lay beyond American technical reach; Scott Slovic notes how quickly 'Ecotopia' passed into popular culture. Left critics were harsher: Paul O'Flinn (Socialist Review, 1978) objected that it treats capitalism's evils as a matter of size rather than system and offers \"freedom for a few\", secured by nuclear blackmail; Don Milligan called it \"a shoddy amalgam of Swedish social democracy, Swiss neutrality, and Yugoslav workers' co-ops\". Pat Joseph (Grist, 2005) found little politics and \"the occasional whiff of authoritarianism\", reading it as a religious parable for the deep-ecology movement. The novel itself is an enthusiastic, hopeful utopia: ecological balance is offered as an achievable model.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Callenbach, Ernest\"", "url": "https://sf-encyclopedia.com/entry/callenbach_ernest" },
+    { "label": "Wikipedia (en), \"Ecotopia\"", "url": "https://en.wikipedia.org/wiki/Ecotopia", "note": "Plot outline, publication history, influences; Milligan, Nader, Slovic, Smith, P.M." },
+    { "label": "Paul O'Flinn, review of Ecotopia, Socialist Review 5, September 1978", "url": "https://www.marxists.org/history/etol/writers/oflinn/1978/09/ecotopia.htm", "note": "Nuclear deterrent of the secession; ending in San Francisco with Marissa." },
+    { "label": "Pat Joseph, review of Ecotopia (30th-anniversary edition), Grist, 13 May 2005", "url": "https://grist.org/article/joseph-ecotopia/", "note": "President Vera Allwen, the war games, the hot-springs ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Ecotopia,_first_edition.jpg",
+    "edition": "Banyan Tree Books, Berkeley, 1975 (cover art by Patricia Tobacco Forrester, per SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of the first edition' in the infobox; the file page does not name the publisher. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Ecotopia Emerging (Ernest Callenbach, 1981)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Ecotopia Emerging (1981) is both a prequel and a kind of sequel to the previous book – a prequel in its long and persuasively detailed presentation of the Ecotopian route to secession [...]; but a \"sequel\" by virtue of treating the earlier book as being itself the inspiration for the emergence, in our world, of a \"real\" Ecotopia.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Callenbach, Ernest\"", "url": "https://sf-encyclopedia.com/entry/callenbach_ernest", "note": "Not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, imprint and format agree in SFE and Wikipedia (Banyan Tree Books, Berkeley, 1975). The shorter \"First Days in Ecotopia\" (American Review 19, January 1974) appeared before the book; if a reviewer treats it as a first appearance of the same work rather than a precursor, the year would be 1974. sfadb has no award records for Callenbach. The name Marissa Brightcloud and the hot-springs ending come from a study guide's search snippet, O'Flinn and Grist; Wikipedia does not name her."
+}

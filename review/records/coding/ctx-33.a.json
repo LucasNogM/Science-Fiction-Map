@@ -1,0 +1,203 @@
+{
+  "coder": "ctx-33 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-screwfly-solution",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum alien-invasion, developed as an invasion with no invaders in sight, carried out as pest control on the model of the sterile-insect title; the airborne agent that turns male sexual drive into killing is coded biological-alteration. Anne's fate after her discovery is not given by the sources; horizon -2 because the extermination is under way and no resistance forms, society -2 for a world whose cult and censoring governments let the killings run."
+    },
+    {
+      "id": "the-persistence-of-vision",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "As for The Embedding (ctx-32 a): no novum code covers speculative linguistics, here a total-body language of touch that carries its speakers beyond ordinary experience; a code such as 'speculative-linguistics' would fit, and the language is carried here by the question language-communication."
+      ],
+      "notes": "Collective-minds codes the adults' shared transcendence through the highest level of Touch, a reading of their vanishing rather than a stated group mind. Society +1 for Keller, offered as better than the collapsing America outside at the cost of exclusion; horizon +1 because the children and then the narrator follow the adults by blinding and deafening themselves."
+    },
+    {
+      "id": "sandkings",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "collective-minds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources offer no criticism, so the coding rests on the plot: an owner worshipped as a god by a small alien species he torments, whose maws rule their mobiles telepathically (collective-minds). Novum -1 rather than -2 because the sandkings turn deadly through Kress's cruelty, against Jala Wo's warnings; horizon -1 for a punitive ending in which the freed colonies grow beyond control."
+    },
+    {
+      "id": "titan",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gaea is coded both as a living megastructure and as an alien intelligence, with alien-worlds for the ecology inside (Titanides, Angels, blimps). The sources do not say how the Titanide-Angel war ends: Cirocco accepts Gaea's offer on condition that it does, so horizon stays 0; novum 0 because wonder at the living world is offset by Gaea's capricious remaking of the crew."
+    },
+    {
+      "id": "the-restaurant-at-the-end-of-the-universe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "satirizes" },
+        { "code": "deep-time", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "All three novum codes are treated comically (Milliways at the end of time, the B Ark landing on prehistoric Earth); evolution-transcendence records humanity's descent from the Golgafrinchan rejects, heroism-leadership the satire of a Ruler who doubts anything is real. Society -1 for a galaxy of absent rulers and careless bureaucracy; horizon 0 for Arthur and Ford stranded with a wrong Question."
+    },
+    {
+      "id": "god-emperor-of-dune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Social-engineering codes the Golden Path, a tyranny and breeding programme designed to steer history (Touponce's study of tyranny); biological-alteration Leto's human-sandworm body and long life; psi-powers the prescience that Siona's line escapes. Novum 0 because the engineered tyranny is both oppressive and vindicated by the Scattering (not marked ambivalent: the book argues one position, a tyranny meant to cure humanity of tyranny); horizon +1 as Leto's death frees humanity to scatter beyond any oracle."
+    },
+    {
+      "id": "life-the-universe-and-everything",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "satirizes" },
+        { "code": "artificial-intelligence", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Krikkit wars and Hactar, the pulverized supercomputer that engineered them and planted the supernova bomb, are treated comically; otherness records the Krikkiters' xenophobia, which Adams tied to people who refuse what science can tell them about the universe (Webb). Horizon 0 rather than +1: the universe is saved, but SFE finds volumes three and four darker, and the search for God's final message fails with Prak's death."
+    },
+    {
+      "id": "the-sword-of-the-lictor",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy, as in the corpus: a far-future Urth whose relics and powers, the Claw first, read as magic. SFE's reading covers the whole Book of the New Sun, not this volume; alien-contact codes the hidden alien powers Severian glimpses through Baldanders, and the volume ends on the road to the northern war, so horizon is 0."
+    },
+    {
+      "id": "the-robots-of-dawn",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A detective plot whose mystery turns on robot psychology, so gate1 stays in rather than boundary mystery. Scientific-responsibility codes the Three Laws and Giskard's secret act to protect humanity (machine ethics, toward the Zeroth Law); society -1 for the stagnant, robot-dependent Spacers and an enclosed Earth; horizon +1 for the compromise that lets Earth share in settling the galaxy."
+    },
+    {
+      "id": "so-long-and-thanks-for-all-the-fish",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "satirizes" },
+        { "code": "terrestrial-intelligence", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The speculative frame is thin, the dolphins' replacement of the doomed Earth with a parallel one and God's Final Message, but carries the premise, so gate1 stays in. Horizon +1 for the romance fulfilled and Marvin dying content over the joke message, at the cost of his death; SFE's darker view of volumes three and four keeps the other axes at 0."
+    }
+  ]
+}

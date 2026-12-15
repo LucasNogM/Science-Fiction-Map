@@ -1,0 +1,363 @@
+{
+  "coder": "ctl-04",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "enemy stars|anderson",
+      "title": "We Have Fed Our Sea",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [
+        "teleportation / matter transmission: no code covers the mattercaster; coded extraordinary-invention."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"The Enemy Stars\"", "url": "https://en.wikipedia.org/wiki/The_Enemy_Stars" }
+      ],
+      "notes": "Sublight starship crewed by matter transmitter stranded at a dead star; the deaths are framed (Kipling) as the price of reaching the stars, so horizon +1."
+    },
+    {
+      "key": "ship that sailed the time stream|edmondson",
+      "title": "The Ship That Sailed the Time Stream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Edmondson, G C\"", "url": "https://sf-encyclopedia.com/entry/edmondson_g_c" },
+        { "label": "Wikipedia, \"G. C. Edmondson\"", "url": "https://en.wikipedia.org/wiki/G._C._Edmondson" },
+        { "label": "Black Gate, \"Vintage Treasures: The Ship That Sailed the Time Stream\"", "url": "https://www.blackgate.com/?p=94695" }
+      ],
+      "notes": "Comic tale of a Navy research yacht thrown into the Viking past by lightning; no page read (including the extra Black Gate one) gives the ending, so horizon kept at 0."
+    },
+    {
+      "key": "byworlder|anderson",
+      "title": "The Byworlder",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Anderson, Poul\" (bibliography only)", "url": "https://sf-encyclopedia.com/entry/anderson_poul" },
+        { "label": "James Nicoll Reviews, \"The Byworlder\" (no Wikipedia article exists)", "url": "https://jamesdavisnicoll.com/mists-of-time/xiii-the-byworlder-by-poul-anderson-1971" }
+      ],
+      "notes": "A Byworld drifter reaches a lone alien through art, but rival suspicion kills it and the two survivors keep the ship from any single power; novum and horizon kept at 0 between a favourable contact and its violent loss."
+    },
+    {
+      "key": "invisible cities|calvino",
+      "title": "Invisible Cities",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "literary fable: imaginary cities described by Marco Polo, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Invisible Cities\"", "url": "https://en.wikipedia.org/wiki/Invisible_Cities" }
+      ],
+      "notes": "SFE refused the connection (HTTP 429); a fabulation boundary was considered, but the cities are poetic inventions, not presented as possible through science."
+    },
+    {
+      "key": "orphan|stallman",
+      "title": "The Orphan",
+      "gate1": "boundary",
+      "boundaryKind": "horror",
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [
+        "shapeshifting: no code for a being that changes between animal and human forms; coded alien-contact for its extraterrestrial origin."
+      ],
+      "sources": [
+        { "label": "SFE, entry \"Stallman, Robert\"", "url": "https://sf-encyclopedia.com/entry/stallman_robert" },
+        { "label": "Wikipedia, \"Robert Lester Stallman\"", "url": "https://en.wikipedia.org/wiki/Robert_Lester_Stallman" }
+      ],
+      "notes": "SFE reads the werewolf-like Beast as a chrysalis form of extraterrestrial life, in fabulations between sf and horror; neither page nor a search for a review gave the plot or ending, so horizon kept at 0."
+    },
+    {
+      "key": "black genesis|hubbard",
+      "title": "Black Genesis",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mission Earth (novel series)\"", "url": "https://en.wikipedia.org/wiki/Mission_Earth_(novel_series)" }
+      ],
+      "notes": "Volume 2 of a ten-volume satirical serial (Voltarian agents on an Earth drugged by psychiatry and corporations); no ending of its own was found and the plot stays open into volume 3, so horizon 0; society -1 rather than -2 by the conservative rule."
+    },
+    {
+      "key": "white jenna|yolen",
+      "title": "White Jenna",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with a goddess, prophecy and sorcerous dark sisters",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "WebSearch summary of Worlds Without End and LibraryThing listings for \"White Jenna\" (SFE refused, HTTP 429; no Wikipedia article)", "url": "https://worldswithoutend.com/novel.asp?ID=187" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "memory|bujold",
+      "title": "Memory",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Memory (Bujold novel)\"", "url": "https://en.wikipedia.org/wiki/Memory_(Bujold_novel)" }
+      ],
+      "notes": "Miles loses his Dendarii identity after seizures from his revival and finds a new one investigating the sabotage of Illyan's memory chip; memory kept at 2 beside the central identity question."
+    },
+    {
+      "key": "crescent city rhapsody|goonan",
+      "title": "Crescent City Rhapsody",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [
+        "nanotechnology: no code for a general-purpose technology that remakes bodies, cities and networks; coded extraordinary-invention."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Kathleen Ann Goonan\" (no article on the novel; SFE refused, HTTP 429)", "url": "https://en.wikipedia.org/wiki/Kathleen_Ann_Goonan" },
+        { "label": "infinity plus, review of \"Crescent City Rhapsody\"", "url": "https://infinityplus.co.uk/nonfiction/rhapsody.htm" },
+        { "label": "Publishers Weekly, review of \"Crescent City Rhapsody\"", "url": "https://publishersweekly.com/9780380977116" }
+      ],
+      "notes": "An alien signal brings the Silence and Marie Laveau answers it with nanotech and a new city-state; neither review tells the ending, so horizon kept at 0."
+    },
+    {
+      "key": "mount|emshwiller",
+      "title": "The Mount",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Mount (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Mount_(novel)" },
+        { "label": "SFE, entry \"Emshwiller, Carol\"", "url": "https://sf-encyclopedia.com/entry/emshwiller_carol" },
+        { "label": "Kirkus Reviews, \"The Mount\" (for the ending)", "url": "https://www.kirkusreviews.com/book-reviews/carol-emshwiller/the-mount/" }
+      ],
+      "notes": "Humans bred as mounts by stranded alien Hoots, retelling The Puppet Masters as pet and owner; Charley ends by choosing love across the divide, a warm ending coded +1 while the domination stands."
+    },
+    {
+      "key": "brasyl|mcdonald",
+      "title": "Brasyl",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [
+        "quantum computing: no code for quantum computers and the devices built on them; the multiverse they open is coded parallel-worlds."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Brasyl\"", "url": "https://en.wikipedia.org/wiki/Brasyl" },
+        { "label": "SFE, entry \"McDonald, Ian\"", "url": "https://sf-encyclopedia.com/entry/mcdonald_ian" },
+        { "label": "Strange Horizons, review of \"Brasyl\" (for the ending; it withholds the twist)", "url": "https://strangehorizons.com/non-fiction/reviews/brasyl-by-ian-mcdonald/" }
+      ],
+      "notes": "Three Brazils in 1732, 2006 and 2032 turn out to be branches of a multiverse reached through quantum computation; the sources withhold the twist but say the conflict only opens at the end and the multiverse is no cause for despair, so horizon 0 (open)."
+    },
+    {
+      "key": "shades of milk and honey|kowal",
+      "title": "Shades of Milk and Honey",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Austen-style Regency novel with glamour magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Kowal, Mary Robinette\"", "url": "https://sf-encyclopedia.com/entry/kowal_mary_robinette" },
+        { "label": "Wikipedia, \"Mary Robinette Kowal\" (no article on the novel)", "url": "https://en.wikipedia.org/wiki/Mary_Robinette_Kowal" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "we are all completely beside ourselves|fowler",
+      "title": "We Are All Completely Beside Ourselves",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "realist novel: a family raises a chimpanzee in a psychology experiment of the kind actually run, with no novum",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"We Are All Completely Beside Ourselves\"", "url": "https://en.wikipedia.org/wiki/We_Are_All_Completely_Beside_Ourselves" }
+      ],
+      "notes": "Its Nebula place likely reflects its engagement with animal cognition, but nothing in it departs from empirical reality (cross-fostering experiments like Gua's were real)."
+    },
+    {
+      "key": "spoonbenders|gregory",
+      "title": "Spoonbenders",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Spoonbenders (novel)\"", "url": "https://en.wikipedia.org/wiki/Spoonbenders_(novel)" },
+        { "label": "Books, Bones & Buffy, review of \"Spoonbenders\" (for the ending)", "url": "https://booksbonesbuffy.com/2017/06/26/spoonbenders-by-daryl-gregory-review/" }
+      ],
+      "notes": "Gate 1 doubt: Wikipedia files it as fantasy, but the powers are innate psi studied by a classified government ESP programme, not magic; a family of debunked psychics whose gifts are liabilities, ending on a hopeful, feel-good note."
+    },
+    {
+      "key": "plague birds|sanford",
+      "title": "Plague Birds",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Sanford, Jason\" (no Wikipedia article on the novel)", "url": "https://sf-encyclopedia.com/entry/sanford_jason" },
+        { "label": "Worlds Without End, reader review of \"Plague Birds\" (searched for the ending; not given)", "url": "https://www.worldswithoutend.com/novel_review.asp?ID=15528" }
+      ],
+      "notes": "Human-AI hybrid judges rule a genetically remade, desolate future against terrors that seem supernatural, hence science-fantasy; no page read gives the ending, so horizon kept at 0."
+    },
+    {
+      "key": "buffalo hunter hunter|jones",
+      "title": "The Buffalo Hunter Hunter",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "supernatural horror: a Blackfeet vampire's confession, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Buffalo Hunter Hunter\"", "url": "https://en.wikipedia.org/wiki/The_Buffalo_Hunter_Hunter" }
+      ],
+      "notes": ""
+    }
+  ]
+}

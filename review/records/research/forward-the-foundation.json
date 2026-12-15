@@ -1,0 +1,32 @@
+{
+  "id": "forward-the-foundation",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardback by Doubleday, New York, in 1993, after Asimov's death in April 1992, as a book of linked parts; one part had appeared as the novella \"Forward the Foundation\" in Asimov's Science Fiction, November 1991 (sfadb).",
+  "firstEdition": { "publisher": "Doubleday", "place": "New York", "year": 1993 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Collection", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "5th place in the reader poll." }
+  ],
+  "synopsis": "Eight years after Prelude to Foundation, Hari Seldon is drawn into politics when a new faction threatens First Minister Eto Demerzel, secretly the robot Daneel Olivaw; Demerzel leaves, and Emperor Cleon I makes Seldon First Minister. After a decade of calm, a coup kills the emperor and a military junta rules; Seldon returns to psychohistory and, with Yugo Amaryl, frames the Seldon Plan. He loses those he loves: Dors is destroyed by a plot within his circle, Amaryl dies worn out, and his son Raych is killed in an uprising on Santanni. Finding that his granddaughter Wanda is a \"mentalic\", Seldon gathers others like her into a hidden Second Foundation, and the book ends with his old age and death.",
+  "readings": "SFE says the book \"completes the exploration of the pre-Foundation lifetime of Hari Seldon\", perhaps to the detriment of his mythic status, and counts it among late series volumes that sold well but \"disappointed some readers\": loose in style, talky in their leads and elegiac, almost memorial, in tone. SFE calls it \"Asimov's last completed fiction\".",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, Forward the Foundation", "url": "https://en.wikipedia.org/wiki/Forward_the_Foundation" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Forward_the_Foundation_cover.jpg",
+    "edition": "Doubleday, New York, 1993; cover art by Bob Larkin",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (citation use). The infobox credits Bob Larkin and gives the Doubleday ISBN 0-385-24793-1, matching SFE's first-edition credit (hb/Bob Larkin); the file page itself was not opened. No cover found on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE (Doubleday, New York, 1993) and Wikipedia (Doubleday, 1993) agree; a Wikipedia citation to a Spectra edition dated 4 January 1993 looks doubtful. Format: SFE calls it a \"coll of linked stories\", Locus ranked it as a collection, and Wikipedia's lead says its parts first ran in SF magazines; fix-up kept. Earliest part: the novella \"Forward the Foundation\" (Asimov's, November 1991), so firstPartYear would be 1991; sfadb also lists \"Cleon the Emperor\" (Asimov's, April 1992), probably another part, but no source read links it to the book. Left out for the reviewer to decide: the novella's own 1992 Asimov's Reader Poll 2nd place (tie) and \"Cleon the Emperor\"'s 1993 Locus novella 4th, Asimov's Reader Poll win (tie) and HOMer nomination, all awards to parts, not to the book. SFE gives his birth name as Isaak Iudich Azimov and his birth date as 2 January 1920 (uncertain), born in Petrovichi; no Cyrillic form given, so nameOriginal is null."
+}

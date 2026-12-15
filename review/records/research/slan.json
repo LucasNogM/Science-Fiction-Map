@@ -1,0 +1,32 @@
+{
+  "id": "slan",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Astounding Science-Fiction, September to December 1940, as Slan. The first book was Arkham House's hardcover of 1946 (4,051 copies); a revised text followed from Simon and Schuster, New York, in 1951.",
+  "firstEdition": { "publisher": "Arkham House", "place": "Sauk City, Wisconsin", "year": 1946 },
+  "authors": [
+    { "id": "a-e-van-vogt", "name": "A. E. van Vogt", "nameOriginal": null, "born": 1912, "died": 2000, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2016, "result": "winner", "source": { "label": "The Science Fiction Awards Database, A. E. van Vogt", "url": "https://www.sfadb.com/A_E_van_Vogt" }, "note": "The 1941 Retro Hugo, for works of 1940, presented at MidAmeriCon II in 2016." }
+  ],
+  "synopsis": "Slans are mutants with golden tendrils, telepathy, a second heart and great intelligence, hunted almost to extinction by ordinary humans under the dictator Kier Gray. Nine-year-old Jommy Cross comes to the capital, Centropolis, with his mother; she is caught and killed, and he escapes. Heir to his dead father's inventions, he grows up in hiding. As an adult he meets tendrilless slans, who can hide their minds from him, and is drawn into intrigues over new sources of power, aiming to bring Gray down. In the final confrontation he learns that Gray is secretly a slan, that the slan girl he loves is Gray's daughter, and that he himself is in line to succeed him.",
+  "readings": "The SFE reads the slans as a 'Pariah Elite': gifted mutants envied by ordinary humans and forced into hiding, whose hero survives and rises to power. It calls the novel a wish-fulfilment fantasy and 'a much imitated model' for that kind of story, which it treats with enthusiasm rather than alarm.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"van Vogt, A E\"", "url": "https://sf-encyclopedia.com/entry/van_vogt_a_e" },
+    { "label": "Wikipedia, \"Slan\"", "url": "https://en.wikipedia.org/wiki/Slan", "note": "Plot opening (Jommy Cross, Kier Gray, Centropolis, tendrilless slans); reviews by Conklin, Miller, Mullen and de Lint; the plot summary stops before the ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Slan.jpg",
+    "edition": "Arkham House, Sauk City, Wisconsin, 1946 (dust jacket by Robert E. Hubbell)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'First edition'; a local non-free (fair use) file, not on Commons, so it would be a citation cover. The file page names Arkham House and Hubbell but gives no year; its source is noosfere.org."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, serial dates and the Arkham House book of 1946 agree in the SFE, the sfadb and Wikipedia. Wikipedia's infobox gives the place of publication as 'Canada', which is wrong for Arkham House; the SFE gives Sauk City, Wisconsin. Country CA for van Vogt, as in the-world-of-null-a: born near Winnipeg in 1912, he wrote Slan in Canada and moved to the US only in November 1944. The ending comes from the SFE; Wikipedia's plot stops before it. R. D. Mullen (Science Fiction Studies, 1975), cited by Wikipedia, reads the slans' plight as a parallel to the Jews in the Third Reich."
+}

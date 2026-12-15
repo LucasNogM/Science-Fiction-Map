@@ -1,0 +1,30 @@
+{
+  "id": "mostly-harmless",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardback novel by William Heinemann, London, in 1992, the fifth book of the Hitchhiker's Guide sequence; Harmony Books issued the American edition the same year.",
+  "firstEdition": { "publisher": "William Heinemann", "place": "London", "year": 1992 },
+  "authors": [
+    { "id": "douglas-adams", "name": "Douglas Adams", "nameOriginal": null, "born": 1952, "died": 2001, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "After Fenchurch vanishes in a hyperspace jump, Arthur Dent settles as sandwich-maker on Lamuella. Ford learns the Vogons have taken over the Guide's publisher and flees with the new Guide Mark II, posting it to Arthur. Trillian leaves Arthur with Random, the daughter she conceived from his genetic material; Random takes the Guide and flies to Earth, Arthur and Ford following. There the reporter Tricia McMillan, a Trillian who never left, has met the Grebulons, aliens hidden on a tenth planet. In a bar Random fires a gun, and Arthur realises the bar, 'Stavro Mueller Beta', is where his charmed immunity from death ends. The Grebulons destroy Earth, and the Vogon-made Guide ensures every Earth in every reality goes with it.",
+  "readings": "The SFE calls it a late addition in which 'the darkness only increases': the fifth volume seems to end the whole sequence 'with an effect of melancholia', and in hindsight the series shows, beneath even its most high-spirited passages, a 'satirist's intrinsic failure to be amused by pain'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Adams, Douglas\"", "url": "https://sf-encyclopedia.com/entry/adams_douglas" },
+    { "label": "Wikipedia, Mostly Harmless", "url": "https://en.wikipedia.org/wiki/Mostly_Harmless" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Mostly_Harmless_Harmony_front.jpg",
+    "edition": "William Heinemann, London, 1992 (per the infobox caption)",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, captioned 'First edition (UK)' in the infobox; the current version was uploaded in 2020 with the comment 'preferred 1st edition'. Doubt: the file name says 'Harmony' (the US publisher) and the description credits Peter Cross for the American hardcover, left over from earlier versions, so the reviewer should confirm that the image shown is the Heinemann jacket. Commons not searched further under the light-record rule."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (London: William Heinemann, 1992) and Wikipedia (Heinemann UK, Harmony US, 1992). sfadb lists no award or poll place for the book. Wikipedia quotes Adams, in The Salmon of Doubt, calling it 'a rather bleak book!' written in 'a thoroughly miserable year'; the 2005 radio adaptation by Dirk Maggs added a happier ending, which is not the novel's."
+}

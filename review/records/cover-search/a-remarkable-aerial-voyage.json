@@ -1,0 +1,13 @@
+{
+  "id": "a-remarkable-aerial-voyage",
+  "coverCandidate": null,
+  "searched": [
+    { "label": "Web search, Bilderdijk \"aanmerkelijke luchtreis\" 1813 titelpagina", "url": "https://sf-encyclopedia.com/entry/bilderdijk_willem" },
+    { "label": "Web search, \"Kort verhaal van eene aanmerkelijke luchtreis\" Google Books / Internet Archive / Delpher", "url": "https://www.gutenberg.org/ebooks/37522" },
+    { "label": "Project Gutenberg eBook #37522, HTML with images (title page is transcribed text only, no scan)", "url": "https://www.gutenberg.org/cache/epub/37522/pg37522-images.html" },
+    { "label": "Internet Archive advanced search, luchtreis OR planeetontdekking (only the Gutenberg text copy)", "url": "https://archive.org/advancedsearch.php?q=luchtreis+OR+planeetontdekking&fl[]=identifier&fl[]=title&fl[]=date&fl[]=creator&rows=50&output=json" },
+    { "label": "Google Books API, luchtreis planeetontdekking (HTTP 429, not read)", "url": "https://www.googleapis.com/books/v1/volumes?q=luchtreis+planeetontdekking&maxResults=20" },
+    { "label": "Open Library search, luchtreis bilderdijk (1965 Van Hoeve, 1977 Meulenhoff, 1988 Agathon, 1995 Passage editions, none with a cover)", "url": "https://openlibrary.org/search.json?q=luchtreis+bilderdijk&fields=key,title,author_name,first_publish_year,cover_i,edition_key,publisher,publish_year&limit=10" }
+  ],
+  "notes": "No image of the 1813 title page or of any later edition was found; the Project Gutenberg transcription confirms the title-page text ('KORT VERHAAL VAN EENE AANMERKLIJKE LUCHTREIS, EN NIEUWE PLANEETONTDEKKING. Uit het Russisch vertaald', W. Wouters, Groningen, 1813), so a scan may still be found on Delpher or Google Books by hand."
+}

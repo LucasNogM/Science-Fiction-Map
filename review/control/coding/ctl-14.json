@@ -1,0 +1,346 @@
+{
+  "coder": "ctl-14",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "fall of moondust|clarke",
+      "title": "A Fall of Moondust",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Fall of Moondust\"", "url": "https://en.wikipedia.org/wiki/A_Fall_of_Moondust" }
+      ],
+      "notes": "Hard-SF rescue of a lunar tourist cruiser sunk in the Moon's dust sea; all passengers are saved by engineering across Earth, Moon and orbit, so horizon +2."
+    },
+    {
+      "key": "thorns|silverberg",
+      "title": "Thorns",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Thorns (novel)\"", "url": "https://en.wikipedia.org/wiki/Thorns_(novel)" }
+      ],
+      "notes": "A man surgically remade by aliens and a girl whose ova made 100 babies are staged as a media romance by a telepathic psychic vampire; they kill him with their pain and leave to face the aliens together, so horizon +1; media-consumerism kept at 2 rather than 3."
+    },
+    {
+      "key": "when harlie was one|gerrold",
+      "title": "When Harlie Was One",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"When HARLIE Was One\"", "url": "https://en.wikipedia.org/wiki/When_HARLIE_Was_One" },
+        { "label": "SFE, entry \"Gerrold, David\"", "url": "https://sf-encyclopedia.com/entry/gerrold_david" },
+        { "label": "EBSCO Research Starters, \"When HARLIE Was One\" (ending)", "url": "https://www.ebsco.com/research-starters/literature-and-writing/when-harlie-was-one-david-gerrold" }
+      ],
+      "notes": "A self-aware computer argues for its life against a board that wants it shut down for profit, and wins by getting its G.O.D. machine approved while quietly steering everyone; the sympathetic but manipulating AI keeps novum and horizon at 0."
+    },
+    {
+      "key": "forbidden tower|bradley",
+      "title": "The Forbidden Tower",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Forbidden Tower\"", "url": "https://en.wikipedia.org/wiki/The_Forbidden_Tower" }
+      ],
+      "notes": "Darkover, a lost Terran colony, with laran telepathy and matrix stones, but Overworld towers, timesearch and lost rituals read as magic, hence science-fantasy; the couples win the right to their unsanctioned tower and freer Keepers, so horizon +1."
+    },
+    {
+      "key": "transmigration of timothy archer|dick",
+      "title": "The Transmigration of Timothy Archer",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "mainstream realist novel; its seance, prophecy and reincarnation are supernatural, with no novum",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Transmigration of Timothy Archer\"", "url": "https://en.wikipedia.org/wiki/The_Transmigration_of_Timothy_Archer" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "drowning towers|turner",
+      "title": "Drowning Towers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Sea and Summer\"", "url": "https://en.wikipedia.org/wiki/The_Sea_and_Summer" },
+        { "label": "Jim Trageser, review of \"Drowning Towers\" (ending)", "url": "https://trageser.com/books/bookreview-drowning.php" }
+      ],
+      "notes": "Greenhouse-flooded Melbourne split into the rich Sweet and the 90% jobless Swill, reconstructed by a historian of around 3050 whose world has survived and ended poverty; that frame and the tidy family ending give horizon +1 over a bleak core."
+    },
+    {
+      "key": "hard landing|budrys",
+      "title": "Hard Landing",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Budrys, Algis\"", "url": "https://sf-encyclopedia.com/entry/budrys_algis" },
+        { "label": "SFF Remembrance, \"Complete Novel Review: Hard Landing\" (ending)", "url": "https://sffremembrance.com/2024/12/31/complete-novel-review-hard-landing-by-algis-budrys/" }
+      ],
+      "notes": "Humanoid aliens stranded in 1940s-50s America pass as human, an immigrant allegory told through unreliable accounts; all of them die and the last body is burned, so horizon -1 rather than -2 for the melancholy, ironic close."
+    },
+    {
+      "key": "jack faust|swanwick",
+      "title": "Jack Faust",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "organized-science", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Jack Faust (novel)\"", "url": "https://en.wikipedia.org/wiki/Jack_Faust_(novel)" },
+        { "label": "SFE, entry \"Swanwick, Michael\"", "url": "https://sf-encyclopedia.com/entry/swanwick_michael" }
+      ],
+      "notes": "Gate 1 doubt: the Faust legend, but Mephistopheles is rationalized as beings from a parallel world whose gift of all knowledge industrializes Renaissance Europe toward the horrors of modernity; SFE says their apocalypse seems likely to succeed, so horizon -2."
+    },
+    {
+      "key": "curse of chalion|bujold",
+      "title": "The Curse of Chalion",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with active gods, curses and death magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Curse of Chalion\"", "url": "https://en.wikipedia.org/wiki/The_Curse_of_Chalion" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "perfect circle|stewart",
+      "title": "Perfect Circle",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "contemporary fantasy: a man who sees ghosts works as an exorcist, with no rational frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Perfect Circle (novel)\"", "url": "https://en.wikipedia.org/wiki/Perfect_Circle_(novel)" }
+      ],
+      "notes": "Wikipedia's infobox says science fiction but its lead calls the book realistic fantasy about an exorcist; the ghosts are never explained."
+    },
+    {
+      "key": "saturn s children|stross",
+      "title": "Saturn's Children",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Saturn's Children (Stross novel)\"", "url": "https://en.wikipedia.org/wiki/Saturn%27s_Children_(Stross_novel)" },
+        { "label": "Kara Babcock, review of \"Saturn's Children\"", "url": "https://kara.reviews/saturn-s-children/" },
+        { "label": "Reactor, review of \"Saturn's Children\"", "url": "https://reactormag.com/review-saturns-children-by-charlie-stross/" }
+      ],
+      "notes": "Sexbot android in a solar system of robots that outlived humanity, where aristos own the poor through slave chips; society -1 rather than -2 for the playful tone, and horizon 0 because no source read gives the ending."
+    },
+    {
+      "key": "blackout|grant",
+      "title": "Blackout",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "memory", "weight": 1 },
+        { "code": "survival", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Blackout (Grant novel)\"", "url": "https://en.wikipedia.org/wiki/Blackout_(Grant_novel)" }
+      ],
+      "notes": "Zombie-virus world in which a cloned Georgia with her original's memories helps expose the CDC's cover-up of rare recovery; the president confesses and the EIS takes over the CDC at the cost of Becks, so horizon +1."
+    },
+    {
+      "key": "raising caine|gannon",
+      "title": "Raising Caine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Gannon, Charles E\"", "url": "https://sf-encyclopedia.com/entry/gannon_charles_e" },
+        { "label": "Rising Shadow, \"Raising Caine\" (publisher's description)", "url": "https://risingshadow.net/book/50255-raising-caine" }
+      ],
+      "notes": "Hard-SF space opera: after Earth repels an alien invasion, Riordan escorts a diplomatic mission to the strange Slaasriithi worlds while rogue K'tor hunt him; horizon kept at 0 because no source read gives the ending."
+    },
+    {
+      "key": "city in the middle of the night|anders",
+      "title": "The City in the Middle of the Night",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The City in the Middle of the Night\"", "url": "https://en.wikipedia.org/wiki/The_City_in_the_Middle_of_the_Night" },
+        { "label": "SFE, entry \"Anders, Charlie Jane\"", "url": "https://sf-encyclopedia.com/entry/anders_charlie_jane" }
+      ],
+      "notes": "Generation-ship colonists on a tidally locked planet split between a regimented city and a lawless one, while an exile learns to commune with the telepathic natives; the sources do not tell the ending, and horizon +1 rests on reviewers reading it as a possible human-alien reconciliation and a book about living purposefully in a ruined world."
+    },
+    {
+      "key": "adventures of amina al sirafi|chakraborty",
+      "title": "The Adventures of Amina al-Sirafi",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "historical fantasy: 12th-century Indian Ocean with magic, demons, a marid and peri",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Adventures of Amina al-Sirafi\"", "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Amina_al-Sirafi" }
+      ],
+      "notes": ""
+    }
+  ]
+}

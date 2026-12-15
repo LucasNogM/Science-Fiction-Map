@@ -1,0 +1,449 @@
+{
+  "batch": "recal-excl-05",
+  "entries": [
+    {
+      "id": "utopolis",
+      "evidence": {
+        "awards": [],
+        "lists": [{ "list": "Beyond Tomorrow (Camden House/Cambridge), \"Chronological List of German SF Novels: A Selection\"", "rank": null }],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Germany\"", "quote": "It was one of several impressive sf novels published by non-genre authors between the wars." },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [{ "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "SFE \"Germany\" discusses it over three sentences as the socialist counterpart of Freksa's Druso and as one of several impressive interwar sf novels by non-genre authors, beyond a passing mention" }],
+      "justification": "SFE \"Germany\" sets it against Freksa's Druso as \"a socialist utopia in which workers defeat rebellious capitalists\" and calls it \"one of several impressive sf novels published by non-genre authors between the wars\" (standing 2). No award; one scholarly selection list (acclaim 1). Reprinted 1974 and 2024, French translation 2009 (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Germany\"", "url": "https://sf-encyclopedia.com/entry/germany", "note": null },
+        { "label": "Beyond Tomorrow, \"Chronological List of German SF Novels: A Selection\"", "url": "https://www.cambridge.org/core/books/beyond-tomorrow/chronological-list-of-german-sf-novelsa-selection/F09F8A8BFEAE34B2D10EC823F50377CF", "note": null },
+        { "label": "Utopolis (roman), French Wikipedia mirror", "url": "https://www.techno-science.net/fr/definitions/utopolis-roman", "note": "Rottensteiner's 'one of the best' is unsourced and a quality judgement; not used for standing" }
+      ],
+      "notes": "Standing 2 is borderline: the SFE phrase is partly a quality judgement ('impressive'); it rests on the national entry singling the novel out and discussing it, and the same entry adds that these interwar works stand 'somewhat outside' sf proper. The selection list in Beyond Tomorrow is counted as a single list for acclaim 1."
+    },
+    {
+      "id": "the-twilight-men",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 3,
+        "traditionSource": { "source": "SFE, entry \"Germany\"", "quote": "Otto Basil, who like Franke was an Austrian, with his Alternate-History novel Wenn das der Führer wüßte" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "SFE \"Germany\" gives it two sentences (plot, comparison with The Man in the High Castle) under 'also of interest'; the SFE author entry describes it without stating its standing; Dillinger's Uchronie (2015) discusses it (standing 1). No award or list (acclaim 0). Abridged English (1968), Polish and Spanish translations; Milena reissue (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Germany\"", "url": "https://sf-encyclopedia.com/entry/germany", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Basil, Otto\"", "url": "https://sf-encyclopedia.com/entry/basil_otto", "note": null },
+        { "label": "Uchronia, Wenn das der Führer wüßte", "url": "https://uchronia.net/label/basiwennda.html", "note": null }
+      ],
+      "notes": "Treated like Utopolis would be only if the SFE called it important; it says 'also of interest' and summarizes the plot, which was read as short of a standing of 2. A reviewer may weigh the two SFE Germany passages together."
+    },
+    {
+      "id": "viaje-fantastico-del-gran-piscator-de-salamanca",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": { "claim": "first voyage to the Moon written in Castilian", "source": "Spanish Wikipedia, citing Augusto Uribe's website \"Españoles que fueron a la Luna\"", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 0, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Absent from the SFE \"Spain\" entry; Spanish Wikipedia names it the first Moon voyage written in Castilian, citing only Augusto Uribe's website, not a named history, and Maldonado's Latin Somnium (1532) precedes it (historical role 1). No award, list, translation or modern reprint found.",
+      "sources": [
+        { "label": "Spanish Wikipedia, \"Ciencia ficción española\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola", "note": "pointer only; footnote 6 is Augusto Uribe's website" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Spain\"", "url": "https://sf-encyclopedia.com/entry/spain", "note": "work and author absent" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "cuento-futuro",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "the only recognition is a reprint in Santiáñez-Tió's anthology De la Luna a Mecanópolis, and reprint anthologies count for reach, not acclaim" },
+        { "dimension": "reach", "from": 0, "to": 1, "reason": "collected in El Señor y lo demás, son cuentos (1893) and reprinted in the 1995 anthology: notable in its own market" }
+      ],
+      "justification": "Absent from SFE \"Spain\"; Spanish Wikipedia calls it only 'sin duda el más original' of its 1893 collection, a quality judgement (standing 1). No award or canonical list (acclaim 0). Collected in El Señor y lo demás, son cuentos and anthologized in De la Luna a Mecanópolis (1995), which counts for reach (1).",
+      "sources": [
+        { "label": "Spanish Wikipedia, \"Ciencia ficción española\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola", "note": "pointer only" },
+        { "label": "Wikisource, \"Cuento futuro\"", "url": "https://es.wikisource.org/wiki/Cuento_futuro", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Spain\"", "url": "https://sf-encyclopedia.com/entry/spain", "note": "work and author absent" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "el-paraiso-de-las-mujeres",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "Julián Díez and Fernando Ángel Moreno, Historia y antología de la ciencia ficción española (Cátedra, 2014), introduction, pp. 66-69, as cited by Spanish Wikipedia", "quote": "La novela de ciencia ficción anterior a la guerra civil con más éxito fue El paraíso de las mujeres" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [{ "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "the national history of Spanish sf by Díez and Moreno (as cited) names it the most successful Spanish sf novel before the Civil War and discusses its cinematic structure and theme" }],
+      "justification": "Díez and Moreno's Historia y antología de la ciencia ficción española (2014), cited by Spanish Wikipedia, calls it 'la novela de ciencia ficción anterior a la guerra civil con más éxito' and discusses its structure and theme (standing 2). No award or list (acclaim 0). Spanish reprints 2017, 2021, 2025 (reach 1).",
+      "sources": [
+        { "label": "Spanish Wikipedia, \"Ciencia ficción española\" (footnote 19: Díez and Moreno 2014, pp. 66-69)", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola", "note": "pointer to the national history" },
+        { "label": "Project Gutenberg, El paraíso de las mujeres", "url": "https://www.gutenberg.org/ebooks/10822", "note": null }
+      ],
+      "notes": "The phrase is Wikipedia's sentence with footnote 19 attached directly to it, pointing to Díez and Moreno's introduction; the book itself was not seen. Absent from the SFE \"Spain\" entry, and no SFE author entry was found."
+    },
+    {
+      "id": "el-dueno-del-atomo",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "Díez and Moreno, Historia y antología de la ciencia ficción española (Cátedra, 2014), pp. 66-69, as summarized by Spanish Wikipedia", "quote": "Y la más anticipadora, El dueño del átomo (Madrid: Historia Nueva, 1928), una novela corta del novecentista" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 0, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Absent from SFE \"Spain\"; the Spanish history summarized by Wikipedia calls it 'la más anticipadora' of the pre-Civil War works for treating atomic energy and the bomb in 1928, a judgement of foresight, not of standing (standing 1). No award or list (acclaim 0). Berenice reissue 2011 (reach 1).",
+      "sources": [
+        { "label": "Spanish Wikipedia, \"Ciencia ficción española\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola", "note": "pointer only; the sentence has no footnote of its own, the nearest being Díez and Moreno pp. 66-69" },
+        { "label": "Casa del Libro, El dueño del átomo (Berenice, 2011)", "url": "https://www.casadellibro.com/libro-el-dueno-del-atomo/9788496756885/1854525", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Spain\"", "url": "https://sf-encyclopedia.com/entry/spain", "note": "work and author absent" }
+      ],
+      "notes": "Its prescience could bear on innovation; it was left at 1."
+    },
+    {
+      "id": "la-bomba-increible",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "Díez and Moreno, Historia y antología de la ciencia ficción española (Cátedra, 2014), pp. 73-75, as summarized by Spanish Wikipedia; Fernando Ángel Moreno, \"Recursos genéricos de la novela de ciencia ficción de Pedro Salinas\", Tropelías 15-17 (2006)", "quote": "Las obras más destacadas son La bomba increíble (1950), de Pedro Salinas" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 0, "traditionStanding": 1 },
+      "changes": [{ "dimension": "reach", "from": 0, "to": 1, "reason": "several editions over decades (Sudamericana 1950, fourth printing 1969; Viamonte 1997; Berenice 2011): notable in its own market" }],
+      "justification": "Spanish Wikipedia, citing Díez and Moreno, lists it first among the 'obras más destacadas' of the barren postwar years, but Moreno's own study (Tropelías, 2006) says it has lacked attention and seeks to put it in 'el lugar que le corresponde' (standing 1). No award or list (acclaim 0). Editions 1950, 1969, 1997, 2011 (reach 1).",
+      "sources": [
+        { "label": "Spanish Wikipedia, \"Ciencia ficción española\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola", "note": "pointer; paragraph cites Díez and Moreno pp. 73-75" },
+        { "label": "Moreno, \"Recursos genéricos de la novela de ciencia ficción de Pedro Salinas\", Tropelías", "url": "https://papiro.unizar.es/ojs/index.php/tropelias/article/view/25", "note": null },
+        { "label": "Science Fiction Studies, bibliography 132", "url": "https://depauw.edu/sfs/backissues/132/bibliography132.html", "note": "editions" }
+      ],
+      "notes": "Borderline standing: the history's 'most outstanding works' of a barren period could be read as a 2, but the sentence is Wikipedia's, without its own footnote, and the specialist study by the same historian describes the novel as neglected and usually left out of sf catalogues, so it was kept at 1."
+    },
+    {
+      "id": "quiza-nos-lleve-el-viento-al-infinito",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award, shortlist or canonical list was found for the novel; Torrente Ballester's Cervantes is a career prize and the author's record does not count" }],
+      "justification": "Spanish Wikipedia's history of the genre names it only in passing among canonical authors who approached the genre; absent from SFE \"Spain\" (standing 1). No award, shortlist or list for the novel itself (acclaim 0). Plaza & Janés edition and later reprints by a major author; two academic studies (2009, 2017) (reach 1).",
+      "sources": [
+        { "label": "Spanish Wikipedia, \"Quizá nos lleve el viento al infinito\"", "url": "https://es.wikipedia.org/wiki/Quiz%C3%A1_nos_lleve_el_viento_al_infinito", "note": "no award or reception mentioned" },
+        { "label": "Spanish Wikipedia, \"Ciencia ficción española\"", "url": "https://es.wikipedia.org/wiki/Ciencia_ficci%C3%B3n_espa%C3%B1ola", "note": "pointer only" },
+        { "label": "Études Romanes de Brno, 2017 study", "url": "https://journals.phil.muni.cz/erb/article/view/25999", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "the-year-3000",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 3,
+        "traditionSource": { "source": "SFE, entry \"Italy\"", "quote": "A Utopian world is explored in Paolo Mantegazza's L'Anno 3000: Sogno" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award (pre-award era) and no canonical list; the SFE entries are encyclopedias that do not count as lists" }],
+      "justification": "SFE \"Italy\" mentions it in one sentence; the SFE author entry calls it an 'enthusiastic Utopia' without stating its standing; Italian Wikipedia's 'one of the precursors' rests on lecture notes (standing 1). No canonical list (acclaim 0). Portuguese (1914), French (2003) and English (2010) translations (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Italy\"", "url": "https://sf-encyclopedia.com/entry/italy", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Mantegazza, Paolo\"", "url": "https://sf-encyclopedia.com/entry/mantegazza_paolo", "note": null },
+        { "label": "Italian Wikipedia, \"L'anno 3000\"", "url": "https://it.wikipedia.org/wiki/L%27anno_3000", "note": "pointer; cites Petruzzelli's 2013 lecture notes" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "flaw-of-form",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 3,
+        "traditionSource": { "source": "SFE, entry \"Levi, Primo\"", "quote": "The darker stories from Vizio di forma include" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award, shortlist or canonical list was found for the collection; Levi's own renown does not count" }],
+      "justification": "Absent from SFE \"Italy\", which cites Storie naturali instead; the SFE author entry discusses its darker stories ('Procacciatori d'affari', 'Ottima è l'acqua') without stating the collection's standing (standing 1). No award or list (acclaim 0). In English via selections (1990) and the Complete Works (2015), French Vice de forme, Portuguese selection (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Levi, Primo\"", "url": "https://sf-encyclopedia.com/entry/levi_primo", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Italy\"", "url": "https://sf-encyclopedia.com/entry/italy", "note": "collection absent" },
+        { "label": "Italian Wikipedia, \"Vizio di forma (raccolta di racconti)\"", "url": "https://it.wikipedia.org/wiki/Vizio_di_forma_(raccolta_di_racconti)", "note": "links a French edition, Vice de forme" }
+      ],
+      "notes": "Translations beyond English, French and Portuguese (within a selection) are likely for a Levi book but were not confirmed; with five or more confirmed, reach would be 2."
+    },
+    {
+      "id": "il-mondo-non-e-nostro",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"Italy\"", "quote": "Daniela Piegai (1943-    ), perhaps the best of them, continued her career with Il mondo non è nostro" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 0, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "Piegai's Premio Italia wins (1981, 1990) went to Ballata per Lima and a short story; nothing for this novel, and the author's record does not count" }],
+      "justification": "SFE \"Italy\" gives it one sentence, describing it as a technological version of Kafka's castle with a time loop; the 'perhaps the best' praises the author, not the novel's standing; the SFE author entry is a cross-reference (standing 1). Premio Italia roll shows wins only for other works (acclaim 0). No translation found (reach 0).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Italy\"", "url": "https://sf-encyclopedia.com/entry/italy", "note": null },
+        { "label": "Premio Italia, albo d'oro", "url": "https://www.premioitalia.org/albo", "note": "winners only; Piegai 1981 and 1990 for other works" },
+        { "label": "Italian Wikipedia, \"Daniela Piegai\"", "url": "https://it.wikipedia.org/wiki/Daniela_Piegai", "note": null }
+      ],
+      "notes": "The Premio Italia roll lists winners only; a finalist place for this novel, if any, would make acclaim 1."
+    },
+    {
+      "id": "lelenco-telefonico-di-atlantide",
+      "evidence": {
+        "awards": [{ "award": "Premio Forte Village-Montblanc (emerging writer)", "category": null, "year": 2003, "result": "win" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"Italy\"", "quote": "for example Tullio Avoledo, who debuted with L'elenco telefonico di Atlantide [\"The Atlantis Telephone Directory\"] (2003)" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 0, "representativeness": 0, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "SFE \"Italy\" names it only as Avoledo's debut, as an example of acclaimed or best-selling mainstream authors using sf (standing 1). Won the Forte Village-Montblanc emerging-writer prize, a minor award (acclaim 1). Bestseller in Sironi and Einaudi Tascabili editions, untranslated (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Italy\"", "url": "https://sf-encyclopedia.com/entry/italy", "note": null },
+        { "label": "Italian Wikipedia, \"L'elenco telefonico di Atlantide\"", "url": "https://it.wikipedia.org/wiki/L%27elenco_telefonico_di_Atlantide", "note": null },
+        { "label": "The Modern Novel blog, review", "url": "https://www.themodernnovelblog.com/2019/09/08/tullio-avoledo-lelenco-telefonico-di-atlantide-the-atlantis-telephone-directory/", "note": null }
+      ],
+      "notes": "Forte Village-Montblanc prize: a national literary prize not in list A, counted 1."
+    },
+    {
+      "id": "la-seconda-mezzanotte",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"Italy\"", "quote": "set his La seconda mezzanotte [\"The Second Midnight\"] (2011) in a 2092 dystopian future" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 0, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award or shortlist was found for the novel; Scurati's Campiello (2005) and Strega (2019) went to other books, and reviews do not count" }],
+      "justification": "SFE \"Italy\" gives it one sentence (a 2092 dystopia in a Venice rebuilt by Chinese corporations) as an example of mainstream authors writing sf (standing 1). No award, shortlist or list (acclaim 0). Bompiani edition by a major author, reviewed by Fofi; no translation found (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Italy\"", "url": "https://sf-encyclopedia.com/entry/italy", "note": null },
+        { "label": "Internazionale, Goffredo Fofi, \"Fuga da Venezia\"", "url": "https://www.internazionale.it/opinione/goffredo-fofi/2011/10/06/fuga-da-venezia", "note": null },
+        { "label": "Italian Wikipedia, \"Antonio Scurati\"", "url": "https://it.wikipedia.org/wiki/Antonio_Scurati", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "legend-of-the-worlds-superheroes",
+      "evidence": {
+        "awards": [{ "award": "Munhakdongne New Writer Award", "category": "novel", "year": 2003, "result": "win" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"South Korea\"", "quote": "Legend of the World's Superheroes (2003) by Park Min-gyu (1968-    ) reimagined the Superhero trope as farce," },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [{ "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "SFE \"South Korea\" uses it as the illustrative example of the dystopian wave the 1997 crisis ushered in, over two sentences analysing its satire of US imperial and neoliberal mythology: a representative work discussed beyond a passing mention" }],
+      "justification": "SFE \"South Korea\" presents it as the example of the post-1997 wave satirizing neoliberal capitalism, two sentences on how it 'reimagined the Superhero trope as farce' through Bananaman (standing 2). Munhakdongne New Writer Award, a publisher's manuscript prize (acclaim 1). Untranslated, no reprint found (reach 0).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": null },
+        { "label": "Korean Wikipedia, Park Min-gyu", "url": "https://ko.wikipedia.org/wiki/지구영웅전설", "note": "debut prize" },
+        { "label": "English Wikipedia, \"Korean science fiction\"", "url": "https://en.wikipedia.org/wiki/Korean_science_fiction", "note": "pointer to Sunyoung Park's survey" }
+      ],
+      "notes": "Munhakdongne New Writer Award: judged on unpublished manuscripts by the publisher, counted 1."
+    },
+    {
+      "id": "hello-artificial-being",
+      "evidence": {
+        "awards": [{ "award": "Munhakdongne Young Writers' Award", "category": "selected work", "year": 2010, "result": "win" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "SFE \"South Korea\" names Bae three times (new generation, Readymade Bodhisattva, Tower) but never this story; no SFE author entry was found (standing 1). Selected for the first Munhakdongne Young Writers' Award (2010), a national literary award not in list A (acclaim 1). Title story of his 2010 collection; LTI Korea lists no translation (reach 0).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": "story absent" },
+        { "label": "LTI Korea Digital Library, Bae Myung-hoon", "url": "https://library.ltikorea.or.kr/writer/201189", "note": null },
+        { "label": "Korean Wikipedia, Bae Myung-hoon", "url": "https://ko.wikipedia.org/wiki/배명훈", "note": null }
+      ],
+      "notes": "Munhakdongne Young Writers' Award: a Korean literary award not in list A, counted 1; the story was one of the selected works, not the grand prize."
+    },
+    {
+      "id": "farewell",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 2,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Absent from SFE \"South Korea\"; no SFE author entry for Kim Young-ha (standing 1). No award or list (acclaim 0). A national bestseller, fifth in Kyobo's 2022 sales; LTI Korea lists only Turkish (2023) and traditional Chinese (2024) translations, and no English or Japanese edition was found (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": "work and author absent" },
+        { "label": "LTI Korea Digital Library, 작별인사", "url": "https://library.ltikorea.or.kr/originalworks/410206", "note": null },
+        { "label": "Kyobo Book Centre, 2022 bestseller trends", "url": "https://contents.kyobobook.co.kr/pmtn/2022/book/221202_bestseller/2022kyobobookTrend.pdf", "note": null }
+      ],
+      "notes": "Provisional (2022 book edition): more translations may have appeared since LTI Korea's listing."
+    },
+    {
+      "id": "a-legend-of-the-future",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Cuba\"", "quote": "continued this saga with Una leyenda del futuro [\"A Legend from the Future\"] (1985)" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "SFE \"Cuba\" names it only as the continuation of Espiral, and calls Rojas, not the book, an important writer; the SFE author entry prefers El año 200 (standing 1). The David prize went to Espiral, not this volume (acclaim 0). English translation by Nick Caistor (Restless Books, 2015) (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Cuba\"", "url": "https://sf-encyclopedia.com/entry/cuba", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Rojas, Agustín de\"", "url": "https://sf-encyclopedia.com/entry/rojas_agustin_de", "note": null },
+        { "label": "Restless Books, A Legend of the Future", "url": "https://restlessbooks.org/bookstore/p/a-legend-of-the-future", "note": null }
+      ],
+      "notes": "Some Cuban commentary calls the Espiral trilogy as a whole canonical; a judgement about the series does not count for one volume, and no named source was found that singles out this novel."
+    },
+    {
+      "id": "ygdrasil",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"Chile\"", "quote": "Notable recent examples of this can be found in the work of Jorge Baradit (1969-    );" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "SFE \"Chile\" cites it once, beside 'Karma Police', as an example of the 'ciberchamanismo' label coined for Baradit's genre-mixing fiction (standing 1). Barceló's 'revolución en la ciencia ficción en español' came from its own NOVA editor and does not count. No award: the UPC went to the prequel Trinidad (acclaim 0). Chilean, Spanish and corrected editions (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Chile\"", "url": "https://sf-encyclopedia.com/entry/chile", "note": null },
+        { "label": "Spanish Wikipedia, \"Jorge Baradit\"", "url": "https://es.wikipedia.org/wiki/Jorge_Baradit", "note": "pointer" },
+        { "label": "El Mercurio (Emol), 2009, corrected edition", "url": "https://www.emol.com/noticias/magazine/2009/12/15/389574/jorge-baradit-regresa-con-su-aplaudido-thriller-futurista-en-edicion-corregida.html", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "synco",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"Chile\"", "quote": "Jorge Baradit plays with two famous figures from twentieth-century Chilean political history," },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award, shortlist or list for the novel; the 2008 CORFO grant went to an audiovisual project, not the book" }],
+      "justification": "SFE \"Chile\" gives it two plot sentences inside a paragraph on the steampunk fashion, without a judgement of importance; Laraway's study (A Contracorriente, 2013) reads it without stating its standing (standing 1). No award or list (acclaim 0). Ediciones B 2008, Penguin Random House reissue 2018, untranslated (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Chile\"", "url": "https://sf-encyclopedia.com/entry/chile", "note": null },
+        { "label": "Laraway, \"Back to the Future: Salvador Allende's Steampunk Chile\", A Contracorriente 11.1 (2013)", "url": "https://scholarsarchive.byu.edu/philosophy_facpub/47", "note": null },
+        { "label": "Spanish Wikipedia, \"Jorge Baradit\"", "url": "https://es.wikipedia.org/wiki/Jorge_Baradit", "note": "pointer" }
+      ],
+      "notes": "Same kind of SFE passage as Basil's novel (two descriptive sentences, no claim of importance), scored alike."
+    },
+    {
+      "id": "isra-isle",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [
+          { "medium": "documentary film", "title": null, "year": null, "wide": false },
+          { "medium": "stage", "title": "Back to Isra-Isle", "year": null, "wide": false }
+        ],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Israel\"", "quote": "and Isra-Isle (2005; trans Jessica Cohen 2016), an alternate history novel placing a Jewish state in the US." },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award, shortlist or canonical list was found; sfadb has no page for Semel and the Geffen roll does not include the novel" }],
+      "justification": "SFE \"Israel\" mentions it in one clause of a sentence on Semel as a mainstream author trying sf (standing 1). No award or list (acclaim 0). English translation by Jessica Cohen (2016); a documentary by Oshra Schwartz and Semel's stage version with Ensemble Itim, minor adaptations (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Israel\"", "url": "https://sf-encyclopedia.com/entry/israel", "note": null },
+        { "label": "Hebrew Wikipedia, Nava Semel", "url": "https://he.wikipedia.org/wiki/נאוה_סמל", "note": "documentary and play" },
+        { "label": "Kirkus Reviews, Isra-Isle", "url": "https://www.kirkusreviews.com/book-reviews/nava-semel/isra-isle-semel/", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "the-slows",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [{ "medium": "short film", "title": null, "year": null, "wide": false }],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award, shortlist, canonical list or reprint was found for the story; Hareven's Sapir Prize and Best Translated Book Award went to The Confessions of Noa Weber" }],
+      "justification": "Absent from SFE \"Israel\", which praises Hareven's 1999 collection, not this story; no SFE author entry (standing 1). No award or list (acclaim 0). English translation in The New Yorker (4 May 2009) and a short film adapted by Nicole Perlman, a minor adaptation (reach 1).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Israel\"", "url": "https://sf-encyclopedia.com/entry/israel", "note": "story absent" },
+        { "label": "English Wikipedia, \"Gail Hareven\"", "url": "https://en.wikipedia.org/wiki/Gail_Hareven", "note": "New Yorker citation" },
+        { "label": "Literary Matters, Gail Hareven", "url": "https://www.literarymatters.org/author/gail-hareven/", "note": "short film by Nicole Perlman" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "frost",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "SFE, entry \"Israel\"", "quote": "His Delany-esque novel Kfor [\"Nuntia\"] (2010), about Yeshiva students in Tel Aviv some 500 years hence" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 1, "to": 0, "reason": "no award or shortlist was found (sfadb has no award records for Adaf; the Geffen went elsewhere in 2010-2011; his Sapir was for Mox Nox), and reviews do not count" }],
+      "justification": "SFE \"Israel\" describes it in one sentence and reports Lavie Tidhar's 'masterpiece', a quality judgement by a co-author of Adaf, not a statement of standing; the SFE author entry presents it as the first Rose of Judea volume (standing 1). No award or list (acclaim 0). Haaretz praise; no translation (reach 0).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Israel\"", "url": "https://sf-encyclopedia.com/entry/israel", "note": null },
+        { "label": "The Science Fiction Awards Database, Shimon Adaf", "url": "https://www.sfadb.com/Shimon_Adaf", "note": "no award records" },
+        { "label": "Institute for the Translation of Hebrew Literature, Frost", "url": "https://www.ithl.org.il/?p=452", "note": "no translation listed" }
+      ],
+      "notes": "The SFE author entry could not be read in full (HTTP 429); a search snippet shows it describing the novel, with no standing phrase visible."
+    }
+  ]
+}

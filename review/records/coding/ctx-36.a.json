@@ -1,0 +1,210 @@
+{
+  "coder": "ctx-36 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-rise-of-endymion",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The cruciform's bodily resurrection is coded longevity-immortality (death overcome), not mind-uploading; the TechnoCore that stands behind it is the AI. Novum -2 because the cruciform is shown above all as the Church's and the Core's instrument of control, draining the Void Which Binds; the Pax theocracy is the oppressive order the plot turns on (society -2). Horizon +1: Aenea's martyrdom sparks the revolt and the ending is hopeful, at her cost."
+    },
+    {
+      "id": "enders-shadow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The new element of this parallel novel is Bean, an engineered genius whose altered genes doom him to giantism and early death (novum -1, a gift with a fatal cost); the Formic war and Battle School are taken over from Ender's Game, hence future-war conventional (alien-invasion left out: the book is about the war and the children, not a conquest). Horizon +1: the war is won and Bean finds his family, though his early death is foretold."
+    },
+    {
+      "id": "midnight-robber",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Wikipedia calls Toussaint and New Half-Way Tree alternate-dimension Earths, the second reached as a prison world for exiles; parallel-worlds was left out for the three-code limit, behind the Caribbean settlement, the Granny Nanny AI and Tan-Tan's life among the douen. The SFE says the essential story is not defined by its sf frame: the questions follow the abused child who survives through the Carnival Robber persona (art-culture, childhood-youth). Society 0: Toussaint is comfortable but watched and New Half-Way Tree harsh, neither examined as a system; horizon +1 for the confession and the birth of Tubman."
+    },
+    {
+      "id": "super-cannes",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "human-nature", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other' agreed: a near-future literary thriller whose only speculative elements are Penrose's prescribed psychopathy and the corporate enclave itself; it could also be read as a satire boundary case. Horizon -1: the novel ends on Paul arming himself to repeat Greenwood's act, with its outcome not given."
+    },
+    {
+      "id": "altered-carbon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Stacks and resleeving are coded mind-uploading (develops: the novel works out an economy of bodies and near-immortality for the rich Meths); the UN Protectorate and needlecasting are background. Society between -1 and -2: a corrupt, unequal world but not a totalizing order, so -1 by the conservative rule. Horizon 0: Kovacs solves the case and destroys Kawahara, but the Meths' world is unchanged."
+    },
+    {
+      "id": "paradises-lost",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum 0: the work rejects the generation ship as an enclosed paradise but embraces settling the planet, so the colonization novum is neither threat nor promise as a whole. Society -1: the ship drifts into the Bliss fundamentalism, its secrets and rewritten schooling, without becoming totalizing. Horizon +1 rather than +2: the free choice and the dance on 'ordinary dirt' end in hope, at the cost of a divided people and Hiroshi's death."
+    },
+    {
+      "id": "the-scar",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy boundary agreed (thaumaturgy, the Remade). Bas-Lag is coded alien-worlds as an invented secondary world; Armada, the pirate city of pressed citizens, is the alternative society; the Scar, where possibility leaks, is new-physics. Society 0: Armada frees the Remade yet kidnaps and manipulates its people, and the work weighs both; horizon 0: the quest is abandoned and Bellis is left with the knowledge of how she was used."
+    },
+    {
+      "id": "oryx-and-crake",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than satirizes: the corporate biotech world is treated satirically (the SFE notes Atwood's later 'Menippean Satire'), but the engineering itself is taken as a serious threat. The BlyssPluss plague is coded pandemic beside genetic-engineering, since the Crakers and the spliced animals are the engineering the novel dwells on. Horizon -1: humanity is nearly gone and the novel ends before Snowman decides how to meet the three survivors."
+    },
+    {
+      "id": "iron-council",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Science-fantasy boundary agreed (golemetry, thaumaturgy). The main novum is the Iron Council, the perpetual train commune, which the work favours (novum +1), set against New Crobuzon's police state and its penal Remaking (society -2). Horizon between -1 and 0: the uprising is crushed and Judah killed, and the Council survives only frozen in time as a promise, which reads as bleak with a faint possibility (-1)."
+    },
+    {
+      "id": "the-plot-against-america",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "race-racism: state in its includes that antisemitism and the persecution of an ethnic or religious minority belong to it; here the America First regime's antisemitism is coded race-racism as the nearest code."
+      ],
+      "notes": "Society -1: America slides toward an antisemitic regime (Just Folks, Homestead 42, pogroms) without becoming a totalized state. Novum -2: the Lindbergh divergence is presented as the threat of a 'Hitler Wins' future. Horizon +1: history resumes its course with Roosevelt's return, at a lasting cost to the family; the SFE faults this slide back into normality."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "yellow-peril",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1991 in Hong Kong by Mingjing Chubanshe (Mirror Books) as 黃禍, under the pen name Bao Mi ('Keep Secret'); banned in the PRC. A 'New Century Edition' followed in Taipei (2007 or 2008), and Anton Platero's English translation as China Tidal Wave (Global Books, 2007; University of Hawaii Press, 2008).",
+  "firstEdition": { "publisher": "Mingjing Chubanshe (Mirror Books)", "place": "Hong Kong", "year": 1991 },
+  "authors": [
+    { "id": "wang-lixiong", "name": "Wang Lixiong", "nameOriginal": "王力雄", "born": 1953, "died": null, "country": "CN", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the near future a freak double typhoon breaches the banks of the Yellow River and floods China's cities, setting off a chain of catastrophes. The Communist Party's rule breaks down; provinces move to secede, Russia and Taiwan attack, the radical ecological Green Guards rise, and civil war turns nuclear and spreads into world war. With food for only about 500 million of China's 1.3 billion people, bureaucrats argue whether scarce fuel should be 'wasted' on aid to the doomed. As nuclear winter approaches, the United States moves into South America while China sinks into barbarism. The heroine's last scene shows her gang-raped by cannibals, overshadowing the vague hope of the epilogue.",
+  "readings": "The SFE judges it 'preachy and turgid' as fiction, with no memorable character, but as a study of worst-case doom, drawing on fears of overpopulation, climate breakdown and war, 'an intriguing exercise rivalling similar efforts by Sakyō Komatsu or Kim Stanley Robinson': a fatalistic political disaster novel whose epilogue offers only a vague hope.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wang Lixiong\"", "url": "https://sf-encyclopedia.com/entry/wang_lixiong" },
+    { "label": "Wikipedia (zh), 黄祸 (小说)", "url": "https://zh.wikipedia.org/wiki/黄祸_(小说)" },
+    { "label": "Wikipedia (en), Yellow Peril (novel)", "url": "https://en.wikipedia.org/wiki/Yellow_Peril_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Yellow_Peril_(novel).jpg",
+    "edition": "Unidentified edition, taken from Google Books (book ID OZUdDQAAQBAJ)",
+    "isFirstEdition": false,
+    "notes": "A local non-free (fair use) file on the English Wikipedia, 128 x 182 px, from Google Books; the file page names no publisher, place, year or language, so it is probably a later (possibly electronic) edition, not the 1991 Mingjing first edition. The Chinese Wikipedia article has no cover (it is in the category of books missing a cover), and a Commons search for 黃禍 王力雄 found nothing relevant. A reviewer may prefer null."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher, place and pen name agree in the SFE and the Chinese Wikipedia; the English Wikipedia also gives 1991 and Mirror Books but calls the publisher a Toronto-based editor and puts China in its infobox. The SFE says the title refers to the Yellow River, not to the racist 'Yellow Peril' trope; the English translation was published as China Tidal Wave, so the corpus's English title is a literal rendering used by Wikipedia rather than the title of the translation (a reviewer may prefer 'China Tidal Wave' as titles.en). The fall of the Party and the drift into a third world war come from the Chinese Wikipedia's one-sentence summary; the rest of the synopsis from the SFE. The SFE dates the New Century Edition Taipei: Da Kuai Chubanshe, 2007 (the corpus note has 2008) and gives the University of Hawaii Press translation as 2007 in its bibliography, 2008 in its text. The Asia Weekly ranking (41st of the 100 best Chinese novels of the twentieth century, 1999) is a list, not an award, and is left out. sfadb has no page for Wang (HTTP 404). Born Changchun, 2 May 1953 (SFE). Country CN for the author: a mainland writer and dissident, though the novel was published in Hong Kong."
+}

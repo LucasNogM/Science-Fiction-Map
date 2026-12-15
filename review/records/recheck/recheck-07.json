@@ -1,0 +1,139 @@
+{
+  "list": "recheck-07",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "gullivers-travels",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes", "description": { "en": "Each voyage brings Gulliver to an invented nation that mirrors Europe: Lilliput, whose six-inch people split over which end of an egg to crack; Brobdingnag, whose giant king is dismayed by Europe's guns; Laputa, a flying island of savants ruling the land below; and the country of the rational Houyhnhnms." } },
+        { "code": "terrestrial-intelligence", "mode": "satirizes", "description": { "en": "In the land of the Houyhnhnms, a people of rational horses governs itself by reason, has no word for lying and keeps as beasts the Yahoos, brutish creatures much like men." } },
+        { "code": "organized-science", "mode": "satirizes", "description": { "en": "On the flying island of Laputa savants lost in mathematics and astronomy rule the land below, and at the Academy of Lagado, a satire of the Royal Society, projectors pursue schemes such as extracting sunbeams from cucumbers, the figures the SFE calls the first characteristic appearance of the mad scientist." } }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3, "note": { "en": "In the land of the Houyhnhnms, reasoning horses rule over brutish humanlike Yahoos, turning the old definition of man as the rational animal against him, as R. S. Crane argues, and Gulliver comes to see all humans as Yahoos whose reason only feeds their vices." } },
+        { "code": "state-power", "weight": 2, "note": { "en": "Lilliput's court turns on Gulliver when he refuses to reduce Blefuscu to a province and convicts him of treason, and the flying island of Laputa keeps the land below in line by throwing rocks down on rebellious cities." } },
+        { "code": "good-society", "weight": 2, "note": { "en": "The rational Houyhnhnms, who have no word for lying, and the king of Brobdingnag, dissatisfied with Gulliver's account of Europe, are standards against which European government falls short, though 'soft school' readers make Gulliver, not humanity, the butt of the satire." } },
+        { "code": "technology-progress", "weight": 2, "note": { "en": "Laputa's savants cannot put their mathematics and astronomy to practical use, Balnibarbi lies in ruin from science pursued without practical payoff, and at the Academy of Lagado, a satire of the Royal Society, projectors try to extract sunbeams from cucumbers." } },
+        { "code": "war-violence", "weight": 1, "note": { "en": "Gulliver hauls away Blefuscu's fleet for Lilliput, and in Brobdingnag the king is dismayed by his account of Europe's guns and cannon." } },
+        { "code": "mortality", "weight": 1, "note": { "en": "The Struldbruggs of Luggnagg, who age without end and are legally dead at eighty, turn the wish for endless life into the horror of an old age that never ends." } }
+      ],
+      "reason": "Added terrestrial-intelligence (the Houyhnhnms) and organized-science (Laputa and the Academy of Lagado), the codebook's own examples for both; to stay within three novum codes, dropped longevity-immortality (the Struldbrugg episode, still carried by the mortality question) and unexplored-earth (the travel frame, the weakest speculative element). Replaced personhood 3 with human-nature 3, since the Houyhnhnm/Yahoo inversion and Gulliver's misanthropy judge the nature and worth of humankind, which personhood now excludes. Reality-illusion (travellers' tales, the Houyhnhnms' lack of a word for lying) was considered but would enter at 1 against a full list of six and is weaker than the entries kept."
+    },
+    {
+      "id": "dr-jekyll-and-mr-hyde",
+      "changed": true,
+      "novum": [
+        { "code": "biological-alteration", "mode": "originates", "description": { "en": "Dr Henry Jekyll compounds a drug that splits off his evil side as Edward Hyde, literally a separate, ape-like person, and at first lets him pass from one self to the other and back at will." } }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3, "note": { "en": "Jekyll's statement argues that man is 'not truly one, but truly two', and his drug makes the double literally a separate person, until the change comes unbidden and he can no longer choose which self he is." } },
+        { "code": "human-nature", "weight": 3, "note": { "en": "Jekyll traces his experiment to 'the thorough and primitive duality of man', the good and evil he finds in his own nature, and Hyde, ape-like and alone among men pure evil, is the beast the respectable doctor carried within him." } },
+        { "code": "scientific-responsibility", "weight": 2, "note": { "en": "A respected doctor turns his chemistry to an experiment on himself to free his own vices, and his closing statement is the confession of a maker who cannot undo what his drug has let loose." } },
+        { "code": "embodiment", "weight": 1, "note": { "en": "Jekyll's vices take a body of their own in Hyde, whose ape-like look repels all who meet him, and the transformations come to seize Jekyll's body against his will." } },
+        { "code": "justice-vengeance", "weight": 1, "note": { "en": "Hyde tramples a child and beats Sir Danvers Carew to death, and the lawyer Utterson's inquiry and Jekyll's confession turn on who bears the guilt for crimes committed by a man who both is and is not Jekyll." } },
+        { "code": "gender-sexuality", "weight": 1, "note": { "en": "Jekyll's hidden vices, kept from a respectable circle of professional men, have been read by Wayne Koestenbaum through the suppressed homosexuality of the period." } }
+      ],
+      "reason": "Added human-nature at 3: the 'primitive duality of man' and Hyde as pure evil make the morally divided self and the beast within, for which the work is the codebook's example, central to this 'Faustian moral fable'; identity is kept at 3 because it still applies on its own (the double as a separate self). Evolution-transcendence (Hyde's ape-like look and Victorian fears of devolution) was considered, but the beast within is carried by human-nature and a seventh question would break the limit."
+    },
+    {
+      "id": "the-lost-world",
+      "changed": true,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "develops", "description": { "en": "On an isolated plateau in South America, first sketched by the dead American Maple White, iguanodons, pterodactyls and carnivorous dinosaurs survive beside a tribe of ape-men and the plateau's Indians." } }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3, "note": { "en": "The expedition sets out to test Challenger's claim from Maple White's sketchbook, finds iguanodons, pterodactyls and carnivorous dinosaurs on the plateau, and turns discovery into public proof when Challenger produces a young pterodactyl at Queen's Hall." } },
+        { "code": "colonialism-empire", "weight": 2, "note": { "en": "British explorers cross into an unmapped South American land, side with its Indians to destroy the ape-men and come home with a pterodactyl and diamonds, and Bradley Deane places Doyle's lost-world fiction in an imperial ideal of manliness moving toward 'frank brutality'." } },
+        { "code": "evolution-transcendence", "weight": 2, "note": { "en": "The plateau keeps alive creatures of earlier ages and ape-men near the 'missing link', so the explorers meet humanity's evolutionary past, and the battle decides whether men or apes will rule the plateau." } },
+        { "code": "war-violence", "weight": 1, "note": { "en": "Allied with the plateau's Indians, the explorers fight the ape-men, killing their adult males and enslaving the rest, a violence the novel celebrates." } },
+        { "code": "race-racism", "weight": 1, "note": { "en": "The ape-men, presented as near the 'missing link', are decimated and their survivors made 'mourning slaves', and critics read the plateau's hierarchy of peoples through evolution and empire." } },
+        { "code": "reality-illusion", "weight": 1, "note": { "en": "Challenger's sketchbook and photographs are doubted as possible fakes, and at Queen's Hall a sceptic argues that the explorers' report proves nothing, until the living pterodactyl shows their traveller's tale to be true." } }
+      ],
+      "reason": "Reweighted evolution-transcendence from 1 to 2, since its widened definition now covers surviving prehistoric species and missing links, the plateau's whole premise and the ape-men war; added reality-illusion at 1 under its widened case of hoaxes and travellers' tales, the doubt over Challenger's evidence that frames the book (the Discovery/Scepticism tension); dropped survival 1, the weakest entry, to stay within six questions."
+    },
+    {
+      "id": "war-with-the-newts",
+      "changed": true,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "satirizes", "description": { "en": "Captain van Toch finds intelligent newts near Sumatra, an Earth species that learns to speak, read and use tools and that humans breed, sell, teach and arm until, multiplying fast, the newts demolish the continents for new coastlines, all told through newspaper clippings, learned papers and debates that treat them as workers and specimens long before they treat them as minds." } }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3, "note": { "en": "Van Toch's pearl trade becomes G. H. Bondy's Salamander Syndicate, which breeds the newts and sells them worldwide as cheap labour, and human industry keeps supplying them with explosives and materials even as they demolish the continents." } },
+        { "code": "war-violence", "weight": 2, "note": { "en": "States arm their newts, clashes follow, and the newts, led by a Chief Salamander, blast away coastlines while the powers fail to stop them, in a satire of the arms race that Darko Suvin called the pioneer of all anti-fascist and anti-militarist science fiction." } },
+        { "code": "colonialism-empire", "weight": 2, "note": { "en": "Found on an islet near Sumatra, the newts are traded like colonial slaves, and their demand for new coastlines, under a Chief Salamander the SFE calls a 'newt Hitler', turns the enslaved race into conquerors seeking living space." } },
+        { "code": "race-racism", "weight": 2, "note": { "en": "A German scientist proclaims German newts a superior Nordic race, a satire of Nazi racial doctrine, and Wikipedia also counts American segregation among the novel's targets." } },
+        { "code": "nation-nationalism", "weight": 2, "note": { "en": "Each power arms its own newts for national advantage and, when they turn on the land, offers up others' territory to save its own, while German newts are hailed as a Nordic race, in a satire whose targets Wikipedia heads with nationalism." } },
+        { "code": "history-civilization", "weight": 1, "note": { "en": "Povondra's newspaper clippings turn the newts' rise into a chronicle of the age, and the last chapter foresees most land drowned and humans returning to new continents, in the work that for the SFE best sums up Čapek's sense of civilization's fragility." } }
+      ],
+      "reason": "Replaced alien-contact and alien-invasion, both of which now exclude intelligent species native to Earth, with a single terrestrial-intelligence entry (mode satirizes, as the main 1.0 entry), the work being the codebook's example; added nation-nationalism at 2 for the satire of national rivalry and advantage the critics list among its first targets; dropped collective-response 1, the weakest entry, whose content (the powers sacrificing others' territory) the new nation-nationalism note carries, to stay within six questions."
+    },
+    {
+      "id": "the-martian-chronicles",
+      "changed": false,
+      "reason": "None of the changes adds to the record: the Martians are aliens and stay alien-contact, their telepathy does not merge minds, technology-progress and art-culture are already coded, and the widened reality-illusion (lies, hoaxes) adds nothing to the telepathic illusions that 1.0 already covered."
+    },
+    {
+      "id": "dangerous-visions",
+      "changed": false,
+      "reason": "Coded on the anthology's recurring elements (future societies, remade bodies, time travel; religion, sex and violence as broken taboos), none of the new codes recurs across the stories or is singled out by criticism, and no widened or clarified code changes how those elements are coded."
+    },
+    {
+      "id": "the-dispossessed",
+      "changed": false,
+      "reason": "The widened good-society and freedom-control are already coded at 3 and 2, the bureaucratic hardening of Anarres now also covered by state-power is carried by freedom-control and resistance-revolution in a full list of six, and Shevek's science belongs to the society and to scientific-responsibility rather than being an invented programme of organized science."
+    },
+    {
+      "id": "the-handmaids-tale",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops", "description": { "en": "The Republic of Gilead, a theocracy built on Old Testament literalism, replaces the United States after extremists kill the president and most of Congress, and sorts women by function into Wives, Marthas, Aunts, Econowives and Handmaids, each class dressed in its own colour." } },
+        { "code": "social-engineering", "mode": "develops", "description": { "en": "Gilead strips women of jobs, property and the right to read, assigns fertile ones to Commanders' households to bear children through a monthly 'Ceremony', and keeps everyone in line through the Aunts' training and the watching Eyes." } },
+        { "code": "biological-alteration", "mode": "conventional", "description": { "en": "Births have collapsed, a crisis blamed on environmental toxicity such as radiation and chemical pollution, and Gilead claims to answer it by taking control of the women who can still bear children." } }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3, "note": { "en": "A regime that seized power by killing the president and most of Congress rules through Scripture, ranks, secret police and executed bodies hung on the Wall, in what Atwood calls 'a study of power, and how it operates'." } },
+        { "code": "gender-sexuality", "weight": 3, "note": { "en": "Women lose their jobs, property and the right to read and are sorted by function, while the illicit brothel where the Commander takes Offred, and where she finds her friend Moira, shows the ruling men breaking the sexual rules they impose; reviewers called the book a 'feminist 1984'." } },
+        { "code": "family-reproduction", "weight": 2, "note": { "en": "Handmaids bear children for the childless households of the elite, on the model of Rachel and her handmaid Bilhah, and Offred's own daughter, taken from her when the family was caught fleeing to Canada, has been given to a loyalist family." } },
+        { "code": "embodiment", "weight": 2, "note": { "en": "Offred's body is valued only for its womb: dressed in red, her sight narrowed by a white bonnet, she must submit to the monthly 'Ceremony' with the Commander and his Wife." } },
+        { "code": "freedom-control", "weight": 2, "note": { "en": "Forbidden to read and watched by the Eyes, Offred takes small freedoms, games of Scrabble in the Commander's study and an affair with the chauffeur Nick, while her shopping partner Ofglen, of the Mayday resistance, kills herself to escape arrest." } },
+        { "code": "religion-faith", "weight": 2, "note": { "en": "Gilead rests on Old Testament literalism, justifying its Handmaids by the story of Rachel and Bilhah in Genesis, and its set phrases, such as the farewell 'Under His Eye', turn faith into a reminder of surveillance." } }
+      ],
+      "reason": "Replaced ecological-crisis with biological-alteration (mode conventional kept): the 1.0 entry stood in for the collapse of fertility, which biological-alteration now covers explicitly, while the pollution blamed for it is only its cause. Reality-illusion (Offred's admittedly reconstructed account, the Historical Notes' doubts about the tapes) was considered but would enter at 1 against a full list of six questions all at 2 or 3."
+    },
+    {
+      "id": "starship-troopers",
+      "changed": true,
+      "novum": [
+        { "code": "future-war", "mode": "originates", "description": { "en": "The Terran Federation fights an interstellar war against the Arachnids, an insect-like hive species, with Mobile Infantry soldiers in powered armour, the suits whose detailed treatment popularized the powered exoskeleton and helped give military science fiction its form." } },
+        { "code": "alternative-society", "mode": "develops", "description": { "en": "The Terran Federation grants the vote and public office only to those who have completed Federal Service, an order its teachers present as the answer to the collapse of twentieth-century democracies under crime and juvenile delinquency, and which it upholds with flogging and hanging." } }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3, "note": { "en": "Rico's path from boot camp through the disastrous assault on the Bug homeworld to command of his own platoon makes combat and military discipline the substance of the book, which presents war as a necessity and service as the mark of a citizen." } },
+        { "code": "good-society", "weight": 2, "note": { "en": "Dubois's lectures and those of officer school argue that rule by veterans, who have learned to put the collective good above their own, makes a stable society, and the veterans-only franchise is the book's most debated feature." } },
+        { "code": "justice-vengeance", "weight": 2, "note": { "en": "Floggings and a hanging enforce discipline at boot camp, and Dubois praises flogging as the cure for juvenile crime, in a novel that defends corporal and capital punishment as justice." } },
+        { "code": "childhood-youth", "weight": 2, "note": { "en": "Rico enlists straight out of high school and grows up in boot camp and battle, while Dubois's lectures blame the fall of the old democracies on juvenile delinquents raised without punishment, making service the passage to what the SFE calls an 'earned adulthood'." } },
+        { "code": "family-reproduction", "weight": 1, "note": { "en": "Rico enlists against his parents' wishes and feels estranged from them, loses his mother in the Bug attack on Buenos Aires, and reconciles with his father, who enlists and ends as his platoon sergeant." } },
+        { "code": "heroism-leadership", "weight": 1, "note": { "en": "Lieutenant Rasczak, whose platoon bears his name, is killed leading it, and officer school teaches Rico that an officer answers for his men, so that the book ends with him commanding his old platoon as Rico's Roughnecks." } }
+      ],
+      "reason": "Added childhood-youth at 2 for the novel's coming of age through service and Dubois's lectures on juvenile delinquency and upbringing, and heroism-leadership at 1 for Rasczak's command and officer school's lessons on the responsibility of leaders; dropped otherness 1, the weakest entry (the Arachnids appear only as a faceless enemy), to stay within six questions. Collective-minds was considered for the Arachnid hive but not added, since the book does not explore the hive as a merged mind."
+    },
+    {
+      "id": "the-hunger-games",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional", "description": { "en": "Panem, a nation built on the ruins of North America, is ruled from a wealthy Capitol that holds its twelve impoverished districts in subjection as punishment for a past rebellion, in the established form of an authoritarian dystopia." } },
+        { "code": "social-engineering", "mode": "develops", "description": { "en": "Every year the Capitol makes each district hand over a boy and a girl aged 12 to 18 to fight to the death in a televised arena, an instrument of control that rules through terror and spectacle, with sponsors, staged romance and Gamemakers who change the rules at will." } }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3, "note": { "en": "The Capitol keeps its districts in subjection through poverty, the memory of a crushed rebellion and the yearly taking of their children for the Games, which exist to display its power over them." } },
+        { "code": "media-consumerism", "weight": 3, "note": { "en": "The Games are televised entertainment, with sponsors, on-air interviews and a staged romance between Katniss and Peeta that wins the audience, read by Darren Franich as 'an incisive satire of reality television shows'." } },
+        { "code": "inequality-class", "weight": 2, "note": { "en": "The wealthy Capitol faces districts as poor as Katniss's District 12, where her family once nearly starved, and in the arena trained 'Career' tributes face children like Katniss and little Rue." } },
+        { "code": "childhood-youth", "weight": 2, "note": { "en": "Each year the reaping takes children aged 12 to 18 from every district and the Games make them kill one another for the Capitol's entertainment, while sixteen-year-old Katniss takes her younger sister's place and tries to protect the twelve-year-old Rue." } },
+        { "code": "survival", "weight": 2, "note": { "en": "Katniss stays alive in the arena by the hunting skills that once fed her family, by her alliances with Rue and Peeta, and by winning the sponsors whose favour the Games reward." } },
+        { "code": "resistance-revolution", "weight": 2, "note": { "en": "Katniss's flowers for Rue and her offer to eat poisonous berries with Peeta rather than let the Capitol choose a single victor defy it in front of the whole nation, and Haymitch warns that the Capitol will want revenge." } }
+      ],
+      "reason": "Added childhood-youth at 2 (the work is the codebook's example: the exploitation of children made to kill one another), kept below the two weight-3 questions already in place; dropped war-violence 2, the weakest entry, to stay within six questions, since the novel has no war and its core, children made to kill one another, now belongs to childhood-youth while the fighting in the arena stays under survival."
+    }
+  ]
+}

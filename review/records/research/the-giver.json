@@ -1,0 +1,61 @@
+{
+  "id": "the-giver",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Houghton Mifflin Company, Boston, in 1993, under the title The Giver.",
+  "firstEdition": { "publisher": "Houghton Mifflin", "place": "Boston", "year": 1993 },
+  "authors": [
+    { "id": "lois-lowry", "name": "Lois Lowry", "nameOriginal": null, "born": 1937, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Boston Globe–Horn Book Award", "category": "Fiction", "year": 1993, "result": "finalist", "source": { "label": "Bookroo, Boston Globe–Horn Book Award 1993", "url": "https://bookroo.com/books/awards/boston-globe-horn-book-award/1993" }, "note": "Honor Book, listed also in Wikipedia's honours table without a year; the year comes from library catalogue records and Bookroo, not from the award's own list, and the Fiction category is inferred." },
+    { "award": "Newbery Medal", "category": "Children's Literature", "year": 1994, "result": "winner", "source": { "label": "Wikipedia (en), \"The Giver\"", "url": "https://en.wikipedia.org/wiki/The_Giver" }, "note": "Also in the SFE entry." },
+    { "award": "Golden Duck Award", "category": "Hal Clement Award (Young Adult)", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Lois Lowry", "url": "https://www.sfadb.com/Lois_Lowry" } },
+    { "award": "Mythopoeic Award", "category": "Children's Fantasy", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Lois Lowry", "url": "https://www.sfadb.com/Lois_Lowry" }, "note": "Nomination." },
+    { "award": "William Allen White Children's Book Award", "category": "Children's Book", "year": 1996, "result": "winner", "source": { "label": "Wikipedia (en), \"The Giver\"", "url": "https://en.wikipedia.org/wiki/The_Giver" }, "note": "Wikipedia gives no category; the label here is generic." }
+  ],
+  "synopsis": "Jonas, about to turn twelve, lives in a closed Community without pain, colour, weather or choice, where families are assigned, the old and the weak are 'released', and every twelve-year-old receives a lifelong job at the Ceremony of Twelve. Jonas is selected as the next Receiver of Memory, the one person who holds the memories of humanity's past. From the old Receiver, whom he calls the Giver, he receives memories of snow, sunshine and colour, then of hunger, war and pain, and of love. He learns that a previous trainee, Rosemary, the Giver's daughter, could not bear the darker memories and died by her own hand. Watching a recording of his father, a Nurturer, kill the smaller of newborn twins by injection, Jonas understands that release means death. He and the Giver plan for Jonas to flee, so that the memories he holds will return to the people, while the Giver stays to help them bear it. When he learns that the baby Gabriel, whom his family has been nursing, is to be released, Jonas escapes with him early. Starving and freezing, he carries Gabriel over a snowy hill on a sled towards a lighted house where he hears music; the ending is left open.",
+  "readings": "The SFE entry reads the Community as an 'ostensibly harmonious' Pocket Universe whose stark dystopian core caused controversy, with Jonas as a 'sin-eater' who bears the cost of everyone's contentment, and notes the 'strong-hewed intensity' of the series. Natalie Babbitt (Washington Post, 1993) called it 'a warning in narrative form'. Carter F. Hanson reads the restriction of memory as totalitarian and memory itself as liberating; Clare Bradford and colleagues argue that a society without a shared past cannot learn and so cannot be a true utopia, but find the Christmas-like ending conservative. Susan G. Lea links the Community's colourlessness to colour-blind attitudes that render race invisible. Debra Doyle, by contrast, judges that it fails the science-fiction plausibility test. The attitude is a warning against comfort bought by suppression, with a tentatively hopeful close.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lowry, Lois\"", "url": "https://sf-encyclopedia.com/entry/lowry_lois" },
+    { "label": "Wikipedia (en), \"The Giver\"", "url": "https://en.wikipedia.org/wiki/The_Giver", "note": "Plot; themes and reception citing Babbitt (1993), Karen Ray (1993), Bradford et al. (2007), Hanson (2009), Lea (2006), Doyle (2009), Wend-Walker (2013), Bridges (2014)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Giver_first_edition_1993.jpg",
+    "edition": "Houghton Mifflin, Boston, 1993 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First edition (1993)' in the infobox and taken from a Goodreads listing; the file page itself does not confirm the publisher or the printing. The infobox credits Cliff Nielsen as cover artist, which may refer to a later edition; the file page names no artist. License: citation. The only Commons cover, File:The_Giver_ARM.jpg, is an Armenian edition and does not qualify."
+  },
+  "relationLeads": [
+    {
+      "work": "Gathering Blue (Lois Lowry, 2000)",
+      "corpusId": "gathering-blue",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "three subsequent books set in the same universe",
+      "source": { "label": "Wikipedia (en), \"The Giver\"", "url": "https://en.wikipedia.org/wiki/The_Giver", "note": "Fragment of the sentence naming Gathering Blue, Messenger and Son; SFE describes Gathering Blue as following a gifted protagonist from another enclave. Corpus index status: excluded." }
+    },
+    {
+      "work": "Messenger (Lois Lowry, 2004)",
+      "corpusId": "messenger-lowry",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "three subsequent books set in the same universe",
+      "source": { "label": "Wikipedia (en), \"The Giver\"", "url": "https://en.wikipedia.org/wiki/The_Giver", "note": "SFE: set 'a few years later'. Corpus index status: excluded." }
+    },
+    {
+      "work": "Son (Lois Lowry, 2012)",
+      "corpusId": "son-lowry",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "three subsequent books set in the same universe",
+      "source": { "label": "Wikipedia (en), \"The Giver\"", "url": "https://en.wikipedia.org/wiki/The_Giver", "note": "Corpus index status: excluded." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, publisher and format agree in SFE (Houghton Mifflin, Boston, 1993, hardback) and Wikipedia. titles.pt (O Doador de Memórias) not rechecked. Wikipedia also lists the 1994 Regina Medal among the book's honours, but that medal honours an author's whole contribution to children's literature, so it is left out. Wikipedia's list items (ALA Best Book for Young Adults, ALA Notable Children's Book, Booklist Editors' Choice, School Library Journal Best Book) are reference lists, not awards, and are left out. Babbitt's mention of Fahrenheit 451 ('comes to mind') is a comparison, not a stated influence, so no lead was recorded."
+}

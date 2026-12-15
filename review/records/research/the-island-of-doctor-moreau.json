@@ -1,0 +1,87 @@
+{
+  "id": "the-island-of-doctor-moreau",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book in 1896 by William Heinemann, London, the text Wells preferred; an American edition with textual omissions, The Island of Doctor Moreau: A Possibility, appeared the same year from Stone and Kimball, Chicago. No earlier serial is recorded.",
+  "firstEdition": { "publisher": "William Heinemann", "place": "London", "year": 1896 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Edward Prendick, an Englishman with scientific training, survives the wreck of the Lady Vain and is picked up by a ship carrying animals, among them a puma, for Montgomery, assistant to Dr Moreau, a physiologist driven from London by a vivisection scandal. Set ashore on Moreau's Pacific island, Prendick hears the puma's screams under the knife, flees into the jungle and meets the Beast Folk, animals Moreau has surgically shaped into human form, whose Sayer of the Law makes them chant prohibitions ending 'Are we not men?'. Moreau explains that pain means nothing to him and that his creatures always revert. When the Leopard Man breaks the Law, Prendick shoots him to spare him the House of Pain. The half-made puma escapes, and she and Moreau kill each other. Montgomery gives the Beast Folk brandy and dies in a brawl; the compound burns and the boats are lost. Prendick lives on among the creatures as they slide back into beasts, until a boat with two corpses drifts ashore and he escapes. Back in England he feigns amnesia, cannot shake the sense that people are animals about to revert, and lives alone, studying chemistry and the stars.",
+  "readings": "The SFE describes a 'hubristic' scientist whose 'savage scientism' produces creatures with only a thin 'veneer of civilization', and links the book to the themes of apes as human and the Imperial Gothic, noting that Wells shared Stevenson's 'revulsion against Imperialism'. Wells himself called it 'a theological grotesque' and 'an exercise in youthful blasphemy'; the Sayer of the Law serves the Beast Folk as 'governor and priest'. The novel came out amid the vivisection controversy and late-Victorian fears of degeneration and of what Darwin meant for human nature; The Times called it 'loathsome and repulsive', while the zoologist Peter Chalmers Mitchell saw Wells as a 'scientific heretic'. Its outlook is bleak: science without compassion produces suffering, and humanity's own animality lies just beneath the surface. Critics have also read it for late-Victorian homosexuality (Ivan Canadas) and the limits of sympathy (Neville Hoad).",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:IslandOfDrMoreau.JPG",
+    "edition": "William Heinemann, London, 1896",
+    "isFirstEdition": true,
+    "notes": "Cloth cover of the Heinemann first edition, photographed from a Between the Covers bookseller listing; only 283 x 406 px. Tagged PD-Art with PD-UK-unknown (cover design of unknown authorship), a tag the page says needs a documented search for the designer, which is not given. Used in the English Wikipedia infobox as 'First edition cover (UK)'. For a pre-1900 book the protocol prefers a title page or frontispiece; none was looked for beyond the infobox and this file."
+  },
+  "relationLeads": [
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "the influence of Swift is very apparent in it",
+      "source": { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau", "note": "Wells's own words, in his 1924 preface, as quoted by Wikipedia; Swift is named, not Gulliver's Travels specifically." }
+    },
+    {
+      "work": "The Ebb-Tide (Robert Louis Stevenson and Lloyd Osbourne, 1894)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...clearly occupy the same region of thought...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g", "note": "Fragment; the SFE says the tone and setting of Moreau occupy the same region of thought as The Ebb-Tide, with which Wells was 'manifestly familiar'. Not a science fiction work." }
+    },
+    {
+      "work": "Doctor Lerne, Sub-God (Maurice Renard, 1908)",
+      "corpusId": "doctor-lerne",
+      "type": "influence",
+      "direction": "later",
+      "quote": "...was inspired by The Island of Doctor Moreau.",
+      "source": { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau", "note": "Fragment of the sentence on Renard's Le Docteur Lerne, sous-dieu." }
+    },
+    {
+      "work": "The Invention of Morel (Adolfo Bioy Casares, 1940)",
+      "corpusId": "the-invention-of-morel",
+      "type": "influence",
+      "direction": "later",
+      "quote": "...a reinterpretation of the novel's themes.",
+      "source": { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau", "note": "Fragment. 'Reinterpretation of the themes' could also be coded as response; the reviewer should choose." }
+    },
+    {
+      "work": "Moreau's Other Island (Brian W. Aldiss, 1980)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "...is an updating of the original to a near-future setting.",
+      "source": { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau" }
+    },
+    {
+      "work": "The Daughter of Doctor Moreau (Silvia Moreno-Garcia, 2022)",
+      "corpusId": "the-daughter-of-doctor-moreau",
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "...a dreamy re-imagining of The Island of Doctor Moreau set against the backdrop of nineteenth-century Mexico.",
+      "source": { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau", "note": "The corpus index lists this work as excluded; the protocol uses this pair as its example of rewriting." }
+    },
+    {
+      "work": "The Madman's Daughter (Megan Shepherd, 2013)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "...tells the story of Dr. Moreau's daughter Juliet.",
+      "source": { "label": "Wikipedia (en), \"The Island of Doctor Moreau\"", "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau", "note": "First of a young-adult trilogy; minor." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on Heinemann, London, 1896 and the Stone and Kimball US edition of the same year; neither records a serial. Wikipedia's infobox dates first publication 1 January 1896, which looks like a placeholder for the year rather than a known day. The SFE prefers the Heinemann text and calls the 1993 variorum's choice of the incomplete US text inexplicable. Wells's essay 'The Limits of Individual Plasticity' (Saturday Review, 1895) supplied ideas the novel incorporates (SFE); it is an essay, so no lead was recorded. Films: Island of Lost Souls (1932), Terror Is a Man (1959, uncredited), 1977 and 1996. SFADB's Wells page records nothing for this novel."
+}

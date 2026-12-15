@@ -1,0 +1,42 @@
+{
+  "id": "beyond-the-planet-earth",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1916",
+      "decision": "change",
+      "value": "1918",
+      "reason": "T. N. Zhelnina of the Russian Academy of Sciences' commission on Tsiolkovsky's legacy shows from the Tsiolkovsky-Perelman correspondence (Archive of the RAS, f. 555) that the work, begun 28 November 1896 and left at 10 of 58 chapters, was only offered to Priroda i lyudi and finished in January-April 1917, that Perelman deferred it to the next year, and that it ran abridged in 1918, nos. 2-14 (facsimile of the first page, no. 2, 1918, reproduced), so there was no 1916 instalment; the 1916 date comes from a slip in the preface of the 1920 brochure, which misdated the continuation to 1916, and Fantlab independently gives the 1918 magazine as the first publication.",
+      "sources": [
+        {
+          "label": "T. N. Zhelnina, \"'Vne Zemli' - kniga na vse vremena (k 100-letiyu publikatsii)\", Zemlya i Vselennaya, 2017-2018, pp. 64-74, via tsiolkovsky.org",
+          "url": "https://tsiolkovsky.org/wp-content/uploads/2024/11/350-vne-zemli-kniga-na-vse-vremena-zhelnina-2017.pdf"
+        },
+        {
+          "label": "Fantlab, Konstantin Tsiolkovsky, \"Vne Zemli\"",
+          "url": "https://fantlab.ru/work70956"
+        }
+      ]
+    },
+    {
+      "field": "format",
+      "corpus": "novel",
+      "decision": "keep",
+      "value": "novel",
+      "reason": "The 1918 serial heading and the 1920 title page call it a povest (fantasticheskaya povest), a Russian genre label that does not fix a length, while the SFE calls it a full-length novel; the text has 58 chapters and fills some 130-160 pages in later editions (pp. 117-247 in Put' k zvezdam, 1960; pp. 27-190 in Sovetskaya fantastika 20-kh - 40-kh godov, 1987), consistent with a short novel, but no word count was found to confirm it against the 40,000-word threshold.",
+      "sources": [
+        {
+          "label": "T. N. Zhelnina (2017), as above: chapter count, title page of the 1920 brochure, list of later editions with page ranges",
+          "url": "https://tsiolkovsky.org/wp-content/uploads/2024/11/350-vne-zemli-kniga-na-vse-vremena-zhelnina-2017.pdf"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Tsiolkovsky, Konstantin\"",
+          "url": "https://sf-encyclopedia.com/entry/tsiolkovsky_konstantin"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "titles.en"],
+  "confidence": "medium",
+  "note": "The first appearance was in doubt between 1916 (SFE, Russian Wikipedia) and 1918 (Fantlab). Zhelnina's archival study settles it: the continuation was written in January-April 1917 and the novel ran, abridged, in Priroda i lyudi in 1918, nos. 2-14, before the full text came out as a 300-copy brochure in Kaluga in August 1920; the 1916 date is a slip in the 1920 preface, so year becomes 1918 (bookYear 1920 stands). The format stays novel on the SFE's word and the length of the editions (58 chapters, 130-160 pages), but no word count was found to check it."
+}

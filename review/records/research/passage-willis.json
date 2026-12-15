@@ -1,0 +1,46 @@
+{
+  "id": "passage-willis",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Bantam Spectra (Bantam Books), New York, in 2001, with a cover by Royce M. Becker.",
+  "firstEdition": { "publisher": "Bantam Spectra (Bantam Books)", "place": "New York", "year": 2001 },
+  "authors": [
+    { "id": "connie-willis", "name": "Connie Willis", "nameOriginal": null, "born": 1945, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Best Novel", "year": 2002, "result": "finalist" },
+    { "award": "Nebula Award", "category": "Best Novel", "year": 2002, "result": "finalist" },
+    { "award": "Arthur C. Clarke Award", "category": "Best Novel", "year": 2002, "result": "finalist" },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 2002, "result": "finalist" },
+    { "award": "Locus Award", "category": "SF Novel", "year": 2002, "result": "winner" },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2003, "result": "finalist" }
+  ],
+  "synopsis": "In a large hospital, the psychologist Joanna Lander interviews patients revived from clinical death, while Maurice Mandrake, a best-selling author of afterlife books, contaminates their accounts with leading questions. The neurologist Richard Wright, who can induce near-death experiences with a drug and scan the brain during them, recruits her, and when volunteers run short Joanna goes under herself. Each time she finds herself aboard the Titanic. Helped by Maisie, a nine-year-old heart patient fascinated by disasters, by a coma patient's dream and by the memory of her old English teacher, now lost to Alzheimer's, she concludes that the near-death experience is the dying brain's symbolic attempt to send out a message that could restart the body. Before she can tell Richard, a drugged man stabs her in the emergency room, and she dies; on the sinking ship her memories fade. Richard, too late to reach her in an induced experience, learns from her last words that 'the NDE is a message. It's an SOS', and builds a treatment on it that brings Maisie back from cardiac arrest. Joanna, adrift on the water with a child and a dog, watches a ship approach.",
+  "readings": "The SFE entry calls Passage 'Willis's most important later novel': the doomed Titanic of its heroine's visions becomes 'a living/dying emblem' of the road everyone takes toward death. Gary K. Wolfe (Locus) sees Willis trying to 'lift the veil on what actually happens inside a dying mind', grappling with death as Doomsday Book did, and satirizing hospital bureaucracy, afterlife gurus and grief self-help books. Jonathan Strahan praises its 'clear-eyed humor' and finds it treats death and the afterlife without clashing with faith while staying true to science fiction's rationalism; Laura Miller (Salon) calls its 'intellectual honesty' impeccable, and Faren Miller its 'unsentimental poignancy'. Willis wanted death and grief treated frankly, without platitudes. The novel neither consoles nor despairs: it denies the comfort of an afterlife but finds meaning in the dying mind's call for help.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie" },
+    { "label": "Wikipedia (en), \"Passage (Willis novel)\"", "url": "https://en.wikipedia.org/wiki/Passage_(Willis_novel)", "note": "Plot and reception, citing Wolfe, Faren Miller and Strahan (Locus), Laura Miller (Salon), Horton (SF Site), Robinson (A.V. Club) and Walton (Tor.com)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ConnieWillis_Passage.jpg",
+    "edition": "Bantam Spectra, New York, 2001, hardcover (cover by Royce M. Becker, per SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), taken from an AbeBooks listing; the file page describes it as the Bantam 2001 first hardcover edition, which replaced a later paperback cover in 2007, and the infobox caption reads 'Cover of first edition (hardcover)'. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Lincoln's Dreams (Connie Willis, 1987)",
+      "corpusId": "lincolns-dreams",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Passage] shares focus and structure with Lincoln's Dreams",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Willis, Connie\"", "url": "https://sf-encyclopedia.com/entry/willis_connie", "note": "SFE adds that both books turn on women's 'involuntary but convulsive' dreamlike journeys into the past, though what happens in each differs sharply. The type is approximate: the source states a shared focus and structure, not borrowing. Lincoln's Dreams is excluded from the corpus." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia. Wikipedia and the Connie Willis article date the Nebula nomination 2001 (the award year named); sfadb gives 2002, the year of presentation, used here. sfadb gives no category for the Clarke and Campbell Memorial awards; both are single-category novel awards. The Seiun nomination (2003) is for the Japanese translation."
+}

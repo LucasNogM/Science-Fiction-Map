@@ -1,0 +1,63 @@
+{
+  "id": "nightfall",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science-Fiction, September 1941 (vol. 28 no. 1), edited by John W. Campbell, who had suggested the idea and bought the story that April; at over 13,000 words it was Asimov's longest story to date and earned his first cover credit. Its first book appearance was the anthology Adventures in Time and Space (Random House, 1946), and it later headed Asimov's collection Nightfall and Other Stories (Doubleday, 1969).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Lagash is lit by six suns, so true darkness is known only in caves, and its people dread it. At a university observatory a sceptical journalist joins scientists who predict that civilization is about to fall. Archaeologists have found that cultures on Lagash were destroyed by fire roughly every two thousand years, and a doomsday sect's scriptures tell of the world entering a great cave where 'Stars' appear and drive men mad. Gravitational studies show an unseen moon that will eclipse the only sun in the sky, bringing a night of more than half a day every 2,049 years; experiments suggest that even brief darkness can cause lasting madness. The scientists conclude that past civilizations were burned by people frantic for light, and they prepare a shelter where a few hundred sane people can preserve knowledge and break the cycle. As the eclipse comes, the sect's followers turn on the observatory. What no one foresaw is the sky: Lagash's astronomers believed the universe a few light-years across, and darkness reveals more than 30,000 stars. The sight of so vast a cosmos breaks every mind, scientists included, and the glow of fires rises on the horizon as the long night returns.",
+  "readings": "The SFE calls it 'probably the single most famous US sf story of all time', voted in polls including SFWA's 'the best sf short story of all time'. It traces the idea to Campbell, who set Emerson's line 'If the stars should appear one night in a thousand years, how men would believe and adore' against his own view that men would go mad; the catastrophe lies less in darkness than in 'what the darkness reveals: thousands upon thousands of suddenly and overwhelmingly visible stars', and the psychology of that shock 'may explain the fact that civilization on this world is cyclical'. The SFE prizes its 'poetic intensity' and Sense of Wonder, which the 1990 novel 'fatally flattens'. Wikipedia frames it as a test of the Emerson line: reverence or madness before cosmic scale. Its attitude is fatalistic: science foresees the eclipse yet cannot save its civilization from the revelation of the universe.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, Nightfall (Asimov novelette and novel)", "url": "https://en.wikipedia.org/wiki/Nightfall_(Asimov_novelette_and_novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Adventures_in_time_and_space.jpg",
+    "edition": "Adventures in Time and Space, ed. Raymond J. Healy and J. Francis McComas, Random House, New York, 1946 (dust jacket)",
+    "isFirstEdition": false,
+    "notes": "The protocol's first choice, the cover of Astounding Science-Fiction for September 1941 (art by Hubert Rogers), is not on Commons (its 1941 category holds the May and July issues only) or in any Wikipedia infobox found; the Nightfall article's infobox shows the 1990 novel, a different work. This fallback is the story's first book appearance, a non-free English Wikipedia file (fair use, 265 x 383 px), artist unnamed; the same file serves who-goes-there. An alternative that names the story is Nightfall and Other Stories (Doubleday, 1969), English Wikipedia file 'Nightfall_and_Other_Stories_book_cover.jpg' (not checked for edition). Either would be a 'citation' cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Nature (Ralph Waldo Emerson, 1836)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "Campbell suggested 'something else might happen' … set against Ralph Waldo Emerson's remark: 'If the stars should appear one night in a thousand years, how men would believe and adore.'",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac", "note": "Excerpts returned separately and joined; Wikipedia gives the same origin (Campbell: 'I think men would go mad') and names the essay as 'Nature'. An essay, not fiction." }
+    },
+    {
+      "work": "Dawn (Dean McLaughlin, 1981)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "Dean McLaughlin's 1981 novel Dawn was written as a re-imagining of 'Nightfall'.",
+      "source": { "label": "Wikipedia, Nightfall (Asimov novelette and novel)", "url": "https://en.wikipedia.org/wiki/Nightfall_(Asimov_novelette_and_novel)", "note": "Only the phrase 'as a re-imagining of Nightfall' was returned verbatim; the rest of the sentence is reconstructed." }
+    },
+    {
+      "work": "Maureen Birnbaum After Dark (George Alec Effinger, 1989)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "later",
+      "quote": "George Alec Effinger's 1989 story 'Maureen Birnbaum After Dark' is a parody of the original short story.",
+      "source": { "label": "Wikipedia, Nightfall (Asimov novelette and novel)", "url": "https://en.wikipedia.org/wiki/Nightfall_(Asimov_novelette_and_novel)", "note": "A parody; only the phrase 'a parody of the original short story' was returned verbatim. The reviewer may prefer another type, as the list has no 'parody'." }
+    },
+    {
+      "work": "Nightfall (Isaac Asimov and Robert Silverberg, 1990)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "A 1990 novel co-written with Robert Silverberg expands it.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac", "note": "Paraphrase returned by the fetch, not a verbatim sentence; the SFE says the novel 'fatally flattens the poetic intensity and Sense of Wonder' of the story. The expansion is not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Magazine, issue and year agree in the SFE and Wikipedia (Astounding, September 1941). No award: no Retro Hugo exists for 1941 stories (no 1942 Retro Hugos were held), and sfadb lists none for the story. Its Locus all-time poll places (second among 20th-century novelettes in 2012; 1999 rank unread) and the 1968 SFWA vote for The Science Fiction Hall of Fame are reference lists, left out of awards. Asimov was born in Petrovichi, Soviet Russia (SFE: birth name Isaak Iudich Azimov), and is recorded as US, where he lived from 1923; nameOriginal is left null because he wrote under the Latin-script name."
+}

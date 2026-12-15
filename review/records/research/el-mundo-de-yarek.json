@@ -1,0 +1,26 @@
+{
+  "id": "el-mundo-de-yarek",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written for the Premio UPC, the international science-fiction novella prize of the Universitat Politècnica de Catalunya, which it won in 1993, and first published in 1994; the sources read do not name the 1994 volume. It appeared as a book of its own from Lengua de Trapo, Madrid, in 2005.",
+  "firstEdition": { "publisher": "Lengua de Trapo", "place": "Madrid", "year": 2005 },
+  "authors": [
+    { "id": "elia-barcelo", "name": "Elia Barceló", "nameOriginal": null, "born": 1957, "died": null, "country": "ES", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Premio UPC", "category": "Novella (unpublished novella, open internationally, blind jury)", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Elia Barceló", "url": "https://www.sfadb.com/Elia_Barcelo" }, "note": "Also stated by the SFE and by Spanish Wikipedia. A manuscript prize, given before publication." }
+  ],
+  "synopsis": "A xenobiologist has been tried and convicted of the extermination of the intelligent native species of a planet. As punishment he is exiled to a 'dead world', where he is to live out his sentence alone. The sources read give only this premise: they do not say who Yarek is, what the exile finds on the supposedly dead planet, whether his guilt is confirmed or overturned, or how the novella ends. The synopsis must be completed from the text or from a review such as the stardustcf.com review linked by Spanish Wikipedia.",
+  "readings": "The SFE calls El mundo de Yarek 'a celebrated story', the UPC Prize winner of one of the three most important women writing science fiction in Spanish, and files it under Xenobiology; it says nothing about the novella's attitude, praising only the 'elegant, sentimental and nostalgic' style of Barceló's work in general.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Barceló, Elia\"", "url": "https://sf-encyclopedia.com/entry/barcelo_elia" },
+    { "label": "Wikipedia (es), \"Elia Barceló\"", "url": "https://es.wikipedia.org/wiki/Elia_Barcel%C3%B3" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Synopsis incomplete: no source read gives more than the premise, so the ending, needed by the coders, is missing. First appearance: the SFE dates the work 1994 and lists only the 2005 Lengua de Trapo edition (Madrid, cover by Sean Mackaoui); Spanish Wikipedia gives '1994, Editorial Lengua de Trapo, Barcelona', apparently conflating the 1994 first publication with the later edition. The 1994 publication was presumably the UPC prize volume, but the volume, publisher and place were not found in the three pages; if it was a book of its own, firstEdition should move to 1994. There is no Spanish Wikipedia article for the work (404), so the author's article was used. Cover: no file on Wikimedia Commons (search 'Mundo de Yarek' returns nothing) and no infobox image of the book."
+}

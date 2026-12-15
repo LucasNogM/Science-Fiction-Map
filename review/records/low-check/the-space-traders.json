@@ -1,0 +1,33 @@
+{
+  "id": "the-space-traders",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1992",
+      "decision": "change",
+      "value": "1989",
+      "reason": "Adrien Katherine Wing's essay 'Space Traders for the Twenty-First Century' (2009 critical race theory symposium) footnotes two earlier, slightly different printings of the story before the 1992 chapter of Faces at the Bottom of the Well: Bell, 'Racism: A Prophecy for the Year 2000', 42 Rutgers L. Rev. (1989), and 'After We're Gone: Prudent Speculations on America in a Post-Racial Epoch', 34 St. Louis U. L.J. 393 (1989-1990); Simon Lee-Price (Zeitschrift für Fantastikforschung, 2023) states the story was 'first published in 1989', and the English Wikipedia, citing Sargent's Utopian Literature in English, gives law-journal printings in 1989 and 1990, so under the first-publication-in-any-form rule the year is 1989 and the SFE's 1992 dates only the book chapter.",
+      "sources": [
+        {
+          "label": "Adrien Katherine Wing, \"Space Traders for the Twenty-First Century\" (footnote on the earlier versions; read through search excerpts, PDF returned 403)",
+          "url": "https://lawcat.berkeley.edu/record/1122230/files/fulltext.pdf"
+        },
+        {
+          "label": "Simon Lee-Price, \"The Permanent Struggle for Racial Justice in the USA: Interpreting Derrick Bell's 'The Space Traders'\", Zeitschrift für Fantastikforschung 10.1 (2023), repository record and abstract",
+          "url": "https://bnu.repository.guildhe.ac.uk/id/eprint/18655/"
+        },
+        {
+          "label": "Richard Delgado and Jean Stefancic, \"Derrick Bell's Chronicle of the Space Traders: Would the U.S. Sacrifice People of Color if the Price Were Right?\", 62 U. Colo. L. Rev. 321 (1991)",
+          "url": "https://scholar.law.colorado.edu/lawreview/vol62/iss2/4/"
+        },
+        {
+          "label": "Wikipedia, The Space Traders (citing Sargent, Utopian Literature in English)",
+          "url": "https://en.wikipedia.org/wiki/The_Space_Traders"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "medium",
+  "note": "The year was in doubt between the 1992 book chapter (SFE) and earlier law-journal versions. Wing's footnote and Lee-Price (2023) settle it: the story first appeared, in a slightly different form, in Bell's 'Racism: A Prophecy for the Year 2000' (Rutgers Law Review 42, 1989) and again in 'After We're Gone' (St. Louis University Law Journal 34, 1989-1990), so the year becomes 1989. The heading of the 1989 printing was not seen; if it ran as 'The Chronicle of the Space Traders', that belongs in titles.first."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "the-lost-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized as The Lost World in The Strand Magazine, London, from April to November 1912, illustrated by Harry Rountree; according to English Wikipedia, American magazines ran it from March to November 1912. Hodder and Stoughton published the book in London in October 1912, with a frontispiece photograph of the 'expedition' with Doyle made up as Challenger.",
+  "firstEdition": { "publisher": "Hodder and Stoughton", "place": "London", "year": 1912 },
+  "authors": [
+    { "id": "arthur-conan-doyle", "name": "Arthur Conan Doyle", "nameOriginal": null, "born": 1859, "died": 1930, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Edward Malone, a young reporter on the Daily Gazette, wants a dangerous assignment to win Gladys, who will only love a hero. He interviews the violent zoologist Professor Challenger, who claims, from the sketchbook of the dead American Maple White and his own journey, that prehistoric animals survive on a plateau in South America. After an uproarious public meeting, the sceptical Professor Summerlee, Malone and the hunter Lord John Roxton go with Challenger to test the claim. They cross onto the plateau by a felled tree, which a vengeful guide, Gomez, topples to strand them. They meet iguanodons, pterodactyls and carnivorous dinosaurs; ape-men capture Challenger, Summerlee and Roxton, and after Roxton escapes he and Malone rescue them. Allied with the plateau's Indians, the explorers defeat the ape-men, killing their adult males and enslaving the rest, then escape through a cave shown them by the chief's son. At a packed meeting in Queen's Hall, Challenger silences his doubters by producing a young pterodactyl, which escapes over London. Roxton shares diamonds found on the plateau; Malone learns that Gladys has married a clerk and resolves to return to Maple White Land with Roxton.",
+  "readings": "The SFE calls it 'a classic Lost-World novel', Doyle's most important contribution to the genre and perhaps its best-known single work, 'a perennially popular adventure story'; lost-world fiction offered 'enclaves of mystery in a rapidly shrinking world' and its archetypes are 'unrepentantly romantic'. The SFE also records, without comment, that the ape-men are 'decimated' and their survivors made 'mourning slaves'. The book presents them as near the 'missing link', and critics read the plateau through evolution and empire: Bradley Deane (Masculinity and the New Imperialism, 2014) places Doyle's lost-world fiction in an imperial ideal of manliness that moves from self-control toward 'gamesmanship and frank brutality'. Malone and Roxton were modelled on the Congo reformers E. D. Morel and Roger Casement, and the novel satirizes academic feuds and sensational journalism. Its attitude is exuberant and comic, enthusiastic about exploration and science, and untroubled by the violence it celebrates.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Doyle, Arthur Conan\"", "url": "https://sf-encyclopedia.com/entry/doyle_arthur_conan" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lost Worlds\"", "url": "https://sf-encyclopedia.com/entry/lost_worlds" },
+    { "label": "Wikipedia (en), \"The Lost World (Conan Doyle novel)\"", "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Conan_Doyle_novel)" },
+    { "label": "Bradley Deane, Masculinity and the New Imperialism: Rewriting Manhood in British Popular Literature, 1870-1914 (Cambridge University Press, 2014), front matter", "url": "https://assets.cambridge.org/97811070/66076/frontmatter/9781107066076_frontmatter.pdf", "note": "Read only through a search-engine summary of the book's description and of a review; the PDF itself could not be parsed. The claims about Doyle are general, not specific to this novel." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Cover_(The_Lost_World,_1912).jpg",
+    "edition": "Hodder and Stoughton, London, 1912",
+    "isFirstEdition": true,
+    "notes": "Scan from the Internet Archive copy lostworldbeingac00doylrich (University of California Libraries), whose catalogue record reads Hodder and Stoughton, London, New York, [1912]; public domain (author died 1930; published before 1931) and Public Domain Mark; 2428 x 3728 px. The Commons page does not name the publisher and says the image was 'cropped and captions removed', so whether it is the binding or a plate should be checked by eye; the IA record's undated '[1912]' and 'London, New York' also leave open whether this is the first London issue. A smaller derivative, https://commons.wikimedia.org/wiki/File:Lost_world.jpg, is used in the English Wikipedia infobox as 'Cover of the first edition of The Lost World' but is tagged US public domain only."
+  },
+  "relationLeads": [
+    {
+      "work": "Journey to the Center of the Earth (Jules Verne, 1864)",
+      "corpusId": "journey-to-the-center-of-the-earth",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...direct inspiration from earlier fictional works by Jules Verne (in particular, Journey to the Center of the Earth...",
+      "source": { "label": "Wikipedia (en), \"The Lost World (Conan Doyle novel)\"", "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Conan_Doyle_novel)", "note": "Fragment; only part of the sentence was returned verbatim." }
+    },
+    {
+      "work": "Dinosaur Summer (Greg Bear, 1998)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Greg Bear's 1998 novel Dinosaur Summer is a sequel to The Lost World, set in an alternate history 1947.",
+      "source": { "label": "Wikipedia (en), \"The Lost World (Conan Doyle novel)\"", "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Conan_Doyle_novel)" }
+    },
+    {
+      "work": "The Lost World (Michael Crichton, 1995)",
+      "corpusId": "the-lost-world-crichton",
+      "type": "homage",
+      "direction": "later",
+      "quote": "...the title of Doyle's work was reused by Michael Crichton in his 1995 novel...",
+      "source": { "label": "Wikipedia (en), \"The Lost World (Conan Doyle novel)\"", "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Conan_Doyle_novel)", "note": "Only the title is said to be reused; weak. The corpus index lists Crichton's novel as excluded." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on the Strand serial (April to November 1912) and the Hodder and Stoughton book, London, 1912 (Wikipedia: October). Wikipedia adds that the novel was serialized in unnamed American magazines from March 1912, a month before the Strand; the year is unaffected, but the first instalment may have been American. SFADB has no award records for Doyle. The SFE entry for Doyle names 'The Terror of Blue John Gap' (1910) as an earlier story with a monster from an underground world, without calling it a source; Wikipedia also mentions Percy Fawcett's expeditions and the Mount Roraima boundary dispute (Everett Bleiler) as possible real-world sources. The sequel The Poison Belt (1913) is in the corpus series professor-challenger and is not repeated as a relation."
+}

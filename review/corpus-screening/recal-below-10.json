@@ -1,0 +1,446 @@
+{
+  "batch": "recal-below-10",
+  "entries": [
+    {
+      "id": "the-world-sinks-except-japan",
+      "evidence": {
+        "awards": [{ "award": "Seiun Award", "category": "Japanese short story", "year": 1974, "result": "winner" }],
+        "lists": [],
+        "adaptations": [
+          { "medium": "film", "title": "Nihon Igai Zenbu Chinbotsu (dir. Minoru Kawasaki)", "year": 2006, "wide": false },
+          { "medium": "audiobook", "title": "Nihon Igai Zenbu Chinbotsu", "year": 2008, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Tsutsui Yasutaka\"", "quote": "lampooned Komatsu's Nippon Chinbotsu with \"Nippon Igai Zenbu Chinbotsu\"" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Won the 1974 Seiun Award for Japanese short fiction (acclaim 2). Reach stays 1: Kawasaki Minoru's 2006 film was a small tie-in release by minor distributors, plus an audiobook; no translation found. The SFE mentions it only in passing in Tsutsui's entry and not in its Japan entry, so tradition standing stays 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Tsutsui Yasutaka\"", "url": "https://sf-encyclopedia.com/entry/tsutsui_yasutaka", "note": null },
+        { "label": "Japanese Wikipedia, \"日本以外全部沈没\"", "url": "https://ja.wikipedia.org/wiki/日本以外全部沈没", "note": "pointer for the Seiun win and the 2006 film's distributors" }
+      ],
+      "notes": "SFE entry \"Japan\" does not mention the story."
+    },
+    {
+      "id": "tokyo-blackout",
+      "evidence": {
+        "awards": [{ "award": "Nihon SF Taisho", "category": null, "year": 1985, "result": "winner" }],
+        "lists": [],
+        "adaptations": [{ "medium": "film", "title": "Shuto Shōshitsu / Tokyo Blackout (dir. Toshio Masuda, distributed by Toho)", "year": 1987, "wide": true }],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Komatsu Sakyō\"", "quote": "Komatsu would return to a similar theme with his later novel Shuto Shōshitsu" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "reach", "from": 1, "to": 2, "reason": "The 1987 film was a nationwide Toho release (its second New Year feature, ¥760 million in distributor rentals), which meets the widely-released-film rule; the novel was also the 1985 number-one fiction bestseller at Tohan and Nippan." }
+      ],
+      "justification": "Won the sixth Nihon SF Taisho (1985; acclaim 2). Reach rises to 2: Toho released Masuda Toshio's film nationwide as a 1987 New Year feature (¥760 million in rentals), and the novel topped 1985 fiction bestseller charts. No translation. The SFE treats it briefly in Komatsu's entry, absent from its Japan entry: tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Komatsu Sakyō\"", "url": "https://sf-encyclopedia.com/entry/komatsu_sakyo", "note": null },
+        { "label": "Japanese Wikipedia, \"首都消失\"", "url": "https://ja.wikipedia.org/wiki/首都消失", "note": "pointer for bestseller rankings and the film's Toho distribution and rentals; the article is tagged as under-sourced" }
+      ],
+      "notes": "Reach 2 rests on a domestic-only film release; a reviewer may judge a national Toho release short of 'widely released'."
+    },
+    {
+      "id": "paprika",
+      "evidence": {
+        "awards": [],
+        "lists": [{ "list": "Gollancz SF Masterworks", "rank": null }],
+        "adaptations": [
+          { "medium": "animated film", "title": "Paprika (dir. Satoshi Kon)", "year": 2006, "wide": true },
+          { "medium": "manga", "title": "Paprika (Reiji Hagiwara)", "year": 2003, "wide": false },
+          { "medium": "manga", "title": "Paprika (Eri Sakai)", "year": 2007, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "No award found. A new translation by Helen O'Horan joins Gollancz SF Masterworks (October 2026): one canonical list, acclaim 1. Satoshi Kon's internationally released film (2006) gives reach 2; English translation by Andrew Driver (Alma, 2009). The SFE names only the film in Tsutsui's entry and omits it from its Japan entry: tradition standing 1.",
+      "sources": [
+        { "label": "Gollancz store, \"Paprika\" (SF Masterworks)", "url": "https://store.gollancz.co.uk/products/paprika", "note": "publication date 8 October 2026, given as an estimate" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Tsutsui Yasutaka\"", "url": "https://sf-encyclopedia.com/entry/tsutsui_yasutaka", "note": null },
+        { "label": "Wikipedia, \"Paprika (novel)\"", "url": "https://en.wikipedia.org/wiki/Paprika_(novel)", "note": "pointer for adaptations and the Masterworks edition" }
+      ],
+      "notes": "Only the English translation was confirmed; other translations likely exist but were not verified. The 2022 live-action series was announced, not released."
+    },
+    {
+      "id": "gamotei-jiken",
+      "evidence": {
+        "awards": [
+          { "award": "Nihon SF Taisho", "category": null, "year": 1997, "result": "winner" },
+          { "award": "Naoki Prize", "category": null, "year": 1997, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [
+          { "medium": "television drama (NHK Hi-Vision)", "title": "Gamōtei Jiken", "year": 1998, "wide": false },
+          { "medium": "radio drama (NHK-FM, 10 episodes)", "title": "Gamōtei Jiken", "year": 1999, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Won the 18th Nihon SF Taisho (1997, shared with Neon Genesis Evangelion; a shared award counts in full): acclaim 2; a 116th Naoki Prize finalist place adds nothing further. Reach 1: a single Hi-Vision TV drama (1998, rebroadcast on NHK General) and an NHK-FM radio serial (1999); no translation confirmed. Absent from the SFE's Japan entry: tradition standing 1.",
+      "sources": [
+        { "label": "Japanese Wikipedia, \"蒲生邸事件\"", "url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E7%94%9F%E9%82%B8%E4%BA%8B%E4%BB%B6", "note": "pointer for awards and adaptations" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Japan\"", "url": "https://sf-encyclopedia.com/entry/japan", "note": "does not mention Miyabe or the novel" }
+      ],
+      "notes": "The SFE has no author entry for Miyabe Miyuki (URL miyabe_miyuki returns 404)."
+    },
+    {
+      "id": "all-you-need-is-kill",
+      "evidence": {
+        "awards": [{ "award": "Seiun Award", "category": "Japanese long-form", "year": 2005, "result": "finalist" }],
+        "lists": [],
+        "adaptations": [
+          { "medium": "film", "title": "Edge of Tomorrow (dir. Doug Liman)", "year": 2014, "wide": true },
+          { "medium": "manga", "title": "All You Need Is Kill (Takeshi Obata, Ryōsuke Takeuchi)", "year": 2014, "wide": false },
+          { "medium": "animated film", "title": "All You Need Is Kill (Studio 4°C)", "year": 2025, "wide": true }
+        ],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Japan\"", "quote": "whose All You Need Is Kill (2004) was translated in 2009, several years ahead of its adaptation into a Tom Cruise vehicle" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "A 36th Seiun Award finalist without a win: acclaim 1. The Hollywood film Edge of Tomorrow (2014), Obata's manga and the Studio 4°C anime film give reach 2; English by Haikasoru (2009). The SFE Japan entry names it only in passing as an early translation before its Tom Cruise adaptation: tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Japan\"", "url": "https://sf-encyclopedia.com/entry/japan", "note": null },
+        { "label": "Wikipedia, \"All You Need Is Kill\"", "url": "https://en.wikipedia.org/wiki/All_You_Need_Is_Kill", "note": "pointer for the Seiun nomination and adaptations" }
+      ],
+      "notes": "Only the English translation was confirmed; other translations were not checked. The SFE author entry \"Sakurazaka Hiroshi\" calls it only 'his early success', not a standing phrase."
+    },
+    {
+      "id": "orbital-cloud",
+      "evidence": {
+        "awards": [
+          { "award": "Nihon SF Taisho", "category": null, "year": 2015, "result": "winner" },
+          { "award": "Seiun Award", "category": "Japanese long-form", "year": 2015, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Fujii Taiyō\"", "quote": "Orbital Cloud won a Seiun Award as best Japanese novel." },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Won the 35th Nihon SF Taisho (shared) and the 46th Seiun Award in the same season: one piece of evidence, acclaim 2; topping SF ga Yomitai is an annual list, not a canonical one. One translation (English, Haikasoru 2017), no adaptation: reach 1. The SFE describes it in Fujii's entry without a standing phrase: tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Fujii Taiyō\"", "url": "https://sf-encyclopedia.com/entry/fujii_taiyo", "note": null },
+        { "label": "Japanese Wikipedia, \"藤井太洋\"", "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E5%A4%AA%E6%B4%8B", "note": "pointer for the two wins and the SF ga Yomitai ranking" },
+        { "label": "Japanese Wikipedia, \"星雲賞\"", "url": "https://ja.wikipedia.org/wiki/星雲賞", "note": "2015 Japanese long-form winner" }
+      ],
+      "notes": "Not mentioned in the SFE entry \"Japan\"."
+    },
+    {
+      "id": "game-no-okoku",
+      "evidence": {
+        "awards": [
+          { "award": "Nihon SF Taisho", "category": null, "year": 2018, "result": "winner" },
+          { "award": "Yamamoto Shūgorō Prize", "category": null, "year": 2018, "result": "winner" },
+          { "award": "Yoshikawa Eiji Prize for New Writers", "category": null, "year": 2018, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Won the 38th Nihon SF Taisho (shared with Tobi's Jisei no Yume): acclaim 2. The Yamamoto Shūgorō Prize, a literary prize outside list A, counts 1; second place in SF ga Yomitai is an annual list. No translation or adaptation found: reach 1, notable in its own market. No history or encyclopedia of Japanese sf discusses it: tradition standing 1.",
+      "sources": [
+        { "label": "Japanese Wikipedia, \"小川哲\"", "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B7%9D%E5%93%B2", "note": "pointer for awards and rankings" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Japan\"", "url": "https://sf-encyclopedia.com/entry/japan", "note": "does not mention Ogawa Satoshi" }
+      ],
+      "notes": "Yamamoto Shūgorō Prize: Japanese literary prize not in list A, counted 1."
+    },
+    {
+      "id": "ideal-village",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": { "source": "Sunyoung Park, Science Fiction in Korea (USC Scalar survey), \"Colonial Modernity and Science Fiction\"", "quote": "As early as in 1921, Chŏng Yŏn'gyu published Utopia (Isangch'on; 1921), which depicts a future Korea in 2023 as a communist utopia" },
+        "first": { "claim": "first Korean sf work", "source": "Mo Heejune (2019 study); the SFE entry \"Korea\" lists it only among early home-grown examples under proto-sf", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award, finalist place or canonical list exists for it; scholarly attention alone counts only toward a 3 for pre-award works, and here it is not constant." },
+        { "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The SFE does not call it the first Korean sf: it places it among early home-grown examples in a proto-sf paragraph. The 'first' rests on Mo Heejune's argument, so it is qualified." },
+        { "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "Sunyoung Park's scholarly survey discusses it beyond a passing mention (plot, Bellamy as model, colonial ban) as a representative colonial-era work, and Mo Heejune devotes pages to it." }
+      ],
+      "justification": "No award or list: acclaim 0. The SFE Korea entry names it among early home-grown examples ('featured futuristic Technology such as electric cars') without calling it first, and Mo Heejune's 'first' is an argument: historical role 1. Sunyoung Park's survey discusses its 2023 communist utopia, Bellamy model and colonial ban at length: tradition standing 2. Untranslated: reach 0.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Korea\"", "url": "https://sf-encyclopedia.com/entry/korea", "note": null },
+        { "label": "Sunyoung Park, Science Fiction in Korea, \"Colonial Modernity and Science Fiction\"", "url": "https://scalar.usc.edu/works/science-fiction-in-korea-between-history-genre-and-politics-/colonial-modernity-and-science-fiction", "note": "cites Mo, pp. 263-270" },
+        { "label": "Wikipedia, \"Korean science fiction\"", "url": "https://en.wikipedia.org/wiki/Korean_science_fiction", "note": "pointer only" }
+      ],
+      "notes": "Park's survey calls the work 'Utopia' (Isangch'on)."
+    },
+    {
+      "id": "tower",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 3,
+        "traditionSource": { "source": "SFE, entry \"South Korea\"", "quote": "the English release of Bae Myung-hoon's Tower (2009; trans 2021), the first Korean sf novel to appear in English, bringing its interconnected speculative tales from a towering skyscraper-state to the Anglophone world" },
+        "first": { "claim": "first Korean sf novel to appear in English", "source": "SFE, entry \"South Korea\"", "contested": false }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 2, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award win, finalist place or canonical list was found for Tower (LTI Korea ties no award to it; it predates the Korean SF Award)." },
+        { "dimension": "historicalRole", "from": 1, "to": 2, "reason": "The SFE states without qualification that it is 'the first Korean sf novel to appear in English', a first of a market; scored like Readymade Bodhisattva's first English anthology." }
+      ],
+      "justification": "No award or canonical list: acclaim 0. English (Honford Star, 2021), Italian and Japanese translations: reach 1. The SFE South Korea entry calls it 'the first Korean sf novel to appear in English', an undisputed first of a market (historical role 2), and describes its 'interconnected speculative tales from a towering skyscraper-state' (tradition standing 2). LTI Korea calls it Bae's breakthrough.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": null },
+        { "label": "LTI Korea Digital Library, writer \"Bae Myung-hoon\"", "url": "https://library.ltikorea.or.kr/writer/201189", "note": "lists the English edition; no award tied to Tower" }
+      ],
+      "notes": "Historical role 2 counts a first in the English translation market; a reviewer may hold that such a first is weaker than a first of the tradition itself. The Italian and Japanese editions are carried over from the earlier screening, not re-verified."
+    },
+    {
+      "id": "the-seven-executioners",
+      "evidence": {
+        "awards": [{ "award": "Korean SF Award", "category": "long-form grand prize", "year": 2014, "result": "winner" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 0,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 0, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Won the long-form grand prize of the first Korean SF Award (2014), a list A national award: acclaim 2. Untranslated and unadapted: reach 0. The SFE South Korea entry names Kim Bo-young but not this novel, and no other history discusses it: tradition standing 1.",
+      "sources": [
+        { "label": "Korean Wikipedia, \"SF어워드\"", "url": "https://ko.wikipedia.org/wiki/SF어워드", "note": "pointer for the 2014 long-form winner; the table does not mark the grand prize explicitly" },
+        { "label": "Kyobo Book Centre, author page \"김보영\"", "url": "https://store.kyobobook.co.kr/person/detail/1001212401", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": "names Kim Bo-young, not this novel" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "how-alike-are-we",
+      "evidence": {
+        "awards": [{ "award": "Korean SF Award", "category": "mid-length and short fiction grand prize", "year": 2018, "result": "winner" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Won the mid-length and short fiction grand prize of the fifth Korean SF Award (2018): acclaim 2. Reach 1: reprinted as the title story of Kim's 2020 Arzak collection and in the award's hall-of-fame anthology, with no translation confirmed. The SFE South Korea entry does not name the story: tradition standing 1.",
+      "sources": [
+        { "label": "Korean Wikipedia, \"SF어워드\"", "url": "https://ko.wikipedia.org/wiki/SF어워드", "note": "2018 mid/short grand prize" },
+        { "label": "Kyobo Book Centre, author page \"김보영\"", "url": "https://store.kyobobook.co.kr/person/detail/1001212401", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": "does not name the story" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "readymade-bodhisattva",
+      "evidence": {
+        "awards": [{ "award": "Locus Award", "category": "anthology", "year": 2020, "result": "nominee" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"South Korea\"", "quote": "A turning point came with Kaya Press's Readymade Bodhisattva (anth 2019), the first English-language Anthology of Korean speculative fiction" },
+        "first": { "claim": "first English-language anthology of Korean speculative fiction", "source": "SFE, entry \"South Korea\"", "contested": false }
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 2, "representativeness": 1, "innovation": 0, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "The SFE country entry gives it a full sentence and calls it 'A turning point' for Korean sf, the first English-language anthology: discussion as an important work, beyond a passing mention." }
+      ],
+      "justification": "The SFE South Korea entry: 'A turning point came with Kaya Press's Readymade Bodhisattva (anth 2019), the first English-language Anthology of Korean speculative fiction': an undisputed first of a market (historical role 2) and discussion as an important work (tradition standing 2). A Locus poll nomination, placement unverified: acclaim 1. English-only, reviewed by Locus and Publishers Weekly: reach 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": null },
+        { "label": "Author Wars, \"Sunyoung Park\"", "url": "https://authorwars.com/authors/sunyoung-park.html", "note": "Locus poll nomination, adapted from ISFDB data; not on the sfadb 2020 Locus page" },
+        { "label": "Publishers Weekly, \"Readymade Bodhisattva\"", "url": "https://publishersweekly.com/9781885030573", "note": null }
+      ],
+      "notes": "'Turning point' is close to 'landmark', which would make tradition standing 3; kept at 2 because the turning point concerns the tradition's Anglophone reception, not its own development. Acclaim 1 rests on an unverified Locus poll nomination; without it acclaim would be 0."
+    },
+    {
+      "id": "counterweight",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 3,
+        "traditionSource": { "source": "SFE, entry \"South Korea\"", "quote": "retools Cyberpunk tropes to interrogate posthuman subjectivity and social control ... became the second Korean sf novel released in English ... marking Korean sf's arrival in mainstream sf literary channels" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award win, finalist place or canonical list found (sfadb has no record; no Korean SF Award nomination found); reviews in the New York Times and Washington Post are not acclaim under the table." }
+      ],
+      "justification": "The SFE South Korea entry discusses it at length: it 'retools Cyberpunk tropes to interrogate posthuman subjectivity' and, as the second Korean sf novel in English (Pantheon), marks 'Korean sf's arrival in mainstream sf literary channels': tradition standing 2. No award or list: acclaim 0. English, Turkish and Brazilian Portuguese editions: reach 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": null },
+        { "label": "LTI Korea Digital Library, original work \"평형추\"", "url": "https://library.ltikorea.or.kr/originalworks/410018", "note": "English, Turkish and Portuguese editions shown; header counts five editions" },
+        { "label": "Wikipedia, \"Counterweight (novel)\"", "url": "https://en.wikipedia.org/wiki/Counterweight_(novel)", "note": "pointer for reviews; no awards listed" }
+      ],
+      "notes": "LTI Korea counts five translated editions but shows three languages; if two more languages exist, reach would be 2."
+    },
+    {
+      "id": "on-the-origin-of-species-and-other-stories",
+      "evidence": {
+        "awards": [{ "award": "National Book Award", "category": "translated literature", "year": 2021, "result": "longlist" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"South Korea\"", "quote": "Kim Bo-young's short stories were translated in two volumes: On the Origin of Species and Other Stories" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE names the collection once, alongside I'm Waiting for You, with a shared thematic gloss; it has no SFE author entry and no history discusses the collection as an important work." }
+      ],
+      "justification": "Longlisted for the 2021 National Book Award for Translated Literature, with no finalist place or win: acclaim 1. An English-only collection (Kaya Press, 2021): reach 1. The SFE South Korea entry names it in one sentence beside I'm Waiting for You, glossing both as tales that 'explore artificial life': a passing mention, tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"South Korea\"", "url": "https://sf-encyclopedia.com/entry/south_korea", "note": null },
+        { "label": "Big Sky Library, \"Kim Bo-young\"", "url": "https://www.bigskylibrary.net/authors/kim-bo-young.html", "note": "pointer for the National Book Award longlist" }
+      ],
+      "notes": "Acclaim 1 treats a National Book Award longlist place as nomination-level; read strictly as short of a finalist place, acclaim would be 0."
+    },
+    {
+      "id": "a-plan-for-escape",
+      "evidence": {
+        "awards": [{ "award": "Prix du Meilleur Livre Étranger", "category": "novel", "year": 1979, "result": "winner" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 3,
+        "traditionSource": { "source": "SFE, entry \"Bioy Casares, Adolfo\"", "quote": "Plan de evasión (1945; trans Suzanne Jill Levine as A Plan for Escape 1975) had close thematic links with the earlier novel" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [],
+      "justification": "Its French translation won the 1979 Prix du Meilleur Livre Étranger (novel), a list A literary prize: acclaim 2. English (Levine, Dutton 1975), French and Portuguese translations, no adaptation: reach 1. The SFE treats it in one sentence of Bioy's entry, as thematically linked to The Invention of Morel, and its Argentina entry omits it: tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Bioy Casares, Adolfo\"", "url": "https://sf-encyclopedia.com/entry/bioy_casares_adolfo", "note": null },
+        { "label": "French Wikipedia, \"Prix du Meilleur Livre étranger\"", "url": "https://fr.wikipedia.org/wiki/Prix_du_Meilleur_Livre_%C3%A9tranger", "note": "pointer for the 1979 win" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Argentina\"", "url": "https://sf-encyclopedia.com/entry/argentina", "note": "names Bioy only for The Invention of Morel" }
+      ],
+      "notes": "Portuguese edition carried over from the earlier screening; Italian and German editions may exist but were not verified."
+    },
+    {
+      "id": "los-altisimos",
+      "evidence": {
+        "awards": [{ "award": "Premio Alerce (Sociedad de Escritores de Chile)", "category": null, "year": 1959, "result": "winner" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Correa, Hugo\"", "quote": "considered by many writers, critics and fans a key novel in Latin America's sf history" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 3 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 3, "reason": "The SFE author entry, which now counts when it states standing, calls it 'a key novel in Latin America's sf history' and 'Correa's most widely-known and praised work': one of the most important works of the tradition." }
+      ],
+      "justification": "The SFE calls it 'Correa's most widely-known and praised work', 'considered by many writers, critics and fans a key novel in Latin America's sf history': tradition standing 3. Its only award, the Chilean Premio Alerce (1959), counts 1. The SFE reads its success as emblematic of rising international interest in Spanish-language sf (historical role 1). Reach 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Correa, Hugo\"", "url": "https://sf-encyclopedia.com/entry/correa_hugo", "note": null },
+        { "label": "Spanish Wikipedia, \"Hugo Correa\"", "url": "https://es.wikipedia.org/wiki/Hugo_Correa", "note": "pointer for the Premio Alerce; says Correa's works reached five languages without naming which" }
+      ],
+      "notes": "Premio Alerce: Chilean writers' society prize, not in list A, counted 1. Tradition standing 3 rests on a phrase hedged as the view of 'many writers, critics and fans'."
+    },
+    {
+      "id": "la-nueva-prehistoria",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Colombia\"", "quote": "perhaps more significant was the publication by René Rebetez of La nueva prehistoria y otros cuentos ... the first work in Colombian literary history wholly dedicated to fantasy and sf" },
+        "first": { "claim": "first work in Colombian literary history wholly dedicated to fantasy and sf", "source": "SFE, entry \"Colombia\"", "contested": false }
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 2, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award, finalist place or canonical list exists for the collection." },
+        { "dimension": "reach", "from": 0, "to": 1, "reason": "The SFE's Rebetez entry records Damon Knight's English translation of the title story in a 1989 anthology: one translation, so there is some evidence of reach." },
+        { "dimension": "traditionStanding", "from": 1, "to": 2, "reason": "The SFE Colombia entry singles it out as 'perhaps more significant' than the works around it and as the first Colombian book wholly of fantasy and sf: discussion as an important work, beyond a passing mention." }
+      ],
+      "justification": "The SFE Colombia entry calls it 'the first work in Colombian literary history wholly dedicated to fantasy and sf', undisputed (historical role 2), and 'perhaps more significant' than its contemporaries (tradition standing 2; 'father of Colombian sf' refers to Rebetez). No award or list: acclaim 0. Little circulated, but Damon Knight translated the title story (1989): reach 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Colombia\"", "url": "https://sf-encyclopedia.com/entry/colombia", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Rebetez, René\"", "url": "https://sf-encyclopedia.com/entry/rebetez_rene", "note": "records Damon Knight's 1989 translation of the title story; no standing phrase for the collection" },
+        { "label": "Spanish Wikipedia, \"René Rebetez\"", "url": "https://es.wikipedia.org/wiki/Ren%C3%A9_Rebetez", "note": "pointer only" }
+      ],
+      "notes": "A 'first' framed as 'wholly dedicated to fantasy and sf' is a narrow first; the SFE does not call the book founding or a landmark, so tradition standing stops at 2."
+    },
+    {
+      "id": "diary-of-the-war-of-the-pig",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [{ "medium": "film", "title": "La guerra del cerdo (dir. Leopoldo Torre Nilsson)", "year": 1975, "wide": true }],
+        "translations": 3,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 0, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 1, "to": 0, "reason": "No award, finalist place or canonical list found for the novel (sfadb has no record; Spanish Wikipedia lists only career honours for Bioy)." }
+      ],
+      "justification": "No award or list for the novel: acclaim 0. Leopoldo Torre Nilsson's theatrical feature La guerra del cerdo (1975) keeps reach at 2; English (McGraw-Hill, 1972), Russian and Portuguese translations confirmed. The SFE lists it only in Bioy's bibliography and its Argentina entry names Bioy only for Morel: tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Bioy Casares, Adolfo\"", "url": "https://sf-encyclopedia.com/entry/bioy_casares_adolfo", "note": "bibliography entry only" },
+        { "label": "Spanish Wikipedia, \"Diario de la guerra del cerdo\"", "url": "https://es.wikipedia.org/wiki/Diario_de_la_guerra_del_cerdo", "note": "pointer for the film" },
+        { "label": "BookBrainz, \"Дневник войны со свиньями\"", "url": "https://bookbrainz.org/work/4cb8cb24-d536-4725-8dd7-e6ac69e7a4f9", "note": "Russian translation by Yevgenia Lysenko" }
+      ],
+      "notes": "Reach 2 assumes Torre Nilsson's film had a national commercial release in Argentina; its release scale was not documented. With three confirmed translations and no wide film, reach would be 1."
+    },
+    {
+      "id": "trafalgar",
+      "evidence": {
+        "awards": [{ "award": "Locus Award", "category": "collection", "year": 2014, "result": "nominee (24th place)" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Argentina\"", "quote": "The highlight of this decade is the work of Gorodischer, in particular the collection of stories Casta Luna Electrónica (coll 1977) and the novel Trafalgar (1979)." },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "The SFE Argentina entry: 'The highlight of this decade is the work of Gorodischer, in particular ... the novel Trafalgar (1979)'; her author entry calls Medrano 'her well-known character': tradition standing 2. A 2014 Locus poll placing (24th, collection), no win: acclaim 1. English translation (Gladhart, Small Beer 2013), one story in Horton's Year's Best: reach 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Argentina\"", "url": "https://sf-encyclopedia.com/entry/argentina", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Gorodischer, Angélica\"", "url": "https://sf-encyclopedia.com/entry/gorodischer_angelica", "note": null },
+        { "label": "Science Fiction Awards Database, \"Angélica Gorodischer\"", "url": "https://www.sfadb.com/Angelica_Gorodischer", "note": "Locus poll 2014, 24th in collection" }
+      ],
+      "notes": "Acclaim 1 counts a low Locus poll placing that sfadb records as a nomination; it is below the published finalist cut, so a strict reading gives 0. Only the English translation was found."
+    },
+    {
+      "id": "spiral-rojas",
+      "evidence": {
+        "awards": [{ "award": "Premio David (UNEAC)", "category": "science fiction", "year": 1980, "result": "winner" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Rojas, Agustín de\"", "quote": "the most important literary workshop in Havana was called Espiral, after his first novel" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE's standing phrases concern Rojas ('one of the most relevant sf Cuban authors') and El año 200 ('his best achieved novel'), not Espiral; the Cuba entry only names it as his David winner." }
+      ],
+      "justification": "Won the 1980 Premio David, a prize for unpublished work by emerging writers: acclaim 1. English translation (Restless Books, 2020): reach 1. The SFE names it as Rojas's debut and David winner; its standing phrases go to the author and to El año 200. Havana's leading 1990s sf workshop took its name, which supports influence 1, not a higher standing.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Rojas, Agustín de\"", "url": "https://sf-encyclopedia.com/entry/rojas_agustin_de", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Cuba\"", "url": "https://sf-encyclopedia.com/entry/cuba", "note": null },
+        { "label": "Spanish Wikipedia, \"Agustín de Rojas\"", "url": "https://es.wikipedia.org/wiki/Agust%C3%ADn_de_Rojas", "note": "pointer only" }
+      ],
+      "notes": "Premio David counted 1 as a prize judged on unpublished manuscripts."
+    }
+  ]
+}

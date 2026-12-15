@@ -1,0 +1,193 @@
+{
+  "coder": "ctx-47 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-scarlet-plague",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Pandemic develops rather than originates: Shelley's The Last Man came first, but London adds the reversion of survivors to tribal savagery and the cyclical view of history the SFE stresses. Memory carries Granser's failed effort to pass on the old world's knowledge to ridiculing grandsons; inequality-class at 1 for the Board of Magnates and the class inversion among survivors. Horizon -1, not -2: civilization is expected to rise again, but only to repeat the same cycle."
+    },
+    {
+      "id": "the-warlord-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Third Barsoom volume: the planetary-romance setting is used as established in the first two, with the north-polar Okar added; extraordinary-invention is the magnetic tower that wrecks invading fleets, a plot device. Race-racism at 1 for the colour-coded Martian races the SFE flags as racist. Horizon +1 rather than +2 for a triumphant ending (Dejah Thoris recovered, Carter proclaimed Warlord) that is adventure closure, not a claim about the world."
+    },
+    {
+      "id": "the-comet",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Subverts: the last-man-and-woman convention of the comet catastrophe (a new Adam and Eve) is raised and then undone when the colour line returns with the survivors; develops is the alternative reading. Society -1: the order shown is the contemporary US with its colour line and lynch threat, unjust but not an invented dystopia. Novum -1 rather than -2: the comet kills a city yet is the only thing that briefly lifts racial hierarchy, so the story presents it as horror and revelation at once."
+    },
+    {
+      "id": "the-master-mind-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Brain transplantation between bodies is coded mind-uploading (technological body swap; the SFE cross-refers to Identity Transfer) rather than biological-alteration's organ transplants, since the point is a self moved into another body; it develops the idea into a trade selling young bodies to the rich old. Religion-faith at 1 rests on Wikipedia's uncited remark on the book's satire of religious fundamentalists. Horizon +1: Valla Dia's restoration and marriage are given, though the sources do not detail the climax."
+    },
+    {
+      "id": "a-fighting-man-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "extraordinary-invention", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Extraordinary-invention is the means of making fliers invisible, the work of the mad scientist Phor Tak, which the sources say drives the plot; invisibility was a convention by 1930. Inequality-class at 1 for the rank that makes Sanoma Tora spurn Hadron and the slave Tavia who outshines her. Horizon +1 on the romantic resolution the sources give (Tavia wins his regard and proves a princess), though the climax and the fates of Sanoma Tora, Phor Tak and Jahar are not given."
+    },
+    {
+      "id": "when-worlds-collide",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops: cosmic-collision ends of the world predate it, but it joins the destruction of Earth to the rocket ark that carries a chosen few to a new world, the form Flash Gordon took up. Space-colonization is left out because settling Bronson Beta is the sequel's subject; this novel ends at the landing. Religion-faith at 1 for the Noah's Ark frame the SFE reads in it; horizon +1, since Earth is lost but the ark lands on a habitable world."
+    },
+    {
+      "id": "sidewise-in-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "alternate-history", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Modes follow the SFE: 'a very early Parallel Worlds tale' (develops), 'possibly the earliest example in the genre of the Alternate History' (originates), with Gale and Moskowitz on its priority and the Sidewise Award named for it; both codes because the crossings bring in fragments of divergent histories. Heroism-leadership at 1 for Minott's wish to rule a primitive timeline against Blake's leadership home. Horizon 0: the swaps end and the students return, a restoration rather than a hopeful turn."
+    },
+    {
+      "id": "it-cant-happen-here",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops the near-future dreadful-warning dystopia into an account of fascism reached through an American election and popular apathy, as the SFE reads it. Heroism-leadership for the demagogue Windrip and the followers who carry him to power, nation-nationalism for the title's American exceptionalism under attack. Horizon -1: Windrip's regime fractures into coups and civil war, and Jessup works on underground, a faint hope ('a Doremus Jessup can never die')."
+    },
+    {
+      "id": "anthem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops rather than conventional: the collectivist dystopia follows We, but the abolition of the word 'I' turns it into an erasure of the self through language, which is why identity is central with freedom-control. Post-collapse for the SFE's Post-Holocaust frame, a backdrop of regression in which electricity must be rediscovered (hence technology-progress). Horizon +1 rather than +2: the ending is exultant, but only the couple has escaped and the collective still stands."
+    },
+    {
+      "id": "the-legion-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The research file lacks the ending; it was taken from John C. Wright's review (scifiwright.com, 2020): Lanning places the magnet for John Barr, Jonbar prevails and Gyronchi becomes impossible, Lanning is revived in Jonbar with a Lethonee who is one with Sorainya, and many legionaries die, a 'bittersweet' ending, hence horizon +1 (0 if the reviewer keeps to the research file). Develops, not originates: one of the earliest time operas, coining the Jonbar hinge, with parallel-worlds for the two probable futures that both send envoys into the present; society 0 because utopian Jonbar and tyrannical Gyronchi are set against each other rather than one being the world shown."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "after-london",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book, After London; or, Wild England, by Cassell and Company, London, in 1885, in two parts, \"The Relapse into Barbarism\" and \"Wild England\"; no earlier serialization is recorded. The draft was probably longer and condensed at the publisher's request.",
+  "firstEdition": { "publisher": "Cassell and Company", "place": "London", "year": 1885 },
+  "authors": [
+    { "id": "richard-jefferies", "name": "Richard Jefferies", "nameOriginal": null, "born": 1848, "died": 1887, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Part One, a future historian's chronicle, tells how, after an unexplained catastrophe emptied England, the fields went back to forest, domestic animals turned wild, a great inland lake spread across the centre of the country and London sank into a poisonous black swamp; the survivors live in a quasi-medieval society of quarrelling lords, serfs and slaves, beset by Bushmen and gypsies. Part Two follows Felix Aquila, a bookish and slighted younger son of a baron, in love with Aurora Thyma but without prospects. He builds a canoe and sails across the Lake to make his fortune. At King Isembard's siege camp he is beaten, made a groom, arrested for criticizing the king's tactics, and driven out when he offers a stone-throwing engine. Sailing east, he blunders into the toxic marshes on the site of London, finds gold and a diamond bracelet among the ruins, and barely escapes. Wrecked on a southern shore, he is taken in by a tribe of shepherds, defeats a gypsy raid, wins their reverence and is made Leader of their confederacy, building forts for them. Unable to send word to Aurora, he sets off alone westward through the forest to fetch her; the novel ends at dusk with him still moving rapidly west.",
+  "readings": "The SFE calls it 'an important example of Victorian sf', a Ruined Earth tale whose pastoral is 'less nostalgic than assertive', pressing the view that 'the industrial nineteenth century has had a deadly effect on civilization', and 'an extremely early narratization of the gap between remembered present and lived-in future'. Darko Suvin calls it 'a near masterpiece of Victorian SF'. Oliver Lindner reads it as 'a thorough shattering of the Victorian beliefs in progress and technology'; Caroline Sumpter traces Machiavelli's influence and its doubt about 'the very notion of progress'; Mark Frost proposes 'anti-pastoral fiction'; Adrian Tait notes that it stops short of a warning, while Kübra Baysal reads it as an early ecological warning. Contemporaries admired Part One and were baffled by the inconclusive ending. The attitude is pessimistic about industrial civilization, unsentimental about nature, and only faintly hopeful in Felix's private quest.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Jefferies, Richard\"", "url": "https://sf-encyclopedia.com/entry/jefferies_richard" },
+    { "label": "Wikipedia (en), \"After London\"", "url": "https://en.wikipedia.org/wiki/After_London", "note": "Publication, reception (Thomas, Besant, Leavis, Suvin, Dirda, Frost) and analysis (Lindner, Sumpter, Plotz, Tait, Baysal); influence on Hudson, Morris and Shiel." },
+    { "label": "Project Gutenberg, After London; or, Wild England (ebook 13944)", "url": "https://www.gutenberg.org/ebooks/13944", "note": "Full text, read for the plot of Part Two and the last sentence." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Title_page_of_After_London.png",
+    "edition": "Cassell and Company, London, dated 1886 on the file page (probably a reissue of the 1885 first edition)",
+    "isFirstEdition": false,
+    "notes": "Commons title page from a HathiTrust scan (uc1.$b372446), public domain; the file page dates it 1886 and names no publisher, so it is likely a later Cassell printing rather than the 1885 first edition; the reviewer could check the HathiTrust record. The English Wikipedia infobox uses 'File:1905 cover after london.jpg', a cover of a 1905 edition. No image of the 1885 first edition was found."
+  },
+  "relationLeads": [
+    {
+      "work": "A Crystal Age (W. H. Hudson, 1887)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "its influence can be seen in W H Hudson's A Crystal Age (1887)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Jefferies, Richard\"", "url": "https://sf-encyclopedia.com/entry/jefferies_richard", "note": "Quoted from a summary of the entry; the English Wikipedia also lists A Crystal Age among the utopian romances on which After London 'has been influential'." }
+    },
+    {
+      "work": "News from Nowhere (William Morris, 1890)",
+      "corpusId": "news-from-nowhere",
+      "type": "influence",
+      "direction": "later",
+      "quote": "has been influential on a number of works, including utopian romances such as William Henry Hudson's 'A Crystal Age,' and the better known William Morris's News from Nowhere (1890)",
+      "source": { "label": "Wikipedia (en), \"After London\"", "url": "https://en.wikipedia.org/wiki/After_London", "note": "The sentence is reconstructed from fragments returned by the fetch tool; check the exact wording. The SFE only places Jefferies' pastoral 'in line with authors like William Morris', without claiming influence." }
+    },
+    {
+      "work": "The Purple Cloud (M. P. Shiel, 1901)",
+      "corpusId": "the-purple-cloud",
+      "type": "influence",
+      "direction": "later",
+      "quote": "In writing The Purple Cloud, Shiel drew heavily on another fine novel, Richard Jefferies' After London.",
+      "source": { "label": "Wikipedia (en), \"After London\"", "url": "https://en.wikipedia.org/wiki/After_London", "note": "Quoting John Sutherland's introduction to the Penguin Classics edition of The Purple Cloud (2012)." }
+    },
+    {
+      "work": "The Turning Wheel (Paul Creswick, 1928)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "many tales written in the aftermath of World War One [...] Paul Creswick's The Turning Wheel (1928)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Jefferies, Richard\"", "url": "https://sf-encyclopedia.com/entry/jefferies_richard", "note": "The SFE says After London's influence appears in these post-1918 tales; it adds John Collier's Tom's A-Cold (1933) as 'a more evocative example of Jefferies's landscape-based focus'." }
+    },
+    {
+      "work": "Tom's A-Cold (John Collier, 1933)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "a more evocative example of Jefferies's landscape-based focus",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Jefferies, Richard\"", "url": "https://sf-encyclopedia.com/entry/jefferies_richard", "note": "Also published as Full Circle: A Tale (1933)." }
+    },
+    {
+      "work": "The Rise of Maximin (Richard Jefferies, n.d.)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "a model for the vast inland sea",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Jefferies, Richard\"", "url": "https://sf-encyclopedia.com/entry/jefferies_richard", "note": "The SFE says the freshwater sea of Jefferies' own earlier unfinished romance The Rise of Maximin is the model for the Lake of After London; its date was not taken." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1885, author, title, Cassell and novel length agree in the SFE and the English Wikipedia (and the Gutenberg text). The SFE suggests the subtitle may have been meant as 'After London or Old England'. No English title differs from the main title, so titles.en was not checked. The SFE gives birth at Coate near Swindon, 6 November 1848, and death at Goring-by-Sea, 14 August 1887. Michael Dirda compares the London chapters to the end of Wells's The Time Machine, a comparison rather than a stated relation, not recorded. Several quotes come through a fetch tool that summarizes; the reviewer should check exact wording."
+}

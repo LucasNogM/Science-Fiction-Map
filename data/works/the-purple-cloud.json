@@ -1,0 +1,132 @@
+{
+  "id": "the-purple-cloud",
+  "titles": {
+    "main": "The Purple Cloud",
+    "es": "La nube púrpura"
+  },
+  "authors": [
+    "m-p-shiel"
+  ],
+  "year": 1901,
+  "format": "novel",
+  "language": "en",
+  "country": "GB",
+  "traditions": [
+    "anglophone"
+  ],
+  "subgenres": [
+    {
+      "id": "apocalyptic",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: The Purple Cloud",
+        "url": "https://en.wikipedia.org/wiki/The_Purple_Cloud",
+        "note": "\"an apocalyptic 'last man' novel\"; also named in the SFE Disaster theme entry"
+      }
+    }
+  ],
+  "venue": "magazine",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 1,
+    "reach": 2,
+    "historicalRole": 1,
+    "representativeness": 2,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "SFE calls it an epic Last Man scientific romance, generally conceded to be Shiel's best novel and an important early example of fiction addressing the planet as a whole. Praised by Wells and Lovecraft, loosely filmed as The World, the Flesh and the Devil (1959), and translated into Spanish (Seix Barral) and Italian (Adelphi).",
+      "es": "La SFE la llama un épico scientific romance sobre el último hombre, que suele reconocerse como la mejor novela de Shiel y como un importante ejemplo temprano de ficción que aborda el planeta en su conjunto. Elogiada por Wells y Lovecraft, adaptada libremente al cine como El mundo, la carne y el diablo (1959) y traducida al español (Seix Barral) y al italiano (Adelphi).",
+      "esFrom": "89aa56ec",
+      "pt": "A SFE o chama de um scientific romance épico do Último Homem, em geral reconhecido como o melhor romance de Shiel e um importante exemplo inicial de ficção que trata do planeta como um todo. Elogiado por Wells e Lovecraft, adaptado livremente para o cinema como The World, the Flesh and the Devil (1959) e traduzido para o espanhol (Seix Barral) e o italiano (Adelphi).",
+      "ptFrom": "89aa56ec"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Shiel, M P\"",
+        "url": "https://sf-encyclopedia.com/entry/shiel_m_p",
+        "note": "Serial in The Royal Magazine, January to June 1901; Chatto and Windus book 1901; revised 1929; 1959 film."
+      },
+      {
+        "label": "Wikipedia, \"The Purple Cloud\" (pointer)",
+        "url": "https://en.wikipedia.org/wiki/The_Purple_Cloud",
+        "note": "Praise by Wells and Lovecraft."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "natural-catastrophe",
+      "mode": "develops",
+      "description": {
+        "en": "A purple cloud smelling of peach sweeps the earth and kills every person and animal while Adam Jeffson is away at the North Pole.",
+        "es": "Una nube púrpura con olor a melocotón barre la tierra y mata a todas las personas y todos los animales mientras Adam Jeffson se encuentra en el Polo Norte.",
+        "esFrom": "cb5b79e1",
+        "pt": "Uma nuvem púrpura com cheiro de pêssego varre a Terra e mata todas as pessoas e todos os animais enquanto Adam Jeffson está longe, no Polo Norte.",
+        "ptFrom": "cb5b79e1"
+      }
+    },
+    {
+      "code": "post-collapse",
+      "mode": "develops",
+      "description": {
+        "en": "Returning to a depopulated world, Jeffson wanders it alone for years, burning London, Paris and San Francisco and spending seventeen years on a golden palace on Imbros, until he finds in Constantinople a young woman who survived underground.",
+        "es": "De regreso en un mundo despoblado, Jeffson lo recorre solo durante años, incendia Londres, París y San Francisco y dedica diecisiete años a un palacio de oro en Imbros, hasta que encuentra en Constantinopla a una joven que sobrevivió bajo tierra.",
+        "esFrom": "7768cdfb",
+        "pt": "De volta a um mundo despovoado, Jeffson o percorre sozinho durante anos, incendiando Londres, Paris e São Francisco e dedicando dezessete anos a um palácio dourado em Imbros, até encontrar em Constantinopla uma jovem que sobreviveu debaixo da terra.",
+        "ptFrom": "7768cdfb"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "human-nature",
+      "weight": 3
+    },
+    {
+      "code": "alienation",
+      "weight": 2
+    },
+    {
+      "code": "love-desire",
+      "weight": 2
+    },
+    {
+      "code": "evolution-transcendence",
+      "weight": 2
+    },
+    {
+      "code": "family-reproduction",
+      "weight": 1
+    },
+    {
+      "code": "religion-faith",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": -2,
+    "horizon": 1,
+    "ambivalent": false,
+    "note": {
+      "en": "The world of the polar race before the cloud is ordinary (0). The cloud is a catastrophe that kills everyone but the two survivors (-2); the ending is hopeful, the pair expecting to become the progenitors of future humanity, at the cost of a dead world (+1).",
+      "es": "El mundo de la carrera al Polo, antes de la nube, es corriente (0). La nube es una catástrofe que mata a todos salvo a los dos supervivientes (-2); el final es esperanzado, pues la pareja espera convertirse en progenitora de la humanidad futura, al precio de un mundo muerto (+1).",
+      "esFrom": "b6dd7bc7",
+      "pt": "O mundo da corrida ao polo, antes da nuvem, é comum (0). A nuvem é uma catástrofe que mata todos, exceto os dois sobreviventes (-2); o final é esperançoso, com os dois esperando tornar-se os progenitores da humanidade futura, ao custo de um mundo morto (+1).",
+      "ptFrom": "b6dd7bc7"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt"
+    ],
+    "note": "Identity agrees between Wikipedia and the batch's SFE note. No cover or title page of the 1901 Chatto & Windus edition is on Wikimedia Commons (search returned only a 1949 Famous Fantastic Mysteries cover). The Wikipedia infobox image, https://en.wikipedia.org/wiki/File:Purplecloudpage.jpg, is J. J. Cameron's title illustration, apparently from the Royal Magazine serial, with no source given (tagged PD-US, not for Commons): not the first book edition, so it is not proposed. Shiel was born on Montserrat (British Leeward Islands) and worked in England; country GB. Wikipedia's Shiel article says the novel was the third of a loosely linked series of 'notebook' novels; the corpus records no series. Wikipedia also says Stephen King named it an influence on The Stand (relation leads are not collected for light records). Too early for any award."
+  }
+}

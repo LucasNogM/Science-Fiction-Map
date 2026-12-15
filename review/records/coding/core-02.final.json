@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "looking-backward",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "time-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "labor-automation",
+          "weight": 2
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1
+        },
+        {
+          "code": "technology-progress",
+          "weight": 1
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 2,
+        "novum": 2,
+        "horizon": 2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept gender-sexuality (A, C); dropped love-desire (B)"
+    }
+  ]
+}

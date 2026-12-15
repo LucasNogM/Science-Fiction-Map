@@ -1,0 +1,62 @@
+{
+  "id": "a-fire-upon-the-deep",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover by Tor Books, New York, in April 1992, under the title A Fire Upon the Deep (working title Among the Tines), with a cover by Boris Vallejo.",
+  "firstEdition": { "publisher": "Tor Books", "place": "New York", "year": 1992 },
+  "authors": [
+    { "id": "vernor-vinge", "name": "Vernor Vinge", "nameOriginal": null, "born": 1944, "died": 2024, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Vernor Vinge", "url": "https://www.sfadb.com/Vernor_Vinge" }, "note": "Tie with Connie Willis, Doomsday Book." },
+    { "award": "Nebula Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Vernor Vinge", "url": "https://www.sfadb.com/Vernor_Vinge" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Vernor Vinge", "url": "https://www.sfadb.com/Vernor_Vinge" }, "note": "Third place; sfadb gives no category." },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1993, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Vernor Vinge", "url": "https://www.sfadb.com/Vernor_Vinge" }, "note": "4th place in the reader poll." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Vernor Vinge", "url": "https://www.sfadb.com/Vernor_Vinge" } }
+  ],
+  "synopsis": "The galaxy is divided into Zones of Thought: near the core, minds and machines are slow and faster-than-light travel is impossible; in the outer Beyond and the Transcend, superhuman intelligences thrive. A human expedition from the Straumli Realm, probing an ancient archive at the edge of the Transcend, wakes a malignant superintelligence, the Blight. One ship escapes carrying children in cold sleep and lands on a remote medieval world near the Bottom of the Beyond, home of the Tines, doglike creatures whose packs form single minds. The parents are killed and the children, Johanna and Jefri, are split between the rival Tine realms of Woodcarver and the cruel Flenserists. At the Relay archive, the librarian Ravna Bergsndot, the skroderider traders Blueshell and Greenstalk and Pham Nuwen, a man rebuilt by a Power called Old One, set out to rescue them, since the ship may hold a countermeasure against the Blight. The Blight destroys Relay and Old One, and fleets pursue the rescuers across the Beyond. On Tines' World the humans and Woodcarver defeat the Flenserists; Blueshell dies; Pham triggers the countermeasure, which kills the Blight by pushing the Slow Zone outward thousands of light-years, destroying countless civilizations. Pham dies, and the survivors are stranded deep in the Slow Zone.",
+  "readings": "The SFE entry reads the novel as a space opera built on an idea, the galaxy's concentric Zones of Thought, in which humanity barely registers beside godlike Powers, and calls it 'cunningly crafted, deftly told, and bracingly chill in its ultimate implications'; its galactic Net playfully echoes the Usenet of the early 1990s. Jo Walton (Tor.com, 2009) stresses its density of ideas, any one of which 'would have kept an ordinary writer going for years'. Amy Harlib (Strange Horizons, 2001) sees in it Vinge's aim of entertainment with 'serious, challenging ideas', from transcendent minds whose concerns grow incomprehensible to lesser ones to the Tines' group selves, and finds its ending of 'bittersweet satisfaction'. The outlook is cold rather than despairing: superintelligence is the great threat, the rescue a costly hope.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vinge, Vernor\"", "url": "https://sf-encyclopedia.com/entry/vinge_vernor" },
+    { "label": "Wikipedia (en), \"A Fire Upon the Deep\"", "url": "https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep", "note": "Plot, publication, working title; cites Jo Walton, Tor.com, 2009." },
+    { "label": "Amy Harlib, \"Vernor Vinge's A Fire Upon the Deep and A Deepness in the Sky\", Strange Horizons, 9 July 2001", "url": "https://strangehorizons.com/non-fiction/reviews/vernor-vinges-a-fire-upon-the-deep-and-a-deepness-in-the-sky/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:A_Fire_Upon_the_Deep.bookcover.jpg",
+    "edition": "Tor Books, New York, 1992 (hardcover; cover art by Boris Vallejo)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the 'Tor Books first edition hardcover', taken from an AbeBooks image. License: citation. No file found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Blabber (Vernor Vinge, 1988)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Vinge first used the concepts of 'Zones of Thought' in a 1988 novella The Blabber, which occurs after Fire.",
+      "source": { "label": "Wikipedia (en), \"A Fire Upon the Deep\"", "url": "https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep", "note": "SFE adds that the Tines were first introduced in \"The Blabber\" (in Threats ... and Other Promises, 1988)." }
+    },
+    {
+      "work": "A Deepness in the Sky (Vernor Vinge, 1999)",
+      "corpusId": "a-deepness-in-the-sky",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "It has a loose prequel, A Deepness in the Sky, from 1999, and a direct sequel, The Children of the Sky, from 2012.",
+      "source": { "label": "Wikipedia (en), \"A Fire Upon the Deep\"", "url": "https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep" }
+    },
+    {
+      "work": "The Children of the Sky (Vernor Vinge, 2011)",
+      "corpusId": "the-children-of-the-sky",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "It has a loose prequel, A Deepness in the Sky, from 1999, and a direct sequel, The Children of the Sky, from 2012.",
+      "source": { "label": "Wikipedia (en), \"A Fire Upon the Deep\"", "url": "https://en.wikipedia.org/wiki/A_Fire_Upon_the_Deep", "note": "The same article's Related works section dates the sequel October 2011, as SFE does; the corpus index lists it as excluded." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, publisher and format agree in SFE and Wikipedia (Tor, New York, 1992). titles.en not checked separately: the main title is English. The Campbell Memorial third place is recorded as finalist. Wikipedia's lead dates The Children of the Sky 2012, its Related works section and SFE 2011."
+}

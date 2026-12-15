@@ -1,0 +1,86 @@
+{
+  "coder": "ctx-double-6 adjudicator",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "distress",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the Theory of Everything read through the anthropic principle (the Keystone); the anarchist island Stateless, grown from engineered organisms that flout biotech patents, is SFE's 'quasi-Utopia', hence society +1 rather than 0. Horizon +1: Stateless is sunk and Mosala dies, but the ending makes all minds together the Keystone. Gender (new genders, the asex Akili) is a visible strand the research file omits, kept at 1."
+    },
+    {
+      "id": "ready-player-one",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The OASIS is a metaverse entered knowingly, in the line of Snow Crash: conventional. Society -1, not -2: the depleted 2045 world is backdrop, not the subject. The work celebrates the OASIS and its 1980s nostalgia (critics split on that celebration), with only the closing turn from escapism as a caveat; horizon +1 rather than +2 because the world's crisis is left unsolved."
+    },
+    {
+      "id": "the-mountain-in-the-sea",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "consciousness", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Octopuses are an Earth-native intelligence, so terrestrial-intelligence, not alien-contact, though SFE calls it a First Contact novel. The sources (SFE, Metaphorosis, one search) do not give the ending beyond a saddened realisation that humans are poor at contact, so horizon stays 0. Novum 0 rather than +1: the octopuses are a wonder, but the AI-run fishing ships and the corporate race make the artificial minds a mixed element."
+    },
+    {
+      "id": "market-forces",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than satirizes: the road duels are close to satire, but the corporate order is played straight as an extrapolation of neoliberal capitalism (SFE). Colonialism-empire for Conflict Investment, which buys wars and coups abroad for a share of GDP. Horizon -2: Chris kills his friend, refuses the UN way out and is made partner, so the system wins whole."
+    }
+  ]
+}

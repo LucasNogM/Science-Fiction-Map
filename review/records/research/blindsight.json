@@ -1,0 +1,39 @@
+{
+  "id": "blindsight",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel, Blindsight, by Tor Books, New York, on 3 October 2006, with a cover by Thomas Pringle; Watts also released the text under a Creative Commons licence on his website.",
+  "firstEdition": { "publisher": "Tor", "place": "New York", "year": 2006 },
+  "authors": [
+    { "id": "peter-watts", "name": "Peter Watts", "nameOriginal": null, "born": 1958, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" } },
+    { "award": "Locus Award", "category": "SF novel", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" }, "note": "3rd place in the reader poll." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" }, "note": "3rd place." },
+    { "award": "Aurora Award", "category": "Long-form work in English", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" } },
+    { "award": "Sunburst Award", "category": "Novel", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" }, "note": "sfadb gives no category and lists it as a nomination." },
+    { "award": "SF Site Readers Poll", "category": "SF/fantasy book", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" }, "note": "4th place in a reader poll without a shortlist; kept under the places 1 to 5 rule." },
+    { "award": "Xatafi-Cyberdark", "category": "Foreign book", "year": 2010, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" }, "note": "For the Spanish translation." },
+    { "award": "Seiun Award", "category": "Translated long form", "year": 2014, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Peter Watts", "url": "https://www.sfadb.com/Peter_Watts" }, "note": "For the Japanese translation (Tokyo Sogensha)." }
+  ],
+  "synopsis": "In 2082 thousands of alien probes, the 'Fireflies', survey the Earth and burn up. The AI-run ship Theseus carries five transhuman specialists to the signal's source in the Oort cloud: among them the nominal commander Jukka Sarasti, a resurrected vampire, and the narrator Siri Keeton, left 'profoundly autistic' by brain surgery, who observes the others for Earth. They find Rorschach, a vast object that speaks human languages without understanding them, and inside it the Scramblers, intelligent but without consciousness. The AI turns out to have been steering Sarasti. When open war breaks out, Theseus destroys Rorschach with its antimatter and itself with it, sending Siri alone on a decades-long journey home with the findings.",
+  "readings": "The SFE reads it as a first contact whose aliens owe their speed and efficiency to having no consciousness: self-awareness appears as a costly, contagious 'noise', rare in the universe and hazardous to other minds, so that humanity's 'comeuppance looms'. It calls the book 'perhaps Watts's most impressive single work', of 'bleak intensity'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Watts, Peter\"", "url": "https://sf-encyclopedia.com/entry/watts_peter" },
+    { "label": "Wikipedia (en), Blindsight (Watts novel)", "url": "https://en.wikipedia.org/wiki/Blindsight_(Watts_novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Blindsight_(book_cover).jpg",
+    "edition": "Tor, New York, 2006",
+    "isFirstEdition": true,
+    "notes": "Fair-use file in the English Wikipedia infobox, which describes the Tor hardcover (ISBN 978-0-7653-1218-1) with cover art by Thomas Pringle; the SFE credits Pringle for the 2006 Tor hardcover, so the image very likely shows the first edition. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in the SFE (New York: Tor, 2006, hardcover) and the English Wikipedia (Tor, 3 October 2006, 384 pages). The Wikipedia infobox gives the country as Canada, the author's country; the book was first published in New York, so the corpus value US stands. The synopsis rests on the Wikipedia plot summary, which stops at Siri's launch home; the SFE adds that the aliens' final message is 'Shut up' and, discussing Echopraxia, that the narrative may itself be an alien fabrication. The Sunburst category and the inclusion of the SF Site Readers Poll (4th place) are worth a reviewer's check."
+}

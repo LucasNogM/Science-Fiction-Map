@@ -1,0 +1,46 @@
+{
+  "id": "hijos-de-la-eternidad",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1990",
+      "decision": "keep",
+      "value": "1990",
+      "reason": "The Library of Congress record (LCCN 90871413), read through Open Library's MARC import, describes the first edition as 'Hijos de la eternidad', Juan Miguel Aguilera y Javier Redal, Barcelona, Ultramar, 1990, 391 pp., series 'Grandes éxitos bolsillo' B-162 / 'Ciencia ficción' 90, agreeing with the SFE; Lecturalia's and the Spanish Wikipedia's 1989 are weaker sources and no 1989 printing was found.",
+      "sources": [
+        {
+          "label": "Open Library edition for ISBN 84-7386-552-9, from the Library of Congress MARC record LCCN 90871413 (Barcelona: Ultramar, 1990, 391 pp.)",
+          "url": "https://openlibrary.org/isbn/8473865529"
+        },
+        {
+          "label": "Lecturalia, 'Hijos de la eternidad' (Ultramar, 1989; the value rejected)",
+          "url": "https://www.lecturalia.com/libro/639/hijos-de-la-eternidad"
+        },
+        {
+          "label": "Wikipedia (es), 'Javier Redal' (lists the novel as Ultramar, 1989; the value rejected)",
+          "url": "https://es.wikipedia.org/wiki/Javier_Redal"
+        }
+      ]
+    },
+    {
+      "field": "author:javier-redal.died",
+      "corpus": "2006",
+      "decision": "change",
+      "value": "2016",
+      "reason": "No source read gives 2006, while the Spanish Wikipedia ('Falleció en Valencia, el 13 de noviembre de 2016', marked citation needed) and Wikidata (Q39040789, death 13 November 2016, with an external reference retrieved 9 October 2017) both give 2016, which is also what the record's own note reports, so the corpus 2006 looks like a transcription slip; the SFE entry on Redal, which would confirm it, returned HTTP 429.",
+      "sources": [
+        {
+          "label": "Wikipedia (es), 'Javier Redal'",
+          "url": "https://es.wikipedia.org/wiki/Javier_Redal"
+        },
+        {
+          "label": "Wikidata, Q39040789 'Javier Redal' (born 25 October 1952, died 13 November 2016; BNE ID XX867872)",
+          "url": "https://www.wikidata.org/wiki/Q39040789"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "medium",
+  "note": "The year was in doubt between 1990 (SFE, corpus) and 1989 (Lecturalia, Spanish Wikipedia); the Library of Congress record LCCN 90871413 catalogues the first edition as Barcelona, Ultramar, 1990, 391 pages, in 'Grandes éxitos bolsillo' (B-162), so 1990 stands. Its ISBN is 84-7386-552-9: the 84-7386-552-4 carried by the record fails the ISBN-10 check digit. The corpus death year 2006 for Javier Redal is contradicted by every source read, which give 13 November 2016, and is changed to 2016, though that rests on the Spanish Wikipedia and Wikidata rather than an obituary or authority record, the SFE entry being unreachable (HTTP 429)."
+}

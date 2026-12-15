@@ -1,0 +1,35 @@
+{
+  "id": "man-plus",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in The Magazine of Fantasy and Science Fiction, April to June 1976, and published in hardcover by Random House, New York, in 1976 (215 pages; jacket by Paul Gamarello).",
+  "firstEdition": { "publisher": "Random House", "place": "New York", "year": 1976 },
+  "authors": [
+    { "id": "frederik-pohl", "name": "Frederik Pohl", "nameOriginal": null, "born": 1919, "died": 2013, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1977, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Frederik Pohl", "url": "https://www.sfadb.com/Frederik_Pohl" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1977, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Frederik Pohl", "url": "https://www.sfadb.com/Frederik_Pohl" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 1977, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Frederik Pohl", "url": "https://www.sfadb.com/Frederik_Pohl" }, "note": "Second place." },
+    { "award": "Locus Award", "category": "Novel", "year": 1977, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Frederik Pohl", "url": "https://www.sfadb.com/Frederik_Pohl" }, "note": "Third place in the reader poll." }
+  ],
+  "synopsis": "In a near future where the Cold War threatens to turn hot, the United States stakes humanity's survival on colonizing Mars. Its Man Plus programme sets out to rebuild a human being as a cyborg able to live there unprotected. The first candidate dies because his brain was not adapted to process his new senses, and Roger Torraway takes his place; as his body is replaced by an artificial one he grows detached, unable to feel through it. Only on Mars does the body feel natural, and there he is cut off from Earth and other people, while other nations start similar projects. The narrators prove to be Earth's networked computers, which steered events to secure their own survival, and which at the end find their projections distorted by something they cannot identify.",
+  "readings": "The SFE entry calls Man Plus 'an effectively cynical novel about the adaptation of a man for life on Mars', filing it under Cyborgs and Pantropy. Its attitude is cynical rather than celebratory about remaking the human body for survival.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Pohl, Frederik\"", "url": "https://sf-encyclopedia.com/entry/pohl_frederik" },
+    { "label": "Wikipedia (en), \"Man Plus\"", "url": "https://en.wikipedia.org/wiki/Man_Plus", "note": "Plot and ending; reviews by Gerald Jonas (New York Times), Spider Robinson and C. Ben Ostrander." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ManPlus(1stEd).jpg",
+    "edition": "Random House, New York, 1976, hardcover (jacket by Paul Gamarello)",
+    "isFirstEdition": true,
+    "notes": "Non-free file in the English Wikipedia infobox, captioned 'Cover of first edition (hardcover)'; SFE also credits the jacket to Paul Gamarello. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, serialization, publisher and format agree in SFE ('New York: Random House, 1976 [first appeared April-June 1976 F&SF]'), sfadb and Wikipedia. Wikipedia dates the Nebula 1976 (the award year); the record uses the presentation year, 1977, as sfadb does. Series: SFE tags the novel 'Mars' and calls it 'the first volume of the Mars sequence' (sequel Mars Plus, 1994, with Thomas T. Thomas), while the corpus has series null. SFE: Frederik George Pohl Jr, born 26 November 1919, New York; died 2 September 2013, Chicago."
+}

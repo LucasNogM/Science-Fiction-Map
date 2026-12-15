@@ -1,0 +1,111 @@
+{
+  "coder": "ctx-double-3 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-tragedy-of-man",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Lucifer's dream frames the future scenes: the phalanstery, the flight into space and the dying Earth. Horizon +1 follows the reading of 'strive on, and have faith' as hope beyond hope, which Wikipedia judges closer to Madách's intent; the cynical reading would give 0. Novum is between -1 and -2, since every future scene ends in failure, so I chose the more conservative -1."
+    },
+    {
+      "id": "insatiability",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "The sources give the collective ending (the Chinese conquest, with East and West fused into a 'faceless misery') but not what becomes of Genezyp or Kocmołuchowicz. Horizon -2 rests on that ending and on Witkacy's catastrophism. future-war codes the Sino-Mongol conquest, a yellow-peril convention."
+    },
+    {
+      "id": "atlas",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Novum: no code covers the future retrospect, in which a present-day place is seen as the vanished past of a later age and reconstructed from its remains (Atlas's future archive of Victoria). I used artifacts-megastructures ('relics of lost civilizations') as the nearest code. That code could add 'the present seen as the ruins of a later age' to its inclusions, or a code for future history and archaeology could be created."
+      ],
+      "notes": "The book has no narrative ending beyond the failed reconstruction, so the horizon stays at 0. Society is 0 because the SFE reads the colonial city as a deadpan lampoon, not as an oppressive order."
+    },
+    {
+      "id": "the-carpet-makers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "subverts" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society -2 follows Clute's 'cosmos run as a prison', and subverts follows his reading that the novel rewrites space opera. Horizon 0: the Empire has fallen, but the book ends on the revelation that 100,000 years of labour served a petty revenge, and the sources do not say what becomes of the carpet makers."
+    },
+    {
+      "id": "irina-the-vampire-cosmonaut",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "alternate-history", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The record covers all seven volumes, but the sources give only the first arc (volumes 1-2, through the anime), which ends hopefully. They do not give the ending of volume 7 (the Moon landing), so the horizon stays at 0. Vampires are a biological race studied for their ecology, so I coded them as terrestrial-intelligence."
+    }
+  ]
+}

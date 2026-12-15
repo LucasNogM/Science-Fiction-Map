@@ -1,0 +1,191 @@
+{
+  "coder": "rel-14 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "hominids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code clearly fits another human species (Neanderthals) that prevailed on a parallel Earth: terrestrial-intelligence includes 'a non-human people sharing the planet with humans' and biological-alteration includes 'the divergent evolution of humanity', but neither says whether a surviving sister species of Homo sapiens belongs to it. Clarify which code covers other hominid species, here or in a parallel world; coded only through parallel-worlds and alternative-society, with evolution-transcendence as a question."
+      ],
+      "notes": "social-engineering is for the Neanderthals' implanted alibi archives (total recording of every life) and their eugenic punishment that sterilizes the convict's kin, both central to Adikor's trial. Society coded +1 for the Neanderthal world, which the SFE says is 'generally presented as the more attractive' while 'it has its problems too'; horizon +1 rather than +2 because the open gateway ends the book on hope still untested."
+    },
+    {
+      "id": "ilium",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "deep-time", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No novum code for posthumanity as such: humans technologically transformed into godlike beings (here the posthuman 'gods' of Olympos, with quantum teleportation and nanotech bodies). Coded biological-alteration ('enhancement', 'the divergent evolution of humanity'); cyborgs-body-modification ('radically rebuilt by technology') is an equally near neighbour. Either add a posthuman code or say in biological-alteration which of the two takes technologically transcended humans."
+      ],
+      "notes": "biological-alteration codes the posthuman gods (the SFE's reading; Adam Roberts finds it 'not clear' in this volume); robots-androids the moravecs; deep-time the Eloi-like far-future Earth, conventional because it borrows The Time Machine's template. The brane holes and the Trojan Earth's place in another universe are made explicit in Olympos, so parallel-worlds was left out. Gate 1: the gods' powers read as magic, but every one is rationalized (quantum teleportation, nanotech), so in rather than science-fantasy. Horizon 0: the volume stops mid-story, with war on Olympos begun and the voynix turning on the humans."
+    },
+    {
+      "id": "never-let-me-go",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "art-culture", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "alternative-society is coded subverts because the dystopia withholds its conventions: no visible regime, no revolt, victims who accept their fate in a world 'hard to tell from our own' (SFE); develops is the alternative. Novum -1 rather than -2: the novel is elegiac rather than alarmed about cloning itself ('genetic science isn't what the book is about', Menand), its horror lying in the society's use of the clones. The alternate post-war history is background, so alternate-history was not coded."
+    },
+    {
+      "id": "catching-fire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Both nova are conventional because this sequel takes up Panem and the televised Games as its first volume set them; social-engineering is for the Games and staged spectacle as instruments of control, which here begin to backfire. Horizon between -1 and 0: the book ends on a cliffhanger, District 12 destroyed and Peeta captured but the rebellion begun; coded 0 as the more conservative value."
+    },
+    {
+      "id": "the-martian",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode between develops and conventional: the near-future Mars mission is an established idea (the SFE calls the book 'old-fashioned'), but the novel works out survival on Mars problem by problem as a 'Thought Experiment'; coded develops. space-colonization not coded: Watney farms to survive, not to settle. collective-response is for NASA, the Hermes crew and the Chinese booster joining in the rescue."
+    },
+    {
+      "id": "mockingjay",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering is for the rebels' propaganda 'propos' and the Capitol's 'hijacking' of Peeta's memories. The book turns against its own revolution (Coin stages the bombing that kills Prim and proposes a last Games), which could argue for subverts on alternative-society; kept conventional. Horizon +1: the Capitol falls and Katniss rebuilds a life, but scarred ('Hope emerges from despair')."
+    },
+    {
+      "id": "ancillary-justice",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "collective-minds is for Anaander Mianaai, one human mind in thousands of linked bodies that splits into warring factions, and for the ship as one mind across many ancillaries; artificial-intelligence for the ship mind reduced to Breq. The genderless Radchaai language is carried by the question gender-sexuality, not by a separate novum. Society -1 rather than -2: the Radch is built on conquest and the making of ancillaries, but shown with civility and officers of conscience. Novum 0: the AI is the sympathetic protagonist while the ancillary practice is condemned."
+    },
+    {
+      "id": "rosewater",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alien-invasion over alien-contact because the ending reveals a slow replacement of human genetic material (the SFE: 'First Contact/Invasion', a rendering of imperialism); psi-powers for the sensitives, whose access to the xenosphere comes from the alien xenoforms. Novum between -2 and -1: the invasion is a threat, but Wormwood also heals and saves Kaaro and its motives 'remain unclear'; coded -1 as the more conservative value."
+    },
+    {
+      "id": "project-hail-mary",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "natural-catastrophe", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "survival", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "natural-catastrophe is for Astrophage, a microbe dimming the Sun ('a changing sun', 'new ice ages'). Novum +2 judges the main novum, the contact with Rocky, presented as a promise; the catastrophe itself is alarm, and its remedy shows in the horizon. Horizon +2 rather than +1: the Sun recovers and both worlds are saved, though Grace never returns home. heroism-leadership is for Grace's choice of sacrifice after being sent against his will, and Stratt's near-absolute command."
+    }
+  ]
+}

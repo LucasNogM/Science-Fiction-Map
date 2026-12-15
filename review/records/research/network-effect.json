@@ -1,0 +1,36 @@
+{
+  "id": "network-effect",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover as Network Effect by Tor.com, New York, on 5 May 2020 (the English Wikipedia's date, which names the publisher Tor Books), with a cover by Jaime Jones; the first full-length novel of the Murderbot Diaries, after four novellas.",
+  "firstEdition": { "publisher": "Tor.com", "place": "New York", "year": 2020 },
+  "authors": [
+    { "id": "martha-wells", "name": "Martha Wells", "nameOriginal": null, "born": 1964, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 2021, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Martha Wells", "url": "https://www.sfadb.com/Martha_Wells" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 2021, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Martha Wells", "url": "https://www.sfadb.com/Martha_Wells" }, "note": "Nebula for novels of 2020, presented in 2021; the English Wikipedia dates it 2020." },
+    { "award": "Locus Award", "category": "Science Fiction Novel", "year": 2021, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Martha Wells", "url": "https://www.sfadb.com/Martha_Wells" } },
+    { "award": "Dragon Award", "category": "Science Fiction Novel", "year": 2020, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Martha Wells", "url": "https://www.sfadb.com/Martha_Wells" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2022, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Martha Wells", "url": "https://www.sfadb.com/Martha_Wells" }, "note": "For the Japanese translation." }
+  ],
+  "synopsis": "Murderbot, a rogue security cyborg based at Preservation Station, guards a research trip with Dr Mensah's daughter Amena. Raiders attack and carry Murderbot and Amena through a wormhole on a ship it recognises as that of ART, its starship-AI friend, whose mind has been deleted. Murderbot defeats the grey-skinned raiders and restores ART, which had sent them after it, trusting it to beat them. ART wants its missing crew, lost on a colony contaminated by alien remnants and partly ruled by an alien hive mind. Murderbot is captured; ART fires on the colony, and a freed SecUnit and a copy of Murderbot's own code rescue it. In the end Murderbot weighs joining ART's next mission.",
+  "readings": "For the SFE, the novel 'adroitly enriches the sequence', whose light first-person narration by a sweary, self-doubting and 'strangely likable' rogue SecUnit lets grim realities such as accepted debt bondage show through; Murderbot holds most humans in low regard yet often risks its own existence to save lives.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, Martha\"", "url": "https://sf-encyclopedia.com/entry/wells_martha" },
+    { "label": "Wikipedia (en), Network Effect (novel)", "url": "https://en.wikipedia.org/wiki/Network_Effect_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Network_Effect.png",
+    "edition": "Tor.com, New York, 2020",
+    "isFirstEdition": true,
+    "notes": "Fair-use file in the English Wikipedia infobox, described as 'Cover for book by Martha Wells' with publication date 5 May 2020, taken from an NPR review; no edition or artist is named. The SFE credits the first edition's hardcover to Jaime Jones; that this is it is likely but not stated. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and publisher agree in the SFE (New York: Tor.com, 2020) and the English Wikipedia (Tor Books, 5 May 2020); the batch's Wikipedia pointer is at 'Network_Effect_(novel)', since 'Network_Effect' is the economics article. Author data from the SFE: Martha Susan Wells, born Fort Worth, Texas, 1 September 1964, a US author. Left out of the awards: the 2021 Hugo for Best Series and a 2020 Seiun translation nomination, both for The Murderbot Diaries as a series. The synopsis follows Wikipedia, which does not say what becomes of the colony; the SFE adds that a fellow SecUnit is freed of its governor module here."
+}

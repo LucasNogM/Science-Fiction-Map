@@ -1,0 +1,33 @@
+{
+  "id": "venus-plus-x",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a paperback original, Venus Plus X, by Pyramid Books, New York, in September 1960 (160 pages, cover by Victor Kalin); Sturgeon's working title was Eden Again. New Worlds serialized it from January to April 1961.",
+  "firstEdition": { "publisher": "Pyramid Books", "place": "New York", "year": 1960 },
+  "authors": [
+    { "id": "theodore-sturgeon", "name": "Theodore Sturgeon", "nameOriginal": null, "born": 1918, "died": 1985, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1961, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Theodore Sturgeon", "url": "https://www.sfadb.com/Theodore_Sturgeon" }, "note": "The award went to A Canticle for Leibowitz." },
+    { "award": "Seiun Award", "category": "Translated Long Form", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Theodore Sturgeon", "url": "https://www.sfadb.com/Theodore_Sturgeon" }, "note": "Japan's award for translated works; the nomination is for the Japanese translation." }
+  ],
+  "synopsis": "Charlie Johns wakes in Ledom, a future society whose people have both sexes' organs, no gender roles and a religion centred on children, and is told he will return to his own time once he judges it. Chapters on the suburban family of Herb Raile, with its sex roles, alternate with his. Charlie admires Ledom until he learns its people are born human and altered surgically; he denounces them, warning that mankind would destroy them. The Ledom reveal that the time travel was staged: the real Charlie died when his plane hit their shield, and his memories were put into Quesbu, an unaltered man, who may live on Ledom's edge with Soutin while fallout rains on the shield.",
+  "readings": "Wikipedia reports David Pringle's view of it as 'a notable prefiguration of 1970s feminist science fiction' and Wendy Gay Pearson's queer reading of 'a queer and optimistic future'; Helen Merrick and Brian Attebery note that Ledom's equality rests on erasing difference, a 'subtractive' androgyny. It is utopian in hope and satirical towards 1950s suburban sex roles.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sturgeon, Theodore\"", "url": "https://sf-encyclopedia.com/entry/sturgeon_theodore", "note": "Close 'to a traditional Utopia as any American genre-sf writer had approached'; Ledom's androgyny depends 'on surgery immediately after birth'; the ending 'combines didactic arguments for and against this vision of human paradise'." },
+    { "label": "Wikipedia, Venus Plus X", "url": "https://en.wikipedia.org/wiki/Venus_Plus_X", "note": "Plot with ending; contemporary reviews (Pohl, Bester) and later criticism (Pringle, Merrick, Larbalestier, Pearson, Attebery, Ketterer)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:VenusPlusX.jpg",
+    "edition": "Pyramid Books, New York, 1960",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), the infobox image captioned 'First edition cover', art by Victor Kalin per the article; the file page calls it the 1st-edition front cover. Licence would be 'citation'. A Wikimedia Commons search found no image of any edition."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publisher, date and Hugo nomination agree in the SFE, Wikipedia and sfadb; Sturgeon was born Edward Hamilton Waldo in New York City (Staten Island) on 26 February 1918 and died in Eugene, Oregon, on 8 May 1985 (SFE and Wikipedia agree). The Seiun nomination is for the Japanese edition; a reviewer may decide whether translation awards count as the work's. The serial in New Worlds (1961) follows the book, so the year stays 1960. The last sentence of the readings is the coder-facing summary of the critics Wikipedia reports, not a quotation; the SFE's own view, that the ending argues both for and against Ledom as a paradise, is a useful check on the stance."
+}

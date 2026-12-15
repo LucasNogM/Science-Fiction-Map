@@ -1,0 +1,42 @@
+{
+  "id": "beyond-apollo",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Random House, New York, in 1972, under the title Beyond Apollo (jacket by Roger Hane); Pocket Books paperback 1974.",
+  "firstEdition": { "publisher": "Random House", "place": "New York", "year": 1972 },
+  "authors": [
+    { "id": "barry-n-malzberg", "name": "Barry N. Malzberg", "nameOriginal": null, "born": 1939, "died": 2024, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Barry N. Malzberg", "url": "https://www.sfadb.com/Barry_N_Malzberg" }, "note": "The first year of the award." }
+  ],
+  "synopsis": "Harry M. Evans is the sole survivor of the disastrous first crewed expedition to Venus, a two-man flight that came home with only him aboard. Held in a psychiatric facility and questioned by the psychiatrist Forrest and other officials about the fate of the Captain, Evans keeps telling what happened, and every new version declares the last one false: the Captain went mad; malevolent Venusians drove him to his death; Evans himself killed him, in self-defence, over sexual advances or during a game the two played to probe the mission's purpose; the Captain planned to use nuclear devices, which Evans then admits he made up. Between the versions come dreams, memories of his loveless marriage and mechanical sex, cryptograms, an offbeat history of the space programme, and chapters about the novel Evans is writing about the voyage, which he says will finally 'apprehend the truth'. The truth never comes out: the 67 short chapters loop back on themselves, and the Captain may even be a projection of Evans. The book ends with a publisher's letter offering to buy Evans's account, addressed to 'the only living human being who ever went to Venus'.",
+  "readings": "The SFE places it with The Falling Astronauts and Revelations as Malzberg's 'sceptical commentaries on the Apollo programme', whose astronauts are 'archetypes of alienated contemporary humanity', 'struggling to make sense of an incomprehensible world'; its Campbell award caused controversy given its 'sarcastic and negative attitude to Space Flight'. Critics split: Joanna Russ called it 'a passionate, fine, completely realized work', Bob Shaw in Foundation 'the epitome of everything that has gone wrong with sf'. Joachim Boaz reads it as a 'metafictional labyrinth' and a 'virulent critique' of the space programme, which turns men into hypermasculine machines. The attitude is bleak and satirical: the heroic space-flight story of genre sf dissolves into madness, repression and an untellable truth.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Malzberg, Barry N\"", "url": "https://sf-encyclopedia.com/entry/malzberg_barry_n" },
+    { "label": "Wikipedia (en), \"Beyond Apollo\"", "url": "https://en.wikipedia.org/wiki/Beyond_Apollo", "note": "Plot outline and ending; reception (Russ, Ellison, Shaw); Harrison as inspiration." },
+    { "label": "Joachim Boaz, \"Book Review: Beyond Apollo, Barry N. Malzberg (1972)\", Science Fiction and Other Suspect Ruminations", "url": "https://sciencefictionruminations.com/2012/07/29/book-review-beyond-apollo-barry-n-malzberg-1972/", "note": "Detailed plot and reading; the epilogue's wording comes from a reader comment on the page." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Beyond_Apollo_(Barry_Malzberg_novel_-_cover_art).jpg",
+    "edition": "Random House, New York, 1972, hardcover (jacket by Roger Hane)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as '1st edition cover' and captioned 'First edition cover' in the infobox; reached via the redirect File:BYNDAPLLO.jpg. Roger Hane is credited by SFE ('hb/Roger Hane') and the infobox. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "I Have My Vigil (Harry Harrison, 1969)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "... 'I Have My Vigil', a 1969 short story by fellow science fiction writer Harry Harrison.",
+      "source": { "label": "Wikipedia (en), \"Beyond Apollo\"", "url": "https://en.wikipedia.org/wiki/Beyond_Apollo", "note": "The sentence, only partly quoted here, says Malzberg credits Harrison's story as the novel's inspiration." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE, Wikipedia and sfadb (Random House, 1972). The Locus 1973 novel poll placed it 16th, below the places recorded. Malzberg's death (19 December 2024, Saddle River, New Jersey) is from SFE. Wikipedia's summary says Evans has 'bizarre exchanges with the Venusians', while Boaz treats the Venusians as one more unverified version; the synopsis follows the latter."
+}

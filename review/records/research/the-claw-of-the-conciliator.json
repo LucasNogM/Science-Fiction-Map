@@ -1,0 +1,72 @@
+{
+  "id": "the-claw-of-the-conciliator",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Simon and Schuster under its Timescape Books imprint, New York, in 1981, with cover art by Don Maitz, as the second volume of The Book of the New Sun; Sidgwick & Jackson issued the UK edition. An embedded tale, 'The Tale of the Student and His Son', was printed separately in The Magazine of Fantasy & Science Fiction (October 1981), after the book.",
+  "firstEdition": { "publisher": "Simon and Schuster / Timescape Books", "place": "New York", "year": 1981 },
+  "authors": [
+    { "id": "gene-wolfe", "name": "Gene Wolfe", "nameOriginal": null, "born": 1931, "died": 2019, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1982, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" }, "note": "Wikipedia dates it as the Nebula for 1981, the year of eligibility; presented in 1982." },
+    { "award": "Locus Award", "category": "Fantasy Novel", "year": 1982, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1982, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1982, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "World Fantasy Award", "category": "Novel", "year": 1982, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Mythopoeic Award", "category": "Fantasy", "year": 1982, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1982, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Gene Wolfe", "url": "https://www.sfadb.com/Gene_Wolfe" } }
+  ],
+  "synopsis": "Severian, the exiled torturer travelling to Thrax, finds he carries the Claw of the Conciliator, a relic Agia stole. In the town of Saltus he carries out two executions, then is lured by a forged note from the dead Thecla to a grotto, where man-apes attack until the Claw's light holds them off; Agia, who wrote the note, ambushes him and he spares her. Captured by the rebel Vodalus, he eats Thecla's flesh mixed with a drug at a midnight feast, takes her memories into himself, and is sent north with a message for an agent in the House Absolute. With his companion Jonas he survives a winged creature that drains life, revives a dead soldier with the Claw and is imprisoned; escaping, he learns Jonas is a robot clothed in flesh, sees him vanish into a mirror, and meets the Autarch. Reunited with Dr Talos, Baldanders, Dorcas and Jolenta, he acts in Talos's play, which collapses when Baldanders attacks the audience. Going north with Dorcas and the failing Jolenta, he reaches a ruined stone town where witches raise the past; the book ends with Jolenta dead and the two waking dazed among the ruins.",
+  "readings": "The SFE reads The Book of the New Sun as one novel split into four volumes, in which sf and Catholicism 'breed together': Severian, who comes to know he is 'the reborn manifestation of the Conciliator' whose return brings the New Sun, blends Apollo and Christ in 'a secular rendering of the parousia', while his 'infallible Memory', enlarged in this volume when he ingests Thecla, does not stop him lying. Wikipedia's article on the series reads this volume's episodes as Christian parallels: the Claw, a thorn that draws Severian's blood, becomes a relic like the crown of thorns; his descent among the man-apes is a Harrowing of Hell and Jonas a wandering Jew. Greg Costikyan (Ares, 1981) called it 'fantasy as it should be written'. The outlook is elegiac and morally searching, a story of decay, cruelty and guilt that points toward redemption and renewal.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wolfe, Gene\"", "url": "https://sf-encyclopedia.com/entry/wolfe_gene", "note": "Publication data (Simon and Schuster/Timescape Books, New York, 1981); readings of the whole sequence." },
+    { "label": "Wikipedia (en), \"The Claw of the Conciliator\"", "url": "https://en.wikipedia.org/wiki/The_Claw_of_the_Conciliator", "note": "Plot, Costikyan's review, cover file." },
+    { "label": "Wikipedia (en), \"The Book of the New Sun\"", "url": "https://en.wikipedia.org/wiki/The_Book_of_the_New_Sun", "note": "Christian parallels and the allusion to The Time Machine." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Gene_Wolfe_Claw_first_edition.jpg",
+    "edition": "Simon and Schuster / Timescape Books, New York, 1981, hardcover, cover art by Don Maitz",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First edition' in the infobox and described by its uploader as the cover of the first edition; it names Timescape Books as publisher and Don Maitz as cover artist. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Shadow of the Torturer (Gene Wolfe, 1980)",
+      "corpusId": "the-shadow-of-the-torturer",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Preceded by: The Shadow of the Torturer",
+      "source": { "label": "Wikipedia (en), \"The Claw of the Conciliator\"", "url": "https://en.wikipedia.org/wiki/The_Claw_of_the_Conciliator", "note": "Infobox; the plot section opens 'soon after The Shadow of the Torturer', and the SFE treats the four volumes as one novel split for commercial reasons." }
+    },
+    {
+      "work": "The Sword of the Lictor (Gene Wolfe, 1982)",
+      "corpusId": "the-sword-of-the-lictor",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Followed by: The Sword of the Lictor",
+      "source": { "label": "Wikipedia (en), \"The Claw of the Conciliator\"", "url": "https://en.wikipedia.org/wiki/The_Claw_of_the_Conciliator", "note": "Infobox." }
+    },
+    {
+      "work": "The Time Machine (H. G. Wells, 1895)",
+      "corpusId": "the-time-machine",
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "the scene where Severian meets the glowing man-apes mirroring the Time Traveler's confrontation with the Morlocks",
+      "source": { "label": "Wikipedia (en), \"The Book of the New Sun\"", "url": "https://en.wikipedia.org/wiki/The_Book_of_the_New_Sun", "note": "The man-ape scene is in this volume. The article adds a contrast: Severian reaches the man-apes' humanity through the Claw, 'while in The Time Machine the Time Traveler intimidates the Morlocks with his fire'. Type could also be read as response." }
+    },
+    {
+      "work": "The Dying Earth (Jack Vance, 1950)",
+      "corpusId": "the-dying-earth",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "clearly helps shape some of the Dying Earth figurations",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wolfe, Gene\"", "url": "https://sf-encyclopedia.com/entry/wolfe_gene", "note": "Said of Jack Vance's work and The Book of the New Sun as a whole, not of this volume alone." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Simon and Schuster/Timescape Books, New York, 1981) and Wikipedia (Timescape Books, 1981). Wikipedia lists the Nebula as 'Best Novel (1981)', the eligibility year; sfadb dates all seven entries 1982. Locus 1982 is a win, so the poll-place rule does not apply. The SFE also names Borges as 'an undoubted influence' on Wolfe in general, not on this book, so it is not recorded as a lead."
+}

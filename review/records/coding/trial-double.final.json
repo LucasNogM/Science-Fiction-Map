@@ -1,0 +1,104 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "kallocain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept family-reproduction (A, B); dropped resistance-revolution (A); dropped war-violence (B); dropped alienation (C)"
+    },
+    {
+      "id": "dune-messiah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "psi-powers",
+          "mode": "develops"
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "conventional"
+        },
+        {
+          "code": "genetic-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept genetic-engineering (A, C); dropped artificial-life (B); kept family-reproduction (A, B)"
+    }
+  ]
+}

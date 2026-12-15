@@ -1,0 +1,31 @@
+{
+  "id": "the-mountain-in-the-sea",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 2022 as a hardback by MCD, an imprint of Farrar, Straus and Giroux, New York, as The Mountain in the Sea, the author's first novel.",
+  "firstEdition": { "publisher": "MCD / Farrar, Straus and Giroux", "place": "New York", "year": 2022 },
+  "authors": [
+    { "id": "ray-nayler", "name": "Ray Nayler", "nameOriginal": null, "born": 1976, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "First Novel", "year": 2023, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ray Nayler", "url": "https://www.sfadb.com/Ray_Nayler" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 2023, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ray Nayler", "url": "https://www.sfadb.com/Ray_Nayler" } },
+    { "award": "The Kitschies", "category": "Golden Tentacle (debut novel)", "year": 2023, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ray Nayler", "url": "https://www.sfadb.com/Ray_Nayler" } },
+    { "award": "Los Angeles Times Book Prize", "category": "Ray Bradbury Prize for Science Fiction, Fantasy and Speculative Fiction", "year": 2023, "result": "finalist", "source": { "label": "Wikipedia, \"Ray Nayler\"", "url": "https://en.wikipedia.org/wiki/Ray_Nayler" }, "note": "the source gives no year; 2023 assumed as the presentation year of the prizes for books of 2022, to be checked" },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2024, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ray Nayler", "url": "https://www.sfadb.com/Ray_Nayler" }, "note": "for the UK edition" }
+  ],
+  "synopsis": "In a near future damaged by the climate crisis, the corporation DIANIMA buys the Con Dao archipelago off Vietnam, a marine reserve stripped by poaching, where an octopus species with signs of language and culture has appeared. Its enigmatic head, who studies how minds evolve, brings in the marine biologist Dr. Ha Nguyen to decode the octopuses, beside an android that houses an artificial mind and a hardened security officer. Elsewhere a hacker is hired to break into an AI and a man is held captive on an illegal fishing ship, while DIANIMA's rivals close in. The book builds to first contact and the team's saddened realisation that humanity is poor at it; an epilogue ties the strands together.",
+  "readings": "The SFE treats it as a First Contact novel drawing on the author's diplomatic career: a mixed cast explores the intelligence of an octopus society in a climate-damaged near future, under threat from a corporation whose head is part mad scientist, part billionaire guru. Its core is a saddened realization that humanity is poor at first contact.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Nayler, Ray\"", "url": "https://sf-encyclopedia.com/entry/nayler_ray" },
+    { "label": "Wikipedia, \"Ray Nayler\"", "url": "https://en.wikipedia.org/wiki/Ray_Nayler", "note": "no Wikipedia article on the novel itself" },
+    { "label": "B. Morris Allen, review of The Mountain in the Sea, Metaphorosis Reviews", "url": "https://reviews.metaphorosis.com/?p=3184" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "English Wikipedia has no article on the novel (the author's page links it as a red link), so there is no infobox cover; cover null. None of the sources read describes the final events: the synopsis's ending (first contact, the saddened realisation, an epilogue linking the strands) follows the SFE and the Metaphorosis review, and characters other than Ha Nguyen are left unnamed because the sources do not name them; a coder should check the ending against the book. Author born 1976 in Alma, Quebec (SFE), in the US since childhood; Wikipedia calls him American and Canadian; country given as US."
+}

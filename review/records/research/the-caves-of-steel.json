@@ -1,0 +1,49 @@
+{
+  "id": "the-caves-of-steel",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in three parts in Galaxy Science Fiction, October to December 1953, under the same title; the October issue carried part one on its cover (art by Ed Emshwiller). Doubleday issued the book on 4 February 1954.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1954 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novel", "year": 2004, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" }, "note": "The 1954 Retro Hugo, for works of 1953, presented in 2004." }
+  ],
+  "synopsis": "About three thousand years ahead, Earth's eight billion people live in vast enclosed cities, afraid of the open air, and distrust robots, while the long-lived Spacers of the outer worlds keep an enclave, Spacetown, outside New York. When the Spacer roboticist Roj Sarton is found blasted to death, plain-clothes detective Elijah (Lije) Baley is ordered to solve the case with a Spacer partner, the humanoid robot R. Daneel Olivaw, whom he resents. Baley twice accuses Daneel himself of being a disguised human or the killer, and is twice refuted; he also learns the Spacers want Earth people to emigrate and colonize the galaxy with robots, and comes round to the idea. With the Spacers about to leave the murder unsolved, Baley works out that his own superior and old friend, Commissioner Julius Enderby, a secret Medievalist opposed to robots, had the robot R. Sammy carry a blaster across open country to Spacetown; Enderby, who had broken his glasses, meant to destroy Daneel and shot Sarton by mistake. Baley proves it, and the Spacers waive prosecution if Enderby turns the Medievalists toward settling other worlds.",
+  "readings": "The SFE ranks it with The Naked Sun and The End of Eternity as Asimov's best work of the 1950s, books that 'definitively articulated the problem-solving nature' of the robot series, with leads 'far more memorable' than usual for him; it sees in the clash between crowded, underground Earth and the expansive but caste-ridden Spacers a debate on humanity's future that drives the later robot novels. Contemporary critics (Boucher and McComas, P. Schuyler Miller, Villiers Gerson) praised it as the most honest fusion of science fiction and detection, and Groff Conklin noted its sociology of a technology-saturated, bureaucratic future. Wikipedia reads it as Asimov's case that science fiction 'can be applied to any literary genre'. The outlook is guardedly hopeful: overpopulation and agoraphobia are grim, but cooperation with robots and emigration to the stars offer a way out.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, The Caves of Steel", "url": "https://en.wikipedia.org/wiki/The_Caves_of_Steel" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The-caves-of-steel-doubleday-cover.jpg",
+    "edition": "Doubleday, Garden City, New York, 1954 (dust jacket by Ruth Ray)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 255 x 395 px), shown in the infobox captioned 'Cover of first edition (hardcover)'; the file page itself names only a 1954 Doubleday publication, the artist comes from the infobox and the SFE. Not on Commons; license would be 'citation'. Commons does hold the public-domain cover of Galaxy, October 1953 (File:Galaxy_195310.jpg, Ed Emshwiller), the issue that began the serial, but the protocol prefers the first book edition."
+  },
+  "relationLeads": [
+    {
+      "work": "The Naked Sun (Isaac Asimov, 1956)",
+      "corpusId": "the-naked-sun",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The success of The Caves of Steel led Irene Shubik to devise the science fiction anthology series Out of the Unknown ... including the sequel The Naked Sun.",
+      "source": { "label": "Wikipedia, The Caves of Steel", "url": "https://en.wikipedia.org/wiki/The_Caves_of_Steel", "note": "Only the opening of the sentence was returned verbatim; 'the sequel The Naked Sun' is the fetch's rendering. The SFE lists both novels in the Robot series with the same detective pair." }
+    },
+    {
+      "work": "The Robots of Dawn (Isaac Asimov, 1983)",
+      "corpusId": "the-robots-of-dawn",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The clash between Earth and the Spacers set up in The Caves of Steel and The Naked Sun carries into the later Robot novels of Asimov's second career.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac", "note": "Paraphrase of the SFE passage as returned by the fetch, not a verbatim quote; the SFE also notes the 1988 omnibus The Robot Novels joining the two books with The Robots of Dawn." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Serial dates (Galaxy, October-December 1953) and Doubleday 1954 agree in the SFE and Wikipedia. Doubleday's place is given as Garden City, New York, its usual imprint address; the sources consulted name no city. The Locus all-time polls (1975, 30th; 1987, 33rd) are reference lists, left out of awards. Wikipedia notes that Asimov later tied the novel into his Foundation timeline and that its domed cities 'resemble the planet Trantor', not recorded as leads because no direct debt is stated. The SFE gives Asimov's birth in Petrovichi, USSR, 1920 (exact date uncertain) and death in New York, 1992."
+}

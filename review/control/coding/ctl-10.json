@@ -1,0 +1,373 @@
+{
+  "coder": "ctl-10",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "dark universe|galouye",
+      "title": "Dark Universe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dark Universe (novel)\"", "url": "https://en.wikipedia.org/wiki/Dark_Universe_(novel)" },
+        { "label": "Galactic Journey, \"Seeing the Light: Daniel Galouye's Dark Universe\"", "url": "https://galacticjourney.org/september-23-1961-seeing-the-light-daniel-galouyes-dark-universe/" },
+        { "label": "EBSCO Research Starters, \"Dark Universe by Daniel F. Galouye\"", "url": "https://www.ebsco.com/research-starters/literature-and-writing/dark-universe-daniel-f-galouye" }
+      ],
+      "notes": "SFE refused the connection (429); the war (Radiation, the 'Twin Devils' Cobalt and Strontium) is mythologized backdrop, so novum -1 rather than -2; Jared reaches the purified surface for a fresh start, horizon +1."
+    },
+    {
+      "key": "witches of karres|schmitz",
+      "title": "The Witches of Karres",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "empathy", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Witches of Karres\"", "url": "https://en.wikipedia.org/wiki/The_Witches_of_Karres" }
+      ],
+      "notes": "SFE refused the connection (429); the witches' 'klatha' is psionics in a galactic-empire frame but reads as magic, hence science-fantasy; comic ending (Worm World computer destroyed, the vatch outplayed, the captain recruited by the Empress), horizon +1 rather than +2."
+    },
+    {
+      "key": "book of skulls|silverberg",
+      "title": "The Book of Skulls",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Book of Skulls\"", "url": "https://en.wikipedia.org/wiki/The_Book_of_Skulls" }
+      ],
+      "notes": "Gate 1 doubt: immortality comes from a secret brotherhood's regimen and rite, framed as esoteric rather than scientific and never confirmed, so boundary (other) rather than out; two students die so the other two may be pronounced immortal, horizon -1."
+    },
+    {
+      "key": "mindbridge|haldeman",
+      "title": "Mindbridge",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "collective-minds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "EBSCO Research Starters, \"Mindbridge by Joe Haldeman\"", "url": "https://www.ebsco.com/research-starters/literature-and-writing/mindbridge-joe-haldeman" },
+        { "label": "Kirkus Reviews, \"Mindbridge\" (search snippet)", "url": "https://www.kirkusreviews.com/book-reviews/a/joe-haldeman-2/mindbridge/" }
+      ],
+      "notes": "No Wikipedia article and SFE refused connections; the group-mind L'vrai spare humanity on the expectation that it will mature into a unified mind, and a century later that change has begun, horizon +1."
+    },
+    {
+      "key": "2010|clarke",
+      "title": "2010: Odyssey Two",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"2010: Odyssey Two\"", "url": "https://en.wikipedia.org/wiki/2010:_Odyssey_Two" }
+      ],
+      "notes": "SFE refused connections; the monoliths ignite Jupiter into Lucifer to nurture Europan life, HAL is redeemed and joins Bowman, and humans spread to the other moons while Europa is kept apart, horizon +1 (Jupiter's own life is wiped out)."
+    },
+    {
+      "key": "seventh son|card",
+      "title": "Seventh Son",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate frontier America where folk magic and 'knacks' work",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Seventh Son (novel)\"", "url": "https://en.wikipedia.org/wiki/Seventh_Son_(novel)" }
+      ],
+      "notes": "The alternate history only frames a world of magical abilities; the novel won the Locus Award for Best Fantasy Novel and was a World Fantasy finalist."
+    },
+    {
+      "key": "million open doors|barnes",
+      "title": "A Million Open Doors",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Million Open Doors\"", "url": "https://en.wikipedia.org/wiki/A_Million_Open_Doors" },
+        { "label": "Kirkus Reviews, \"A Million Open Doors\"", "url": "https://www.kirkusreviews.com/book-reviews/john-barnes/a-million-open-doors/" }
+      ],
+      "notes": "SFE refused connections and neither page tells how the Caledonian conflict ends (only that Giraut emerges a committed citizen of Interstellar culture), so horizon kept at 0; the springer teleporter is coded within interstellar-civilization."
+    },
+    {
+      "key": "ancient shores|mcdevitt",
+      "title": "Ancient Shores",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Ancient Shores\"", "url": "https://en.wikipedia.org/wiki/Ancient_Shores" },
+        { "label": "GeekDad, \"Jack McDevitt Delivers Worthy Sequel With 'Thunderbird'\"", "url": "https://geekdad.com/2015/12/jack-mcdevitt-thunderbird/" }
+      ],
+      "notes": "Alien gateway on Sioux land and an impossible element (atomic number 161) unsettle the economy and set tribe against federal government; the book closes with the gateway open and its worth to humanity unresolved, so novum and horizon 0."
+    },
+    {
+      "key": "american gods|gaiman",
+      "title": "American Gods",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: old and new gods sustained by belief walk contemporary America",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"American Gods\"", "url": "https://en.wikipedia.org/wiki/American_Gods" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "iron sunrise|stross",
+      "title": "Iron Sunrise",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Iron Sunrise\"", "url": "https://en.wikipedia.org/wiki/Iron_Sunrise" },
+        { "label": "Libertarian Futurist Society, review of \"Iron Sunrise\"", "url": "https://lfs.org/newsletter/023/04/IronSunrise.shtml" },
+        { "label": "newbookrecommendation.com, \"Summary of 'Iron Sunrise' by Charles Stross\"", "url": "https://newbookrecommendation.com/?p=94395" }
+      ],
+      "notes": "A causality-violation weapon destroys New Moscow's sun and its automatic deterrent fleet heads for innocent New Dresden while the fascist ReMastered kill the envoys who could recall it; the reviews say only that the ending is left open for a sequel, so horizon 0."
+    },
+    {
+      "key": "cauldron|mcdevitt",
+      "title": "Cauldron",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Cauldron (Jack McDevitt novel)\"", "url": "https://en.wikipedia.org/wiki/Cauldron_(Jack_McDevitt_novel)" },
+        { "label": "Steven H Silver, review of \"Cauldron\"", "url": "https://stevenhsilver.com/cauldron.html" }
+      ],
+      "notes": "A new FTL drive revives a dying space programme and sends Hutch to the galactic core after the source of the omega clouds; neither page states what they are, but reviewers describe McDevitt's optimism returning and an upbeat finish, horizon +1; a public indifferent to exploration kept at society 0 rather than -1."
+    },
+    {
+      "key": "kingdom of gods|jemisin",
+      "title": "The Kingdom of Gods",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world of gods, godlings and scriveners' god-language",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Kingdom of Gods\"", "url": "https://en.wikipedia.org/wiki/The_Kingdom_of_Gods" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "trial by fire|gannon",
+      "title": "Trial by Fire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "memory", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Gannon, Charles E\"", "url": "https://sf-encyclopedia.com/entry/gannon_charles_e" },
+        { "label": "Baen Books, \"Trial by Fire\" (publisher's description)", "url": "https://www.baen.com/trial-by-fire.html" },
+        { "label": "Baen Books, \"Raising Caine\" (sequel description, for the ending)", "url": "https://www.baen.com/raising-caine.html" }
+      ],
+      "notes": "No Wikipedia article and the SFE entry is bibliographic; the Arat Kur and Hkh'Rkh invade Earth as a preemptive strike rooted in an ancient interspecies war, some corporations collaborate, and the invasion is repulsed and the attackers surrender, horizon +1."
+    },
+    {
+      "key": "space opera|valente",
+      "title": "Space Opera",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Space Opera (Valente novel)\"", "url": "https://en.wikipedia.org/wiki/Space_Opera_(Valente_novel)" },
+        { "label": "Kirkus Reviews, \"Space Opera\"", "url": "https://www.kirkusreviews.com/book-reviews/catherynne-m-valente/space-opera/" },
+        { "label": "Fei Dong, \"Two-Hit Wonder? Space Oddity by Catherynne M. Valente\" (for the ending)", "url": "https://feidong.substack.com/p/review-space-oddity-by-catherynne-m-valente" }
+      ],
+      "notes": "Comic, Adams-style galactic frame kept as in rather than a satire boundary because the contact premise is coherent; Earth places a 'respectable tenth' and survives into the galactic community, horizon +1 rather than +2; the contest that dooms last place replaced the Sentience Wars, so society 0."
+    },
+    {
+      "key": "nettle and bone|kingfisher",
+      "title": "Nettle & Bone",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: dark fairy tale with a fairy godmother, a dust-wife and magical tasks",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Nettle & Bone\"", "url": "https://en.wikipedia.org/wiki/Nettle_%26_Bone" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "shroud|tchaikovsky",
+      "title": "Shroud",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Shroud (Tchaikovsky novel)\"", "url": "https://en.wikipedia.org/wiki/Shroud_(Tchaikovsky_novel)" }
+      ],
+      "notes": "Profit-driven 'Concerns' rule humanity and order the moon mined and the alien hive mind wiped out; the Shrouded is cast as morally higher, and after many deaths the epilogue has it grasping human speech and asking to talk, horizon +1."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "wool",
+  "titles": {
+    "main": "Wool",
+    "pt": "Silo",
+    "es": "Silo"
+  },
+  "authors": [
+    "hugh-howey"
+  ],
+  "year": 2012,
+  "firstPartYear": 2011,
+  "format": "fix-up",
+  "language": "en",
+  "country": "US",
+  "traditions": [
+    "anglophone"
+  ],
+  "subgenres": [
+    {
+      "id": "dystopia",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Silo (series)",
+        "url": "https://en.wikipedia.org/wiki/Wool_(novel)",
+        "note": "\"Silo is a dystopian series of post-apocalyptic science fiction books\""
+      }
+    },
+    {
+      "id": "apocalyptic",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipedia: Silo (series)",
+        "url": "https://en.wikipedia.org/wiki/Wool_(novel)",
+        "note": "\"The story of Wool takes place on a post-apocalyptic Earth\""
+      }
+    }
+  ],
+  "series": {
+    "id": "silo",
+    "position": 1
+  },
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 1,
+    "reach": 2,
+    "historicalRole": 2,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "Survivors live in a buried silo where asking to see the outside is punished by exile. Self-published on Kindle as a short story (July 2011) and four sequels, gathered as the Wool omnibus (2012), it topped the Kindle store and won Howey a print-only deal with Simon & Schuster that left him his e-book rights. Translated widely (Brazil, Intrínseca 2014); adapted as Apple TV+'s Silo (2023).",
+      "es": "Unos supervivientes viven en un silo enterrado donde pedir ver el exterior se castiga con el exilio. Autopublicada en Kindle como un cuento (julio de 2011) y cuatro continuaciones, reunidas en el ómnibus Silo (2012), encabezó la tienda Kindle y le valió a Howey un contrato solo para la edición impresa con Simon & Schuster que le dejaba sus derechos de libro electrónico. Muy traducida (en Brasil, Intrínseca, 2014); adaptada como la serie Silo de Apple TV+ (2023).",
+      "esFrom": "7a0096c0",
+      "pt": "Sobreviventes vivem num silo enterrado onde pedir para ver o lado de fora é punido com o exílio. Autopublicado no Kindle como um conto (julho de 2011) e quatro continuações, reunidos no volume único Wool (2012), chegou ao topo da loja Kindle e rendeu a Howey um contrato só para a edição impressa com a Simon & Schuster, que lhe deixou os direitos do e-book. Muito traduzido (Brasil, Intrínseca, 2014); adaptado como a série Silo, da Apple TV+ (2023).",
+      "ptFrom": "7a0096c0"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia, \"Silo (series)\" and \"Hugh Howey\" (pointers)",
+        "url": "https://en.wikipedia.org/wiki/Hugh_Howey",
+        "note": "Wool begun as a standalone short story on Kindle Direct Publishing (2011); omnibus of a short story and four novellas, 2012; Simon & Schuster print deal keeping e-book rights; Apple TV+ Silo from 5 May 2023. Howey born 1975, Charlotte, North Carolina."
+      },
+      {
+        "label": "sfadb, Hugh Howey",
+        "url": "https://www.sfadb.com/Hugh_Howey",
+        "note": "Only listing: Wool Omnibus, Locus collection poll 12th, 2013; one citation (Amazon editors' 100 sf and fantasy books, 2015)."
+      },
+      {
+        "label": "Intrínseca, Silo (first chapter, with cataloguing data)",
+        "url": "https://intrinseca.com.br/wp-content/uploads/2023/05/1oCAP_Silo_ISSUU.pdf",
+        "note": "Brazilian edition, Rio de Janeiro: Intrínseca, 2014, translated by Edmundo Barreiros, 512 pages, ISBN 978-85-8057-473-9; original title Wool."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "alternative-society",
+      "mode": "develops",
+      "description": {
+        "en": "The silo is a buried society, run by a mayor, a sheriff and the head of IT, built on one rule: anyone who asks to go outside is sent out to clean the sensors, and dies.",
+        "es": "El silo es una sociedad enterrada, gobernada por una alcaldesa, un sheriff y el jefe de Informática, que se basa en una sola regla: quien pide salir es enviado afuera a limpiar los sensores, y muere.",
+        "esFrom": "0668b349",
+        "pt": "O silo é uma sociedade enterrada, governada por uma prefeita, um xerife e o chefe da TI, e fundada numa regra: quem pede para sair é mandado para fora para limpar os sensores, e morre.",
+        "ptFrom": "0668b349"
+      }
+    },
+    {
+      "code": "social-engineering",
+      "mode": "develops",
+      "description": {
+        "en": "The silo's order rests on controlled knowledge: the outside is seen only on screens, the visors of those sent out show them a false green world, and its people live under what the SFE calls the 'seemingly enforced Amnesia of its inhabitants about the deep past'.",
+        "es": "El orden del silo descansa en un conocimiento controlado: el exterior solo se ve en pantallas, los visores de quienes son enviados afuera les muestran un falso mundo verde, y su gente vive bajo lo que la SFE llama la “Amnesia, al parecer impuesta, de sus habitantes sobre el pasado remoto”.",
+        "esFrom": "1332f379",
+        "pt": "A ordem do silo repousa sobre o conhecimento controlado: o lado de fora só é visto em telas, os visores dos que são mandados para fora lhes mostram um falso mundo verde, e a população do silo vive sob o que a SFE chama de “Amnésia aparentemente imposta a seus habitantes quanto ao passado remoto”.",
+        "ptFrom": "1332f379"
+      }
+    },
+    {
+      "code": "post-collapse",
+      "mode": "conventional",
+      "description": {
+        "en": "The surface is a toxic ruin, and the silo, one of dozens as Solo, the lone survivor of Silo 17, reveals, is what the SFE calls 'the only refuge for humanity'.",
+        "es": "La superficie es una ruina tóxica, y el silo, uno de decenas, como revela Solo, el único superviviente del Silo 17, es lo que la SFE llama “el único refugio de la humanidad”.",
+        "esFrom": "127fcb1f",
+        "pt": "A superfície é uma ruína tóxica, e o silo, um entre dezenas, como revela Solo, o único sobrevivente do Silo 17, é o que a SFE chama de “o único refúgio da humanidade”.",
+        "ptFrom": "127fcb1f"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "freedom-control",
+      "weight": 3
+    },
+    {
+      "code": "state-power",
+      "weight": 2
+    },
+    {
+      "code": "reality-illusion",
+      "weight": 2
+    },
+    {
+      "code": "resistance-revolution",
+      "weight": 2
+    },
+    {
+      "code": "memory",
+      "weight": 1
+    },
+    {
+      "code": "survival",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": -2,
+    "novum": -1,
+    "horizon": 1,
+    "ambivalent": false,
+    "note": {
+      "en": "The silo is a systematically controlled order of exile, deception and enforced amnesia, whose head of IT poisons the mayor and crushes the mechanics' uprising (-2); yet it is also the only refuge from the toxic surface, so it is met with wariness rather than alarm (-1). Bernard is sent out and dies and Juliette is elected mayor, in a world still poisoned (+1).",
+      "es": "El silo es un orden sistemáticamente controlado, de exilio, engaño y amnesia impuesta, cuyo jefe de Informática envenena a la alcaldesa y aplasta el levantamiento de los mecánicos (-2); pero es también el único refugio frente a la superficie tóxica, así que se ve con recelo más que con alarma (-1). Bernard es enviado afuera y muere, y Juliette es elegida alcaldesa, en un mundo todavía envenenado (+1).",
+      "esFrom": "a59ec791",
+      "pt": "O silo é uma ordem sistematicamente controlada de exílio, engano e amnésia imposta, cujo chefe da TI envenena a prefeita e esmaga a revolta dos mecânicos (-2); mas é também o único refúgio contra a superfície tóxica, por isso é visto com desconfiança, e não com alarme (-1). Bernard é mandado para fora e morre, e Juliette é eleita prefeita, num mundo ainda envenenado (+1).",
+      "ptFrom": "a59ec791"
+    }
+  },
+  "cover": {
+    "kind": "cover",
+    "edition": {
+      "publisher": {
+        "en": "Hugh Howey (self-published)",
+        "es": "Hugh Howey (autoedición)",
+        "esFrom": "b4a0647d",
+        "pt": "Hugh Howey (autopublicação)",
+        "ptFrom": "b4a0647d"
+      },
+      "year": 2012
+    },
+    "firstEdition": true,
+    "license": "cc0",
+    "source": {
+      "label": "commons.wikimedia.org, \"Hugh C Howey Wool Omnibus.jpg\"",
+      "url": "https://commons.wikimedia.org/wiki/File:Hugh_C_Howey_Wool_Omnibus.jpg"
+    },
+    "credit": "Hugh C. Howey"
+  },
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "titles.pt",
+      "format",
+      "cover"
+    ],
+    "note": "Year, author and format rest on the SFE (Wool Omnibus, Hugh Howey, 2012, collecting the five Kindle parts of 2011 and 2012); Wikipedia confirms the Kindle Direct Publishing origin in 2011 and the five parts but gives no omnibus date, so the year 2012 rests on one source. The first part dates from 2011 (firstPartYear). The book first appeared as Wool Omnibus; later trade editions are titled Wool, so the corpus title is kept. Venue: the first edition was a self-published e-book and print-on-demand paperback, recorded as 'book'; a reviewer may prefer 'web'. No awards: sfadb's only listing is 12th place in the 2013 Locus collection poll, left out. Author from the SFE: born Charlotte, North Carolina, 23 June 1975."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mona-lisa-overdrive",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, Mona Lisa Overdrive, by Victor Gollancz, London, in 1988, the third volume of the Sprawl (Cyberspace) sequence after Neuromancer and Count Zero.",
+  "firstEdition": { "publisher": "Victor Gollancz", "place": "London", "year": 1988 },
+  "authors": [
+    { "id": "william-gibson", "name": "William Gibson", "nameOriginal": null, "born": 1948, "died": null, "country": "CA", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" }, "note": "2nd place in the Locus poll." },
+    { "award": "Aurora Award", "category": "Long-Form Work in English", "year": 1989, "result": "winner", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, William Gibson", "url": "https://www.sfadb.com/William_Gibson" } }
+  ],
+  "synopsis": "Fifteen years after Neuromancer, four strands converge. Kumiko, daughter of a yakuza boss, is sent to London during a gang war and guarded by Sally Shears, the former Molly Millions. Mona, a young prostitute who resembles the simstim star Angie Mitchell, is surgically remade as her double for a plot to kidnap Angie, who can enter cyberspace without a deck and wants to quit the drugs that suppress the gift. In the toxic wasteland of the Dog Solitude, the sculptor Slick Henry is made to guard the comatose Bobby Newmark, jacked into the Aleph, a vast storage device. Sally foils the kidnapping and brings the women to Slick's Factory. Bobby and Angie pass for good into the Aleph and let their bodies die; Mona takes over Angie's career, Sally's record is wiped, and the matrix reaches out to an alien AI near Alpha Centauri.",
+  "readings": "The SFE reads the Sprawl trilogy as 'all about escaping the flesh': Count Zero and Mona Lisa Overdrive, 'though more sophisticated as novels, inevitably fail to advance much further', their characters 'share an underlying paralysis', and the closing hints 'of a sudden interstellar growth of perspective singularly fail to convince', an instance of Gibson's 'speciously neat plot resolutions'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gibson, William\"", "url": "https://sf-encyclopedia.com/entry/gibson_william" },
+    { "label": "Wikipedia (en), \"Mona Lisa Overdrive\"", "url": "https://en.wikipedia.org/wiki/Mona_Lisa_Overdrive", "note": "Plot with ending; Disch review; Aleph named after Borges's story." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:MonaLisaOverdrive(1stEd).jpg",
+    "edition": "Victor Gollancz, London, 1988, hardcover",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Cover of first edition (hardcover)'; the infobox names Gollancz. Non-free file on the English Wikipedia (license `citation`). Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Gollancz, London, 1988 agrees in SFE and Wikipedia; neither page says whether the US edition (Bantam) appeared earlier, so the corpus country GB stands. Wikipedia lists only the Hugo, Nebula and Locus nominations; the Aurora win and Ditmar nomination come from sfadb. Author country CA follows the existing Gibson research files."
+}

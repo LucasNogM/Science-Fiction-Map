@@ -1,0 +1,33 @@
+{
+  "id": "mirrorshades",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover anthology edited by Bruce Sterling, with a preface by him and twelve stories first printed between 1981 and 1986, by Arbor House, New York, in December 1986; Ace reissued it in paperback in 1988.",
+  "firstEdition": { "publisher": "Arbor House", "place": "New York", "year": 1986 },
+  "authors": [
+    { "id": "bruce-sterling", "name": "Bruce Sterling", "nameOriginal": null, "born": 1954, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "Anthology", "year": 1987, "result": "finalist" }
+  ],
+  "synopsis": "An anthology, so there is no single story. Sterling's preface presents cyberpunk as a 1980s movement, a renewal from inside the genre rather than an invasion from outside, fusing high technology with the pop underground. It names the movement's themes, the invasion of body and mind through prosthetics, implants, gene alteration and neural links, and its intimate, worn-on-the-body technologies; it lists precursors from the New Wave, hard sf and visionaries such as Philip K. Dick and Alfred Bester, singles out Thomas Pynchon, and calls Neuromancer the quintessential cyberpunk novel. Twelve stories follow, first printed between 1981 and 1986: William Gibson's 'The Gernsback Continuum', Tom Maddox's 'Snake-Eyes', Pat Cadigan's 'Rock On', Rudy Rucker's 'Tales of Houdini', Marc Laidlaw's '400 Boys', James Patrick Kelly's 'Solstice', Greg Bear's 'Petra', Lewis Shiner's 'Till Human Voices Wake Us', John Shirley's 'Freezone', Paul Di Filippo's 'Stone Lives', Sterling and Gibson's 'Red Star, Winter Orbit', and, closing the book, Sterling and Shiner's 'Mozart in Mirrorshades', in which time-travelling corporations exploit eighteenth-century Salzburg.",
+  "readings": "The SFE entry places the anthology alongside Sterling's polemical fanzine Cheap Truth, as a book that 'further promulgated his forensically antagonistic division' of 1980s writers into Humanists and Cyberpunks. Richard Kadrey and Larry McCaffery, who reprinted the preface in Storming the Reality Studio (1991), called it 'the first and still definitive collection of cyberpunk short fiction', and by 2007 Margret Grebowicz and John Kessel treated it as a classic. Kirkus found it an above-average introduction but the 'movement/club paraphernalia' hard to take seriously. Graham J. Murphy reads it as Sterling's attempt to map cyberpunk's contours, caught between rebels mocking the mainstream from the fringe and a movement turning mainstream, with stories so varied they suggest 'narrative diversity or, perhaps more dismissively, incoherence'. Its attitude to technology is fascinated rather than alarmed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sterling, Bruce\"", "url": "https://sf-encyclopedia.com/entry/sterling_bruce" },
+    { "label": "Wikipedia (en), \"Mirrorshades\"", "url": "https://en.wikipedia.org/wiki/Mirrorshades", "note": "Contents; reception citing Kirkus (1986), Kadrey and McCaffery (1991), Grebowicz and Kessel (2007), Murphy (2019)." },
+    { "label": "Mirrorshades, web edition prepared by Rudy Rucker (preface and story credits)", "url": "https://rudyrucker.com/mirrorshades/HTML/", "note": "Full text of Sterling's preface; story sources; Arbor House December 1986 and Ace July 1988 editions. Not public domain." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Mirrorshades1stEd.jpg",
+    "edition": "Arbor House, New York, 1986, hardcover (jacket by Abbe Lubell)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the '1st edition' and taken from an AbeBooks listing; the infobox caption reads 'First edition cover' and credits the cover to Abbe Lubell, as does SFE ('anth: hb/Abbe Lubell'). No file found on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and editor agree in SFE, Wikipedia and the web edition's credits. The work is an anthology; Bruce Sterling is its editor and the author of its preface, and co-author of two of its stories. The 1987 Locus poll had no shortlist; 4th place is recorded as finalist. No relation lead is recorded: the preface names Neuromancer and many precursors, but no source states a work-to-work relation for the anthology itself."
+}

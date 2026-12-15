@@ -1,0 +1,30 @@
+{
+  "id": "the-begums-fortune",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in Hetzel's Magasin d'éducation et de récréation from 1 January to 15 September 1879, as 'Les 500 Millions de la Bégum'. French Wikipedia says Verne wrote it from a manuscript by Paschal Grousset, 'L'Héritage de Langevol'. The book followed from Hetzel in 1879, illustrated by Léon Benett, in a volume that also contains Les Révoltés de la 'Bounty'.",
+  "firstEdition": { "publisher": "J. Hetzel et Cie", "place": "Paris", "year": 1879 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The half-billion-franc fortune of a begum falls to two heirs, the French doctor François Sarrasin and the German professor Schultze. Each founds a city in Oregon: Sarrasin builds France-Ville, a model of hygiene, and Schultze Stahlstadt, a fortified steelworks making guns. Marcel Bruckmann, a young Alsatian, infiltrates Stahlstadt under a false name and rises to be Schultze's confidant, learning of a giant cannon meant to destroy France-Ville with a gas shell. Condemned to death, he escapes and warns the city; the shell, once fired, flies so fast that it never falls and becomes an artificial satellite. Stahlstadt goes bankrupt, and Schultze is found dead, killed by one of his own devices. Marcel turns the steelworks to useful industry and marries Sarrasin's daughter.",
+  "readings": "The SFE sees in Schultze's Stahlstadt a quasi-underground, 'hellish Dystopia', at whose heart a super-weapon, a self-propelled flying bomb, is aimed at the heart of civilization; it notes that the novel escaped serious censorship, perhaps because its mogul is German, and that the first English translation is very bad.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules" },
+    { "label": "Wikipedia (fr), \"Les Cinq Cents Millions de la Bégum\"", "url": "https://fr.wikipedia.org/wiki/Les_Cinq_Cents_Millions_de_la_B%C3%A9gum", "note": "Plot summary; Grousset's manuscript (after Simone Vierne, 1966); Marc Soriano (Universalis) on Verne's first and best political-fiction novel; the only Verne novel on the Liste Otto." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Verne_-_Les_Cinq_Cents_Millions_de_la_B%C3%A9gum_-_Les_R%C3%A9volt%C3%A9s_de_la_Bounty.djvu",
+    "edition": "Les Cinq Cents Millions de la Bégum, suivi de Les Révoltés de la Bounty, J. Hetzel et Cie, Paris, 1879, illustrated by Léon Benett",
+    "isFirstEdition": true,
+    "notes": "Public-domain scan (archive.org, lescinqcentsmill00vernuoft), 212 pages, dated 1879; the file page names no publisher, and the title page has to be picked from the scan (not checked by page number). SFE says the 1879 book contained Les Révoltés de la Bounty too, which matches this volume; whether an unillustrated small-format Hetzel edition came out before it in 1879 was not checked. Alternative: the Benett engraving of Stahlstadt used in the French Wikipedia infobox, File:'The_Begum's_Fortune'_by_Léon_Benett_17.jpg, an illustration rather than a title page."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, title, format and serial agree in SFE and French Wikipedia. Authorship: credited to Verne alone; French Wikipedia says it was written from Paschal Grousset's manuscript 'L'Héritage de Langevol' (citing Simone Vierne, 1966), which SFE does not mention; the corpus keeps Verne alone, and no correction is proposed. English title not confirmed: SFE uses 'The 500 Millions of the Begum' (1879, anonymous) and 'The Begum's Millions' (tr. Stanford L. Luce, 2005), and 'The Begum's Fortune' (the corpus title, and the English Wikipedia article's) was not seen in the pages read. No SFADB entry for this novel."
+}

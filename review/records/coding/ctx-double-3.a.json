@@ -1,0 +1,484 @@
+{
+  "coder": "ctx-double-3 a (from the batches first coders)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-tragedy-of-man",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "subverts"
+        },
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 3
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Lucifer's dream-vision is the supernatural frame around the future scenes (Fourierist phalanstery, flight into space, dying Earth); the phalanstery turns the scientific-socialist utopia against itself, hence subverts. Horizon +1 follows the reading Wikipedia judges closer to Madách's intent ('strive on, and have faith' as hope beyond hope); the cynical reading would give 0, and the long debate over the play's pessimism is recorded here rather than as ambivalent. Society -1 because only one of fifteen scenes is a dystopia while every era decays."
+    },
+    {
+      "id": "insatiability",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "future-war",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "history-civilization",
+          "weight": 3
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 2
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -2,
+        "horizon": -2,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The Murti-Bing pill (social-engineering) comes first because it is what the reception, from Miłosz on, singles out; develops rather than originates, since its afterlife is in political thought more than in the genre. The personal fates at the end are not in the sources; horizon -2 rests on the conquest and the fusion of East and West into a 'faceless misery'."
+    },
+    {
+      "id": "atlas",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        {
+          "code": "artifacts-megastructures",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "colonialism-empire",
+          "weight": 3
+        },
+        {
+          "code": "memory",
+          "weight": 2
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 2
+        },
+        {
+          "code": "art-culture",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        },
+        {
+          "code": "displacement-exile",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Agree with the fabulation boundary: an Oulipian fable whose only science-fictional device is the frame of future scholars reconstructing the vanished city of Victoria from surviving maps and documents; artifacts-megastructures (relics of a vanished city) is the nearest code, and the mode is satirizes because the SFE reads the book as a lampoon of the pedantic reconstructors and outside commentators. Society kept at 0 rather than -1 (colonial Hong Kong is lampooned, not shown as a broken order); there is no narrative ending beyond the failure of the reconstruction, so horizon 0, though the vanishing of the city could support -1."
+    },
+    {
+      "id": "the-carpet-makers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "interstellar-civilization",
+          "mode": "subverts"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "state-power",
+          "weight": 3
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "labor-automation",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -2,
+        "novum": -1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Subverts: Clute reads it as rewriting the expansive forms of space opera into a cosmos run as a prison, where lifelong labour serves a dead emperor's revenge for being mocked as bald. The carpet makers' custom (one carpet from the hair of wives and daughters, one son provided for) is the invented culture coded alternative-society. Novum -1 rather than -2 under the conservative rule; horizon 0 because the empire has already fallen to the rebels while the carpet makers, unaware, keep knotting."
+    },
+    {
+      "id": "irina-the-vampire-cosmonaut",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "space-travel",
+          "mode": "conventional"
+        },
+        {
+          "code": "terrestrial-intelligence",
+          "mode": "develops"
+        },
+        {
+          "code": "alternate-history",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "race-racism",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Terrestrial-intelligence for vampires rationalized as a biological race native to Earth, used as the space programme's test subject in place of a dog. The sources cover only the Republic arc (volumes 1-2, as adapted by the anime); its ending (prejudice officially condemned, Lev uneasy at being a political pawn, an epilogue of human and vampire astronauts of both nations living together in orbit) supports horizon +1, but the ending of volumes 3-7 is unknown and a reviewer may prefer 0."
+    },
+    {
+      "id": "twilight-country",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "post-collapse",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 1
+        },
+        {
+          "code": "good-society",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "The novum is slight: an unnamed country whose economy, order and laws are failing, and outcasts living off a vast refuse dump; post-collapse although the collapse is still in progress. Society and novum between -1 and -2: the decline is the premise but the novel's focus is the Dump community, so -1 by the conservative rule. The ending is not detailed; horizon -1 rests on Publishers Weekly's summary that the group ends 'enduring if not flourishing' and that Faldbakken doubts such outcasts could improve society."
+    },
+    {
+      "id": "the-secret-of-two-oceans",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "extraordinary-invention",
+          "mode": "conventional"
+        },
+        {
+          "code": "future-war",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "nation-nationalism",
+          "weight": 3
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 1
+        },
+        {
+          "code": "discovery-wonder",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 2,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Extraordinary-invention for the experimental submarine Pioneer, a submarine ahead of its time in the Nautilus line; future-war for the near-future clash with Japan and the ultrasonic beam that sinks the Izumo. Society +1: the Soviet crew and state are exemplary, but the patriotic adventure does not offer a full social model (+2 is arguable). Novum +2 because Soviet technology triumphs without doubt; horizon +1 rather than +2, since the boat reaches Vladivostok but the Japanese threat remains."
+    },
+    {
+      "id": "the-food-of-the-gods",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "biological-alteration",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Biological-alteration for Herakleophorbia, a food that enlarges body and mind, breeding giant vermin and a race of forty-foot giants. Novum +1: the careless farm unleashes giant wasps and rats, but the book sides with the giants and with growth, Wells's 'change of scale in human affairs'. Society -1 for the fearful little people and Caterham's repression; horizon 0 because the giants' struggle is left in the balance (SFE)."
+    },
+    {
+      "id": "the-night-land",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        {
+          "code": "deep-time",
+          "mode": "develops"
+        },
+        {
+          "code": "artifacts-megastructures",
+          "mode": "develops"
+        },
+        {
+          "code": "psi-powers",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "survival",
+          "weight": 3
+        },
+        {
+          "code": "love-desire",
+          "weight": 3
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": -1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Boundary science-fantasy confirmed: the dying-Earth setting is framed scientifically, but the Powers that destroy souls read as supernatural. Deep-time develops rather than originates, since Wells and Flammarion had already shown the dying Earth. The Last Redoubt, an eight-mile metal pyramid, is coded as a megastructure; telepathic contact with Naani as conventional psi. Horizon 0 between 0 and +1: the love tale ends happily for the couple, but the last of humanity stays besieged under a dead sun."
+    },
+    {
+      "id": "limbo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "cyborgs-body-modification",
+          "mode": "satirizes"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "satirizes"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3
+        },
+        {
+          "code": "embodiment",
+          "weight": 3
+        },
+        {
+          "code": "human-nature",
+          "weight": 2
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "freedom-control",
+          "weight": 1
+        },
+        {
+          "code": "technology-progress",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Ending unknown: the research sources stop at Martine's decision to act, so the horizon is kept at 0. Voluntary amputation with cybernetic prostheses (Immob) and the lobotomies against aggression are coded as satire, following the SFE's 'large and extravagant Satire'; the computer-run third world war is left out under the three-code limit. Scientific-responsibility records Martine facing what his published notebooks set off. Society -1 is the conservative choice; -2 is plausible for a society organized around a mutilation cult."
+    }
+  ]
+}

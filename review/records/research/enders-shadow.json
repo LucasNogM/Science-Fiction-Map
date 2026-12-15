@@ -1,0 +1,36 @@
+{
+  "id": "enders-shadow",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Tor, New York, in September 1999, as Ender's Shadow: Book One of the Shadow Trilogy, with cover art by Lisa Falkenstern; Wikipedia says it was first planned under the title Urchin.",
+  "firstEdition": { "publisher": "Tor", "place": "New York", "year": 1999 },
+  "authors": [
+    { "id": "orson-scott-card", "name": "Orson Scott Card", "nameOriginal": null, "born": 1951, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "SF Novel", "year": 2000, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" }, "note": "5th place in the Locus poll." },
+    { "award": "SF Site Readers Poll", "category": "SF/Fantasy Book", "year": 2000, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" }, "note": "5th place in a reader poll." },
+    { "award": "Alex Award", "category": "Adult book for young adults", "year": 2000, "result": "winner", "source": { "label": "Wikipedia (en), \"Ender's Shadow\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Shadow" }, "note": "American Library Association award; not covered by sfadb." },
+    { "award": "Geffen Award", "category": "Translated SF Book", "year": 2001, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2001, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Orson Scott Card", "url": "https://www.sfadb.com/Orson_Scott_Card" } }
+  ],
+  "synopsis": "In Rotterdam, Bean, a tiny, starving street child who escaped as a baby from an illegal genetic-engineering lab, helps a children's gang survive by advising its leader, Poke, to take on the bully Achilles, who later kills her. Sister Carlotta, a nun recruiting for the International Fleet, gets Bean into Battle School, where his scores outstrip even Ender Wiggin's. Bean uncovers the school's secrets, becomes Ender's hidden backup, leads a special squad in Dragon Army and traps Achilles into confessing his murders. At Command School he realizes the 'simulations' are real battles, and at the Buggers' home world his remark shows Ender how to destroy the planet. Carlotta learns that Bean's altered genes will make him grow until an early death; after the war he joins his family and his twin, Nikolai.",
+  "readings": "The SFE reads the Shadow books as Bean's self-discovery: a genetically engineered child whose superhuman intellect comes with a fatal 'progressive giantism', Ender's 'natural complement and potential rival'. It calls the sequence 'necessarily a shadow of the first in more ways than one', yet 'executed with panache and skill' and integral to the whole saga.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Card, Orson Scott\"", "url": "https://sf-encyclopedia.com/entry/card_orson_scott" },
+    { "label": "Wikipedia (en), \"Ender's Shadow\"", "url": "https://en.wikipedia.org/wiki/Ender%27s_Shadow" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Ender%27s_shadow_cover.jpg",
+    "edition": "Tor, New York, 1999, hardcover, cover art by Lisa Falkenstern",
+    "isFirstEdition": true,
+    "notes": "File in the infobox of the English Wikipedia article, captioned 'First edition'; probably a non-free file local to English Wikipedia, so a citation cover. A Commons search for 'Ender's Shadow' found no cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Tor, New York, 1999) and Wikipedia (Tor, September 1999, 379 pages hardcover). The Alex Award comes from Wikipedia, not sfadb. Wikipedia's ALA Best Books for Young Adults and Popular Paperbacks lists and the New York Times bestseller list are lists, not awards, and are left out. The SF Site Readers Poll place is the same item Wikipedia calls the 'SF Site Reader's Choice (1999)'; sfadb dates it 2000."
+}

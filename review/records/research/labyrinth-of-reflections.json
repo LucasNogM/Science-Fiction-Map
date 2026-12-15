@@ -1,0 +1,32 @@
+{
+  "id": "labyrinth-of-reflections",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by AST, Moscow, in 1997, in the series 'Звёздный лабиринт', in a volume that also held two stand-alone stories (5,000 copies, reprinted with 5,000 more in 1998). No earlier magazine publication is recorded; the text was posted on the internet by accident and became a cult book among online readers.",
+  "firstEdition": { "publisher": "AST", "place": "Moscow", "year": 1997 },
+  "authors": [
+    { "id": "sergei-lukyanenko", "name": "Sergei Lukyanenko", "nameOriginal": "Сергей Васильевич Лукьяненко", "born": 1968, "died": null, "country": "RU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Zilant (Zilantkon)", "category": "Big Zilant", "year": 1998, "result": "winner", "source": { "label": "Википедия (ru), \"Лабиринт отражений\"", "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82_%D0%BE%D1%82%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9", "note": "The novel 'отмечен премией' of Zilantkon, the largest all-Russian convention of sf, fantasy and role-playing fans. The English Wikipedia article on the author names the award as the 'Big Zilant', 1998." }, "note": "Convention award, not on SFADB (whose Lukyanenko page lists only German prizes for other books)." }
+  ],
+  "synopsis": "In the near future a Moscow hacker's 'deep program' makes most people experience the network as reality, in the virtual city of Deeptown, which they cannot leave at will; only 'divers' can. Leonid, a St Petersburg diver who lives by commissions and thefts, is hired to rescue the 'Loser', a player stuck on level 33 of the game Labyrinth of Death whom the company's own divers cannot reach. Hunted by players, by the network's security and by the hacker Dibenko, and helped by Vika, the program he loves, he breaks the Loser out with a virus and hides him. The Loser returns where he came from without revealing who he is, and Leonid, in the grip of 'deep psychosis', meets Vika in real life: both had worn their own faces in the network all along.",
+  "readings": "The Russian Wikipedia presents it as cyberpunk 'with a human face', lyrical, moral and everyday, whose popularity came from its closeness to gamers' dreams and its warning against unlimited freedom (Dmitry Baikalov); Vladimir Vasilyev calls it 'именно русский киберпанк', while Boris Nevsky finds it lacks an ideological model of its own.",
+  "contentSources": [
+    { "label": "Википедия (ru), \"Лабиринт отражений\"", "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82_%D0%BE%D1%82%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9", "note": "Publication history, full plot with the ending, awards, criticism (Nevsky, Vasilyev, Pereslegin, Markova, Sirotin)." },
+    { "label": "Wikipedia (en), \"Sergei Lukyanenko\"", "url": "https://en.wikipedia.org/wiki/Sergei_Lukyanenko", "note": "Used for the author's data only (born Karatau, Kazakh SSR, 11 April 1968), because the SFE was unreachable (HTTP 429) and its entry slug could not be found." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8_%C2%AB%D0%9B%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82_%D0%BE%D1%82%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9%C2%BB.jpg",
+    "edition": "AST, Moscow, 1997 (series 'Звёздный лабиринт')",
+    "isFirstEdition": true,
+    "notes": "Non-free file hosted locally on the Russian Wikipedia (fair use, source ebooks-ru.eu), so a 'citation' cover; the file page and the infobox caption call it the cover of the first edition, but the file page gives no publisher, year or artist: the edition is taken from the article. Nothing on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Identity rests mainly on the Russian Wikipedia (AST 1997, roman, first of the Deeptown trilogy, followed by 'Фальшивые зеркала' and 'Прозрачные витражи'); the English Wikipedia author page agrees on the title and the 1998 award but gives no year for the book. The SFE could not be read: its server returned HTTP 429 throughout, and 'lukyanenko_sergei' returned 404; a search found no author entry, only mentions in the Aelita Award, Germany since 1990 and Worldcon entries. The Russian article also records a nomination for the readers' prize Sigma-F of the magazine Esli, with no year, left out of the awards. The screening's Fantlab prizes (Lituanicon 2001, Estonia's Stalker 2006) were not verified within the light-record limit and are left out. The Russian article spells the city 'Диптаун' (Diptown). Lukyanenko was born in the Kazakh SSR but lives and publishes in Russia, so RU."
+}

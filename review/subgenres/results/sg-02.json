@@ -1,0 +1,249 @@
+{
+  "batch": "sg-02",
+  "works": [
+    {
+      "id": "utopia",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "The Encyclopedia of Science Fiction: Utopias", "url": "https://sf-encyclopedia.com/entry/utopias", "note": "the theme entry \"Utopias\" names the work; Wikipedia's Utopia (book) infobox also gives \"Utopian fiction\"" }
+        }
+      ]
+    },
+    {
+      "id": "the-world-as-it-shall-be",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Émile Souvestre", "url": "https://en.wikipedia.org/wiki/%C3%89mile_Souvestre", "note": "\"a full-blown dystopia and science fiction novel\"" }
+        }
+      ]
+    },
+    {
+      "id": "flatland",
+      "subgenres": []
+    },
+    {
+      "id": "on-the-silver-globe",
+      "subgenres": [
+        { "id": "planetary-romance", "evidence": "inferred", "reason": "The castaways of a Moon expedition must cross the lunar surface and survive on its habitable side, and the Moon's harsh nature shapes their journey and the colony they found." }
+      ],
+      "doubt": "No source names it a planetary romance; Wikipedia's Lunar Trilogy page reads the trilogy as a utopia or dystopia, which concerns the later volumes rather than this first one."
+    },
+    {
+      "id": "the-lost-world",
+      "subgenres": [
+        {
+          "id": "lost-world",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Lost world", "url": "https://en.wikipedia.org/wiki/Lost_world", "note": "the article on the subgenre lists \"Arthur Conan Doyle's The Lost World (1912)\" among its works" }
+        }
+      ]
+    },
+    {
+      "id": "metropolis",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Metropolis (novel)", "url": "https://en.wikipedia.org/wiki/Metropolis_(novel)", "note": "category \"Dystopian novels\"" }
+        }
+      ],
+      "doubt": "The Wikipedia lead says only \"science fiction novel\"; the dystopia label comes from its category. The ending reconciles rulers and workers, but the society shown is plainly worse than ours."
+    },
+    {
+      "id": "cat-country",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Cat Country", "url": "https://en.wikipedia.org/wiki/Cat_Country", "note": "\"a dystopian satirical novel\"" }
+        }
+      ],
+      "doubt": "Set on Mars among its cat people, it could be read as a planetary romance, but Mars is an allegory of China rather than a world that shapes the plot; left out."
+    },
+    {
+      "id": "a-dream-of-peace",
+      "subgenres": [],
+      "doubt": "The title story is a spy tale about a hypnotic weapon hidden in radio broadcasts (spy-fi, so technothriller), but the work is a collection whose other stories do not share it; left out."
+    },
+    {
+      "id": "star-of-the-unborn",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia (de): Stern der Ungeborenen", "url": "https://de.wikipedia.org/wiki/Stern_der_Ungeborenen", "note": "\"eine utopische Gesellschaft ohne jeglichen Konflikt\"; the future world is called \"einer Utopie\"" }
+        }
+      ],
+      "doubt": "An ambiguous utopia: Werfel's Catholic verdict on the astromental future is mixed, but the definition includes ambiguous utopias."
+    },
+    {
+      "id": "the-demolished-man",
+      "subgenres": []
+    },
+    {
+      "id": "the-last-question",
+      "subgenres": []
+    },
+    {
+      "id": "antologia-brasileira-de-ficcao-cientifica",
+      "subgenres": []
+    },
+    {
+      "id": "the-terminal-beach",
+      "subgenres": [],
+      "doubt": "Set on the abandoned Eniwetok test site, it is a story of nuclear dread, but no civilisation-scale catastrophe has happened, so apocalyptic is left out."
+    },
+    {
+      "id": "camp-concentration",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Camp Concentration", "url": "https://en.wikipedia.org/wiki/Camp_Concentration", "note": "category \"Dystopian novels\"; set \"during a near-future American war\" in a secret military research prison" }
+        }
+      ],
+      "doubt": "The label comes from Wikipedia's category; the wider society is seen mostly through the camp."
+    },
+    {
+      "id": "slaughterhouse-five",
+      "subgenres": []
+    },
+    {
+      "id": "the-stepford-wives",
+      "subgenres": [],
+      "doubt": "A satirical feminist horror novel about one suburb; the sources found do not call it a dystopia, and it shows a town rather than a society, so dystopia is left out."
+    },
+    {
+      "id": "der-untergang-der-stadt-passau",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia (de): Der Untergang der Stadt Passau", "url": "https://de.wikipedia.org/wiki/Der_Untergang_der_Stadt_Passau", "note": "\"postapokalyptisch-dystopischer Science-Fiction-Roman\"" }
+        },
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia (de): Der Untergang der Stadt Passau", "url": "https://de.wikipedia.org/wiki/Der_Untergang_der_Stadt_Passau", "note": "\"postapokalyptisch-dystopischer Science-Fiction-Roman\"" }
+        }
+      ],
+      "doubt": "Dystopia is kept because the work shows a new feudal order in Passau built on the ruins of the plague; the collapse itself is primary."
+    },
+    {
+      "id": "the-passion-of-new-eve",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Passion of New Eve", "url": "https://en.wikipedia.org/wiki/The_Passion_of_New_Eve", "note": "\"The book is set in a dystopian United States where civil war has broken out\"" }
+        },
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Passion of New Eve", "url": "https://en.wikipedia.org/wiki/The_Passion_of_New_Eve", "note": "Background section: \"a post-apocalyptic United States\"" }
+        }
+      ],
+      "doubt": "Order vs. collapse is mixed: an America sliding into civil war, with oppressive enclaves (Beulah, Zero's commune). Which comes first is debatable."
+    },
+    {
+      "id": "the-restaurant-at-the-end-of-the-universe",
+      "subgenres": [],
+      "doubt": "A comic romp across the galaxy that parodies space opera; its tone is comic rather than romantic, and the sources found call it only comic science fiction, so space opera is left out."
+    },
+    {
+      "id": "the-anubis-gates",
+      "subgenres": [
+        {
+          "id": "steampunk",
+          "evidence": "named",
+          "source": { "label": "The Encyclopedia of Science Fiction: Steampunk", "url": "https://sf-encyclopedia.com/entry/steampunk", "note": "the theme entry \"Steampunk\" names the work" }
+        }
+      ]
+    },
+    {
+      "id": "fiasco",
+      "subgenres": [],
+      "doubt": "Its science (Titan, the black-hole manoeuvre, the Quinta system) is detailed, but no source found calls it hard SF and it is known more for its scepticism about contact; left out."
+    },
+    {
+      "id": "the-player-of-games",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Player of Games", "url": "https://en.wikipedia.org/wiki/The_Player_of_Games", "note": "category \"Space opera novels\"; the Culture series article adds \"According to critic Farah Mendelson, the Culture stories are space opera\"" }
+        }
+      ],
+      "doubt": "Most of the action takes place in the Empire of Azad, whose game shapes the plot, but the Empire is interstellar, so space opera rather than planetary romance."
+    },
+    {
+      "id": "dolly-city",
+      "subgenres": [],
+      "doubt": "A grotesque fable of a nightmarish city; no source found calls it a dystopia, and its city is surreal rather than a society extrapolated as a warning; left out."
+    },
+    {
+      "id": "the-terminal-experiment",
+      "subgenres": [],
+      "doubt": "A near-future murder mystery driven by misused mind copies could be a technothriller, but the sources found call it a mystery; left out."
+    },
+    {
+      "id": "parable-of-the-talents",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Parable of the Talents (novel)", "url": "https://en.wikipedia.org/wiki/Parable_of_the_Talents_(novel)", "note": "infobox genre \"Dystopian\"; \"a dystopian United States that has come under the grip of a Christian fundamentalist denomination\"" }
+        },
+        { "id": "apocalyptic", "evidence": "inferred", "reason": "The United States is still in the aftermath of the collapse of the Pox, and Jarret's regime is a tyranny built on its ruins." }
+      ]
+    },
+    {
+      "id": "the-scar",
+      "subgenres": [],
+      "doubt": "A New Weird sea voyage on a floating city in the secondary world of Bas-Lag; neither planetary romance nor extraordinary voyage fits a fantasy secondary world well; left out."
+    },
+    {
+      "id": "trencherman",
+      "subgenres": [
+        { "id": "apocalyptic", "evidence": "inferred", "reason": "Marlouw crosses a near-future South Africa that has collapsed under misrule and the Koeberg explosion, described by the Afrikaans Wikipedia as \"verwoes\" (ruined), to find his nephew on the family farm." }
+      ],
+      "doubt": "The Afrikaans Wikipedia (Eben Venter) calls it \"'n distopiese toekomstige Suid-Afrika\"; since the order has collapsed, the boundary rule gives apocalyptic and dystopia is left out."
+    },
+    {
+      "id": "leviathan-wakes",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Expanse (novel series)", "url": "https://en.wikipedia.org/wiki/The_Expanse_(novel_series)", "note": "\"Series of space opera novels by James S. A. Corey\"; Leviathan Wakes is the first novel" }
+        }
+      ],
+      "doubt": "The series is known for fairly realistic physics and Wikipedia files it under \"Hard science fiction\" as a category only; the protomolecule breaks the rigour, so hard SF is left out."
+    },
+    {
+      "id": "the-obelisk-gate",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Obelisk Gate", "url": "https://en.wikipedia.org/wiki/The_Obelisk_Gate", "note": "awards table: nominated in the Dragon Award category \"Apocalyptic Novel\"" }
+        }
+      ],
+      "doubt": "The Stillness, a far-future Earth whose seismic nature shapes the plot, could suggest planetary romance or dying Earth, but the sun is not failing and the sources call it science fantasy; left out."
+    },
+    {
+      "id": "prophet-song",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Prophet Song", "url": "https://en.wikipedia.org/wiki/Prophet_Song", "note": "\"Prophet Song is a 2023 dystopian novel by Irish author Paul Lynch\"" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "inne-piesni",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book by Wydawnictwo Literackie (Kraków) in 2003, 650 pages, with cover art by Tomasz Bagiński. A second edition followed in 2008 and an audiobook in 2011; translated into Russian (2014) and Bulgarian (2015).",
+  "firstEdition": { "publisher": "Wydawnictwo Literackie", "place": "Kraków", "year": 2003 },
+  "authors": [
+    { "id": "jacek-dukaj", "name": "Jacek Dukaj", "nameOriginal": null, "born": 1974, "died": null, "country": "PL", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Janusz A. Zajdel Award", "category": "Novel", "year": 2004, "result": "winner", "source": { "label": "Wikipedia (pl), \"Inne pieśni\"", "url": "https://pl.wikipedia.org/wiki/Inne_pie%C5%9Bni" }, "note": "Given as the award 'for 2003' (best novel); dated 2004 on the assumption that it was presented, as the Zajdel is, at the following year's Polcon. The pl Wikipedia's award sentence carries a citation-needed tag; the en Wikipedia also lists it." },
+    { "award": "SFinks Award", "category": "Novel", "year": 2004, "result": "winner", "source": { "label": "Wikipedia (pl), \"Inne pieśni\"", "url": "https://pl.wikipedia.org/wiki/Inne_pie%C5%9Bni" }, "note": "Given as the SFinks 'for 2003', no category stated; category and presentation year 2004 inferred, not read in a source." },
+    { "award": "Nautilus Award", "category": "Novel", "year": 2004, "result": "finalist", "source": { "label": "Wikipedia (pl), \"Inne pieśni\"", "url": "https://pl.wikipedia.org/wiki/Inne_pie%C5%9Bni" }, "note": "Nomination stated by the pl and en Wikipedias without year or category; both inferred (award for books of 2003)." }
+  ],
+  "synopsis": "Some twelve centuries after the fall of Rome, in a world where Aristotle's physics holds, every being is matter shaped by a Form, and the strongest Forms, the kratistoi, remake everyone within their anthos, their field of influence, in body and mind. Hieronim Berbelek, once a formidable strategos who drew others to obey him, was crushed by the kratistos called the Warlock and now lives as a meek merchant, shaped by stronger personalities. Events set him travelling, starting in Africa: from deep within the Warlock's territory, through the Library of Alexandria and a mysterious flying city, to a colony on the Moon, on a journey through which he may regain his Form.",
+  "readings": "The en Wikipedia reports a favourable reception centred on the original premise, an alternate Earth governed by different physics and philosophy: Remiezowicz (Esensja) found it a 'perfect puzzle' of seamless world-building, Orliński (Gazeta Wyborcza) 'the best work Dukaj has written so far', and Klęczar set it beside Le Guin's The Left Hand of Darkness.",
+  "contentSources": [
+    { "label": "Wikipedia (en), \"Other Songs (novel)\"", "url": "https://en.wikipedia.org/wiki/Other_Songs_(novel)", "note": "Publication (Wydawnictwo Literackie, 2003, 650 pp., cover by Tomasz Bagiński), plot set-up, reception (Remiezowicz, Orliński, Klęczar, Rusak), awards, Russian and Bulgarian translations." },
+    { "label": "Wikipedia (pl), \"Inne pieśni\"", "url": "https://pl.wikipedia.org/wiki/Inne_pie%C5%9Bni", "note": "Premise, 2008 edition and 2011 audiobook, Orliński's judgement, Zajdel and SFinks for 2003, Nautilus, PPNW and Paszport Polityki nominations." },
+    { "label": "The Science Fiction Awards Database, Jacek Dukaj", "url": "https://www.sfadb.com/Jacek_Dukaj", "note": "Lists only Ice (Locus 2026); nothing for this novel." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:InnePiesni_cover.png",
+    "edition": "Wydawnictwo Literackie, Kraków, 2003 (probable)",
+    "isFirstEdition": true,
+    "notes": "Non-free file local to the English Wikipedia (fair use, citation), 250 x 336 px, cover art by Tomasz Bagiński, captioned 'Polish edition cover'; the edition is not stated. Uploaded in July 2006, before the 2008 second edition, so it should show the 2003 first edition, but the file page names Supernowa as publisher and possible rights holder, which does not match. Not on Wikimedia Commons; the pl Wikipedia infobox has no cover."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The ending was not found: the pl and en Wikipedias give only the set-up, and the SFE (which might have given more) refused every connection during this research, so the synopsis stops at the journey. Award years are inferred from the sources' 'for 2003' and need checking against the award lists. Not recorded as awards: a nomination for the PPNW (Poznański Przegląd Nowości Wydawniczych) book of the year, which the en Wikipedia calls a 'special mention', and a Paszport Polityki nomination in literature, an award to the author for the year's work; neither source gives a year. Dukaj's dates from the batch's SFE note (born Tarnów, 30 July 1974)."
+}

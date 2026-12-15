@@ -1,0 +1,25 @@
+{
+  "id": "limbo",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book, Limbo, by Random House, New York, in 1952 (jacket by Philip Grushkin). The British edition was titled Limbo '90 (Secker and Warburg, London, 1953), and Penguin issued a cut text under that title in 1961.",
+  "firstEdition": { "publisher": "Random House", "place": "New York", "year": 1952 },
+  "authors": [
+    { "id": "bernard-wolfe", "name": "Bernard Wolfe", "nameOriginal": null, "born": 1915, "died": 1985, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "During a computer-run third world war, the neurosurgeon Dr Martine deserts to an uncharted island near Madagascar, where for eighteen years he refines the islanders' lobotomies against aggression and has a son. In 1990 he returns to America, now the shrunken Inland Strip. There he finds that his own notebooks, published by a former colleague, inspired Immob, a pacifist movement whose men amputate their limbs and wear cybernetic prostheses that cannot hold weapons. Immob has split into factions, a revived Olympics replaces war, and tension with the East is rising over a scarce metal the prostheses need. Seeing Immob as no better than lobotomy, Martine resolves to act; the sources read stop there.",
+  "readings": "The SFE calls Limbo a 'large and extravagant Satire', 'perhaps the finest sf novel of ideas' of the 1950s, grounded in psychoanalysis and 'the masochistic instinct in modern Man'. It suggests the book can be read as 'a corrosive assault upon the premises and instruments of sf itself', anticipating the New Wave's critiques.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wolfe, Bernard\"", "url": "https://sf-encyclopedia.com/entry/wolfe_bernard" },
+    { "label": "Wikipedia, \"Bernard Wolfe\"", "url": "https://en.wikipedia.org/wiki/Bernard_Wolfe", "note": "No article on the novel exists; the author's article gives the Limbo '90 title, reviews by Boucher and McComas (1953) and Miller (1954), Ballard's praise, Hayles (1999) and Ryder (2020)." },
+    { "label": "Worlds Without End, review of Limbo by Scott Laz", "url": "https://worldswithoutend.com/novel_review.asp?ID=1777", "note": "Plot up to Martine's decision to act: the island near Madagascar, the Inland Strip, the notebooks behind Immob, the Olympics; stops before the ending." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Synopsis without its ending: the SFE, the author's Wikipedia article and the reviews found (Worlds Without End, Hachette's Masterworks blurb) all stop before it; the ending must be added from the text or a fuller study (Hayles, How We Became Posthuman, ch. 5) before coding. The Worlds Without End review is a fourth source, read for the plot only. Identity: Random House, New York, 1952 in the SFE; the author's Wikipedia article gives 1952 too. No award: the sfadb page for Wolfe reads 'No Awards Records'. Cover: no Wikipedia article on the novel and no file on Commons, so no candidate; the SFE credits the 1952 jacket to Philip Grushkin."
+}

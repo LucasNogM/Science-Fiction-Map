@@ -1,0 +1,202 @@
+{
+  "coder": "ctx-55 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "parable-of-the-talents",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the Christian America theocracy rising in a collapsing US; social-engineering covers the shock collars and re-education camps. Horizon +1: Earthseed spreads and its first starship colonists leave, but at the cost of Acorn and of Lauren's daughter, who never forgives her; the daughter's framing voice keeps Lauren's leadership open to criticism without making the work ambivalent."
+    },
+    {
+      "id": "teranesia",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The novum is a gene that lets organisms use quantum superposition to select fit variants, accelerating the mutation of Moluccan species; coded as biological-alteration (change by nature), not genetic-engineering, since the research file gives no human design. Novum 0 rather than -1: the protein threatens Prabir's mind, but the work treats it as a phenomenon to understand and Madhusree preserves it. Horizon +1 from Prabir's full recovery after the parents' deaths in the civil war; the file says Wikipedia's account of the ending is terse."
+    },
+    {
+      "id": "revelation-space",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum: the relics of the extinct Amarantin and the artificial world Cerberus, excavated by Sylveste; alien-contact carries the Inhibitors and Sun Stealer, the novel's answer to the Fermi paradox (a development of the berserker idea); space-travel for the relativistic lighthugger travel SFE stresses. Novum -1: the relics are a trap, but the work keeps their wonder (the neutron-star computer that keeps the dead). Horizon 0: the wager is stopped, yet the Inhibitor threat remains open."
+    },
+    {
+      "id": "the-telling",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: the research file's sources stop at Sutty's reconciliation with the Monitor, and one search found only a reviewer saying the ending leaves Aka's future unclear, so the horizon stays 0 (the critics' readings of reconciliation and hope would argue for +1). Novum -1 rather than -2: the Corporation's suppression of the Telling is condemned, but the work humanizes its Monitor and sets it beside Earth's own religious terror, so the attack is on fundamentalism of both kinds; the Ekumen is the observer frame."
+    },
+    {
+      "id": "light",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum: the Kefahuchi Tract, a singularity without an event horizon that defeats every civilization trying to decode it, with the Kearney-Tate physics that opens space; cyborgs-body-modification for Seria Mau fused with her K-ship. Ending not firmly sourced: the research file has only SFE's reveal of the uplift project and a blog's remark that both timelines turn toward a more optimistic future, so the horizon stays 0 (+1 is plausible). Gender-sexuality at 1 rests on the Tiptree win, not on any reading in the file."
+    },
+    {
+      "id": "shadow-puppets",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum: the war among Earth's nations (China, the Muslim Caliphate, Peter's Hegemony) waged by former Battle School commanders; genetic-engineering for Bean's lethal engineered gene and the embryos Volescu makes. Society 0 rather than -1: the world is at war but not examined as a social order. Horizon +1 rather than 0: Achilles is killed and Peter restored as Hegemon, at the cost of the still-missing embryos the series goes on to pursue."
+    },
+    {
+      "id": "the-speed-of-dark",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: an experimental treatment that reverses adult autism, in a future where it is cured in infancy (biological-alteration, a treatment that remakes the mind). Critics split on the work's attitude to the cure: SFE reads a fierce advocacy of autistic difference, Ada Hoffmann a book that decides eradication is not so bad; novum 0 records the balance (the coercion is condemned, the free choice is shown as growth), and the work's own doubt (the new Lou cannot see why the old one agreed) falls short of a sustained ambivalence. Horizon +1: Lou content working in space, at the cost of his former self."
+    },
+    {
+      "id": "the-time-travelers-wife",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: involuntary time travel as a genetic disorder, a fixed timeline in which Henry's older selves shape Clare's childhood (develops: time travel recast as affliction and as the shape of a marriage). Novum -1: the condition strands Henry naked and unwilling, costs him his feet and kills him, though it also makes the love story. Horizon 0 rather than -1: Henry's foretold death leaves Clare waiting, softened by the promised last meeting; critics split between predestined fate (Walter) and randomness (Maas, the author), which is why determinism is central."
+    },
+    {
+      "id": "market-forces",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Novum: a 2049 Britain where corporate competition is literal violence, executives duel in cars for contracts and firms invest in foreign wars and coups for a share of the winners' GDP. Mode develops rather than satirizes: the extrapolation is satirical in intent but grim, not comic. Horizon -2 rather than -1: Chris refuses the UN's offer of escape, kills his friend, becomes a partner and dictates to a client state, so the system absorbs him; war-violence held at 2, though the ethics of violence runs through the whole book."
+    },
+    {
+      "id": "accelerando",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [
+        "No novum code names the technological Singularity as such, the runaway acceleration that turns civilization posthuman (Vinge's concept, which SFE says shaped Stross more than any other); coded as artificial-intelligence (the Vile Offspring, Aineko) with mind-uploading and the Matrioshka-brain megastructure. A 'technological-singularity' novum code, or a widening of artificial-intelligence to include it, would fit this work and its line."
+      ],
+      "notes": "Ending unknown: neither SFE nor Wikipedia says how Aineko's offer resolves, and the synopsis's last line follows a review of the final story, so the horizon stays 0. Ambivalent and novum 0 because the work deliberately sustains two readings: an exuberant techno-optimist surface and, by Stross's own account, horrors beneath it (most humans wiped out and revived damaged by the Vile Offspring, the survivors driven out to Saturn). Corporate-power stands for the predatory posthuman economics (Economics 2.0, the dead Matrioshka brain's economy)."
+    }
+  ]
+}

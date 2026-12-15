@@ -1,0 +1,58 @@
+{
+  "id": "the-dispossessed",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Harper and Row, New York, in 1974, as The Dispossessed: An Ambiguous Utopia (jacket by Fred Winkowski).",
+  "firstEdition": { "publisher": "Harper & Row", "place": "New York", "year": 1974 },
+  "authors": [
+    { "id": "ursula-k-le-guin", "name": "Ursula K. Le Guin", "nameOriginal": null, "born": 1929, "died": 2018, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Jupiter Award", "category": "Novel", "year": 1975, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" }, "note": "Second place." },
+    { "award": "Ditmar Award", "category": "International SF", "year": 1975, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1989, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1990, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1991, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Prometheus Award", "category": "Hall of Fame", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } }
+  ],
+  "synopsis": "Shevek, a physicist from Anarres, the arid moon settled some 170 years earlier by followers of the anarchist thinker Odo, becomes the first Anarresti in generations to travel to the rich planet Urras. The chapters alternate between his stay on Urras and his earlier life on Anarres. On Anarres, a society without money, laws or government, he grows up, works on a General Temporal Theory, finds his partner Takver and has a daughter, but runs into the jealous senior physicist Sabul, who controls publication, a drought that sends him to years of hard labour, and a creeping conformity; with a dissident syndicate he decides to take his theory to Urras. In the capitalist, patriarchal state of A-Io he is feted but kept inside a university, and realizes that its physicists mean to use his theory for their state's power. He escapes, joins a mass workers' demonstration that is crushed by force, and takes refuge in the Terran embassy, asking that his theory be given to all worlds, which will make possible the ansible, the instant communicator. He goes home on a Hainish ship with an officer, Ketho, who wants to see Anarres, and the novel ends as they land, uncertain of their welcome.",
+  "readings": "The SFE entry calls it Le Guin's most richly textured sf work: its central image is a wall 'that physically and psychically blocks any marriage of dualisms', and the anarchist society, at first the more appealing, proves 'blinkered and emotionally regimented', so that the subtitle signals 'there are seldom absolutes'. For Tom Moylan it is the best known of the 1970s 'critical utopias', which keep the utopian impulse while showing difference and imperfection within utopia itself; Gerald Jonas found it persuasive enough to 'put a stop to the writing of prescriptive Utopias'. Feminist critics are divided: Sarah LeFanu notes that its women stay secondary to a conventional male hero. The attitude is hopeful but self-critical: anarchism is the better choice, yet it must keep renewing itself against its own walls.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Le Guin, Ursula K\"", "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k" },
+    { "label": "Wikipedia (en), \"The Dispossessed\"", "url": "https://en.wikipedia.org/wiki/The_Dispossessed", "note": "Plot; themes; Moylan, Jonas, Bierman, LeFanu, Morrison, Marcellino; Le Guin on her sources." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheDispossed(1stEdHardcover).jpg",
+    "edition": "Harper & Row, New York, 1974, hardcover (jacket by Fred Winkowski)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of first edition (hardcover)'; the jacket artist is credited by SFE and the Wikipedia infobox. The only Commons match for the title is a fan illustration ('Anarres and Urras.jpg'), not a cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Post-Scarcity Anarchism (Murray Bookchin, 1971)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Many of the philosophical underpinnings and ecological concepts came from Murray Bookchin's Post-Scarcity Anarchism (1971), according to a letter Le Guin sent to Bookchin.",
+      "source": { "label": "Wikipedia (en), \"The Dispossessed\"", "url": "https://en.wikipedia.org/wiki/The_Dispossessed", "note": "Non-fiction. The same article quotes Le Guin: her reading of utopias 'led me to the nonviolent anarchist writers such as Peter Kropotkin and Paul Goodman'." }
+    },
+    {
+      "work": "Triton (Samuel R. Delany, 1976)",
+      "corpusId": "triton",
+      "type": "response",
+      "direction": "later",
+      "quote": "Delany has said that Trouble on Triton was written partly in dialogue with Ursula K. Le Guin's anarchist science fiction novel The Dispossessed, whose subtitle was An Ambiguous Utopia.",
+      "source": { "label": "Wikipedia (en), \"Trouble on Triton\"", "url": "https://en.wikipedia.org/wiki/Trouble_on_Triton", "note": "Cites a 1990 Science Fiction Studies interview with Delany; Triton is subtitled An Ambiguous Heterotopia." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (Harper and Row, New York, 1974). The Campbell Memorial Award gave places rather than a shortlist; second place is recorded as finalist. The Prometheus Hall of Fame entries (nominated 1989-1991, inducted 1993) are for this work and are recorded one per year. The Wikipedia article dates the in-universe setting via Ian Watson's chronology and calls the novel the fifth Hainish book."
+}

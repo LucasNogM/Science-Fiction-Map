@@ -1,0 +1,34 @@
+{
+  "id": "chasm-city",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel, Chasm City, by Victor Gollancz, London, in 2001, with a cover by Chris Moore; a standalone set in the Revelation Space (Inhibitors) universe.",
+  "firstEdition": { "publisher": "Gollancz", "place": "London", "year": 2001 },
+  "authors": [
+    { "id": "alastair-reynolds", "name": "Alastair Reynolds", "nameOriginal": null, "born": 1966, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award", "category": "Novel", "year": 2002, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Alastair Reynolds", "url": "https://www.sfadb.com/Alastair_Reynolds" }, "note": "BSFA Award for novels of 2001, presented in 2002; Wikipedia's list dates it 2001." },
+    { "award": "Seiun Award", "category": "Translated long form", "year": 2007, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Alastair Reynolds", "url": "https://www.sfadb.com/Alastair_Reynolds" }, "note": "Nomination for the Japanese translation." }
+  ],
+  "synopsis": "Tanner Mirabel, a security specialist from the colony Sky's Edge and once bodyguard to the arms dealer Cahuella, crosses interstellar space to Yellowstone to kill Argent Reivich, the aristocrat he blames for the death of Cahuella's wife. He finds the system ruined by the Melding Plague, an alien nanotech infection: Chasm City, once a forest of shape-changing towers, is a slum below a decadent elite in the Canopy, and the Glitter Band of ten thousand habitats has become the Rust Belt. Reivich proves cleverer than expected, his motives more complex, and a virus floods Tanner with memories of Sky Haussmann, the revered and hated founder of Sky's Edge, until Tanner can no longer be sure who he is.",
+  "readings": "The French Wikipedia, citing Nick Gevers, reads it as an interstellar revenge thriller that is really a quest into the hero's own depths, 'a kind of archaeology of his soul', and sets its divided, decaying city in the tradition of post-industrial dystopia, from Metropolis to Neuromancer, with critics faulting its pacing and loose ends.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Reynolds, Alastair\"", "url": "https://sf-encyclopedia.com/entry/reynolds_alastair" },
+    { "label": "Wikipedia (en), Chasm City", "url": "https://en.wikipedia.org/wiki/Chasm_City" },
+    { "label": "Wikipédia (fr), La Cité du gouffre", "url": "https://fr.wikipedia.org/wiki/La_Cit%C3%A9_du_gouffre", "note": "Read because the English article stops before the ending; it stops there too." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Chasm_City_cover_(Amazon).jpg",
+    "edition": "Victor Gollancz, London, edition and year not identified",
+    "isFirstEdition": false,
+    "notes": "Fair-use file in the English Wikipedia infobox, taken from Amazon.com; the file page names Victor Gollancz Ltd as publisher but gives no year, format or artist. The SFE credits the 2001 Gollancz hardcover's cover to Chris Moore, and the Wikipedia infobox names Chris Moore too, so this may be the first edition; a reviewer should check. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (London: Gollancz, 2001) and Wikipedia. The synopsis lacks the ending: neither the SFE, the English Wikipedia nor the French Wikipedia (an extra page read for this purpose) describes the climax, the narrator's true identity or Reivich's fate, and two web searches found only blurbs. A coder needs another source for the ending before judging the outlook. Left out of the awards: the 2002 Locus sf novel poll (9th place, below the top five kept for pre-2009 polls). SFE: Alastair Preston Reynolds, born 13 March 1966, Barry, Wales."
+}

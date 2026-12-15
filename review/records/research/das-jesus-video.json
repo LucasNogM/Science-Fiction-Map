@@ -1,0 +1,77 @@
+{
+  "id": "das-jesus-video",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main",
+      "format"
+    ],
+    "corrections": [
+      {
+        "field": "titles.first",
+        "corpus": null,
+        "found": "Jesus-Video",
+        "source": {
+          "label": "Wikipedia (de), \"Das Jesus-Video (Roman)\"",
+          "url": "https://de.wikipedia.org/wiki/Das_Jesus_Video_(Roman)"
+        },
+        "note": "The 1998 Schneekluth hardcover was titled 'Jesus-Video'; the 2000 Bastei Lübbe paperback added the article, 'Das Jesus-Video'. A minor variant: the reviewer may judge it below the protocol's threshold for titles.first."
+      }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover titled Jesus-Video by Schneekluth, Munich, in 1998, to little response; the Bastei Lübbe paperback of 2000, retitled Das Jesus-Video, became a bestseller.",
+  "firstEdition": {
+    "publisher": "Schneekluth",
+    "place": "Munich",
+    "year": 1998
+  },
+  "authors": [
+    {
+      "id": "andreas-eschbach",
+      "name": "Andreas Eschbach",
+      "nameOriginal": null,
+      "born": 1959,
+      "died": null,
+      "country": "DE",
+      "gender": "man"
+    }
+  ],
+  "awards": [
+    {
+      "award": "Kurd-Laßwitz-Preis",
+      "category": "Bester Roman",
+      "year": 1999,
+      "result": "winner",
+      "source": {
+        "label": "Wikipedia (de), \"Kurd-Laßwitz-Preis\"",
+        "url": "https://de.wikipedia.org/wiki/Kurd-La%C3%9Fwitz-Preis"
+      },
+      "note": "The list is by award year; the prize honours the previous year's production."
+    },
+    {
+      "award": "Deutscher Science-Fiction-Preis",
+      "category": "Bester Roman",
+      "year": 1999,
+      "result": "winner",
+      "source": {
+        "label": "Wikipedia (de), \"Deutscher Science-Fiction-Preis\"",
+        "url": "https://de.wikipedia.org/wiki/Deutscher_Science-Fiction-Preis"
+      },
+      "note": "Also in the de Wikipedia article on the novel, as Eschbach's fourth DSFP."
+    }
+  ],
+  "synopsis": "On a dig in Israel, the American student Stephen Foxx finds a two-thousand-year-old skeleton with the manual of a camera not yet on sale: a time traveller seems to have filmed Jesus. The media magnate John Kaun hunts for the camera; Stephen, with Judith Menez and her brother, races him from a tunnel under the Western Wall to the desert monastery whose monks guard it. Kaun seizes it; a Vatican agent shoots at him and takes the tape to destroy it. Years later the archaeologist Wilford-Smith shows Foxx a cassette found near Qumran in 1947, Jesus at everyday tasks, already copied worldwide. In an epilogue Foxx meets John, a young tourist with a new camera: the future time traveller.",
+  "readings": "None of the sources read gives a critical interpretation. German Wikipedia reports only the book's quiet start and its paperback bestseller success, and notes that the 2002 ProSieben film changed the story, above all its ending; within the novel the video transforms Foxx, while the writer Eisenhardt, disappointed, suspects it is staged.",
+  "contentSources": [
+    {
+      "label": "Wikipedia (de), \"Das Jesus-Video (Roman)\"",
+      "url": "https://de.wikipedia.org/wiki/Das_Jesus_Video_(Roman)"
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Record marked 'light'. The SFE entry (sf-encyclopedia.com/entry/eschbach_andreas) could not be reached (connection reset on every attempt in this session); Munich as place of the first edition and the author's birth (Ulm, 15 September 1959) come from the screening's note on that SFE entry, not from a page read here. The sfadb page for Eschbach lists awards for Die Haarteppichknüpfer and NSA only, none for this novel, since it does not cover the German awards; those come from the de Wikipedia award lists. Titles: the corpus's main title 'Das Jesus Video' matches the SFE and DSFP spelling; the first edition's 'Jesus-Video' is filed as a titles.first correction. No English translation is listed by de Wikipedia (ten other languages are). The epilogue makes clear that the young tourist John is the man who will, by accident, fall back in time and film Jesus; Kaun's fate is not stated. No cover on Commons (only author photos in Category:Andreas Eschbach) and no infobox image in the de Wikipedia article."
+}

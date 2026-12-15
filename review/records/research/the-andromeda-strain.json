@@ -1,0 +1,59 @@
+{
+  "id": "the-andromeda-strain",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by Alfred A. Knopf, New York, on 12 May 1969 (jacket by Paul Bacon), the first novel published under Crichton's own name; it became an immediate bestseller.",
+  "firstEdition": { "publisher": "Alfred A. Knopf", "place": "New York", "year": 1969 },
+  "authors": [
+    { "id": "michael-crichton", "name": "Michael Crichton", "nameOriginal": null, "born": 1942, "died": 2008, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1971, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Michael Crichton", "url": "https://www.sfadb.com/Michael_Crichton" }, "note": "Best translated long work, for the Japanese translation." }
+  ],
+  "synopsis": "A military satellite built to collect upper-atmosphere microbes for biological weapons comes down near Piedmont, Arizona; the team sent to recover it falls silent, and an overflight finds the townspeople dead. The government activates Wildfire, a secret team of scientists led by Jeremy Stone, who recover the capsule and the only two survivors, an old, ill man who drinks Sterno and a crying baby, and take them to an underground laboratory in Nevada fitted with a nuclear self-destruct device. They find that the agent, code-named Andromeda, is a crystalline organism without DNA or proteins that kills by clotting the blood; it grows only within the narrow pH range of healthy blood, which is why the survivors, one acidic and one alkaline, lived. Andromeda mutates into a form harmless to people that eats plastic, breaches the lab's seals and arms the self-destruct, whose blast would feed it. Mark Hall, the unmarried 'odd man' who holds the key, fights through the lab's automated defences and disarms the bomb with seconds to spare. Andromeda drifts into the upper atmosphere, and a manned spacecraft later burns up when its heat shield is eaten away.",
+  "readings": "The SFE entry gives only the premise, 'microscopic spores from space attack the American West', and the book's success. Wikipedia notes that it 'is presented as a report from a secret government project', with printouts and diagrams, and is 'one of the books credited with creating the techno-thriller genre' (William F. Ryan, 1993); Crichton traced its method to Deighton's The IPCRESS File. Christopher Lehmann-Haupt (New York Times) wrote that 'he had me convinced it was all really happening', and Marwan Kadhim Mohammed (2024) reads its scientific documentation as blurring 'the line between reality and imagination'. Wikipedia's article on Crichton places it among his stories of sophisticated systems failing despite their safeguards: the crisis begins with a germ-warfare satellite, and the 'odd-man hypothesis' proves a cover for putting a nuclear weapon beyond government control. The attitude is alarmed rather than hostile to science.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Crichton, Michael\"", "url": "https://sf-encyclopedia.com/entry/crichton_michael", "note": "Bibliography: New York: Alfred A Knopf, 1969, hb/Paul Bacon; 'an immediate bestseller'; filmed 1971." },
+    { "label": "Wikipedia (en), \"The Andromeda Strain\"", "url": "https://en.wikipedia.org/wiki/The_Andromeda_Strain", "note": "Knopf, 12 May 1969; plot; reviews; techno-thriller (Ryan, 1993); IPCRESS File; sequel." },
+    { "label": "Wikipedia (en), \"Michael Crichton\"", "url": "https://en.wikipedia.org/wiki/Michael_Crichton", "note": "Born Chicago, 23 October 1942; died Los Angeles, 4 November 2008; 'fiction as fact'; systems failing despite safeguards." },
+    { "label": "Marwan Kadhim Mohammed, \"Science, Fiction, and Contemporary Media: Blurred Borders in Knowledge Dissemination in Michael Crichton's The Andromeda Strain\", Lark 16:4 (2024), abstract", "url": "https://lark.uowasit.edu.iq/index.php/lark/article/view/3812" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Big-andromedastrain.jpg",
+    "edition": "Alfred A. Knopf, New York, 1969, hardcover (jacket by Paul Bacon)",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, captioned 'First edition cover' in the infobox; the file page itself names no edition, source or artist, so the identification rests on the caption. SFE credits the first-edition jacket to Paul Bacon. Nothing on Wikimedia Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "The IPCRESS File (Len Deighton, 1962)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Crichton was inspired to write the novel after reading The IPCRESS File by Len Deighton while studying in the UK.",
+      "source": { "label": "Wikipedia (en), \"The Andromeda Strain\"", "url": "https://en.wikipedia.org/wiki/The_Andromeda_Strain", "note": "Crichton is quoted: 'a lot of Andromeda is traceable to Ipcress in terms of trying to create an imaginary world using recogniseable techniques and real people'." }
+    },
+    {
+      "work": "The Andromeda Evolution (Daniel H. Wilson, 2019)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "A sequel titled The Andromeda Evolution written by Daniel H. Wilson was published on November 12, 2019.",
+      "source": { "label": "Wikipedia (en), \"The Andromeda Strain\"", "url": "https://en.wikipedia.org/wiki/The_Andromeda_Strain" }
+    },
+    {
+      "work": "Sphere (Michael Crichton, 1987)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Crichton had begun writing Sphere in 1967 as a companion piece to The Andromeda Strain.",
+      "source": { "label": "Wikipedia (en), \"Michael Crichton\"", "url": "https://en.wikipedia.org/wiki/Michael_Crichton", "note": "A companion piece, not a sequel; the type is uncertain and a reviewer may drop it." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Alfred A Knopf, 1969) and Wikipedia (Knopf, 12 May 1969). The adaptations (Robert Wise's film, 1971; the 2008 miniseries) are not recorded as relations. Wikipedia presents the cause of the spacecraft's loss (Andros V, its heat shield eaten by the organism) as likely, not certain. Ryan's 1993 Virginia Quarterly Review article could not be reached; the techno-thriller claim is taken from Wikipedia's citation of it."
+}

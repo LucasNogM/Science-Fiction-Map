@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "a-prayer-for-the-crown-shy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "robots-androids",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3
+        },
+        {
+          "code": "personhood",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        },
+        {
+          "code": "alienation",
+          "weight": 1
+        },
+        {
+          "code": "ecology-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 2,
+        "novum": 1,
+        "horizon": 0,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept alienation (A, B); dropped religion-faith (A); kept ecology-nature (A, C); dropped human-nature (B); kept mortality (B, C); dropped embodiment (C)"
+    }
+  ]
+}

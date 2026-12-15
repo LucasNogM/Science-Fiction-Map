@@ -1,0 +1,332 @@
+{
+  "coder": "ctl-06",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "who|budrys",
+      "title": "Who?",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Who? (novel)\"", "url": "https://en.wikipedia.org/wiki/Who%3F_(novel)" }
+      ],
+      "notes": "Horizon between 0 and -1 (Martino retreats to his farm, watched for life, identity never settled); kept at 0 by the conservative rule."
+    },
+    {
+      "key": "squares of the city|brunner",
+      "title": "The Squares of the City",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Squares of the City\"", "url": "https://en.wikipedia.org/wiki/The_Squares_of_the_City" },
+        { "label": "SFE, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john" },
+        { "label": "Science Fiction Ruminations, review of The Squares of the City", "url": "https://sciencefictionruminations.com/2024/03/02/book-review-john-brunners-the-squares-of-the-city-1965/" }
+      ],
+      "notes": "Near-future political novel built on a chess game, with subliminal TV manipulation as its novum; no page read gives the ending (the one review that might was refused), so horizon stays at 0."
+    },
+    {
+      "key": "dragonquest|mccaffrey",
+      "title": "Dragonquest",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Dragonquest\"", "url": "https://en.wikipedia.org/wiki/Dragonquest" },
+        { "label": "Wikipedia, \"Dragonriders of Pern\"", "url": "https://en.wikipedia.org/wiki/Dragonriders_of_Pern" }
+      ],
+      "notes": "Boundary kind taken from the corpus screening; no page read gives the resolution beyond F'nor's failed flight to the Red Star (the Pern wiki and summary sites refused), so horizon stays at 0."
+    },
+    {
+      "key": "missing man|maclean",
+      "title": "Missing Man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"MacLean, Katherine\"", "url": "https://sf-encyclopedia.com/entry/maclean_katherine" },
+        { "label": "Goodreads, \"Missing Man\" (description and reader reviews)", "url": "https://www.goodreads.com/book/show/4746203" }
+      ],
+      "notes": "The ending has George refuse the power to control people while the book leaves open whether benevolent control is better than malevolent, and the reviews do not say whether the city is saved, so horizon is 0 as an open ending."
+    },
+    {
+      "key": "little big|crowley",
+      "title": "Little, Big",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: contemporary faerie fantasy with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Little, Big\"", "url": "https://en.wikipedia.org/wiki/Little,_Big" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "journal of nicholas the american|kennedy",
+      "title": "The Journal of Nicholas the American",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "empathy", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Kennedy, Leigh\"", "url": "https://sf-encyclopedia.com/entry/kennedy_leigh" },
+        { "label": "Kirkus Reviews, \"The Journal of Nicholas the American\"", "url": "https://www.kirkusreviews.com/book-reviews/leigh-kennedy/the-journal-of-nicholas-the-american/" }
+      ],
+      "notes": "After Susanne's death Nicholas falls catatonic and a therapist brings him back, so he may heal: hopeful at a cost, though uncertain."
+    },
+    {
+      "key": "bone dance|bull",
+      "title": "Bone Dance",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Bone Dance\"", "url": "https://en.wikipedia.org/wiki/Bone_Dance" },
+        { "label": "Encyclopedia.com, \"Bull, Emma 1954-\"", "url": "https://www.encyclopedia.com/children/scholarly-magazines/bull-emma-1954" }
+      ],
+      "notes": "Post-nuclear cyberpunk whose Sparrow is a clone grown to host the body-jumping Horsemen, with vodou loa and Tarot that read as magic; no page read resolves the Horsemen's feud (TV Tropes refused), so horizon stays at 0."
+    },
+    {
+      "key": "silent strength of stones|hoffman",
+      "title": "The Silent Strength of Stones",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: contemporary fantasy of a family with magical talents",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Nina Kiriki Hoffman\"", "url": "https://en.wikipedia.org/wiki/Nina_Kiriki_Hoffman" }
+      ],
+      "notes": "No article on the novel and the SFE refused the connection; the author page lists it as a fantasy novel (World Fantasy Award finalist) in her magically talented families sequence."
+    },
+    {
+      "key": "harry potter and the goblet of fire|rowling",
+      "title": "Harry Potter and the Goblet of Fire",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: school of wizardry and magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Harry Potter and the Goblet of Fire\"", "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "salt roads|hopkinson",
+      "title": "The Salt Roads",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: a goddess moves through women's lives across history, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Salt Roads\"", "url": "https://en.wikipedia.org/wiki/The_Salt_Roads" },
+        { "label": "SFE, entry \"Hopkinson, Nalo\"", "url": "https://sf-encyclopedia.com/entry/hopkinson_nalo" }
+      ],
+      "notes": "Wikipedia tags it science fiction and time travel, but its passage through time is the goddess's possession of women, and the SFE says it cannot be understood in sf terms."
+    },
+    {
+      "key": "new moon s arms|hopkinson",
+      "title": "The New Moon's Arms",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: magic-realist tale of a finding gift and a sea people, with no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Hopkinson, Nalo\"", "url": "https://sf-encyclopedia.com/entry/hopkinson_nalo" }
+      ],
+      "notes": "No Wikipedia article; the SFE only says it subtly fabulates, so the premise (a woman's returning gift for finding lost things, a child of the sea people) comes from general knowledge."
+    },
+    {
+      "key": "dance with dragons|martin",
+      "title": "A Dance with Dragons",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with magic and dragons",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Dance with Dragons\"", "url": "https://en.wikipedia.org/wiki/A_Dance_with_Dragons" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "coming home|mcdevitt",
+      "title": "Coming Home",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Coming Home (McDevitt novel)\"", "url": "https://en.wikipedia.org/wiki/Coming_Home_(McDevitt_novel)" },
+        { "label": "Metaphorosis Reviews, \"Coming Home - Jack McDevitt\"", "url": "https://reviews.metaphorosis.com/?p=607" },
+        { "label": "Amazing Stories, \"Review: Coming Home by Jack McDevitt\"", "url": "https://amazingstories.com/?p=58343" }
+      ],
+      "notes": "A far-future antiquities mystery about relics of our own spaceflight era, kept in rather than a mystery boundary; none of the pages read says whether the relics are found or the Capella rescued (Locus refused), so horizon stays at 0."
+    },
+    {
+      "key": "blackfish city|miller",
+      "title": "Blackfish City",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "pandemic", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Miller, Sam J\"", "url": "https://sf-encyclopedia.com/entry/miller_sam_j" },
+        { "label": "Strange Horizons, review of Blackfish City", "url": "https://strangehorizons.com/non-fiction/reviews/blackfish-city-by-sam-j-miller/" }
+      ],
+      "notes": "The plot moves toward revolution and ends, per Strange Horizons, on a hopeful but unassured note with a family-pod bound across species; the nanobonding to an orca and a polar bear is left uncoded for the three main nova."
+    },
+    {
+      "key": "unbroken|clark",
+      "title": "The Unbroken",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with magic tied to faith",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Unbroken\"", "url": "https://en.wikipedia.org/wiki/The_Unbroken" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "everlasting|harrow",
+      "title": "The Everlasting",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Arthurian-style legend in an invented country, with an enchanted sword and a time loop not framed scientifically",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Everlasting (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Everlasting_(novel)" }
+      ],
+      "notes": "The SFE refused the connection; a search of reviews describes the time travel through the enchanted blade, the legend and the loop, never as technology."
+    }
+  ]
+}

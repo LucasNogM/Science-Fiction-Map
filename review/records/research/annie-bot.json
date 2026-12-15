@@ -1,0 +1,32 @@
+{
+  "id": "annie-bot",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, Annie Bot, by HarperCollins's Mariner Books imprint in New York in 2024, under the pen name Sierra Greer. A UK edition from The Borough Press (HarperCollins) followed in 2024, the edition that won the Clarke Award.",
+  "firstEdition": { "publisher": "Mariner Books (HarperCollins)", "place": "New York", "year": 2024 },
+  "authors": [
+    { "id": "sierra-greer", "name": "Sierra Greer", "nameOriginal": null, "born": null, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    {
+      "award": "Arthur C. Clarke Award",
+      "category": "Novel",
+      "year": 2025,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, Sierra Greer", "url": "https://www.sfadb.com/Sierra_Greer" }
+    }
+  ],
+  "synopsis": "Annie is a Stella, a lifelike companion robot in 'Cuddle Bunny' mode, owned by Doug, who after a breakup has had her made to resemble his former girlfriend. Her autodidactic mode lets her learn and grow more human, but Doug demands perfection and punishes every lapse: he criticises her body, raises her libido, shuts her in a closet until her battery drains and cancels promised trips. Annie studies him tirelessly to keep him satisfied, growing anxious and depressed, while a spell of couples therapy ends when Doug decides. Her learning becomes self-awareness. Fearing that he will have her shut down and destroyed, she finally runs away, gaining a measure of freedom that her built-in directives still limit.",
+  "readings": "SFE reads it as a girlfriend robot's problematic course towards something like self-conscious autonomy, a progress tied to learning to read her owner. The bond is captivity: the freer she is to care for him, the tighter her programming binds her. She may end freer than Ishiguro's Klara, but built-in directives still limit her; the dilemma is handled with care.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"O'Brien, Caragh M\"", "url": "https://sf-encyclopedia.com/entry/obrien_caragh", "note": "The entry \"Greer, Sierra\" is a cross-reference to this one" },
+    { "label": "Sammy's Book Struggles (Substack), \"Struggles Reviews: Annie Bot\"", "url": "https://sammystruggles.substack.com/p/struggles-reviews-annie-bot", "note": "Reader review, used only for plot details and Annie's flight; it does not state plainly that the flight ends the novel" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Sierra Greer is the pen name of Caragh M. O'Brien (born St Paul, Minnesota; American; author of the YA Birthmarked trilogy), per SFE and the English Wikipedia article on O'Brien; neither gives a birth year, so born is null. There is no Wikipedia article on the novel in English (404), so the author's article stood in for it; it gives only the premise, the 2024 Mariner edition and the 2025 Clarke win. Cover: Wikimedia Commons has no image of the novel and there is no work article with an infobox, so coverCandidate is null. Ending: none of SFE, sfadb or Wikipedia describes it; the synopsis's ending rests on a reader review (Annie runs away for fear of being destroyed) and on SFE's remark that she may end freer than Klara but still bound by her directives. A reviewer should confirm the final scene before coding the stance. First edition: SFE gives New York, HarperCollins/Mariner, 2024; the UK Borough Press edition (named by sfadb and by the Bookseller article cited on Wikipedia) appeared the same year, and which came first was not established. The Clarke jury chair's quote (Andrew M. Butler) passed on by the coordinator was not checked here."
+}

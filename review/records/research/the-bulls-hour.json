@@ -1,0 +1,38 @@
+{
+  "id": "the-bulls-hour",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      {
+        "field": "titles.en",
+        "corpus": "The Bull's Hour",
+        "found": "The Hour of the Bull",
+        "source": { "label": "The Encyclopedia of Science Fiction, entry \"Yefremov, Ivan\"", "url": "https://sf-encyclopedia.com/entry/yefremov_ivan" },
+        "note": "The SFE glosses Chas Byka as 'The Hour of the Bull' and lists no English translation; the ru Wikipedia lists translations into Bulgarian, Czech, French, Ukrainian and Polish only. With no published English edition, the English title is a gloss either way; the Commons file name uses 'The Bull's Hour'."
+      }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Written 1965-1968. An abridged version was serialized in Tekhnika - molodezhi, 1968 nos. 10-12 and 1969 nos. 1-7 (illustrated by A. Pobedinsky), and in the magazine Molodaya gvardiya, 1969 nos. 1-4. The first book edition, revised and expanded, was published by Molodaya gvardiya, Moscow, in 1970 in 200,000 copies.",
+  "firstEdition": { "publisher": "Molodaya gvardiya", "place": "Moscow", "year": 1970 },
+  "authors": [
+    { "id": "ivan-yefremov", "name": "Ivan Yefremov", "nameOriginal": "Иван Антонович Ефремов", "born": 1908, "died": 1972, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the far future, students review the records of the starship Dark Flame, sent by Earth's new Direct Ray to Tormans, a planet settled long ago by Earthlings fleeing a crisis. Under Fay Rodis the crew finds an oligarchy that survived overpopulation and famine: uneducated 'short-livers' must die at twenty-five, while 'long-livers' and officials serve Chairman Choyo Chagas, and terror is routine. The Earthlings refuse to arm the underground but give it non-lethal tools. Several die, and Rodis kills herself to avoid capture in a provocation meant to make Earth strike the planet. The plotters are killed, navigator Vir Norin stays to help the resistance, the rest return home, and a later message reports a new, peaceful society on Tormans.",
+  "readings": "The SFE reads it as a confrontation between a communist Utopia and a capitalist Dystopia, structured like Le Guin's The Dispossessed; its 'dystopian mood' and hints of an eco-catastrophe 'caused mostly by the ignorant, corrupt and tyrannical ruling elite' got it banned almost at once. Dark in its picture of Tormans, it keeps faith in Earth's communist future.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Yefremov, Ivan\"", "url": "https://sf-encyclopedia.com/entry/yefremov_ivan", "note": "Chas Byka (Moscow: Molodaia gvardia, 1970), exp; 1968; utopia against dystopia; ban; comparison with The Dispossessed; author born Vyritsa 22 April 1908, died Moscow 5 October 1972." },
+    { "label": "Wikipedia (ru), \"Час Быка\"", "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81_%D0%91%D1%8B%D0%BA%D0%B0", "note": "Writing history; serials 1968-69; Molodaya gvardiya 1970; full plot including the ending; Andropov note (28 September 1970), reprint ban until 1988; critics (Geller, Revich, Bykov, Sergeev, Volodikhin, Terekhin)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:Chas_byka_1970.jpg",
+    "edition": "Molodaya gvardiya, Moscow, 1970 (design by Galina Boyko and Igor Shalito)",
+    "isFirstEdition": true,
+    "notes": "Non-free file local to the ru Wikipedia (fair use, citation), 200 x 300 px, captioned as the first separate edition (1970); its source field conflicts (gloss-science-fiction.de vs fantlab.ru/edition5694). A free alternative exists on Commons: File:Ivan_Yefremov_-_The_Bull's_Hour_(1970,_title_page).jpg (https://commons.wikimedia.org/wiki/File:Ivan_Yefremov_-_The_Bull%27s_Hour_(1970,_title_page).jpg), the title page of the same first edition, marked public domain as below the threshold of originality; kind would be title-page."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year (first instalment 1968), author, main title and format agree in the SFE and the ru Wikipedia; the English title is in question (see correction). The ban is described differently: the SFE says it 'was banned almost immediately upon publication'; the ru Wikipedia says that after Andropov's note (1970) Yefremov was not punished and the novel was barred from reprinting only after his death (1972), reappearing in 1988. The ru Wikipedia infobox dates the book 6 May 1970 while its text says July 1970. SFADB has no award records for Ivan Yefremov, and the ru Wikipedia lists no prizes. The SFE treats Chas Byka as continuing the timeline of Andromeda (Great Ring), which the protocol does not count as a series."
+}

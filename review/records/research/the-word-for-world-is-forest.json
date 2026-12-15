@@ -1,0 +1,35 @@
+{
+  "id": "the-word-for-world-is-forest",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in Harlan Ellison's original anthology Again, Dangerous Visions (Doubleday, 1972); first published as a book of its own by Berkley Publishing Corporation (Berkley/Putnam), New York, in 1976.",
+  "firstEdition": { "publisher": "Berkley Publishing Corporation (Berkley/Putnam)", "place": "New York", "year": 1976 },
+  "authors": [
+    { "id": "ursula-k-le-guin", "name": "Ursula K. Le Guin", "nameOriginal": null, "born": 1929, "died": 2018, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novella", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Nebula Award", "category": "Novella", "year": 1973, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" } },
+    { "award": "Locus Award", "category": "Novella", "year": 1973, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Ursula K. Le Guin", "url": "https://www.sfadb.com/Ursula_K_Le_Guin" }, "note": "2nd place in the reader poll." },
+    { "award": "National Book Award", "category": null, "year": 1976, "result": "finalist", "source": { "label": "Wikipedia (en), \"The Word for World Is Forest\"", "url": "https://en.wikipedia.org/wiki/The_Word_for_World_Is_Forest" }, "note": "Wikipedia: 'It was also a finalist for the National Book Award in 1976', citing Reid, Presenting Ursula Le Guin (1997), p. 117. Category not given, and the year is doubtful: the Berkley/Putnam book appeared in 1976, which would fit the awards presented in 1977. Not checked against the National Book Foundation's lists." }
+  ],
+  "synopsis": "On the forest planet Athshe, Terran colonists clear the woods and enslave the native Athsheans. Captain Don Davidson rapes Thele, wife of the Athshean Selver, and she dies; Selver attacks him and is saved only by the anthropologist Lyubov. Selver then burns Smith Camp, killing everyone there. Envoys of a new League of Worlds order the slaves freed, but Davidson keeps raiding villages, and the Athsheans overrun the main colony; Lyubov dies in the fighting. Captured, Davidson is told he has given Selver 'the gift of murder' and is stranded on a logged-out island. Three years later the Terrans leave and the League closes the planet to settlement, but Selver reflects that his people have learned to kill.",
+  "readings": "The SFE reads the novella as set on a world with 'a much-exploited native race', a situation 'clearly made to articulate parallels with the Vietnam War'; in it, as in 'Vaster Than Empires and More Slow', 'alienation is imaged as violence, madness and ravening egoism'. Its stance is anti-colonial and anti-war.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Le Guin, Ursula K\"", "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k", "note": "Again, Dangerous Visions (1972); New York: Berkley Books, 1976; Hugo 1973; Vietnam War parallels." },
+    { "label": "Wikipedia (en), \"The Word for World Is Forest\"", "url": "https://en.wikipedia.org/wiki/The_Word_for_World_Is_Forest", "note": "About 41,300 words; Berkley Books, New York, December 1976; plot; Vietnam, colonialism and Avatar readings; National Book Award finalist." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:WordWorldForest.jpg",
+    "edition": "Berkley Publishing Corporation (Berkley/Putnam), New York, 1976, hardcover",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, described as the '1976 Putnam hardcover first edition' and captioned 'Cover of first edition (hardcover)' in the infobox; source an AbeBooks photo; artist not named. Wikipedia and the SFE name the publisher as Berkley; the file page says Putnam (Berkley/Putnam was the joint hardcover imprint). A Wikimedia Commons search found no cover of the book or of Again, Dangerous Visions. License would be 'citation'."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author and title agree in the SFE and Wikipedia (Again, Dangerous Visions, 1972; separate book 1976). Format: the awards placed it as a novella, but Wikipedia gives about 41,300 words, over the protocol's 40,000-word threshold, so 'novel' stands. The National Book Award finalist entry rests on one secondary source and has neither category nor certain year; a reviewer should check it. The 1999 and 2012 Locus Online all-time polls are reference lists and are left out."
+}

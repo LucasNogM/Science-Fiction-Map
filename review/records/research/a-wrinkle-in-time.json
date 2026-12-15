@@ -1,0 +1,43 @@
+{
+  "id": "a-wrinkle-in-time",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in 1962 (1 January 1962 per Wikipedia) by Ariel Books, an imprint of Farrar, Straus and Cudahy, New York, with a jacket by Ellen Raskin; no earlier magazine appearance.",
+  "firstEdition": { "publisher": "Ariel Books / Farrar, Straus and Cudahy", "place": "New York", "year": 1962 },
+  "authors": [
+    { "id": "madeleine-l-engle", "name": "Madeleine L'Engle", "nameOriginal": null, "born": 1918, "died": 2007, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Newbery Medal", "category": "Children's literature", "year": 1963, "result": "winner", "source": { "label": "Wikipedia, A Wrinkle in Time", "url": "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time" }, "note": "Also in the SFE entry ('the 1963 Newbery Medal')." },
+    { "award": "Lewis Carroll Shelf Award", "category": "Children's literature", "year": 1964, "result": "winner", "source": { "label": "Wikipedia, Lewis Carroll Shelf Award", "url": "https://en.wikipedia.org/wiki/Lewis_Carroll_Shelf_Award" }, "note": "Listed under the 1964 heading." },
+    { "award": "Sequoyah Book Award", "category": "Children's", "year": 1965, "result": "winner", "source": { "label": "Wikipedia, Sequoyah Book Award", "url": "https://en.wikipedia.org/wiki/Sequoyah_Book_Award" }, "note": "Oklahoma readers' choice award, children's winners table." }
+  ],
+  "synopsis": "Thirteen-year-old Meg Murry, an awkward misfit whose physicist father vanished while working on the tesseract, meets three otherworldly beings, Mrs Whatsit, Mrs Who and Mrs Which. With her gifted small brother Charles Wallace and her classmate Calvin O'Keefe, she is carried across the universe by 'tessering', a wrinkle in space and time. The guides show the children the Black Thing, a darkness spreading across the cosmos, and leave them on Camazotz, a planet it has conquered, where everyone lives in identical, rhythmic conformity under IT, a disembodied brain. Hoping to find their father, Charles Wallace lets IT hypnotize him. Meg reaches Mr Murry in his cell, and he tessers away with Meg and Calvin, leaving Charles Wallace behind; the passage through the Black Thing paralyzes Meg, who is healed by a gentle, eyeless creature she calls Aunt Beast on the planet Ixchel. Meg understands that only she can save her brother. Returning alone to Camazotz, she realizes that what she has and IT lacks is love, and by pouring her love into Charles Wallace she frees him. The family lands back home a moment after they left.",
+  "readings": "The SFE notes the novel's 'immediate and lasting acclaim', praising its 'tight plot and ample moral scope' and calling Meg's rescue of her father 'one of the more memorable moments in Children's SF'; IT is a mind-controlling 'Brain in a Box'. Criticism summarized by Wikipedia reads Christian themes in the struggle of light against darkness (James Beasley Simpson) and conformity in Camazotz, which W. Blackburn likened to 'an early sixties American image of life in a communist state' before setting that reading aside, while Donald Hettinga ties it to suburban sameness; Mari Ness praised how it trusts young readers with mathematics, love and good versus evil. The book has been challenged both as too religious and as hostile to Christianity. The attitude is alarmed about enforced conformity and hopeful about love and individuality, which defeat IT.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"L'Engle, Madeleine\"", "url": "https://sf-encyclopedia.com/entry/lengle_madeleine" },
+    { "label": "Wikipedia, A Wrinkle in Time", "url": "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:A_Wrinkle_in_Time_(1962)_front_jacket,_first_edition.jpg",
+    "edition": "Ariel Books / Farrar, Straus and Cudahy, New York, 1962 (dust jacket, first edition)",
+    "isFirstEdition": true,
+    "notes": "Commons file tagged public domain in the US (PD-US-dust-jacket: jacket of 1931-1977 without its own copyright notice); jacket by Ellen Raskin (1928-1984). Cropped from the Commons full-jacket file 'A Wrinkle in Time (1962) dust jacket, first edition.jpg'."
+  },
+  "relationLeads": [
+    {
+      "work": "The Hunger Games (Suzanne Collins, 2008)",
+      "corpusId": "the-hunger-games",
+      "type": "influence",
+      "direction": "later",
+      "quote": "In doing so, L'Engle has been credited for paving the way for other bright heroines, including Hermione Granger of the Harry Potter book series, as well as Katniss Everdeen of the Hunger Games trilogy.",
+      "source": { "label": "Wikipedia, A Wrinkle in Time", "url": "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time", "note": "Wikipedia citing Natalie Escobar (Smithsonian, 2016). The claim is about the heroine type, not the novel's plot; Harry Potter is not in the corpus." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Farrar Straus Cudahy, New York, 1962) and Wikipedia (Ariel Books, 1 January 1962). The Hans Christian Andersen Award runner-up place (1964) that Wikipedia attaches to the book is left out: by 1962 that award went to a living author for the whole body of work, and Wikipedia's Andersen page names no runners-up for 1964. sfadb has no work-level award for the novel (only L'Engle's 1997 World Fantasy life achievement award and 2017 Science Fiction Hall of Fame, both career awards). The later volumes of the series are in the corpus (a-wind-in-the-door and others), so no continuation lead is recorded."
+}

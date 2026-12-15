@@ -1,0 +1,32 @@
+{
+  "id": "the-twentieth-century",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book, written and illustrated by Robida, by Georges Decaux, Paris, in 1882 with an 1883 imprint (SFE; the fr Wikipedia gives only 1883). Dentu issued it in 1883 as Le Vingtième Siècle, roman d'une Parisienne d'après-demain, with reissues to 1895. Later serialized in La Science illustrée (December 1896 to November 1897). Translated by Philippe Willems as The Twentieth Century (Wesleyan University Press, 2004).",
+  "firstEdition": { "publisher": "Georges Decaux", "place": "Paris", "year": 1882 },
+  "authors": [
+    { "id": "albert-robida", "name": "Albert Robida", "nameOriginal": null, "born": 1848, "died": 1926, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In the spring of 1952 Hélène Colobry, niece and ward of the great banker Raphaël Ponto, leaves her provincial boarding school and must choose a profession. On her guardian's advice she tries the law as an apprentice barrister, then politics, then literature and journalism, unlucky and ineffectual at each, while the novel tours the France of the 1950s: women dominant in law and journalism, the téléphonoscope bringing news and theatre into the home, airships filling the sky and the 'tube' carrying travellers between continents. The last part turns to marriage: Philippe Ponto refuses to wed, matrimonial agencies and a wedding held by telephone follow, and a honeymoon journey across a changed world ends with the century's greatest idea, the building of a sixth continent.",
+  "readings": "The SFE calls it perhaps Robida's masterpiece and arguably his most upbeat portrayal of technology, a rambling, mildly comical vision of an electric, airship-filled France whose telephonoscope foresees television; his outlook darkened in the sequels and after 1914. Its vision anticipates many steampunk takes on the nineteenth century.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Robida, Albert\"", "url": "https://sf-encyclopedia.com/entry/robida_albert", "note": "Robida born 14 May 1848, Compiègne, died 11 October 1926, Neuilly; G. Decaux, Paris, 1882 (imprint 1883), book form; Dentu 1895; Willems 2004; sequels La Guerre au vingtième siècle (1887) and La vie électrique (1891); setting and assessment." },
+    { "label": "Wikipedia (fr), \"Le Vingtième Siècle (roman)\"", "url": "https://fr.wikipedia.org/wiki/Le_Vingti%C3%A8me_Si%C3%A8cle_(roman)", "note": "Decaux 1883 and Dentu editions; serials 1896-1897 and 1939; 1952-1959 setting; emancipated women; téléphonoscope; the tube; humorous treatment of progress; infobox cover." },
+    { "label": "Wikisource (fr), \"Le Vingtième Siècle\"", "url": "https://fr.wikisource.org/wiki/Le_Vingti%C3%A8me_Si%C3%A8cle", "note": "Georges Decaux, 1883; table of contents of the last part (Philippe Ponto refuses to marry, matrimonial boarding school, wedding by telephone, honeymoon, the sixth continent), used for the ending." },
+    { "label": "Worlds Without End, \"The Twentieth Century\"", "url": "https://worldswithoutend.com/novel.asp?ID=10594", "note": "Opening in spring 1952 with Hélène Colobry, niece of the banker Raphael Ponto; read while the SFE was returning HTTP 429." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Robida_-_Le_vingti%C3%A8me_si%C3%A8cle_-_cover.jpg",
+    "edition": "Georges Decaux, Paris, 1883 imprint (published 1882)",
+    "isFirstEdition": true,
+    "notes": "Scan of the cover of the Decaux first edition, supplied by Philippe Willems; public domain (PD Mark; author died 1926, published before 1931). Used in the fr Wikipedia infobox. An illustrated publisher's cover, so 'cover' rather than title page despite the pre-1900 date."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, titles and format agree in the SFE and Worlds Without End (1882); the fr Wikipedia gives only the 1883 imprint, which the corpus already accounts for. The ending is reconstructed from the chapter titles of the last part on Wikisource, which do not say who marries whom; that Hélène marries Philippe Ponto is likely but should be checked against the text. The SFE says the marriage plot it discusses (a scientist father applying eugenics to his son's union) belongs to the sequel La vie électrique, not to this book. The career sequence (law, politics, literature and journalism) comes from a LibriVox summary seen in search results. More than three pages were read because the SFE was rate-limited at first."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "limbo",
+  "coverCandidate": null,
+  "searched": [
+    {
+      "label": "Open Library search, limbo bernard wolfe (work OL7015488W)",
+      "url": "https://openlibrary.org/search.json?q=limbo+bernard+wolfe&fields=key,title,author_name,first_publish_year,cover_i,edition_count&limit=5"
+    },
+    {
+      "label": "Open Library, editions of OL7015488W (1952 Random House and 1961 Penguin without cover)",
+      "url": "https://openlibrary.org/works/OL7015488W/editions.json?limit=100"
+    },
+    {
+      "label": "Web search, Bernard Wolfe \"Limbo\" Random House 1952 first edition dust jacket Grushkin",
+      "url": "https://sf-encyclopedia.com/entry/wolfe_bernard"
+    },
+    {
+      "label": "Biblio.es, Lorne Bair Rare Books listing of the 1952 Random House first printing in jacket (HTTP 403)",
+      "url": "https://biblio.es/libro/limbo-novel-wolfe-bernard/1493913777"
+    },
+    {
+      "label": "45worlds, Limbo (HTTP 404)",
+      "url": "https://mail.45worlds.com/book/title/limbo"
+    }
+  ],
+  "notes": "A dealer listing of the 1952 Random House first printing in its jacket exists (Lorne Bair Rare Books on biblio.es) but refused automated access, so the 1987 Carroll & Graf cover is proposed as a fallback; a reviewer may prefer to take the 1952 jacket from that listing by hand. Rejected on inspection: https://covers.openlibrary.org/b/id/13333756-L.jpg did not show the edition named."
+}

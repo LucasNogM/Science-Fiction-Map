@@ -1,0 +1,42 @@
+{
+  "id": "z-for-zachariah",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1975",
+      "decision": "keep",
+      "value": "1975",
+      "reason": "Kirkus Reviews dates the Atheneum (New York) edition to 18 February 1975, and the US Catalog of Copyright Entries for January-June 1975 (Books, index) lists 'Z for Zachariah' and the claimant 'Conly, Sally', so the book was released and registered in early 1975; the 1974 in Wikipedia and in some library records (one note reads 'Originally published: New York: Atheneum, 1974') most likely reflects a 1974 copyright notice, not a release, and the SFE and sfadb also give 1975.",
+      "sources": [
+        {
+          "label": "Kirkus Reviews, 'Z for Zachariah' by Robert C. O'Brien (Atheneum; pub date 18 Feb. 1975)",
+          "url": "https://www.kirkusreviews.com/book-reviews/robert-c-obrien/z-for-zachariah"
+        },
+        {
+          "label": "Catalog of Copyright Entries, Third Series, Part 1: Books and Pamphlets, Jan-June 1975, vol. 29 no. 1 sec. 1, Index (entries 'Z for Zachariah', p. 1598, and 'Conly, Sally', p. 313; OCR, registration details not legible)",
+          "url": "https://archive.org/details/catalogofcopyrig32911lib"
+        }
+      ]
+    },
+    {
+      "field": "country",
+      "corpus": "US",
+      "decision": "keep",
+      "value": "US",
+      "reason": "The Atheneum edition came out in New York on 18 February 1975 (Kirkus), before the Gollancz edition, which library records give as a later London publication ('Originally published: New York: Atheneum ...; London: Gollancz, 1975') and one listing dates to 20 November 1975; the first edition is therefore Atheneum, New York, 1975, not Gollancz (and not G K Hall, as Wikipedia's infobox has it), and the country stays US.",
+      "sources": [
+        {
+          "label": "Kirkus Reviews, 'Z for Zachariah' (Atheneum, 18 Feb. 1975)",
+          "url": "https://www.kirkusreviews.com/book-reviews/robert-c-obrien/z-for-zachariah"
+        },
+        {
+          "label": "John Atkinson Books, 'Z for Zachariah', first UK edition, Gollancz 1975 (dealer listing)",
+          "url": "https://johnatkinsonbooks.co.uk/?p=99262"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "format"],
+  "confidence": "high",
+  "note": "The year was in doubt between 1975 (corpus, SFE, sfadb) and 1974 (Wikipedia), and the first edition between Gollancz (London, per the SFE) and Atheneum (New York). Kirkus dates the Atheneum edition to 18 February 1975 and the US copyright catalogue registers the book in January-June 1975, while the Gollancz edition followed later in 1975; so year stays 1975, country stays US, and firstEdition should become Atheneum, New York, 1975. The 1974 date seen in some library records most likely comes from the copyright notice."
+}

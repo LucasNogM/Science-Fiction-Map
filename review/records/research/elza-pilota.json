@@ -1,0 +1,31 @@
+{
+  "id": "elza-pilota",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Nyugat, Budapest, in 1933, as Elza pilóta vagy a tökéletes társadalom; it was Babits's last novel. Its working title was 'Fekete olvasó, A világ teremtése' (en Wikipedia). It remains untranslated (SFE).",
+  "firstEdition": { "publisher": "Nyugat", "place": "Budapest", "year": 1933 },
+  "authors": [
+    { "id": "mihaly-babits", "name": "Mihály Babits", "nameOriginal": null, "born": 1883, "died": 1941, "country": "HU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A century in the future, endless war has emptied the state of culture, faith and family life; science serves only the war, people shelter from bombs and gas, and heavy male losses bring the conscription of women. Elza, a nineteen-year-old student of religious history, becomes a pilot beside Professor Schulberg, a sceptical military doctor. After seeing her beloved Dezső killed, she lands behind enemy lines, where she and Schulberg are captured. Her escape fails, and she is forced to bomb her own hometown from the plane in which she fled. They learn that their world is a 'little Earth', an artificial planet made by a scientist from Earth, whose accelerated history dooms it.",
+  "readings": "The Hungarian Wikipedia reports that criticism stressed the novel's anti-war stance and Babits's humanism (Karinthy among them): a bleak dystopia of permanent war under a totalitarian state, read by Baranyi as an antithesis to Kant's Perpetual Peace. The artificial-planet twist is its most debated part, perhaps added, Lengyel suggests, for a more positive ending.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Babits, Mihály\"", "url": "https://sf-encyclopedia.com/entry/babits_mihaly", "note": "Dates and places of birth and death; 'A utopian novel'; Nyugat, Budapest, 1933; untranslated." },
+    { "label": "Wikipedia (hu), \"Elza pilóta vagy a tökéletes társadalom\"", "url": "https://hu.wikipedia.org/wiki/Elza_pil%C3%B3ta_vagy_a_t%C3%B6k%C3%A9letes_t%C3%A1rsadalom", "note": "Plot (Elza, Schulberg, Dezső, bombing of her hometown, the 'Kis Föld'); reception (Karinthy, Kocsis 2009, Baranyi 2011, Lengyel 2009, Bihari 2003)." },
+    { "label": "Wikipedia (en), \"Pilot Elza or the Perfect Society\"", "url": "https://en.wikipedia.org/wiki/Pilot_Elza_or_the_Perfect_Society", "note": "Premise and characters; working title; political facade of the state." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Elzaels%C5%91bor%C3%ADt%C3%B3.jpg",
+    "edition": "Nyugat, Budapest, 1933",
+    "isFirstEdition": true,
+    "notes": "Commons file, public domain (PD Mark 1.0), 329 x 481 px, described as 'Az Elza pilóta első kiadásának borítója' and dated 1933; used in the infoboxes of the hu and en Wikipedias, captioned 'Cover of the first edition'. The file page names no publisher and its source is only a Google Images search, so the edition rests on the description; the publisher and place come from the SFE."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The corpus has no English title; the en Wikipedia uses 'Pilot Elza or the Perfect Society' and the SFE glosses it 'The Pilot Elza, or The Perfect Society'. Year, author and format agree in the SFE and both Wikipedias; the publisher (Nyugat, Budapest) rests on the SFE alone, hence medium. The SFE spells the title 'tökelétes', a typo. The ending is not fully known: neither Wikipedia describes the final scene or the fate of Elza, Schulberg and the planet beyond the bombing of her hometown and the revelation that the 'little Earth' is doomed; the synopsis stops there. Neither source mentions a serialization in the magazine Nyugat. SFADB not consulted (the three pages went to the SFE and the two Wikipedias, to recover the plot); no award is known for this untranslated novel."
+}

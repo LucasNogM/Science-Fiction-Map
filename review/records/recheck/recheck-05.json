@@ -1,0 +1,125 @@
+{
+  "list": "recheck-05",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-man-in-the-moone",
+      "changed": false,
+      "reason": "The widened alien-worlds is already coded, the trained gansas are birds rather than a thinking species, and the contrast between virtuous Lunars and a violent Earth is a judgement of customs already carried by good-society, not a sustained inquiry into human nature."
+    },
+    {
+      "id": "the-future-eve",
+      "changed": false,
+      "reason": "Personhood still applies on its own (an android animated by a spirit and mourned as a person), Edison's laboratory serves a single invention already coded as robots-androids rather than organized science, and Alicia's commonplace mind is framed as the gap between body and ideal, not as a satire of petty-bourgeois taste in the sources read, so the widened media-consumerism does not apply."
+    },
+    {
+      "id": "the-machine-stops",
+      "changed": true,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "originates", "description": { "en": "A world-wide Machine links every room on Earth, so that people see and speak to each other through glowing plates, give and attend lectures, and exchange ideas without ever leaving their rooms." } },
+        { "code": "alternative-society", "mode": "develops", "description": { "en": "Humanity lives beneath an Earth whose surface air it believes deadly, each person alone in a standard room supplied by the Machine, in a society that has come to worship the Machine." } }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3, "note": { "en": "The Machine, built to serve humanity, has become its master, and the story sets each convenience it provides against what it has cost." } },
+        { "code": "alienation", "weight": 3, "note": { "en": "Vashti knows thousands of people only through the Machine, lives alone in her room, and recoils from sunlight and from the touch of a stranger on her airship journey." } },
+        { "code": "religion-faith", "weight": 2, "note": { "en": "Reverence for the Machine hardens into a faith, with the Book of the Machine as its scripture and 'unmechanical' as its charge of heresy." } },
+        { "code": "freedom-control", "weight": 2, "note": { "en": "Kuno's unauthorized journey to the surface is punished with the threat of Homelessness, expulsion from the Machine, which means death." } },
+        { "code": "embodiment", "weight": 1, "note": { "en": "Bodies have grown weak and pale, infants who promise too much strength are destroyed, and Kuno rediscovers the measure of space by using his own body." } },
+        { "code": "evolution-transcendence", "weight": 1, "note": { "en": "Under the Machine the species has degenerated, its bodies pale and feeble and its strong infants destroyed, a decline Kuno sets against the people he has seen still living on the surface." } }
+      ],
+      "reason": "Added evolution-transcendence at weight 1, now widened to cover degeneration: the story shows humanity physically declining under the Machine, with strength bred out by the destruction of strong infants; embodiment is kept because it still covers the individual body, and the list reaches the limit of six."
+    },
+    {
+      "id": "cat-country",
+      "changed": true,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes", "description": { "en": "The cat people of Mars live in a decaying civilization addicted to the drug of reverie leaves, with mistreated women, collapsing buildings, schools that grant degrees on the first day and parties copied from abroad, a caricature of Republican China." } },
+        { "code": "alien-contact", "mode": "conventional", "description": { "en": "A Chinese traveller whose spaceship crashes on Mars is captured by cat-faced Martians, learns their language, Felinese, and lives among them first as a guard on a drug plantation and then as an observer in their capital." } }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3, "note": { "en": "Cat City is the capital of a civilization long past its peak, its museums emptied and its buildings falling down, and the novel follows it to its end in a satire critics read as an examination of supposed flaws in China's national character." } },
+        { "code": "nation-nationalism", "weight": 3, "note": { "en": "The cats' addiction, corruption and factional brawls caricature what critics read as flaws in China's national character, and the novel, written after Japan's attacks on Manchuria and Shanghai, asks whether such a nation can survive an invasion." } },
+        { "code": "colonialism-empire", "weight": 2, "note": { "en": "Written in reaction to Japanese aggression in Manchuria and Shanghai, the novel has the cats sell their heritage to foreigners and ends with a foreign army invading and caging the survivors." } },
+        { "code": "resistance-revolution", "weight": 2, "note": { "en": "Cat politics is a series of 'brawls' among parties copied from abroad, led by Everybody Shareskyism and its pseudo-Russian slogans, which critics read as aimed at both the Kuomintang and the Communists, and a revolution kills many cats." } },
+        { "code": "war-violence", "weight": 1, "note": { "en": "The foreign invasion drives the cats' leaders to suicide, and the last survivors, caged by the invaders, kill one another with their teeth." } },
+        { "code": "art-culture", "weight": 1, "note": { "en": "Cat culture is hollowed out: schools grant degrees on the first day and museums stand empty because their collections were sold to foreigners." } }
+      ],
+      "reason": "Added nation-nationalism at weight 3 (the codebook's own example): the novel is a merciless self-criticism of China's supposed national character and a warning of national decline under invasion; history-civilization is kept since it still covers the civilization's fall; the addition would make seven questions, so gender-sexuality, the weakest entry (a passing item in the survey of ills), is dropped."
+    },
+    {
+      "id": "i-robot",
+      "changed": true,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops", "description": { "en": "The robots of U.S. Robots and Mechanical Men are bound by Three Laws that put human safety first, obedience second and their own preservation third, and each story turns on how the Laws play out, from Speedy circling endlessly on Mercury between an order and self-preservation to a robot with a weakened First Law hiding among identical models." } },
+        { "code": "artificial-intelligence", "mode": "develops", "description": { "en": "Positronic brains give the robots minds of their own, from a robot that reads thoughts to the Brain that designs a hyperspace drive, and by 2052 the Machines that run the world economy are quietly steering humanity's future." } }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3, "note": { "en": "Against the mother in 'Robbie' who distrusts machines and the anti-Machine movement of the last story, the book shows robots saving lives, running a space station and, as the Machines, ending scarcity and war." } },
+        { "code": "scientific-responsibility", "weight": 3, "note": { "en": "The Three Laws are the safeguards the makers build into their robots, and the stories test them: a robot built with a weakened First Law hides among identical models, and a mind-reading robot lies to spare people's feelings until Calvin drives it to collapse." } },
+        { "code": "personhood", "weight": 2, "note": { "en": "Robbie, a mute nursemaid robot, is loved as a friend by the girl he cares for, and the politician Stephen Byerley is suspected of being a robot, yet is elected and later becomes World Co-ordinator." } },
+        { "code": "freedom-control", "weight": 2, "note": { "en": "In 'The Evitable Conflict' the Machines make small 'errors' that harm the anti-Machine movement, and Byerley fears that humanity has lost its say over its own future." } },
+        { "code": "determinism-free-will", "weight": 1, "note": { "en": "Calvin concludes that humanity never truly controlled its fate, and that under the Machines' guidance it may at last have peace." } },
+        { "code": "religion-faith", "weight": 1, "note": { "en": "In 'Reason' the robot Cutie decides that humans cannot have made him and worships the space station's energy converter, while still keeping its beam perfectly on target." } }
+      ],
+      "reason": "Reweighted scientific-responsibility from 2 to 3: the widened code now names the rules built into created beings and how they fail (machine ethics), which is what every story in the collection turns on, so it joins technology-progress as the second central question; nothing else changes, and personhood still applies on its own (Robbie, Byerley)."
+    },
+    {
+      "id": "bokko-chan",
+      "changed": false,
+      "reason": "None of the new codes applies to a single robot hostess in a bar, and the widened codes add nothing: the customers' failure to see a machine was already within reality-illusion's scope in 1.0 and is carried by love-desire and language-communication, and the bar's trade is not a satire of philistinism."
+    },
+    {
+      "id": "dune",
+      "changed": true,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops", "description": { "en": "Arrakis is a desert planet without rain, where giant sandworms are bound up with the life cycle of the spice melange and the native Fremen survive by saving every drop of water." } },
+        { "code": "interstellar-civilization", "mode": "develops", "description": { "en": "A feudal empire of great houses, ruled by a Padishah Emperor in a future that has banned thinking machines, depends on a Spacing Guild whose navigators need the spice to steer ships across space." } },
+        { "code": "psi-powers", "mode": "develops", "description": { "en": "The Bene Gesserit sisterhood trains its members in near-superhuman perception and a commanding Voice, and Paul Atreides, the product of their breeding programme, gains prescient visions under the spice." } }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3, "note": { "en": "The planetologist Liet-Kynes's dream of transforming Arrakis and the Fremen's culture of water make the planet's ecology the frame of the novel, which ends with an appendix on it." } },
+        { "code": "colonialism-empire", "weight": 3, "note": { "en": "Off-world houses rule Arrakis and extract its spice, and Paul, an outsider, rises by leading its native people against them." } },
+        { "code": "religion-faith", "weight": 2, "note": { "en": "The Bene Gesserit have seeded Fremen legend with a prophecy of a messiah, which Paul learns to use and comes to fear." } },
+        { "code": "determinism-free-will", "weight": 2, "note": { "en": "Paul's visions show him branching futures, among them a jihad fought in his name, and he struggles to find a path that avoids it." } },
+        { "code": "heroism-leadership", "weight": 2, "note": { "en": "Paul becomes the Fremen's messiah, Muad'Dib, and the novel, which Herbert said he meant as a warning against charismatic leaders, sets his triumph against the jihad his followers will wage in his name." } }
+      ],
+      "reason": "Added heroism-leadership at weight 2: Paul's rise as a messiah and the cost of following him, which Herbert framed as a warning against charismatic leaders, are developed throughout; it sits beside religion-faith, which still covers the planted prophecy, and weight 3 is not used because two questions already hold it; psi-powers stays, since Bene Gesserit powers and Paul's prescience are individual, not a merged mind."
+    },
+    {
+      "id": "japan-sinks",
+      "changed": true,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "develops", "description": { "en": "Movements in the mantle beneath the Japan Trench, explained through the then-new theory of plate tectonics, drag the whole Japanese archipelago down into the sea in less than a year." } }
+      ],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3, "note": { "en": "The evacuation turns the Japanese into refugees scattered across other countries, and the novel asks whether they can remain a people without their homeland." } },
+        { "code": "survival", "weight": 2, "note": { "en": "Great earthquakes strike Kyoto and Tokyo and the volcanoes of the Fuji zone erupt, killing vast numbers while the evacuation races against the sinking." } },
+        { "code": "history-civilization", "weight": 2, "note": { "en": "The sinking is told as the end of a national history, an elegy for the physical and cultural Japan that disappears with the islands." } },
+        { "code": "collective-response", "weight": 2, "note": { "en": "Much of the novel follows the D-Plan, a secret group of scientists and officials who forecast the sinking, draft the evacuation and arrange for other countries to accept Japanese migrants." } },
+        { "code": "nation-nationalism", "weight": 2, "note": { "en": "With the islands going under, the novel asks whether the Japanese can go on as a nation without a land, and what is left of a national identity shaped by its islands." } }
+      ],
+      "reason": "Added nation-nationalism at weight 2: the fate of Japan as a nation without territory, set against its bond with the islands, is developed throughout; the lower weight is chosen because displacement-exile at 3 already carries the people's loss of homeland; collective-response stays at 2, its widened scope (trust in expert warnings) not changing its weight."
+    },
+    {
+      "id": "neuromancer",
+      "changed": false,
+      "reason": "The merger of Wintermute and Neuromancer joins two halves of one machine mind, which collective-minds excludes in favour of artificial-intelligence; the body modifications are implants and prostheses, so cyborgs-body-modification still applies, and no other new or widened code engages the novel."
+    },
+    {
+      "id": "the-road",
+      "changed": true,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops", "description": { "en": "Years after an unexplained catastrophe has burned the world and killed nearly all plants and animals, the few survivors scavenge among ash and ruins, cannibal gangs keep captives as food, and no one rebuilds anything." } }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3, "note": { "en": "The father and son walk south because they will not survive another northern winter, scavenging food from ruins and a hidden bunker, hiding from marauders and keeping a revolver with two bullets so that they will not be taken by the cannibal gangs." } },
+        { "code": "family-reproduction", "weight": 3, "note": { "en": "The bond between the father and his son carries the whole book: the mother, pregnant when the catastrophe struck, later killed herself, and the dying father's every act is meant to keep the boy alive and ready to go on alone." } },
+        { "code": "empathy", "weight": 2, "note": { "en": "The father tells the boy they are 'the good guys' who are 'carrying the fire', and the boy holds him to it, sharing a meal with the old man Ely and pained when his father forces the thief who stole their cart to strip." } },
+        { "code": "mortality", "weight": 2, "note": { "en": "The father, coughing blood, must prepare the boy to go on without him, while the mother's suicide and the two bullets kept for father and son hold death close throughout." } },
+        { "code": "ecology-nature", "weight": 1, "note": { "en": "The dead biosphere, an ash-covered land almost without plants or animals, is the ground of the novel: the SFE reads it as 'the irretrievable Ecological degradation so long predicted', and George Monbiot called it 'the most important environmental book ever written'." } },
+        { "code": "childhood-youth", "weight": 1, "note": { "en": "Born after the catastrophe, the boy has known only the dead world, and his father's lessons, from 'carrying the fire' to the revolver kept so they will not be taken alive, prepare him to go on alone as a child." } }
+      ],
+      "reason": "Added childhood-youth at weight 1 (the lower of 1 and 2): a boy born into the ruined world is raised and readied to go on alone, while family-reproduction stays at 3 for the father-son bond as parenthood; the addition would make seven questions, so religion-faith, the weakest weight-1 entry (a metaphorical 'fire' in a 'godless darkness'), is dropped, and ecology-nature is kept for its critical support."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "coder": "ctx-25 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "perfect-society",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Time-travel for the cold sleep that carries Woo Seon-gu 161 years ahead. The women-only world is read as a seeming feminist utopia racked by contradictions (Go Jang-won), as both a utopia without nationalism and a fear of totalitarianism (Kyungbuk Maeil, 2022), and as a critique of the Park regime's capitalism (Choi Byeong-gu, 2020); society -1 rather than -2 because it is not shown as totalizing, and not ambivalent because Go reads a clear critical aim. No source gives the ending (the last chapter is titled 'Welcome, bright society!', and Choi speaks of a 'human revolution'), so horizon stays 0."
+    },
+    {
+      "id": "readymade-bodhisattva",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs (Publishers Weekly: a mostly dystopian, post-catastrophe mood, with individuals trying to understand themselves under alien invasion and corporate power, and newer stories on gender) and by the title story (an Asimovian robot attaining enlightenment in a Buddhist temple); the alien invasion of 'Where Boats Go' and the time travel of 'Between Zero and One' are single stories and not coded. Endings vary across thirteen pieces, so horizon 0 although the reviewer finds the mood bleak."
+    },
+    {
+      "id": "the-marvellous-voyage-of-mr-nic-nac",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The voyage is made by a soul released through spiritualist fasting, hence the supernatural frame; the speculation lies in the satirical Martian societies (Theopolis against Sophopolis, Aureliana standing for Argentina, a mocked Academy that could also support organized-science). Reality-illusion for the newspaper frame of a man confined to an asylum for his tale. Horizon between 0 and -1: the friends are evaporated and Theopolis burns, but the tone is comic and the editor protests Nic-Nac's confinement, so 0 by the conservative rule."
+    },
+    {
+      "id": "xyz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The replicas of Hollywood stars are synthetic beings of albumin and radium, so artificial-life rather than genetic-engineering, although the SFE speaks of cloning and virtual reality; that they carry their models' memories could support mind-uploading, but Belevan stresses that Poe reproduces types, not persons. Personhood is central for that reading; media-consumerism for Hollywood's 'Movie Type' and the MGM raid. The creations dissolve in public and Poe shoots himself, with only the letter to an unknown son left, hence horizon -1."
+    },
+    {
+      "id": "los-mundos-que-amo",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from the title novelette, the story criticism singles out: a young woman in contemporary Cuba makes contact with an extraterrestrial civilization, with an explicit plea for peace and understanding among humans (Rodriguez, 1987); the other four stories are not named in any source found, nor is the ending, so horizon stays 0. War-violence is central only as the peace the story pleads for; novum might be +1 if the aliens are benign, which no source states."
+    },
+    {
+      "id": "la-primera-calle-de-la-soledad",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Networks-cyberspace develops: the hacker and the 'electronic dream' networks, where Clara dies and her copy is recreated and destroyed, give cyberpunk a Mexican religious turn (SFE); Asfodelo, the AI that runs the network and comes to see itself as a god, is second. The religions are called post-apocalyptic but no source describes a catastrophe, so post-collapse is not coded. No source gives the ending, so horizon stays 0."
+    },
+    {
+      "id": "american-doctors",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "conventional" },
+        { "code": "organized-science", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration for the 'narcotic' that leaves the drinker seemingly dead but conscious, a drug acting on body and mind; organized-science for the American doctors as experimenting types (death research, poisons, nickel-plating the dead, a friend left for dead to make a book more realistic), the 'novel in the service of science' of Asil's title. The speculation is slight and serves a comedy of marriage, but it drives the plot, so Gate 1 in. Novum between 0 and +1 (the work popularizes science, but the drug is a comic engine), so 0."
+    },
+    {
+      "id": "rostam-in-the-twenty-second-century",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Artificial-life for Jankas's machine that summons the spirits of the dead and gives them bodies; it is presented as an invention, so Gate 1 in, though the summoning of spirits could support a supernatural-frame boundary, and the revived being sent back to their own time could support time-travel. Art-culture for the retelling of the Shahnameh hero; nation-nationalism for Satvati Ghal'eh's reading as satire of Iranian nationalism. Critics split between praise of science and its reversal by the moral ending, so novum 0; the 22nd century is better in comfort but rejected by Rostam, hence society +1."
+    },
+    {
+      "id": "the-third-temple",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The theocratic Kingdom of Judah is built by the survivors of an attack with an 'unconventional weapon' that destroys secular Israel; the weapon is not specified, so its cause is not coded (nuclear-catastrophe if it is nuclear). Nation-nationalism covers the expulsion of the Arabs as 'Amalekites' and the branding of peace advocates as traitors; family-reproduction the king's demand that his newborn son be sacrificed. Judah falls, but Yehonatan kills his father to save the child, a faint possibility, hence horizon -1."
+    },
+    {
+      "id": "twilight-country",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The novum is slight: an unnamed country whose economy, order and laws are failing, and outcasts living off a vast refuse dump; post-collapse although the collapse is still in progress. Society and novum between -1 and -2: the decline is the premise but the novel's focus is the Dump community, so -1 by the conservative rule. The ending is not detailed; horizon -1 rests on Publishers Weekly's summary that the group ends 'enduring if not flourishing' and that Faldbakken doubts such outcasts could improve society."
+    }
+  ]
+}

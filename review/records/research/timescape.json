@@ -1,0 +1,69 @@
+{
+  "id": "timescape",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Simon and Schuster, New York, in 1980, 412 pages, with a cover by One Plus One Studio; it was not serialized. A British edition came from Gollancz, and Pocket Books later named its Timescape Books imprint after the novel.",
+  "firstEdition": { "publisher": "Simon and Schuster", "place": "New York", "year": 1980 },
+  "authors": [
+    { "id": "gregory-benford", "name": "Gregory Benford", "nameOriginal": null, "born": 1941, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "Nebula Award",
+      "category": "Novel",
+      "year": 1981,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Gregory Benford\"", "url": "https://www.sfadb.com/Gregory_Benford" }
+    },
+    {
+      "award": "British Science Fiction Association Award",
+      "category": "Novel",
+      "year": 1981,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Gregory Benford\"", "url": "https://www.sfadb.com/Gregory_Benford" },
+      "note": "Wikipedia dates it 1980 by the award's own year."
+    },
+    {
+      "award": "John W. Campbell Memorial Award",
+      "category": "Novel",
+      "year": 1981,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Gregory Benford\"", "url": "https://www.sfadb.com/Gregory_Benford" }
+    },
+    {
+      "award": "Ditmar Award",
+      "category": "International Fiction",
+      "year": 1981,
+      "result": "winner",
+      "source": { "label": "The Science Fiction Awards Database, \"Gregory Benford\"", "url": "https://www.sfadb.com/Gregory_Benford" }
+    },
+    {
+      "award": "Locus Award",
+      "category": "SF Novel",
+      "year": 1981,
+      "result": "finalist",
+      "source": { "label": "The Science Fiction Awards Database, \"Gregory Benford\"", "url": "https://www.sfadb.com/Gregory_Benford" },
+      "note": "5th place in the Locus poll."
+    }
+  ],
+  "synopsis": "In 1998 the world is sliding into ecological collapse: a spreading bloom poisons the oceans, crops fail and toxic clouds drift over the land. At Cambridge the physicist John Renfrew and his American colleague Gregory Markham try to warn the past by beaming coded tachyon messages at the Earth of 1962-63. In La Jolla the young physicist Gordon Bernstein finds unexplained noise in an experiment that turns out to be Morse code; colleagues dismiss it or misread it as a Soviet or alien signal, and pursuing it costs him a promotion and strains his love affair. Markham dies when his plane flies into a toxic cloud. Bernstein persists, learns the signals come from Earth's position in 1998, receives a clear warning and goes public. On 22 November 1963 a Dallas student sent to fetch Bernstein's findings stumbles on Lee Harvey Oswald in the Book Depository and spoils his last shot: Kennedy survives, and history splits. The original 1998 decays, Renfrew transmitting until his generator dies; in the new timeline an epilogue set in 1974 shows Bernstein honoured for discovering tachyons.",
+  "readings": "The SFE calls Timescape Benford's 'popular and critical breakthrough', 'an attempt to change history by transmitting a tachyonic message across time', and 'one of the best-ever fictional descriptions of scientists at work'. Susan Stone-Blackburn calls it 'a genuine marriage of science and literature', seeing reality through both scientific and humanistic lenses and tying its physics to people's everyday struggles; Wikipedia notes that critics inside and outside the genre praised its blend of character drama, time travel and ecological peril. Donald L. Franson found that its scientists 'all are believable' and its anti-pollution motive 'fresh', but thought the premise that history can be altered 'both flawed and jaded' and the ending 'disappointing'. The novel is alarmed about environmental ruin yet hopeful about science: the warning saves another world, not its senders'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Benford, Gregory\"", "url": "https://sf-encyclopedia.com/entry/benford_gregory" },
+    { "label": "Wikipedia, \"Timescape\"", "url": "https://en.wikipedia.org/wiki/Timescape" },
+    { "label": "Donald L. Franson, review of Timescape, Tightbeam 122 (December 1981), at Troynovant", "url": "https://www.troynovant.com/Atalanta/Franson-DL/Benford/Timescape.html" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Timescape(1stEd).jpg",
+    "edition": "Simon and Schuster, New York, 1980 (first edition hardcover; cover by One Plus One Studio)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), so license 'citation'. Nothing found on Wikimedia Commons. The file history calls it the '1980 Simon & Schuster first edition hardcover' and the infobox 'Cover of first edition (hardcover)'; the file page names no artist, and the credit comes from the SFE checklist ('hb/One Plus One Studio')."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE checklist (New York: Simon and Schuster, 1980), sfadb and Wikipedia (Simon & Schuster, 1980; the infobox gives 1980-81 for hardback and paperback). The Gollancz edition is known only from sfadb's Ditmar entry ('Simon & Schuster; Gollancz'); its year was not checked. Wikipedia says Benford's sister-in-law Hilary Foister 'contributed significantly to the manuscript' as an unbilled co-author; the corpus credits Benford alone, which matches the title page, so no correction is made. The SFE lists 'Rewrite: Loops in the Timescape' (2019) under a Timescape heading without stating a continuation, so it is not recorded as a lead. The last sentence of the readings sums up the plot's outcome, not a named critic. Benford is living as far as the sources show (died null)."
+}

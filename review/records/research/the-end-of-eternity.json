@@ -1,0 +1,57 @@
+{
+  "id": "the-end-of-eternity",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published by Doubleday, Garden City, New York, in August 1955 (hardcover, 191 pages, cover by Mel Hunter), with no magazine appearance. Asimov first wrote a novella of about 25,000 words (finished February 1954), which Galaxy rejected; Doubleday's Walter I. Bradbury asked him to expand it. The shorter version was printed only in The Alternate Asimovs (Doubleday, 1986).",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1955 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1956, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Isaac Asimov", "url": "https://www.sfadb.com/Isaac_Asimov" } }
+  ],
+  "synopsis": "Eternity, an organization outside time, staffed by Eternals who travel up and down the centuries in 'kettles', makes small Reality Changes to reduce human suffering, at the cost of art, technology and risk. The Technician Andrew Harlan, who loves the 'Primitive' past, is told by the Senior Computer Twissell to train a newcomer, Cooper. Sent to the 482nd century, Harlan falls in love with Noÿs Lambent, and when a Change threatens her, he breaks the rules and hides her far upwhen. Twissell reveals that Cooper must be sent back to the 20th century to invent time travel and so found Eternity; in a rage Harlan sabotages the controls and strands Cooper in an unknown era. A magazine advertisement of 1932 that spells ATOM shows where he is. Beyond a barrier in the Hidden Centuries Harlan recovers Noÿs, who reveals that she comes from that far future: in Eternity's safe world humanity never reaches the stars and slowly dies out. She asks him to let Cooper's mission fail. Harlan spares her, Eternity never comes to exist, and the two stay in 1932, 'the end of Eternity and the beginning of Infinity'.",
+  "readings": "The SFE calls it 'a complex, thoughtful story', a tale of Time Travel, Time Paradoxes and the Time Police that some critics consider Asimov's best work, the only true standalone novel of his first career, later 'positioned as a prequel to the galactic-empire sequence'. Wikipedia reads it as a story of covert social engineering and of a causal loop, and stresses the costs of benevolent meddling: lost art and technology, the stunted lives of the Eternals and the uprooting of people whose times are erased. Lester del Rey wrote that no one had 'developed all the possibilities of paradox' so fully; Villiers Gerson praised its suspense and plot twists. The novel is critical of a paternalist, risk-averse management of history and ends hopefully, choosing an open, dangerous future in which humanity can go to the stars.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, The End of Eternity", "url": "https://en.wikipedia.org/wiki/The_End_of_Eternity" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:End_of_eternity.jpg",
+    "edition": "Doubleday, Garden City, New York, 1955 (dust jacket, art by Mel Hunter)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 263 x 387 px), a scan of the dust jacket with an ISFDB reference; the file page names no edition, but the article's infobox, which shows it, gives Doubleday 1955 and the cover artist Mel Hunter. Not on Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Palimpsest (Charles Stross, 2009)",
+      "corpusId": "palimpsest-stross",
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "Charles Stross says Palimpsest (2009) \"is effectively a rewrite of\" this novel.",
+      "source": { "label": "Wikipedia, The End of Eternity", "url": "https://en.wikipedia.org/wiki/The_End_of_Eternity", "note": "Only the phrase 'is effectively a rewrite of' was returned verbatim; the rest of the sentence is the fetch's paraphrase." }
+    },
+    {
+      "work": "Foundation (Isaac Asimov, 1951)",
+      "corpusId": "foundation",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "The novel \"suggests that the new reality is the one that leads to the Galactic Empire and Foundation\"",
+      "source": { "label": "Wikipedia, The End of Eternity", "url": "https://en.wikipedia.org/wiki/The_End_of_Eternity", "note": "The SFE says it was 'ultimately positioned as a prequel to the galactic-empire sequence'. A prequel link to the series rather than to one volume; Asimov's postscript says he 'wanted to tie it somehow with earlier books of mine'." }
+    },
+    {
+      "work": "Foundation's Edge (Isaac Asimov, 1982)",
+      "corpusId": "foundations-edge",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Foundation's Edge hinted that \"the Eternals might have been responsible for the all-human galaxy\"",
+      "source": { "label": "Wikipedia, The End of Eternity", "url": "https://en.wikipedia.org/wiki/The_End_of_Eternity", "note": "The inner phrase is verbatim; Wikipedia adds that the reading is disputed and that Asimov acknowledged the mismatch." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher and year agree in the SFE (Garden City, New York: Doubleday, 1955) and Wikipedia (August 1955). The Locus 2012 poll place and Pringle's list are reference lists, left out of awards. Not recorded as leads: Susan Young's remark that John Crowley's 'Great Work of Time' (1989) 'has the same basic outline' as the novel, and her link to Poul Anderson's The Corridors of Time, a comparison rather than a stated debt; and the television series Loki (2021), which Wikipedia says 'heavily borrowed ideas' from it, because it is not a literary work."
+}

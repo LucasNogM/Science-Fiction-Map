@@ -1,0 +1,30 @@
+{
+  "id": "the-star-diaries",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book of its own, Dzienniki gwiazdowe, by Iskry (Warsaw) in 1957. Its earliest voyages had appeared before: one in Życie Literackie on 27 December 1953, voyages 22 to 26 in the collection Sezam i inne opowiadania (1954), and the Fourteenth in Przekrój (1956). Enlarged in 1966 (Wydawnictwo Literackie) and 1971 (Czytelnik); in English as The Star Diaries (trans. Michael Kandel, New York, 1976) and Memoirs of a Space Traveller (London, 1982).",
+  "firstEdition": { "publisher": "Iskry", "place": "Warsaw", "year": 1957 },
+  "authors": [
+    { "id": "stanis-aw-lem", "name": "Stanisław Lem", "nameOriginal": null, "born": 1921, "died": 2006, "country": "PL", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Ijon Tichy, a space traveller, recounts his voyages in deadpan diaries. On the Seventh, a ship malfunction drags him through time loops that fill the cabin with copies of himself; on the Fourteenth he hunts the squamp and is baffled by the mysterious sepulki; on the Thirteenth, planets ruled by Master Oh's doctrines try 'evolution by persuasion'. On the Twenty-fourth he finds a society whose ruling machine turned everyone into glossy discs laid out in pleasing patterns. The 1957 book's sequence ended with the 'Twenty-sixth and Last Voyage', a Cold War satire in which Tichy, lost between 'Merka' and 'Rasha', finds himself before the House Un-American Activities Committee; it was dropped from later editions, which added voyages up to 1971.",
+  "readings": "Michael Kandel, its translator, notes that read in the order they were written the voyages move 'from playful anecdote to pointed satire to outright philosophy'. Marcin Wołk (2017) observes that the 1954 censors read the stories as a satire of capitalism and missed their many links to Communist-era society.",
+  "contentSources": [
+    { "label": "Wikipedia (en), \"The Star Diaries\"", "url": "https://en.wikipedia.org/wiki/The_Star_Diaries", "note": "Publication history, voyage summaries, Kandel's translator's note, Wołk (2017)." },
+    { "label": "Wikipedia (pl), \"Dzienniki gwiazdowe\"", "url": "https://pl.wikipedia.org/wiki/Dzienniki_gwiazdowe", "note": "Contents of the 1957 Iskry edition and of the 1966, 1971, 1976, 1982 and 1994 editions; Przekrój printing of the Fourteenth Voyage; adaptations." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheStarDiaries.jpg",
+    "edition": "Iskry, Warsaw, 1957",
+    "isFirstEdition": true,
+    "notes": "Non-free file local to the English Wikipedia (fair use, citation), 250 x 392 px, described as '1st edition (1957)' and sourced from lem.pl's Lemopedia page 'Star_Diaries_Polish_Iskry_1957'; the en Wikipedia infobox names Marian Stachurski as cover artist. The file page's category ('1970s short story collection book cover images') conflicts with its description. Not on Wikimedia Commons; the pl Wikipedia article has no infobox cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, titles and format agree in the pl and en Wikipedias and in the SFE bibliography line recorded in the batch (Warsaw: Iskry, 1957); the SFE itself refused every connection during this research. The year 1957 is the book's; the earliest part appeared in Życie Literackie on 27 December 1953 (en Wikipedia footnote, a story labelled the Twenty-fourth Voyage although its quoted title says Twenty-third), earlier than the corpus's 'first stories in Sezam, 1954': a possible firstPartYear of 1953. The synopsis draws on voyages from several editions (the Seventh was added in 1966). SFADB lists no award for this book. Lem: born 12 September 1921, Lwów; died 27 March 2006, Kraków (from the batch sources, not re-read)."
+}

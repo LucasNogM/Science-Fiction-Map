@@ -1,0 +1,33 @@
+{
+  "id": "2084-the-end-of-the-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel, 2084 : la fin du monde, by Gallimard in Paris in its Collection Blanche on 20 August 2015; Alison Anderson's English translation, 2084: The End of the World, followed from Europa Editions, New York, in 2017.",
+  "firstEdition": { "publisher": "Gallimard (Collection Blanche)", "place": "Paris", "year": 2015 },
+  "authors": [
+    { "id": "boualem-sansal", "name": "Boualem Sansal", "nameOriginal": null, "born": 1949, "died": null, "country": "DZ", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Grand Prix du roman de l'Académie française", "category": "Novel", "year": 2015, "result": "winner", "source": { "label": "Wikipédia (fr), \"2084 : la fin du monde\"", "url": "https://fr.wikipedia.org/wiki/2084_:_la_fin_du_monde" }, "note": "Shared with Hédi Kaddour's Les Prépondérants. Also stated by the SFE." },
+    { "award": "Lire, meilleur livre de l'année", "category": "Book of the year", "year": 2015, "result": "winner", "source": { "label": "Wikipédia (fr), \"2084 : la fin du monde\"", "url": "https://fr.wikipedia.org/wiki/2084_:_la_fin_du_monde" }, "note": "An editorial choice of the magazine Lire rather than a juried prize with a shortlist; kept for the reviewer to decide." }
+  ],
+  "synopsis": "Abistan, an empire that believes itself to be the whole world, is ruled in the name of the god Yölah and his prophet Abi after a holy war that erased all memory of the past. Personal thought is forbidden, surveillance tracks deviant thoughts, and the official language, Abilang, limits what can be said. Ati, a minor functionary, begins to doubt the official truths after hearing of renegades who live without religion in ghettos. An archaeologist, Nas, finds an ancient village that contradicts official history, and the regime turns it into a lucrative pilgrimage site. Ati and his friend Koa cross Abistan's districts to break free and to trace the origins of the holy book, helped by a powerful dignitary, Toz. The sources consulted do not give the ending.",
+  "readings": "The SFE reads the novel as a dystopia 'specifically homaging' Orwell's Nineteen Eighty-Four, whose brutal and doctrinaire faith of Yölah is 'an extrapolation from early twenty-first century Islamist fundamentalism', in keeping with Sansal's 'ruthlessly secular and internationalist approach'. The attitude is alarmed and hostile to theocratic totalitarianism.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sansal, Boualem\"", "url": "https://sf-encyclopedia.com/entry/sansal_boualem" },
+    { "label": "Wikipédia (fr), \"2084 : la fin du monde\"", "url": "https://fr.wikipedia.org/wiki/2084_:_la_fin_du_monde" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:2084._La_fin_du_monde_(Boualem_Sansal).jpg",
+    "edition": "Gallimard, Collection Blanche, Paris, 2015 (ISBN 9782070149933)",
+    "isFirstEdition": true,
+    "notes": "Typographic Collection Blanche front cover, tagged PD-textlogo (below the threshold of originality) plus a trademark notice; source given as the Gallimard catalogue. Also the infobox image of the French Wikipedia article."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Ending not found: the French Wikipedia plot summary stops before it and the SFE does not describe it, so the synopsis needs its last lines from another source. The SFE summary also mentions 'a young woman, one of the main characters' who longs to flee to America, which matches nothing in the Wikipédia summary (whose protagonists are Ati, Koa, Nas and Toz); possibly an error in the SFE or in the fetch, not used. The Science Fiction Awards Database has no page for Sansal (404). Page count: 288 (infobox) or 274 (editions list) for the 2015 Blanche edition. Author country DZ: the SFE calls him Algerian and says he lives in Algeria (2022 update); a later French nationality was not checked here."
+}

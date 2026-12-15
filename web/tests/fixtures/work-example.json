@@ -1,0 +1,157 @@
+{
+  "id": "frankenstein",
+  "titles": {
+    "main": "Frankenstein; or, The Modern Prometheus",
+    "pt": "Frankenstein, ou o Prometeu moderno"
+  },
+  "authors": [
+    "mary-shelley"
+  ],
+  "year": 1818,
+  "writtenYear": 1817,
+  "format": "novel",
+  "language": "en",
+  "country": "GB",
+  "traditions": [
+    "anglophone"
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 3,
+    "acclaim": 3,
+    "reach": 3,
+    "historicalRole": 3,
+    "representativeness": 2,
+    "innovation": 3,
+    "traditionStanding": 3,
+    "justification": {
+      "en": "Widely treated as the first modern science fiction novel, the claim Brian Aldiss made for it in Billion Year Spree. It set the pattern of the scientist whose creation escapes his control, and its creature has been retold ever since: on stage from 1823, on film from 1910, and in novels such as Poor Things and Frankenstein in Baghdad."
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Shelley, Mary Wollstonecraft\"",
+        "url": "https://sf-encyclopedia.com/entry/shelley_mary_wollstonecraft",
+        "note": "Aldiss's first-SF-novel claim, the 1823 stage adaptation, later reworkings."
+      },
+      {
+        "label": "Brian W. Aldiss, Billion Year Spree (1973)",
+        "note": "Argues that Frankenstein is the first science fiction novel."
+      },
+      {
+        "label": "Robert McCrum, The 100 greatest novels of all time (The Observer, 2003), reproduced",
+        "url": "https://nicholaswhyte.info/100books/mccrum.htm",
+        "note": "Listed at No. 10."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "artificial-life",
+      "mode": "originates",
+      "description": {
+        "en": "Victor Frankenstein, a student of natural philosophy, assembles a body from materials taken from charnel houses and dissecting rooms and brings it to life by a method he keeps secret."
+      }
+    }
+  ],
+  "extrapolation": {
+    "en": "A new being enters the world with no place in it. Abandoned by its maker and rejected by everyone it meets, it turns to revenge, and creator and creature destroy each other."
+  },
+  "tension": {
+    "poles": [
+      {
+        "en": "Creator"
+      },
+      {
+        "en": "Creature"
+      }
+    ],
+    "description": {
+      "en": "Victor Frankenstein refuses all responsibility for the being he made; the creature demands the care and companionship owed to it."
+    }
+  },
+  "questions": [
+    {
+      "code": "scientific-responsibility",
+      "weight": 3,
+      "note": {
+        "en": "The novel turns on what a maker owes to what he makes, and on Victor's flight from that debt."
+      }
+    },
+    {
+      "code": "personhood",
+      "weight": 3,
+      "note": {
+        "en": "The creature reasons, learns to read from Paradise Lost and Plutarch, and suffers, yet no one will treat it as a person."
+      }
+    },
+    {
+      "code": "otherness",
+      "weight": 2,
+      "note": {
+        "en": "Everyone the creature meets, from the cottagers it secretly helps to the villagers who stone it, reacts to its appearance with horror."
+      }
+    },
+    {
+      "code": "family-reproduction",
+      "weight": 2,
+      "note": {
+        "en": "Creation is told as a birth followed by abandonment, and the creature's demand for a female companion raises the fear of a new race."
+      }
+    },
+    {
+      "code": "human-nature",
+      "weight": 2,
+      "note": {
+        "en": "The creature tells Victor it was benevolent until misery made it a fiend, and on hearing Volney's history of empires it wonders how humankind can be at once so virtuous and so base."
+      }
+    }
+  ],
+  "stance": {
+    "society": 0,
+    "novum": -2,
+    "horizon": -1,
+    "ambivalent": true,
+    "note": {
+      "en": "The society shown is ordinary European society of the time, not the subject. The creation brings only ruin and the ending is bleak, with a faint possibility in Walton, who has heard the warning and turns back from his own perilous voyage; sympathy is deliberately split, since the creature is both victim and murderer."
+    }
+  },
+  "texts": {
+    "premise": {
+      "en": "On an Arctic expedition, Robert Walton takes aboard an exhausted stranger, Victor Frankenstein, who tells his story: as a student of natural philosophy he discovered how to give life to dead matter, built a living being, and fled in horror from what he had made."
+    },
+    "discussion": {
+      "en": "Through the creature's own account of how it learned to speak and read and was rejected by everyone it met, the novel asks what a maker owes to what it makes, and whether monstrosity is born or produced by cruelty."
+    },
+    "significance": {
+      "en": "It replaced magic with the laboratory and founded the story of the created being that turns on its creator, one of the most retold plots in science fiction. Brian Aldiss called it the first science fiction novel."
+    },
+    "significanceSpoiler": false
+  },
+  "cover": {
+    "kind": "title-page",
+    "edition": {
+      "publisher": "Lackington, Hughes, Harding, Mavor & Jones",
+      "place": "London",
+      "year": 1818
+    },
+    "firstEdition": true,
+    "license": "public-domain",
+    "source": {
+      "label": "commons.wikimedia.org, \"Christie's auction scan of Frankenstein 1818.jpg\"",
+      "url": "https://commons.wikimedia.org/wiki/File:Christie%27s_auction_scan_of_Frankenstein_1818.jpg"
+    }
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt",
+      "cover"
+    ],
+    "note": "Written June 1816 to April/May 1817 (writtenYear 1817 marks completion; composition began 1816). Publication date is usually given as 1 January 1818; some accounts give 11 March 1818 as the actual release. The 1818 text was revised for the 1823 two-volume edition (G. and W. B. Whittaker, first English edition to credit Shelley) and more heavily for the 1831 Colburn and Bentley Standard Novels edition, which most popular editions follow. Brazilian editions: 'Frankenstein, ou o Prometeu moderno' (Penguin-Companhia, tr. Christian Schwartz, 2015; DarkSide 'Medo Classico', tr. Marcia Xavier de Brito, 2017 as 'Frankenstein - Ou o Prometeu Moderno'); Zahar publishes it simply as 'Frankenstein' (tr. Santiago Nazarian, 2017 annotated edition and 2020 pocket edition), and many other editions also use the short title 'Frankenstein'. ISFDB could not be consulted (HTTP 403). Relation to R.U.R. rests on critics' readings, not on a located statement by Capek."
+  }
+}

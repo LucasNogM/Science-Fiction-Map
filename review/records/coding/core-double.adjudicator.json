@@ -1,0 +1,133 @@
+{
+  "coder": "core-double adjudicator",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "gullivers-travels",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "unexplored-earth", "mode": "satirizes" },
+        { "code": "extraordinary-invention", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Question code for human nature (whether humans are rational, corrupt or perfectible): Swift built the Travels on disproving 'animal rationale' (rationis capax). Coded with the nearest, personhood, which only covers the line between human and non-human.",
+        "Novum code, or a broader extraordinary-invention, for imagined science as such: experimental academies, scientific projects, the mad scientist (Lagado's projectors, which the SFE calls the first characteristic mad scientist). Coded with the nearest, extraordinary-invention, together with Laputa's flying island."
+      ],
+      "notes": "Gate 1 agrees: the voyages, the flying island and the projects serve the satire. The Struldbruggs (longevity-immortality, subverted) and the Houyhnhnms as a non-human intelligence were left out at the three-code cap. Personhood is weighted 3 for Book IV's inversion of human and beast; good-society and war-violence sat between two weights and took the lower. Novum 0 because the speculation is a satirical tool, with scepticism about science tempered by sympathy for the projectors; whether the Houyhnhnms are a model (hard vs soft school) is a critical dispute, not deliberate ambivalence."
+    },
+    {
+      "id": "looking-backward",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "time-travel records the mesmeric sleep of 113 years, an established device (involuntary displacement in time). inequality-class is weighted 3 because the coach parable and the closing nightmare frame the book; 2 is defensible. Stance follows the protocol's +2 example; the hostile replies (Morris) belong to reception, not to the work's attitude."
+    },
+    {
+      "id": "war-with-the-newts",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "alien-invasion", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Clarify whether alien-contact and alien-invasion cover non-human intelligences native to Earth and not made or altered by science (Čapek's newts, Swift's Houyhnhnms, the apes of Planet of the Apes), or add a code for intelligent animals or terrestrial non-human intelligence; biological-alteration's 'uplifted animals' requires alteration by science. The newts are coded alien-contact and alien-invasion on the strength of the definitions' 'non-human intelligence' and 'non-human beings'."
+      ],
+      "notes": "Gate 1 in: satire carried by a coherent sf frame (a zoologically framed intelligent species), like Planet of the Apes. The invasion mode is subverts because humanity breeds, arms and keeps supplying its conquerors. war-violence (Suvin's anti-militarist reading) sat between 2 and 3 and took the lower. Novum -2 by analogy with R.U.R.; society -1 because the target is the contemporary world, not a totalizing order; horizon -1 for the closing dialogue, where the newts destroy each other and humans may return."
+    },
+    {
+      "id": "a-canticle-for-leibowitz",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "scientific-responsibility covers Thon Taddeo's knowledge serving Hannegan and the second bomb; mortality the euthanasia debate of Part 3; art-culture the survival of the Memorabilia (books kept without being understood). Horizon between -1 and 0: Earth burns a second time and hope rests on the starship and on grace (Rachel); the SFE reads the cycle as not defeatist, but the outcome shown is bleak with a faint possibility."
+    },
+    {
+      "id": "the-dispossessed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Mode develops rather than subverts: the critical utopia rethinks the static utopia without rejecting it. new-physics is Shevek's General Temporal Theory, which drives the plot and yields the ansible; scientific-responsibility is his choice to give it to all worlds. freedom-control is weighted 3 for the conflict with Anarres's conformity and hidden power ('the wall'); 2 is defensible. Ambivalent per the subtitle and the protocol's note."
+    },
+    {
+      "id": "the-handmaids-tale",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "social-engineering records the Red Centre conditioning, the Eyes' surveillance and the allocation of fertile women; ecological-crisis the pollution and radiation behind the fertility collapse (disease is also cited). family-reproduction, the codebook's example work, stays at 2 because state-power ('a study of power') and gender-sexuality take the two central slots. Horizon -1: the epilogue says Gilead fell, but Offred's fate stays unknown and the frame's irony cools the hope."
+    }
+  ]
+}

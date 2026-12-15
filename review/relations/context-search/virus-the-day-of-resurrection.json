@@ -1,0 +1,23 @@
+{
+  "work": "virus-the-day-of-resurrection",
+  "relations": [
+    {
+      "source": "on-the-beach",
+      "target": "virus-the-day-of-resurrection",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Komatsu built his Cold War extinction novel on Shute's: a last remnant of humanity (Antarctic bases and submarine crews) waits out the end, as Shute's Melbourne survivors do. Japanese Wikipedia says the novel takes On the Beach as its base (shitajiki).",
+      "sources": [
+        { "label": "Wikipedia (ja): 復活の日", "url": "https://ja.wikipedia.org/wiki/復活の日", "note": "冷戦時代の緊張下で同じく人類滅亡を扱ったネビル・シュートの『渚にて』を下敷きとしている: it is based on Shute's On the Beach, also about human extinction under Cold War tension." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia: Virus: The Day of Resurrection (404, no English article)", "url": "https://en.wikipedia.org/wiki/Virus:_The_Day_of_Resurrection" },
+    { "label": "Wikipedia (ja): 復活の日", "url": "https://ja.wikipedia.org/wiki/復活の日" },
+    { "label": "SFE: Komatsu Sakyo (HTTP 429)", "url": "https://sf-encyclopedia.com/entry/komatsu_sakyo" },
+    { "label": "Web search: Komatsu Virus On the Beach Shute influence", "url": "https://nippon.com/en/japan-topics/g00943" }
+  ],
+  "notes": "SFE returned HTTP 429; not retried. The search found no English source for the Shute link; it rests on Japanese Wikipedia. The same sentence names further sources not in the index: Albert Camus, The Plague (La Peste, 1947) and the play State of Siege (L'État de siège, 1948), and Azuma Noboru's 'Virus' (ウイルス, apparently a popular-science book by the virologist). Japanese Wikipedia also says the earthquake research for this novel fed into Japan Sinks (japan-sinks), which is research, not a textual relation, and that Crichton's The Andromeda Strain (the-andromeda-strain), on a similar theme, astonished Komatsu; no influence is claimed either way."
+}

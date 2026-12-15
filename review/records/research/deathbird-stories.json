@@ -1,0 +1,45 @@
+{
+  "id": "deathbird-stories",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Harper & Row, New York, in 1975, as Deathbird Stories: A Pantheon of Modern Gods, with jacket art by Leo and Diane Dillon; it gathers nineteen stories first printed in magazines and anthologies over the previous decade, among them \"The Deathbird\" (F&SF, March 1973) and \"Adrift Just Off the Islets of Langerhans\" (F&SF, October 1974).",
+  "firstEdition": { "publisher": "Harper & Row", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "harlan-ellison", "name": "Harlan Ellison", "nameOriginal": null, "born": 1934, "died": 2018, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "World Fantasy Award", "category": "Collection", "year": 1976, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Harlan Ellison", "url": "https://www.sfadb.com/Harlan_Ellison" } },
+    { "award": "Locus Award", "category": "Single Author Collection", "year": 1976, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Harlan Ellison", "url": "https://www.sfadb.com/Harlan_Ellison" }, "note": "Third place in the Locus poll (no shortlist before 2009)." },
+    { "award": "BSFA Award", "category": "Collection", "year": 1979, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Harlan Ellison", "url": "https://www.sfadb.com/Harlan_Ellison" }, "note": "The Wikipedia navbox lists it under the BSFA award year 1978; sfadb dates it by presentation, 1979." }
+  ],
+  "synopsis": "A cycle of nineteen stories, opened by the introduction \"Oblations at Alien Altars\" and a warning not to read the book at one sitting: when belief in a god dies, Ellison writes, the god dies and newer, more relevant gods replace it. The stories show the gods of modern America at work, among them violence in the city (\"The Whimper of Whipped Dogs\", drawn from the Kitty Genovese murder), gambling, in the bond between a gambler and a woman's spirit trapped in a Las Vegas slot machine (\"Pretty Maggie Moneyeyes\"), speed, in a freeway duel (\"Along the Scenic Route\"), war, in a soldier who brings home the basilisk's gaze, and drugs, in a hippie who believes he is made of glass and shatters. Paingod, who hands out pain across the universes, learns what he dispenses; Prometheus and Christ turn out to be punished benefactors (\"The Place with No Name\"). The book ends with \"The Deathbird\", told partly as an examination paper: Nathan Stack, woken after a quarter of a million years by the serpent Dira, learns that the God of Genesis is a mad usurper of the Earth and, as once with his dying mother, uses the needle, calling the Deathbird to end the ruined planet's suffering.",
+  "readings": "The SFE entry calls the book superb and reads it as a cycle about \"Man's relation to the Gods and horrors within and without him\". Gary K. Wolfe and Ellen Weil, in their 2002 study, describe it as \"a kind of spiritual autobiography\", whose gods come from \"the driving anxieties of mid-twentieth century American culture\" rather than from religious movements. Contemporary reviewers were divided on its excess: Gerald Jonas found \"a mixture of overheated Hype and genuine concern for the human condition\", and Spider Robinson, though favourable, objected to its \"unrelieved pessimism\". Emil Jung reads it as a warning that people trade faith for hollow pursuits such as money, speed and machines. Its attitude is dark and accusatory: the new gods feed on obsession and violence and the old God is a tyrant, though pain is shown as the price of joy.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ellison, Harlan\"", "url": "https://sf-encyclopedia.com/entry/ellison_harlan" },
+    { "label": "Wikipedia (en), \"Deathbird Stories\"", "url": "https://en.wikipedia.org/wiki/Deathbird_Stories", "note": "Contents; Jonas, Graeber, Spider Robinson, Wolfe and Weil." },
+    { "label": "Wikipedia (en), \"The Deathbird\"", "url": "https://en.wikipedia.org/wiki/The_Deathbird", "note": "Plot of the closing story." },
+    { "label": "Emil Jung, \"GMRC Review: Deathbird Stories by Harlan Ellison\", Worlds Without End blog, 22 June 2012", "url": "https://blog.worldswithoutend.com/?p=2990", "note": "Introduction and individual stories." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Dillondeathbird.jpg",
+    "edition": "Harper & Row, New York, 1975, hardcover (jacket by Leo and Diane Dillon)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First edition cover' in the infobox; sourced from a bookseller listing. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "American Gods (Neil Gaiman, 2001)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Neil Gaiman says that this collection was a strong influence on American Gods",
+      "source": { "label": "From the Heart of Europe (blog), \"38) Deathbird Stories, by Harlan Ellison\", 24 July 2007", "url": "https://fromtheheartofeurope.eu/?p=28009", "note": "Reports Gaiman's own statement that the book 'burned itself onto the back of my head'; Emil Jung's Worlds Without End review also points to American Gods. American Gods is not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (Harper & Row, New York, 1975). SFE's main text gives the Bluejay revision as 1984, its checklist as 1983. The ending of \"The Deathbird\" follows the Wikipedia plot, which stops at Stack's decision to use the needle and call the Deathbird to end the planet's suffering; no source read describes the final scene further. The Gaiman influence rests on a blog that reports Gaiman's statement; a primary source in Gaiman's own words was not read."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "the-future-eve",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "newspaper",
+  "firstPublication": "Begun in fourteen instalments as L'Ève nouvelle in the Paris daily Le Gaulois, 4 to 18 September 1880, and partly continued in L'Étoile française (14 December 1880 to 4 February 1882); the complete text, as L'Ève future, was serialized in La Vie moderne from 18 July 1885 to 27 March 1886 and published as a book by M. de Brunhoff, Paris, in 1886.",
+  "firstEdition": { "publisher": "M. de Brunhoff", "place": "Paris", "year": 1886 },
+  "authors": [
+    { "id": "auguste-villiers-de-l-isle-adam", "name": "Auguste Villiers de l'Isle-Adam", "nameOriginal": null, "born": 1838, "died": 1889, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "At Menlo Park the inventor Thomas Alva Edison is visited by Lord Ewald, a young English lord who once saved his life and now means to kill himself: his mistress, the singer Alicia Clary, has the body of a goddess and a vulgar, commonplace mind. Edison offers a remedy. In his underground laboratory he shows Ewald Hadaly, an electric android whose phonographs hold hours of speech, and argues, through the story of a friend ruined by a woman whose beauty was all cosmetics and wigs, that an artificial woman can be truer than a real one. He copies Alicia's body, voice and gestures onto Hadaly; Ewald, taking the android for an Alicia transformed, falls in love with her, and Hadaly reveals that she is animated by Sowana, the spirit of a hypnotized woman who assists Edison. Ewald sails for England with Hadaly in a crate, but the steamer Wonderful burns and sinks. Alicia drowns, the android is lost, and Ewald, held back by sailors from rushing into the flames, telegraphs Edison that he mourns only Hadaly, 'this shadow'.",
+  "readings": "The SFE calls the novel a philosophical, ironic and mocking work and an important contribution to Symbolism, with Edison rendered in mythic, inflated terms; Brian Stableford credits it with the first use of 'android' in its modern sense. Critics cited by Wikipedia stress its gender politics: James Lastra calls it as striking for its literary experimentation as for its 'virulent misogyny', a charge also made by Marie Colombet and Jean-Christophe Valtat; Asti Hustvedt reads it as a central Decadent text tied to Charcot's 'hysteria', and Allison de Fren links Edison's dissection of Hadaly to the anatomy theatre and cinematic spectatorship. Jean-Claude Heudin notes that Villiers made the technical detail deliberately inexact to mock scientific jargon. The work is ambivalent: it offers the artificial ideal as superior to the real woman while ironizing science and ending in loss.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Villiers de L'Isle-Adam\"", "url": "https://sf-encyclopedia.com/entry/villiers_de_lisle-adam" },
+    { "label": "Wikipédia (fr), \"L'Ève future\"", "url": "https://fr.wikipedia.org/wiki/L%27%C3%88ve_future" },
+    { "label": "Wikipedia (en), \"The Future Eve\"", "url": "https://en.wikipedia.org/wiki/The_Future_Eve" },
+    { "label": "Wikisource (fr), \"L'Ève future\", Livre VI, chapitre XV \"Fatum\"", "url": "https://fr.wikisource.org/wiki/L%E2%80%99%C3%88ve_future/Livre_6/15", "note": "Read for the ending (shipwreck of the Wonderful, Ewald's telegram)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:L%27Eve_future_par_Fran%C3%A7ois_Gorguet.jpg",
+    "edition": "M. de Brunhoff, Paris, 1886",
+    "isFirstEdition": true,
+    "notes": "Cover by Auguste François-Marie Gorguet (1862-1927), dated 1886, uploaded from Gallica (ark bpt6k1510283m); public domain. The Commons page says only 'the 1886 novel' and does not name the publisher, so that this is the Brunhoff first edition rather than another 1886 issue should be confirmed on Gallica (blocked to automated access). Also the image used in the French Wikipedia infobox."
+  },
+  "relationLeads": [
+    {
+      "work": "Parasite Eve (Hideaki Sena, 1995)",
+      "corpusId": "parasite-eve",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Also a major influence on the Parasite Eve novel, film and video games",
+      "source": { "label": "Wikipedia (en), \"The Future Eve\"", "url": "https://en.wikipedia.org/wiki/The_Future_Eve", "note": "Parasite Eve is in the corpus index as excluded. The page adds that in the film Hadaly is the model name of the gynoids." }
+    },
+    {
+      "work": "Ghost in the Shell 2: Innocence (Mamoru Oshii, 2004)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Mamoru Oshii's film Ghost in the Shell 2: Innocence opens with a quote from The Future Eve.",
+      "source": { "label": "Wikipedia (en), \"The Future Eve\"", "url": "https://en.wikipedia.org/wiki/The_Future_Eve", "note": "A film, not a literary work." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on the 1880 start as L'Ève nouvelle and on the 1886 book; French Wikipedia gives only the 1885-86 La Vie moderne serial and the 1886 Brunhoff book, without the 1880 instalments. The SFE text as read spells the 1880 paper 'Le Galois', evidently Le Gaulois. English Wikipedia's navbox dates the novel 1886, against its own 1880 lead. The book publisher is given as M. de Brunhoff (SFE) and Maurice de Brunhoff (French Wikipedia infobox). The English title varies: The Future Eve (Crewe-Jones, Argosy All-Story Weekly, 1926-27), Eve of the Future Eden (1981), Tomorrow's Eve (1982). No awards existed for a work of this period."
+}

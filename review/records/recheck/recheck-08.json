@@ -1,0 +1,363 @@
+{
+  "list": "recheck-08",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-year-2440",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "originates",
+          "description": {
+            "en": "In the Paris of 2440, remade by a peaceful revolution, a philosopher-king rules under a constitution, personal merit has replaced hereditary privilege, there is no standing army and no Bastille, and justice, schooling, dress and medicine have been reformed by reason."
+          }
+        },
+        {
+          "code": "time-travel",
+          "mode": "originates",
+          "description": {
+            "en": "The narrator falls asleep in the Paris of Louis XV and wakes as an old man in 2440, a long sleep, framed as a dream, that carries him centuries ahead to see the future city for himself and that later sleeper-awakes utopias took up."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3,
+          "note": {
+            "en": "The narrator's tour of the renewed Paris, from its constitution, courts and schools to its dress, hospitals and public spaces, lays out a society ruled by reason and justice and offers it as a model to the Paris of Louis XV."
+          }
+        },
+        {
+          "code": "state-power",
+          "weight": 2,
+          "note": {
+            "en": "A philosopher-prince has dismantled the Bastille, arbitrary arrest and standing armies are judged useless and immoral, and in the ruins of Versailles Louis XIV weeps over his folly, a lesson that monuments of pride are fragile."
+          }
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2,
+          "note": {
+            "en": "The progress of 2440 is less one of machines than of reason applied to daily life, with science-based hospitals, practical dress and the physical sciences taught in elementary schools, and Mercier's preface to a later edition calls for an 'age of progress and universal happiness'."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "The France of 2440 has no monks, priests or nuns and, as Trousson reads it, holds to a reasonable deism as its common creed, and the book was placed on the Catholic Index in 1773 and banned by the Spanish Inquisition in 1778."
+          }
+        },
+        {
+          "code": "art-culture",
+          "weight": 1,
+          "note": {
+            "en": "At the King's Library the narrator finds the writings of the past reduced to a few volumes, the rest, much of Voltaire included, burned as useless or harmful."
+          }
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1,
+          "note": {
+            "en": "Viewing his own century from 2440 as a distant past, the narrator finds history moving toward reason through a gradual conversion of minds, while the ruined Versailles shows the fall of the monarchy's monuments."
+          }
+        }
+      ],
+      "reason": "Added time-travel (originates) as a second novum, because the clarified code now counts the long sleep that carries a sleeper into the future, and the book's sleeper-awakes frame (SFE) is how its narrator reaches 2440; mode originates because it gave the sleeper-into-a-future-utopia form that Bellamy and others took up, though the sleep is framed as a dream. The questions are unchanged: the widened technology-progress, state-power, good-society and art-culture were already coded at fitting weights, and no new question code applies."
+    },
+    {
+      "id": "she",
+      "changed": false,
+      "reason": "None of the changes applies strongly enough: the widened evolution-transcendence (degeneration) touches only Ayesha's final shrivelling, read by Judith Wilt as a 'Darwinian nightmare', and at weight 1 it would be weaker than the six coded questions and break the six-question limit, while no new novum or question code fits the work."
+    },
+    {
+      "id": "rur",
+      "changed": true,
+      "novum": [
+        {
+          "code": "robots-androids",
+          "mode": "originates",
+          "description": {
+            "en": "Rossum's factory mass-produces Robots from a synthetic living substance: artificial people who look human and work tirelessly, built without feelings, needs or original thoughts."
+          }
+        },
+        {
+          "code": "biological-alteration",
+          "mode": "develops",
+          "description": {
+            "en": "As the Robots take over all work, women across the world stop bearing children, a species-wide collapse of fertility that the characters read as nature's answer to a humanity made superfluous and that drives Helena to burn Rossum's formula."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "labor-automation",
+          "weight": 3,
+          "note": {
+            "en": "Domin, the factory's general manager, sells the Robots as the end of human toil and poverty, and the play follows what becomes of work, workers and the economy once artificial labour is everywhere."
+          }
+        },
+        {
+          "code": "personhood",
+          "weight": 3,
+          "note": {
+            "en": "Whether the Robots have souls is argued from Helena's first visit, through Dr Gall's experiments to make them feel, to the love between the Robots Primus and Helena in the epilogue."
+          }
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2,
+          "note": {
+            "en": "In the epilogue Alquist, the last human, sees in two Robots who have learned to love a new Adam and Eve who will inherit the Earth."
+          }
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2,
+          "note": {
+            "en": "The factory's scientists and managers argue over what they have unleashed, Dr Gall admits that he changed the Robots, and Helena burns the formula for making them."
+          }
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2,
+          "note": {
+            "en": "The Robots of the world rise together against their masters, with a proclamation that echoes the language of revolutionary manifestos."
+          }
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1,
+          "note": {
+            "en": "Human births stop as the Robots spread, and in the end the Robots themselves cannot reproduce without the lost formula."
+          }
+        }
+      ],
+      "reason": "Added biological-alteration (develops) as a second novum, because the widened code now covers species-wide sterility, and the play's worldwide end of human births is a speculative element in its own right that the second act turns on; the questions are unchanged, since personhood still applies on its own (whether the Robots have souls), the widened scientific-responsibility (rules built into created beings) is already coded at 2, and no new question code is engaged beyond weight 0."
+    },
+    {
+      "id": "star-maker",
+      "changed": true,
+      "novum": [
+        {
+          "code": "collective-minds",
+          "mode": "develops",
+          "description": {
+            "en": "Telepathic communion joins the explorers' minds into a growing company and links whole civilizations into world minds, a galactic mind and at last a cosmic mind that touches its maker."
+          }
+        },
+        {
+          "code": "deep-time",
+          "mode": "develops",
+          "description": {
+            "en": "The narrator's journey reaches from minded nebulae older than the galaxies to the 'supreme moment of the cosmos', and his final vision shows the Star Maker making and discarding universe after universe, ours among the immature ones, up to an ultimate cosmos."
+          }
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops",
+          "description": {
+            "en": "Travelling as a disembodied viewpoint, the narrator lives inside the minds of the beings he meets, beginning with a philosopher of the Other Earth whose sharper taste and smell show him how relative human values are, and going on to strange mankinds such as the Human Echinoderms and a symbiosis of ichthyoids and arachnoids."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "cosmic-meaning",
+          "weight": 3,
+          "note": {
+            "en": "At the 'supreme moment of the cosmos' the narrator, within the cosmic mind, touches the Star Maker and learns that our universe is one among many, and far from the most important."
+          }
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2,
+          "note": {
+            "en": "Civilizations across the galaxy rise from communities of single minds to world minds, then join into a galactic mind and finally a cosmic mind, each step a fuller waking of mind."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "Stapledon's 'essay in myth making' brings the narrator to reverent awe before a Star Maker who cares nothing for his creatures' suffering, and shows him a 'triune' universe that parallels Christian orthodoxy; C. S. Lewis called the ending 'sheer devil worship'."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 2,
+          "note": {
+            "en": "The narrator learns the strange from inside, sharing first the mind of the Other Earth's philosopher, whose senses make human values seem relative, and then those of Human Echinoderms, ichthyoids, arachnoids and minded stars."
+          }
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1,
+          "note": {
+            "en": "The Other Earth's civilization, whose course roughly matches ours, is explored in depth before the account widens to whole galaxies whose worlds wage war, form communities and link together."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 1,
+          "note": {
+            "en": "The ideal the book holds up is 'progressive unity' within and between civilizations, and the symbiotic ichthyoids and arachnoids, one civilization made of two species, step in at the last moment to stop a world from imposing its mind on others."
+          }
+        }
+      ],
+      "reason": "Replaced psi-powers, a stand-in whose entry described minds merged into world, galactic and cosmic minds (now excluded from psi-powers), with collective-minds (develops, after the group minds of Last and First Men), keeping its description; moved it to first place because the record's own extrapolation ('Because minds can join across space') and significance make the merging of minds the book's causal core, and the codebook cites Star Maker as an example of this code. Questions unchanged."
+    },
+    {
+      "id": "foundation",
+      "changed": false,
+      "reason": "None of the changes applies: psychohistory stays under social-engineering, whose includes name it, the Foundation's scientists serve Seldon's Plan rather than form a programme of discovery imagined for its own sake (so organized-science would double-code the same element), and the leaders who meet each Seldon crisis are already covered by determinism-free-will rather than engaging heroism-leadership as defined."
+    },
+    {
+      "id": "solaris",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "subverts",
+          "description": {
+            "en": "The ocean of Solaris, apparently a single living and perhaps thinking organism, answers a century of human study only with enigmatic formations and, at last, with visitors made from the researchers' memories."
+          }
+        },
+        {
+          "code": "alien-worlds",
+          "mode": "develops",
+          "description": {
+            "en": "Solaris orbits a pair of suns, one red and one blue, and its ocean keeps the planet's orbit stable and shapes itself into vast structures that scientists classify as mimoids, symmetriads and asymmetriads."
+          }
+        },
+        {
+          "code": "organized-science",
+          "mode": "subverts",
+          "description": {
+            "en": "Solaristics, a whole science invented around the ocean, with a century of expeditions, institutes, rival schools and a library of theories, is surveyed in Kelvin's reading as a discipline that has piled up classifications and hypotheses without explaining anything."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "limits-of-knowledge",
+          "weight": 3,
+          "note": {
+            "en": "Kelvin's reading in the station library surveys a century of Solaristics, a science whose theories multiply without ever explaining the ocean."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 3,
+          "note": {
+            "en": "The ocean is so foreign that the novel doubts whether contact means anything, and Snaut observes that humans do not want other worlds, only mirrors."
+          }
+        },
+        {
+          "code": "love-desire",
+          "weight": 2,
+          "note": {
+            "en": "Kelvin's visitor is Harey, the woman he loved who killed herself years before, and he falls in love with her copy."
+          }
+        },
+        {
+          "code": "memory",
+          "weight": 2,
+          "note": {
+            "en": "The visitors are drawn from the crew's most painful memories, so each man is confronted with what he most wants to forget."
+          }
+        },
+        {
+          "code": "personhood",
+          "weight": 1,
+          "note": {
+            "en": "Harey's copy comes to understand that she is not human, and her wish to be a person in her own right drives her final choice."
+          }
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 1,
+          "note": {
+            "en": "Near the end, Kelvin and Snaut imagine the ocean as an imperfect, growing god, and Kelvin chooses to stay by it."
+          }
+        }
+      ],
+      "reason": "Added organized-science (subverts) as a third novum, because Solaristics, the science the novel invents in detail through Kelvin's library chapters and the record's own extrapolation, is science itself imagined as a speculative element, and Lem turns its promise of accumulating knowledge against itself. Questions unchanged: personhood still applies on its own to Harey's copy, and human-nature, though touched by Snaut's 'mirrors', would be weaker than the six coded entries."
+    },
+    {
+      "id": "do-androids-dream-of-electric-sheep",
+      "changed": false,
+      "reason": "None of the changes alters the coding: the Penfield mood organ and empathy box are already under social-engineering as the clarified code requires, personhood still applies on its own, the widened reality-illusion (Mercer exposed as a fake) is already at 2, Mercer's messianic role belongs to religion-faith, and Isidore's cognitive disability (widened embodiment) would be no stronger than alienation at 1 and break the six-question limit."
+    },
+    {
+      "id": "the-forever-war",
+      "changed": false,
+      "reason": "None of the changes applies strongly enough: the cloned collective 'Man' appears only at the end, where alternative-society and evolution-transcendence already cover it, so collective-minds would be the weakest of four novum entries and break the three-code limit; the novel's refusal of heroes belongs to war-violence rather than heroism-leadership, and no other new or widened code fits."
+    },
+    {
+      "id": "mirrorshades",
+      "changed": false,
+      "reason": "Anthology coded on the elements that recur across most stories and that Sterling's preface singles out, the invasion of body and mind; no new code recurs across them (time travel, for instance, appears only in 'Mozart in Mirrorshades'), and the widened codes add nothing to the coded embodiment, technology-progress, corporate-power, art-culture and identity."
+    },
+    {
+      "id": "frankenstein-in-baghdad",
+      "changed": true,
+      "novum": [
+        {
+          "code": "artificial-life",
+          "mode": "develops",
+          "description": {
+            "en": "Hadi, a junk dealer, stitches the body parts of bombing victims into one corpse so it can be buried whole, and the body comes to life as a creature, the Whatsitsname, made literally of the dead."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "war-violence",
+          "weight": 3,
+          "note": {
+            "en": "Car bombs and sectarian killings fill the novel, and the creature is literally assembled from the victims of that violence."
+          }
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 3,
+          "note": {
+            "en": "The Whatsitsname sets out to kill those responsible for the deaths of the people it is made of, and the novel asks whether revenge for the dead can be just when each act of it creates new victims."
+          }
+        },
+        {
+          "code": "identity",
+          "weight": 2,
+          "note": {
+            "en": "Made of parts from people of different sects and ethnicities, which it must keep replacing, the creature is hailed by a follower as the first Iraqi citizen, and who it is keeps changing with its body."
+          }
+        },
+        {
+          "code": "mortality",
+          "weight": 2,
+          "note": {
+            "en": "The creature exists because the dead of the bombings cannot be buried whole, and Elishva has waited twenty years for a son lost in the Iran-Iraq war, whom she believes the creature to be."
+          }
+        },
+        {
+          "code": "nation-nationalism",
+          "weight": 1,
+          "note": {
+            "en": "Built from victims of every sect and ethnicity, the creature is hailed as the first Iraqi citizen, while Sunnis take it for a Shiite extremist, Shia for a Wahhabi and the government for a foreign agent, an image of a nation divided against itself."
+          }
+        },
+        {
+          "code": "reality-illusion",
+          "weight": 1,
+          "note": {
+            "en": "Hadi is a known teller of tall tales who tells his interrogators the creature is not real, rumour turns it into an invincible killer, and the account rests on recordings and an official report, so its very existence stays in doubt."
+          }
+        }
+      ],
+      "reason": "Added nation-nationalism at 1 (the creature as the first Iraqi citizen of a sect-divided nation; identity is kept because it still applies on its own to a self that changes with its replaced parts) and the widened reality-illusion at 1 (tall tales, rumour and an unreliable frame of recordings and an official report, which the record's stance note already cites); to stay within six questions, dropped colonialism-empire (1), which the record itself calls the backdrop, and religion-faith (1), Elishva's faith, the weakest remaining entry, with both new weights the lower of 1 and 2 by rule 5."
+    }
+  ]
+}

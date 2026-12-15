@@ -1,0 +1,356 @@
+{
+  "list": "recheck-09",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "frankenstein",
+      "changed": true,
+      "novum": [
+        {
+          "code": "artificial-life",
+          "mode": "originates",
+          "description": {
+            "en": "Victor Frankenstein, a student of natural philosophy, assembles a body from materials taken from charnel houses and dissecting rooms and brings it to life by a method he keeps secret."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "scientific-responsibility",
+          "weight": 3,
+          "note": {
+            "en": "The novel turns on what a maker owes to what he makes, and on Victor's flight from that debt."
+          }
+        },
+        {
+          "code": "personhood",
+          "weight": 3,
+          "note": {
+            "en": "The creature reasons, learns to read from Paradise Lost and Plutarch, and suffers, yet no one will treat it as a person."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 2,
+          "note": {
+            "en": "Everyone the creature meets, from the cottagers it secretly helps to the villagers who stone it, reacts to its appearance with horror."
+          }
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2,
+          "note": {
+            "en": "Creation is told as a birth followed by abandonment, and the creature's demand for a female companion raises the fear of a new race."
+          }
+        },
+        {
+          "code": "human-nature",
+          "weight": 2,
+          "note": {
+            "en": "The creature tells Victor it was benevolent until misery made it a fiend, and on hearing Volney's history of empires it wonders how humankind can be at once so virtuous and so base."
+          }
+        }
+      ],
+      "reason": "Added human-nature at weight 2: the creature's own narrative asks whether monstrosity is born or made by cruelty, as the record's discussion text already says, and judges humankind from outside it. Personhood is kept, since the refusal to treat the creature as a person still applies as defined on its own; organized-science was not added because Victor as the type of the overreaching scientist is the same element as artificial-life (rule 3)."
+    },
+    {
+      "id": "looking-backward",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "In the Boston of 2000 the nation owns all industry, every citizen serves in an industrial army until forty-five and draws an equal share of credit, and money, lawyers, crime and poverty have vanished."
+          }
+        },
+        {
+          "code": "time-travel",
+          "mode": "conventional",
+          "description": {
+            "en": "Julian West crosses from 1887 to 2000 not by a machine but in a mesmeric trance, sealed for 113 years in a soundproof underground bedroom, the sleeper's device that carries a visitor from the reader's present into the future state."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "good-society",
+          "weight": 3,
+          "note": {
+            "en": "Dr Leete's long explanations to West lay out the design of the new order, from the industrial army and the credit card to central stores and public kitchens, as a model for the reader's own society."
+          }
+        },
+        {
+          "code": "inequality-class",
+          "weight": 3,
+          "note": {
+            "en": "West, who lives on inherited capital, opens the novel by likening his society to a coach dragged by the masses while the rich ride on top, and in his final nightmare he pleads for the poor of 1887 and is thrown out as a madman."
+          }
+        },
+        {
+          "code": "labor-automation",
+          "weight": 2,
+          "note": {
+            "en": "The strikes that halt work on West's house in 1887 give way in 2000 to universal service in an industrial army until forty-five, where all draw the same credit and the harder trades earn shorter hours."
+          }
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2,
+          "note": {
+            "en": "Dr Leete presents the cooperative state as the peaceful outcome of industrial evolution, Mr Barton's sermon hails it as a moral advance of the race, and the year 2000 adds conveniences such as credit cards and music carried by wire into homes."
+          }
+        },
+        {
+          "code": "corporate-power",
+          "weight": 1,
+          "note": {
+            "en": "Dr Leete explains that the age of trusts ended in 'The Great Trust', the nation itself, which absorbed all other corporations and became 'the one capitalist in the place of all other capitalists'."
+          }
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 1,
+          "note": {
+            "en": "Women serve in their own branch of the industrial army under a woman general-in-chief, draw the same credit as men and depend on no husband for support, so that, as West observes, there can be no marriages now except those of inclination."
+          }
+        }
+      ],
+      "reason": "technology-progress, widened to social and moral progress, now covers the novel's central faith that society advances peacefully toward cooperation, so it rises from weight 1 to 2 and its note is rewritten to fit (it had named only the gadgets of 2000). human-nature (Barton's argument that conditions, not nature, made people selfish) is engaged but only at weight 1, and adding it would break the six-question limit by displacing an equally present code, so it is folded into the moral-progress note instead; time-travel already covers the long sleep, and good-society is already at 3."
+    },
+    {
+      "id": "the-hands-of-orlac",
+      "changed": false,
+      "reason": "The widened codes only confirm what is coded (the graft is now explicitly a biological-alteration transplant, and the criminal's hoax already sits under reality-illusion at 2), and Orlac's fear of having inherited one murderer's nature is a question about his particular self, already coded as identity, not about human nature as such."
+    },
+    {
+      "id": "who-goes-there",
+      "changed": false,
+      "reason": "The Thing comes from another world (not terrestrial-intelligence), its fragments are separate organisms rather than a group mind (not collective-minds), and the impostor theme is already carried by identity; McReady's leadership is a convention of the story, not a question about heroes it examines."
+    },
+    {
+      "id": "childhoods-end",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops",
+          "description": {
+            "en": "The vast ships of the unseen Overlords appear over the world's cities, and their Supervisor, Karellen, takes charge of human affairs, speaking only to the UN Secretary-General Stormgren and promising that they will show themselves in fifty years."
+          }
+        },
+        {
+          "code": "collective-minds",
+          "mode": "develops",
+          "description": {
+            "en": "Generations after the Overlords' arrival, the children, beginning with the Greggsons', develop clairvoyant and telekinetic powers and merge into one group mind, which consumes the Earth as it passes into the Overmind, a cosmic intelligence."
+          }
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops",
+          "description": {
+            "en": "Under the Overlords war, want and cruelty end in a golden age of peace, in which creativity and science wither."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "evolution-transcendence",
+          "weight": 3,
+          "note": {
+            "en": "The last generation of children develops clairvoyance and telekinesis and merges into a group mind that joins the Overmind, while the Overlords, a 'bridge species', can guide others to that change but never undergo it."
+          }
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2,
+          "note": {
+            "en": "Karellen reveals that the Overlords serve the Overmind, a cosmic intelligence, and that humanity's history has been leading to the moment its children join it."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 2,
+          "note": {
+            "en": "The Overlords' golden age ends war, want and cruelty, yet creativity and science wither in it, an apparent utopia paid for with humanity's identity and culture."
+          }
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2,
+          "note": {
+            "en": "When the Overlords at last show themselves they look like the devils of human legend, and the children's ascent gives what the SFE calls its 'most potent literary expression' to the link between faith and evolutionary ascent."
+          }
+        },
+        {
+          "code": "mortality",
+          "weight": 1,
+          "note": {
+            "en": "After the change no more children are born and many parents die, some by their own hand, while Jan stays behind as the last man to report the end of the Earth."
+          }
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1,
+          "note": {
+            "en": "The Greggsons' children are the first to change, parents across the world lose their children to the group mind, and no more are born."
+          }
+        }
+      ],
+      "reason": "psi-powers was the stand-in for the children's group mind and is replaced by collective-minds (the codebook's own example): the clairvoyance, telekinesis and paranormal signs the Overlords study are the first stages of that same merger, so keeping both would code one element twice, and the novum stays at three. Questions are unchanged: childhood-youth was considered, but the loss of the children is already coded as family-reproduction and evolution-transcendence, and adding it would displace a weight-1 code of equal standing."
+    },
+    {
+      "id": "stranger-in-a-strange-land",
+      "changed": true,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "develops",
+          "description": {
+            "en": "Valentine Michael Smith, born to the first expedition to Mars and raised by Martians, brings their culture to Earth: the deep understanding called 'grokking' and the sharing of water, scarce on Mars, that makes 'water brothers' of those who drink together."
+          }
+        },
+        {
+          "code": "psi-powers",
+          "mode": "conventional",
+          "description": {
+            "en": "Martian training gives Mike the power to make people and things vanish, and the psychic training of his church gives its members abilities that let them teleport to safety."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "religion-faith",
+          "weight": 3,
+          "note": {
+            "en": "Mike samples Earth's religions, among them the commercial Fosterite church that sanctifies sex, gambling and drink, then founds his own Church of All Worlds on the doctrine 'Thou art God' and is killed by a mob the Fosterites raise against him."
+          }
+        },
+        {
+          "code": "otherness",
+          "weight": 2,
+          "note": {
+            "en": "Mike studies human ways as an outsider, and Earth treats him in turn as a political pawn, a carnival act and a threat."
+          }
+        },
+        {
+          "code": "gender-sexuality",
+          "weight": 2,
+          "note": {
+            "en": "The novel first put Heinlein's advocacy of free sex into print through the communal free love of Mike's church, and critics such as Annalee Newitz have called it a sexist model of hippie life."
+          }
+        },
+        {
+          "code": "language-communication",
+          "weight": 2,
+          "note": {
+            "en": "Martian words such as 'grok' name ideas no human language holds, and Mike's church teaches the Martian language as the way to his understanding."
+          }
+        },
+        {
+          "code": "heroism-leadership",
+          "weight": 2,
+          "note": {
+            "en": "Mike becomes the messianic founder of a church, gathers disciples around him, plans his own martyrdom at the hands of a mob and leaves his followers to carry his teaching into new congregations."
+          }
+        },
+        {
+          "code": "good-society",
+          "weight": 1,
+          "note": {
+            "en": "The Church of All Worlds, bound by shared water and free love, is offered as a model community against the conformity and commercial religion of the America the novel satirizes."
+          }
+        }
+      ],
+      "reason": "Added heroism-leadership at weight 2: the SFE reads Mike as a messianic founder whose story ends in a planned martyrdom, and the code is meant to sit beside religion-faith when both matter. This would make seven questions, so the weakest entry, mortality (weight 1, discorporation and Mike's acceptance of death), is dropped; good-society is kept as the nest's model community is developed at greater length. psi-powers stays, as Mike's powers are those of a separate individual, not a merged mind."
+    },
+    {
+      "id": "nova",
+      "changed": false,
+      "reason": "The widening of art-culture to myth and legend fits the novel's Grail and Prometheus framework, but art-culture is already at weight 3, so nothing moves; none of the new codes is engaged (Lorq's quest is a convention of the hero's journey rather than a question about leaders and followers)."
+    },
+    {
+      "id": "squaring-the-circle",
+      "changed": false,
+      "reason": "Across the cycle the recurring element is the city as the shape of a social order, which the widened good-society now names explicitly but which is already coded at weight 3, with bureaucratic power already under state-power at 2; none of the new codes recurs across the pieces."
+    },
+    {
+      "id": "red-mars",
+      "changed": false,
+      "reason": "The scientific programme of terraforming is the colonization already coded (organized-science would code the same element twice), and Boone's celebrity and the rival leaderships of the First Hundred belong to the political story already carried by colonialism-empire and resistance-revolution, not to a question about heroes in their own right; no widened code changes a weight."
+    },
+    {
+      "id": "the-fifth-season",
+      "changed": true,
+      "novum": [
+        {
+          "code": "natural-catastrophe",
+          "mode": "develops",
+          "description": {
+            "en": "The Stillness, a single continent shaken by constant earthquakes, suffers every few centuries a Fifth Season, a years-long winter of ash brought on by seismic catastrophe; the novel opens as a rift across the continent begins one."
+          }
+        },
+        {
+          "code": "psi-powers",
+          "mode": "develops",
+          "description": {
+            "en": "Orogenes are born able to sense and move the energy of the earth, quelling or causing earthquakes by drawing heat from their surroundings, and the empire trains and controls them at the Fulcrum."
+          }
+        },
+        {
+          "code": "post-collapse",
+          "mode": "develops",
+          "description": {
+            "en": "Society is organized around surviving the Seasons: communities stockpile food, follow the rules of stonelore and expel those who cannot contribute, and civilizations rise and fall with each catastrophe."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "code": "race-racism",
+          "weight": 3,
+          "note": {
+            "en": "Orogenes are called by a slur, roggas, and are bred, killed and enslaved by the stills, an oppression that critics read as an allegory of racial slavery and hierarchy."
+          }
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 3,
+          "note": {
+            "en": "Essun's husband kills their son on finding he is an orogene and takes their daughter, and the Fulcrum orders Syenite to breed with Alabaster to produce stronger orogenes."
+          }
+        },
+        {
+          "code": "survival",
+          "weight": 2,
+          "note": {
+            "en": "As ash falls and the Season begins, Essun travels across the Stillness among communities that hoard food and turn strangers away."
+          }
+        },
+        {
+          "code": "freedom-control",
+          "weight": 2,
+          "note": {
+            "en": "Guardians control Fulcrum orogenes through violence and affection alike, as Schaffa does with the girl Damaya, and some orogene children are lobotomized and wired into nodes to quell earthquakes."
+          }
+        },
+        {
+          "code": "identity",
+          "weight": 2,
+          "note": {
+            "en": "The three viewpoint strands, Damaya, Syenite and Essun, turn out to be one woman at different ages, under the names she took as her life was remade."
+          }
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 2,
+          "note": {
+            "en": "Damaya's strand follows a girl given up by her family to a Guardian and raised among the Fulcrum's child orogenes, while elsewhere orogene children are killed by their own families or used as node maintainers."
+          }
+        }
+      ],
+      "reason": "Added childhood-youth at weight 2: one of the three strands is Damaya's upbringing and training as a child orogene, and the use of orogene children runs through the book, while family-reproduction keeps parenthood and breeding. This would make seven questions, so the weakest entry, ecology-nature (weight 1), is dropped; psi-powers stays, as orogeny is a power of separate individuals."
+    }
+  ]
+}

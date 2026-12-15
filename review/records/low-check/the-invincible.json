@@ -1,0 +1,33 @@
+{
+  "id": "the-invincible",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1964",
+      "decision": "keep",
+      "value": "1964",
+      "reason": "The 1963 serial in Gazeta Białostocka rests only on the English Wikipedia, which cites Jerzy Jarzębski's afterword 'Cały ten złom' to the Polish collected works, an afterword that could not be read; the Polish Wikipedia, the SFE and Lem's official English site give only the 1964 book (Wydawnictwo MON), and no 1963 issue of the newspaper was found in the Podlaska Biblioteka Cyfrowa, so the corpus value stays until the afterword or the newspaper is checked.",
+      "sources": [
+        {
+          "label": "Wikipedia (en), 'The Invincible' (lead: 'serialized in Gazeta Białostocka in 1963 and published as a book in 1964', citing Jarzębski's afterword 'Cały ten złom')",
+          "url": "https://en.wikipedia.org/wiki/The_Invincible"
+        },
+        {
+          "label": "Wikipedia (pl), 'Niezwyciężony (powieść)' (first published 1964 in Niezwyciężony i inne opowiadania, Wydawnictwo MON; no serial mentioned)",
+          "url": "https://pl.wikipedia.org/wiki/Niezwyci%C4%99%C5%BCony_(powie%C5%9B%C4%87)"
+        },
+        {
+          "label": "Stanisław Lem official site (English), 'The Invincible' (no serial or first edition given)",
+          "url": "https://english.lem.pl/works/novels/the-invincible"
+        },
+        {
+          "label": "Podlaska Biblioteka Cyfrowa, search for 'Niezwyciężony Lem' (no Gazeta Białostocka issues returned)",
+          "url": "https://pbc.biaman.pl/dlibra/results?q=Niezwyci%C4%99%C5%BCony+Lem&action=SimpleSearchAction&type=-6&p=0"
+        }
+      ]
+    }
+  ],
+  "verified": ["authors", "titles.main", "titles.en", "format"],
+  "confidence": "low",
+  "note": "The year hangs on an alleged serial in Gazeta Białostocka in 1963, which the English Wikipedia attributes to Jerzy Jarzębski's afterword 'Cały ten złom' in the Polish collected works; the Polish Wikipedia, the SFE and Lem's official site know only the 1964 book (Niezwyciężony i inne opowiadania, Wydawnictwo MON, Warsaw). Neither the afterword nor the newspaper's 1963 issues could be reached (Lemopedia has no page for the Polish edition, and the Podlaska Biblioteka Cyfrowa search returned no Gazeta Białostocka), so 1964 is kept and the conflict stays open. If the serial is confirmed, year becomes 1963 and bookYear 1964."
+}

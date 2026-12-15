@@ -1,0 +1,58 @@
+{
+  "id": "who-goes-there",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science-Fiction, August 1938, under Campbell's pseudonym Don A. Stuart; it is a shortened version of a longer unpublished draft, Frozen Hell, printed only in 2019. Its first book appearance was the Random House anthology Adventures in Time and Space (ed. Healy and McComas, 1946), and it gave its title to the Shasta collection Who Goes There? (1948).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "john-w-campbell", "name": "John W. Campbell", "nameOriginal": null, "born": 1910, "died": 1971, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novella", "year": 2014, "result": "winner", "source": { "label": "The Science Fiction Awards Database, John W. Campbell, Jr.", "url": "https://www.sfadb.com/John_W_Campbell_Jr" }, "note": "The 1939 Retro Hugo, presented at Loncon 3 in 2014; credited to Don A. Stuart." }
+  ],
+  "synopsis": "At an Antarctic research station, scientists find an alien ship frozen in the ice, destroy it while trying to free it, and bring back its frozen pilot. Thawed at the urging of the biologist Blair, the creature proves able to absorb any living thing and become a perfect copy, memories included, and to read minds. It kills and replaces the physicist Connant and is killed while turning into a sled dog. Blair breaks down and threatens to destroy the base and is locked away; the men disable the aircraft and keep their radio messages normal so that no rescue carries the Thing to the world. A blood test using a dog fails, and suspicion spreads; when the cook Kinner is killed and revealed as a copy, McReady, now in command, realizes that every fragment of the creature is a separate organism and tests each man's blood with a heated wire, the alien blood recoiling from it. Fourteen men, Connant and the commander Garry among them, are exposed and killed. In Blair's cabin the survivors find him replaced and burn the creature, discovering it had nearly built an atomic-powered anti-gravity device to escape.",
+  "readings": "The SFE calls it 'a classic sf Horror story about an Antarctic research station menaced by an Alien invader and Shapeshifter', 'very effective' and 'perhaps the climax of Campbell's fiction-writing career'. A. E. van Vogt thought it 'the best horror tale in science fiction', and David Denby suggested it may have influenced Invasion of the Body Snatchers and Alien; Wikipedia's account of later versions stresses its 'impostor' theme, the fear that anyone nearby may be the enemy. Elizabeth Leane, in Science Fiction Studies (2005), reads the setting as central: drawing on Kristeva's abject and Yi-Fu Tuan's 'alien space', she argues that the unease the story attaches to the creature is projected from the Antarctic itself. Its attitude to the alien is alarm, but the horizon is mildly hopeful: reasoned testing and discipline let the men contain the threat.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Campbell, John W, Jr\"", "url": "https://sf-encyclopedia.com/entry/campbell_john_w_jr" },
+    { "label": "Wikipedia, Who Goes There?", "url": "https://en.wikipedia.org/wiki/Who_Goes_There%3F" },
+    { "label": "Elizabeth Leane, \"Locating the Thing: The Antarctic as Alien Space in John W. Campbell's 'Who Goes There?'\", Science Fiction Studies 32.2 (2005), 225-239 (repository abstract)", "url": "https://eprints.utas.edu.au/17221/", "note": "Only the abstract was read, through search-result summaries; the full text is restricted." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Adventures_in_time_and_space.jpg",
+    "edition": "Adventures in Time and Space, ed. Raymond J. Healy and J. Francis McComas, Random House, New York, 1946 (dust jacket)",
+    "isFirstEdition": false,
+    "notes": "The protocol's first choice, the cover of Astounding Science-Fiction for August 1938, is not on Commons (its Astounding categories have no 1938 issue) or in any Wikipedia infobox found. This fallback is the first book appearance: a non-free English Wikipedia file (fair use, 265 x 383 px) captioned as the first-edition jacket, artist unnamed. An alternative that names the story on its cover is the Shasta collection Who Goes There? (1948), jacket by Hannes Bok: https://en.wikipedia.org/wiki/File:Who_Goes_There%3F_(John_Campbell_book)_1st_edition_cover_art.jpg (also non-free). Either would be a 'citation' cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Vault of the Beast (A. E. van Vogt, 1940)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "A. E. van Vogt was inspired by Who Goes There? to write 'Vault of the Beast' (1940) …",
+      "source": { "label": "Wikipedia, Who Goes There?", "url": "https://en.wikipedia.org/wiki/Who_Goes_There%3F" }
+    },
+    {
+      "work": "Tres ojos (Héctor Germán Oesterheld and Alberto Breccia, 1959)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Héctor Germán Oesterheld and Alberto Breccia wrote the comic 'Tres ojos' (Spanish: 'Three Eyes') … heavily influenced by Who Goes There? and its first cinematic adaptation.",
+      "source": { "label": "Wikipedia, Who Goes There?", "url": "https://en.wikipedia.org/wiki/Who_Goes_There%3F", "note": "A comic in the Sherlock Time series, Hora Cero, May-August 1959; the quote joins two verbatim fragments returned separately." }
+    },
+    {
+      "work": "The Things (Peter Watts, 2010)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "In 2010, science fiction writer Peter Watts published a short story in Clarkesworld Magazine titled 'The Things' … the alien entity from Who Goes There? is the first-person narrator.",
+      "source": { "label": "Wikipedia, Who Goes There?", "url": "https://en.wikipedia.org/wiki/Who_Goes_There%3F", "note": "The article adds that 'the characters and events are the same as those in the 1982 John Carpenter adaptation', so the retelling follows the film more than the novella." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Magazine, issue, pseudonym and year agree in the SFE and Wikipedia (Astounding, August 1938, as Don A. Stuart); sfadb lists the Retro Hugo under novella. Its Locus all-time poll places (sixth in 1999, fourth in 2012) are left out of awards, as reference lists already counted in the relevance. firstEdition is left null: the story first reached book form in an anthology (1946) and in collections (1948, 1955); the SFE also lists a Sydney booklet, The Thing from Another World (1953), but that was an issue of Malian Press's pocketbook magazine series American Science Fiction, and a 1982 Universal Studios chapbook; a reviewer may decide whether either counts as a book of its own. Not recorded as leads: films (1951, 1982, 2011), the X-Files episode 'Ice' and other screen and comic borrowings; Wikipedia calls Leahy's 'In Amundsen's Tent' (1928) a 'precursor', which is not a stated influence."
+}

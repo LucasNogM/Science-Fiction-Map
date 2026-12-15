@@ -1,0 +1,1908 @@
+{
+  "batch": "completeness-08",
+  "entries": [
+    {
+      "candidate": "The Many-Colored Land | Julian May | listed as: novel, 1981 | anglophone | Locus SF novel winner (1982). Boundary case: science fantasy. Essential SF core. Science fantasy.",
+      "id": "the-many-colored-land",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": {
+        "main": "The Many-Colored Land",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Julian May",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1931,
+          "died": 2017,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1981,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "First volume of the Saga of Pliocene Exile: time-travelling exiles meet the psychic, torc-wearing Tanu and Firvulag six million years ago. Locus SF novel award 1982 (Hugo and Nebula finalist) and a bold core title of Cowie and Chester's Essential SF. Translated into French, Italian, Spanish, German, Russian and Hebrew (Geffen Award finalist, 2006).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Julian May\"",
+          "url": "https://www.sfadb.com/Julian_May",
+          "note": "Locus SF novel win 1982; Hugo and Nebula nominations; Geffen 2006 nomination (Hebrew translation)"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Cowie & Chester, Essential SF\"",
+          "url": "https://www.sfadb.com/Cowie_EssentialSF",
+          "note": "bold core title"
+        },
+        {
+          "label": "FantLab, \"Многоцветная Земля\"",
+          "url": "https://fantlab.ru/work39687",
+          "note": "Russian translation, 1995"
+        },
+        {
+          "label": "Wikipedia (it, de, fr), \"Julian May\" and \"Le Pays multicolore\"",
+          "url": "https://it.wikipedia.org/wiki/Julian_May",
+          "note": "pointer only: La terra dai molti colori (Nord, 1984); Das vielfarbene Land (Heyne, 1986); Le Pays multicolore (Temps futurs, 1983; J'ai lu, 1998)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "Gate 1 boundary, science-fantasy: a time-travel and Galactic Milieu frame with metapsychic powers and an iron-allergic exotic race that read as Celtic faerie. Spanish edition La tierra multicolor (Ultramar). UK title The Many-Coloured Land (Saga of the Exiles). One Portuguese search found no Brazilian edition; titles.pt not fully verified. The Saga of Pliocene Exile is not in series.json; the later volumes (The Golden Torc, The Nonborn King, The Adversary) have no list or award record of their own beyond Locus poll placings. AoW 5 lists it only among unstarred titles. Level computes to context."
+    },
+    {
+      "candidate": "Souls | Joanna Russ | listed as: novella, 1982 | anglophone | Hugo novella winner (1983) and Locus novella winner (1983).",
+      "id": "souls",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo and Locus novella wins in the 1983 season, one piece of evidence). No canonical list, wide translation or adaptation found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Souls",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Joanna Russ",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1937,
+          "died": 2011,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1982,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Russ's novella of a medieval abbess revealed as a stranded alien (F&SF, January 1982) won the Hugo and Locus novella awards in 1983 and was a Nebula finalist. sfadb records no reference-list citation for it; its collection Extra(ordinary) People is cited by Gunn and Anatomy of Wonder, which count for that book only.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Joanna Russ\"",
+          "url": "https://www.sfadb.com/Joanna_Russ",
+          "note": "Hugo and Locus novella wins 1983; Nebula nomination"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Joanna Russ: Citations\"",
+          "url": "https://www.sfadb.com/Joanna_Russ_Citations",
+          "note": "no citation for Souls"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Collected in Extra(ordinary) People (1984), which is not in the corpus index (Locus collection poll 4th, 1985; cited by Gunn, but not on the main Gunn_Library page, and by AoW 5, star not checked). The collection could be worth a separate check. French translation Âmes, in Des gens (extra) ordinaires (Denoël, Présence du futur, 1984), per French Wikipedia; no count of five languages found, so reach 1."
+    },
+    {
+      "candidate": "The Compass Rose | Ursula K. Le Guin | listed as: collection, 1982 | anglophone | Locus collection winner (1983). SF Masterworks.",
+      "id": "the-compass-rose",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "The Compass Rose",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Ursula K. Le Guin",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1929,
+          "died": 2018,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1982,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Le Guin's collection of twenty stories (Harper & Row, 1982), including \"The Author of the Acacia Seeds\", \"The New Atlantis\", \"SQ\", \"The Diary of the Rose\" and \"Sur\". Locus collection award 1983 and an SF Masterworks title (2019). Translated into Italian (Nord, 1984), Japanese (Sanrio; Chikuma), French (Pocket, 1988; Le Bélial', 2022), Portuguese (Europa-América), Hebrew and Romanian.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Ursula K. Le Guin: Citations\"",
+          "url": "https://www.sfadb.com/Ursula_K_Le_Guin_Citations",
+          "note": "SF Masterworks 2019; Lalumière and Pringle's Ultimate Guide do not count"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"SF Masterworks\"",
+          "url": "http://www.sfadb.com/SF_Masterworks",
+          "note": "listed"
+        },
+        {
+          "label": "Wikipedia, \"The Compass Rose\"",
+          "url": "https://en.wikipedia.org/wiki/The_Compass_Rose",
+          "note": "pointer only: contents; Locus Award 1983; Hebrew and Romanian articles"
+        },
+        {
+          "label": "Wikipedia (fr, it, ja), \"Les Quatre Vents du désir\", \"La rosa dei venti (raccolta)\", \"アーシュラ・K・ル＝グウィン\"",
+          "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Vents_du_d%C3%A9sir",
+          "note": "pointer only: French, Italian and Japanese editions"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 boundary (other): a mixed collection in which SF stories (therolinguistics, the drowned-America \"New Atlantis\", \"SQ\", \"The Diary of the Rose\", \"Intracom\", \"The Pathways of Desire\") sit beside fables and literary pieces; Wikipedia's infobox calls it fantasy. Acclaim stays 2: one major win plus one canonical list. Locus Award category is single-author collection. The Hebrew and Romanian translations rest on Wikipedia articles only. Portuguese edition A Rosa-dos-Ventos is from Portugal (Europa-América); no Brazilian edition found. None of its stories is in the corpus index."
+    },
+    {
+      "candidate": "Hardfought | Greg Bear | listed as: novella, 1983 | anglophone | Nebula novella winner (1984). S-F Magazine 2014 all-time poll, foreign short fiction, 10th (鏖戦).",
+      "id": "hardfought",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Nebula novella 1984, plus one canonical list, the S-F Magazine 2014 poll). No wide translation, adaptation or documented influence found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Hardfought",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Greg Bear",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1951,
+          "died": 2022,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1983,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Bear's far-future war novella (Asimov's, 1983) won the 1984 Nebula and was a Hugo finalist; the batch line places it 10th among foreign short fiction in S-F Magazine's 2014 all-time poll. A win plus one list stays at 2. No English-language reference-list citation, wide translation or adaptation found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Greg Bear\"",
+          "url": "https://www.sfadb.com/Greg_Bear",
+          "note": "Nebula novella win 1984; Hugo nomination; Locus 5th"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Greg Bear: Citations\"",
+          "url": "https://www.sfadb.com/Greg_Bear_Citations",
+          "note": "no citation for Hardfought"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "The S-F Magazine 2014 poll place was taken from the batch line and not checked against the poll itself; it would not change the decision. Translations found: Japanese (鏖戦) and German (\"Der Feind in mir\", in Isaac Asimovs Science Fiction Magazin 23, Heyne, 1984, per German Wikipedia), so reach 1."
+    },
+    {
+      "candidate": "Tik-Tok | John Sladek | listed as: novel, 1983 | anglophone | BSFA novel winner (1984). Andrews and Rennison.",
+      "id": "tik-tok",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (BSFA novel award plus Andrews and Rennison's main 100). Four translations found (reach 1); no second score of 2.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Tik-Tok",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "John Sladek",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1937,
+          "died": 2000,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1983,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Sladek's satire of a robot whose \"asimov circuits\" do not work, who murders his way to the US vice-presidency (Gollancz, 1983). BSFA novel award, Campbell Memorial third place, and one of Andrews and Rennison's 100 main titles. Translated into German, Italian, Finnish and French only.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"John Sladek\"",
+          "url": "https://www.sfadb.com/John_Sladek",
+          "note": "BSFA win 1984; Campbell 3rd"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Andrews & Rennison, 100 Must-Read Science Fiction Novels\"",
+          "url": "https://www.sfadb.com/BloomsburySF",
+          "note": "main 100"
+        },
+        {
+          "label": "Wikipedia, \"Tik-Tok (novel)\"",
+          "url": "https://en.wikipedia.org/wiki/Tik-Tok_(novel)",
+          "note": "pointer only: Tick-Tack (Ullstein, 1985), Robot fuorilegge (Urania, 1985), Finnish (Karisto, 1988), French (Denoël, 1998)"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Sladek, John T\"",
+          "url": "https://sf-encyclopedia.com/entry/sladek_john_t",
+          "note": "no standing phrase for Tik-Tok"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "First published in London (Gollancz), so country GB; Sladek was US-born and lived in Britain 1966-1986. The SFE entry for Sladek (sladek_john_t) describes it as an oulipo-structured \"thematic pendant\" to Roderick but states no standing for it, so tradition standing stays 1."
+    },
+    {
+      "candidate": "The Glamour | Christopher Priest | listed as: novel, 1984 | anglophone | Andrews and Rennison; Gunn. Invisibility as a condition, boundary case.",
+      "id": "the-glamour",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "The Glamour",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Christopher Priest",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1943,
+          "died": 2024,
+          "country": "GB",
+          "gender": "man"
+        }
+      ],
+      "year": 1984,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 3,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 2
+      },
+      "justification": "Priest's novel of an amnesiac cameraman and people born with \"the glamour\", a natural invisibility (Cape, 1984; revised 1985). Kurd-Laßwitz-Preis for best foreign novel (1988), BSFA finalist, and a main title of both Gunn's Basic SF Library and Andrews and Rennison. Reprinted from 1984 to 2023; French, Spanish and German translations. SFE: \"central ... to late twentieth century Fantastika in the UK\".",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Christopher Priest\"",
+          "url": "https://www.sfadb.com/Christopher_Priest",
+          "note": "Kurd Lasswitz Preis, foreign novel, 1988 (win); BSFA 1985 nomination"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Gunn, A Basic Science Fiction Library\" and \"Andrews & Rennison\"",
+          "url": "http://www.sfadb.com/Gunn_Library",
+          "note": "main entries of both lists (BloomsburySF main 100)"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Priest, Christopher\"",
+          "url": "https://sf-encyclopedia.com/entry/priest_christopher",
+          "note": "\"a tale whose protagonist literally becomes invisible\"; with The Prestige and The Extremes, \"central both to Priest's career, and to late twentieth century Fantastika in the UK\""
+        },
+        {
+          "label": "greatsfandf.com, editions of The Glamour",
+          "url": "https://greatsfandf.com/editions/The%20Glamour%7BChristopher%20Priest%7D",
+          "note": "editions 1984 Cape, 1985 Doubleday, 1988 Abacus, 1996 Pocket, 2022 Valancourt; Le Glamour (Denoël 2008, Folio SF 2012); El Glamour (Minotauro 1999)"
+        }
+      ],
+      "corrections": "The 1985 Doubleday edition is a revised text; year stays 1984 (first publication).",
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 boundary (other): the glamour is an innate faculty of being unnoticed, framed by hypnotherapy and an unreliable, metafictional narration; it is never presented as magic, but never as science either. Wikipedia files it as fantasy and Pringle chose it for Modern Fantasy: The Hundred Best Novels (not a list-B list), while Gunn, Andrews and Rennison, the BSFA and the Kurd-Laßwitz-Preis treated it as SF. Acclaim 3 rests on one list-A win (the Kurd-Laßwitz-Preis foreign-novel category counts) plus two canonical lists. The German translation is inferred from the Kurd-Laßwitz foreign-novel prize; title not checked. Reach 2 rests on continuous reprinting (Cape 1984, Doubleday 1985, Abacus 1988, Pocket 1996, two later Gollancz paperbacks, ISBNs 9780575075795 and 9780575114975, dates not checked, Valancourt 2022). Tradition standing 2 quotes a statement about three novels together, and about fantastika rather than SF alone. No Brazilian edition found. Level computes to relevant."
+    },
+    {
+      "candidate": "Galápagos | Kurt Vonnegut | listed as: novel, 1985 | anglophone | Broderick and Di Filippo; Library of America.",
+      "id": "galapagos",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only reach scores 2. The Library of America volume is Vonnegut's own, not one of its science fiction sets, so Broderick and Di Filippo is the one canonical list (acclaim 1).",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "titles": {
+        "main": "Galápagos",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "Galápagos"
+      },
+      "authors": [
+        {
+          "name": "Kurt Vonnegut",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1922,
+          "died": 2007,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1985,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 1,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Vonnegut's evolutionary satire (Delacorte, 1985): after economic collapse and a fertility plague, castaways on a Galápagos island become the ancestors of small-brained, seal-like humans, as told by a ghost a million years on. Chosen by Broderick and Di Filippo (its Library of America volume is not an SF set); Campbell Memorial second place. Editions in over thirty languages, Brazilian included.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Kurt Vonnegut, Jr.: Citations\"",
+          "url": "http://www.sfadb.com/Kurt_Vonnegut_Jr_Citations",
+          "note": "Broderick & Di Filippo 2012; Library of America 2019; A&R and AoW mentions not main"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Kurt Vonnegut, Jr.\"",
+          "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr",
+          "note": "Campbell Memorial 1986, 2nd place"
+        },
+        {
+          "label": "Goodreads, editions of Galápagos",
+          "url": "https://www.goodreads.com/work/editions/517654",
+          "note": "167 editions in 33 languages; Bertrand Brasil 1987 and Aleph 2025 (Brazil), Caminho 1989 (Portugal)"
+        },
+        {
+          "label": "Wikipedia, \"Galápagos (novel)\"",
+          "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_(novel)",
+          "note": "pointer only: premise, ghost narrator Leon Trout, 2014 stage production"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 boundary, supernatural-frame: the evolutionary speculation is narrated by the ghost of Leon Trotsky Trout; it could equally be read as in, or as a satire boundary case. Acclaim 2 depends on counting the sfadb Library of America page (Galápagos is in the Vonnegut Novels 1976-1985 volume, not in Gary K. Wolfe's 1950s/1960s SF sets); if a reviewer reads list B as only the Wolfe sets, acclaim drops to 1 and the work falls out. Andrews and Rennison name it only as a read-on title, and AoW 5 does not star it. Vonnegut's other SF novels in the index: Player Piano, The Sirens of Titan, Cat's Cradle, Slaughterhouse-Five. Acclaim lowered from 2 to 1 at consolidation: list B counts only the Library of America science fiction sets."
+    },
+    {
+      "candidate": "R&R | Lucius Shepard | listed as: novella, 1986 | anglophone | Nebula novella winner (1987) and Locus novella winner (1987); later part of Life During Wartime.",
+      "id": "r-and-r",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Nebula and Locus novella wins in the 1987 season, one piece of evidence). The lists, translations and Kurd-Laßwitz-Preis go to the novel Life During Wartime, a separate work.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "R&R",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Lucius Shepard",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1943,
+          "died": 2014,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1986,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Shepard's novella of a soldier on leave in a near-future Central American war fought with drugged psychic soldiers (Asimov's, 1986) won the Nebula and Locus novella awards in 1987 and was a Hugo finalist. It became the opening of the novel Life During Wartime (1987), which holds the lists and later prizes; the novella alone has none.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Lucius Shepard\"",
+          "url": "https://www.sfadb.com/Lucius_Shepard",
+          "note": "R&R: Nebula and Locus wins 1987, Hugo nomination; Life During Wartime: Kurd Lasswitz Preis 1990 (win), Clarke shortlist 1989, PKD finalist 1988"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Recommend screening Life During Wartime (Bantam, 1987) as its own candidate: it is not in the corpus index, and it has Broderick and Di Filippo, SF Masterworks and an Anatomy of Wonder 5 star (three canonical lists) plus the Kurd-Laßwitz-Preis foreign novel (1990), which would make acclaim 3. Under the expansions rule only one of the two would normally qualify, and the novel is the stronger."
+    },
+    {
+      "candidate": "The Hercules Text | Jack McDevitt | listed as: novel, 1986 | anglophone | Locus first novel winner (1987). Essential SF core.",
+      "id": "the-hercules-text",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Locus first-novel award plus one canonical list, Essential SF). No wide translation, adaptation or documented influence found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Hercules Text",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Jack McDevitt",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1935,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1986,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "McDevitt's first-contact debut, an Ace Special (1986): a decoded alien signal from an artificial pulsar strains Cold War science, faith and defence. Locus first-novel award 1987, a Philip K. Dick special citation, and a bold core title of Essential SF. A win plus one list stays at 2; no wide translation found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Jack McDevitt\"",
+          "url": "https://www.sfadb.com/Jack_McDevitt",
+          "note": "Locus first novel win 1987; PKD special citation"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Cowie & Chester, Essential SF\"",
+          "url": "https://www.sfadb.com/Cowie_EssentialSF",
+          "note": "bold core title"
+        },
+        {
+          "label": "Wikipedia, \"The Hercules Text\"",
+          "url": "https://en.wikipedia.org/wiki/The_Hercules_Text",
+          "note": "pointer only: Ace Special, Nov 1986; revised text in Hello Out There (2000)"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"McDevitt, Jack\"",
+          "url": "https://sf-encyclopedia.com/entry/mcdevitt_jack",
+          "note": "\"his first novel\"; no standing phrase"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Revised by the author for the omnibus Hello Out There (2000). The SFE entry for McDevitt (born Philadelphia, 14 April 1935) calls it \"his first novel\" that \"won a Locus Award\" and finds its Cold War vision \"lacked extrapolative vigour\"; no standing phrase, so tradition standing stays 1."
+    },
+    {
+      "candidate": "Robot Dreams | Isaac Asimov | listed as: short-story, 1986 | anglophone | Locus short story winner (1987). Seiun Award 1996, best foreign short story (winner).",
+      "id": "robot-dreams",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Robot Dreams",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": "Sonhos de Robô"
+      },
+      "authors": [
+        {
+          "name": "Isaac Asimov",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1920,
+          "died": 1992,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1986,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Late Susan Calvin story: a fractal-brained robot dreams of leading robots to freedom, and Calvin destroys it. Locus short-story award 1987 (Hugo and Nebula finalist) and Seiun for foreign short fiction 1996. As title story of the collection Robot Dreams (1986), it has editions in at least ten other languages, Brazil's Sonhos de Robô (Record, 1991) among them; echoed in the film I, Robot (2004).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Isaac Asimov\"",
+          "url": "https://www.sfadb.com/Isaac_Asimov",
+          "note": "Locus short story win 1987; Hugo and Nebula nominations; Seiun 1996 win"
+        },
+        {
+          "label": "Goodreads, editions of Robot Dreams",
+          "url": "https://www.goodreads.com/work/editions/1398365-robot-dreams-robot-0-4",
+          "note": "70 editions; Czech, Dutch, Estonian, French, German, Italian, Persian, Portuguese, Russian, Spanish"
+        },
+        {
+          "label": "Skoob, \"Sonhos de Robô\"",
+          "url": "https://www.skoob.com.br/book/4589",
+          "note": "Brazilian edition (Record / Círculo do Livro)"
+        },
+        {
+          "label": "Wikipedia, \"Robot Dreams (short story)\"",
+          "url": "https://en.wikipedia.org/wiki/Robot_Dreams_(short_story)",
+          "note": "pointer only: premise; allusion in I, Robot (2004)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Borderline: reach 2 rests on the translations of the eponymous collection (the story is its title piece; the Seiun confirms a Japanese translation too), not on separate translations of the story. If a reviewer counts only the story's own record, reach drops to 1 and the work falls out. Acclaim stays 2: two wins in different seasons, no canonical list. The Robot Dreams collection is not in the corpus index; the story is not in I, Robot. Level computes to context."
+    },
+    {
+      "candidate": "This Is the Way the World Ends | James Morrow | listed as: novel, 1986 | anglophone | Broderick and Di Filippo; SF Masterworks. Nuclear-war satire, boundary case.",
+      "id": "this-is-the-way-the-world-ends",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (two canonical lists, Broderick and Di Filippo and SF Masterworks; Nebula and Campbell finalist). No wide translation, adaptation or standing statement found.",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "titles": {
+        "main": "This Is the Way the World Ends",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "James Morrow",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1947,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1986,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Morrow's black comedy of an accidental nuclear war (Henry Holt, 1986), whose survivors are tried at a Nuremberg-style tribunal by the Unadmitted, the never-born humans the war erased. Chosen by Broderick and Di Filippo and for SF Masterworks; Nebula finalist and Campbell Memorial second place. No translation or adaptation found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"James Morrow\"",
+          "url": "https://www.sfadb.com/James_Morrow",
+          "note": "Nebula nomination; Campbell 2nd; Locus 22nd"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Broderick & Di Filippo\" and \"SF Masterworks\"",
+          "url": "http://www.sfadb.com/Broderick_Di_Filippo",
+          "note": "listed on both"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Morrow, James\"",
+          "url": "https://sf-encyclopedia.com/entry/morrow_james",
+          "note": "premise; no standing phrase"
+        },
+        {
+          "label": "Wikipedia, \"This Is the Way the World Ends (novel)\"",
+          "url": "https://en.wikipedia.org/wiki/This_Is_the_Way_the_World_Ends_(novel)",
+          "note": "pointer only: premise; no interlanguage links"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Gate 1 boundary, satire: the nuclear war is extrapolated, but the Unadmitted are ghosts of the unborn and serve the satire. The SFE entry for Morrow (born Philadelphia, 17 March 1947) describes the premise (Nostradamus, the \"unadmitted\", \"those souls who will now never be born\") but states no standing; its judgement is mixed (\"perhaps more effective in paraphrase\"), so tradition standing stays 1. AoW 5 lists it only among unstarred titles."
+    },
+    {
+      "candidate": "The Falling Woman | Pat Murphy | listed as: novel, 1986 | anglophone | Broderick and Di Filippo; Gunn. Archaeological ghost/time story, boundary case.",
+      "id": "the-falling-woman",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 1: a ghost story without a science-fictional frame. An archaeologist sees the ghostlike figures of the Maya past at a dig and is drawn into the purposes of a dead priestess; the perception is a gift, never framed as science or technology. Locus and the Mythopoeic Awards placed it as fantasy.",
+      "gate1": "out",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Falling Woman",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Pat Murphy",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1955,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1986,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 3,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Murphy's first novel (Tor, 1986) won the 1988 Nebula and is a main entry of Gunn's Basic SF Library and of Broderick and Di Filippo's 101 Best Novels, which would make acclaim 3. Its premise, an archaeologist who perceives the Maya dead, is supernatural; Locus polled it as a fantasy novel.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Pat Murphy\"",
+          "url": "https://www.sfadb.com/Pat_Murphy",
+          "note": "Nebula novel win 1988; Locus fantasy novel 16th (1987) and 24th (1988); Mythopoeic nomination"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Murphy, Pat\"",
+          "url": "https://sf-encyclopedia.com/entry/murphy_pat",
+          "note": "she perceives \"figures from the period being investigated\" in their \"ghostlike maintenance of their ancient daily endeavours\""
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Gunn\" and \"Broderick & Di Filippo\"",
+          "url": "http://www.sfadb.com/Gunn_Library",
+          "note": "main entries of both lists"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Reviewer attention: a strong Gate 2 record (acclaim 3) excluded on Gate 1. If a reviewer reads the transtemporal perception as an unexplained but non-magical novum (the Kindred rule), it would enter as a boundary case (supernatural-frame or other) at the relevant level. Scores are given for that case."
+    },
+    {
+      "candidate": "Burning Chrome (collection) | William Gibson | listed as: collection, 1986 | anglophone | Locus 1998 collection poll, 19th; Anatomy of Wonder starred. The title story is in the index; the collection is a different book.",
+      "id": "burning-chrome-1986",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Burning Chrome",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "William Gibson",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1948,
+          "died": null,
+          "country": "CA",
+          "gender": "man"
+        }
+      ],
+      "year": 1986,
+      "bookYear": null,
+      "firstPartYear": 1977,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Gibson's ten early stories (Arbor House, 1986), among them \"Johnny Mnemonic\", \"The Gernsback Continuum\", \"New Rose Hotel\" and \"Burning Chrome\". Starred in Anatomy of Wonder 5 and 19th in Locus's 1998 all-time collection poll; Locus collection runner-up 1987. Translated into Spanish, French, Italian, Japanese, Czech, Hungarian, Dutch, Russian, Chinese and others; two stories filmed (Johnny Mnemonic, 1995).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"William Gibson: Citations\"",
+          "url": "https://www.sfadb.com/William_Gibson_Citations",
+          "note": "AoW 5 (starred, per Barron_Anatomy_5) and Locus 1998 collection poll; Gunn, Essential SF and A&R mentions are secondary"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Locus Online Best All-Time Collection\"",
+          "url": "http://www.sfadb.com/Locus_Online_Collections",
+          "note": "19th of 38"
+        },
+        {
+          "label": "Planeta de Libros, \"Quemando cromo\"",
+          "url": "https://www.planetadelibros.com/libro-quemando-cromo/319789",
+          "note": "Spanish edition, Minotauro"
+        },
+        {
+          "label": "Wikipedia, \"Burning Chrome (short story collection)\"",
+          "url": "https://en.wikipedia.org/wiki/Burning_Chrome_(short_story_collection)",
+          "note": "pointer only: contents; editions in Czech, French, Hungarian, Italian, Japanese (クローム襲撃), Dutch (Technopunk SF), Romanian, Russian, Ukrainian, Chinese"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Overlap: the title story is already in the index as burning-chrome (included). The protocol records a story once, alone or in its collection; a reviewer should decide whether the story record stays or merges into this one. Earliest story is \"Fragments of a Hologram Rose\" (1977). Author country CA follows data/authors.json (Gibson was born in the US and has lived in Canada since 1968); the book was published in New York, so the work's country is US. Three stories are collaborations (John Shirley, Bruce Sterling, Michael Swanwick); only Gibson is listed as author. One search found no Brazilian edition (Queimando Cromo not found)."
+    },
+    {
+      "candidate": "Eye for Eye | Orson Scott Card | listed as: novella, 1987 | anglophone | Hugo novella winner (1988). Seiun Award 1989, best foreign short fiction (winner).",
+      "id": "eye-for-eye",
+      "decision": "merge",
+      "mergeInto": "maps-in-a-mirror",
+      "reason": "Collected in Maps in a Mirror (1990, book 4, Cruel Miracles), which this batch includes. Alone it would not pass Gate 2: only acclaim reaches 2 (Hugo 1988, Seiun 1989), with no list, wide translation or adaptation.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Eye for Eye",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Orson Scott Card",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1951,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1987,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Card's novella of a young man whose body can kill those who anger him (F&SF, 1987) won the 1988 Hugo for novella and the 1989 Seiun for foreign short fiction; Locus third place. No canonical list cites it.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Orson Scott Card\"",
+          "url": "https://www.sfadb.com/Orson_Scott_Card",
+          "note": "Hugo novella win 1988; Seiun 1989 win"
+        },
+        {
+          "label": "Wikipedia, \"Maps in a Mirror\"",
+          "url": "https://en.wikipedia.org/wiki/Maps_in_a_Mirror",
+          "note": "pointer only: Eye for Eye in book 4, Cruel Miracles"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Not a landmark of its own: two wins in separate seasons, nothing else. Published in book form as a Tor Double (1990)."
+    },
+    {
+      "candidate": "Lincoln's Dreams | Connie Willis | listed as: novel, 1987 | anglophone | John W. Campbell Memorial Award, first place (1988). Boundary case: dreams of the Civil War past, no clear novum. Gunn. Dreams of the Civil War, boundary case.",
+      "id": "lincolns-dreams",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Campbell Memorial win plus one canonical list, Gunn's Basic SF Library). No wide translation, adaptation or standing statement found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Lincoln's Dreams",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Connie Willis",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1945,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1987,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Willis's first solo novel (Bantam Spectra, 1987): a historian's researcher meets a young woman who appears to be dreaming Robert E. Lee's dreams. Campbell Memorial Award 1988 and a main entry of Gunn's Basic SF Library; Locus (fantasy) and Mythopoeic finalist. Andrews and Rennison name it only as a read-on title.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Connie Willis\"",
+          "url": "https://www.sfadb.com/Connie_Willis",
+          "note": "Campbell Memorial win 1988; Locus fantasy novel 5th; Mythopoeic and Crawford nominations"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Connie Willis: Citations\"",
+          "url": "https://www.sfadb.com/Connie_Willis_Citations",
+          "note": "Gunn 1988 (main list, per Gunn_Library); A&R 2006 read-on only"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Willis, Connie\"",
+          "url": "https://sf-encyclopedia.com/entry/willis_connie",
+          "note": "\"psychic linkage\" with Lee; \"the enabling sf instrument is Time Travel\"; no standing phrase"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Gate 1 in, against the batch line's boundary label: the SFE entry for Willis describes \"a psychic linkage between a contemporary woman and General Robert E Lee\" and says \"the enabling sf instrument is Time Travel\"; the link is unexplained but never presented as magic (the Kindred rule). Locus polled it as fantasy. SFE states no standing for it beyond quality (\"aimed successfully at a very much higher degree of seriousness\"), so tradition standing stays 1. Translations found: German (Lincolns Träume, 1992, ISBN 3-453-05401-6, a Heyne number) and a Spanish title (Los sueños de Lincoln) on Spanish Wikipedia without an edition; reach 1. Not part of her Oxford time-travel sequence."
+    },
+    {
+      "candidate": "The Essential Ellison | Harlan Ellison | listed as: collection, 1987 | anglophone | Locus 1998 collection poll, 3rd (35-year edition); Anatomy of Wonder starred (2001 50-year edition). Several of its stories are in the index.",
+      "id": "the-essential-ellison",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (two canonical lists, Locus 1998 collection poll and Anatomy of Wonder 5; the Bram Stoker win counts 1). A career retrospective, not translated or widely reprinted, whose landmark stories already have their own records.",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "The Essential Ellison",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Harlan Ellison",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1934,
+          "died": 2018,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1987,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Ellison's 35-year retrospective of stories and essays (1987; expanded as the 50-year edition, 2001). Third in Locus's 1998 all-time collection poll and starred in Anatomy of Wonder 5; Bram Stoker collection award and Locus runner-up 1988, Hugo finalist. No translation or continuous reprinting found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Harlan Ellison\"",
+          "url": "https://www.sfadb.com/Harlan_Ellison",
+          "note": "Stoker collection win 1988; Locus 2nd; Hugo nomination (other forms); World Fantasy nomination 2002 (50-year edition)"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Locus Online Best All-Time Collection\"",
+          "url": "http://www.sfadb.com/Locus_Online_Collections",
+          "note": "3rd of 38 (1998)"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Anatomy of Wonder 5\" (starred best books)",
+          "url": "https://www.sfadb.com/Barron_Anatomy_5",
+          "note": "2001 Morpheus International edition"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Gate 1 boundary (other): a mixed retrospective of SF, fantasy, horror and nonfiction. \"Repent, Harlequin!\" Said the Ticktockman, I Have No Mouth, and I Must Scream and A Boy and His Dog are already included in the index. The two editions are treated as one book; the lists name different editions. The 1987 publisher (Nemo Press) and year were taken from general knowledge and the award year, not checked."
+    },
+    {
+      "candidate": "The Last of the Winnebagos | Connie Willis | listed as: novella, 1988 | anglophone | Hugo novella winner (1989) and Nebula novella winner (1989).",
+      "id": "the-last-of-the-winnebagos",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo and Nebula novella wins in the 1989 season, one piece of evidence). No canonical list; translations found in French, Italian, Japanese and Ukrainian only.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Last of the Winnebagos",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Connie Willis",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1945,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1988,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Willis's novella of a photojournalist in a future Arizona where a parvovirus has killed every dog (Asimov's, July 1988). Hugo and Nebula novella awards 1989, Locus second place, Seiun finalist 2005. sfadb records no reference-list citation. Reprinted in Impossible Things (1994) and The Best of Connie Willis (2013).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Connie Willis\"",
+          "url": "https://www.sfadb.com/Connie_Willis",
+          "note": "Hugo and Nebula novella wins 1989; Seiun nomination 2005"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Connie Willis: Citations\"",
+          "url": "https://www.sfadb.com/Connie_Willis_Citations",
+          "note": "no citation for this title"
+        },
+        {
+          "label": "Wikipedia, \"The Last of the Winnebagos\"",
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_the_Winnebagos",
+          "note": "pointer only: Asimov's July 1988; French, Italian and Ukrainian articles"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "The 2005 Seiun nomination implies a Japanese translation; Spanish Wikipedia gives a Spanish title (El último de los Winnebago) without an edition. German Wikipedia lists no German edition of the story or of Impossible Things. Translations inside collections were counted where found (as for Robot Dreams and The Mountains of Mourning), but fewer than five languages are established."
+    },
+    {
+      "candidate": "Unquenchable Fire | Rachel Pollack | listed as: novel, 1988 | anglophone | Arthur C. Clarke Award winner (1989). Boundary case: alternate America where magic works. SF Masterworks. Alternate America where magic is institutional, boundary case.",
+      "id": "unquenchable-fire",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 1: fantasy without a novum. The alternate America is defined by shamanism that \"actually works\" (SFE); the departure from reality is magic, not something framed as possible through science. Gate 2 would also fail: only acclaim reaches 2 (Clarke Award plus SF Masterworks).",
+      "gate1": "out",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Unquenchable Fire",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Rachel Pollack",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1945,
+          "died": 2023,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1988,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "GB",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Pollack's novel of an alternate USA remade by a spiritual revolution, where shamans draw on the Earth's energies and a woman is chosen to bear a miraculous child (Century, 1988). Arthur C. Clarke Award 1989 and an SF Masterworks title; no other award or list record on sfadb.",
+      "sources": [
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Pollack, Rachel\"",
+          "url": "https://sf-encyclopedia.com/entry/pollack_rachel",
+          "note": "\"shamanism actually works\"; \"Alternate-History America\"; \"a narrative intractable to easy generic decipherment\""
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Rachel Pollack\"",
+          "url": "https://www.sfadb.com/Rachel_Pollack",
+          "note": "Clarke Award win 1989"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"SF Masterworks\"",
+          "url": "http://www.sfadb.com/SF_Masterworks",
+          "note": "listed (Century, 1988)"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format"
+      ],
+      "notes": "First published in London (Century), so country GB; Pollack was born in New York and lived in the Netherlands 1973-1990. If a reviewer reads the alternate-history frame as science-fictional (science-fantasy), the work still fails Gate 2 with a single score of 2. SFE's \"possibly contains Pollack's most memorable work\" is hedged and about quality, so tradition standing stays 1."
+    },
+    {
+      "candidate": "The Mountains of Mourning | Lois McMaster Bujold | listed as: novella, 1989 | anglophone | Hugo novella winner (1990) and Nebula novella winner (1990).",
+      "id": "the-mountains-of-mourning",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "The Mountains of Mourning",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Lois McMaster Bujold",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1949,
+          "died": null,
+          "country": "US",
+          "gender": "woman"
+        }
+      ],
+      "year": 1989,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novella",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": {
+        "id": "vorkosigan-saga",
+        "title": "Vorkosigan Saga",
+        "position": 4
+      },
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Young Miles Vorkosigan investigates an infanticide in Barrayar's backcountry (Analog, May 1989). Hugo and Nebula novella awards 1990. As one of the three novellas of the framed collection Borders of Infinity (1989) it has editions in twelve languages, among them Spanish, Italian, German, French, Polish, Russian, Japanese and Czech; also a standalone Polish translation (1994).",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Lois McMaster Bujold\"",
+          "url": "https://www.sfadb.com/Lois_McMaster_Bujold",
+          "note": "Hugo and Nebula novella wins 1990; Locus 4th"
+        },
+        {
+          "label": "The Bujold Nexus, translated works",
+          "url": "http://www.dendarii.com/translations.html",
+          "note": "Borders of Infinity in 12 languages; Lamentowe gory (Polish, 1994); Le Montagne del Dolore in the Italian anthology I Premi Hugo 1984-1990"
+        },
+        {
+          "label": "Brazilian-title check pt-14 (Barrayar)",
+          "url": null,
+          "note": "review/corpus-screening/pt-14.json found no Vorkosigan book published in Brazil"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "titles.pt",
+        "format",
+        "authors"
+      ],
+      "notes": "Series: series.json lists only Shards of Honor (1) and Barrayar (2), by internal chronology; position 4 follows that order (Shards of Honor, Barrayar, The Warrior's Apprentice, The Mountains of Mourning). The series rule does not apply: Barrayar, the first volume to pass Gate 2, recalibrates to the relevant level (1-3-2-1-1-1-1), not core. Borderline in the same way as Robot Dreams: reach 2 rests on the translations of Borders of Infinity, one of whose three novellas it is (contents per Wikipedia, \"Borders of Infinity\": three novellas and a frame story, October 1989). If a reviewer counts only standalone translations, reach drops to 1 and the work falls out. Year 1989 from the Analog first appearance (not checked beyond the 1990 award year)."
+    },
+    {
+      "candidate": "Enter a Soldier. Later: Enter Another | Robert Silverberg | listed as: short-story, 1989 | anglophone | Hugo novelette winner (1990). Premio Ignotus 2001, best foreign short story (winner); also Hugo 1990 best novelette.",
+      "id": "enter-a-soldier-later-enter-another",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Hugo novelette 1990, Ignotus 2001). No canonical list; translations found in Spanish and French only.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Enter a Soldier. Later: Enter Another",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Robert Silverberg",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1935,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1989,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "short-story",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Silverberg's novelette in which AI simulations of Pizarro and Socrates meet (Asimov's, 1989). Hugo novelette award 1990, Nebula finalist, and the Ignotus for foreign short story in 2001; it seeded the shared-world anthology Time Gate. No reference-list citation or wide translation found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Robert Silverberg\"",
+          "url": "https://www.sfadb.com/Robert_Silverberg",
+          "note": "Hugo novelette win 1990; Nebula nomination; Ignotus foreign short story win 2001"
+        },
+        {
+          "label": "Wikipedia, \"Enter a Soldier. Later: Enter Another\"",
+          "url": "https://en.wikipedia.org/wiki/Enter_a_Soldier._Later:_Enter_Another",
+          "note": "pointer only: Time Gate anthology; French article"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Two wins in different seasons keep acclaim at 2. Format short-story (novelette, under 17,500 words). Influence kept at 1: the Time Gate shared-world anthologies are a commissioned package, one derivative line."
+    },
+    {
+      "candidate": "Orbital Decay | Allen Steele | listed as: novel, 1989 | anglophone | Locus first novel winner (1990). Essential SF core.",
+      "id": "orbital-decay",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Locus first-novel award plus one canonical list, Essential SF). No wide translation, adaptation or documented influence found.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Orbital Decay",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Allen Steele",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1958,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1989,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Steele's blue-collar near-space debut (Ace, 1989): construction workers building a powersat in orbit uncover a covert surveillance programme. Locus first-novel award 1990 and a bold core title of Cowie and Chester's Essential SF. A win plus one list stays at 2; no wide translation or adaptation found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Allen Steele\"",
+          "url": "https://www.sfadb.com/Allen_Steele",
+          "note": "Locus first novel win 1990; Locus SF novel 20th"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Steele, Allen\"",
+          "url": "https://sf-encyclopedia.com/entry/steele_allen",
+          "note": "no standing phrase for this book"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Cowie & Chester, Essential SF\"",
+          "url": "https://www.sfadb.com/Cowie_EssentialSF",
+          "note": "bold core title"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "First of Steele's Near Space stories (a shared future history, not a series in the protocol's sense). The SFE entry for Steele (born Nashville, Tennessee, 1958) notes the Locus first-novel award and says he \"made a considerable impact on the field\" with the Near Space sequence as a whole; that is not a standing statement for this book, so tradition standing stays 1. Andrews and Rennison name it only as a read-on title; AoW 5 does not star it. Translation count not established; no Wikipedia article found."
+    },
+    {
+      "candidate": "Queen of Angels | Greg Bear | listed as: novel, 1990 | anglophone | Broderick and Di Filippo; Anatomy of Wonder starred.",
+      "id": "queen-of-angels",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Queen of Angels",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Greg Bear",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1951,
+          "died": 2022,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1990,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 2,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Bear's 2047 Los Angeles of nanotech therapy and body \"transforms\": a detective hunts a poet-murderer, a psychologist enters his mind, and an AI probe at Alpha Centauri becomes self-aware (Warner, 1990). Chosen by Broderick and Di Filippo and starred in Anatomy of Wonder 5; Hugo finalist, Campbell second. Translated into German, Spanish, Japanese, French and Russian.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Greg Bear: Citations\"",
+          "url": "https://www.sfadb.com/Greg_Bear_Citations",
+          "note": "Broderick & Di Filippo 2012, AoW 5 (starred per Barron_Anatomy_5); Gunn, Essential SF and A&R entries are secondary"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Greg Bear\"",
+          "url": "https://www.sfadb.com/Greg_Bear",
+          "note": "Hugo nomination 1991; Campbell 2nd; Locus 3rd"
+        },
+        {
+          "label": "Wikipedia (de, ja, es), \"Greg Bear\" and \"Reina de los ángeles\"",
+          "url": "https://de.wikipedia.org/wiki/Greg_Bear",
+          "note": "pointer only: Königin der Engel (Heyne, 1993); 女王天使; Reina de los ángeles (Ediciones B, tr. Carlos Gardini)"
+        },
+        {
+          "label": "Wikipedia, \"Queen of Angels (novel)\"",
+          "url": "https://en.wikipedia.org/wiki/Queen_of_Angels_(novel)",
+          "note": "pointer only: premise; French (La Reine des anges) and Russian articles"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Reach 2 counts five languages; the French and Russian editions rest on Wikipedia articles under translated titles, without edition details. The Japanese publisher and year were not found. A Brazilian edition of Halo: Silentium names \"Rainha dos Anjos\" in Bear's bio, but no Brazilian edition of this novel was found. Followed by Slant (/, 1997); Bear's Queen of Angels sequence (with Heads and Moving Mars) is a shared future, not in series.json. Level computes to context."
+    },
+    {
+      "candidate": "Maps in a Mirror | Orson Scott Card | listed as: collection, 1990 | anglophone | Locus 1998 collection poll, 13th; Anatomy of Wonder starred. Mixed SF and fantasy.",
+      "id": "maps-in-a-mirror",
+      "decision": "include",
+      "mergeInto": null,
+      "reason": null,
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "Maps in a Mirror: The Short Fiction of Orson Scott Card",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Orson Scott Card",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1951,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1990,
+      "bookYear": null,
+      "firstPartYear": 1977,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 3,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Card's 46-story omnibus of his short fiction (Tor, 1990), including the novelette \"Ender's Game\", \"Unaccompanied Sonata\", \"Kingsmeat\" and the Hugo-winning \"Eye for Eye\". Locus collection award 1991, 13th in Locus's 1998 all-time collection poll, and starred in Anatomy of Wonder 5. Spanish (Ediciones B, five volumes) and French translations.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Orson Scott Card\"",
+          "url": "https://www.sfadb.com/Orson_Scott_Card",
+          "note": "Locus collection win 1991"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Locus Online Best All-Time Collection\"",
+          "url": "http://www.sfadb.com/Locus_Online_Collections",
+          "note": "13th of 38 (1998)"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Anatomy of Wonder 5\" (starred best books)",
+          "url": "https://www.sfadb.com/Barron_Anatomy_5",
+          "note": "listed"
+        },
+        {
+          "label": "Wikipedia, \"Maps in a Mirror\"",
+          "url": "https://en.wikipedia.org/wiki/Maps_in_a_Mirror",
+          "note": "pointer only: contents; Legend and four-volume Tor editions; Spanish (Mapas en un espejo) and French (Portulans de l'imaginaire) articles"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "notes": "Gate 1 boundary (other): a mixed collection; the Flux and Lost Songs sections are SF (\"Ender's Game\" novelette, 1977), while Tales of Dread and Fables and Fantasies are horror and fantasy. Acclaim 3: one list-A win plus two canonical lists. Eye for Eye (this batch) merges here. The novel Ender's Game is in the index; the 1977 novelette inside this book is not recorded separately. firstPartYear 1977 is the novelette's date (earliest story not checked). No Brazilian edition found. Level computes to relevant."
+    },
+    {
+      "candidate": "The Leiber Chronicles | Fritz Leiber | listed as: collection, 1990 | anglophone | Locus 1998 collection poll, 31st; Anatomy of Wonder starred. Mixed SF, fantasy and horror, boundary case.",
+      "id": "the-leiber-chronicles",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (two canonical lists, Anatomy of Wonder 5 and the Locus 1998 collection poll; World Fantasy finalist). A career retrospective with no translation or reprint record found; its landmark SF story, \"Coming Attraction\", already has its own record.",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "titles": {
+        "main": "The Leiber Chronicles",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Fritz Leiber",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1910,
+          "died": 1992,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1990,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "collection",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Dark Harvest's fifty-year retrospective of Leiber's SF, fantasy and horror (1990). Starred in Anatomy of Wonder 5 and 31st in Locus's 1998 all-time collection poll; World Fantasy finalist and Locus fifth place 1991. No translation or later reprint found.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Fritz Leiber\"",
+          "url": "https://www.sfadb.com/Fritz_Leiber",
+          "note": "World Fantasy nomination; Locus collection 5th, 1991"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Fritz Leiber: Citations\"",
+          "url": "https://www.sfadb.com/Fritz_Leiber_Citations",
+          "note": "AoW 5, Locus 1998 collection poll; Barron's Fantasy and Horror and Hartwell's Age of Wonders do not count"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "Gate 1 boundary (other): a mixed retrospective in which SF (\"Coming Attraction\", \"A Pail of Air\", \"Space-Time for Springers\") sits beside sword-and-sorcery and horror. Editor (Martin H. Greenberg) and the subtitle Fifty Years of Fritz Leiber are from general knowledge, not checked."
+    },
+    {
+      "candidate": "Buddy Holly Is Alive and Well on Ganymede | Bradley Denton | listed as: novel, 1991 | anglophone | John W. Campbell Memorial Award, first place (1992). Gunn.",
+      "id": "buddy-holly-is-alive-and-well-on-ganymede",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only acclaim reaches 2 (Campbell Memorial win plus one canonical list, Gunn). No translation found; the announced film was never released.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": {
+        "main": "Buddy Holly Is Alive and Well on Ganymede",
+        "first": null,
+        "mainLatin": null,
+        "en": null,
+        "pt": null
+      },
+      "authors": [
+        {
+          "name": "Bradley Denton",
+          "role": "author",
+          "nameOriginal": null,
+          "born": 1958,
+          "died": null,
+          "country": "US",
+          "gender": "man"
+        }
+      ],
+      "year": 1991,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": [
+        "anglophone"
+      ],
+      "series": null,
+      "relevance": {
+        "influence": 1,
+        "acclaim": 2,
+        "reach": 1,
+        "historicalRole": 1,
+        "representativeness": 1,
+        "innovation": 1,
+        "traditionStanding": 1
+      },
+      "justification": "Denton's comic novel (Morrow, 1991): Buddy Holly appears on every television on Earth, broadcasting from Ganymede and naming a Kansas man born the night he died. Campbell Memorial Award 1992 and a main entry of Gunn's Basic SF Library. A film, Alive and Well, was announced in 2009 but never released.",
+      "sources": [
+        {
+          "label": "The Science Fiction Awards Database, \"Bradley Denton\"",
+          "url": "https://www.sfadb.com/Bradley_Denton",
+          "note": "Campbell Memorial win 1992; Locus 22nd"
+        },
+        {
+          "label": "The Science Fiction Awards Database, \"Gunn, A Basic Science Fiction Library\"",
+          "url": "http://www.sfadb.com/Gunn_Library",
+          "note": "main entry (Morrow, 1991)"
+        },
+        {
+          "label": "The Encyclopedia of Science Fiction, entry \"Denton, Bradley\"",
+          "url": "https://sf-encyclopedia.com/entry/denton_bradley",
+          "note": "Campbell Award; no standing phrase"
+        },
+        {
+          "label": "Wikipedia, \"Buddy Holly Is Alive and Well on Ganymede\"",
+          "url": "https://en.wikipedia.org/wiki/Buddy_Holly_Is_Alive_and_Well_on_Ganymede",
+          "note": "pointer only: Morrow, September 1991; unreleased film; CC licence 2009"
+        }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": [
+        "year",
+        "titles.main",
+        "format",
+        "authors"
+      ],
+      "notes": "The Gunn entry is on sfadb's main Gunn_Library page although the list is dated 1988; the online list was revised later. AoW 5 lists it only among unstarred titles. The SFE entry for Denton (born Wichita, Kansas, 7 June 1958) notes the Campbell Award and compares it favourably with Wrack & Roll, but states no standing, so tradition standing stays 1."
+    }
+  ]
+}

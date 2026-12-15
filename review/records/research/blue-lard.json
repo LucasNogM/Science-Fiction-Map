@@ -1,0 +1,30 @@
+{
+  "id": "blue-lard",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book, Голубое сало, by Ad Marginem, Moscow, in 1999 (hardback; cover designed by Andrey Bondarenko from a Soviet film poster). English translation by Max Lawton, Blue Lard (NYRB Classics, New York, 2024).",
+  "firstEdition": { "publisher": "Ad Marginem", "place": "Moscow", "year": 1999 },
+  "authors": [
+    { "id": "vladimir-sorokin", "name": "Vladimir Sorokin", "nameOriginal": "Владимир Георгиевич Сорокин", "born": 1955, "died": null, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In a secret Siberian laboratory in 2048, the philologist Boris Glogger writes to his Chinese lover about a military project: clones of Russian writers, from Dostoevsky, Tolstoy and Chekhov to Nabokov, Pasternak and Akhmatova, write pastiches of their originals and, as they write, build up under their skin blue lard, a substance of zero entropy. A patriotic religious order storms the base, seizes the lard and sends it, glazed in sugar, into the past: an alternate 1954 in which the USSR and Germany won the war together and bombed England. There Stalin and his lover Count Khrushchev steal the lard from Beria and take it to Hitler in Berlin. Injected into the dictators, it transforms space and time, leaving a world where Stalin is a tailor and blue lard a luxury.",
+  "readings": "The SFE ranks it among Sorokin's work 'of more direct sf interest' and links it to Hitler Wins and postmodernism: its world after a joint Soviet-German victory 'may evoke Mikhail Bulgakov, but is far more explicitly savage'. What Anglophone readers may take for gonzo farce is, in the Russian tradition, 'as literal a description of the world'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Sorokin, Vladimir\"", "url": "https://sf-encyclopedia.com/entry/sorokin_vladimir", "note": "Goluboe Salo (Moscow: Ad Marginem, 1999) [hb]; Blue Lard, trans. Max Lawton (NYRB Classics, New York, 2024); cloning of dead authors; USSR and Germany bomb London; 'Of more direct sf interest'; author born Bykovo, 7 August 1955." },
+    { "label": "Wikipedia (ru), \"Голубое сало\"", "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%B5_%D1%81%D0%B0%D0%BB%D0%BE", "note": "Ad Marginem 1999; full plot including the ending; critics (Lipovetsky, Nemzer, Aksyonov, Shatalov, Basinsky); Walking Together protest 2002, Article 242 case closed April 2003; cover lawsuit 2003-04." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%B5_%D1%81%D0%B0%D0%BB%D0%BE.jpg",
+    "edition": "Ad Marginem, Moscow, 1999 (design, collage and layout by Andrey Bondarenko, using a poster for the 1939 film Ошибка инженера Кочина with Mikhail Zharov)",
+    "isFirstEdition": true,
+    "notes": "Non-free file local to the ru Wikipedia (fair use, citation), described as the cover of the first edition. Commons has nothing (search for Голубое сало Сорокин returns no file). The cover was the subject of an unsuccessful lawsuit by Zharov's daughter (2003-04)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, titles, format and publisher agree in the SFE and the ru Wikipedia. Date of the future strand: the ru Wikipedia says from 2 January 2048 (as the screening noted); the SFE says 'around 2060'. Target of the bomb: the SFE says London, the ru Wikipedia England. SFADB has no page for Vladimir Sorokin (404) and the ru Wikipedia lists no prize for the novel, so no awards are recorded. The ending in the synopsis follows the ru Wikipedia ('новая реальность, в которой Сталин обычный портной, а голубое сало предмет роскоши'); it says nothing of Glogger's fate after the attack."
+}

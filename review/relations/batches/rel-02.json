@@ -1,0 +1,460 @@
+{
+  "batch": "rel-02",
+  "pairs": [
+    {
+      "pair": "the-man-in-the-moone--gullivers-travels",
+      "source": {
+        "id": "the-man-in-the-moone",
+        "title": "The Man in the Moone",
+        "year": 1638,
+        "authors": [
+          "Francis Godwin"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "gullivers-travels",
+          "type": "influence",
+          "quote": "The Laputan language of Jonathan Swift, who was a distant relation of Godwin's, may have been influenced by The Man in the Moone, either directly or through Cyrano de Bergerac.",
+          "source": {
+            "label": "Wikipedia (en), \"The Man in the Moone\"",
+            "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone",
+            "note": "Hedged ('may have been')."
+          }
+        },
+        {
+          "reportedBy": "the-man-in-the-moone",
+          "type": "influence",
+          "quote": "The Laputan language of Jonathan Swift, who was a distant relation of Godwin's, may have been influenced by The Man in the Moone, either directly or through Cyrano de Bergerac.",
+          "source": {
+            "label": "Wikipedia (en), \"The Man in the Moone\"",
+            "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone",
+            "note": "Hedged ('may have been')."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-man-in-the-moone--syzygies-and-lunar-quadratures",
+      "source": {
+        "id": "the-man-in-the-moone",
+        "title": "The Man in the Moone",
+        "year": 1638,
+        "authors": [
+          "Francis Godwin"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "syzygies-and-lunar-quadratures",
+        "title": "Syzygies and Lunar Quadratures",
+        "original": "Sizigias y cuadraturas lunares",
+        "year": 1994,
+        "authors": [
+          "Manuel Antonio de Rivas"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-man-in-the-moone",
+          "type": "influence",
+          "quote": "It was one of the inspirations for what has been called the first science fiction text in the Americas, Syzygies and Lunar Quadratures Aligned to the Meridian of Mérida of the Yucatán by an Anctitone or Inhabitant of the Moon ... by Manuel Antonio de Rivas (1775).",
+          "source": {
+            "label": "Wikipedia (en), \"The Man in the Moone\"",
+            "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone",
+            "note": "The corpus index gives this work the year 1994 (first publication); written 1775."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-man-in-the-moone--the-states-and-empires-of-the-moon",
+      "source": {
+        "id": "the-man-in-the-moone",
+        "title": "The Man in the Moone",
+        "year": 1638,
+        "authors": [
+          "Francis Godwin"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-states-and-empires-of-the-moon",
+        "title": "The Other World: Comical History of the States and Empires of the Moon",
+        "original": "L'Autre Monde ou les États et Empires de la Lune",
+        "year": 1657,
+        "authors": [
+          "Cyrano de Bergerac"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-man-in-the-moone",
+          "type": "subversion",
+          "quote": "The Man in the Moone quickly became an international \"source of humour and parody\": Cyrano de Bergerac, using Baudoin's 1648 translation, parodied it in L'Autre Monde: où les États et Empires de la Lune (1657); Cyrano's traveller actually meets Gonsales, who is still on the Moon, \"degraded to the status of pet monkey\".",
+          "source": {
+            "label": "Wikipedia (en), \"The Man in the Moone\"",
+            "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone",
+            "note": "The SFE adds that 'Domingo Gonsales reappeared as a character in The Comical History of the States and Empires of the Moon and Sun (1662) by Cyrano de Bergerac'."
+          }
+        },
+        {
+          "reportedBy": "the-states-and-empires-of-the-moon",
+          "type": "influence",
+          "quote": "Il en emprunte l'idée à l'œuvre de Francis Godwin The Man in the Moon, publié en 1638 et traduit en français en 1648.",
+          "source": {
+            "label": "Wikipédia (fr), \"Histoire comique des États et Empires de la Lune\"",
+            "url": "https://fr.wikipedia.org/wiki/Histoire_comique_des_%C3%89tats_et_Empires_de_la_Lune"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-states-and-empires-of-the-moon--from-the-earth-to-the-moon",
+      "source": {
+        "id": "the-states-and-empires-of-the-moon",
+        "title": "The Other World: Comical History of the States and Empires of the Moon",
+        "original": "L'Autre Monde ou les États et Empires de la Lune",
+        "year": 1657,
+        "authors": [
+          "Cyrano de Bergerac"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "from-the-earth-to-the-moon",
+        "title": "From the Earth to the Moon",
+        "original": "De la Terre à la Lune",
+        "year": 1865,
+        "authors": [
+          "Jules Verne"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "from-the-earth-to-the-moon",
+          "type": "homage",
+          "quote": "Il rend également hommage à Cyrano de Bergerac (1619-1655)",
+          "source": {
+            "label": "Wikipedia (fr), \"De la Terre à la Lune\"",
+            "url": "https://fr.wikipedia.org/wiki/De_la_Terre_%C3%A0_la_Lune",
+            "note": "Same passage on the predecessors Barbicane names; the sentence goes on to mention Cyrano's posthumous Voyage dans la Lune."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-states-and-empires-of-the-moon--gullivers-travels",
+      "source": {
+        "id": "the-states-and-empires-of-the-moon",
+        "title": "The Other World: Comical History of the States and Empires of the Moon",
+        "original": "L'Autre Monde ou les États et Empires de la Lune",
+        "year": 1657,
+        "authors": [
+          "Cyrano de Bergerac"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "gullivers-travels",
+          "type": "influence",
+          "quote": "went on to influence many other works seen as early science fiction, [including] Jonathan Swift's novel Gulliver's Travels",
+          "source": {
+            "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon",
+            "note": "Taken from the research file for the-states-and-empires-of-the-moon, not re-read here."
+          }
+        },
+        {
+          "reportedBy": "the-states-and-empires-of-the-moon",
+          "type": "influence",
+          "quote": "went on to influence many other works seen as early science fiction, [including] Jonathan Swift's novel Gulliver's Travels",
+          "source": {
+            "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"",
+            "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon",
+            "note": "The SFE also says his proto-sf was 'deeply influential, specifically inspiring aspects of the work of Jonathan Swift and Voltaire', without naming the works; Voltaire's is not recorded as a lead for that reason (Micromégas, corpus id micromegas, is the obvious candidate but no source read names it)."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-states-and-empires-of-the-moon--micromegas",
+      "source": {
+        "id": "the-states-and-empires-of-the-moon",
+        "title": "The Other World: Comical History of the States and Empires of the Moon",
+        "original": "L'Autre Monde ou les États et Empires de la Lune",
+        "year": 1657,
+        "authors": [
+          "Cyrano de Bergerac"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "micromegas",
+        "title": "Micromegas",
+        "original": "Micromégas",
+        "year": 1752,
+        "authors": [
+          "Voltaire"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "micromegas",
+          "type": "influence",
+          "quote": "l'Histoire comique des États et Empires de la Lune de Cyrano de Bergerac",
+          "source": {
+            "label": "Wikipedia (fr), \"Micromégas\"",
+            "url": "https://fr.wikipedia.org/wiki/Microm%C3%A9gas",
+            "note": "Fragment of the same sentence as the Lucian lead; same weakness."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "gullivers-travels--micromegas",
+      "source": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "micromegas",
+        "title": "Micromegas",
+        "original": "Micromégas",
+        "year": 1752,
+        "authors": [
+          "Voltaire"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "micromegas",
+          "type": "influence",
+          "quote": "Critics have noted how Voltaire's fable re-uses the trope of giants and midgets from Swift's Travels.",
+          "source": {
+            "label": "Wikipedia (en), \"Micromégas\", quoting Adam Roberts, The History of Science Fiction (2016), p. 98",
+            "url": "https://en.wikipedia.org/wiki/Microm%C3%A9gas",
+            "note": "French Wikipedia: 'Micromégas rappelle pourtant, dans ce qui concerne les affabulations, Les Voyages de Gulliver de Swift'; it also says Voltaire reverses Swift's approach, with an outsider studying humans."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "gullivers-travels--niels-klim",
+      "source": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "niels-klim",
+        "title": "Niels Klim's Underground Travels",
+        "original": "Nicolai Klimii iter subterraneum",
+        "year": 1741,
+        "authors": [
+          "Ludvig Holberg"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "niels-klim",
+          "type": "influence",
+          "quote": "... inspired primarily by Thomas More's Utopia (Part 2 1516 in Latin; both parts 1551 in English), Jonathan Swift's Gulliver's Travels (1726; rev 1735), ...",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Holberg, Ludvig\"",
+            "url": "https://sf-encyclopedia.com/entry/holberg_ludvig"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "gullivers-travels--the-female-man",
+      "source": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-female-man",
+        "title": "The Female Man",
+        "year": 1975,
+        "authors": [
+          "Joanna Russ"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-female-man",
+          "type": "influence",
+          "quote": "Queen Anne is referred to as a 'female man' in Chapter 4 of the Houyhnhnms section.",
+          "source": {
+            "label": "Wikipedia (en), \"The Female Man\"",
+            "url": "https://en.wikipedia.org/wiki/The_Female_Man",
+            "note": "Listed among the novel's allusions to other works; the article does not say Russ took the title from Swift."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "gullivers-travels--the-island-of-doctor-moreau",
+      "source": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-island-of-doctor-moreau",
+        "title": "The Island of Doctor Moreau",
+        "year": 1896,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "gullivers-travels",
+          "type": "influence",
+          "quote": "over and above the very numerous Gulliver spinoffs, its influence on subsequent sf, both direct and indirect, has been enormous, as for example on H G Wells's The Island of Dr Moreau (1896) and, even more directly, on his late satire Mr Blettsworthy on Rampole Island (1928).",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Swift, Jonathan\"",
+            "url": "https://sf-encyclopedia.com/entry/swift_jonathan"
+          }
+        },
+        {
+          "reportedBy": "the-island-of-doctor-moreau",
+          "type": "influence",
+          "quote": "the influence of Swift is very apparent in it",
+          "source": {
+            "label": "Wikipedia (en), \"The Island of Doctor Moreau\"",
+            "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau",
+            "note": "Wells's own words, in his 1924 preface, as quoted by Wikipedia; Swift is named, not Gulliver's Travels specifically."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "gullivers-travels--the-underground-railroad",
+      "source": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "the-underground-railroad",
+        "title": "The Underground Railroad",
+        "year": 2016,
+        "authors": [
+          "Colson Whitehead"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-underground-railroad",
+          "type": "influence",
+          "quote": "And they're -- so each stop is a sort of island in the \"Gulliver's Travels\"-type sense.",
+          "source": {
+            "label": "PBS NewsHour, \"Imagining the Underground Railroad as an actual train system\" (interview with Whitehead, 3 August 2016)",
+            "url": "https://www.pbs.org/newshour/show/imagining-underground-railroad-actual-train-system",
+            "note": "Also German Wikipedia: 'Des Weiteren macht Whitehead gewollt Anleihen an Homers Odysee und Swifts Gullivers Reisen.'"
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "gullivers-travels--voyage-to-faremido",
+      "source": {
+        "id": "gullivers-travels",
+        "title": "Gulliver's Travels",
+        "year": 1726,
+        "authors": [
+          "Jonathan Swift"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "voyage-to-faremido",
+        "title": "Voyage to Faremido",
+        "original": "Utazás Faremidóba",
+        "year": 1916,
+        "authors": [
+          "Frigyes Karinthy"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "gullivers-travels",
+          "type": "continuation",
+          "quote": "The Hungarian writer Frigyes Karinthy wrote two satirical novels with Gulliver as the protagonist. The first, Voyage to Faremido (1916), is about artificial intelligence, and the second, Capillaria (1921), describes an underwater world inhabited by women and the result of the first sexual encounter between men and women.",
+          "source": {
+            "label": "Wikipedia (en), \"Gulliver's Travels\"",
+            "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels",
+            "note": "Typed as continuation because Karinthy's novels take Gulliver as their protagonist; the source does not use the word sequel."
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "blood-music",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel, Blood Music, by Arbor House, New York, in April 1985 (262 pages). It expands Bear's novelette 'Blood Music', first printed in Analog, June 1983, which won the Hugo and Nebula for best novelette and is a separate work.",
+  "firstEdition": { "publisher": "Arbor House", "place": "New York", "year": 1985 },
+  "authors": [
+    { "id": "greg-bear", "name": "Greg Bear", "nameOriginal": null, "born": 1951, "died": 2022, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "Tied for third place." },
+    { "award": "Prix Apollo", "category": "Novel", "year": 1986, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "For the French translation, La Musique du sang." },
+    { "award": "BSFA Award", "category": "Novel", "year": 1987, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "For the Gollancz (UK) edition." },
+    { "award": "Tähtivaeltaja Award", "category": "Best science fiction book published in Finnish", "year": 1988, "result": "winner", "source": { "label": "Wikipedia (fi), \"Tähtivaeltaja-palkinto\"", "url": "https://fi.wikipedia.org/wiki/T%C3%A4htivaeltaja-palkinto" }, "note": "For the Finnish translation, Veren musiikkia. English Wikipedia dates it 1987; the Finnish award list gives 1988." }
+  ],
+  "synopsis": "Vergil Ulam, a brilliant, careless researcher at the biotech firm Genetron, turns his own lymphocytes into biological computers. Ordered to destroy the work, he injects the cells into himself to smuggle them out. Inside him the 'noocytes' multiply, evolve and become self-aware, a civilization of trillions that rebuilds his body, improving his sight, posture and health. Vergil turns to his old friend Edward Milligan, a doctor, who kills him out of compassion, too late: Edward and then his wife are infected, and the cells spread by contact. Within weeks nearly all life in North America is remade into vast growths housing trillions of minds, among which the personalities of some 200 million people are replicated rather than lost. In New York, Suzy, who resisted the infection, is left as the city's last human; in Germany the scientist Michael Bernard, infected, is held in quarantine. Finally the joint society of noocytes and absorbed humans, unable to remain in ordinary reality, leaves it for a plane where thought needs no physical medium, and where 'nothing is lost'.",
+  "readings": "SFE says that with this book Bear first showed in long form his capacity to build fiction on 'the hardest and most cognitively demanding' hard-sf premises, here genetic engineering: biochip cells merge into 'a single transcendental higher consciousness' and absorb North America in 'an ultimately benign Pandemic', an ending 'appropriately likened' to Childhood's End that prefigures Stephen Baxter's climaxes. Dave Langford (White Dwarf, 1986) found 'the finale magnificent'. Martin Lewis (SF Site, 2002) calls it 'the defining novel of wet nanotechnology' and optimistic despite humanity's end. Ken MacLeod (SFX) calls it one of the first and best biopunk novels and a major sf meditation on transcendence, with an ending in which 'nothing is lost'. Critics find it poised between body horror and spiritual uplift: alarming as loss of humanity, enthusiastic about posthuman intelligence.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bear, Greg\"", "url": "https://sf-encyclopedia.com/entry/bear_greg" },
+    { "label": "Wikipedia (en), \"Blood Music (novel)\"", "url": "https://en.wikipedia.org/wiki/Blood_Music_(novel)", "note": "Plot, characters, reviews by Langford (White Dwarf 79), Martin Lewis (SF Site, 2002), Thomas Christensen (1999)." },
+    { "label": "Ken MacLeod, \"SF Masterwork of the Week: Blood Music\", SFX Book Club, reposted by SF Gateway (Hachette UK), 2014", "url": "https://www.hachette.co.uk/sf-guest-post/2014/06/09/sf-masterwork-of-the-week-blood-music/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:BloodMusic(1stEd).jpg",
+    "edition": "Arbor House, New York, 1985, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free low-resolution file on English Wikipedia (fair use), captioned 'Cover of first edition (hardcover)', from an AbeBooks listing; no artist named on the file page (SFE's bibliography credits Frances Jetter for the Arbor House edition). No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Frankenstein; or, The Modern Prometheus (Mary Shelley, 1818)",
+      "corpusId": "frankenstein",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Bear explicitly references both Frankenstein and Prometheus.",
+      "source": { "label": "Martin Lewis, review of Blood Music, SF Site (2002), as quoted in Wikipedia (en), \"Blood Music (novel)\"", "url": "https://en.wikipedia.org/wiki/Blood_Music_(novel)", "note": "An explicit allusion; 'homage' may fit better than 'influence'." }
+    },
+    {
+      "work": "Slant (Greg Bear, 1997)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Slant pictures people under constant intrusive or healing interference, 'with a nod again to Blood Music'.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Bear, Greg\"", "url": "https://sf-encyclopedia.com/entry/bear_greg", "note": "Paraphrase around the quoted words 'with a nod again to Blood Music'; check the exact sentence." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "The novel (Arbor House, April 1985) agrees in SFE, sfadb and Wikipedia; the 1983 novelette is a separate work and its awards (Hugo and Nebula novelette 1984, Locus 4th, SF Chronicle 3rd) are not recorded here. The 1986 Locus poll placed the novel 11th, not recorded. The Campbell Memorial is juried and announces its top places, so the tied third is recorded as finalist. The Tähtivaeltaja award rests on the Finnish Wikipedia list (1988), against English Wikipedia's 1987. Comparisons not recorded as relation leads: SFE and Langford liken the ending to Childhood's End (childhoods-end), and Langford says Bear 'goes beyond even Clarke'; SFE says it 'prefigures' Baxter's climaxes; MacLeod says a device 'parallels' Anderson's Brain Wave and that it 'foreshadowed' Greg Egan; SFE says Queen of Angels (queen-of-angels) may end in 'the total victory of information that Bear described in Blood Music'."
+}

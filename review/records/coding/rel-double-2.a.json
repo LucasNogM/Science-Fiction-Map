@@ -1,0 +1,318 @@
+{
+  "coder": "rel-double-2 a (from the batches first coders)",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "334",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "ecological-crisis",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "conventional"
+        }
+      ],
+      "questions": [
+        {
+          "code": "inequality-class",
+          "weight": 3
+        },
+        {
+          "code": "alienation",
+          "weight": 2
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 2
+        },
+        {
+          "code": "childhood-youth",
+          "weight": 1
+        },
+        {
+          "code": "survival",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Ecological-crisis records overpopulation (Shippey's reading); social-engineering the MODICUM rating that licenses marriage and children; state-power its bureaucratic indifference. Society -1 rather than -2 by the conservative rule: the administered city is degraded and unjust but not totalitarian, and Clute reads it as our present made more straitened. Horizon -1: endurance without escape, though Shippey notes it refuses plain doom."
+    },
+    {
+      "id": "the-shockwave-rider",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "networks-cyberspace",
+          "mode": "originates"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "networks-cyberspace is 'originates' for the worm and the net-hacker that cyberpunk took up; social-engineering covers Tarnover and data surveillance. Society -1 rather than -2 and horizon +1 rather than +2 by the conservative rule: the SFE counts it among Brunner's dystopias, but subcults and Precipice survive, and the hopeful ending is put to the reader as an open vote."
+    },
+    {
+      "id": "blood-music",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "genetic-engineering",
+          "mode": "originates"
+        },
+        {
+          "code": "collective-minds",
+          "mode": "develops"
+        },
+        {
+          "code": "pandemic",
+          "mode": "subverts"
+        }
+      ],
+      "questions": [
+        {
+          "code": "evolution-transcendence",
+          "weight": 3
+        },
+        {
+          "code": "scientific-responsibility",
+          "weight": 2
+        },
+        {
+          "code": "consciousness",
+          "weight": 2
+        },
+        {
+          "code": "identity",
+          "weight": 2
+        },
+        {
+          "code": "embodiment",
+          "weight": 1
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Originates: critics call it 'the defining novel of wet nanotechnology' and one of the first biopunk novels; if the 1983 novelette has its own record, develops would follow the precedent of Flowers for Algernon. Pandemic subverts: SFE's 'ultimately benign Pandemic' ends in transcendence. Stance +1 rather than +2 on novum and horizon: the transcendence where 'nothing is lost' is favourable, but the body horror and humanity's end are real costs; ambivalent was considered, as critics find it poised between the two."
+    },
+    {
+      "id": "replay",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "time-travel",
+          "mode": "originates"
+        },
+        {
+          "code": "alternate-history",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "mortality",
+          "weight": 3
+        },
+        {
+          "code": "determinism-free-will",
+          "weight": 3
+        },
+        {
+          "code": "cosmic-meaning",
+          "weight": 2
+        },
+        {
+          "code": "love-desire",
+          "weight": 2
+        },
+        {
+          "code": "family-reproduction",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 0,
+        "novum": 0,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "time-travel coded originates because Damien Broderick credits the novel with founding the 'Replay' trope (reliving one's own life with adult memory, without a machine); time loops existed before (Kirkus saw a recycling of tropes), so develops is the alternative. alternate-history for the SFE's reading that each replay generates an alternate world, in sequence rather than in parallel. Gate 1: the SFE calls it a 'Time Loop fantasy' and it won the World Fantasy Award, but the replays are unexplained, not magical, so it stays in."
+    },
+    {
+      "id": "a-deepness-in-the-sky",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        },
+        {
+          "code": "alien-contact",
+          "mode": "develops"
+        },
+        {
+          "code": "interstellar-civilization",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "freedom-control",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "otherness",
+          "weight": 2
+        },
+        {
+          "code": "resistance-revolution",
+          "weight": 2
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        },
+        {
+          "code": "language-communication",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "Focus is the main novum (social-engineering). Novum is -1 rather than -2: Focus is presented as slavery, but its power tempts Pham, and the contact with the Spiders is favourable. Horizon +1 for the Emergents' fall and Pham's vow, shadowed by the irony SFE stresses (the survivors 'choose the wrong direction') and by Gevers's balance of hope and gloom, which could argue for 0. war-violence (the 'senselessness of war' in Harlib and Kirkus) was left out for lack of room."
+    },
+    {
+      "id": "hominids",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "parallel-worlds",
+          "mode": "develops"
+        },
+        {
+          "code": "alternative-society",
+          "mode": "develops"
+        },
+        {
+          "code": "social-engineering",
+          "mode": "develops"
+        }
+      ],
+      "questions": [
+        {
+          "code": "otherness",
+          "weight": 3
+        },
+        {
+          "code": "evolution-transcendence",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "religion-faith",
+          "weight": 2
+        },
+        {
+          "code": "justice-vengeance",
+          "weight": 2
+        },
+        {
+          "code": "human-nature",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": 1,
+        "novum": 1,
+        "horizon": 1,
+        "ambivalent": false
+      },
+      "proposals": [
+        "No novum code clearly fits another human species (Neanderthals) that prevailed on a parallel Earth: terrestrial-intelligence includes 'a non-human people sharing the planet with humans' and biological-alteration includes 'the divergent evolution of humanity', but neither says whether a surviving sister species of Homo sapiens belongs to it. Clarify which code covers other hominid species, here or in a parallel world; coded only through parallel-worlds and alternative-society, with evolution-transcendence as a question."
+      ],
+      "notes": "social-engineering is for the Neanderthals' implanted alibi archives (total recording of every life) and their eugenic punishment that sterilizes the convict's kin, both central to Adikor's trial. Society coded +1 for the Neanderthal world, which the SFE says is 'generally presented as the more attractive' while 'it has its problems too'; horizon +1 rather than +2 because the open gateway ends the book on hope still untested."
+    }
+  ]
+}

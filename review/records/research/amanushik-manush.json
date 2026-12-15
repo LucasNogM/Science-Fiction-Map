@@ -1,0 +1,49 @@
+{
+  "id": "amanushik-manush",
+  "identity": {
+    "checked": [
+      "year",
+      "authors",
+      "titles.main"
+    ],
+    "corrections": []
+  },
+  "venue": "other",
+  "firstPublication": "Dated 1950 by the SFE, which gives the title as Amanushik Maanush ('Inhuman Man/Overman'); the Bengali Wikipedia lists অমানুষিক মানুষ among Hemendrakumar Ray's books. Neither source names the venue or publisher, or says whether the book was serialized first.",
+  "firstEdition": null,
+  "authors": [
+    {
+      "id": "hemendrakumar-ray",
+      "name": "Hemendrakumar Ray",
+      "nameOriginal": "হেমেন্দ্রকুমার রায়",
+      "born": 1888,
+      "died": 1963,
+      "country": "IN",
+      "gender": "man"
+    }
+  ],
+  "awards": [],
+  "synopsis": "No source read describes the plot.",
+  "readings": "The SFE calls it the 'crowning example' of kalpabigyan's subversive and parodic tendencies: the novel 'strikes at the core of the Aryan mythos', which the entry describes as a constant feature of the Indian national movement and of Orientalist stereotypes, with a strong presence in Bangla literature. Its stance is satirical and debunking toward racial-nationalist myth.",
+  "contentSources": [
+    {
+      "label": "The Encyclopedia of Science Fiction, entry \"Bengal\"",
+      "url": "https://sf-encyclopedia.com/entry/bengal",
+      "note": "Date 1950, translated title, the Aryan-myth reading; author's dates 1888-1963."
+    },
+    {
+      "label": "Wikipedia (bn), \"হেমেন্দ্রকুমার রায়\"",
+      "url": "https://bn.wikipedia.org/wiki/হেমেন্দ্রকুমার_রায়",
+      "note": "Title in the bibliography only; real name Prasaddas Roy; born 2 September 1888, Calcutta; died 18 April 1963."
+    },
+    {
+      "label": "Wikipedia, \"Hemendra Kumar Roy\"",
+      "url": "https://en.wikipedia.org/wiki/Hemendra_Kumar_Roy",
+      "note": "Author's dates and places; the novel is not mentioned."
+    }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "No plot could be found: the SFE has no entry for the author (tried ray_hemendrakumar) and no Wikipedia article on the novel exists; the Bengali Wikipedia only lists the title, and the English one does not mention it. A Kalpabiswa essay by Prodosh Bhattacharya on Roy's 'Conan Doyle subverted' novels proved to treat other books (Amabasyar Raat, Bibhishaner Jagaran). The synopsis is therefore null and the coders cannot judge the ending; Bodhisattva Chattopadhyay's essay on Roy and adventure kalpabigyan (cited in the batch) is the likeliest source for it. The year rests on the SFE alone, and the format (novel), venue and first edition are unconfirmed; firstEdition is null because no edition was found, not because none exists. The SFE spells the title 'Amanushik Maanush' and the author 'Hemendrakumar Ray'; Wikipedia uses 'Hemendra Kumar Roy'. Author: real name Prasaddas Roy, born 2 September 1888, Calcutta; died 18 April 1963, Calcutta (English Wikipedia). No sfadb record. No image on Wikimedia Commons (search অমানুষিক মানুষ). Reviewer (normalized): the synopsis was empty: no source read describes the plot. Reviewer (normalized): venue was null; set to \"other\" because the first venue was not found."
+}

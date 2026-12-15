@@ -1,0 +1,188 @@
+{
+  "coder": "ctx-09 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-hampdenshire-wonder",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The superchild 'born out of his time' is coded biological-alteration (mutant human, divergent evolution); mode develops rather than originates because the superman idea predates it, though the isolated-superchild form that Gladiator and Odd John took up arguably starts here. The child is shown as cold and unsettling but not as a threat (novum 0); the threat is the fanatic who kills him, hence a bleak horizon of -1."
+    },
+    {
+      "id": "the-gods-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [{ "code": "alien-worlds", "mode": "develops" }],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Barsoom is extended with the Valley Dor, the Therns and the First Born, so develops rather than conventional for a second volume a year after the first. The Thern and Issus cult is a systematic fraud (society -1), but Barsoom as a whole is not a dystopia; the false gods are exposed, yet the book ends on a cliffhanger with Dejah Thoris sealed in the temple, so the horizon stays at 0."
+    },
+    {
+      "id": "thuvia-maid-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The phantom bowmen of Lothar, conjured by thought and one of them made real, are coded psi-powers; the self-guiding flier is left uncoded as a minor device. The happy ending (war averted, Thuvia released to Carthoris) comes from the novel as commonly summarized, not from the sources read, so the horizon is a cautious +1."
+    },
+    {
+      "id": "back-to-methuselah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "deep-time", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Willed longevity is Shaw's Creative Evolution, presented as the promise of the race (novum +2); the long-lived societies are better but cold, and a short-lived visitor dies of discouragement among them (society +1). Lilith's closing vision is hopeful but conditional, so +1 rather than +2. Gate 1 doubt: the Eden play is mythic and the mechanism Lamarckian will, but the cycle frames it as biology ('metabiological'), so in."
+    },
+    {
+      "id": "the-short-stories-of-h-g-wells",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "develops" },
+        { "code": "time-travel", "mode": "originates" },
+        { "code": "natural-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No code fits 'encounters between men and strange lifeforms' as such (a carnivorous orchid, the sea raiders, the ants, a surviving giant bird): unexplored-earth catches only the hidden-region side, terrestrial-intelligence only the thinking species. A novum code for unknown or monstrous terrestrial life (creature fiction) would cover these and many pulp works."
+      ],
+      "notes": "Coded by what the SFE singles out (rule 6): the strange-lifeform tales (unexplored-earth as nearest code), The Time Machine (time-travel, originates, since the omnibus reprints it) and 'The Star' (natural-catastrophe); 'The Land Ironclads' is covered by war-violence. A few pieces are supernatural ('The Man Who Could Work Miracles', 'The Door in the Wall'), but most are scientific romance, so in. With 63 pieces there is no single ending, so the horizon is 0; most tales are cautionary, hence novum -1."
+    },
+    {
+      "id": "gladiator",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The prenatal serum is coded biological-alteration (an enhanced individual) rather than genetic-engineering, since heredity is not designed; Hugo's plan to breed a race is only considered. Mode develops, though originates is arguable for the superhero form comics took up. Society -1 for the brutality of war, banks and politics; the gift itself is not a threat (0); death by lightning before he can act gives -1 (the sources disagree whether he defies God or prays)."
+    },
+    {
+      "id": "shambleau",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Shambleau is a predatory alien whose embrace is ecstasy and addiction; its seductiveness is the form of the threat, so novum -2 despite Smith's enthrallment. art-culture 1 for the retelling of the Medusa myth; gender-sexuality 2 rests on Bredehoft's reading of it as an origin point of feminist SF. The sources stop at Yarol's Medusa theory; Smith is rescued, but (as the story is commonly summarized) only promises to 'try' to kill another Shambleau, so horizon 0."
+    },
+    {
+      "id": "swords-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The race between two scientists to build a ship guided by a synthetic brain, and the flight to Thuria, add space-travel and artificial-intelligence to the Barsoom setting, both as adventure devices. The Assassins' Guild is a criminal order within an otherwise unexamined Barsoom, so society 0 rather than -1. Carter's recovery of Dejah Thoris is implied but not stated by the sources; horizon +1."
+    },
+    {
+      "id": "the-shadow-out-of-time",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Great Race travel in time by exchanging minds (mind-uploading covers technological body swaps), and their archive spans aeons (deep-time); alien-contact and artifacts-megastructures (the buried ruins) were left out to keep three. The Yithians are scholars rather than predators, so novum -1, not -2; the lost book leaves Peaslee without proof before a universe that dwarfs humanity, a bleak horizon of -1."
+    },
+    {
+      "id": "helen-oloy",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "robots-androids", "mode": "develops" }],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The loving robot is presented sympathetically (novum +1, not +2, as the story is sentimental rather than programmatic). gender-sexuality 1 for the robot built and shaped as the ideal wife, a point the research file's thin readings do not make. The ending, a fulfilled marriage closed by Helen's chosen death and Phil's confession, sits between 0 and +1; 0 by the conservative rule."
+    }
+  ]
+}

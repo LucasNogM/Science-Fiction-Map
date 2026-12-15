@@ -1,0 +1,172 @@
+{
+  "coder": "core-05 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "flowers-for-algernon-1966",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "biological-alteration", "mode": "develops" }],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "embodiment lists disability, but the definition ('living in a body') fits intellectual or cognitive disability awkwardly; here the treatment of an intellectually disabled man is coded mainly as personhood ('I was a person before'). Clarify whether cognitive disability belongs under embodiment, or add a disability question code."
+      ],
+      "notes": "Mode develops rather than originates because the 1959 novelette, which has its own record, gave the rise-and-fall enhancement its form; the novel deepens it with Charlie's family, memories and sexuality. Identity (the 'old Charlie' watching him) could be read as central; kept at 2 by the conservative rule. Society 0 vs -1 (the cruelty of co-workers and family is criticized, but it is the reader's own society): conservative 0."
+    },
+    {
+      "id": "dangerous-visions",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No rule says how to choose novum codes for a heterogeneous anthology whose unity is a stance (taboo-breaking) rather than a speculative element. Suggest a protocol note: code the elements that recur across the most stories, or those of the stories the criticism names, and say which in the note."
+      ],
+      "notes": "Codes summarize 33 heterogeneous stories: future societies (Farmer, Sturgeon, Ellison, Niven, Sladek, Dick), bodies and drugs (Delany, Spinrad, Dick), time travel (Bloch, Ellison, Aldiss); alien contact and social-engineering (Sladek, deFord, Dick) are equally plausible second or third codes. Mode develops; subverts is defensible for the New Wave inversions of utopia and contact. Religion (del Rey, Knight, Dick, Brunner, Brand, Hensley) and sex (Delany, Sturgeon, Emshwiller, Anderson) are the taboos the book is known for; art-culture records Ellison's manifesto and the author afterwords on what sf may say. Stance is an average: mostly dark or decadent societies, no single attitude to the nova."
+    },
+    {
+      "id": "do-androids-dream-of-electric-sheep",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "subverts" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "empathy", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "The Penfield mood organ and the empathy box are personal technologies of emotion; social-engineering (shaping people) is the nearest code, but its definition centres on controlling people and societies. Clarify whether self-administered mood or emotion devices belong there or under biological-alteration ('drugs that remake the body or mind')."
+      ],
+      "notes": "World War Terminus fallout explains the extinctions and the electric-animal economy, hence nuclear-catastrophe as aftermath; social-engineering stands for the mood organ and the empathy box of Mercerism and is the most doubtful code. Society -1 vs -2 (a ruined, stratified Earth rather than a political dystopia): conservative -1; the androids are shown as cold yet no colder than their hunters, so wariness (-1) rather than alarm, and the weary acceptance of the electric toad keeps the horizon at -1."
+    },
+    {
+      "id": "slaughterhouse-five",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "time-travel", "mode": "subverts" },
+        { "code": "alien-contact", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with fabulation: a literary anti-war novel that borrows time travel and alien abduction, and leaves open whether they are Billy's trauma or delusion (reality-illusion 1, memory 2 for the trauma reading). Time travel subverts the convention, since being unstuck in time brings no power to change anything, only Tralfamadorian acceptance; critics split on whether the book shares that quietism (Harris, Kazin, Tanner) or exposes it as evasion (Burgess, Merrill and Scholl), so novum 0 and horizon -1 rather than -2; art-culture records the metafictional frame of the narrator writing the book."
+    },
+    {
+      "id": "ringworld",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "originates" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Originates: Dyson's sphere preceded it, but the ring gave the megastructure the form the genre took up ('Big Dumb Object' was coined for it, 'ringworld' became generic). genetic-engineering is the puppeteers' breeding of Teela's luck through birthright lotteries (selective breeding), which also carries determinism (luck steering the voyage) and evolution-transcendence. Novum +1 rather than +2 because the fallen ring civilization tempers the engineering enthusiasm; horizon 0 vs +1 (escape and plans to return): conservative 0."
+    },
+    {
+      "id": "rendezvous-with-rama",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "collective-response", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Artifact mode develops, not originates: enigmatic-artifact stories precede it (Rogue Moon, 2001, Roadside Picnic), though Rama became the model. Alien contact without contact (the builders never appear and pass humanity by) could be read as subverts; space-colonization is the United Planets backdrop that drives the Hermian missile episode, and collective-response the Rama Committee and that crisis. Cosmic-meaning 1 vs 2 (contact humbling): conservative 1; novum +1 for rationalist wonder without threat, horizon 0 because Rama's purpose stays unknown."
+    },
+    {
+      "id": "the-dispossessed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Alternative society develops (Moylan's paradigm critical utopia; originates is arguable for the critical-utopia form, not for the alternative society itself); new-physics is Shevek's General Temporal Theory, which yields the ansible and which he chooses to give to all worlds rather than to A-Io (scientific-responsibility). Freedom-control (Anarres's conformity, Sabul's control of publication) could be a second central question; kept at 2 by the conservative rule. Gender is present (A-Io's patriarchy, LeFanu's critique) but left out for the six-code limit. Ambivalent per the subtitle An Ambiguous Utopia."
+    },
+    {
+      "id": "the-forever-war",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "subverts" },
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "alienation", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Future-war subverts: it turns the heroic interstellar-war story (Starship Troopers as precursor text) against itself, a war begun in misunderstanding and kept going by those who profit; develops is defensible given SFE's 'seminal as military sf'. Space-travel develops relativistic time dilation into the engine of the soldiers' estrangement (alienation 3; displacement-exile also fits). Alternative-society covers the successive future Earths (overpopulation, state-encouraged homosexuality, the cloned collective Man); horizon +1 because the war ends in contact and peace and Mandella's private reunion, at the cost of a pointless millennium."
+    }
+  ]
+}

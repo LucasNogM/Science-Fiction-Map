@@ -1,0 +1,42 @@
+{
+  "id": "the-three-stigmata-of-palmer-eldritch",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written early in 1964 (manuscript delivered in March 1964) and first published as a hardcover novel by Doubleday and Company, Garden City, New York, on 17 November 1964, with a jacket by Tom Chibbaro; the title page is dated 1965. No magazine serialization. A UK edition followed from Jonathan Cape in 1966.",
+  "firstEdition": { "publisher": "Doubleday and Company", "place": "Garden City, New York", "year": 1964 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1966, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" } }
+  ],
+  "synopsis": "In 2016 an overheated Earth drafts colonists to Mars, where hovel-dwellers escape by chewing Can-D, an illegal drug that lets them share life inside Perky Pat miniature layouts. Leo Bulero's P. P. Layouts runs the trade; his precog Barney Mayerson, who once rejected his ex-wife Emily's pottery, is himself drafted for the colonies. The industrialist Palmer Eldritch returns from the Prox system with Chew-Z, a rival drug promising private, endless worlds. Bulero, foreseeing that he will kill Eldritch, is seized, dosed with Chew-Z and trapped in hallucinations where Eldritch, with his artificial arm, steel teeth and mechanical eyes, keeps reappearing. Seemingly back, Bulero fires Barney, then sends him to Mars to take Chew-Z with a toxin meant to discredit it. There Barney meets the Christian missionary Anne Hawthorne. Under the drug he lives through false awakenings and concludes that Eldritch uses it to possess other people's realities, perhaps even to take Barney's place. Back on Mars he refuses the toxin, believing a non-human power entered Eldritch in deep space. Bulero leaves vowing to kill Eldritch, but the stigmata spread to others, Bulero included, and whether anyone has escaped the drug stays unresolved.",
+  "readings": "For the SFE entry (John Clute) the novel, 'more extremely than any previous Dick book', inhabits the badlands where 'the real and the ersatz interpenetrate': Chew-Z, imaged in language recalling the Communion wafer, pre-empts reality, and Eldritch is one of Dick's God-substitutes. Dick said the book grew from a religious crisis and portrays absolute evil in human shape. Stanisław Lem saw a dream-world where waking and vision cannot be told apart, ruled by a source of transcendental evil; Darko Suvin called it a 'flawed but powerful near-masterpiece', the first Dick novel to weigh politics and ontology equally, with Eldritch a 'mad capitalist' in a super-corporative world. Critics read it as asking whether real choice and human identity can survive systems that commodify experience. The attitude is dark and paranoid: escape sold as a product becomes possession.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia (en), \"The Three Stigmata of Palmer Eldritch\"", "url": "https://en.wikipedia.org/wiki/The_Three_Stigmata_of_Palmer_Eldritch", "note": "Plot; themes; Clute, Lem, Suvin, Fitting, Svedjedal, Mojsiewicz, Golumbia; reviews by Budrys, Merril, Miller." },
+    { "label": "PKDWeb bibliography, The Three Stigmata of Palmer Eldritch", "url": "https://philipdick.com/mirror/websites/pkdweb/THE%203%20STIGMATA.HTM", "note": "Publication 17 November 1964, title page dated 1965; jacket by Tom Chibbaro; writing history." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Three_Stigmata_of_Palmer_Eldritch_(1965).jpg",
+    "edition": "Doubleday and Company, Garden City, New York, 1964 (title page dated 1965), hardcover, jacket by Tom Chibbaro",
+    "isFirstEdition": true,
+    "notes": "Commons file dated 1965, sourced from a Heritage Auctions (HA.com) listing whose URL marks it as the 278-page first edition; the file page itself does not say it shows the dust jacket and credits only 'Doubleday' as author. Its licence tag is a PD-text rationale, which is doubtful for a pictorial jacket; a reviewer should check the licence before use. The English Wikipedia infobox uses a different, non-free file (File:TheThreeStigmataOfPalmerEldritch(1stEd).jpg, fair use, Doubleday 1965 first edition)."
+  },
+  "relationLeads": [
+    {
+      "work": "The Days of Perky Pat (Philip K. Dick, 1963)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "[The story] introduced the Perky Pat layouts and related material later incorporated into The Three Stigmata of Palmer Eldritch.",
+      "source": { "label": "Wikipedia (en), \"The Three Stigmata of Palmer Eldritch\"", "url": "https://en.wikipedia.org/wiki/The_Three_Stigmata_of_Palmer_Eldritch", "note": "Story published in Amazing Stories, December 1963; same author, so 'rewriting' stands for the reuse and expansion of the story's material. Only the key clause of the sentence was retrieved." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year: SFE gives Doubleday 1964 and PKDWeb a publication date of 17 November 1964, while the title page is dated 1965, which is why the English Wikipedia infobox gives 1965; the corpus year 1964 stands. The Nebula nomination is for the 1965 award year, presented in 1966. Dick's later remark that some called it 'the first LSD novel' is a claim about reception, not a relation."
+}

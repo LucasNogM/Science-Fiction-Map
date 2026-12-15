@@ -1,0 +1,47 @@
+{
+  "id": "consider-phlebas",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as Consider Phlebas by Macmillan, London, on 23 April 1987 (hardcover, jacket by Richard Hopkinson), Banks's first science fiction novel under the name Iain M. Banks and the first Culture novel in print; it is a rewritten version of a draft written in 1984.",
+  "firstEdition": { "publisher": "Macmillan", "place": "London", "year": 1987 },
+  "authors": [
+    { "id": "iain-m-banks", "name": "Iain M. Banks", "nameOriginal": null, "born": 1954, "died": 2013, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The Culture, a post-scarcity society run by artificial Minds, is at war with the religious, expansionist Idirans. A Culture Mind escapes an Idiran ambush and hides on Schar's World, a planet sealed off by the godlike Dra'Azon as a memorial. The Idirans rescue Bora Horza Gobuchul, a shape-changing mercenary who once served there, and send him to fetch it; he sides with them because he distrusts the Culture's reliance on machines. Thrown into space in a fight in which the Culture agent Perosteck Balveda is taken prisoner, he joins the pirate ship Clear Air Turbulence, survives disastrous raids and a cult on the Orbital Vavatch, finds Captain Kraiklyn at a game of Damage, kills him and takes his place, as the Culture destroys Vavatch. Balveda, found aboard, unmasks him, but he leads the crew to Schar's World. In the underground Command System, a former nuclear base, they find the Mind hidden in a train while two Idirans hunt them; in the final fight the rest of the crew die. Balveda kills the Idiran Xoxarle and carries the dying Horza to the surface. The Culture recovers the Mind, which later names itself Bora Horza Gobuchul.",
+  "readings": "SFE notes that the reader does not at first guess that Horza 'has chosen the wrong side': the civilization he fights for 'closely resembles the standard backdrop Galactic Empire found in routine space opera', against a 'vaguely ominous' Culture which, 'most unusually for Space Opera', is conceived in genuine post-scarcity terms; the battles 'expose the reader to a number of sly ironies'. Wikipedia reports that Banks wrote against sf's 'lone protagonist' who changes civilizations: many actors sway the war but change little, and the closing record of the war asks 'What was it all for?'. Dave Langford (White Dwarf, 1987) found 'enough high spirits to keep this rattling along'; Kirkus called it 'overextended and jarring' yet 'imaginative and gripping in places'. The novel questions heroism and war, its tone ironic and bleak, while leaving the Culture's utopia ambiguous rather than condemned.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Banks, Iain M\"", "url": "https://sf-encyclopedia.com/entry/banks_iain_m" },
+    { "label": "Wikipedia (en), \"Consider Phlebas\"", "url": "https://en.wikipedia.org/wiki/Consider_Phlebas", "note": "Plot, themes, Banks on the lone protagonist, reviews by Langford (White Dwarf 90) and Kirkus (1988)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Banksphlebas.jpg",
+    "edition": "Macmillan, London, 1987, hardcover (jacket by Richard Hopkinson), probably",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia, captioned 'First edition' in the infobox. Its current version was uploaded in 2012 with the comment 'replace by 1st edition', and its source is the fantasticfiction page for ISBN 0333454308, the Macmillan hardcover; but the file description still calls it an Orbit 2005 reissue, a leftover of the earlier version. Check the image. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Waste Land (T. S. Eliot, 1922)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "The two titles quote from the same passage in The Waste Land (1922) by T S Eliot (1888-1965).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Banks, Iain M\"", "url": "https://sf-encyclopedia.com/entry/banks_iain_m", "note": "Said of Consider Phlebas and Look to Windward; a title quotation ('Consider Phlebas, who was once handsome and tall as you'), so 'homage' is a loose fit." }
+    },
+    {
+      "work": "Look to Windward (Iain M. Banks, 2000)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Look to Windward deals with 'the violent end of the Idiran war depicted in Consider Phlebas'.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Banks, Iain M\"", "url": "https://sf-encyclopedia.com/entry/banks_iain_m", "note": "Paraphrase around SFE's quoted words; Wikipedia (en) adds that Look to Windward 'can be considered a loose follow-up'." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Macmillan, London, 23 April 1987 agrees in SFE and Wikipedia. sfadb lists no award or poll placing for the novel, and Wikipedia mentions none. The corpus series field is null, consistent with SFE's 'loose-connected' Culture sequence (a shared setting, not a series under the protocol). The plot summary's details follow Wikipedia; the war's outcome, given in the book's closing section, is not covered by the sources read."
+}

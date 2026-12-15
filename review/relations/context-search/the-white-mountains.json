@@ -1,0 +1,32 @@
+{
+  "work": "the-white-mountains",
+  "relations": [
+    {
+      "source": "the-war-of-the-worlds",
+      "target": "the-white-mountains",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Christopher's alien Tripods, three-legged walking machines that dominate a conquered humanity, take their design from the Martian fighting-machines of Wells's novel. Stated by reviewers and reference wikis (Moria review, War of the Worlds Wiki), not by Christopher himself; scholarly confirmation not found.",
+      "sources": [
+        {
+          "label": "Moria reviews, The Tripods (Season 1, 1984)",
+          "url": "https://moriareviews.com/sciencefiction/tripods-season-1-1984.htm",
+          "note": "Per the search snippet, presents Wells's 1898 novel as the obvious source for the design of Christopher's machines."
+        },
+        {
+          "label": "War of the Worlds Wiki (Fandom), The Tripods",
+          "url": "https://waroftheworlds.fandom.com/wiki/The_Tripods",
+          "note": "Per the search snippet, describes Christopher's tripods as drawing on the fighting-machines of Wells's novel."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia, The Tripods", "url": "https://en.wikipedia.org/wiki/The_Tripods" },
+    { "label": "SFE, Christopher, John (HTTP 429)", "url": "https://sf-encyclopedia.com/entry/christopher_john" },
+    { "label": "Web search: White Mountains tripods inspired by The War of the Worlds", "url": "https://www.google.com/search?q=John+Christopher+%22The+White+Mountains%22+tripods+inspired+by+Wells+%22War+of+the+Worlds%22" },
+    { "label": "Wikipedia, The War of the Worlds", "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds" }
+  ],
+  "notes": "Weakly sourced: the Wells link comes only from reviews and fan wikis seen as search snippets; Wikipedia's Tripods article mentions The War of the Worlds only in comparing the TV series' machines, and the first 100,000 characters of Wikipedia's War of the Worlds article do not mention Christopher. SFE returned HTTP 429; not retried. A reviewer may prefer to drop this pair or confirm it in the SFE entry on Christopher."
+}

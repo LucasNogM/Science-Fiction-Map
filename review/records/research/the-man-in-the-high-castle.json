@@ -1,0 +1,57 @@
+{
+  "id": "the-man-in-the-high-castle",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by G. P. Putnam's Sons, New York, in October 1962, with jacket art by Robert Galster; written in 1961, with no earlier magazine appearance.",
+  "firstEdition": { "publisher": "G. P. Putnam's Sons", "place": "New York", "year": 1962 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1963, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" } }
+  ],
+  "synopsis": "In 1962, fifteen years after the Axis won the Second World War (Roosevelt having been assassinated in 1933), the United States is divided between the Japanese-ruled Pacific States, the Nazi-ruled East and a neutral Rocky Mountain zone. In San Francisco Robert Childan sells counterfeit American antiques to Japanese collectors; Frank Frink, a fired factory worker hiding that he is Jewish, starts making original jewellery; and the trade official Tagomi meets 'Mr Baynes', secretly a German defector warning Japan of a planned Nazi attack. Tagomi kills two Nazi agents with an antique pistol and, contemplating one of Frink's pieces, briefly glimpses a San Francisco where whites do not defer to the Japanese; he then refuses to sign Frink's extradition to Germany, freeing him. In Colorado, Frink's ex-wife Juliana travels with Joe Cinnadella, who proves to be a Nazi assassin sent to kill Hawthorne Abendsen, author of the banned novel The Grasshopper Lies Heavy, in which the Allies won the war. Juliana kills Joe and warns Abendsen, who admits the I Ching guided his book. Consulting the oracle, Juliana concludes that its 'Inner Truth' is that Germany and Japan actually lost the war.",
+  "readings": "The SFE calls it Dick's most famous standalone novel and 'the first entirely \"typical\" Dick novel': 'ontological insecurity' runs through it, its forgers and dealers in fake antiques make reality itself suspect, and the I Ching reveals that the true world is one where the Allies won, 'though it is not exactly our world'; it compares the theme of forgery with William Gaddis. Criticism summarized by Wikipedia stresses alternate history, racial oppression under both occupiers, authenticity and metafiction; Ursula K. Le Guin wrote that it 'may be the first, big lasting contribution science fiction made to American literature', and Frederick A. Kreuziger reads its doubled history as a 'world of chance, luck, fate'. The society shown is a dystopia; the ending leaves open which world is real.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k" },
+    { "label": "Wikipedia, The Man in the High Castle", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Man_in_the_High_Castle_(1962).jpg",
+    "edition": "G. P. Putnam's Sons, New York, 1962 (dust jacket, first edition)",
+    "isFirstEdition": true,
+    "notes": "Commons file tagged public domain in the US (copyright not renewed, published 1931-1963); credit 'Jacket Art by Robert Galster'. The page carries a notice that the image shows Nazi and Imperial Japanese symbols, restricted in some countries."
+  },
+  "relationLeads": [
+    {
+      "work": "Bring the Jubilee (Ward Moore, 1953)",
+      "corpusId": "bring-the-jubilee",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Dick's thematic inspirations include the alternative history of the American Civil War, Bring the Jubilee (1953), by Ward Moore, and the I Ching, a Chinese book of divination that features in the story and the actions of the characters.",
+      "source": { "label": "Wikipedia, The Man in the High Castle", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle" }
+    },
+    {
+      "work": "I Ching (anonymous, c. 1000 BCE)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "As a novelist, Dick used the I Ching to craft the themes, plot and story of The Man in the High Castle, whose characters also use the I Ching to inform and guide their decisions.",
+      "source": { "label": "Wikipedia, The Man in the High Castle", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle", "note": "A divination text, not fiction; the date is approximate." }
+    },
+    {
+      "work": "Radio Free Albemuth (Philip K. Dick, 1985)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Dick's novel Radio Free Albemuth is rumored to have started as a sequel to The Man in the High Castle.",
+      "source": { "label": "Wikipedia, The Man in the High Castle", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle", "note": "Only a rumour in the source; written 1976, published posthumously in 1985." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Putnam, New York, 1962) and Wikipedia (Putnam, October 1962). The SFE does not mention Bring the Jubilee; the influence lead rests on Wikipedia alone. The Locus all-time poll places are outside places 1 to 5 (22nd in 2012 per the batch); Dick's 2005 Science Fiction Hall of Fame induction is a career honour."
+}

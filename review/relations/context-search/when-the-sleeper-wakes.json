@@ -1,0 +1,48 @@
+{
+  "work": "when-the-sleeper-wakes",
+  "relations": [
+    {
+      "source": "when-the-sleeper-wakes",
+      "target": "the-city-and-the-stars",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Clarke's enclosed far-future city draws on Wells's overpopulated, technologically saturated London of 2100. Jeremy Withers, reviewing John Sutherland's Broadview edition in The Wellsian, says Clarke knew Sleeper and drew upon it in The City and the Stars.",
+      "sources": [
+        {
+          "label": "Jeremy Withers, review of When the Sleeper Wakes, ed. John Sutherland (Broadview, 2019), The Wellsian",
+          "url": "https://thewellsian.awh.durham.ac.uk/ojs/index.php/Wellsian/article/view/544/486",
+          "note": "'Iconic science fiction writers like George Orwell and Arthur C. Clarke certainly knew Sleeper, too, and drew upon it in their masterpieces Nineteen Eighty-Four and The City and the Stars, respectively.'"
+        }
+      ]
+    },
+    {
+      "source": "looking-backward",
+      "target": "when-the-sleeper-wakes",
+      "type": "response",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Wells reuses Bellamy's device of a sleeper waking in a future society and names Looking Backward in the text, but turns the optimistic utopia into a pessimistic class dystopia. Wikipedia notes the references; Sutherland's edition appends Bellamy to show the contrast (per Withers).",
+      "sources": [
+        {
+          "label": "Wikipedia, When the Sleeper Wakes",
+          "url": "https://en.wikipedia.org/wiki/When_the_Sleeper_Wakes",
+          "note": "The book 'sometimes references prior utopian novels of the time, including Looking Backward, News from Nowhere, and Crystal Age'; the latter two are dropped in the revised edition."
+        },
+        {
+          "label": "Jeremy Withers, review of the Broadview edition, The Wellsian",
+          "url": "https://thewellsian.awh.durham.ac.uk/ojs/index.php/Wellsian/article/view/544/486",
+          "note": "Sutherland's appendix of excerpts from Hudson, Morris and Bellamy highlights how striking Wells's pessimism was against those optimistic utopias."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia, When the Sleeper Wakes", "url": "https://en.wikipedia.org/wiki/When_the_Sleeper_Wakes" },
+    { "label": "SFE, Wells, H G (HTTP 429)", "url": "https://sf-encyclopedia.com/entry/wells_h_g" },
+    { "label": "Web search: When the Sleeper Wakes, Bellamy, Metropolis", "url": "https://www.google.com/search?q=When+the+Sleeper+Wakes+Bellamy+Looking+Backward+Metropolis" },
+    { "label": "EBSCO Research Starters, When the Sleeper Wakes", "url": "https://www.ebsco.com/research-starters/literature-and-writing/when-sleeper-wakes-h-g-wells" },
+    { "label": "The Wellsian, Withers review of the Broadview edition", "url": "https://thewellsian.awh.durham.ac.uk/ojs/index.php/Wellsian/article/view/544/486" }
+  ],
+  "notes": "SFE returned HTTP 429; not retried. Metropolis: Withers and Sutherland treat Fritz Lang's 1927 film as inspired by the novel (Wells called it plagiarism in a New York Times review), but no source found ties Thea von Harbou's novel (metropolis, in the index) to Wells, so no relation recorded (film link only). News from Nowhere (news-from-nowhere) and A Crystal Age (W. H. Hudson, 1887; not in the index) are also referenced in the 1899 text, but no source argues a response beyond the reference. Later films (Woody Allen's Sleeper, Demolition Man) and the TV series Blake's 7 drew on it; not works of the index."
+}

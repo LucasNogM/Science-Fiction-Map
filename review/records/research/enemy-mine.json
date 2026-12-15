@@ -1,0 +1,61 @@
+{
+  "id": "enemy-mine",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Isaac Asimov's Science Fiction Magazine, September 1979 (cover by Vincent Di Fate). Its first book appearance was Longyear's collection Manifest Destiny (Berkley, New York, 1980); Tor issued it as one half of a 'Tor Double' in 1989, and a heavily revised 'author's cut' opens The Enemy Papers (White Wolf, 1998).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "barry-b-longyear", "name": "Barry B. Longyear", "nameOriginal": null, "born": 1942, "died": 2025, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novella", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Barry B. Longyear", "url": "https://www.sfadb.com/Barry_B_Longyear" } },
+    { "award": "Nebula Award", "category": "Novella", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Barry B. Longyear", "url": "https://www.sfadb.com/Barry_B_Longyear" }, "note": "Wikipedia gives it as the 1979 Nebula, by the award's named year." },
+    { "award": "Locus Award", "category": "Novella", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Barry B. Longyear", "url": "https://www.sfadb.com/Barry_B_Longyear" } }
+  ],
+  "synopsis": "During a war between the expanding United States of Earth and the reptilian Dracs, the human pilot Willis Davidge and the Drac Jeriba Shigan crash after a dogfight on the uninhabited planet Fyrine IV. After trading insults, they learn that only cooperation will keep them alive, and in time they learn each other's languages and customs. Jeriba, of a species that reproduces alone, is pregnant, and teaches Davidge the Talman, the Drac holy book, and the recital of the Jeriba line of ancestors. Jeriba dies in childbirth, and Davidge keeps his promise to raise the child, Zammis, in the Drac way. Years later a ship rescues them and they are separated. The war has ended in an uneasy peace, but Davidge, seen as a Drac sympathizer, no longer fits among humans. He sells a translation of the Talman to pay his way to a Drac world, proves his good faith by reciting the Jeriba line before the family, and with them finds Zammis, held in an institution to be re-educated. Davidge and the Jeribas settle on Fyrine IV, now colonized, where he finds peace in the cave he once shared with Shigan.",
+  "readings": "The SFE entry places the story among Longyear's tales of humans and the Dracon empire \"caught in the bitter conflict occasioned by human expansion\", in which survival comes only through cooperation, written with \"considerable intensity\". Steven H Silver (Black Gate, 2019) reads it as a story of roots and acceptance that fits \"any conflict in which the enemy is dehumanized\", noting that Longyear linked it to the Israeli-Palestinian conflict, and values its refusal to stop at the rescue: both societies reject the pair. Nicholas Whyte finds its lesson to be tolerance, \"the other guys are probably not evil, only different\", but objects that the aliens are \"not alien enough\", their culture modelled on Western images of East Asia. The attitude is hopeful: enmity is conditioned and can be unlearned, though prejudice outlasts the war.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Longyear, Barry B\"", "url": "https://sf-encyclopedia.com/entry/longyear_barry_b" },
+    { "label": "Wikipedia (en), \"Enemy Mine (novella)\"", "url": "https://en.wikipedia.org/wiki/Enemy_Mine_(novella)", "note": "Publication, plot including the ending, sequels and adaptations." },
+    { "label": "Steven H Silver, \"The Golden Age of Science Fiction: 'Enemy Mine,' by Barry B. Longyear\", Black Gate, 3 September 2019", "url": "https://www.blackgate.com/?p=388821" },
+    { "label": "Nicholas Whyte, review of Enemy Mine, 12 January 2002", "url": "https://mail.nicholaswhyte.info/enem.htm" }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Enemy_Mine_IASFM.jpg",
+    "edition": "Isaac Asimov's Science Fiction Magazine, Davis Publications, New York, September 1979 (cover by Vincent Di Fate)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), the lead image of the novella's article, captioned as its first publication with a cover by Vincent DiFate. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Arena (Star Trek episode, Gene L. Coon, 1967)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Longyear's local inspiration here is certainly Gene L. Coon's 1967 Star Trek episode 'Arena', which was inspired by Frederic Brown's 1944 short story with the same title, but replaced Brown's spherical alien with a reptilian Gorn.",
+      "source": { "label": "Nicholas Whyte, review of Enemy Mine, 12 January 2002", "url": "https://mail.nicholaswhyte.info/enem.htm", "note": "A reviewer's attribution, not Longyear's. Brown's story is in the corpus as arena (Fredric Brown, 1944), reached through the episode." }
+    },
+    {
+      "work": "Hell in the Pacific (John Boorman, film, 1968)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Again, this seems likely to have a source from a late 1960s screenplay, this time the 1968 John Boorman film Hell in the Pacific, which starred Lee Marvin and Toshirô Mifune as two WW2 pilots, one American and one Japanese, crashed on a Pacific island, who have to co-operate to survive.",
+      "source": { "label": "Nicholas Whyte, review of Enemy Mine, 12 January 2002", "url": "https://mail.nicholaswhyte.info/enem.htm", "note": "Hedged ('seems likely'). The same review notes a possible precedent in A. E. van Vogt's \"Co-operate - or else!\" (1942)." }
+    },
+    {
+      "work": "The Tomorrow Testament (Barry B. Longyear, 1983)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "a loose sequel to the tale",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Longyear, Barry B\"", "url": "https://sf-encyclopedia.com/entry/longyear_barry_b", "note": "Fragment of the SFE sentence. Wikipedia names a second sequel, \"The Last Enemy\"; both are gathered with a revised \"Enemy Mine\" in The Enemy Papers (1998). Not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Date, magazine and length agree in sfadb, SFE and Wikipedia (Asimov's, September 1979, novella). firstEdition is null because the novella has no book of its own: its first book appearance is the collection Manifest Destiny (1980), and the 1989 Tor edition is a two-novella 'double' (SFE: 'chap dos'). The 1980 Campbell Award for best new writer went to Longyear, not to this work. The sources tell the ending differently: Wikipedia stops at Zammis's planned re-education and then has Davidge settle with the Jeribas on Fyrine IV; Whyte says Davidge and Zammis found a settlement for understanding between the species on Zammis's birth world."
+}

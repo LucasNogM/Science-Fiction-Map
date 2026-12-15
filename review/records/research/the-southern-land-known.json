@@ -1,0 +1,30 @@
+{
+  "id": "the-southern-land-known",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Printed in Geneva in 1676 under a false imprint, 'A Vannes, par Jaques Verneuil', as La Terre australe connue: c'est-à-dire, la description de ce pays inconnu jusqu'ici, presented as the account of 'Mr Sadeur' edited by 'G. de F.'. An expurgated recasting by F. Raguenet, Les avantures de Jacques Sadeur (Paris: Claude Barbin, 1692), was the only French text available until 1922; it was the basis of the anonymous English version A New Discovery of Terra Incognita Australis (London: John Dunton, 1693). David Fausett translated the 1676 text as The Southern Land, Known (Syracuse University Press, 1993).",
+  "firstEdition": { "publisher": "Jacques Verneuil (false imprint; printed in Geneva)", "place": "Geneva", "year": 1676 },
+  "authors": [
+    { "id": "gabriel-de-foigny", "name": "Gabriel de Foigny", "nameOriginal": null, "born": 1630, "died": 1692, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Jacques Sadeur, himself a hermaphrodite, recounts his birth, education and voyages until he reaches the unknown southern continent. There he lives thirty-five years among the Australians, naked hermaphrodites who live by pure reason without passions, in geometrically planned cities with no private property, a calm deist religion and a strictly logical language. They are peaceful but despise single-sexed humans as incomplete, and they massacre without mercy an invading force of their enemies, the Fondins. Disturbed by this, Sadeur has a sexual encounter with a human woman, which ends his hermaphrodite state, and the Australians reject him; banished, he escapes astride a huge bird and returns to Europe, where he leaves his manuscript before dying.",
+  "readings": "The SFE reads it as an early fantastic voyage and lost-race utopia that engages sex and gender, religion, language and war: a 'complex and rewarding' tale whose rational hermaphrodite utopia is eerily calm, its faith flat, and whose violence unsettles the narrator. It expects the book to be recognized as a central work of seventeenth-century proto-sf.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Foigny, Gabriel de\"", "url": "https://sf-encyclopedia.com/entry/foigny_gabriel_de", "note": "Foigny c.1630 (Picardy) to 1692 (Savoy); Geneva 1676; Raguenet's 1692 recasting; Dunton's 1693 English version; Fausett 1993; plot to the escape on a giant bird; critical assessment." },
+    { "label": "Wikipedia (fr), \"La Terre australe connue\"", "url": "https://fr.wikipedia.org/wiki/La_Terre_australe_connue", "note": "False imprint (Vannes, Jaques Verneuil; actually Geneva); 14 chapters; Australians' society; war against the Fondins and Sadeur's banishment; Foigny tried ten months after publication; comparison with Vairasse's Histoire des Sévarambes." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:La_Terre_australe_connue_%E2%80%93_Gabriel_de_Foigny.png",
+    "edition": "Jaques Verneuil, 'Vannes' (false imprint; printed in Geneva), 1676",
+    "isFirstEdition": true,
+    "notes": "Title page of the 1676 edition, from Gallica (BnF, btv1b8626819t, f. 11), retouched; marked public domain (PD Mark 1.0), though the Commons page asks for a US public-domain tag. Used in the fr Wikipedia infobox."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE and the fr Wikipedia; the English title is Fausett's 1993 translation (SFE). Country CH follows the real place of printing, Geneva, as both sources state; the imprint names Vannes. The SFE spells the printer 'Verneuif', the fr Wikipedia and the title page 'Verneuil'/'Vernevil'. The author's birth year is approximate (c. 1630). The SFADB was not consulted; a 1676 text has no award. The ending follows the SFE (escape on a giant bird; the account framed as a manuscript left by Sadeur, since dead); the fr Wikipedia says the war leads to his banishment and the last chapters show his return. Neither source says how Sadeur reaches the continent."
+}

@@ -1,0 +1,329 @@
+{
+  "coder": "ctl-05",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "immortality inc|sheckley",
+      "title": "Time Killer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Immortality, Inc.\"", "url": "https://en.wikipedia.org/wiki/Immortality,_Inc." },
+        { "label": "SFE, entry \"Sheckley, Robert\"", "url": "https://sf-encyclopedia.com/entry/sheckley_robert" },
+        { "label": "Science Fiction Ruminations, review of \"Immortality, Inc.\" (for the ending)", "url": "https://sciencefictionruminations.com/2013/12/09/book-review-immortality-inc-variant-title-time-killer-robert-sheckley-1958/" },
+        { "label": "Galactic Journey, \"Killing Time\" (for the ending)", "url": "https://galacticjourney.org/tag/timekiller/" }
+      ],
+      "notes": "Ending known only in part: Blaine escapes, survives and resumes his trade as a yacht designer in a world the reviewers find no better, so horizon 0 rather than +1 by the conservative rule."
+    },
+    {
+      "key": "skylark duquesne|smith",
+      "title": "Skylark DuQuesne",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Skylark DuQuesne\"", "url": "https://en.wikipedia.org/wiki/Skylark_DuQuesne" }
+      ],
+      "notes": "Super-science space opera ending in the heroes' genocide of the Chloran galaxy, which the book presents as a necessary victory; horizon +1 rather than +2 by the conservative rule."
+    },
+    {
+      "key": "devil is dead|lafferty",
+      "title": "The Devil Is Dead",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: mythic picaresque of a Good-versus-Evil struggle with the Devil, no speculative frame",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Lafferty, R A\"", "url": "https://sf-encyclopedia.com/entry/lafferty_r_a" }
+      ],
+      "notes": "Wikipedia has no article on the novel; SFE places it in the Argos Mythos, reincarnated Argonauts fighting Evil, without naming a genre."
+    },
+    {
+      "key": "midsummer tempest|anderson",
+      "title": "A Midsummer Tempest",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: alternate history in which Shakespeare's plays happened and faerie magic is real",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Midsummer Tempest\"", "url": "https://en.wikipedia.org/wiki/A_Midsummer_Tempest" }
+      ],
+      "notes": "The alternate-history frame (an early Industrial Revolution) is real, but the plot turns on Oberon, Prospero's books and enchanted rings, so it is not a science-fantasy boundary case."
+    },
+    {
+      "key": "wizard|varley",
+      "title": "Wizard",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Wizard (novel)\"", "url": "https://en.wikipedia.org/wiki/Wizard_(novel)" }
+      ],
+      "notes": "Gaea, a living wheel-habitat and capricious god, sets pilgrims heroic trials for cures; the ending (Cirocco burns Gaea's avatar and turns rebel, Gaea survives) is left open."
+    },
+    {
+      "key": "free live free|wolfe",
+      "title": "Free Live Free",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Free Live Free\"", "url": "https://en.wikipedia.org/wiki/Free_Live_Free" },
+        { "label": "Kirkus Reviews, \"Free Live Free\" (SFE refused connections; read for the ending)", "url": "https://www.kirkusreviews.com/book-reviews/gene-wolfe-8/free-live-free/" }
+      ],
+      "notes": "Four urban misfits hunt for a hidden device that proves to be a time machine, which Free uses to send them into the past for a second chance after capture and mistreatment, so horizon +1; critics call it a mix of fantasy, sf and mystery, kept in because the device is a machine."
+    },
+    {
+      "key": "all the weyrs of pern|mccaffrey",
+      "title": "All the Weyrs of Pern",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"All the Weyrs of Pern\"", "url": "https://en.wikipedia.org/wiki/All_the_Weyrs_of_Pern" }
+      ],
+      "notes": "Boundary kind follows the corpus screening (telepathic, time-jumping dragons on a lost colony); AIVAS is benign but switches itself off lest it become an oracle, so novum +1, and Thread is ended, so horizon +2."
+    },
+    {
+      "key": "remnant population|moon",
+      "title": "Remnant Population",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [
+        "A question code for old age and ageing (the worth, autonomy and social place of the old), central here through an elderly heroine the colony and the company write off; coded as gender-sexuality and freedom-control."
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Remnant Population\"", "url": "https://en.wikipedia.org/wiki/Remnant_Population" }
+      ],
+      "notes": "Ofelia's way with the natives prevails and more elders are sent to the same role; horizon +1 rather than +2 by the conservative rule."
+    },
+    {
+      "key": "forests of the heart|lint",
+      "title": "Forests of the Heart",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: urban fantasy of Celtic and Native spirits in the city of Newford",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"de Lint, Charles\"", "url": "https://sf-encyclopedia.com/entry/de_lint_charles" }
+      ],
+      "notes": "Wikipedia has no article on the novel; SFE treats the Newford sequence as urban fantasy crosshatched with Faerie."
+    },
+    {
+      "key": "paladin of souls|bujold",
+      "title": "Paladin of Souls",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with gods, demons and sorcery",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Paladin of Souls\"", "url": "https://en.wikipedia.org/wiki/Paladin_of_Souls" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "halting state|stross",
+      "title": "Halting State",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Halting State\"", "url": "https://en.wikipedia.org/wiki/Halting_State" }
+      ],
+      "notes": "A heist inside an online game opens onto espionage over compromised network keys in a near-future Edinburgh of augmented-reality specs; the culprit is caught but the wider compromise stands, so horizon 0 rather than +1."
+    },
+    {
+      "key": "among others|walton",
+      "title": "Among Others",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: coming-of-age novel of magic and fairies; science fiction appears only as the books the narrator reads",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Among Others\"", "url": "https://en.wikipedia.org/wiki/Among_Others" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "wheel of time|jordan",
+      "title": "The Wheel of Time",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: high-fantasy series built on the One Power, channeling and the Dark One",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Wheel of Time\"", "url": "https://en.wikipedia.org/wiki/The_Wheel_of_Time" }
+      ],
+      "notes": "The hint that the world is our distant past and future comes from cyclical, mythic time, not a speculative frame."
+    },
+    {
+      "key": "strange case of the alchemist s daughter|goss",
+      "title": "The Strange Case of the Alchemist's Daughter",
+      "gate1": "boundary",
+      "boundaryKind": "mystery",
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "organized-science", "mode": "subverts" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Strange Case of the Alchemist's Daughter\"", "url": "https://en.wikipedia.org/wiki/The_Strange_Case_of_the_Alchemist%27s_Daughter" },
+        { "label": "Cranky Bookwyrm, review (searched for the ending; it gives none)", "url": "https://crankybookwyrm.com/2018/05/17/review-the-strange-case-of-the-alchemists-daughter-by-theodora-goss/" }
+      ],
+      "notes": "The daughters of Jekyll, Hyde, Rappaccini, Moreau and Frankenstein, made by a secret society of scientists, investigate the Whitechapel murders with Holmes; the mystery leads, so boundary, and their teamwork ends the killings and founds the Athena Club (per the search summary of Wikipedia), so horizon +1."
+    },
+    {
+      "key": "she who became the sun|chan",
+      "title": "She Who Became the Sun",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: historical fantasy of the Ming founding with fate and a literal Mandate of Heaven",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"She Who Became the Sun\"", "url": "https://en.wikipedia.org/wiki/She_Who_Became_the_Sun" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "drop of corruption|bennett",
+      "title": "A Drop of Corruption",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary-world murder mystery whose leviathan-derived enhancements work as the world's magic, as the corpus screening found for The Tainted Cup, the first volume",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Drop of Corruption\"", "url": "https://en.wikipedia.org/wiki/A_Drop_of_Corruption" },
+        { "label": "SFE, entry \"Bennett, Robert Jackson\"", "url": "https://sf-encyclopedia.com/entry/bennett_robert_jackson" }
+      ],
+      "notes": "Gate 1 aligned with the corpus screening of The Tainted Cup at the 4.4 check: the coder had read it as a boundary mystery, since its marvels are biological alterations drawn from leviathan blood, with no magic (SFE)."
+    }
+  ]
+}

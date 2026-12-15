@@ -1,0 +1,103 @@
+{
+  "id": "the-man-in-the-moone",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published posthumously in London in 1638, without Godwin's name, as The Man in the Moone, or A Discourse of a Voyage Thither, by Domingo Gonsales, The Speedy Messenger, printed by John Norton for the booksellers Joshua Kirton and Thomas Warren, with a preface by an invented translator 'E. M.'. It was probably written in 1627-28 (McColley; the accepted range is 1626-29), though earlier datings, back to the 1580s, have been proposed.",
+  "firstEdition": { "publisher": "John Norton for Joshua Kirton and Thomas Warren", "place": "London", "year": 1638 },
+  "authors": [
+    { "id": "francis-godwin", "name": "Francis Godwin", "nameOriginal": null, "born": 1562, "died": 1633, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Domingo Gonsales, a small Spaniard who fled Spain after a duel, grows rich trading jewels in the East Indies. Falling ill on the voyage home, he is set ashore on St Helena with his servant Diego, where he trains wild swans, the gansas, to carry messages and loads, and builds an 'Engine' that a flock can lift. When English ships attack his fleet off Tenerife he escapes by air, but the birds, which migrate to the Moon, carry him upward. On the way he refuses an offer of safe return from devils, and after twelve days he lands on the Moon. Its tall, Christian Lunars live in peace and plenty under a hierarchy of princes, speak a musical language and send their ill-natured children to Earth. After some months, fearing his birds will die and he will never see his children again, he leaves with three gifts from the monarch Irdonozur, stones that give light, heat and weightlessness. He comes down in China, where he is held as a sorcerer by a mandarin, learns the language, wins his trust, and sends his account home through the Jesuits, hoping still to return to Spain and enrich it with his knowledge.",
+  "readings": "The SFE (Peter Nicholls and Paul Kincaid) calls it perhaps the most influential work of proto-sf: a picaresque that tentatively concedes Copernicus may be partly right, imagines lower lunar gravity and a Moon utopia in which stature matches virtue, and has been reprinted and imitated ever since. Wikipedia places it in the 'new astronomy' of Copernicus, Galileo, Gilbert and Kepler (Sarah Hutton), with flight explained by magnetism; it reports William Poole and John Clark reading the Lunars' faith as Protestant against David Cressy's 'mechanical' religion, H. Neville Davies and James Knowlson on whether the musical language is a language or a cipher, Maurice Bennett's Moon as a vantage point for viewing Earth, Lyman Tower Sargent's label 'utopia', and the Manuels' complaint that it lacks high seriousness; its status as proto-sf is disputed. Its tone is curious and comic, enthusiastic about the new cosmology.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Godwin, Francis\"", "url": "https://sf-encyclopedia.com/entry/godwin_francis" },
+    { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Houghton_STC_11943.5_-_The_Man_in_the_Moone,_title.jpg",
+    "edition": "John Norton for Joshua Kirton and Thomas Warren, London, 1638",
+    "isFirstEdition": true,
+    "notes": "Title page of the first edition (STC 11943.5) in the Houghton Library, Harvard; used in the English Wikipedia infobox with the caption 'Title page of the first edition'. Houghton uploads are usually tagged Public Domain Mark with the credit 'STC 11943.5, Houghton Library, Harvard University'; the license tag of this file was not opened. Alternatives from the same copy: File:Houghton_STC_11943.5_-_The_Man_in_the_Moone,_frontispiece.jpg (the frontispiece of Gonsales flown by his gansas); Folger copy: File:Folger_STC_11943.5_-_The_Man_in_the_Moone,_b&w_composite.jpg."
+  },
+  "relationLeads": [
+    {
+      "work": "Sylva Sylvarum (Francis Bacon, 1626)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "And Godwin seems to borrow the concept of using a flock of strong, trained birds to fly Gonsales to the Moon from Francis Bacon's Sylva sylvarum (\"Natural History\"), published in July 1626.",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone", "note": "Bacon's New Atlantis (corpus id new-atlantis) first appeared bound in with Sylva Sylvarum, but the borrowing named is from the natural history, not from New Atlantis." }
+    },
+    {
+      "work": "The Discovery of a World in the Moone (John Wilkins, 1638)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The Man in the Moone was perhaps the most influential work of Proto SF: it immediately prompted John Wilkins to revise his treatise, The Discovery of a World in the Moone (1638; rev vt A Discourse Concerning a New World and Another 1640) to include a chapter on actually travelling to the Moon",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Godwin, Francis\"", "url": "https://sf-encyclopedia.com/entry/godwin_francis", "note": "Quote rejoined from segments; the punctuation between them was not seen. A non-fiction treatise, revised in 1640." }
+    },
+    {
+      "work": "The Other World: Comical History of the States and Empires of the Moon (Cyrano de Bergerac, 1657)",
+      "corpusId": "the-states-and-empires-of-the-moon",
+      "type": "subversion",
+      "direction": "later",
+      "quote": "The Man in the Moone quickly became an international \"source of humour and parody\": Cyrano de Bergerac, using Baudoin's 1648 translation, parodied it in L'Autre Monde: où les États et Empires de la Lune (1657); Cyrano's traveller actually meets Gonsales, who is still on the Moon, \"degraded to the status of pet monkey\".",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone", "note": "The SFE adds that 'Domingo Gonsales reappeared as a character in The Comical History of the States and Empires of the Moon and Sun (1662) by Cyrano de Bergerac'." }
+    },
+    {
+      "work": "The Emperor of the Moon (Aphra Behn, 1687)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The Man in the Moone became a popular source for \"often extravagantly staged comic drama and opera\", including Aphra Behn's The Emperor of the Moon, a 1687 play \"inspired by ... the third edition of [The Man in the Moone], and the English translation of Cyrano's work\", and Elkanah Settle's The World in the Moon (1697).",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone", "note": "The SFE agrees: 'the work inspired a play by Aphra Behn, Emperor of the Moon (1687 chap)'." }
+    },
+    {
+      "work": "The World in the Moon (Elkanah Settle, 1697)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "The Man in the Moone became a popular source for \"often extravagantly staged comic drama and opera\", including Aphra Behn's The Emperor of the Moon, a 1687 play \"inspired by ... the third edition of [The Man in the Moone], and the English translation of Cyrano's work\", and Elkanah Settle's The World in the Moon (1697).",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone" }
+    },
+    {
+      "work": "Wonders in the Sun, or the Kingdom of the Birds (Thomas D'Urfey, 1706)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Thomas D'Urfey's Wonders in the Sun, or the Kingdom of the Birds (1706) was \"really a sequel, starring Domingo and Diego\".",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone" }
+    },
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "later",
+      "quote": "The Laputan language of Jonathan Swift, who was a distant relation of Godwin's, may have been influenced by The Man in the Moone, either directly or through Cyrano de Bergerac.",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone", "note": "Hedged ('may have been')." }
+    },
+    {
+      "work": "Syzygies and Lunar Quadratures (Manuel Antonio de Rivas, 1775)",
+      "corpusId": "syzygies-and-lunar-quadratures",
+      "type": "influence",
+      "direction": "later",
+      "quote": "It was one of the inspirations for what has been called the first science fiction text in the Americas, Syzygies and Lunar Quadratures Aligned to the Meridian of Mérida of the Yucatán by an Anctitone or Inhabitant of the Moon ... by Manuel Antonio de Rivas (1775).",
+      "source": { "label": "Wikipedia (en), \"The Man in the Moone\"", "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Moone", "note": "The corpus index gives this work the year 1994 (first publication); written 1775." }
+    },
+    {
+      "work": "Appleseed (John Clute, 2001)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "The book continues to be influential; most recently there was an explicit nod to the work in Appleseed (2001) by John Clute.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Godwin, Francis\"", "url": "https://sf-encyclopedia.com/entry/godwin_francis", "note": "Quote rejoined from two segments; the punctuation between them was not seen." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author and title agree in the SFE and Wikipedia (London, 1638, posthumous and anonymous, the narrator Domingo Gonsales named as author on the title page). The SFE gives Godwin's birth year as 1562 and only a burial date, 19 April 1633; one Commons catalogue snippet gives 1561. Format not checked: no source read gives a word count; the Project Gutenberg text (eBook #46591, of the abridged 1768 edition) is 116 kB of plain text, roughly 16,000 to 17,000 words without the boilerplate, which puts the unabridged 1638 text near the protocol's 17,500-word line between short story and novella; a reviewer may want a count of the 1638 text. Not recorded as leads, because the source states a parallel, not a relation: Wikipedia notes 'many similarities' with Kepler's Somnium (corpus id somnium) and 'several parallels' in Wells's The First Men in the Moon (corpus id the-first-men-in-the-moon); Poe, in an appendix to 'Hans Pfaall' (corpus id hans-pfaall), and Verne, in From the Earth to the Moon (corpus id from-the-earth-to-the-moon), mention the book and took it for French. The SFE entry is signed PN/PKi. No awards existed for a work of this period."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "war-with-the-newts",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "titles.main",
+        "corpus": "Válka s mloky",
+        "found": "Válka s Mloky",
+        "source": {
+          "label": "Wikipedia (cs), Válka s Mloky; Wikimedia Commons, File:Valka s mloky (1936) – obalka.jpg",
+          "url": "https://cs.wikipedia.org/wiki/Válka_s_mloky",
+          "note": "Capitalization only. The Czech Wikipedia article (reached through the lowercase URL) is titled 'Válka s Mloky', and the Commons description of the 1936 first edition cover writes 'Válka s Mloky', following Čapek's capitalized 'Mloci' for the newts as a people. Many later editions use lowercase; a reviewer should decide which form the record keeps."
+        }
+      }
+    ]
+  },
+  "venue": "newspaper",
+  "firstPublication": "Serialized as a feuilleton in the Prague daily Lidové noviny in 1935-1936, after Čapek wrote it over about four months in the summer of 1935; the exact dates of the first and last instalments were not found. The book followed in 1936.",
+  "firstEdition": { "publisher": "Fr. Borový", "place": "Prague", "year": 1936 },
+  "authors": [
+    { "id": "karel-capek", "name": "Karel Čapek", "nameOriginal": null, "born": 1890, "died": 1938, "country": "CZ", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Captain J. van Toch, a Czech sailor, finds intelligent newts in a bay of the islet of Tanahmasa near Sumatra and trades them knives for pearls. With the industrialist G. H. Bondy, to whom he is introduced by the doorman Povondra, he founds the Salamander Syndicate, which breeds the newts and sells them worldwide as cheap labour for underwater engineering. The newts learn to speak, read and use tools and absorb human culture; Povondra clips newspaper reports as scientists, businessmen and states debate, exploit and arm them, while a German scientist proclaims German newts a superior Nordic race. Their numbers soar, and after the first clashes the newts, led by a Chief Salamander, announce that they need new shallow coastlines and begin demolishing the continents, still supplied with explosives and materials by human industry. Diplomacy fails, the powers offer up others' territory to save themselves, and Povondra's son declares that 'we are all responsible for it'. In the last chapter, 'The Author Talks to Himself', the author and his alter ego foresee most land drowned, the newts splitting into rival nations that destroy each other, and the surviving humans returning to new continents.",
+  "readings": "For the SFE the book best sums up Čapek's sense of civilization's fragility: an exploitable race enslaved by entrepreneurs turns, under a 'newt Hitler', against its masters to win lebensraum, and the novel 'chills with its seeming levity', written just two years before the real Hitler ended Čapek's world. Darko Suvin called it 'the pioneer of all anti-fascist and anti-militarist SF', Damon Knight a 'classic work', and Dave Langford found its wit 'painfully funny'. Wikipedia lists its satirical targets as nationalism, colonial rule, Nazi racial doctrine, American segregation and the arms race, and reads the sacrifice of China as a premonition of Munich; the Czech Wikipedia calls it an anti-utopia of dehumanization and a critique of capitalism and of humanity's failure to unite. Its attitude is alarmed and satirical, its horizon bleak but not wholly closed.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Čapek, Karel\"", "url": "https://sf-encyclopedia.com/entry/capek_karel" },
+    { "label": "Wikipedia (cs), Válka s Mloky", "url": "https://cs.wikipedia.org/wiki/Válka_s_mloky" },
+    { "label": "Wikipedia (en), War with the Newts", "url": "https://en.wikipedia.org/wiki/War_with_the_Newts" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Valka_s_mloky_(1936)_–_obalka.jpg",
+    "edition": "Fr. Borový, Prague, 1936",
+    "isFirstEdition": true,
+    "notes": "Commons file (1,414 x 2,138 px) described as the cover of the 1936 first edition, credited to Karel Teige (1900-1951), Public Domain Mark; source the Fr. Borový edition, p. [357], digitized in the Česká digitální knihovna. Used in the Czech Wikipedia infobox. The page reference [357] suggests the scan shows the wrapper bound at the back of the library copy; worth a glance to confirm it is the front cover. Commons notes a US-specific tag is still needed."
+  },
+  "relationLeads": [
+    {
+      "work": "Apocryphal Tales (Karel Čapek, 1945)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "These may have provided the impetus for War with the Newts, which was written over four months in the summer of 1935.",
+      "source": { "label": "Wikipedia (en), War with the Newts", "url": "https://en.wikipedia.org/wiki/War_with_the_Newts", "note": "'These' are the Apocryphal Tales (Kniha apokryfů), stories Čapek published from the 1920s on and collected posthumously in 1945; the source hedges with 'may'." }
+    },
+    {
+      "work": "The Holy Land (Robert Zubrin, 2003)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Robert Zubrin has said that his 2003 novel The Holy Land … was inspired by The War with the Newts.",
+      "source": { "label": "Wikipedia (en), War with the Newts", "url": "https://en.wikipedia.org/wiki/War_with_the_Newts" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Serial years, book publisher and year agree in the SFE (Lidové noviny 1935-1936; Fr. Borový, Prague, 1936) and the Czech and English Wikipedias. sfadb has no award records for Čapek. Not recorded as a lead: Wikipedia notes 'obvious similarities to Čapek's earlier R.U.R.' (corpus id rur), a likeness rather than a stated influence; the SFE adds that R.U.R.'s robots also 'lived' in the South Pacific."
+}

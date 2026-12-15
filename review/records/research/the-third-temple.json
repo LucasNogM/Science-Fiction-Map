@@ -1,0 +1,33 @@
+{
+  "id": "the-third-temple",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel, השלישי (The Third), by Am Oved in 2015 (259 pages), Yishai Sarid's fourth book. Translated into French and Italian and, in 2024, into English as The Third Temple.",
+  "firstEdition": { "publisher": "Am Oved", "place": null, "year": 2015 },
+  "authors": [
+    { "id": "yishai-sarid", "name": "Yishai Sarid", "nameOriginal": "ישי שריד", "born": 1965, "died": null, "country": "IL", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Bernstein Prize", "category": "Hebrew novel", "year": 2016, "result": "winner", "source": { "label": "Hebrew Wikipedia, \"השלישי (ספר)\" (citing Haaretz, 2 June 2016); English Wikipedia, \"Yishai Sarid\"", "url": "https://he.wikipedia.org/wiki/השלישי_(ספר)" } }
+  ],
+  "synopsis": "After a surprise attack with an unconventional weapon destroys Tel Aviv and the coast and nearly wipes out secular Israel, a young officer, Yehoaz, rallies the survivors around Jerusalem, reconquers the hill country, expels its Arabs (called Amalekites), is crowned king of Judah and builds the Third Temple in a theocracy facing a world boycott, a weakening army and a sinking economy. His son Yehonatan, who runs the Temple's sacrifices, tells the story as a memoir written in captivity after Judah falls to invaders. The king bends religious law to his needs, dissolves the Sanhedrin and finally demands that his newborn son be sacrificed. Yehonatan pleads, then stabs and kills his father to save the baby, rebelling against the endless demands of king and God.",
+  "readings": "Hebrew Wikipedia's analysis, drawing on Alfred Bodenheimer, who reads its Temple as blasphemy, sees a dystopian warning: the kingdom's Judaism is reduced and distorted to prepare its people for endless war, brands critics and peace advocates as traitors, and discards the justice, compassion and universalism that generations of thinkers found in Judaism.",
+  "contentSources": [
+    { "label": "Hebrew Wikipedia, \"השלישי (ספר)\"", "url": "https://he.wikipedia.org/wiki/השלישי_(ספר)" },
+    { "label": "English Wikipedia, \"Yishai Sarid\"", "url": "https://en.wikipedia.org/wiki/Yishai_Sarid" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Israel\"", "url": "https://sf-encyclopedia.com/entry/israel", "note": "Cited from the screening ('inspired considerable public controversy'); not re-read, the site was rate-limiting." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://he.wikipedia.org/wiki/File:השלישיכריכה.jpg",
+    "edition": "Am Oved, 2015",
+    "isFirstEdition": true,
+    "notes": "Fair-use cover on Hebrew Wikipedia (source: Simania), uploaded 10 August 2015, the year of publication, so presumably the first edition; the file page itself does not state the edition. License: citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Place of the Am Oved edition not stated in the sources read (Am Oved is a Tel Aviv publisher). Author's exact birth date not given; born 1965 in Tel Aviv. The Hebrew name ישי שריד is the usual spelling, not stated on the pages read. Translation publishers and years for French and Italian not given; English 2024. No SFADB page applies."
+}

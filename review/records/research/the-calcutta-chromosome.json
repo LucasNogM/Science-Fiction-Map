@@ -1,0 +1,35 @@
+{
+  "id": "the-calcutta-chromosome",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      { "field": "year", "corpus": 1996, "found": 1992, "source": { "label": "The Encyclopedia of Science Fiction, entry \"Ghosh, Amitav\"", "url": "https://sf-encyclopedia.com/entry/ghosh_amitav" }, "note": "Almost certainly an SFE slip: the English Wikipedia infobox, a university library record (copyright 1996) and a listing dated 14 April 1996 all give 1996 for the Ravi Dayal first edition, and the novel itself is set partly in August 1995. The corpus value should stand." }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book by Ravi Dayal Publisher, New Delhi, in 1996 (256 pp., cover by Shamshad Husain, distributed by Orient Longman), as The Calcutta Chromosome: A Novel of Fevers, Delirium & Discovery; a London Picador edition followed the same year. No earlier serialization is recorded.",
+  "firstEdition": { "publisher": "Ravi Dayal Publisher", "place": "New Delhi", "year": 1996 },
+  "authors": [
+    { "id": "amitav-ghosh", "name": "Amitav Ghosh", "nameOriginal": "অমিতাভ ঘোষ", "born": 1956, "died": null, "country": "IN", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 1997, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Amitav Ghosh", "url": "https://www.sfadb.com/Amitav_Ghosh" } }
+  ],
+  "synopsis": "In near-future New York, Antar, an Egyptian clerk for the International Water Council, works alone with the computer Ava and turns up the damaged ID card of L. Murugan, who vanished in Calcutta in August 1995. Retracing Murugan's last days, he follows Murugan's theory that Ronald Ross's 1898 discovery of malaria's transmission by mosquitoes was secretly steered by Indians around his laboratory: the sweeper-woman Mangala and her disciple Lutchman, or Laakhan, who had found in an altered malaria parasite a technique for passing a person's mind into new bodies across generations. In 1995 Calcutta, Murugan meets the journalist Urmila Roy and the actress Sonali Das, both linked to the reclusive writer Phulboni, haunted all his life by Laakhan. They learn the cult survives: Sonali's lover Romen Haldar carries Laakhan, the landlady Mrs Aratounian carries Mangala, and Urmila is chosen as Mangala's next vessel. Murugan, dying of syphilis, asks to be taken across into the next cycle, and the group gathers at Sealdah station and passes out of sight. In New York, Antar realizes his own inquiry has been guided; his neighbour Tara is one of the cult, and Murugan, Urmila and the others, living on in the network, invite him to join them.",
+  "readings": "The SFE calls it an sf novel that, 'within a thriller frame, it provides a searching exploration of culture, ethics, and the possibilities of Genetics', with 'a fantasticated portrait of Ronald Ross' whose Nobel-winning malaria research becomes a hidden quest for immortality. Critics read it as a founding text of postcolonial sf (Claire Chambers, 2003): the subaltern cult's 'counter-science', drawing on transmigration and on genetics and cloning, works in silence against Western science and its record (Huttunen, 2020, after Levinas); Suparno Banerjee's title names its 'silence, slippage and subversion'. The mystery is never fully resolved. The attitude is subversive and sceptical toward the colonial history of science, ambivalent and uncanny rather than alarmed about the immortality it imagines.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Ghosh, Amitav\"", "url": "https://sf-encyclopedia.com/entry/ghosh_amitav" },
+    { "label": "Wikipedia (en), \"The Calcutta Chromosome\"", "url": "https://en.wikipedia.org/wiki/The_Calcutta_Chromosome", "note": "Plot with ending; Huttunen's reading; scholarship list (Chambers 2003, Banerjee 2014)." },
+    { "label": "Claire Chambers, \"Postcolonial Science Fiction: Amitav Ghosh's The Calcutta Chromosome\", The Journal of Commonwealth Literature 38 (2003), 58-72", "url": "https://eprints.whiterose.ac.uk/id/eprint/88428/", "note": "Repository record only; the argument was not read." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Calcutta_Chromosome_(First_Edition).png",
+    "edition": "Ravi Dayal Publisher, New Delhi, 1996, cover by Shamshad Husain",
+    "isFirstEdition": true,
+    "notes": "Local non-free file on the English Wikipedia (fair use), captioned 'First edition', scanned from the uploader's copy (front cover and spine) and reduced to 278 x 359 px; the file page gives the year 1996 but not the publisher, which comes from the infobox. License would be 'citation'. Nothing on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year 1996, author, title, Ravi Dayal and format agree in the English Wikipedia, the author's site and a library record; only the SFE's '1992' conflicts (see corrections). The SFADB also records 22nd place in the 1998 Locus poll (SF novel), left out under the places 1 to 5 rule. The corpus has no English-title field to check since the main title is English. Ghosh's name in Bengali script is given from general knowledge, not from a fetched source. The novel draws on Ronald Ross's Memoirs (1923) for its factual background, stated in the English Wikipedia; a non-fiction source, not recorded as a lead."
+}

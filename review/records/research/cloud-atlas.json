@@ -1,0 +1,36 @@
+{
+  "id": "cloud-atlas",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel, Cloud Atlas, by Sceptre, London, in 2004, with a cover by Kai Clements and Sunny; Random House published a US paperback in New York the same year, whose text varies from the London edition.",
+  "firstEdition": { "publisher": "Sceptre", "place": "London", "year": 2004 },
+  "authors": [
+    { "id": "david-mitchell", "name": "David Mitchell", "nameOriginal": null, "born": 1969, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Booker Prize", "category": "Fiction", "year": 2004, "result": "finalist", "source": { "label": "Wikipedia (en), Cloud Atlas (novel)", "url": "https://en.wikipedia.org/wiki/Cloud_Atlas_(novel)" }, "note": "Shortlisted; Wikipedia gives no year, the corpus record gives 2004." },
+    { "award": "British Book Awards", "category": "Literary Fiction", "year": 2005, "result": "winner", "source": { "label": "Wikipedia (en), Cloud Atlas (novel)", "url": "https://en.wikipedia.org/wiki/Cloud_Atlas_(novel)" } },
+    { "award": "Richard & Judy Book Club", "category": "Book of the Year", "year": 2005, "result": "winner", "source": { "label": "Wikipedia (en), Cloud Atlas (novel)", "url": "https://en.wikipedia.org/wiki/Cloud_Atlas_(novel)" }, "note": "Wikipedia gives no year; 2005 is assumed from its presentation at the 2005 British Book Awards. Worth a reviewer's check." },
+    { "award": "Nebula Award", "category": "Novel", "year": 2005, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, David Mitchell", "url": "https://www.sfadb.com/David_Mitchell" }, "note": "Wikipedia dates the nomination 2004, by the eligibility year." },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2005, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, David Mitchell", "url": "https://www.sfadb.com/David_Mitchell" }, "note": "Shortlist; sfadb gives no category, the Clarke being a single award for novels." }
+  ],
+  "synopsis": "Six stories nest inside one another, each broken off midway and read by the next: the mid-nineteenth-century Pacific journal of Adam Ewing; the 1931 letters of Robert Frobisher, a penniless composer assisting an ageing master near Bruges; a 1975 Californian thriller in which journalist Luisa Rey investigates a nuclear plant; the comic ordeal of Timothy Cavendish, a publisher trapped in a nursing home; the testimony of Sonmi-451, a cloned server in a corporate Korea who becomes an abolitionist and is arrested; and, at the centre, Zachry's tale of a post-collapse Hawaii where Sonmi is worshipped as a goddess, told whole. The other halves close in reverse order, ending as Ewing, saved from his poisoner by Autua, resolves to join the abolitionist cause.",
+  "readings": "John Clute (SFE) sees six tales linked by echoes and a half-hidden chain of reincarnations, from a Melvillean 1850 to a dystopian 2300 and a ruined Earth. The novel 'moves into sf proper' by asking that its realities be read literally, while its repetitions keep 'gnawing at the texture of the real'; its emotional core is grief that humanity 'could not learn to stop'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Mitchell, David\"", "url": "https://sf-encyclopedia.com/entry/mitchell_david" },
+    { "label": "Wikipedia (en), Cloud Atlas (novel)", "url": "https://en.wikipedia.org/wiki/Cloud_Atlas_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Cloud_Atlas_(David_Mitchell_book)_cover.jpg",
+    "edition": "Edition not identified (2004)",
+    "isFirstEdition": false,
+    "notes": "Fair-use file in the English Wikipedia infobox, without caption; the file page gives 2004 and an Open Library record (OL3354117M) as source but names neither publisher nor format. The infobox credits the cover to E. S. Allen, while the SFE credits the Sceptre first edition to Kai Clements and Sunny and the Random House paperback to Gabrielle Bordwin, so this image is probably not the Sceptre first edition; a reviewer should check. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (London: Sceptre, 2004) and Wikipedia (Sceptre, 2004); the SFE treats the London text as authoritative over the US one. The Booker shortlist year and the Richard & Judy year come from outside the three pages read (the corpus record and the British Book Awards context) and should be checked. Left out of the awards: the 2005 Locus sf novel poll (10th place, below the top five kept for pre-2009 polls). SFE: David Stephen Mitchell, born 12 January 1969, Ainsdale, Merseyside."
+}

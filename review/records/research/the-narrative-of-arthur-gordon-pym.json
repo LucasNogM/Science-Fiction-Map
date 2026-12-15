@@ -1,0 +1,30 @@
+{
+  "id": "the-narrative-of-arthur-gordon-pym",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "The opening instalments appeared in the Southern Literary Messenger (Richmond) in January and February 1837; the serial was never completed after Poe left the magazine. The complete novel was published as a book, without Poe's name and presented as Pym's own account, by Harper & Brothers, New York, in July 1838, its release having been delayed by the Panic of 1837; an unauthorized London edition (Wiley and Putnam) followed in October 1838.",
+  "firstEdition": { "publisher": "Harper & Brothers", "place": "New York", "year": 1838 },
+  "authors": [
+    { "id": "edgar-allan-poe", "name": "Edgar Allan Poe", "nameOriginal": null, "born": 1809, "died": 1849, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Arthur Gordon Pym of Nantucket stows away on the whaler Grampus with his friend Augustus Barnard's help. Mutineers seize the ship; Pym, Augustus and Dirk Peters retake it with a ghost ruse, but a storm leaves them starving on the wreck, where they draw lots and eat Richard Parker, and Augustus dies. Rescued by the Jane Guy, Pym urges a voyage into a mild Antarctic sea, to the island of Tsalal, whose black-skinned people massacre the crew. Pym and Peters flee south by canoe through warm, milky water and falling ash towards a cataract of mist, where a huge shrouded figure, white as snow, rises before them and the narrative breaks off; an editors' note says Pym has since died.",
+  "readings": "Scott Peeples calls it \"one of the most elusive major texts of American literature\", mixing hoax, adventure, coming-of-age story and allegory; Toni Morrison reads its \"Africanist presence\" as the Other against which whiteness and freedom are defined; Kenneth Silverman finds the final white figure ambivalent, between destruction and protection (as relayed by the Wikipedia article).",
+  "contentSources": [
+    { "label": "Wikipedia, \"The Narrative of Arthur Gordon Pym of Nantucket\"", "url": "https://en.wikipedia.org/wiki/The_Narrative_of_Arthur_Gordon_Pym_of_Nantucket" },
+    { "label": "Wikipedia (pt), \"Lista de obras de Edgar Allan Poe\"", "url": "https://pt.wikipedia.org/wiki/Lista_de_obras_de_Edgar_Allan_Poe", "note": "From the batch's screening sources: two instalments, January and February 1837." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Pym_1838_book_title_page.jpg",
+    "edition": "Harper & Brothers, New York, 1838",
+    "isFirstEdition": true,
+    "notes": "Described on Commons as the full title page of the first edition; public domain in the United States; no machine-readable source (uploader's note: '1838 title page, Harper's, New York'). Small file, 310 x 470 px. Also the infobox image of the English Wikipedia article."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry \"Poe, Edgar Allan\" could not be read (every fetch of sf-encyclopedia.com failed with a connection reset); identity rests on Wikipedia (en, with the pt list of works for the serial dates). The serial began in January 1837 and the book appeared in July 1838: year 1837, bookYear 1838. Too early for any award; SFADB not consulted for awards for that reason. Wikipedia also records that the London edition dropped the closing passage."
+}

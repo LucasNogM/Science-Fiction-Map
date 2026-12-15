@@ -1,0 +1,59 @@
+{
+  "id": "the-female-man",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1971, it waited some years for a publisher and appeared as a paperback original from Bantam Books, New York, in February 1975 (214 pages, cover by Morgan Kane).",
+  "firstEdition": { "publisher": "Bantam Books", "place": "New York", "year": 1975 },
+  "authors": [
+    { "id": "joanna-russ", "name": "Joanna Russ", "nameOriginal": null, "born": 1937, "died": 2011, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1976, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Joanna Russ", "url": "https://www.sfadb.com/Joanna_Russ" }, "note": "Wikipedia gives it as a '1975 Nebula' nominee, by the award's named year." },
+    { "award": "James Tiptree Jr. Award", "category": "Retrospective", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joanna Russ", "url": "https://www.sfadb.com/Joanna_Russ" }, "note": "Shared with Russ's story \"When It Changed\"; the award is now the Otherwise Award." },
+    { "award": "Gaylactic Spectrum Award", "category": "Hall of Fame", "year": 2002, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Joanna Russ", "url": "https://www.sfadb.com/Joanna_Russ" } }
+  ],
+  "synopsis": "Four women, genetically the same person born into four worlds, tell the story in braided, shifting voices. Joanna lives around 1970 in a world like ours, where feminism is just beginning, and calls herself a 'female man'; Jeannine, a librarian in a 1969 New York where the Depression never ended, is pressed on all sides to marry; Janet comes from Whileaway, a far-future Earth where a plague killed the men centuries ago and women live in a peaceful, agrarian, technological society. Janet drops into Jeannine's world and then Joanna's, where she floors a man who harasses her at a party and has an affair with a teenage girl, Laura. Back home, Jeannine gives in and agrees to marry. Then Jael, an assassin from a future where Manland and Womanland have been at war for forty years, reveals that she gathered them as versions of one woman. She kills a Manlander who scorns her and asks the others to let Womanland set up hidden bases in their worlds. Joanna and Jeannine agree; Janet refuses, and rejects Jael's claim that Whileaway's plague was really a war won by women. The four part, each changed, and the novel lets them be read as one whole person.",
+  "readings": "The SFE entry says that with this novel \"programmatic Feminist fiction may be said to have come of age in American Genre SF\": the four lives form \"a convincing fictional demonstration of the power of environment over 'nature'\", and the book is \"Savage and cleansing in its anger\", \"one of the most significant demonstrations of the power of the SF Megatext\". Clute and Nicholls credit its wide acceptance with heralding feminist science fiction. Douglas Barbour called it \"a work of frightening power\" and of \"great fictional subtlety\"; Elizabeth Lynn found it also \"screamingly funny\". Heather Hicks notes that its critics objected mainly to its radical feminism, Judith Kegan Gardiner that some find it dated, and Tatiana Teslenko reads Jael as presenting the killing of men as necessary, violence as women's only way to liberation. Its attitude is furious about patriarchy, utopian in Whileaway and unresolved about the violence needed to reach it.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Russ, Joanna\"", "url": "https://sf-encyclopedia.com/entry/russ_joanna" },
+    { "label": "Wikipedia (en), \"The Female Man\"", "url": "https://en.wikipedia.org/wiki/The_Female_Man", "note": "Plot, worlds, reception (Barbour, Lynn, Gardiner, Hicks, Teslenko), allusions." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:TheFemaleMan(1stEd).jpg",
+    "edition": "Bantam Books, New York, 1975, paperback (cover by Morgan Kane)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of first edition (paperback)'; cropped from a bookseller image. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "When It Changed (Joanna Russ, 1972)",
+      "corpusId": "when-it-changed",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "The character Janet, and a different version of Whileaway (a planet colonized from Earth, rather than a future version of Earth itself), exist in the short story 'When It Changed'.",
+      "source": { "label": "Wikipedia (en), \"The Female Man\"", "url": "https://en.wikipedia.org/wiki/The_Female_Man", "note": "SFE likewise says the story is 'Set on a different version of Whileaway'. The sources state a shared character and world, not a sequel; the type is a reviewer's call. The novel was written in 1971, the story published in 1972; the two shared the 1996 retrospective Tiptree Award." }
+    },
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Queen Anne is referred to as a 'female man' in Chapter 4 of the Houyhnhnms section.",
+      "source": { "label": "Wikipedia (en), \"The Female Man\"", "url": "https://en.wikipedia.org/wiki/The_Female_Man", "note": "Listed among the novel's allusions to other works; the article does not say Russ took the title from Swift." }
+    },
+    {
+      "work": "The Book of Judges (Bible)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Jael is named after Yael, who kills Sisera by driving a tent peg through his skull while he sleeps.",
+      "source": { "label": "Wikipedia (en), \"The Female Man\"", "url": "https://en.wikipedia.org/wiki/The_Female_Man", "note": "The next sentence adds that Russ describes Jael in words paraphrased from the Book of Judges. The same section cites Beowulf and Mill's The Subjection of Women." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE and Wikipedia (Bantam, New York, 1975; written 1971). The Locus 1976 poll placed it tenth, below the top-five threshold, so it is left out. The Wikipedia plot is internally inconsistent on minor details (the plague 800 or 900 years ago; Laura's surname), which the synopsis avoids."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dreamsnake",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      { "field": "format", "corpus": "novel", "found": "fix-up", "source": { "label": "The Encyclopedia of Science Fiction, entry \"McIntyre, Vonda N\"", "url": "https://sf-encyclopedia.com/entry/mcintyre_vonda_n", "note": "SFE lists it as '[fixup: hb/Stephen Alexander]'; Wikipedia calls it an expansion of the 1973 novelette \"Of Mist, and Grass, and Sand\", used unchanged as chapter one, that also incorporates \"The Broken Dome\" and \"The Serpent's Death\" (both 1978). Earliest part: October 1973." } }
+    ]
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Houghton Mifflin, Boston, in 1978 (cover by Stephen Alexander). Its first chapter is the novelette \"Of Mist, and Grass, and Sand\" (Analog, October 1973), and it also takes in \"The Broken Dome\" and \"The Serpent's Death\", both published in 1978.",
+  "firstEdition": { "publisher": "Houghton Mifflin", "place": "Boston", "year": 1978 },
+  "authors": [
+    { "id": "vonda-n-mcintyre", "name": "Vonda N. McIntyre", "nameOriginal": null, "born": 1948, "died": 2019, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1979, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Vonda N. McIntyre", "url": "https://www.sfadb.com/Vonda_N_McIntyre" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1979, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Vonda N. McIntyre", "url": "https://www.sfadb.com/Vonda_N_McIntyre" } },
+    { "award": "Locus Award", "category": "Novel", "year": 1979, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Vonda N. McIntyre", "url": "https://www.sfadb.com/Vonda_N_McIntyre" } },
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1979, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Vonda N. McIntyre", "url": "https://www.sfadb.com/Vonda_N_McIntyre" } },
+    { "award": "Pacific Northwest Booksellers' Award", "category": "Book award", "year": 1979, "result": "winner", "source": { "label": "Wikipedia (en), \"Dreamsnake\"", "url": "https://en.wikipedia.org/wiki/Dreamsnake" }, "note": "Wikipedia gives no year; a Blackstone audiobook page calls it the 1979 Pacific Northwest Booksellers Association Award (https://www.blackstonelibrary.com/dreamsnake). Not in sfadb." },
+    { "award": "American Book Award", "category": "Science Fiction (Paperback)", "year": 1980, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Vonda N. McIntyre", "url": "https://www.sfadb.com/Vonda_N_McIntyre" } },
+    { "award": "James Tiptree Jr. Award", "category": "Retrospective", "year": 1996, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Vonda N. McIntyre", "url": "https://www.sfadb.com/Vonda_N_McIntyre" }, "note": "Retrospective shortlist; Wikipedia dates it 1995." }
+  ],
+  "synopsis": "On an Earth ruined by nuclear war, Snake is a healer who works with three engineered snakes: Mist, a cobra, and Sand, a rattlesnake, whose venoms she alters into medicines, and Grass, a rare alien dreamsnake whose bite eases the dying. Treating a desert nomad boy with a tumour, she leaves Grass with him; his parents, who fear snakes, kill it. Arevin, a young man of the clan, asks her to return. Without a dreamsnake she cannot work fully, and the healers do not know how to breed them, so she sets out to ask Center, the closed city that holds them, for another. On the way she tends Jesse, who has fallen into a radioactive crater and dies; frees Melissa, a scarred girl abused by her master in Mountainside, and adopts her; and is rebuffed at Center. A crazed addict leads her to North, who keeps dreamsnakes in a ruined dome and feeds their venom to his followers. Thrown into a freezing pit full of dreamsnakes, Snake survives through her immunity and discovers their secret: cold brings them to maturity and they breed in threes, not pairs. She escapes with snakes and with Melissa, and meets Arevin, who has followed her; they declare their love.",
+  "readings": "The SFE entry calls it her best-known novel, its ruined setting \"strongly depicted\". Wikipedia's account of the criticism treats it as a model of second-wave feminist sf: a heroic quest recast around a woman whose obstacles yield to care rather than force. Sarah LeFanu wrote that it shows it is \"possible both to be a woman and to be fully human\"; Inge-Lise Paulsen reads Snake's healing as earned by training and ethical choice, not by her sex; Jenny Wolmark notes that rigid Center is irrelevant and change happens at the margins; De Witt Douglas Kilgore stresses its avoidance of gender markers. John Clute preferred the original novelette, finding the book a \"picaresque ramble\", and Brian Stableford saw little plot but a \"novel of experience\". The outlook is hopeful: after catastrophe, knowledge, compassion and acceptance of difference make healing possible.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"McIntyre, Vonda N\"", "url": "https://sf-encyclopedia.com/entry/mcintyre_vonda_n" },
+    { "label": "Wikipedia (en), \"Dreamsnake\"", "url": "https://en.wikipedia.org/wiki/Dreamsnake", "note": "Plot, themes (Kilgore, Paulsen, Wolmark, Wood), reception (Le Guin, LeFanu, Clute, Stableford, Card)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Dreamsnake(1stEd).jpg",
+    "edition": "Houghton Mifflin, Boston, 1978, hardcover (cover by Stephen Alexander)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'Cover of first edition (hardcover)'; cropped from a bookseller image. Nothing on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Of Mist, and Grass, and Sand (Vonda N. McIntyre, 1973)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "It is an expansion of her 1973 novelette 'Of Mist, and Grass, and Sand', for which she won her first Nebula Award in 1974.",
+      "source": { "label": "Wikipedia (en), \"Dreamsnake\"", "url": "https://en.wikipedia.org/wiki/Dreamsnake", "note": "The novelette is used unchanged as the first chapter; SFE says it 'served as the initial section of' the fix-up. Not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and place agree in SFE and Wikipedia (Houghton Mifflin, Boston, 1978). SFE classes the book as a fix-up (see corrections); if the record follows it, firstPartYear would be 1973. Wikipedia also notes that the city of Center is the setting of McIntyre's first novel, The Exile Waiting (1975), and LeFanu calls Snake an older, wiser version of its heroine Mischa: a shared setting, not recorded as a relation lead. The Pacific Northwest Booksellers' Award year rests on a publisher page."
+}

@@ -1,0 +1,346 @@
+{
+  "coder": "ctl-19",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "glory road|heinlein",
+      "title": "Glory Road",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "conventional" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Glory Road\"", "url": "https://en.wikipedia.org/wiki/Glory_Road" }
+      ],
+      "notes": "Sword-and-dragon quest across the Twenty Universes whose marvels are recast as technology (the cybernetic Egg, life-extension), hence science fantasy; the second half dwells on the idle champion, and the ending, Rufo calling him back to the road, reads as hopeful."
+    },
+    {
+      "key": "picnic on paradise|russ",
+      "title": "Picnic on Paradise",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "time-travel", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Alyx (book)\" (redirect from Picnic on Paradise)", "url": "https://en.wikipedia.org/wiki/Picnic_on_Paradise" },
+        { "label": "Science Fiction Ruminations, review of Picnic on Paradise", "url": "https://sciencefictionruminations.com/2014/12/13/book-review-picnic-on-paradise-joanna-russ-1968/" },
+        { "label": "Reactor (James Davis Nicoll), \"Five SF novels about going on vacation\"", "url": "https://reactormag.com/five-sf-novels-about-going-on-vacation/" }
+      ],
+      "notes": "A time-scooped woman of ancient Tyre leads coddled, technology-dependent far-future tourists across a war-zone resort planet, subverting the pulp damsel; SFE refused connections and the sources only say the rescue partly succeeds, so the horizon is kept at 0."
+    },
+    {
+      "key": "fire time|anderson",
+      "title": "Fire Time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Fire Time\"", "url": "https://en.wikipedia.org/wiki/Fire_Time" },
+        { "label": "James Nicoll Reviews, \"Burn, Baby, Burn\"", "url": "https://jamesdavisnicoll.com/review/burn-baby-burn" }
+      ],
+      "notes": "Ishtar's millennial Fire Time drives barbarians against the civilized Gathering while Earth's war over Mundomar (an Israel-Palestine analogue) withholds help from the human researchers; neither page nor the review tells the ending, so the horizon is kept at 0."
+    },
+    {
+      "key": "time storm|dickson",
+      "title": "Time Storm",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Kirkus Reviews, \"Time Storm\"", "url": "https://www.kirkusreviews.com/book-reviews/gordon-r-dickson-11/time-storm/" },
+        { "label": "Goodreads, \"Time Storm\" (reader reviews, for the ending)", "url": "https://www.goodreads.com/book/show/332041.Time_Storm" }
+      ],
+      "notes": "No Wikipedia article and SFE refused connections; time fractures scramble eras across a wrecked Earth and Marc Despard, the only mind that can read them, leads survivors, then stops the storm and saves both universes, so the horizon is hope; novum -1 rather than -2 because the storm becomes something mastered."
+    },
+    {
+      "key": "tea with the black dragon|macavoy",
+      "title": "Tea with the Black Dragon",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: contemporary San Francisco mystery whose helper may be a transformed Chinese dragon",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Tea with the Black Dragon\"", "url": "https://en.wikipedia.org/wiki/Tea_with_the_Black_Dragon" }
+      ],
+      "notes": "The computer-crime plot is contemporary and mundane, with no speculative frame; Langford calls it only just fantasy, but the one marvel is mythic."
+    },
+    {
+      "key": "good news from outer space|kessel",
+      "title": "Good News from Outer Space",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "satirizes" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Good News from Outer Space\"", "url": "https://en.wikipedia.org/wiki/Good_News_from_Outer_Space" },
+        { "label": "SFE, entry \"Kessel, John\"", "url": "https://sf-encyclopedia.com/entry/kessel_john" },
+        { "label": "EBSCO Research Starters, \"Good News from Outer Space by John Kessel\" (for the ending)", "url": "https://ebsco.com/research-starters/literature-and-writing/good-news-outer-space-john-kessel" }
+      ],
+      "notes": "Millennial satire of 1999 America (medical resurrection, tabloid media, a televangelist awaiting a messenger) carried by a coherent SF frame, so in; shape-shifting aliens deceive everyone, but the Second Coming fails, George and Lucy reconcile and life settles, read as hopeful at a cost."
+    },
+    {
+      "key": "gun with occasional music|lethem",
+      "title": "Gun, With Occasional Music",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "memory", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Gun, with Occasional Music\"", "url": "https://en.wikipedia.org/wiki/Gun,_with_Occasional_Music" },
+        { "label": "SFE, entry \"Lethem, Jonathan\"", "url": "https://sf-encyclopedia.com/entry/lethem_jonathan" }
+      ],
+      "notes": "Gate 1 doubt with the mystery boundary, kept in because the dystopia (make drugs, karma cards, forbidden questions, evolved animals) shapes the whole case; neither page nor a search gave the ending, so the horizon is kept at 0, and novum -1 rather than -2 since the evolved animals are treated neutrally."
+    },
+    {
+      "key": "factoring humanity|sawyer",
+      "title": "Factoring Humanity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "memory", "weight": 3 },
+        { "code": "empathy", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Sawyer, Robert J\"", "url": "https://sf-encyclopedia.com/entry/sawyer_robert_j" },
+        { "label": "infinity plus, review of Factoring Humanity", "url": "https://infinityplus.co.uk/nonfiction/factor.htm" },
+        { "label": "Robert J. Sawyer, reading group guide for Factoring Humanity (for the ending)", "url": "https://www.sfwriter.com/rgfh.htm" }
+      ],
+      "notes": "No Wikipedia article; decoded alien signals give access to humanity's overmind, which settles a daughter's possibly implanted memories of abuse; the close, Kyle forgiving the therapist and empathy offered as the key human trait, reads as hopeful after a suicide in the family."
+    },
+    {
+      "key": "tower at stony wood|mckillip",
+      "title": "The Tower at Stony Wood",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary-world quest to free a lady imprisoned in a tower in the magical land of Skye",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Tower at Stony Wood\"", "url": "https://en.wikipedia.org/wiki/The_Tower_at_Stony_Wood" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "orphans of chaos|wright",
+      "title": "Orphans of Chaos",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Orphans of Chaos\"", "url": "https://en.wikipedia.org/wiki/Orphans_of_Chaos" },
+        { "label": "NESFA, Elisabeth Carey's review of Orphans of Chaos", "url": "https://data.nesfa.org/reviews/Carey/orphansofchaos.htm" }
+      ],
+      "notes": "Gate 1 doubt with out: the orphans are beings of Greek myth held by Olympian powers, but their gifts run on rival physical paradigms (a four-dimensional perceiver, a molecular materialist beside a warlock), so science fantasy; the volume stops on a foiled escape, a cliffhanger kept at 0."
+    },
+    {
+      "key": "flesh and fire|gilman",
+      "title": "Flesh and Fire",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with wine magic worked by Vinearts",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Flesh and Fire\"", "url": "https://en.wikipedia.org/wiki/Flesh_and_Fire" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "killing moon|jemisin",
+      "title": "The Killing Moon",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with dream magic (narcomancy) serving a goddess",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Killing Moon (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Killing_Moon_(novel)" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "closed and common orbit|chambers",
+      "title": "A Closed and Common Orbit",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "survival", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 2 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Closed and Common Orbit\"", "url": "https://en.wikipedia.org/wiki/A_Closed_and_Common_Orbit" },
+        { "label": "SFE, entry \"Chambers, Becky\"", "url": "https://sf-encyclopedia.com/entry/chambers_becky" }
+      ],
+      "notes": "A ship AI illegally housed in an android body learns to live planetside beside Pepper, whose second thread is her childhood as an enslaved engineered girl; SFE says the AI finds companionship and comes to terms with her new existence, read as hope."
+    },
+    {
+      "key": "song for a new day|pinsker",
+      "title": "A Song for a New Day",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" },
+        { "code": "networks-cyberspace", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Song for a New Day\"", "url": "https://en.wikipedia.org/wiki/A_Song_for_a_New_Day" },
+        { "label": "SFE, entry \"Pinsker, Sarah\"", "url": "https://sf-encyclopedia.com/entry/pinsker_sarah" },
+        { "label": "The Nerd Daily, review of A Song for a New Day", "url": "https://thenerddaily.com/?p=18873" }
+      ],
+      "notes": "After attacks and a worsening pandemic, public gatherings are banned and StageHolo's virtual platform owns live music, while Luce plays illegal shows; the pages do not narrate the ending, so the horizon rests on reviews calling it a tale of hope that celebrates one person raising her voice, and society -1 rather than -2 since the enforced isolation is a soft, consumer dystopia."
+    },
+    {
+      "key": "water outlaws|huang",
+      "title": "The Water Outlaws",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: wuxia retelling of Water Margin with magical god's-teeth stones and spirits",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Water Outlaws\"", "url": "https://en.wikipedia.org/wiki/The_Water_Outlaws" }
+      ],
+      "notes": "Lu Junyi's forced research into artificial god's fangs is a proto-scientific strand, but it works on a magical substance."
+    }
+  ]
+}

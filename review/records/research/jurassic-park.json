@@ -1,0 +1,58 @@
+{
+  "id": "jurassic-park",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Alfred A. Knopf, New York, in late 1990 (Wikipedia gives October 1990; Kirkus, reviewing it in its 15 October 1990 issue, gives a 7 November release), with a jacket designed by Chip Kidd (ISBN 0-394-58816-9). No earlier serial publication was found.",
+  "firstEdition": { "publisher": "Alfred A. Knopf", "place": "New York", "year": 1990 },
+  "authors": [
+    { "id": "michael-crichton", "name": "Michael Crichton", "nameOriginal": null, "born": 1942, "died": 2008, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    {
+      "award": "BILBY Award (Books I Love Best Yearly, Children's Book Council of Australia, Queensland Branch)",
+      "category": "Secondary (listed as Older Readers)",
+      "year": 1996,
+      "result": "winner",
+      "source": { "label": "Wikipedia (en), \"BILBY Award\"", "url": "https://en.wikipedia.org/wiki/BILBY_Award" },
+      "note": "A children's-choice award voted by students. Wikipedia's novel article says 'it was awarded the Secondary BILBY Award' (1996); the BILBY Award article lists it under 'Older Readers Award', 1996, and says a single Secondary category existed before the 1997 readership format. Not covered by sfadb."
+    }
+  ],
+  "synopsis": "In 1989, strange animal attacks in Costa Rica are traced to small dinosaurs. The billionaire John Hammond, whose company InGen has cloned dinosaurs from DNA in the blood of insects preserved in amber, its gaps filled with frog and other DNA, brings the paleontologist Alan Grant, Ellie Sattler, the chaos mathematician Ian Malcolm and the lawyer Donald Gennaro, with his grandchildren Tim and Lex, to preview Jurassic Park on Isla Nublar and reassure his investors. Grant finds that the supposedly all-female animals are breeding, and Malcolm predicts the system's collapse. During a storm the programmer Dennis Nedry shuts down security to smuggle embryos to the rival firm Biosyn and is killed by a Dilophosaurus. The tyrannosaur breaks out; Grant leads the children across the park while the Velociraptors escape and kill the engineer Arnold and the geneticist Wu. Grant and Tim restore power, and a supply ship carrying raptors is turned back. Hammond is killed by Procompsognathus. The survivors find the raptors' nest; Malcolm seems to die of his wounds. The Costa Rican authorities napalm the island and hold the survivors, and Grant learns that unidentified animals are moving through the mainland jungle.",
+  "readings": "The SFE entry says the novel 'effectively argues the risks inherent in uncontrolled Genetic Engineering', research 'done in secret, and in haste, and for profit', though its plot is 'little more than a McGuffin'. Christopher Lehmann-Haupt (New York Times) called it 'a superior specimen of the [Frankenstein] myth', and Kirkus cast Hammond as Dr. Frankenstein and the island ecosystem as his monster; James Miracky likewise traces creators who make what they do not understand and are ruined by it. Pedro Gallardo-Terrano reads a critique of modern science, with Malcolm, the chaos theorist, as Hammond's conscience; Lincoln Geraghty notes the move of research from universities to private labs and Cold War atomic fears transferred to genetics. Sean Guynes calls it Crichton's 'smartest novel' for its scientific ethics. The stance is cautionary and alarmed: not against science itself, but against commercial biotechnology that outruns understanding and control.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Crichton, Michael\"", "url": "https://sf-encyclopedia.com/entry/crichton_michael" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dinosaurs\"", "url": "https://sf-encyclopedia.com/entry/dinosaurs", "note": "Places the novel in the established theme of cloning dinosaurs from ancient DNA (Robinson 1951, Zelazny 1979, Martin 1986, Carnosaur 1984)." },
+    { "label": "Wikipedia (en), \"Jurassic Park (novel)\"", "url": "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)", "note": "Plot, development, themes citing Gallardo-Terrano (2008), Miracky (2008) and Geraghty (2018); reception citing Lehmann-Haupt, Lyons, Ferguson (1990) and Guynes (2022)." },
+    { "label": "Kirkus Reviews, \"Jurassic Park\" (15 October 1990)", "url": "https://www.kirkusreviews.com/book-reviews/michael-crichton/jurassic-park/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Jurassic_Park_(book_cover).jpg",
+    "edition": "Alfred A. Knopf, New York, 1990 (jacket design by Chip Kidd)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use, 266 x 374 px). The infobox of the novel's article captions it 'First edition cover'; the file page itself gives no edition, source or artist. SFE and Wikipedia credit Chip Kidd with the first-edition jacket (T. rex skeleton after a 1917 Osborn diagram). No cover on Wikimedia Commons (a Commons search returned only maps of Isla Nublar)."
+  },
+  "relationLeads": [
+    {
+      "work": "The Lost World (Michael Crichton, 1995)",
+      "corpusId": "the-lost-world-crichton",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Lost World is a 1995 science fiction action novel written by Michael Crichton, and the sequel to his 1990 novel Jurassic Park.",
+      "source": { "label": "Wikipedia (en), \"The Lost World (Crichton novel)\"", "url": "https://en.wikipedia.org/wiki/The_Lost_World_(Crichton_novel)", "note": "SFE's Crichton entry also calls it an 'inferior sequel'. The corpus index lists it as excluded (jurassic-park-series #2)." }
+    },
+    {
+      "work": "Frankenstein; or, The Modern Prometheus (Mary Shelley, 1818)",
+      "corpusId": "frankenstein",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Here, Dr. Frankenstein is aging billionaire John Hammond, whose monster is a manmade ecosystem based on a Costa Rican island.",
+      "source": { "label": "Kirkus Reviews, \"Jurassic Park\" (15 October 1990)", "url": "https://www.kirkusreviews.com/book-reviews/michael-crichton/jurassic-park/", "note": "Weak: the sources read the novel as a version of the Frankenstein story but none says Crichton drew on Shelley. Lehmann-Haupt (NYT) calls it 'a superior specimen of the [Frankenstein] myth'; Wikipedia (citing Miracky) says 'The plot of Crichton's novel has similarities to Mary Shelley's 1818 novel Frankenstein'. The reviewer may drop it as a likeness." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title, format and publisher agree in SFE (Knopf, New York, 1990) and Wikipedia; the month is uncertain (Wikipedia October 1990, Kirkus release date 7 November 1990). Awards left out: sfadb lists 9th place in the 1991 Locus poll (SF novel), below the places-1-to-5 rule, and a 1994 Bram Stoker nomination in 'other media' credited to Crichton with David Koepp, which is for the 1993 film screenplay, not the novel. Resemblances not recorded as leads because no source states a relation: Katharine Metcalf Roof's 'A Million Years After' (Weird Tales, 1930), noted by Dale Speirs; Harry Adam Knight's Carnosaur (1984), a Wikipedia 'See also' and an earlier case in SFE's Dinosaurs entry; Crichton's film Westworld (1973), whose likeness first made him avoid the park idea; SFE's comparison with Robert Wells's The Parasaurians (1969). The first Brazilian edition was titled O Parque dos Dinossauros (Best Seller, 1991); the corpus pt title Jurassic Park is the Aleph edition (2015). SFE rate-limited the second visit; its facts here come from the first."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-states-and-empires-of-the-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written around 1650 and published posthumously in Paris by Charles de Sercy in 1657, two years after the author's death, as Histoire comique, par Monsieur de Cyrano Bergerac, contenant les estats et empires de la lune, edited and censored by his friend Henri Le Bret to tone down its heretical elements. The uncensored text, from the manuscripts, was printed as L'Autre Monde ou les États et Empires de la Lune in Leo Jordan's 1910 edition.",
+  "firstEdition": { "publisher": "Charles de Sercy", "place": "Paris", "year": 1657 },
+  "authors": [
+    { "id": "cyrano-de-bergerac", "name": "Cyrano de Bergerac", "nameOriginal": null, "born": 1619, "died": 1655, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Convinced that the Moon is a world and the Earth its moon, the narrator straps bottles of dew to his body and rises, but falls back in New France, where he argues heliocentrism and plural worlds with the governor. A machine fitted with rockets by soldiers for St John's Day carries him into space. He lands in the Earthly Paradise, meets Enoch and Elijah and is expelled for irreligion. Among the four-legged Selenites he is taken for an animal, shown as a curiosity and paired with Domingo Gonsales, the hero of Godwin's The Man in the Moone, and guided by the daemon of Socrates. He sees cities on wheels, verse used as money, talking books and people who feed on smoke. Tried for teaching that the Earth is a world, he must recant in public. Philosophers then discuss atoms, the eternity of the world and procreation, and his host denies the soul's immortality, miracles and God. In the manuscript text a hairy black giant, taken for the devil, carries the blasphemer off through the chimney; the narrator clings on and is dropped in Italy, where dogs bark at the Moon's smell on him, and he sails home to France.",
+  "readings": "The SFE (John Clute and Brian Stableford) reads the book as proto-sf satire: its lunar societies mock the Bible, utopian cities and human self-importance, and its cosmology, a bridge between Giordano Bruno and later writers, is non-supernatural; its heretical and atheistic elements were softened by the cleric Henri Le Bret for publication. Madeleine Alcover, cited by French Wikipedia, treats it as an autofiction in which Cyrano speaks in his own person, and it is also read as a satire of its age and an initiatory tale. Arthur C. Clarke credited it with the first description of rocket-powered spaceflight. Its attitude is enthusiastic about the new Copernican science and the plurality of worlds, and mocking towards dogma, the immortality of the soul and the belief that the universe was made for man.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Cyrano de Bergerac\"", "url": "https://sf-encyclopedia.com/entry/cyrano_de_bergerac" },
+    { "label": "Wikipédia (fr), \"Histoire comique des États et Empires de la Lune\"", "url": "https://fr.wikipedia.org/wiki/Histoire_comique_des_%C3%89tats_et_Empires_de_la_Lune" },
+    { "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"", "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon" },
+    { "label": "Wikisource (fr), \"L'Autre monde ou les états et empires de la Lune\"", "url": "https://fr.wikisource.org/wiki/L%E2%80%99Autre_monde_ou_les_%C3%A9tats_et_empires_de_la_Lune", "note": "Text read for the ending, which differs between the manuscript and the 1657 edition." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Cyrano_de_bergerac,_storia_comica,_per_charles_de_sercy,_parigi_1657.jpg",
+    "edition": "Charles de Sercy, Paris, 1657",
+    "isFirstEdition": true,
+    "notes": "Photograph by Francesco Bini (Sailko), 2024, of the 1657 Sercy edition held by the Bibliothèque nationale de France; CC BY-SA 4.0, credit required. The file description only says 'Books in the Bibliothèque nationale de France': the file name reads like a title-page transcription, but which page is shown must be checked by eye. Alternatives in the Commons category 'Histoire comique des États et Empires de la Lune': the preface and dedicatory epistle pages, and the frontispiece of the 1709 Amsterdam edition (File:Cyrano_Mond.jpg), which is not the first edition."
+  },
+  "relationLeads": [
+    {
+      "work": "The Man in the Moone (Francis Godwin, 1638)",
+      "corpusId": "the-man-in-the-moone",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Il en emprunte l'idée à l'œuvre de Francis Godwin The Man in the Moon, publié en 1638 et traduit en français en 1648.",
+      "source": { "label": "Wikipédia (fr), \"Histoire comique des États et Empires de la Lune\"", "url": "https://fr.wikipedia.org/wiki/Histoire_comique_des_%C3%89tats_et_Empires_de_la_Lune" }
+    },
+    {
+      "work": "A True Story (Lucian of Samosata, 160)",
+      "corpusId": "a-true-story",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Inspired by Lucian's proto-science fiction work True History or True Story",
+      "source": { "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"", "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon" }
+    },
+    {
+      "work": "Gulliver's Travels (Jonathan Swift, 1726)",
+      "corpusId": "gullivers-travels",
+      "type": "influence",
+      "direction": "later",
+      "quote": "went on to influence many other works seen as early science fiction, [including] Jonathan Swift's novel Gulliver's Travels",
+      "source": { "label": "Wikipedia (en), \"Comical History of the States and Empires of the Moon\"", "url": "https://en.wikipedia.org/wiki/Comical_History_of_the_States_and_Empires_of_the_Moon", "note": "The SFE also says his proto-sf was 'deeply influential, specifically inspiring aspects of the work of Jonathan Swift and Voltaire', without naming the works; Voltaire's is not recorded as a lead for that reason (Micromégas, corpus id micromegas, is the obvious candidate but no source read names it)." }
+    },
+    {
+      "work": "Les États et Empires du Soleil (Cyrano de Bergerac, 1662)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Histoire comique des États et Empires du Soleil [...] fait suite à cet ouvrage.",
+      "source": { "label": "Wikipédia (fr), \"Histoire comique des États et Empires de la Lune\"", "url": "https://fr.wikipedia.org/wiki/Histoire_comique_des_%C3%89tats_et_Empires_de_la_Lune", "note": "SFE dates the Sun part to Les Nouvelles Œuvres, Charles de Sercy, Paris, 1662." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in SFE and both Wikipedias (1657, posthumous; French title L'Autre monde ou les états et empires de la Lune; English Wikipedia title The Other World: Comical History of the States and Empires of the Moon). The exact wording of the 1657 title page was not seen in a scan; SFE gives it as 'Histoire comique... Contenant les Estats et Empires de la Lune', consistent with the corpus. The ending differs between versions: the 1657 edition has the demon of Socrates return the narrator to Italy and ends with him asking Le Bret to publish his memoirs; the manuscript text, used in modern editions, has the devil's abduction of the blasphemous host. No awards existed for a work of this period."
+}

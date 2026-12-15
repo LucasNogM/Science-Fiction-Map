@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Science Fiction Map · Direction 1 · Bias cut</title>
+<!--
+  Direction 1 · Bias cut. Web style 14 (Angled Fluid Gradient), made true to this content.
+  Form: the eras are cut on the bias, because an era ends gradually (each border still crosses its
+  exact year, notched on the axis); the fluid multicolour band is not decoration but the theme river
+  itself, the shares of the seven novum groups scaled to 100%. It runs as the blade under the
+  masthead, as the floor of the timeline and as the hero of the river view. A rational grid of lanes,
+  windows and labels sits over it.
+  Colour: seven process inks of pulp covers and colour-coded paperback series, one per novum group,
+  chroma held at ink level (oklch 0.06 to 0.17); the interface itself is ink on paper, so colour
+  always means data.
+  Type: Sitka (Banner for display, Text for reading) as the literary voice; Bahnschrift, a DIN, as the
+  rational grid of labels, numbers and controls.
+-->
+<style>
+:root{--paper:oklch(0.985 0.004 95);--paper2:oklch(0.952 0.009 88);--sheet:oklch(0.993 0.003 95);--ink:oklch(0.21 0.02 265);--ink2:oklch(0.43 0.02 265);--rule:oklch(0.85 0.01 265);--mast:oklch(0.2 0.025 265);--mast2:oklch(0.3 0.025 265);--mtext:oklch(0.96 0.006 95);--mdim:oklch(0.8 0.015 265);
+--fu:Bahnschrift,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;--fs:"Sitka Text",Sitka,Cambria,Georgia,serif;--fb:"Sitka Banner","Sitka Heading",Sitka,Cambria,Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper);color:var(--ink);font-synthesis:none;-webkit-text-size-adjust:100%}
+html.desk,html.desk body{height:100%;overflow:hidden}
+html.ph{overflow-y:scroll}
+body{font:15px/1.4 var(--fu);overflow-x:hidden;position:relative;min-height:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block;overflow:hidden}
+svg text{font-family:var(--fu)}
+/* masthead: ink band cut on the bias, the river as its blade */
+#mast{position:relative;z-index:6;height:116px;padding:0 40px;background:var(--mast);color:var(--mtext);clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),0 100%)}
+.m1{display:flex;align-items:center;gap:20px;height:58px}
+.brand{font:600 28px/1 var(--fb);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand-sub{font-size:13.5px;color:var(--mdim);white-space:nowrap;padding-top:5px}
+.m-right{margin-left:auto;display:flex;align-items:center;gap:16px}
+.search{display:flex;align-items:center;height:34px;width:320px;padding:0 18px;background:var(--mast2);clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+.search input{all:unset;width:100%;font:14px var(--fu);color:var(--mtext)}
+.search input::placeholder{color:var(--mdim);opacity:1}
+.tog{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mdim);white-space:nowrap}
+.tog b{font-weight:600;color:var(--mtext)}
+.tgl{width:30px;height:16px;background:var(--mast2);position:relative;clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
+.tgl i{position:absolute;left:6px;top:4px;width:9px;height:8px;background:var(--mdim)}
+.lang{display:flex;gap:2px}
+.lang a{display:block;padding:6px 11px;font:600 13px var(--fu);text-decoration:none;color:var(--mdim);clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.lang a.on{background:var(--mtext);color:var(--mast)}
+.menu{display:flex;gap:2px;margin-left:-11px}
+.menu a{padding:7px 11px 9px;font-size:15px;text-decoration:none;color:var(--mdim);white-space:nowrap}
+.menu a.on{color:var(--mtext);font-weight:600;box-shadow:inset 0 -3px 0 var(--mtext)}
+.blade{position:absolute;left:0;top:0;pointer-events:none}
+/* filter bar */
+.fbar{position:absolute;left:0;top:122px;height:40px;display:flex;align-items:center;gap:8px;padding:0 40px;white-space:nowrap;overflow:hidden}
+.fl{font:600 12px var(--fu);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-right:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 14px;background:var(--paper2);font-size:13.5px;line-height:1;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);white-space:nowrap}
+.chip.on{background:var(--ink);color:var(--paper)}
+.chip .k{color:var(--ink2)}
+.chip b{font-weight:600}
+.chip.unc{background:none;outline:1.5px dashed var(--ink2);outline-offset:-3px}
+.seg{display:inline-flex;align-items:center;gap:2px;margin-left:6px}
+.seg .k{margin-right:6px;color:var(--ink2);font-size:13.5px}
+.count{margin-left:auto;font-size:15px;color:var(--ink2)}
+.count b{font:600 22px var(--fu);color:var(--ink);font-variant-numeric:tabular-nums;margin-right:3px}
+#stage{position:absolute;left:0;top:168px}
+/* svg vocabulary */
+.cut{stroke:var(--ink);stroke-opacity:.22;stroke-width:1}
+.lane-r{stroke:var(--rule);stroke-width:1}
+.era-l{font:600 12.5px var(--fu);fill:var(--ink)}
+.lane-l{font:600 14px var(--fu);fill:var(--ink)}
+.lane-l.n{font-size:13px}
+.lane-n{font:12px var(--fu);fill:var(--ink2)}
+.lg-t{font:12px var(--fu);fill:var(--ink)}
+.axis{stroke:var(--ink);stroke-width:1}
+.ax-t{font:12px var(--fu);fill:var(--ink2);font-variant-numeric:tabular-nums}
+.brk{stroke:var(--ink);stroke-width:1.2;fill:none}
+.notch{stroke:var(--ink);stroke-width:1.8}
+.ev-d{fill:var(--ink)}
+.ev-l{stroke:var(--ink2);stroke-width:.8}
+.ev-h{stroke:var(--ink2);stroke-width:.8;stroke-dasharray:1 3}
+.ev-t{font:12px var(--fu);fill:var(--ink2)}
+.cutp{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:1 3;stroke-linecap:round}
+.arc-h{fill:none;stroke:var(--paper);stroke-width:3;stroke-opacity:.75}
+.arc{fill:none;stroke:var(--ink)}
+.arc.contested{stroke-dasharray:6 3}.arc.inferred{stroke-dasharray:1 3;stroke-linecap:round}
+.ring{fill:none;stroke:var(--ink);stroke-width:1.3}
+.ring-h{fill:none;stroke:var(--paper);stroke-width:5}
+.ring.sel{stroke-width:2.2}
+.halo{paint-order:stroke;stroke:var(--paper);stroke-width:3.5px;stroke-linejoin:round}
+.sel-t{font:600 19px var(--fb);fill:var(--ink)}
+.sel-t.n{font-size:16px}.sel-t.p{font-size:15px}
+.sel-s{font:12.5px var(--fu);fill:var(--ink2)}
+.rel-t{font:600 12.5px var(--fu);fill:var(--ink)}
+.rel-ty{font-weight:400;fill:var(--ink2)}
+.ldr{stroke:var(--ink);stroke-width:.8}
+.sp-l{font:600 12.5px var(--fu)}
+.rl{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.rl.dash{stroke-dasharray:4 3}
+.base{stroke:var(--rule)}
+.grid{stroke:var(--rule);stroke-dasharray:2 3}
+.rv-v{font:600 15px var(--fu);fill:var(--ink);font-variant-numeric:tabular-nums}
+.rv-v.c{font-size:13px;font-weight:400}
+.rv-ci{font:12px var(--fu);fill:var(--ink2);font-variant-numeric:tabular-nums}
+.code-l{font:12.5px var(--fu);fill:var(--ink)}
+.colh{font:600 12px var(--fu);font-stretch:87.5%;fill:var(--ink)}
+.ch-y{font:600 12px var(--fu);fill:var(--mdim)}
+.ch-n{font:600 13px var(--fu);fill:var(--mtext)}
+/* river side */
+.rv-side{position:absolute;left:40px;top:178px;width:392px}
+.kick{font:600 12px var(--fu);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.rv-h{font:600 54px/1 var(--fb);letter-spacing:-.015em;margin:8px 0 14px}
+.lead{font:17px/1.5 var(--fs);text-wrap:pretty;margin-bottom:10px}
+.call{display:flex;align-items:baseline;gap:12px;margin:20px 0 4px}
+.call .big{font:600 56px/1 var(--fb);letter-spacing:-.02em}
+.call .arr{font:28px var(--fu);color:var(--ink2)}
+.cap{font-size:13.5px;color:var(--ink2);margin-bottom:20px;text-wrap:pretty}
+.lg{list-style:none;margin:8px 0 16px}
+.lg li{display:flex;align-items:center;gap:10px;font-size:14px;margin-bottom:8px}
+.lg svg{flex:none}
+.note{font-size:13.5px;color:var(--ink2);margin-bottom:14px;text-wrap:pretty}
+.rv-stage{position:absolute}
+/* work panel: a sheet whose left edge is cut on the same bias as the eras */
+.panel{position:absolute;right:0;top:100px;bottom:0;z-index:4;filter:drop-shadow(-12px 0 22px oklch(0.2 0.02 265 / .18))}
+.sheet{position:absolute;inset:0;overflow-y:auto;background:var(--sheet);clip-path:polygon(74px 0,100% 0,100% 100%,0 100%);padding:24px 40px 64px 102px;scrollbar-width:thin}
+.spine{position:absolute;left:0;top:0;pointer-events:none}
+.panel::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:linear-gradient(oklch(0.993 0.003 95 / 0),var(--sheet));pointer-events:none}
+.pg{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);column-gap:36px;align-items:start}
+.phd{grid-column:2/4;grid-row:1;padding-bottom:16px}
+.pside{grid-column:1;grid-row:1/3}
+.pa{grid-column:2;grid-row:2}.pb{grid-column:3;grid-row:2}
+.ph-k{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav{display:flex;gap:6px}
+.nav button,.nav a{font-size:13.5px;padding:5px 13px;background:var(--paper2);text-decoration:none;white-space:nowrap;clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.wt{font:600 60px/1 var(--fb);letter-spacing:-.018em;margin:6px 0;text-wrap:balance}
+.alt{font:italic 16px/1.3 var(--fs);color:var(--ink2)}
+.byrow{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:8px}
+.by{font-size:17px}.by b{font-weight:600}
+.chips{display:flex;gap:4px;flex-wrap:wrap}
+.tens{display:grid;grid-template-columns:auto auto minmax(0,1fr);column-gap:18px;align-items:baseline;margin-top:14px;padding-top:12px;border-top:1px solid var(--rule)}
+.poles{font:600 19px/1.2 var(--fb);white-space:nowrap}
+.poles span{font-family:var(--fu);font-weight:400;color:var(--ink2);margin:0 7px}
+.sec{margin-bottom:18px}
+.sh{display:flex;align-items:center;gap:10px;font:600 12.5px var(--fu);letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);margin-bottom:7px;list-style:none;cursor:pointer}
+.sh::-webkit-details-marker{display:none}
+.sh::after{content:"";flex:1;height:1px;background:var(--rule)}
+.tx{font:15.5px/1.46 var(--fs);text-wrap:pretty}
+.tx.sm{font-size:15px;line-height:1.42}
+.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sub{font:600 13px var(--fu);margin:12px 0 6px}
+.untr{font:600 12px var(--fu);text-decoration:none;border:1px solid var(--ink2);padding:0 3px;color:var(--ink2)}
+.nv{margin-bottom:12px}
+.nvh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.nvh b{font:600 16px var(--fu)}
+.sq{width:15px;height:10px;display:inline-block;clip-path:polygon(3px 0,100% 0,calc(100% - 3px) 100%,0 100%)}
+.mode{font-size:12.5px;padding:3px 10px;background:var(--paper2);clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
+.gname{font-size:12.5px;color:var(--ink2)}
+.q{margin-bottom:9px}
+.qh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.qh b{font:600 15px var(--fu)}
+.qw{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink2)}
+.pips{display:inline-flex;gap:3px}
+.pips i{width:12px;height:8px;background:var(--rule);clip-path:polygon(3px 0,100% 0,calc(100% - 3px) 100%,0 100%)}
+.pips i.on{background:var(--ink)}
+.st{margin-bottom:12px}
+.sth{display:flex;align-items:baseline;gap:8px}
+.sth b{font:600 15px var(--fu)}
+.sth span{font-size:13px;color:var(--ink2)}
+.sth em{margin-left:auto;font:600 16px var(--fu);font-style:normal;font-variant-numeric:tabular-nums}
+.scale{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;height:16px;margin:5px 0 3px}
+.scale i{background:var(--paper2);clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.scale i.on{background:var(--ink)}
+.poles2{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink2)}
+.st.spoil .scale::after{content:"";position:absolute;inset:-2px;background:repeating-linear-gradient(-55deg,var(--ink2) 0 1px,var(--paper2) 1px 6px)}
+.reveal{font:600 12.5px var(--fu);padding:3px 12px;background:var(--ink);color:var(--paper);clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
+.scale .reveal{position:absolute;right:0;top:50%;transform:translateY(-50%);z-index:1}
+.rv,em.rv{display:none}
+.revealed .rv,.spoilers .rv{display:block}
+.revealed em.rv,.spoilers em.rv{display:inline}
+.revealed .qv,.spoilers .qv,.revealed .reveal,.spoilers .reveal,.revealed .cover-h,.spoilers .cover-h,.revealed .scale::after,.spoilers .scale::after{display:none}
+.revealed .hv,.spoilers .hv{background:var(--ink)}
+.spoil-note{margin-top:6px}
+.cover-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 8px 7px 12px;background:repeating-linear-gradient(-55deg,var(--paper2) 0 6px,oklch(0.9 0.012 88) 6px 7px);font-size:13.5px}
+.rel{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;margin-bottom:12px}
+.rel img{width:46px;height:68px;object-fit:cover;display:block}
+.phc{display:flex;align-items:center;justify-content:center;width:46px;height:68px;text-align:center;padding:3px;font:600 12px/1.05 var(--fb);overflow:hidden;overflow-wrap:anywhere;background:var(--paper2);border:1px solid var(--rule)}
+.rt{font:600 16px/1.2 var(--fb)}
+.rm{font-size:13px;color:var(--ink2);margin:1px 0 3px}
+.rk{display:flex;align-items:center;gap:8px;font-size:12.5px;margin-bottom:3px}
+.ty{font-weight:600}
+.evd{color:var(--ink2);border-bottom:1.5px solid var(--ink2)}
+.evd.contested{border-bottom-style:dashed}.evd.inferred{border-bottom-style:dotted}
+.cov img{display:block;width:200px;height:auto;box-shadow:0 1px 0 var(--rule),0 10px 24px oklch(0.2 0.02 265 / .16)}
+.cov figcaption{font-size:12.5px;color:var(--ink2);margin-top:8px;line-height:1.35}
+.aw{font-size:13px;margin:10px 0 0;line-height:1.35}
+.pside .sec{margin-top:16px}
+.rank{display:flex;align-items:baseline;gap:6px}
+.rank .big{font:600 44px/1 var(--fb)}
+.rank span{font-size:14px;color:var(--ink2)}
+.nrt{display:inline-block;font:600 12.5px var(--fu);padding:2px 8px;border:1.5px dashed var(--ink);margin:6px 0 4px}
+.lbl{font-size:13px;color:var(--ink2);line-height:1.35}
+.lt{font:600 18px var(--fb)}
+.lin{list-style:none;margin-top:8px;position:relative}
+.lin::before{content:"";position:absolute;left:4px;top:6px;bottom:8px;width:1px;background:var(--ink2)}
+.lin li{position:relative;display:grid;grid-template-columns:40px 1fr;padding-left:16px;font-size:13.5px;line-height:1.25;margin-bottom:6px}
+.lin li::before{content:"";position:absolute;left:1px;top:4px;width:7px;height:7px;background:var(--sheet);border:1.5px solid var(--ink2);border-radius:50%}
+.lin li.cur{font-weight:600}
+.lin li.cur::before{left:-1px;top:2px;width:11px;height:11px;background:var(--ink);border-color:var(--ink)}
+.lin .y{color:var(--ink2);font-variant-numeric:tabular-nums}
+/* phone */
+html.ph #mast{height:104px;padding:0 12px;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),0 100%)}
+html.ph .m1{height:50px;gap:10px}
+html.ph .brand{font-size:19px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+html.ph .m2{display:flex;align-items:center;gap:8px;height:36px}
+html.ph .search{flex:1;min-width:0;width:auto;height:30px;padding:0 14px}
+.mbtn,.fbtn{height:30px;padding:0 13px;font:600 13.5px var(--fu);background:var(--mast2);color:var(--mtext);white-space:nowrap;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.ph-sel{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;padding:14px 16px 8px}
+.ph-sel img{grid-row:1/5;width:52px;height:auto;display:block}
+.ph-sel .t{font:600 25px/1.1 var(--fb);text-decoration:none}
+.ph-sel .b,.ph-sel .r{font-size:14px;color:var(--ink2)}
+.ph-leg{display:flex;flex-wrap:wrap;gap:4px 14px;padding:6px 16px 4px;font-size:12.5px}
+.ph-leg span{display:inline-flex;align-items:center;gap:5px}
+.ph-note{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:4px 16px 10px;font-size:13px;color:var(--ink2)}
+html.ph .rv-side{position:static;width:auto;padding:16px 16px 6px}
+html.ph .rv-h{font-size:38px}
+html.ph .lead{font-size:15.5px}
+html.ph .call .big{font-size:42px}
+.rv-foot{padding:10px 16px 34px}
+.psheet{background:var(--sheet);min-height:100vh}
+.pbar{display:flex;align-items:center;justify-content:space-between;gap:10px;height:54px;padding:0 14px 6px;background:var(--mast);color:var(--mtext);clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),0 100%)}
+.pbar .back{font-weight:600;text-decoration:none;font-size:14.5px}
+.pbar .nav button{background:var(--mast2);color:var(--mtext);font-size:16px;padding:3px 14px}
+.pblade{display:block;margin-top:-7px}
+.pbody{padding:14px 16px 40px}
+html.ph .pg{display:flex;flex-direction:column}
+html.ph .phd{order:1}html.ph .pa{order:2}html.ph .pb{order:3}html.ph .pside{order:4}
+html.ph .phd-top{display:flex;gap:14px;align-items:flex-start}
+html.ph .phd-t{min-width:0}
+html.ph .cov img{width:112px}
+html.ph .cov figcaption{font-size:12px;width:112px}
+html.ph .wt{font-size:31px;margin:4px 0}
+html.ph .by{font-size:15px}
+html.ph .tens{display:block}
+html.ph .poles{display:block;margin:3px 0 4px}
+html.ph .tx{font-size:15px}
+html.ph .sh::before{content:"\25BE";font-size:13px;letter-spacing:0}
+html.ph details:not([open]) .sh::before{content:"\25B8"}
+</style>
+</head>
+<body>
+<script src="mockup-data.js"></script>
+<script>
+(function () {
+'use strict';
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+try {
+const D = window.FC_MOCK;
+const P = new URLSearchParams(location.search);
+const VIEW = ['timeline', 'work', 'river'].indexOf(P.get('view')) >= 0 ? P.get('view') : 'timeline';
+const L = P.get('lang') === 'pt' ? 'pt' : 'en';
+const PH = window.innerWidth < 760;
+const root = document.documentElement;
+root.lang = L === 'pt' ? 'pt-BR' : 'en';
+root.classList.add(PH ? 'ph' : 'desk');
+const W = Math.min(window.innerWidth, root.clientWidth || window.innerWidth), H = window.innerHeight;
+
+/* colour: one pulp/paperback ink per novum group [L, C, h]; the interface stays ink on paper */
+const INK = 'oklch(0.21 0.02 265)', INK2 = 'oklch(0.43 0.02 265)', PAPER = 'oklch(0.985 0.004 95)', PAPER2 = 'oklch(0.952 0.009 88)';
+const GC = {'minds-machines': [.52, .1, 215], 'life-body': [.64, .13, 145], 'space-contact': [.44, .13, 265], 'time-reality': [.8, .14, 86], 'social-orders': [.5, .17, 22], 'catastrophe': [.69, .15, 52], 'other-novum': [.52, .06, 320]};
+const col = (g, a = 1) => { const c = GC[g] || [.6, 0, 0]; return `oklch(${c[0]} ${c[1]} ${c[2]}${a < 1 ? ' / ' + a : ''})`; };
+const deep = g => { const c = GC[g] || [.6, 0, 0]; return `oklch(${Math.min(c[0] - .1, .56).toFixed(2)} ${c[1]} ${c[2]})`; };
+const onCol = g => (GC[g] || [0])[0] >= .6 ? INK : '#fff';
+const LEAN = .075; /* the bias: horizontal drift per pixel of height */
+
+/* data */
+const WK = D.works.map(a => { const o = {}; D.workColumns.forEach((k, i) => { o[k] = a[i]; }); return o; });
+const NG = D.groups.filter(g => g.family === 'novum');
+const LV = {core: 0, relevant: 1, context: 2};
+const F = D.featured, RW = D.river.windows, NW = RW.length;
+let lastFull = 0; RW.forEach((w, i) => { if (!w[3]) lastFull = i; });
+const firstCut = RW.findIndex(w => w[3]);
+const cen = i => (RW[i][0] + RW[i][1]) / 2, C0 = cen(0), CN = cen(NW - 1);
+const CUTY = firstCut > 0 ? (cen(firstCut - 1) + cen(firstCut)) / 2 : null;
+const minY = Math.min(...WK.map(k => k.year)), maxY = Math.max(...WK.map(k => k.year));
+const PRI = ['origin-of-species', 'first-world-war', 'atomic-bombings-hiroshima-nagasaki', 'first-artificial-satellite', 'october-revolution', 'first-moon-landing', 'fall-of-the-berlin-wall', 'world-wide-web', 'snowden-surveillance-disclosures', 'chatgpt-release', 'covid-19-pandemic', 'nazi-seizure-of-power', 'eniac-electronic-computer'];
+const MIX = (() => { const tot = RW.map((_, i) => NG.reduce((a, g) => a + D.river.groups[g.id][i][0], 0)); let cum = RW.map(() => 0); return NG.map(g => { const lo = cum, hi = cum.map((c, i) => c + (tot[i] ? D.river.groups[g.id][i][0] / tot[i] : 1 / NG.length)); cum = hi; return {g: g.id, lo, hi}; }); })();
+
+const S = {
+en: {
+  title: 'Science Fiction Map', sub: (n, a, b) => `${n} works, ${a} to ${b}`,
+  screens: ['Timeline', 'Work', 'Catalog', 'Theme river', 'Stance', 'Lineages', 'Anticipation × reaction', 'Gaps', 'Tropes', 'Traditions', 'Methodology'],
+  search: 'Search titles and authors', searchS: 'Search titles, authors', spoilers: 'Spoilers', hidden: 'hidden', menu: 'Menu',
+  filters: 'Filters', level: 'Level', group: 'Novum group', trad: 'Tradition', years: 'Years', woman: 'Woman author', any: 'any',
+  allM: n => `all ${n}`, allF: n => `all ${n}`, colour: 'Colour by', byG: 'group', byT: 'tradition', data: 'Data',
+  count: (a, b) => `<b>${a}</b> of ${b} works`, countS: (a, b) => `<b>${a}</b> of ${b}`,
+  works: 'works', prov: 'provisional (since 2022)', thin: 'fewer than 10 works', cut: 'cut at the present', arcKey: 'arc: relation, weight = strength',
+  mix: 'Novum mix', mixSub: 'shares scaled to 100%', events: 'Events', since: 'since', precursor: 'precursor',
+  eraNote: 'Era borders lean, since an era ends gradually; the exact years are notched on the axis.',
+  eraNoteS: 'Each era is a chapter with its own scale; its band leans because an era ends gradually.',
+  selected: 'Selected', openW: 'open the work ›', relN: (e, l) => `${e} earlier and ${l} later related works, ringed and joined by arcs.`,
+  short: {'minds-machines': 'Minds', 'life-body': 'Life', 'space-contact': 'Space', 'time-reality': 'Time', 'social-orders': 'Society', 'catastrophe': 'Collapse', 'other-novum': 'Other'},
+  work: 'Work', prev: 'Previous', next: 'Next', close: 'Close', back: 'Timeline',
+  orig: 'Original title', ptT: 'Brazilian title', fmt: {novel: 'Novel', novella: 'Novella', 'short-story': 'Short story', collection: 'Collection'},
+  premise: 'Premise', discussion: 'What it discusses', significance: 'Why it matters',
+  novum: 'Novum', extrap: 'Extrapolation', questions: 'Questions', weight: 'weight', stance: 'Stance',
+  axes: [['society', 'Dystopia–utopia', 'the society shown'], ['novum', 'Alarm–enthusiasm', 'the novum'], ['horizon', 'Fatalism–hope', 'where the ending points']],
+  show: 'Show', spoilEnd: 'spoiler, tells the ending', note: 'Stance note',
+  relations: 'Relations', earlier: 'Earlier', later: 'Later', lineage: 'Lineage', step: (i, n) => `Step ${i} of ${n}`,
+  explore: 'Explore', reson: 'resonance rank', of: 'of', notRobust: 'not robust', nrNote: 'The robustness check does not confirm this rank.',
+  relCounts: (e, l) => `${e} earlier and ${l} later related works`,
+  tension: 'Tension', cover: 'Cover', res: {winner: 'winner', finalist: 'finalist', nominee: 'nominee'},
+  type: {influence: 'influence', response: 'response', homage: 'homage', continuation: 'continuation', subversion: 'subversion', rewriting: 'rewriting'},
+  ev: {documented: 'documented', contested: 'contested', inferred: 'inferred'},
+  mode: {originates: 'originates', develops: 'develops', conventional: 'conventional', subverts: 'subverts', satirizes: 'satirizes'},
+  river: 'Theme river', rkick: (n, a, b) => `${n} windows · ${a}–${b}`,
+  riverLead: 'How widespread each kind of idea is. For each 20-year window, advancing 5 years at a time, the share of works that carry a novum of the group, with its 95% interval.',
+  mixT: 'The mix', mixT2: 'scaled to 100%',
+  mixLead: n => `At the top, the same shares stacked and scaled to 100%: the mix of ideas at each moment. Below, each group on its own line, with Minds and machines opened into its ${n} codes.`,
+  callCap: (g, a, b) => `${g}: share of works in ${a} and in ${b}`, ci: '95% intervals',
+  reading: 'Reading the marks', lgInt: '95% interval around the share', lgThin: 'fewer than 10 works in the window', lgCut: y => `window cut at the present (ends in ${y})`, lgCodes: 'codes show the share only', lgRight: 'right column: the share in the last full window',
+  whole: n => `Shares are computed over the whole corpus of ${n} works; a filter narrows only the lists of works behind each band.`,
+  opened: n => `opened into ${n} codes`
+},
+pt: {
+  title: 'Mapa da Ficção Científica', sub: (n, a, b) => `${n} obras, de ${a} a ${b}`,
+  screens: ['Linha do tempo', 'Obra', 'Catálogo', 'Rio de temas', 'Posição', 'Linhagens', 'Antecipação × reação', 'Lacunas', 'Tropos', 'Tradições', 'Metodologia'],
+  search: 'Buscar títulos e autores', searchS: 'Buscar títulos, autores', spoilers: 'Spoilers', hidden: 'ocultos', menu: 'Menu',
+  filters: 'Filtros', level: 'Nível', group: 'Grupo de novum', trad: 'Tradição', years: 'Anos', woman: 'Autora mulher', any: 'qualquer',
+  allM: n => `todos (${n})`, allF: n => `todas (${n})`, colour: 'Cor por', byG: 'grupo', byT: 'tradição', data: 'Dados',
+  count: (a, b) => `<b>${a}</b> de ${b} obras`, countS: (a, b) => `<b>${a}</b> de ${b}`,
+  works: 'obras', prov: 'provisória (desde 2022)', thin: 'menos de 10 obras', cut: 'cortada no presente', arcKey: 'arco: relação, espessura = força',
+  mix: 'Mistura de novum', mixSub: 'parcelas escaladas a 100%', events: 'Eventos', since: 'desde', precursor: 'precursora',
+  eraNote: 'As fronteiras das eras se inclinam, pois uma era termina aos poucos; os anos exatos estão marcados no eixo.',
+  eraNoteS: 'Cada era é um capítulo com escala própria; a faixa se inclina porque uma era termina aos poucos.',
+  selected: 'Selecionada', openW: 'abrir a obra ›', relN: (e, l) => `${e} obras relacionadas anteriores e ${l} posteriores, com anel e ligadas por arcos.`,
+  short: {'minds-machines': 'Mentes', 'life-body': 'Vida', 'space-contact': 'Espaço', 'time-reality': 'Tempo', 'social-orders': 'Ordens', 'catastrophe': 'Colapso', 'other-novum': 'Outros'},
+  work: 'Obra', prev: 'Anterior', next: 'Próxima', close: 'Fechar', back: 'Linha do tempo',
+  orig: 'Título original', ptT: 'Título no Brasil', fmt: {novel: 'Romance', novella: 'Novela', 'short-story': 'Conto', collection: 'Coletânea'},
+  premise: 'Premissa', discussion: 'O que discute', significance: 'Por que importa',
+  novum: 'Novum', extrap: 'Extrapolação', questions: 'Questões', weight: 'peso', stance: 'Posição',
+  axes: [['society', 'Distopia–utopia', 'a sociedade mostrada'], ['novum', 'Alarme–entusiasmo', 'o novum'], ['horizon', 'Fatalismo–esperança', 'para onde aponta o final']],
+  show: 'Mostrar', spoilEnd: 'spoiler, conta o final', note: 'Nota da posição',
+  relations: 'Relações', earlier: 'Anteriores', later: 'Posteriores', lineage: 'Linhagem', step: (i, n) => `Passo ${i} de ${n}`,
+  explore: 'Explorar', reson: 'posição em ressonância', of: 'de', notRobust: 'não robusta', nrNote: 'A verificação de robustez não confirma esta posição.',
+  relCounts: (e, l) => `${e} obras relacionadas anteriores e ${l} posteriores`,
+  tension: 'Tensão', cover: 'Capa', res: {winner: 'vencedor', finalist: 'finalista', nominee: 'indicado'},
+  type: {influence: 'influência', response: 'resposta', homage: 'homenagem', continuation: 'continuação', subversion: 'subversão', rewriting: 'reescrita'},
+  ev: {documented: 'documentada', contested: 'contestada', inferred: 'inferida'},
+  mode: {originates: 'origina', develops: 'desenvolve', conventional: 'convencional', subverts: 'subverte', satirizes: 'satiriza'},
+  river: 'Rio de temas', rkick: (n, a, b) => `${n} janelas · ${a}–${b}`,
+  riverLead: 'Quão difundido está cada tipo de ideia. Em cada janela de 20 anos, avançando de 5 em 5 anos, a parcela das obras que trazem um novum do grupo, com seu intervalo de 95%.',
+  mixT: 'A mistura', mixT2: 'escalada a 100%',
+  mixLead: n => `No alto, as mesmas parcelas empilhadas e escaladas a 100%: a mistura de ideias em cada momento. Abaixo, cada grupo em sua linha, com Mentes e máquinas aberto em seus ${n} códigos.`,
+  callCap: (g, a, b) => `${g}: parcela das obras em ${a} e em ${b}`, ci: 'intervalos de 95%',
+  reading: 'Como ler as marcas', lgInt: 'intervalo de 95% em torno da parcela', lgThin: 'menos de 10 obras na janela', lgCut: y => `janela cortada no presente (termina em ${y})`, lgCodes: 'os códigos mostram só a parcela', lgRight: 'coluna da direita: a parcela na última janela completa',
+  whole: n => `As parcelas são calculadas sobre o corpus inteiro, de ${n} obras; um filtro restringe só as listas de obras por trás de cada faixa.`,
+  opened: n => `aberto em ${n} códigos`
+}};
+const T = S[L];
+
+/* helpers */
+const r1 = v => Math.round(v * 10) / 10;
+const num = (v, d = 0) => { const s = (+v).toFixed(d); return L === 'pt' ? s.replace('.', ',') : s; };
+const pc = (v, d = 0) => num(v * 100, d) + '%';
+const minus = v => v < 0 ? '−' + Math.abs(v) : v > 0 ? '+' + v : '0';
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const ttl = o => (L === 'pt' && o.titlePt) ? o.titlePt : o.title;
+const tx = o => !o ? '' : o[L] ? esc(o[L]) : esc(o.en) + (L === 'pt' ? ' <abbr class="untr" title="Ainda sem tradução">EN</abbr>' : '');
+const gl = id => { const g = NG.find(x => x.id === id); return g ? (g.label[L] || g.label.en) : id; };
+const cl = c => { const o = D.codes[c]; return o ? (o.label[L] || o.label.en) : c; };
+const trl = t => (D.traditions[t] && (D.traditions[t][L] || D.traditions[t].en)) || t;
+const lvl = v => (D.levels[v] && (D.levels[v][L] || D.levels[v].en)) || v;
+const FU = 'Bahnschrift, "Segoe UI", sans-serif', FB = '"Sitka Banner", Sitka, Cambria, Georgia, serif';
+const ctx = document.createElement('canvas').getContext('2d');
+const tw = (s, f) => { ctx.font = f; return ctx.measureText(s).width; };
+const wrap = (s, max, f) => { const out = []; let cur = ''; String(s).split(/\s+/).forEach(w => { const t = cur ? cur + ' ' + w : w; if (!cur || tw(t, f) <= max) cur = t; else { out.push(cur); cur = w; } }); if (cur) out.push(cur); return out; };
+const hash = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0; };
+const bold1 = (t, j) => { if (j) return esc(t); const i = t.indexOf(' '); return i < 0 ? `<tspan font-weight="600">${esc(t)}</tspan>` : `<tspan font-weight="600">${esc(t.slice(0, i))}</tspan>${esc(t.slice(i))}`; };
+const sw = (x, y, g, wd = 15, ht = 10) => `<polygon points="${x + 3},${r1(y)} ${x + wd},${r1(y)} ${x + wd - 3},${r1(y + ht)} ${x},${r1(y + ht)}" fill="${col(g)}"/>`;
+const DEFS = `<defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-55)"><rect width="5" height="5" fill="${PAPER}" fill-opacity=".5"/><line x1="0" y1="0" x2="0" y2="5" stroke="${INK}" stroke-width="1" stroke-opacity=".55"/></pattern>${NG.map(g => `<linearGradient id="gr-${g.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col(g.id)}" stop-opacity=".62"/><stop offset="1" stop-color="${col(g.id)}" stop-opacity=".05"/></linearGradient>`).join('')}</defs>`;
+
+/* curves: B-spline for the stacked mix (keeps band order), monotone cubic for shares (no overshoot) */
+function basis(p, move) {
+  let s = '', k = 0, x0, y0, x1, y1;
+  const bz = (x, y) => { s += `C${r1((2 * x0 + x1) / 3)},${r1((2 * y0 + y1) / 3)} ${r1((x0 + 2 * x1) / 3)},${r1((y0 + 2 * y1) / 3)} ${r1((x0 + 4 * x1 + x) / 6)},${r1((y0 + 4 * y1 + y) / 6)}`; };
+  for (const [x, y] of p) {
+    if (k === 0) { s += (move ? 'M' : 'L') + r1(x) + ',' + r1(y); k = 1; }
+    else if (k === 1) k = 2;
+    else { if (k === 2) { s += `L${r1((5 * x0 + x1) / 6)},${r1((5 * y0 + y1) / 6)}`; k = 3; } bz(x, y); }
+    x0 = x1; y0 = y1; x1 = x; y1 = y;
+  }
+  if (k === 3) { bz(x1, y1); s += `L${r1(x1)},${r1(y1)}`; } else if (k === 2) s += `L${r1(x1)},${r1(y1)}`;
+  return s;
+}
+function mono(p, move) {
+  const n = p.length; if (!n) return '';
+  let s = (move ? 'M' : 'L') + r1(p[0][0]) + ',' + r1(p[0][1]);
+  if (n === 1) return s;
+  const d = [], m = [];
+  for (let i = 0; i < n - 1; i++) d[i] = (p[i + 1][1] - p[i][1]) / (p[i + 1][0] - p[i][0]);
+  m[0] = d[0]; m[n - 1] = d[n - 2];
+  for (let i = 1; i < n - 1; i++) m[i] = d[i - 1] * d[i] <= 0 ? 0 : 2 / (1 / d[i - 1] + 1 / d[i]);
+  for (let i = 0; i < n - 1; i++) { const h = (p[i + 1][0] - p[i][0]) / 3; s += `C${r1(p[i][0] + h)},${r1(p[i][1] + m[i] * h)} ${r1(p[i + 1][0] - h)},${r1(p[i + 1][1] - m[i + 1] * h)} ${r1(p[i + 1][0])},${r1(p[i + 1][1])}`; }
+  return s;
+}
+/* the fluid band: group shares per window, stacked and scaled to 100% (first group on top) */
+function spectrum(Xf, y0, hh) {
+  const xs = RW.map((_, i) => Xf(cen(i)));
+  return MIX.map(m => { const up = xs.map((x, i) => [x, y0 + m.lo[i] * hh]), dn = xs.map((x, i) => [x, y0 + m.hi[i] * hh]).reverse(); return `<path d="${basis(up, 1)}${basis(dn, 0)}Z" fill="${col(m.g)}" stroke="${col(m.g)}" stroke-width=".5"/>`; }).join('');
+}
+function uncert(Xf, y0, hh, fade) {
+  const x0 = Xf(C0), xN = Xf(CN); let s = '';
+  RW.forEach((w, i) => { if (!w[4]) return; const a = Math.max(x0, Xf(cen(i) - 2.5)), b = Math.min(xN, Xf(cen(i) + 2.5)); if (b > a) s += `<rect x="${r1(a)}" y="${r1(y0)}" width="${r1(b - a)}" height="${r1(hh)}" fill="url(#hatch)"/>`; });
+  if (CUTY !== null) { const xc = Xf(CUTY); if (fade) s += `<rect x="${r1(xc)}" y="${r1(y0)}" width="${r1(xN - xc)}" height="${r1(hh)}" fill="${PAPER}" fill-opacity=".42"/>`; s += `<line x1="${r1(xc)}" x2="${r1(xc)}" y1="${r1(y0 - 4)}" y2="${r1(y0 + hh + 4)}" class="cutp"/>`; }
+  return s;
+}
+function ribbon(Xf, base, arr, g, SC, isG) {
+  const xs = RW.map((_, i) => Xf(cen(i))), v = i => isG ? arr[i][0] : arr[i];
+  const line = xs.map((x, i) => [x, base - v(i) * SC]);
+  let s = `<path d="${mono(line, 1)}L${r1(xs[NW - 1])},${r1(base)}L${r1(xs[0])},${r1(base)}Z" fill="url(#gr-${g})"/>`;
+  if (isG) s += `<path d="${mono(xs.map((x, i) => [x, base - arr[i][2] * SC]), 1)}${mono(xs.map((x, i) => [x, base - arr[i][1] * SC]).reverse(), 0)}Z" fill="${col(g, .28)}"/>`;
+  return s + `<path d="${mono(line.slice(0, lastFull + 1), 1)}" class="rl" stroke="${deep(g)}"/><path d="${mono(line.slice(lastFull), 1)}" class="rl dash" stroke="${deep(g)}"/>`;
+}
+/* beeswarm along the time axis: core works claim the centre line first */
+function swarm(list, step) {
+  const B = 13, grid = new Map();
+  list.forEach(it => {
+    const k = Math.floor(it.t / B), near = [];
+    for (let j = k - 1; j <= k + 1; j++) (grid.get(j) || []).forEach(p => { if (p.c === it.c) near.push(p); });
+    let o = null;
+    for (let i = 0; i < 800; i++) {
+      const d = (i % 2 ? 1 : -1) * Math.ceil(i / 2) * step;
+      if (Math.abs(d) + it.r > it.hw) break;
+      if (near.every(p => { const a = p.t - it.t, b = p.o - d, q = p.r + it.r + .5; return a * a + b * b >= q * q; })) { o = d; break; }
+    }
+    if (o === null) o = ((hash(it.key) % 2001) / 1000 - 1) * Math.max(0, it.hw - it.r);
+    it.o = o;
+    if (!grid.has(k)) grid.set(k, []);
+    grid.get(k).push(it);
+  });
+}
+const markSVG = list => list.slice().reverse().map(o => {
+  const g = o.k.group, x = r1(o.x), y = r1(o.y);
+  if (o.k.provisional) return `<circle cx="${x}" cy="${y}" r="${o.r}" fill="${PAPER}" stroke="${deep(g)}" stroke-width="1.1" stroke-dasharray="1.6 1.2"/>`;
+  return `<circle cx="${x}" cy="${y}" r="${o.r}" fill="${col(g)}" stroke="${o.k.level === 'core' ? INK : deep(g)}" stroke-width="${o.k.level === 'core' ? 1 : .6}"/>`;
+}).join('');
+const arcPath = (a, o, d, r) => `<path d="${d}" class="arc-h"/><path d="${d}" class="arc ${r.evidence}" style="stroke-width:${(.7 + r.strength * .55).toFixed(2)}px"/>`;
+
+/* desktop timeline */
+function timelineSVG(w, h, narrow) {
+  const G = narrow ? 152 : 214, xL = G + 10, xR = w - (narrow ? 58 : 36), pre = narrow ? 66 : 128;
+  const X = y => y < 1500 ? xL + (y - 160) / 1340 * pre * .2 : y < 1800 ? xL + pre * .2 + (y - 1500) / 300 * pre * .8 : xL + pre + (y - 1800) / 226 * (xR - xL - pre);
+  const top = 58, bot = h - 136, spH = 26, spY = bot + 8, axY = spY + spH + 10, evY = axY + 22, yE = spY + spH;
+  const cnt = {}; WK.forEach(k => { cnt[k.group] = (cnt[k.group] || 0) + 1; });
+  const lane = {}, minH = 54, extra = bot - top - minH * NG.length; let yy = top;
+  NG.forEach(g => { const hh = minH + extra * (cnt[g.id] || 0) / WK.length; lane[g.id] = {y0: yy, h: hh, c: yy + hh / 2}; yy += hh; });
+  const midY = (top + bot) / 2, bx = (yr, y) => X(yr) + LEAN * (midY - y), E = D.eras, f12 = `12px ${FU}`;
+  let s = DEFS, lab = '';
+  E.forEach((e, i) => {
+    const nx = i < E.length - 1 ? E[i + 1].start : null;
+    const L0 = i ? bx(e.start, 0) : xL - 8, L1 = i ? bx(e.start, yE) : xL - 8, R0 = nx ? bx(nx, 0) : w, R1 = nx ? bx(nx, yE) : w;
+    if (i % 2 === 0) s += `<polygon points="${r1(L0)},0 ${r1(R0)},0 ${r1(R1)},${r1(yE)} ${r1(L1)},${r1(yE)}" fill="${PAPER2}"/>`;
+    if (i) s += `<line x1="${r1(L0)}" y1="0" x2="${r1(L1)}" y2="${r1(yE)}" class="cut"/>`;
+    const lx = (i ? bx(e.start, 46) : xL) + 7, rx = (nx ? bx(nx, 46) : xR + 24) - 7, f = `600 12.5px ${FU}`;
+    let ls = wrap(e.name[L] || e.name.en, rx - lx, f);
+    if (ls.length > 3 || ls.some(t => tw(t, f) > rx - lx)) ls = rx - lx > 32 ? [String(e.start)] : [];
+    ls.forEach((t, j) => { lab += `<text x="${r1(lx)}" y="${15 + j * 14.5}" class="era-l">${esc(t)}</text>`; });
+  });
+  NG.forEach((g, i) => {
+    const ln = lane[g.id], f = `600 ${narrow ? 13 : 14}px ${FU}`, ls = wrap(gl(g.id), G - 44, f).slice(0, 3);
+    if (i) s += `<line x1="0" x2="${w}" y1="${r1(ln.y0)}" y2="${r1(ln.y0)}" class="lane-r"/>`;
+    lab += sw(10, ln.y0 + 9, g.id);
+    ls.forEach((t, j) => { lab += `<text x="32" y="${r1(ln.y0 + 19 + j * 16)}" class="lane-l${narrow ? ' n' : ''}">${esc(t)}</text>`; });
+    if (20 + ls.length * 16 < ln.h - 3) lab += `<text x="32" y="${r1(ln.y0 + 20 + ls.length * 16)}" class="lane-n">${cnt[g.id] || 0} ${T.works}</text>`;
+  });
+  /* the river as the floor of the timeline */
+  s += spectrum(X, spY, spH) + uncert(X, spY, spH, true);
+  lab += `<text x="10" y="${spY + 11}" class="lane-l n">${T.mix}</text><text x="10" y="${spY + 25}" class="lane-n">${T.mixSub}</text>`;
+  /* axis: compressed before 1800, era borders notched at their exact year */
+  s += `<line x1="${xL}" x2="${xR + 6}" y1="${axY}" y2="${axY}" class="axis"/>`;
+  const tk = [[160, 'start'], [1800, 'middle']].concat(narrow ? [1850, 1900, 1950, 2000].map(t => [t, 'middle']) : [[1700, 'middle']].concat([1820, 1840, 1860, 1880, 1900, 1920, 1940, 1960, 1980, 2000, 2020].map(t => [t, 'middle'])));
+  tk.forEach(([t, an]) => { const x = r1(X(t)); s += `<line x1="${x}" x2="${x}" y1="${axY}" y2="${axY + 4}" class="axis"/><text x="${x}" y="${axY + 16}" text-anchor="${an}" class="ax-t">${t}</text>`; });
+  const xb = X(1000); s += `<path d="M${r1(xb - 6)},${axY + 5}l6,-10M${r1(xb)},${axY + 5}l6,-10" class="brk"/>`;
+  E.forEach((e, i) => { if (i) { const x = X(e.start); s += `<line x1="${r1(x + 3)}" y1="${axY - 7}" x2="${r1(x - 3)}" y2="${axY + 7}" class="notch"/>`; } });
+  /* events with a Portuguese label: ticks on the axis, labels where two rows allow */
+  const EV = D.events.filter(e => e.label && e.label.pt), rows = [[], []], mw = narrow ? 150 : 200, xMax = narrow ? xR + 16 : w - 8;
+  if (!narrow) { rows[0].push([xL - 10, X(1852)]); rows[1].push([xL - 10, X(1852)]); }
+  EV.forEach(e => { s += `<path d="M${r1(X(e.year))},${axY - 4}l3.5,4 -3.5,4 -3.5,-4z" class="ev-d"/>`; });
+  EV.slice().sort((a, b) => ((PRI.indexOf(a.id) + 1) || 99) - ((PRI.indexOf(b.id) + 1) || 99)).forEach(e => {
+    const x = X(e.year), ls = wrap(e.year + ' ' + (e.label[L] || e.label.en), mw, f12);
+    if (ls.length > 2) return;
+    const wd = Math.max(...ls.map(t => tw(t, f12)));
+    let x0 = x - 2; if (x0 + wd > xMax) x0 = x - wd + 2;
+    for (let r = 0; r < 2; r++) {
+      if (rows[r].every(([a, b]) => x0 + wd + 12 < a || x0 > b + 12)) {
+        rows[r].push([x0, x0 + wd]); const ty = evY + r * 30;
+        s += `<line x1="${r1(x)}" x2="${r1(x)}" y1="${axY + 5}" y2="${ty}" class="ev-l"/>`;
+        ls.forEach((t, j) => { s += `<text x="${r1(x0)}" y="${r1(ty + 10 + j * 13.5)}" class="ev-t">${bold1(t, j)}</text>`; });
+        break;
+      }
+    }
+  });
+  lab += `<text x="10" y="${evY + 10}" class="lane-l n">${T.events}</text>`;
+  if (!narrow) {
+    wrap(T.eraNote, X(1852) - xL - 24, f12).slice(0, 2).forEach((t, j) => { lab += `<text x="${xL}" y="${r1(evY + 10 + j * 13.5)}" class="ev-t">${esc(t)}</text>`; });
+    const x2 = xL + 24 + tw(T.thin, f12) + 22;
+    lab += `<rect x="${xL}" y="${evY + 32}" width="16" height="11" fill="url(#hatch)" stroke="${INK2}" stroke-width=".6"/><text x="${xL + 22}" y="${evY + 41}" class="ev-t">${T.thin}</text><line x1="${r1(x2 + 4)}" x2="${r1(x2 + 4)}" y1="${evY + 30}" y2="${evY + 45}" class="cutp"/><text x="${r1(x2 + 14)}" y="${evY + 41}" class="ev-t">${T.cut}</text>`;
+  }
+  /* marks legend, top left */
+  const R = narrow ? {core: 4.2, relevant: 2.8, context: 1.8} : {core: 5.6, relevant: 3.7, context: 2.4};
+  let lgx = 10, lgy = 16;
+  ['core', 'relevant', 'context'].forEach(k => { const t = lvl(k), r = R[k], wd = 2 * r + 4 + tw(t, f12) + 10; if (lgx + wd - 10 > G - 2) { lgx = 10; lgy += 16; } lab += `<circle cx="${r1(lgx + r)}" cy="${lgy - 4}" r="${r}" fill="${INK2}"/><text x="${r1(lgx + 2 * r + 4)}" y="${lgy}" class="lg-t">${t}</text>`; lgx += wd; });
+  if (!narrow) { lgy += 16; lab += `<circle cx="13" cy="${lgy - 4}" r="3.4" fill="${PAPER}" stroke="${INK}" stroke-width="1.1" stroke-dasharray="1.6 1.2"/><text x="23" y="${lgy}" class="lg-t">${T.prov}</text>`; lgy += 16; lab += `<path d="M9,${lgy}q9,-12 18,0" class="arc" style="stroke-width:1.6px"/><text x="33" y="${lgy}" class="lg-t">${T.arcKey}</text>`; }
+  /* marks */
+  const it = WK.map(k => ({k, t: X(k.year), c: lane[k.group].c, hw: lane[k.group].h / 2 - 3, r: R[k.level] || R.context, key: k.id}));
+  it.sort((a, b) => LV[a.k.level] - LV[b.k.level] || a.k.year - b.k.year);
+  swarm(it, 1.1);
+  it.forEach(o => { o.x = o.t; o.y = o.c + o.o; });
+  /* selection: arcs, rings, labels placed without collisions */
+  const byId = new Map(it.map(o => [o.k.id, o])), sel = byId.get(F.id);
+  let arcs = '', rings = '', tl = '';
+  if (sel) {
+    const rels = F.relations.map(r => ({r, o: byId.get(r.work.id)})).filter(q => q.o);
+    rels.forEach(({r, o}) => {
+      const cx = (sel.x + o.x) / 2, cy = Math.max(4, Math.min(sel.y, o.y) - Math.max(42, Math.abs(o.x - sel.x) * .42));
+      arcs += arcPath(sel, o, `M${r1(sel.x)},${r1(sel.y)}Q${r1(cx)},${r1(cy)} ${r1(o.x)},${r1(o.y)}`, r);
+      rings += `<circle cx="${r1(o.x)}" cy="${r1(o.y)}" r="${r1(o.r + 2.8)}" class="ring"/>`;
+    });
+    rings += `<circle cx="${r1(sel.x)}" cy="${r1(sel.y)}" r="${r1(sel.r + 5)}" class="ring-h"/><circle cx="${r1(sel.x)}" cy="${r1(sel.y)}" r="${r1(sel.r + 5)}" class="ring sel"/>`;
+    const boxes = [], X1 = narrow ? xR + 16 : w - 8;
+    const fits = b => b.x >= xL - 4 && b.x + b.w <= X1 && b.y >= top + 2 && b.y + b.h <= bot - 2 && boxes.every(o => b.x > o.x + o.w + 4 || b.x + b.w < o.x - 4 || b.y > o.y + o.h + 2 || b.y + b.h < o.y - 2);
+    boxes.push({x: sel.x - sel.r - 7, y: sel.y - sel.r - 7, w: 2 * sel.r + 14, h: 2 * sel.r + 14});
+    rels.forEach(({o}) => boxes.push({x: o.x - o.r - 3, y: o.y - o.r - 3, w: 2 * o.r + 6, h: 2 * o.r + 6}));
+    const f1 = `600 ${narrow ? 16 : 19}px ${FB}`, f2 = `12.5px ${FU}`, t1 = ttl(F), t2 = `${F.authors.join(', ')}, ${F.year} · ${T.openW}`;
+    const sw1 = Math.max(tw(t1, f1), tw(t2, f2)), sh1 = narrow ? 34 : 38;
+    let sb = null;
+    for (const [x, y] of [[sel.x + 14, sel.y - sh1 - 14], [sel.x - 14 - sw1, sel.y - sh1 - 14], [sel.x + 14, sel.y + 14], [sel.x - 14 - sw1, sel.y + 14]]) { const b = {x, y, w: sw1, h: sh1}; if (fits(b)) { sb = b; break; } }
+    if (!sb) sb = {x: sel.x + 14, y: sel.y - sh1 - 14, w: sw1, h: sh1};
+    boxes.push(sb);
+    const lx = sb.x > sel.x ? sb.x - 2 : sb.x + sb.w + 2, ly = sb.y > sel.y ? sb.y + 2 : sb.y + sh1 - 2, dl = Math.hypot(lx - sel.x, ly - sel.y) || 1, k0 = (sel.r + 5) / dl;
+    tl += `<line x1="${r1(sel.x + (lx - sel.x) * k0)}" y1="${r1(sel.y + (ly - sel.y) * k0)}" x2="${r1(lx)}" y2="${r1(ly)}" class="ldr"/>`;
+    tl += `<a href="?view=work&amp;lang=${L}"><text x="${r1(sb.x)}" y="${r1(sb.y + (narrow ? 14 : 17))}" class="sel-t${narrow ? ' n' : ''} halo">${esc(t1)}</text><text x="${r1(sb.x)}" y="${r1(sb.y + sh1 - 3)}" class="sel-s halo">${esc(t2)}</text></a>`;
+    const f3 = `600 12.5px ${FU}`, f4 = `12px ${FU}`;
+    rels.slice().sort((a, b) => b.o.r - a.o.r || a.r.work.year - b.r.work.year).forEach(({r, o}) => {
+      const a = ttl(r.work), b2 = ' · ' + (T.type[r.type] || r.type), wd = tw(a, f3) + tw(b2, f4);
+      let pk = null;
+      for (const dy of [0, -15, 15, -30, 30, -46, 46, -62, 62, -80, 80]) { for (const sd of [1, -1]) { const x = sd > 0 ? o.x + o.r + 8 : o.x - o.r - 8 - wd, bb = {x, y: o.y + dy - 9, w: wd, h: 15}; if (fits(bb)) { pk = {bb, dy, sd}; break; } } if (pk) break; }
+      if (!pk) return;
+      boxes.push(pk.bb);
+      if (pk.dy) tl += `<line x1="${r1(o.x + pk.sd * (o.r + 3))}" y1="${r1(o.y)}" x2="${r1(pk.sd > 0 ? pk.bb.x - 1 : pk.bb.x + wd + 1)}" y2="${r1(o.y + pk.dy - 2)}" class="ldr"/>`;
+      tl += `<text x="${r1(pk.bb.x)}" y="${r1(o.y + pk.dy + 3)}" class="rel-t halo">${esc(a)}<tspan class="rel-ty">${esc(b2)}</tspan></text>`;
+    });
+  }
+  return `<svg id="tl" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(T.screens[0])}">${s}${lab}${markSVG(it)}${arcs}${rings}${tl}</svg>`;
+}
+
+/* phone timeline: years run down, eras are chapters cut on the bias, groups are columns */
+function phoneTL(w) {
+  const gx = 38, cw = (w - gx - 4) / NG.length, cX = {};
+  NG.forEach((g, i) => { cX[g.id] = gx + cw * i + cw / 2; });
+  const E = D.eras.map((e, i, A) => ({e, a: e.start, b: i < A.length - 1 ? A[i + 1].start - 1 : 2026, last: i === A.length - 1}));
+  let y = 44;
+  E.forEach((o, i) => { o.gy = y; y += 50; const n = WK.filter(k => k.year >= o.a && k.year <= o.b).length; o.h = i ? Math.round(2 * (o.b - o.a + 1) + .8 * n) : 124; o.y0 = y; y += o.h; });
+  const HH = Math.round(y + 12);
+  const Y = yr => { const o = E.find(q => yr <= q.b) || E[E.length - 1]; const f = o === E[0] ? (yr < 1500 ? (yr - 160) / 1340 * .2 : .2 + (yr - 1500) / 318 * .8) : (yr - o.a + .5) / (o.b - o.a + 1); return o.y0 + 8 + f * (o.h - 16); };
+  let s = DEFS, topS = '', ev = '', lab = '';
+  const f12 = `12px ${FU}`;
+  E.forEach((o, i) => { if (i % 2 === 0) s += `<rect x="${gx}" y="${o.y0}" width="${r1(w - gx)}" height="${o.h}" fill="${PAPER2}"/>`; });
+  NG.forEach((g, i) => { const x0 = gx + cw * i; if (i) s += `<line x1="${r1(x0)}" x2="${r1(x0)}" y1="40" y2="${HH}" class="lane-r"/>`; topS += `<polygon points="${r1(x0 + 6)},6 ${r1(x0 + cw - 2)},6 ${r1(x0 + cw - 6)},13 ${r1(x0 + 2)},13" fill="${col(g.id)}"/><text x="${r1(x0 + cw / 2)}" y="31" text-anchor="middle" class="colh">${esc(T.short[g.id])}</text>`; });
+  E.forEach((o, i) => {
+    const t = o.gy + 3, b = o.gy + 47, sl = 6;
+    topS += `<polygon points="0,${t + sl} ${w},${t - sl} ${w},${b - sl} 0,${b + sl}" fill="${INK}"/><text x="10" y="${o.gy + 21}" class="ch-y">${o.last ? T.since + ' ' + o.a : o.a + '–' + o.b}</text><text x="10" y="${o.gy + 38}" class="ch-n">${esc(o.e.name[L] || o.e.name.en)}</text>`;
+    let ys = [];
+    if (!i) ys = [160, 1500, 1700];
+    else { const ppy = (o.h - 16) / (o.b - o.a + 1), st = [5, 10, 20, 25, 50].find(q => q * ppy >= 26) || 50; for (let yr = Math.ceil(o.a / st) * st; yr <= Math.min(o.b, 2025); yr += st) ys.push(yr); }
+    ys.forEach(yr => { const yy = r1(Y(yr)); topS += `<line x1="${gx - 4}" x2="${gx}" y1="${yy}" y2="${yy}" class="axis"/><text x="${gx - 6}" y="${r1(yy + 4)}" text-anchor="end" class="ax-t">${yr}</text>`; });
+  });
+  const R = {core: 4.6, relevant: 3.1, context: 2.1};
+  const it = WK.map(k => ({k, t: Y(k.year), c: cX[k.group], hw: cw / 2 - 2, r: R[k.level] || R.context, key: k.id}));
+  it.sort((a, b) => LV[a.k.level] - LV[b.k.level] || a.k.year - b.k.year);
+  swarm(it, 1.1);
+  it.forEach(o => { o.x = o.c + o.o; o.y = o.t; });
+  const byId = new Map(it.map(o => [o.k.id, o])), sel = byId.get(F.id);
+  let arcs = '', rings = '';
+  if (sel) {
+    F.relations.forEach(r => { const o = byId.get(r.work.id); if (!o) return; const cy = (sel.y + o.y) / 2, cx = Math.min(w - 3, Math.max(sel.x, o.x) + 24 + Math.abs(o.y - sel.y) * .1); arcs += arcPath(sel, o, `M${r1(sel.x)},${r1(sel.y)}Q${r1(cx)},${r1(cy)} ${r1(o.x)},${r1(o.y)}`, r); rings += `<circle cx="${r1(o.x)}" cy="${r1(o.y)}" r="${r1(o.r + 2.6)}" class="ring"/>`; });
+    rings += `<circle cx="${r1(sel.x)}" cy="${r1(sel.y)}" r="${r1(sel.r + 4.5)}" class="ring-h"/><circle cx="${r1(sel.x)}" cy="${r1(sel.y)}" r="${r1(sel.r + 4.5)}" class="ring sel"/>`;
+  }
+  const evs = D.events.filter(e => e.label && e.label.pt), used = [];
+  evs.forEach(e => { ev += `<path d="M${gx + 4},${r1(Y(e.year) - 4)}l3.5,4 -3.5,4 -3.5,-4z" class="ev-d"/>`; });
+  PRI.map(id => evs.find(e => e.id === id)).filter(Boolean).forEach(e => {
+    const yy = Y(e.year), ls = wrap(e.year + ' ' + (e.label[L] || e.label.en), Math.min(236, w - gx - 60), f12);
+    if (ls.length > 2 || used.some(q => Math.abs(q - yy) < 40) || (sel && Math.abs(yy - sel.y) < 46)) return; used.push(yy);
+    ev += `<line x1="${gx + 8}" x2="${w}" y1="${r1(yy)}" y2="${r1(yy)}" class="ev-h"/>`;
+    ls.forEach((t, j) => { lab += `<text x="${w - 4}" y="${r1(yy - 5 - (ls.length - 1 - j) * 13.5)}" text-anchor="end" class="ev-t halo">${bold1(t, j)}</text>`; });
+  });
+  if (sel) {
+    const f1 = `600 15px ${FB}`, t1 = ttl(F), t2 = `${F.authors.join(', ')}, ${F.year}`, wd = Math.max(tw(t1, f1), tw(t2, f12));
+    let x = sel.x - sel.r - 12 - wd; if (x < gx + 2) x = sel.x + sel.r + 12;
+    lab += `<a href="?view=work&amp;lang=${L}"><text x="${r1(x)}" y="${r1(sel.y - 3)}" class="sel-t p halo">${esc(t1)}</text><text x="${r1(x)}" y="${r1(sel.y + 12)}" class="sel-s halo">${esc(t2)}</text></a>`;
+  }
+  return `<svg width="${w}" height="${HH}" viewBox="0 0 ${w} ${HH}" style="width:100%;height:auto" role="img" aria-label="${esc(T.screens[0])}">${s}${ev}${markSVG(it)}${arcs}${rings}${topS}${lab}</svg>`;
+}
+
+/* desktop river: the mix as hero, then each group on its own line with its interval */
+function riverSVG(w, h) {
+  const Gl = 214, Gr = 112, xL = Gl, xR = w - Gr, X = y => xL + (y - 1810) / 216 * (xR - xL);
+  const spY = 52, spH = 134, lt = spY + spH + 36, axY = h - 48, codes = Object.keys(D.river.codes);
+  const cH = 27, gH = (axY - 10 - lt - cH * codes.length) / NG.length, SC = gH * .88 / .5;
+  const midY = (spY + axY) / 2, bx = (yr, y) => X(yr) + LEAN * (midY - y), E = D.eras;
+  let s = DEFS, lab = '', clips = '';
+  E.forEach((e, i) => {
+    const nx = i < E.length - 1 ? E[i + 1].start : null; if (nx !== null && nx <= 1810) return;
+    const inR = e.start > 1810, L0 = inR ? bx(e.start, 0) : xL, L1 = inR ? bx(e.start, axY) : xL, R0 = nx ? bx(nx, 0) : xR, R1 = nx ? bx(nx, axY) : xR;
+    if (i % 2 === 0) s += `<polygon points="${r1(L0)},0 ${r1(R0)},0 ${r1(R1)},${axY} ${r1(L1)},${axY}" fill="${PAPER2}"/>`;
+    if (inR) s += `<line x1="${r1(L0)}" y1="0" x2="${r1(L1)}" y2="${axY}" class="cut"/>`;
+    const lx = (inR ? bx(e.start, 44) : xL) + 7, rx = (nx ? bx(nx, 44) : xR + 30) - 7, f = `600 12.5px ${FU}`;
+    let ls = wrap(e.name[L] || e.name.en, rx - lx, f);
+    if (ls.length > 3 || ls.some(t => tw(t, f) > rx - lx)) ls = rx - lx > 32 ? [String(e.start)] : [];
+    ls.forEach((t, j) => { lab += `<text x="${r1(lx)}" y="${15 + j * 14.5}" class="era-l">${esc(t)}</text>`; });
+  });
+  s += spectrum(X, spY, spH) + uncert(X, spY, spH, true);
+  MIX.forEach(m => {
+    let best = -1, bt = 0;
+    RW.forEach((wd, i) => { const t = m.hi[i] - m.lo[i]; if (!wd[3] && !wd[4] && t > bt) { bt = t; best = i; } });
+    const lb = gl(m.g), wd = tw(lb, `600 12.5px ${FU}`);
+    if (best < 0 || bt * spH < 20) return;
+    const x = Math.min(xR - wd / 2 - 6, Math.max(xL + wd / 2 + 6, X(cen(best)))), yc = spY + (m.lo[best] + m.hi[best]) / 2 * spH;
+    lab += `<text x="${r1(x)}" y="${r1(yc + 4.5)}" text-anchor="middle" class="sp-l" fill="${onCol(m.g)}">${esc(lb)}</text>`;
+  });
+  lab += `<text x="10" y="${spY + 16}" class="lane-l">${T.mixT}</text><text x="10" y="${spY + 33}" class="lane-n">${T.mixT2}</text>`;
+  const rows = []; let y = lt;
+  NG.forEach(g => { rows.push({g: g.id, y0: y, h: gH}); y += gH; if (g.id === 'minds-machines') codes.forEach(c => { rows.push({g: g.id, code: c, y0: y, h: cH}); y += cH; }); });
+  rows.forEach((r, i) => {
+    const isG = !r.code, base = r.y0 + r.h - 3, arr = isG ? D.river.groups[r.g] : D.river.codes[r.code], up = isG ? 26 : 8;
+    clips += `<clipPath id="rc${i}"><rect x="${xL - 2}" y="${r1(r.y0 - up)}" width="${xR - xL + 4}" height="${r1(r.h + up - 1)}"/></clipPath>`;
+    s += `<line x1="${xL}" x2="${xR}" y1="${r1(base)}" y2="${r1(base)}" class="base"/>`;
+    if (isG) s += `<line x1="${xL}" x2="${xR}" y1="${r1(base - .25 * SC)}" y2="${r1(base - .25 * SC)}" class="grid"/>`;
+    if (i === 0) lab += `<text x="${xL + 4}" y="${r1(base - .25 * SC - 3)}" class="ax-t">25%</text>`;
+    s += `<g clip-path="url(#rc${i})">${ribbon(X, base, arr, r.g, SC, isG)}</g>`;
+    if (isG) {
+      const ls = wrap(gl(r.g), Gl - 46, `600 14px ${FU}`).slice(0, 2);
+      lab += sw(10, r.y0 + 8, r.g);
+      ls.forEach((t, j) => { lab += `<text x="32" y="${r1(r.y0 + 18 + j * 16)}" class="lane-l">${esc(t)}</text>`; });
+      if (r.g === 'minds-machines') lab += `<text x="32" y="${r1(r.y0 + 18 + ls.length * 16)}" class="lane-n">${T.opened(codes.length)} ▾</text>`;
+    } else lab += `<line x1="32" x2="40" y1="${r1(base - 10)}" y2="${r1(base - 10)}" class="axis"/><text x="46" y="${r1(base - 6)}" class="code-l">${esc(cl(r.code))}</text>`;
+    const v = isG ? arr[lastFull][0] : arr[lastFull];
+    lab += `<text x="${xR + 14}" y="${r1(base - (isG ? 15 : 4))}" class="rv-v${isG ? '' : ' c'}">${pc(v, 1)}</text>`;
+    if (isG) lab += `<text x="${xR + 14}" y="${r1(base)}" class="rv-ci">${num(arr[lastFull][1] * 100)}–${pc(arr[lastFull][2])}</text>`;
+  });
+  s += uncert(X, lt - 26, axY - 10 - lt + 26, false);
+  s += `<line x1="${xL}" x2="${xR}" y1="${axY}" y2="${axY}" class="axis"/>`;
+  for (let t = 1820; t <= 2020; t += 20) { const x = r1(X(t)); s += `<line x1="${x}" x2="${x}" y1="${axY}" y2="${axY + 4}" class="axis"/><text x="${x}" y="${axY + 17}" text-anchor="middle" class="ax-t">${t}</text>`; }
+  E.forEach((e, i) => { if (i && e.start > 1810) { const x = X(e.start); s += `<line x1="${r1(x + 3)}" y1="${axY - 7}" x2="${r1(x - 3)}" y2="${axY + 7}" class="notch"/>`; } });
+  lab += `<rect x="${xL}" y="${axY + 27}" width="18" height="12" fill="url(#hatch)" stroke="${INK2}" stroke-width=".6"/><text x="${xL + 24}" y="${axY + 37}" class="ev-t">${T.thin}</text>`;
+  if (CUTY !== null) { const xc = X(CUTY); lab += `<text x="${r1(xc - 9)}" y="${axY + 37}" text-anchor="end" class="ev-t">${T.cut}</text><line x1="${r1(xc)}" x2="${r1(xc)}" y1="${axY + 24}" y2="${axY + 42}" class="cutp"/>`; }
+  lab += `<text x="${xR + 14}" y="${lt - 14}" class="rv-ci" font-weight="600">${RW[lastFull][0]}–${RW[lastFull][1]}</text>`;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(T.river)}"><defs>${clips}</defs>${s}${lab}</svg>`;
+}
+function riverPhoneSVG(w) {
+  const xL = 16, xR = w - 16, X = y => xL + (y - 1810) / 216 * (xR - xL), codes = Object.keys(D.river.codes), SC = 120;
+  const spY = 26, spH = 110, ax = yy => [1850, 1900, 1950, 2000].map(t => `<text x="${r1(X(t))}" y="${r1(yy)}" text-anchor="middle" class="ax-t">${t}</text>`).join('');
+  let s = DEFS + `<text x="${xL}" y="16" class="lane-l">${T.mixT}</text><text x="${xR}" y="16" text-anchor="end" class="lane-n">${T.mixT2}</text>` + spectrum(X, spY, spH) + uncert(X, spY, spH, true) + ax(spY + spH + 17), clips = '', y = spY + spH + 36, idx = 0;
+  const block = (g, code) => {
+    const isG = !code, arr = isG ? D.river.groups[g] : D.river.codes[code], ph = isG ? 64 : 26, hd = isG ? 22 : 18, base = y + hd + ph, v = isG ? arr[lastFull][0] : arr[lastFull];
+    let o = isG ? sw(xL, y + 5, g) : '';
+    o += `<text x="${xL + (isG ? 22 : 12)}" y="${y + 15}" class="${isG ? 'lane-l' : 'code-l'}">${esc(isG ? gl(g) : cl(code))}</text><text x="${xR}" y="${y + 15}" text-anchor="end" class="rv-v${isG ? '' : ' c'}">${pc(v, 1)}${isG ? `<tspan class="rv-ci" dx="6">${num(arr[lastFull][1] * 100)}–${pc(arr[lastFull][2])}</tspan>` : ''}</text>`;
+    [1850, 1900, 1950, 2000].forEach(t => { o += `<line x1="${r1(X(t))}" x2="${r1(X(t))}" y1="${y + hd}" y2="${base}" class="grid"/>`; });
+    clips += `<clipPath id="pc${idx}"><rect x="${xL - 2}" y="${base - ph - 6}" width="${xR - xL + 4}" height="${ph + 6}"/></clipPath>`;
+    o += `<line x1="${xL}" x2="${xR}" y1="${base}" y2="${base}" class="base"/><g clip-path="url(#pc${idx})">${ribbon(X, base, arr, g, SC, isG)}</g>` + uncert(X, base - ph, ph, false);
+    idx++; y = base + (isG ? 14 : 8);
+    return o;
+  };
+  NG.forEach(g => { s += block(g.id); if (g.id === 'minds-machines') codes.forEach(c => { s += block(g.id, c); }); });
+  s += ax(y + 6); const HH = Math.round(y + 16);
+  return `<svg width="${w}" height="${HH}" viewBox="0 0 ${w} ${HH}" style="width:100%;height:auto" role="img" aria-label="${esc(T.river)}"><defs>${clips}</defs>${s}</svg>`;
+}
+function riverText(part) {
+  const mm = D.river.groups['minds-machines'], i0 = Math.max(0, RW.findIndex(w => w[0] === 1930)), a = mm[i0], b = mm[lastFull];
+  const wa = `${RW[i0][0]}–${RW[i0][1]}`, wb = `${RW[lastFull][0]}–${RW[lastFull][1]}`, g = 'minds-machines';
+  const lg = `<p class="sh">${T.reading}</p><ul class="lg">
+    <li><svg width="34" height="16"><rect x="0" y="3" width="34" height="10" fill="${col(g, .28)}"/><path d="M0,9 C10,5 22,11 34,7" stroke="${deep(g)}" stroke-width="2" fill="none"/></svg>${T.lgInt}</li>
+    <li><svg width="34" height="16"><rect x=".5" y=".5" width="33" height="15" fill="url(#hatch)" stroke="${INK2}" stroke-width=".6"/></svg>${T.lgThin}</li>
+    <li><svg width="34" height="16"><line x1="7" x2="7" y1="1" y2="15" class="cutp"/><path d="M12,8 H34" stroke="${INK}" stroke-width="2" stroke-dasharray="4 3"/></svg>${T.lgCut(RW[NW - 1][1])}</li>
+    <li><svg width="34" height="16"><text x="0" y="12" class="rv-v c">%</text></svg>${T.lgRight}</li></ul>`;
+  const head = `<p class="kick">${T.rkick(NW, RW[0][0], RW[NW - 1][1])}</p><h1 class="rv-h">${T.river}</h1><p class="lead">${T.riverLead}</p>`;
+  const call = `<p class="tx sm">${T.mixLead(Object.keys(D.river.codes).length)}</p><div class="call"><span class="big">${pc(a[0], 1)}</span><span class="arr">→</span><span class="big">${pc(b[0], 1)}</span></div><p class="cap">${T.callCap(gl(g), wa, wb)}; ${T.ci} ${num(a[1] * 100)}–${pc(a[2])} ${L === 'pt' ? 'e' : 'and'} ${num(b[1] * 100)}–${pc(b[2])}.</p>`;
+  const foot = `<p class="note">${T.whole(WK.length)}</p><button class="chip data">${T.data}</button>`;
+  if (part === 'top') return head + lg;
+  if (part === 'foot') return call + foot;
+  return head + call + lg + foot;
+}
+
+/* work panel */
+function workBody() {
+  const k = WK.find(o => o.id === F.id) || {}, M = F.metrics || {};
+  const cw0 = PH ? 112 : 200, ch0 = Math.round(cw0 * 238 / 160);
+  const cov = F.cover && F.cover.src ? `<figure class="cov"><img src="${F.cover.src}" alt="${esc(T.cover + ': ' + ttl(F))}" width="${cw0}" height="${ch0}"><figcaption>${T.cover}: ${esc(F.cover.edition || '')}<br>${esc(F.cover.credit || '')}</figcaption></figure>` : `<div class="phc" style="width:${cw0}px;height:${ch0}px">${esc(ttl(F))}</div>`;
+  const alt = L === 'pt' ? (F.titlePt && F.titlePt !== F.title ? `${T.orig}: <i>${esc(F.title)}</i>` : '') : (F.titlePt ? `${T.ptT}: <i>${esc(F.titlePt)}</i>` : '');
+  const chips = `<span class="chip on">${lvl(F.level)}</span><span class="chip">${T.fmt[F.format] || esc(F.format)}</span><span class="chip">${esc(trl(F.tradition))}</span>${k.provisional ? `<span class="chip unc">${T.prov}</span>` : ''}${k.precursor ? `<span class="chip">${T.precursor}</span>` : ''}`;
+  const navB = PH ? '' : `<span class="nav"><button>‹ ${T.prev}</button><button>${T.next} ›</button><a href="?view=timeline&amp;lang=${L}">${T.close} ✕</a></span>`;
+  const headTxt = `<div class="ph-k"><span class="kick">${T.work}</span>${navB}</div><h1 class="wt">${esc(ttl(F))}</h1>${alt ? `<p class="alt">${alt}</p>` : ''}<div class="byrow"><p class="by"><b>${esc(F.authors.join(', '))}</b>, ${F.year}</p><div class="chips">${chips}</div></div>`;
+  const tens = F.tension ? `<div class="tens"><span class="kick">${T.tension}</span><span class="poles">${tx(F.tension.poles[0])}<span>⟷</span>${tx(F.tension.poles[1])}</span><p class="tx sm">${tx(F.tension.description)}</p></div>` : '';
+  const head = PH ? `<div class="phd"><div class="phd-top">${cov}<div class="phd-t">${headTxt}</div></div>${tens}</div>` : `<div class="phd">${headTxt}${tens}</div>`;
+  const sec = (title, body) => `<details class="sec" open><summary class="sh">${title}</summary>${body}</details>`;
+  const pips = n => `<span class="pips" aria-label="${n}/3">${[1, 2, 3].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
+  const reveal = inner => `<div class="spoil-note"><div class="cover-h"><span>${T.spoilEnd}</span><button class="reveal">${T.show}</button></div><div class="rv">${inner}</div></div>`;
+  const texts = ['premise', 'discussion', 'significance'].map(kk => sec(T[kk], kk === 'significance' && F.texts.significanceSpoiler ? reveal(`<p class="tx">${tx(F.texts[kk])}</p>`) : `<p class="tx">${tx(F.texts[kk])}</p>`)).join('');
+  const nov = sec(T.novum, F.novum.map(n => { const cg = (D.codes[n.code] || {}).group; return `<div class="nv"><div class="nvh"><i class="sq" style="background:${col(cg)}"></i><b>${esc(cl(n.code))}</b><span class="mode">${T.mode[n.mode] || esc(n.mode)}</span><span class="gname">${esc(gl(cg))}</span></div><p class="tx sm">${tx(n.description)}</p></div>`; }).join('') + (F.extrapolation ? `<p class="sub">${T.extrap}</p><p class="tx sm">${tx(F.extrapolation)}</p>` : ''));
+  const qs = sec(T.questions, F.questions.map(q => `<div class="q"><div class="qh"><b>${esc(cl(q.code))}</b><span class="qw">${T.weight} ${q.weight}${pips(q.weight)}</span></div><p class="tx sm${PH ? '' : ' clamp'}">${tx(q.note)}</p></div>`).join(''));
+  const st = sec(T.stance, T.axes.map(([key, name, sub]) => {
+    const v = F.stance[key], hid = key === 'horizon', p2 = name.split('–');
+    const cells = [-2, -1, 0, 1, 2].map(i => `<i class="${v === i ? (hid ? 'hv' : 'on') : ''}"></i>`).join('');
+    return `<div class="st${hid ? ' spoil' : ''}"><div class="sth"><b>${name}</b><span>${sub}</span>${hid ? `<em class="qv">?</em><em class="rv">${minus(v)}</em>` : `<em>${minus(v)}</em>`}</div><div class="scale">${cells}${hid ? `<button class="reveal">${T.show}</button>` : ''}</div><div class="poles2"><span>${p2[0]}</span><span>${cap(p2[1] || '')}</span></div></div>`;
+  }).join('') + `<div class="spoil-note"><div class="cover-h"><span>${T.note} · ${T.spoilEnd}</span><button class="reveal">${T.show}</button></div><p class="tx sm rv">${tx(F.stance.note)}</p></div>`);
+  const relRow = r => { const c = D.covers[r.work.id]; return `<div class="rel">${c ? `<img src="${c}" alt="" width="46" height="68">` : `<span class="phc">${esc(ttl(r.work))}</span>`}<div><p class="rt">${esc(ttl(r.work))}</p><p class="rm">${r.work.year} · ${esc(r.work.author)} · ${lvl(r.work.level)}</p><p class="rk"><span class="ty">${T.type[r.type] || esc(r.type)}</span><span class="evd ${r.evidence}">${T.ev[r.evidence] || esc(r.evidence)}</span>${pips(r.strength)}</p><p class="tx sm${PH ? '' : ' clamp'}">${tx(r.description)}</p></div></div>`; };
+  const by = d => F.relations.filter(r => r.direction === d).sort((a, b) => a.work.year - b.work.year), ea = by('earlier'), la = by('later');
+  const rels = sec(T.relations, `<p class="sub">${T.earlier} · ${ea.length}</p>${ea.map(relRow).join('')}<p class="sub">${T.later} · ${la.length}</p>${la.map(relRow).join('')}`);
+  const Lg = F.lineage, ci = Lg.steps.findIndex(x => x.current);
+  const lin = sec(T.lineage, `<p class="lt">${tx(Lg.title)}</p><p class="lbl">${T.step(ci + 1, Lg.steps.length)}</p><ol class="lin">${Lg.steps.map(x => `<li class="${x.current ? 'cur' : ''}"><span class="y">${x.year}</span><span>${esc(ttl(x))}</span></li>`).join('')}</ol>`);
+  const exp = sec(T.explore, `<p class="rank"><span class="big">${M.resonanceRank}</span><span>${T.of} ${M.measured}</span></p><p class="lbl">${T.reson}</p>${M.resonanceRobust ? '' : `<p><span class="nrt">≈ ${T.notRobust}</span></p><p class="lbl">${T.nrNote}</p>`}<p class="lbl" style="margin-top:6px">${T.relCounts(M.earlierRelated, M.laterRelated)}</p>`);
+  const aw = (F.awards || []).length ? `<p class="aw">${F.awards.map(a => `${esc(a.award)}, ${esc(a.category)}, ${a.year}: ${T.res[a.result] || esc(a.result)}`).join('<br>')}</p>` : '';
+  return `<div class="pg">${head}<aside class="pside">${PH ? '' : cov + aw}${exp}${lin}${PH ? aw : ''}</aside><div class="pa">${texts}${qs}</div><div class="pb">${nov}${st}${rels}</div></div>`;
+}
+
+/* chrome */
+const langNav = () => `<nav class="lang" aria-label="Language"><a href="?view=${VIEW}&amp;lang=en" class="${L === 'en' ? 'on' : ''}" hreflang="en">EN</a><a href="?view=${VIEW}&amp;lang=pt" class="${L === 'pt' ? 'on' : ''}" hreflang="pt-BR">PT</a></nav>`;
+function mastHTML() {
+  const n = WK.length, tg = ['timeline', 'work', null, 'river'], cur = VIEW === 'river' ? 3 : VIEW === 'work' ? 1 : 0;
+  const menu = T.screens.map((t, i) => `<a href="${tg[i] ? `?view=${tg[i]}&amp;lang=${L}` : '#'}" class="${i === cur ? 'on' : ''}"${i === cur ? ' aria-current="page"' : ''}>${t}</a>`).join('');
+  const mh = PH ? 104 : 116, sl = PH ? 10 : 16, th = PH ? 8 : 11;
+  const blade = `<svg class="blade" width="${W}" height="${mh}" viewBox="0 0 ${W} ${mh}" aria-hidden="true"><defs><filter id="soft" x="-1%" y="-60%" width="102%" height="220%"><feGaussianBlur stdDeviation="3 .4"/></filter></defs><g transform="matrix(1 ${(-sl / W).toFixed(6)} 0 1 0 ${mh - th})"><g filter="url(#soft)">${spectrum(y => (y - C0) / (CN - C0) * W, 0, th)}</g></g></svg>`;
+  if (PH) return `<header id="mast"><div class="m1"><a class="brand" href="?view=timeline&amp;lang=${L}">${T.title}</a>${langNav()}<button class="mbtn">${T.menu}</button></div><div class="m2"><label class="search"><input placeholder="${T.searchS}" aria-label="${T.search}"></label><button class="fbtn">${T.filters} · ${T.countS(n, n)}</button></div>${blade}</header>`;
+  return `<header id="mast"><div class="m1"><a class="brand" href="?view=timeline&amp;lang=${L}">${T.title}</a><span class="brand-sub">${T.sub(n, minY, maxY)}</span><div class="m-right"><label class="search"><input placeholder="${T.search}" aria-label="${T.search}"></label><button class="tog" aria-pressed="false"><span class="tgl"><i></i></span>${T.spoilers}: <b>${T.hidden}</b></button>${langNav()}</div></div><nav class="menu" aria-label="Screens">${menu}</nav>${blade}</header>`;
+}
+function fbarHTML(compact) {
+  const n = WK.length, nt = Object.keys(D.traditions).length;
+  const lv = (k, r) => `<span class="chip on"><svg width="${2 * r + 2}" height="${2 * r + 2}" aria-hidden="true"><circle cx="${r + 1}" cy="${r + 1}" r="${r}" fill="${PAPER}"/></svg>${lvl(k)}</span>`;
+  const ch = (k, v) => `<span class="chip"><span class="k">${k}</span><b>${v}</b></span>`;
+  if (compact) return `<span class="fl">${T.filters}</span>${ch(T.level, T.allM(3))}<span class="count">${T.count(n, n)}</span>`;
+  return `<span class="fl">${T.filters}</span>${lv('core', 5)}${lv('relevant', 3.7)}${lv('context', 2.4)}${ch(T.group, T.allM(NG.length) + ' ▾')}${ch(T.trad, T.allF(nt) + ' ▾')}${ch(T.years, minY + '–' + maxY)}${ch(T.woman, T.any)}<span class="seg"><span class="k">${T.colour}</span><span class="chip on">${T.byG}</span><span class="chip">${T.byT}</span></span><button class="chip data">${T.data}</button><span class="count">${T.count(n, n)}</span>`;
+}
+const dot = (r, fill = INK2) => `<svg width="${2 * r + 2}" height="${2 * r + 2}" aria-hidden="true"><circle cx="${r + 1}" cy="${r + 1}" r="${r}" fill="${fill}"/></svg>`;
+
+/* assemble */
+let html = '';
+if (PH && VIEW === 'work') {
+  const g = (WK.find(k => k.id === F.id) || {}).group || 'social-orders';
+  html = `<div class="psheet" role="dialog" aria-label="${esc(ttl(F))}"><div class="pbar"><a class="back" href="?view=timeline&amp;lang=${L}">‹ ${T.back}</a><span class="nav"><button aria-label="${T.prev}">‹</button><button aria-label="${T.next}">›</button></span>${langNav()}</div><svg class="pblade" width="${W}" height="14" viewBox="0 0 ${W} 14" preserveAspectRatio="none" style="width:100%;height:14px" aria-hidden="true"><polygon points="0,7 ${W},1 ${W},7 0,13" fill="${col(g)}"/></svg><div class="pbody">${workBody()}</div></div>`;
+} else if (PH) {
+  html = mastHTML();
+  if (VIEW === 'river') html += `<section class="rv-side">${riverText('top')}</section>${riverPhoneSVG(W)}<section class="rv-foot">${riverText('foot')}</section>`;
+  else {
+    const c = D.covers[F.id] || (F.cover && F.cover.src);
+    html += `<section class="ph-sel">${c ? `<img src="${c}" alt="">` : '<span></span>'}<p class="kick">${T.selected}</p><a class="t" href="?view=work&amp;lang=${L}">${esc(ttl(F))}</a><p class="b">${esc(F.authors.join(', '))}, ${F.year} · ${lvl(F.level)} · ${T.openW}</p><p class="r">${T.relN(F.metrics.earlierRelated, F.metrics.laterRelated)}</p></section>`;
+    html += `<div class="ph-leg"><span>${dot(4.6)}${lvl('core')}</span><span>${dot(3.1)}${lvl('relevant')}</span><span>${dot(2.1)}${lvl('context')}</span><span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="${PAPER}" stroke="${INK}" stroke-width="1.1" stroke-dasharray="1.6 1.2"/></svg>${T.prov}</span><span><svg width="22" height="12" aria-hidden="true"><path d="M2,11 q9,-12 18,0" class="arc" style="stroke-width:1.6px"/></svg>${T.arcKey}</span></div><p class="ph-note"><span>${T.eraNoteS}</span><button class="chip data">${T.data}</button></p>`;
+    html += phoneTL(W);
+  }
+} else {
+  const PW = VIEW === 'work' ? Math.min(1300, W - 560) : 0;
+  html = mastHTML() + `<div class="fbar" style="width:${W - PW}px">${fbarHTML(VIEW === 'work')}</div>`;
+  if (VIEW === 'river') html += `<section class="rv-side">${riverText()}</section><div class="rv-stage" style="left:470px;top:168px">${riverSVG(W - 470 - 20, H - 176)}</div>`;
+  else {
+    html += `<div id="stage">${timelineSVG(VIEW === 'work' ? W - PW + 20 : W, H - 172, VIEW === 'work')}</div>`;
+    if (VIEW === 'work') {
+      const g = (WK.find(k => k.id === F.id) || {}).group || 'social-orders', hp = H - 100;
+      html += `<div class="panel" style="width:${PW}px"><div class="sheet" role="dialog" aria-label="${esc(ttl(F))}">${workBody()}</div><svg class="spine" width="90" height="${hp}" aria-hidden="true"><polygon points="74,0 87,0 13,${hp} 0,${hp}" fill="${col(g)}"/></svg></div>`;
+    }
+  }
+}
+document.body.innerHTML = html;
+
+/* behaviour that a static render does not need, kept small */
+document.addEventListener('click', e => {
+  const b = e.target.closest('.reveal'); if (b) { const host = b.closest('.st, .spoil-note'); if (host) host.classList.add('revealed'); }
+  const t = e.target.closest('.tog'); if (t) { const on = root.classList.toggle('spoilers'); t.setAttribute('aria-pressed', on); t.querySelector('b').textContent = on ? (L === 'pt' ? 'visíveis' : 'shown') : T.hidden; }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && VIEW === 'work') location.search = `?view=timeline&lang=${L}`; });
+const done = () => { document.body.dataset.ready = '1'; };
+Promise.all(Array.from(document.images).map(i => (i.decode ? i.decode() : Promise.resolve()).catch(() => {}))).then(done, done);
+setTimeout(done, 4000);
+} catch (err) {
+  document.body.innerHTML = '<pre style="padding:24px;font:14px/1.4 Consolas,monospace;white-space:pre-wrap">' + esc(err && err.stack || err) + '</pre>';
+  document.body.dataset.ready = '1';
+}
+})();
+</script>
+</body>
+</html>

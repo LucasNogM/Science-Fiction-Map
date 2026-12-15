@@ -1,0 +1,32 @@
+{
+  "id": "the-long-tomorrow",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, The Long Tomorrow, by Doubleday and Company, Garden City, New York, in 1955, with a jacket by Irv Docktor; neither source read mentions an earlier magazine serial.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1955 },
+  "authors": [
+    { "id": "leigh-brackett", "name": "Leigh Brackett", "nameOriginal": null, "born": 1915, "died": 1978, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1956, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Leigh Brackett", "url": "https://www.sfadb.com/Leigh_Brackett" } }
+  ],
+  "synopsis": "Generations after a nuclear war, a constitutional amendment bans cities and a rural, devout America shuns technology. New Mennonite cousins Len and Esau Colter watch a trader stoned for suspected ties to Bartorstown, the rumoured refuge of forbidden science; after Esau steals a radio and is whipped, they run away to find it. In the river town of Refuge a merchant breaks the building limit and a mob burns the town. The trader Hostetter, secretly a Bartorstown agent, rescues them and takes them there. Len is appalled that Bartorstown runs on nuclear power while its computer seeks a defence against atomic weapons; he flees with Joan, but at last refuses to betray Hostetter to a mob and returns to Bartorstown.",
+  "readings": "The SFE calls it Brackett's best pure sf, 'the slow, impressively warm and detailed epic of two boys' in an anti-technology America who reach Bartorstown, where science is secretly revived. Modern readers may doubt the community's aims more than the author did, but 'on its own terms the novel is a glowing success': cautiously hopeful about recovering knowledge.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brackett, Leigh\"", "url": "https://sf-encyclopedia.com/entry/brackett_leigh" },
+    { "label": "Wikipedia, The Long Tomorrow (novel)", "url": "https://en.wikipedia.org/wiki/The_Long_Tomorrow_(novel)", "note": "Plot with ending; reviews by J. Francis McComas (New York Times, 1955), Floyd C. Gale (Galaxy, 1955) and Damon Knight (In Search of Wonder)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Long_Tomorrow_by_Leigh_Brackett.png",
+    "edition": "Doubleday, Garden City, New York, 1955",
+    "isFirstEdition": true,
+    "notes": "The English Wikipedia infobox image, captioned 'First edition', hosted on Commons; dated 1955, jacket by Irv Docktor, source thefirstedition.com; tagged public domain as a US dust jacket of 1931-1977 published without a copyright notice."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE, Wikipedia and sfadb. The SFE says Brackett was the first woman novelist to be a Hugo best-novel finalist (1956). The last clause of the readings ('cautiously hopeful') is the coder-facing summary of the SFE's verdict, not its wording. Wikipedia does not say what becomes of Esau after the move to Bartorstown."
+}

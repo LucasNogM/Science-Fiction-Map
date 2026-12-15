@@ -1,0 +1,43 @@
+{
+  "id": "parable-of-the-sower",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by Four Walls Eight Windows, New York, in 1993; paperbacks followed from Warner and, in Britain, The Women's Press (1995).",
+  "firstEdition": { "publisher": "Four Walls Eight Windows", "place": "New York", "year": 1993 },
+  "authors": [
+    { "id": "octavia-e-butler", "name": "Octavia E. Butler", "nameOriginal": null, "born": 1947, "died": 2006, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1995, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Octavia E. Butler", "url": "https://www.sfadb.com/Octavia_E_Butler" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1995, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Octavia E. Butler", "url": "https://www.sfadb.com/Octavia_E_Butler" }, "note": "2nd place in the Locus poll." }
+  ],
+  "synopsis": "The novel is the journal of Lauren Oya Olamina, a Black teenager with 'hyperempathy', an inherited condition that makes her feel the pain she sees. From 2024 she lives in Robledo, a walled neighbourhood outside Los Angeles, in a United States wrecked by climate change, inequality and corporate greed; her father, a Baptist minister, holds the community together, while outside the walls the poor, the addicted and the police are equally dangerous. Lauren secretly writes the verses of a new faith, Earthseed, whose God is Change and whose destiny is to take root among the stars, and prepares to leave. Her brother Keith joins a gang and is tortured to death; her father disappears; a new president, Donner, strips away labour protections. In 2027 the enclave is overrun and burned and her family killed. Disguised as a man, Lauren walks north with two survivors, Harry and Zahra, through a country of raiders, fire-setting drug addicts and debt slavery, gathering a mixed band of followers and the older doctor Taylor Franklin Bankole, who becomes her lover. On Bankole's land near Cape Mendocino they found Acorn, the first Earthseed community; the book ends with the biblical parable of the sower.",
+  "readings": "The SFE reads the novel as a portrait of systemic collapse, a slow poisonous plague and climate change felt above all by the poor, people of colour, service workers, the displaced and 'those whose embodiment makes them invisible', a near future that mirrors conditions decades earlier; Earthseed is a humanist faith in which God 'can be defined as Change'. Tom Moylan, in Scraps of the Untainted Sky (2000), takes it as one of his main examples of the 'critical dystopia', fiction that 'linger[s] in the terrors of the present even as [it] exemplif[ies] what is needed to transform it'. Wikipedia notes its influence on essays about social justice and climate change, and the reputation that has made Butler a 'prophet'. The attitude is dystopian about the present and stubbornly hopeful about human agency: community, adaptation and a new faith answer collapse.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Butler, Octavia\"", "url": "https://sf-encyclopedia.com/entry/butler_octavia" },
+    { "label": "Wikipedia (en), \"Parable of the Sower (novel)\"", "url": "https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)" },
+    { "label": "Tom Moylan, Scraps of the Untainted Sky: Science Fiction, Utopia, Dystopia (2000), as described by Goodreads and Wikipedia, \"Tom Moylan\"", "url": "https://en.wikipedia.org/wiki/Tom_Moylan", "note": "The Goodreads description (https://www.goodreads.com/book/show/52704341) names 'Octavia Butler's The Parable of the Sower' among the three dystopias the book examines in depth; the quoted definition of the critical dystopia is from the Wikipedia article." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ParableOfTheSower(1stEd).jpg",
+    "edition": "Four Walls Eight Windows, New York, 1993 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Non-free low-resolution scan on English Wikipedia (infobox image, captioned 'Cover of first edition (hardback)'), taken from an AbeBooks listing; cover artist not named. No cover on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Parable of the Talents (Octavia E. Butler, 1998)",
+      "corpusId": "parable-of-the-talents",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Parable of the Sower is the first in an unfinished series of novels, followed by Parable of the Talents in 1998.",
+      "source": { "label": "Wikipedia (en), \"Parable of the Sower (novel)\"", "url": "https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Four Walls Eight Windows, New York, 1993) and Wikipedia (Four Walls Eight Windows, 1993, with the first-edition cover). sfadb dates the Nebula nomination and the Locus 2nd place to 1995, probably through the 1995 paperback; both are recorded as sfadb gives them. The 2021 Hugo (Best Graphic Story) and Ignyte awards went to Damian Duffy and John Jennings's graphic-novel adaptation (Abrams ComicArts, 2020), a separate work, and are left out; the 1994 New York Times Notable Book listing is not an award. Wikipedia says Octavia's Brood (2015) was 'inspired by Butler', not by this novel specifically, so it is not recorded as a lead. The Moylan quotation defines the critical dystopia in general; that Moylan analyses this novel is known from the book's description, not read in the book itself. Butler's planned Parable of the Trickster was never finished."
+}

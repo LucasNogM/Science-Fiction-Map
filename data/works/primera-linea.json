@@ -1,0 +1,118 @@
+{
+  "id": "primera-linea",
+  "titles": {
+    "main": "Primera línea"
+  },
+  "authors": [
+    "carlos-gardini"
+  ],
+  "year": 1983,
+  "format": "short-story",
+  "language": "es",
+  "country": "AR",
+  "traditions": [
+    "latin-american"
+  ],
+  "subgenres": [
+    {
+      "id": "military-sf",
+      "evidence": "inferred",
+      "reason": "Written during the Falklands War and read as its first cultural representation, it is a front-line story of a war dragged on for years and of bodies mutilated in it."
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 0,
+    "acclaim": 1,
+    "reach": 1,
+    "historicalRole": 2,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "It won first prize in the Círculo de Lectores contest (1982), a manuscript contest that counts 1. Martinez (2017) calls it, without hedging, 'el primer exponente de la estética cyberpunk en el país' and the work that inaugurates the local representation of the Malvinas war. SFE's Argentina entry praises the 1983 collection it heads and calls Gardini Argentina's 'most prominent' sf writer.",
+      "es": "Ganó el primer premio del concurso del Círculo de Lectores (1982), un concurso de manuscritos que cuenta 1. Martinez (2017) lo llama, sin matices, “el primer exponente de la estética cyberpunk en el país” y la obra que inaugura la representación local de la guerra de Malvinas. La entrada de la SFE sobre Argentina elogia la colección de 1983 que encabeza y llama a Gardini el escritor de CF “más destacado” de Argentina.",
+      "esFrom": "ade5218a",
+      "pt": "Ganhou o primeiro prêmio do concurso do Círculo de Lectores (1982), um concurso de originais que conta 1. Martinez (2017) o chama, sem ressalvas, de “el primer exponente de la estética cyberpunk en el país” e de obra que inaugura a representação local da guerra das Malvinas. O verbete Argentina da SFE elogia a coletânea de 1983 que ele abre e chama Gardini de escritor de FC “mais proeminente” da Argentina.",
+      "ptFrom": "ade5218a"
+    },
+    "sources": [
+      {
+        "label": "Luciana Martinez, \"Argentina 1982, primer ensayo para la construcción de un cuerpo cíborg\", Literatura: teoría, historia, crítica 19.1 (2017)",
+        "url": "https://revistas.unal.edu.co/index.php/lthc/article/view/60748"
+      },
+      {
+        "label": "The Encyclopedia of Science Fiction, \"Argentina\"",
+        "url": "https://sf-encyclopedia.com/entry/argentina",
+        "note": "Names the collection Primera línea (1983), not the story"
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "cyborgs-body-modification",
+      "mode": "develops",
+      "description": {
+        "en": "Amputee soldiers receive mechanical limbs meant as extensions of their bodies, each with an implanted MUTIL, a mobile tactical unit for the disabled, and fight at the front with steel hooks and chrome legs.",
+        "es": "Los soldados amputados reciben miembros mecánicos pensados como prolongaciones de sus cuerpos, cada uno con un MUTIL implantado, un Móvil Unitario Táctico Integral para Lisiados, y combaten en el frente con garfios de acero y piernas cromadas.",
+        "esFrom": "2bec1002",
+        "pt": "Soldados amputados recebem membros mecânicos concebidos como extensões de seus corpos, cada um com um MUTIL implantado, uma unidade tática móvel para mutilados, e lutam na frente de batalha com ganchos de aço e pernas cromadas.",
+        "ptFrom": "2bec1002"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "war-violence",
+      "weight": 3
+    },
+    {
+      "code": "embodiment",
+      "weight": 3
+    },
+    {
+      "code": "state-power",
+      "weight": 2
+    },
+    {
+      "code": "nation-nationalism",
+      "weight": 1
+    },
+    {
+      "code": "personhood",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": -1,
+    "novum": -1,
+    "horizon": -1,
+    "ambivalent": false,
+    "note": {
+      "en": "The order shown is an army at war that uses maimed men as machinery and then discards them, unjust without standing for a whole society (-1). The units turn bodies into instruments of war (-1), and the closing image of the men stripped of them and loaded onto planes in wheelchairs, 'getting ready for peace', is bleak (-1).",
+      "es": "El orden que se muestra es un ejército en guerra que usa a hombres mutilados como maquinaria y luego los desecha, injusto sin representar a toda una sociedad (-1). Las unidades convierten los cuerpos en instrumentos de guerra (-1), y la imagen final de los hombres despojados de ellas y subidos en sillas de ruedas a los aviones, que “se preparaban para la paz”, es sombría (-1).",
+      "esFrom": "25157258",
+      "pt": "A ordem mostrada é um exército em guerra que usa homens mutilados como maquinaria e depois os descarta, injusta sem representar uma sociedade inteira (-1). As unidades transformam corpos em instrumentos de guerra (-1), e a imagem final dos homens despojados delas e embarcados em aviões em cadeiras de rodas, “preparando-se para a paz”, é sombria (-1).",
+      "ptFrom": "25157258"
+    }
+  },
+  "awards": [
+    {
+      "award": "Círculo de Lectores, Primer Concurso de Cuento Argentino",
+      "category": "Short story",
+      "year": 1982,
+      "result": "winner"
+    }
+  ],
+  "confidence": {
+    "level": "medium",
+    "verified": [
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt"
+    ],
+    "note": "The SFE has no Gardini entry that a search could find, and its Argentina entry (which names the 1983 collection) was unreachable: the site reset every direct connection. Martinez's full text stood in for it as the third page. The year was not confirmed for the story itself: the Spanish Wikipedia gives only the 1982 prize and the 1983 collection, and Martinez cites only the 1983 Sudamericana book; if the contest printed the winning story in 1982, the corpus year 1983 would move to 1982. Format 'short-story' agrees with both sources. firstEdition is null because the story appeared in a collection, not as a book of its own; the collection Primera línea (Sudamericana, Buenos Aires, 1983) is the book to use for the cover, which has no file on Commons (search for 'Gardini \"Primera línea\"' found none) and no Wikipedia infobox. The synopsis is pieced together from the passages Martinez quotes; the closing image of the men 'getting ready for peace' is quoted from pp. 168-169 but she does not say it is the last line. Martinez sets the war in the Malvinas; the story's excerpts mention snow and burning helicopters but no place name. Not on the Science Fiction Awards Database. Gardini's dates (26 August 1948 to 1 March 2017, Buenos Aires) come from the Spanish Wikipedia."
+  }
+}

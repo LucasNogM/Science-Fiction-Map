@@ -1,0 +1,89 @@
+{
+  "id": "the-battle-of-dorking",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Published anonymously as 'The Battle of Dorking: Reminiscences of a Volunteer' in Blackwood's Magazine (Edinburgh), May 1871; William Blackwood and Sons reissued it as a sixpenny pamphlet before the end of that month. In the United States it appeared the same year as The Fall of England? (G. P. Putnam's Sons, New York) and The German Conquest of England in 1875 (Porter and Coates, Philadelphia).",
+  "firstEdition": { "publisher": "William Blackwood and Sons", "place": "Edinburgh", "year": 1871 },
+  "authors": [
+    { "id": "george-tomkyns-chesney", "name": "George Tomkyns Chesney", "nameOriginal": null, "born": 1830, "died": 1895, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Fifty years on, an old man tells his grandchildren, who are about to emigrate, how Britain was lost. A rich, complacent nation trusting its navy and the Channel had let army reform founder in party quarrels, left its volunteers untrained and scattered its troops and ships across the Empire. When a great continental power annexes Holland and Denmark, public anger forces a declaration of war. The enemy, never named but German-speaking, sinks the fleet in minutes with secret 'fatal engines', torpedoes, and lands an army near Worthing. The narrator, a government clerk in an ill-armed, ill-supplied volunteer regiment, is rushed to the ridge above Dorking, where the defenders hold a gap in the North Downs until the invaders break through the volunteers' line. Wounded in the retreat to Surbiton, he finds his friend Travers dying and his godson killed. London and the Woolwich arsenal fall. The victors impose a crushing indemnity and take Gibraltar and Malta; Canada and the West Indies go to the United States, India and Australia are lost, and Ireland, independent, falls into strife. Britain is left in lasting poverty, and the narrator blames its complacency, asking his grandchildren to learn the bitter lesson.",
+  "readings": "David Langford's SFE entry on the story calls it 'probably the most important and influential of early Future War stories', a 'dire warning against British jingoist complacency' that imagines a surprise invasion by an unnamed country, plainly Germany. The SFE's 'Future War' entry, following I. F. Clarke's Voices Prophesying War, reads it as a drama-documentary for the campaign to reform and rearm the British Army after the Prussian victories of 1870-71. English Wikipedia says Chesney turned to fiction after letters and articles on the army's weakness failed to move opinion, and credits the story with starting invasion literature; its many replies, the SFE notes, often softened the worst case into happier endings. Its attitude is alarmed and admonitory: a patriotic warning in which unpreparedness brings defeat, the loss of the Empire and lasting poverty, told as an old man's shame.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Future War\"", "url": "https://sf-encyclopedia.com/entry/future_war" },
+    { "label": "Wikipedia (en), \"The Battle of Dorking\"", "url": "https://en.wikipedia.org/wiki/The_Battle_of_Dorking" },
+    { "label": "Project Gutenberg, eBook #65882 (text of the story)", "url": "https://www.gutenberg.org/ebooks/65882", "note": "Read for the synopsis, ending included." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Dorking_(1871).jpg",
+    "edition": "William Blackwood and Sons, Edinburgh and London, 1871 (pamphlet)",
+    "isFirstEdition": true,
+    "notes": "Commons describes it as the 'Front cover of the 1871 pamphlet edition of Sir George Chesney's The Battle of Dorking'; 657 x 924 px; public domain (author died 1895), Public Domain Mark. The pamphlet went through several printings in 1871 and the file does not say which; it is a printed wrapper, which for an 1871 pamphlet serves as its title page. The English Wikipedia infobox shows a 1914 edition (File:Battleofdorking.jpg) instead; the 1871 file is used lower in the article."
+  },
+  "relationLeads": [
+    {
+      "work": "The War of the Worlds (H. G. Wells, 1897)",
+      "corpusId": "the-war-of-the-worlds",
+      "type": "influence",
+      "direction": "later",
+      "quote": "...effectively exploited the power of...",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking", "note": "Only this fragment was obtained verbatim. The sentence says that Wells, in The War of the Worlds (1898), effectively exploited the power of the Dorking story's once-unthinkable idea of foreign troops invading the Home Counties, with the Martian machines wrecking Woking, Surrey. The record of The War of the Worlds already carries a lead to this work from English Wikipedia." }
+    },
+    {
+      "work": "The Battle of Dorking, a Myth: England Impregnable: Invasion Impossible (Anonymous, 1871)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "A measure of the Chesney story's influence is the number of works published in reaction to it, many in the same year.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking", "note": "Listed first among the replies, which 'often reject or water down the minatory worst-case scenario and steer events to some happier conclusion'. Full title as given: '... Or, the Events That Occurred in AD 1871, AD 1921, AD 1971, AD 2000' (1871 chapbook)." }
+    },
+    {
+      "work": "What Happened After the Battle of Dorking; Or, the Victory of Tunbridge Wells (John Charles Stone, 1871)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "These often reject or water down the minatory worst-case scenario and steer events to some happier conclusion, as in",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking", "note": "Published anonymously, 1871 chapbook. The title suggests a continuation that reverses the outcome; the reviewer may prefer 'continuation'." }
+    },
+    {
+      "work": "Chapters from Future History: The Battle of Berlin (Die Schlacht von Königsberg) (Motly Ranke McCauley, 1871)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "later",
+      "quote": "the tables are turned",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking", "note": "Fragment; the entry says the premise is reversed so that Germany is the country invaded. The chapbook is dated 1890 on its face but was published in 1871." }
+    },
+    {
+      "work": "The Other Side at the Battle of Dorking (Maximilian Moltruhn, 1871)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "from a German viewpoint",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking", "note": "Fragment; the entry says it retells the British defeat from a German viewpoint (1871 chapbook)." }
+    },
+    {
+      "work": "The Swoop! or How Clarence Saved England (P. G. Wodehouse, 1909)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "later",
+      "quote": "broadly spoofing the by then well-established Dorking/Invasion subgenre",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Battle of Dorking\"", "url": "https://sf-encyclopedia.com/entry/battle_of_dorking", "note": "The parody targets the subgenre that Dorking founded rather than this story alone." }
+    },
+    {
+      "work": "The Great War in England in 1897 (William Le Queux, 1894)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "In some ways The Great War can be considered an antithesis to The Battle of Dorking",
+      "source": { "label": "Wikipedia (en), \"Invasion literature\"", "url": "https://en.wikipedia.org/wiki/Invasion_literature", "note": "The sentence goes on to contrast Dorking's ending, 'in sombre and irrevocable defeat and decline', with Le Queux's, where Germany helps turn back an attack on London. It states an opposition, not that Le Queux wrote in answer; the reviewer should judge the type." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (entries on Chesney and on the story) and English Wikipedia agree on the anonymous Blackwood's Magazine appearance of May 1871 and the Blackwood pamphlet of the same month; Commons gives the pamphlet imprint as William Blackwood and Sons, Edinburgh and London. Chesney: born Tiverton, Devon, 30 April 1830, died London, 31 March 1895 (SFE). Format: SFE calls the separate edition a chapbook; English Wikipedia's 'Invasion literature' calls the work a novella, consistent with the corpus. The Wikipedia infobox names Lippincott, Grambo & Co as US publisher, whereas SFE gives the two 1871 US editions by Putnam (New York) and Porter and Coates (Philadelphia), without settling which came first. Wikipedia dates the German translation by Wilhelm Hübbe-Schleiden to 1879 (Englands Ende in der Schlacht bei Dorking, Grädener, Hamburg). SFE names Alfred Bate Richards's The Invasion of England (1870) as an earlier, little-read invasion tale, not as a source. Besides the leads recorded, the SFE entry lists by title about fifteen more replies and imitations (The Second Armada by Abraham Hayward, The Siege of London by J. W. M., The Cruise of the Anti-Torpedo by James Payn, The Commune in London by Bracebridge Hemyng, Forewarned! Forearmed! translated from J. M. Trutz-Baumwoll, Camille Debans's Les Malheurs de John Bull, 1884, and later tales up to Ared White's Attack on America, 1939); none is in the corpus index. Chesney's own The New Ordeal (1878-79) was credited to 'The Author of The Battle of Dorking'. SFADB has no page for Chesney (George_Tomkyns_Chesney and George_Chesney both returned 404); no award existed for a work of 1871."
+}

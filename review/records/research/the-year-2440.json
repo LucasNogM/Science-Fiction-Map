@@ -1,0 +1,64 @@
+{
+  "id": "the-year-2440",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published anonymously in 1771 as L'An deux mille quatre cent quarante, rêve s'il en fut jamais, printed in Amsterdam by E. van Harrevelt under a false 'Londres' imprint meant to deceive, and smuggled into France, where it was banned. Mercier revised and expanded it (1774, disputed; 1786 in three volumes; 1799); William Hooper's English translation, Memoirs of the Year Two Thousand Five Hundred, appeared in London in 1772.",
+  "firstEdition": { "publisher": "E. van Harrevelt", "place": "Amsterdam", "year": 1771 },
+  "authors": [
+    { "id": "louis-sebastien-mercier", "name": "Louis-Sébastien Mercier", "nameOriginal": null, "born": 1740, "died": 1814, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "After a heated talk with an English friend about the injustices of the Paris of Louis XV, the narrator falls asleep and wakes as an old man in the year 2440. France has been remade by a peaceful revolution: a philosopher-king rules under a constitution, the Bastille is gone, and reason, enlightenment and justice prevail. Guided through a clean, orderly and renewed Paris, he notes reforms in public life, justice, dress, education and medicine, and the disappearance of the institutions, luxuries and useless goods of his own age; the city keeps no armies. At the King's Library he finds the books of the past reduced to a few volumes, most of them burned as useless or harmful, Voltaire's among them. At last he reaches Versailles, now in ruins, where he meets a weeping old man who is Louis XIV, mourning his folly. A serpent hidden in the ruins bites the narrator, and the bite wakes him from his dream.",
+  "readings": "The SFE (John Clute) calls it an exceedingly popular proto-sf tale told within a sleeper-awakes frame, a rationally governed future France shaped by Enlightenment ideas and Rousseau's neoprimitivism, whose satirical comparisons of old and new Paris reveal time as a means of speculation; it is central to the pre-Revolutionary ferment and to the links between the Enlightenment and the fantastic. Raymond Trousson and Michel Lallement credit it as the first utopia set in another time rather than another place; Trousson also finds it less a programme of revolution than its age's aspirations, 'less twenty-fifth century than eighteenth century improved', with monarchy, nobility, property and family intact. Robert Darnton sees in it a popular, explosive Rousseauism. Banned in France, placed on the Index and burned in Spain, it later let Mercier pose as the Revolution's prophet. Its attitude is hopeful and enthusiastic about reasoned reform.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Mercier, Louis-Sébastien\"", "url": "https://sf-encyclopedia.com/entry/mercier_louis-sebastien" },
+    { "label": "Wikipédia (fr), \"L'An 2440, rêve s'il en fut jamais\"", "url": "https://fr.wikipedia.org/wiki/L%27An_2440,_r%C3%AAve_s%27il_en_fut_jamais" },
+    { "label": "Wikipedia (en), \"The Year 2440\"", "url": "https://en.wikipedia.org/wiki/L%27An_2440" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Mercier_Louis-S%C3%A9bastien,_L%27An_deux_mille_quatre_cent_quarante_1771.jpg",
+    "edition": "E. van Harrevelt, Amsterdam, 1771 (false imprint 'Londres')",
+    "isFirstEdition": true,
+    "notes": "Title page of a 1771 copy scanned from Gallica (ark:/12148/bpt6k6571684d), uploaded by Olaf Simons in 2025 under CC0; used in the French Wikipedia infobox with the caption 'Édition de 1771'. The file page transcribes only 'London, 1771' and does not say which of the 1771 issues it is; many unauthorised editions followed, so whether this is the Van Harrevelt first printing should be checked against the Gallica record."
+  },
+  "relationLeads": [
+    {
+      "work": "New Atlantis (Francis Bacon, 1626)",
+      "corpusId": "new-atlantis",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Mercier's novel has been described as having been inspired by the Enlightenment philosophy of Jean-Jacques Rousseau and by earlier utopian fiction such as Francis Bacon's New Atlantis (1626).",
+      "source": { "label": "Wikipedia (en), \"The Year 2440\"", "url": "https://en.wikipedia.org/wiki/L%27An_2440" }
+    },
+    {
+      "work": "Holland in het jaar 2440 (Betje Wolff, 1777)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Some of the earliest works to be influenced by it are Betje Wolff's Holland in het jaar 2440 (1777), Vladimir Odoyevsky's The Year 4338: Petersburg Letters (1835), and Mary Griffith's Three Hundred Years Hence (1836).",
+      "source": { "label": "Wikipedia (en), \"The Year 2440\"", "url": "https://en.wikipedia.org/wiki/L%27An_2440" }
+    },
+    {
+      "work": "The Year 4338 (Vladimir Odoevsky, 1835)",
+      "corpusId": "the-year-4338",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Some of the earliest works to be influenced by it are Betje Wolff's Holland in het jaar 2440 (1777), Vladimir Odoyevsky's The Year 4338: Petersburg Letters (1835), and Mary Griffith's Three Hundred Years Hence (1836).",
+      "source": { "label": "Wikipedia (en), \"The Year 2440\"", "url": "https://en.wikipedia.org/wiki/L%27An_2440" }
+    },
+    {
+      "work": "Three Hundred Years Hence (Mary Griffith, 1836)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Some of the earliest works to be influenced by it are Betje Wolff's Holland in het jaar 2440 (1777), Vladimir Odoyevsky's The Year 4338: Petersburg Letters (1835), and Mary Griffith's Three Hundred Years Hence (1836).",
+      "source": { "label": "Wikipedia (en), \"The Year 2440\"", "url": "https://en.wikipedia.org/wiki/L%27An_2440" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year: the SFE gives 1771 (Holland, with a 'Londres' imprint 'with intent to deceive'); the English Wikipedia says sources give 1770 or 1771 and that Mercier himself gave both, with Wilkie favouring 1771 (probably summer) since no 1770 edition has been found; the manuscript may date from 1768. Corpus 1771 kept. Place: Amsterdam and Van Harrevelt come from the English Wikipedia; the French Wikipedia infobox gives London, the false imprint. Format: no word count seen; the 1772 English translation filled two volumes and Wikipedia calls it one of the most popular novels of its century, so novel stands. The sleeper's age on waking differs between summaries (the French Wikipedia says 670 years later; the SFE about 500 years). Earlier near-future fictions named by the English Wikipedia as precedents, not as sources (among them The Reign of George VI, 1900-1925, corpus id the-reign-of-george-vi, and Madden's Memoirs of the Twentieth Century, corpus id memoirs-of-the-twentieth-century), are not recorded as leads. No awards existed for a work of this period."
+}

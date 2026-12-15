@@ -1,0 +1,189 @@
+{
+  "coder": "ctx-26 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "a-remarkable-aerial-voyage",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "survival", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ending unknown: the SFE and Da Costa stop at the start of the hazardous journey home, so horizon is kept at 0. Alien-worlds for the tiny moon inside Earth's atmosphere described as a naturalist would (develops: a new kind of body, close to Earth); the balloon ascent is the conventional vehicle. Novum 0 rather than +1: the little world is an object of neutral curiosity. Da Costa calls it a 'more or less humorous' fiction, but the SFE reads it as genuine sf, not satire, so Gate 1 stays in."
+    },
+    {
+      "id": "crusade-in-jeans",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Time travel is conventional: the failed experiment only carries a modern boy and his knowledge into 1212, in the Connecticut Yankee pattern (Buenen calls the device new to the Dutch historical youth novel, so develops is arguable). Society -1 for the unromanticized medieval order of serfs' misery, disease and predatory nobles and clergy, not a dystopia; horizon +1 because Dolf saves and leads many children home or onward, while the crusade fails, Anselmus is lynched and Nicolaas is killed."
+    },
+    {
+      "id": "beyond-the-planet-earth",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "An instructional novel: the multi-chambered rocket, spacesuits, tethers and the orbital base with greenhouses are worked out as engineering, and the survey of the asteroids is aimed at settlement, so both codes develop the ideas rather than use them as conventions. Novum and horizon +2: the conquest of space is a practical promise and the story ends with settlement begun (ending per Fantlab's annotation). Earth's society is not examined (0)."
+    },
+    {
+      "id": "the-garin-death-ray",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The hyperboloid is coded extraordinary-invention, where the codebook places death rays, not future-war: it serves murder, industrial sabotage, a naval battle and deep mining alike. Mode develops for the engineered heat ray made the key to economic and political world power (conventional is arguable); unexplored-earth for the shaft to the gold of the olivine belt. Horizon +1 follows the main text (a workers' uprising topples Garin, who ends wretched on a desert island); the 1926 and 1927 endings differ. Society -1 for decadent capitalist America and Garin's dictatorship, set against the positive Soviet side."
+    },
+    {
+      "id": "the-secret-of-two-oceans",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "extraordinary-invention", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Extraordinary-invention for the experimental submarine Pioneer, a submarine ahead of its time in the Nautilus line; future-war for the near-future clash with Japan and the ultrasonic beam that sinks the Izumo. Society +1: the Soviet crew and state are exemplary, but the patriotic adventure does not offer a full social model (+2 is arguable). Novum +2 because Soviet technology triumphs without doubt; horizon +1 rather than +2, since the boat reaches Vladivostok but the Japanese threat remains."
+    },
+    {
+      "id": "the-bulls-hour",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Society -2 for Tormans, the oligarchy of short-livers and long-livers that the novel mostly shows, set against Earth's communist utopia; novum -1 because the speculative societies are both warning (Tormans) and promise (Earth). Space-colonization for the lost colony of Earthlings, ecological-crisis for its overpopulation, famine and elite-made eco-catastrophe. Horizon +1: Rodis and others die, but a later message reports a peaceful new society on Tormans."
+    },
+    {
+      "id": "definitely-maybe",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Homeostatic Universe, a cosmic law that defends its balance of entropy against reason, is coded new-physics (develops). Freedom-control for the pressure, bribes and threats that make scientists abandon their work; scientific-responsibility for the choice to pursue or give up a discovery. Novum -1 rather than -2: the force is hostile but impersonal, and Vecherovsky still means to study it. Horizon -1: most give up and Malyanov retreats, Vecherovsky alone goes on."
+    },
+    {
+      "id": "the-doomed-city",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society for the City's changing orders, social-engineering for the Mentors' Experiment (job rotation by lot), simulated-reality for the constructed world of the switchable sun, the Wall and the abyss. Freedom-control is central as Amusin's 'model of ideologized consciousness'; identity for Voronin's slide from believer to conformist and the double he shoots. Horizon -1 rather than -2: Uspensky calls it the most hopeless work in Russian literature, but the circular ending reopens Voronin's life in 1951. Gate 1 kept in, though the death-and-waking ending allows a parable or afterlife reading."
+    },
+    {
+      "id": "blue-lard",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "satirizes" },
+        { "code": "new-physics", "mode": "satirizes" },
+        { "code": "alternate-history", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cloned classic writers producing pastiches, a zero-entropy substance and a 1954 of Stalin and Hitler are grotesque parody, so all three are satirizes, though the SFE warns the 'farce' is meant as a literal picture of the Russian world. Gate 1 in: the 2048 laboratory, clones and transfer to the past form a coherent sf frame; a satire boundary is arguable. Stance stays near 0 because the postmodern novel withholds a clear attitude; society -1 for the savage worlds of both strands, and the ending (Stalin a tailor, lard a luxury) is an absurd reset, horizon 0."
+    },
+    {
+      "id": "ascharya-vrittant",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Plot and ending unknown: the sources give only Gopinath's adventurous journey beneath the Earth, probably modelled on Verne, and two searches found nothing more. So the mode is conventional, only one question is coded and the stance is 0 throughout, horizon included. Gate 1 in on Patel's and Banerjee's classification as the first Hindi sf."
+    }
+  ]
+}

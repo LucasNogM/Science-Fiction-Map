@@ -1,0 +1,38 @@
+{
+  "id": "moving-mars",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback, Moving Mars, by Tor, New York, in 1993, with cover art by Wayne Barlowe.",
+  "firstEdition": { "publisher": "Tor", "place": "New York", "year": 1993 },
+  "authors": [
+    { "id": "greg-bear", "name": "Greg Bear", "nameOriginal": null, "born": 1951, "died": 2022, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" } },
+    { "award": "Locus Award", "category": "Science Fiction Novel", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "2nd place in the Locus poll." },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 1994, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "3rd place." },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1995, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "Presented in 1995; Wikipedia calls it the 1994 Nebula." },
+    { "award": "Ignotus Award", "category": "Foreign Novel", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "For the Spanish translation, Marte se mueve." },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 1998, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Bear", "url": "https://www.sfadb.com/Greg_Bear" }, "note": "For the Japanese translation; sfadb's category is 'foreign novel'." }
+  ],
+  "synopsis": "Mars, its society run by family-based Binding Multiples, is pressed by Earth to unify under one government. Casseia Majumdar, who made her name in a student revolt, rises in Martian politics, while her old love Charles Franklin learns, with quantum-logic Thinkers, to 'tweak' physical law. Fearing the discovery, Earth activates hidden 'evolvons' that cripple Martian Thinkers; Mars answers by moving Phobos into orbit around Earth. When Earth invades with nanomachines that kill the president, Casseia, now leading Mars, accepts Charles's desperate plan: he moves the whole planet to orbit a star some 10,000 light-years away, at the cost of his sanity. Years later Casseia looks at the new sky, wondering whether she chose well.",
+  "readings": "The SFE calls it 'a broader and more traditional tale' of Mars's emancipation from a paranoid Earth, mixing politics with scientific discovery; beside Kim Stanley Robinson's Mars books its planet may lack 'resolute argumentation', but it makes up for that with 'a commensurate freedom of sweep', and its title 'is meant literally'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bear, Greg\"", "url": "https://sf-encyclopedia.com/entry/bear_greg" },
+    { "label": "Wikipedia (en), Moving Mars", "url": "https://en.wikipedia.org/wiki/Moving_Mars" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Moving_mars.jpg",
+    "edition": "Tor, New York, 1993 (hardback)",
+    "isFirstEdition": true,
+    "notes": "Fair-use file in the English Wikipedia infobox, captioned 'Cover of first edition (hardcover)'; cover art by Wayne Barlowe per the SFE. Wikimedia Commons has only a flag drawn from the novel, not a cover. License would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Publisher and year agree in the SFE (Tor, New York, 1993) and the English Wikipedia (Tor, 1993, 448 pages). The SFE groups the novel with Queen of Angels, Heads and /Slant/ under 'Quantum Logic' as sharing one world; that is a shared setting, not a narrative series, so the corpus value series null stands. Wikipedia's plot section is flagged as lacking outside sources; the synopsis follows it."
+}

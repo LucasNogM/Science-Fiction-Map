@@ -1,0 +1,32 @@
+{
+  "work": "the-star-wells",
+  "relations": [
+    {
+      "source": "the-star-wells",
+      "target": "rendezvous-with-rama",
+      "type": "homage",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Clarke's novel, whose premise is a Spaceguard watch against bodies striking Earth, refers explicitly to Wells's story of a wandering star passing the planets and nearly destroying Earth. Wikipedia records the mention; a reader report places it in chapter 2. A passing tribute, not a structural debt.",
+      "sources": [
+        {
+          "label": "Wikipedia, \"The Star (Wells short story)\"",
+          "url": "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)",
+          "note": "States that Arthur C. Clarke's novel Rendezvous with Rama mentions the story (section flagged as needing more citations)."
+        },
+        {
+          "label": "Goodreads discussion on Rendezvous with Rama, \"Literary reference inaccuracy\"",
+          "url": "https://www.goodreads.com/topic/show/18835831-literary-reference-inaccuracy?tab=author",
+          "note": "Reader report (2017) that chapter 2 of the novel refers to Wells's \"The Star\", naming a different planet from Wells's text; user-generated, not verified against the novel."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia, \"The Star (Wells short story)\"", "url": "https://en.wikipedia.org/wiki/The_Star_(Wells_short_story)" },
+    { "label": "SFE, \"Comets\"", "url": "https://sf-encyclopedia.com/entry/comets" },
+    { "label": "Web search: \"Rendezvous with Rama\" Wells \"The Star\" 1897 story mentioned Clarke", "url": "https://www.goodreads.com/topic/show/18835831-literary-reference-inaccuracy?tab=author" },
+    { "label": "Google Books API query on Rendezvous with Rama and Wells's The Star (HTTP 429, not retrieved)", "url": "https://www.googleapis.com/books/v1/volumes?q=%22Rendezvous+with+Rama%22+Clarke+%22H.+G.+Wells%22+%22The+Star%22" }
+  ],
+  "notes": "Wikipedia says the story is 'often credited' with founding the impact-disaster subgenre and lists When Worlds Collide (when-worlds-collide), The Wanderer (the-wanderer) and Lucifer's Hammer (Niven and Pournelle, 1977, not in the index) as examples of that subgenre, not as works derived from it; recorded as no relation. It also notes that Flammarion's Omega (omega-the-last-days-of-the-world) preceded the story, without saying Wells drew on it. Clarke's own 'The Star' (the-star-clarke, 1955) shares the title; no source states a link beyond the name. Not in the index: the graphic novel Bloodstar (Richard Corben, 1976), which uses the story as the prelude to its post-apocalyptic plot. The SFE 'Comets' entry does not mention the story. The Rama link rests on Wikipedia and a reader report; the exact wording in the novel was not verified (Google Books returned HTTP 429)."
+}

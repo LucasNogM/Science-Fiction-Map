@@ -1,0 +1,27 @@
+{
+  "work": "the-compass-rose",
+  "relations": [
+    {
+      "source": "new-atlantis",
+      "target": "the-compass-rose",
+      "type": "response",
+      "evidence": "inferred",
+      "strength": 1,
+      "description": "The collection's story 'The New Atlantis' (1975) takes Bacon's title for a dystopian America where the state controls science and independent research is illicit, answering Bacon's utopia of state-sponsored scientific experts. The shared title argues a deliberate reply; Kaźmierczak's paper reads the two works as utopia and dystopia.",
+      "sources": [
+        {
+          "label": "Paweł Kaźmierczak, 'Academia between Utopia and Dystopia: Francis Bacon, Ursula K. Le Guin, and Alasdair MacIntyre' (Ignatianum University Press, 2018; DOAJ record)",
+          "url": "https://oalib-perpustakaan.upi.edu/Record/doaj_704664d5fb2e4af3990707851e17af04",
+          "note": "Search snippet: sets Bacon's utopian New Atlantis beside Le Guin's same-named dystopian work to compare how each links science and society. Full text not retrieved."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (en), The Compass Rose", "url": "https://en.wikipedia.org/wiki/The_Compass_Rose" },
+    { "label": "Web search: Le Guin 'The New Atlantis' 1975 story Bacon title response utopia", "url": "https://www.google.com/search?q=Le+Guin+The+New+Atlantis+1975+Bacon" },
+    { "label": "OALib/DOAJ record of Kaźmierczak's paper (certificate error)", "url": "https://oalib-perpustakaan.upi.edu/Record/doaj_704664d5fb2e4af3990707851e17af04" },
+    { "label": "DOAJ article page (HTTP 403)", "url": "https://doaj.org/article/704664d5fb2e4af3990707851e17af04" }
+  ],
+  "notes": "Wikipedia lists the 20 stories but states no links. The Bacon relation is recorded as inferred: no retrieved source says in so many words that Le Guin answered Bacon; the case rests on the identical title, the inverted treatment of science and state, and the Kaźmierczak paper that pairs them. The SFE was not tried after the fetch limit was reached. Wikipedia has separate articles on 'The Diary of the Rose', 'The Wife's Story' and 'Sur' that were not checked."
+}

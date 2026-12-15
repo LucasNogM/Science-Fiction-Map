@@ -1,0 +1,41 @@
+{
+  "id": "accelerando",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Assembled from nine stories first published in Asimov's Science Fiction from June 2001 ('Lobsters') to 2004, and first published as a whole by Ace Books, New York, in July 2005, followed by Orbit in the UK in August 2005; a free e-book under a Creative Commons licence (BY-NC-ND) appeared alongside.",
+  "firstEdition": { "publisher": "Ace Books", "place": "New York", "year": 2005 },
+  "authors": [
+    { "id": "charles-stross", "name": "Charles Stross", "nameOriginal": null, "born": 1964, "died": null, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "BSFA Award", "category": "Novel", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "Locus Award", "category": "Science Fiction Novel", "year": 2006, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Novel", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "SF Site Readers Poll", "category": "SF/Fantasy Book", "year": 2006, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" }, "note": "4th place in a reader poll without a shortlist." },
+    { "award": "Premio Italia", "category": "International Novel", "year": 2008, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "Seiun Award", "category": "Translated Novel", "year": 2010, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Charles Stross", "url": "https://www.sfadb.com/Charles_Stross" } },
+    { "award": "Stalker Award (Estonian SF Award)", "category": "Translated Novel", "year": 2010, "result": "winner", "source": { "label": "Wikipedia, \"Accelerando\"", "url": "https://en.wikipedia.org/wiki/Accelerando" }, "note": "For the Estonian translation, best translated novel of 2009; not covered by sfadb." }
+  ],
+  "synopsis": "In early-21st-century Amsterdam the 'venture altruist' Manfred Macx finds uploaded lobsters a home in space and sets precedents for machine rights, while his ex-wife Pamela fights him over their daughter Amber. Amber escapes to a Jupiter mining ship, founds a micro-state and leads uploaded crew aboard the Field Circus, a tiny starship, to an alien router near a brown dwarf, where they outwit the Wunch and the predatory economy of a dead Matrioshka brain. Meanwhile the planets are dismantled into a vast computer, posthuman 'Vile Offspring' take the inner system, and returning humans retreat to Saturn. Centuries on, Aineko, once Manfred's robot cat and now a godlike intelligence, returns with Pamela as a bribe, wanting a copy of Manfred; the family's true history comes to light.",
+  "readings": "The SFE calls Accelerando the 'fullest attempt yet in sf to depict the impact of a Singularity on human life', whose 'speculation- and information-dense telling' made it 'one of the most memorable works of the decade'; it adds that Vinge's concept of the Singularity shaped Stross's career more than any other influence.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stross, Charles\"", "url": "https://sf-encyclopedia.com/entry/stross_charles" },
+    { "label": "Wikipedia, \"Accelerando\"", "url": "https://en.wikipedia.org/wiki/Accelerando" },
+    { "label": "Jeremy Lyon, review of \"Survivor\", Tangent", "url": "https://tangentonline.com/?p=357" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Accelerando_(book_cover).jpg",
+    "edition": "Ace Books, New York, 2005 (hardcover)",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article; the caption credits Rita Frangie as cover artist but does not name the edition. SFE credits the Ace first edition's cover to Digital Vision (a stock image), which Frangie may have designed. First edition probable, not confirmed. Non-free file on English Wikipedia, not on Commons (license: citation)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Fix-up: firstPartYear 2001 ('Lobsters', Asimov's, June 2001). Author country GB (born in Leeds, lives in Edinburgh), although the corpus gives the work US for its Ace first edition. Awards to the component stories (Hugo, Nebula, Sturgeon, BSFA and Locus nominations, 2002 to 2005) are the stories', not the book's, and are left out. SFE states no attitude to the Singularity; Wikipedia quotes Stross saying the book only looks like a 'Panglossian techno-optimist novel', with horrors underneath (most humans wiped out and later revived, damaged, by the Vile Offspring). Neither SFE nor Wikipedia tells how Aineko's offer resolves; the last sentence of the synopsis follows the Tangent review of the final story."
+}

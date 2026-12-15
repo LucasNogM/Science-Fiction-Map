@@ -1,0 +1,193 @@
+{
+  "coder": "rel-26 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "dawn",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "Ambivalent: the Oankali are both rescuers and colonisers, and the gene trade both saves humanity and overrides consent; criticism reads both sides. alien-contact could be read as subverts (benevolent rescue turned into colonial coercion); develops chosen. human-nature (the 'Human Contradiction' judged from a non-human vantage) sits between 2 and 3: 2 chosen; the slavery/race reading is folded into colonialism-empire."
+    },
+    {
+      "id": "life-during-wartime",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in, though Kincaid calls it 'a war between science fiction and magical realism'; the psi is drug-induced and militarized, so the frame stays science-fictional (magic-realism boundary is the alternative). Society between -1 and -2 (a war world secretly run by feuding clans, not a dystopian order): -1 chosen. The clans' three-century breeding for psychic power could add genetic-engineering."
+    },
+    {
+      "id": "the-collected-stories-of-philip-k-dick",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs and what SFE singles out (clashing levels of reality, manipulated consensual reality, simulacra): simulated-reality ('Adjustment Team', 'The Electric Ant', 'We Can Remember It for You Wholesale'), robots-androids ('Second Variety', 'Impostor'), social-engineering ('The Minority Report', 'The Mold of Yancy', 'Faith of Our Fathers'); nuclear and future war ('Second Variety', 'Autofac', 'Foster, You're Dead') and psi also recur. personhood between 2 and 3, novum between -1 and -2: the conservative values chosen for a mixed collection."
+    },
+    {
+      "id": "desolation-road",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in: a magic-realist chronicle inside a coherent sf frame (terraformed Mars, ROTECH machines, time equations); reviewers insist it is 'still science fiction', but a science-fantasy or magic-realism boundary is defensible. The second half (corporate 'industrial feudalism', war zone, ghost town) rests on reviews without a detailed ending, so war-violence is held at 1. Horizon between -1 and 0 (the town ends abandoned, but the close insists time can be twisted): 0."
+    },
+    {
+      "id": "hyperion",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Two central questions: storytelling and metafiction (the Canterbury frame, Keats, Silenus) and faith (Duré and the cruciform, Sol's Abraham dilemma, the Shrike pilgrimage). Time-travel covers the Time Tombs moving backward and Rachel's reverse ageing. The volume ends unresolved, so horizon 0; the Ousters, the cruciform resurrection and farcasters are further nova left uncoded for room."
+    },
+    {
+      "id": "the-child-garden",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "identity", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Ambivalent: the society cures cancer and heals the ecology but halves lives and homogenizes; a utopian reading and a gentle-dystopia reading (Boyce's 'shades of 1984', no villains) are both sustained. Society coded -1 from the outsider's view; novum 0 (the viruses cure and condition, the Consensus ends sympathetic). The ending (Milena's death, the Consensus turning outward) rests on reader reviews; the climate-changed London is background, not coded."
+    },
+    {
+      "id": "maps-in-a-mirror",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other': a mixed collection in which sf is one mode among several (Book 1 horror, Book 3 mostly fantasy fables, 'Prentice Alvin' fantasy); sf dominates Books 2, 4 and 5. Coded by recurring elements and singled-out stories: alternative-society ('Unaccompanied Sonata', 'A Thousand Deaths'), alien-contact ('Mortal Gods', 'In the Doghouse'; 'Kingsmeat' is closer to alien-invasion), psi-powers ('Eye for Eye'); 'Ender's Game' (future-war) left out for room. Horizon between 0 and +1 (suffering as a path to grace, against the bleak tales of dread): 0."
+    },
+    {
+      "id": "the-difference-engine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No code covers computing or data processing as such (calculating engines, punch-card administration, a state run on data) when there is no network or inhabited information space; networks-cyberspace was used as the nearest. Proposal: widen networks-cyberspace to computing and information technology in general, or add a code for computing and data."
+      ],
+      "notes": "Society between -1 and -2 (SFE's 'totalitarian bureaucracy' against a meritocratic empire with real gains): -1 chosen. Horizon -1: the Engine order prevails over the Luddites and ends in a self-aware AI simulating London. alternate-history could be argued as originates for steampunk as a form; develops chosen, since steampunk predates it."
+    },
+    {
+      "id": "barrayar",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The uterine replicator (artificial gestation) is the main novum; the Barrayar/Beta contrast is the second; the interstellar setting is backdrop and not coded. Novum +1: the replicator is a rescue set against Barrayar's prejudice against mutation; society -1 (feudal violence, infanticide of mutants) but not dystopian; horizon +1, won through violence and loss."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "the-postman",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Bantam Spectra, New York, in 1985 (hardcover, cover art by Tom Hallman). Its first two parts had appeared in Isaac Asimov's Science Fiction Magazine as the novellas \"The Postman\" (November 1982) and \"Cyclops\" (March 1984); the last part was new.",
+  "firstEdition": { "publisher": "Bantam Spectra", "place": "New York", "year": 1985 },
+  "authors": [
+    { "id": "david-brin", "name": "David Brin", "nameOriginal": null, "born": 1950, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, David Brin", "url": "https://www.sfadb.com/David_Brin" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, David Brin", "url": "https://www.sfadb.com/David_Brin" } },
+    { "award": "Locus Award", "category": "SF Novel", "year": 1986, "result": "winner", "source": { "label": "The Science Fiction Awards Database, David Brin", "url": "https://www.sfadb.com/David_Brin" } },
+    { "award": "John W. Campbell Memorial Award", "category": "Best Science Fiction Novel", "year": 1986, "result": "winner", "source": { "label": "The Science Fiction Awards Database, David Brin", "url": "https://www.sfadb.com/David_Brin" } },
+    { "award": "Science Fiction Chronicle Readers Poll", "category": "Novel", "year": 1986, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, David Brin", "url": "https://www.sfadb.com/David_Brin" }, "note": "2nd place in a reader poll without a shortlist." }
+  ],
+  "synopsis": "In a United States wrecked by war and plagues, Gordon Krantz, a former drama student robbed by bandits in Oregon, finds a dead mail carrier's van and uniform. Wearing it for warmth, he carries letters between villages, claiming to serve a 'Restored United States'; desperate people believe him, and the lie becomes a symbol of hope. In Corvallis he learns that Cyclops, the town's thinking machine, is dead, its voice faked by scientists. Gordon joins them against the Holnists, violent survivalists, and wins the Umpqua people to the fight. He learns that the Holnists are also opposed in the south under a Bear Flag, and the book closes hinting that such communities may unite to rebuild civilization.",
+  "readings": "The SFE reads it as a 'worryingly Pastoral' Ruined-Earth tale in which a dead mail carrier's uniform gives a fledgling community a symbolic focus; the novel 'eulogizes Yankee decencies without much analysing the hugely complex cultural matrix that shaped them', and its war against the Holnists becomes 'a less than convincing conflict between Heroes and Supervillains'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brin, David\"", "url": "https://sf-encyclopedia.com/entry/brin_david" },
+    { "label": "Wikipedia, The Postman", "url": "https://en.wikipedia.org/wiki/The_Postman" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ThePostman(1stEd).jpg",
+    "edition": "Bantam Spectra, New York, 1985, hardcover, cover art by Tom Hallman",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Cover of first edition (hardcover)'; a 1985 jacket, so presumably a non-free file on English Wikipedia (license `citation`), not on Commons. The artist is credited by the SFE, not by Wikipedia."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, author, title and fix-up format agree in the SFE (Bantam Spectra, 1985; parts in Asimov's, November 1982 and March 1984) and Wikipedia (Bantam, 1985; 'The Postman' 1982 and 'Cyclops' 1984). firstPartYear would be 1982. The two novellas' own Hugo nominations (1983, 1985) and Locus places (4th 1983, 14th 1985) belong to the stories, not to the book, and are left out. The Wikipedia plot sketches the ending only loosely and carries a 'needs more citations' banner; the synopsis keeps to what it states. Brin: born Glen David Brin, 6 October 1950, Glendale, California (SFE)."
+}

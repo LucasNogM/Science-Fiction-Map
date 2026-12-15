@@ -1,0 +1,41 @@
+{
+  "id": "the-brick-moon",
+  "identity": {
+    "checked": ["year", "authors", "titles.main"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in three parts as \"The Brick Moon: From the Papers of Captain Frederic Ingham\" in The Atlantic Monthly (Boston), vol. 24, nos. 144-146, October to December 1869 (part one, pp. 451-460); the sequel \"Life in the Brick Moon\" followed in the February 1870 issue. The two were joined as one narrative in Hale's collection His Level Best and Other Stories (James R. Osgood, Boston, 1873) and reprinted in The Brick Moon and Other Stories (Little, Brown, Boston, 1899).",
+  "firstEdition": { "publisher": "The Imprint Society", "place": "Barre, Massachusetts", "year": 1971 },
+  "authors": [
+    { "id": "edward-everett-hale", "name": "Edward Everett Hale", "nameOriginal": null, "born": 1822, "died": 1909, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Captain Frederic Ingham recounts how he and his college friends conceived a way to help ships find their longitude: a hollow brick sphere two hundred feet across, hurled by two great fly-wheels into an orbit four thousand miles up, as a fixed meridian in the sky. Years later their friend George Orcutt, grown rich, and the preacher Ben Brannan raise the money, and it is built in a remote township. Near completion, with families living inside, spring floods shift its foundation; it slides onto the turning wheels and is flung into space with thirty-seven people aboard. More than a year later Ingham finds it reported as a new asteroid and, through a telescope, sees people moving on it. The colonists signal in Morse code by long and short jumps: all well. They grow plants, catch rain, hold lectures, plays and sermons, have two babies, and want no government; offered law books, Orcutt refuses them. A parcel shot up to them mostly burns. Back on Earth, Ingham's friends, after a summer by the sea, decide they too have lived in a little world of their own, and wonder what great cities give that such a world cannot.",
+  "readings": "The SFE calls it 'probably the first even remotely convincing attempt to describe an artificial Earth satellite', told in a loose club-story frame under Captain Ingham, and the work by which Hale 'is of greatest sf importance'; Sam Moskowitz (Explorers of the Infinite) ranks Hale first among the pioneers of the earth satellite, ahead of Tsiolkovsky and Oberth, and the Wikipedia article notes its foresight of satellite navigation. Robert Wilfred Franson (2009) finds it windy but stresses the 'Christian Utopia theme' that Moskowitz discounts: the stranded colonists form a Sandemanian community beyond Earth's laws, without quarrels or government. The attitude is enthusiastic and gently comic: engineering serves a practical end, the accident turns into a small utopia, and the close sets that 'little world of our own' against the large cities and institutions of Hale's Boston.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Hale, Edward Everett\"", "url": "https://sf-encyclopedia.com/entry/hale_edward_everett" },
+    { "label": "Wikipedia (en), \"The Brick Moon\"", "url": "https://en.wikipedia.org/wiki/The_Brick_Moon" },
+    { "label": "Robert Wilfred Franson, \"The Brick Moon\" (review), Troynovant, 2009", "url": "https://www.troynovant.com/Atalanta/Bookcase-G/Hale-Edward Everett/Brick-Moon.html", "note": "Discusses Sam Moskowitz's chapter on Hale in Explorers of the Infinite." },
+    { "label": "Project Gutenberg, The Brick Moon, and Other Stories", "url": "https://gutenberg.org/files/1633/1633-h/1633-h.htm", "note": "Full text of the four parts, read for the plot and ending." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Atlantic_Monthly_Volume_24.djvu",
+    "edition": "The Atlantic Monthly, vol. 24 (July-December 1869), Boston, 1869",
+    "isFirstEdition": true,
+    "notes": "A 780-page DjVu scan on Commons of the bound volume containing the first three parts (Internet Archive item atlantic24bostuoft; Public Domain Mark; indexed on English Wikisource). The volume's title page, or the story's first page in no. 144 (p. 451), would have to be extracted from it. The file's metadata names the publisher as 'Atlantic Monthly Co.'; the 1869 imprint itself was not checked. The Atlantic of 1869 had no illustrated covers. The English Wikipedia infobox image (File:The_Brick_Moon_from_NASA_archive.jpg) is an undated illustration of unknown origin from a NASA archive, not an edition image. No image of the 1873 Osgood collection was found."
+  },
+  "relationLeads": [
+    {
+      "work": "Another Brick in the Moon (Adam Roberts, 2014)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "spoofs, mildly, the implausibilities of the original",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Hale, Edward Everett\"", "url": "https://sf-encyclopedia.com/entry/hale_edward_everett", "note": "Roberts's 'Sequel by Another Hand' in The Brick Moon & Another Brick in the Moon (2014); being a parodic sequel, 'subversion' is an alternative type." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Identity agrees in the SFE (Atlantic Monthly, October-December 1869; sequel February 1870), Wikisource (vol. 24, no. 144, October 1869) and the English Wikipedia. The corpus record appears to cover the serial and its sequel together, as the 1873 book joined them. First book appearance: the SFE gives His Level Best and Other Stories, James R. Osgood, Boston, 1873, and says a Roberts Brothers edition dated 1872 (cited in the batch's relevance note) is a misdated reprint. firstEdition records the first book of its own, The Brick Moon: From the Papers of Captain Frederic Ingham (The Imprint Society, Barre, Massachusetts, 1971, illustrated by Michael McCurdy); the reviewer may prefer null with the 1873 collection in firstPublication. Format 'novella' not re-checked; the batch's Gutenberg estimate of about 22,000 words for the four parts supports it. The Gutenberg edition's preface (Roxbury, 1899) dates the Atlantic publication to 1870-1871, which the magazine itself contradicts. Later echoes not recorded as leads: the 'Brick Moon' station in Pratchett and Baxter's The Long War (2013) and The Long Mars (2014); Asaph Hall's 1877 letter likening Deimos to the Brick Moon. No awards (pre-genre)."
+}

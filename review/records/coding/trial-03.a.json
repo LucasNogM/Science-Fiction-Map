@@ -1,0 +1,113 @@
+{
+  "coder": "trial-03 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "the-martian-chronicles",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Colonization mode is develops (the American frontier, with its prejudices and the Martians' extinction, carried to Mars); subverts is a defensible alternative, since the book turns the conquest-of-space story into elegy and failure. Horizon +1 rather than -1: Earth's civilization ends in nuclear war, but the closing story, 'The Million-Year Picnic', is a deliberate new start, the Station Eleven pattern of collapse ending in hope; alienation is kept at 1 because the SFE's loneliness is mostly mood."
+    },
+    {
+      "id": "nova",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "A question code for myth and legend (the retelling of myths and archetypes through a speculative frame) is missing: Nova's main critical reading is the fusion of the Prometheus and Grail stories, with tarot as a working science. Coded art-culture, which covers storytelling and metafiction but not myth as such."
+      ],
+      "notes": "Main novum is the space-opera frame of a galaxy whose economy and politics run on Illyrion; new-physics (Illyrion, the nova dive) could be argued as main, but the star serves as the mythic object of the quest, hence conventional. Society 0 rather than -1: the colonial mining economy and the Reds' power are criticized (Rivera), but the pluralistic society with its socket labour is not presented as broken; only one central question, since the postcolonial reading of the economics is one critic's."
+    },
+    {
+      "id": "dune-messiah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Prescience as a trap (every alternative worse, the blind emperor living out his vision) is taken as the main novum; the ghola Hayt and the Bene Gesserit breeding plot are genetic-engineering (cloning, breeding programme). Society -1 rather than -2: the theocratic empire and its jihad are the target of Herbert's 'beware of heroes', but the novel shows them through court intrigue rather than as a systematically oppressive daily order, so the more conservative value was chosen."
+    },
+    {
+      "id": "squaring-the-circle",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "A question code for the city and the built environment (urbanism, architecture, how the form of a place shapes the society within it) is missing: Squaring the Circle is a 'pseudotreatise of urbogony' in which each city's architecture embodies its social order. Coded good-society, the nearest, with history-civilization for the five millennia of urban history."
+      ],
+      "notes": "Agree with fabulation: a cycle of imaginary-city portraits in the manner of Calvino, some set in futures (Motopia's human-car hybrids, Selenia on the Moon), others dreamlike or allegorical. Mode satirizes because the cities are parables that treat their own social designs ironically (Vavylon's greased ramps, Motopia); develops is an alternative. Only one novum is coded, as the futuristic devices belong to single pieces; horizon 0 because the cycle has no overall outcome, though single pieces such as Motopia end bleakly."
+    },
+    {
+      "id": "gloriana",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alternate-history", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "alternate-history requires a history that diverged at a point of change, but Gloriana's Albion is an alternate-world reimagining of Elizabethan England with no point of divergence (and hints of a multiverse, with visitors from other worlds but no crossing in the story). The definition should say whether such counterfactual alternate worlds belong to alternate-history or parallel-worlds; coded alternate-history, the nearest."
+      ],
+      "notes": "Gate 1 doubt: there is no magic and no technology; the only science-fictional device is the alternate world, used as the setting of a Spenserian anti-romance (World Fantasy and Campbell Memorial awards), so fabulation fits, but a reviewer could judge the device ornamental. The Golden Age state, kept by secret murders and abductions, is coded alternative-society in subverts mode; novum 0 because the alternate world is a setting, and horizon 0 because the ending resolves the queen's private frustration while leaving Albion's future open (the SFE's 'ambiguous sexual fable' was not taken as a deliberate ambivalence)."
+    }
+  ]
+}

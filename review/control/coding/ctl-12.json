@@ -1,0 +1,354 @@
+{
+  "coder": "ctl-12",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "second ending|white",
+      "title": "Second Ending",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Second Ending\"", "url": "https://en.wikipedia.org/wiki/Second_Ending" },
+        { "label": "SFE, entry \"White, James\"", "url": "https://sf-encyclopedia.com/entry/white_james" }
+      ],
+      "notes": "Last man after nuclear war, tended by robots through ages of suspended animation; hope comes when the robots take him to a world with a robot-made unwarlike humanity, so horizon +1 at the cost of the old humanity."
+    },
+    {
+      "key": "chthon|anthony",
+      "title": "Chthon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "love-desire", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Chthon (novel)\"", "url": "https://en.wikipedia.org/wiki/Chthon_(novel)" },
+        { "label": "SFE, entry \"Anthony, Piers\"", "url": "https://sf-encyclopedia.com/entry/anthony_piers" }
+      ],
+      "notes": "Self-discovery in a garnet-mine prison whose caverns have become an intelligence, with the empathic Minion women as a human variant; Aton masters his Minion side and Chthon revises its contempt for humanity, so horizon +1."
+    },
+    {
+      "key": "there will be time|anderson",
+      "title": "There Will Be Time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"There Will Be Time\"", "url": "https://en.wikipedia.org/wiki/There_Will_Be_Time" },
+        { "label": "Science Fiction Ruminations, review of \"There Will Be Time\"", "url": "https://sciencefictionruminations.com/2013/08/16/book-review-there-will-be-time-poul-anderson-1972/" },
+        { "label": "The Thumbnail Book Reviews, \"There Will Be Time\"", "url": "https://research.ssl.berkeley.edu/~jmcd/book/revs3/twbt.html" }
+      ],
+      "notes": "Ending not found in Wikipedia or two reviews (SFE refused the connection), so horizon kept at 0; a born time-traveller turns against the racist Eyrie before a pollution-and-nuclear collapse that leads to the Maurai future."
+    },
+    {
+      "key": "cirque|carr",
+      "title": "Cirque",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "deep-time", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Goodreads, \"Cirque\" (description and reader reviews)", "url": "https://www.goodreads.com/book/show/2819648" }
+      ],
+      "notes": "No Wikipedia article and SFE refused the connection; from the blurb and reviews, a far-future religious allegory where a creature rising from the city's abyss is persecuted for what it is not; ending called ambivalent, so horizon 0, and the creature's nature (alien-contact) is uncertain."
+    },
+    {
+      "key": "friday|heinlein",
+      "title": "Friday",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Friday (novel)\"", "url": "https://en.wikipedia.org/wiki/Friday_(novel)" }
+      ],
+      "notes": "An engineered 'artificial person' courier hides her nature in a balkanized, corporate-ruled North America; she escapes a decaying Earth and forms a new group family on a colony world, so horizon +1."
+    },
+    {
+      "key": "vergil in averno|davidson",
+      "title": "Vergil in Averno",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: the magus Vergil of medieval legend in an alternate ancient Italy of sorcery and alchemy",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Vergil in Averno\"", "url": "https://en.wikipedia.org/wiki/Vergil_in_Averno" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "assemblers of infinity|anderson",
+      "title": "Assemblers of Infinity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0 },
+      "proposals": [
+        "nanotechnology: self-replicating molecular machines (assemblers) as a speculative element; no code covers it, coded through the structure they build (artifacts-megastructures)"
+      ],
+      "sources": [
+        { "label": "Wikipedia, \"Assemblers of Infinity\"", "url": "https://en.wikipedia.org/wiki/Assemblers_of_Infinity" },
+        { "label": "Worlds Without End, \"Assemblers of Infinity\"", "url": "https://www.worldswithoutend.com/novel.asp?ID=173" }
+      ],
+      "notes": "Wikipedia is a stub and SFE refused the connection; self-replicating nanomachines build a structure on the lunar far side while scientists ask whether it is alien or a human experiment gone wrong; ending not found, so horizon 0."
+    },
+    {
+      "key": "frameshift|sawyer",
+      "title": "Frameshift",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Sawyer, Robert J\"", "url": "https://sf-encyclopedia.com/entry/sawyer_robert_j" },
+        { "label": "Infinity Plus, review of \"Frameshift\"", "url": "https://infinityplus.co.uk/nonfiction/fshift.htm" },
+        { "label": "SFWRITER.COM, \"Writing Frameshift\" (author interview, via search summary)", "url": "https://sfwriter.com/arpitt.htm" }
+      ],
+      "notes": "Near-future genetics thriller: a researcher at risk of Huntington's, his telepath partner, an insurer culling bad genes, a Nazi war criminal and a Neanderthal-obsessed Nobel laureate; no Wikipedia article; Sawyer refused a cure but calls the ending inspiring, so horizon +1."
+    },
+    {
+      "key": "collapsium|mccarthy",
+      "title": "The Collapsium",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "good-society", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Collapsium\"", "url": "https://en.wikipedia.org/wiki/The_Collapsium" },
+        { "label": "NESFA, review of \"The Collapsium\"", "url": "https://archive.nesfa.org/reviews/Olson/Collapsium.html" }
+      ],
+      "notes": "Comic hard-SF in a post-scarcity Queendom of Sol where 'fax' backups make people immortal; the genius Bruno repeatedly saves the system from a sabotaged collapsium ring falling into the Sun; the ending is inferred from that pattern, so horizon +1 rather than +2."
+    },
+    {
+      "key": "knight|wolfe",
+      "title": "The Knight",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: a boy taken by the Aelf into a magical world of Norse and Arthurian myth",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Wizard Knight\"", "url": "https://en.wikipedia.org/wiki/The_Wizard_Knight" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "making money|pratchett",
+      "title": "Making Money",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: comic Discworld novel with magic and golems",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Making Money\"", "url": "https://en.wikipedia.org/wiki/Making_Money" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "mechanique|valentine",
+      "title": "Mechanique: A Tale of the Circus Tresaulti",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: circus performers given steel skeletons through magic, steampunk atmosphere only",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Valentine, Genevieve\"", "url": "https://sf-encyclopedia.com/entry/valentine_genevieve" }
+      ],
+      "notes": "SFE files it among her fantasy and says the skeletons come 'through Magic'; the war-torn setting gives no speculative frame for them."
+    },
+    {
+      "key": "barsk|schoen",
+      "title": "Barsk: The Elephants' Graveyard",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Lawrence M. Schoen\"", "url": "https://en.wikipedia.org/wiki/Lawrence_M._Schoen" },
+        { "label": "The StoryGraph, reader review of \"Barsk\" (via search summary)", "url": "https://beta.thestorygraph.com/reviews/24629a27-d1d8-489a-928c-afcc8d182d67" }
+      ],
+      "notes": "No Wikipedia article on the novel, SFE has no entry and review sites refused; premise from search summaries: uplifted elephant-like Fant, exiled to rainy Barsk, make koph, a drug that lets Speakers summon the recently dead, amid prejudice and a genocidal plot; ending not found, so horizon 0."
+    },
+    {
+      "key": "trail of lightning|roanhorse",
+      "title": "Trail of Lightning",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Navajo gods, monsters, witches and clan powers in a world where magic returned with a cataclysmic flood",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Trail of Lightning\"", "url": "https://en.wikipedia.org/wiki/Trail_of_Lightning" }
+      ],
+      "notes": "The post-apocalyptic near-future setting is only a backdrop: the article calls the catastrophe supernatural and every marvel is myth or magic, so out rather than science-fantasy."
+    },
+    {
+      "key": "spare man|kowal",
+      "title": "The Spare Man",
+      "gate1": "boundary",
+      "boundaryKind": "mystery",
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Spare Man\"", "url": "https://en.wikipedia.org/wiki/The_Spare_Man" }
+      ],
+      "notes": "Comic Thin Man-style whodunit on a Mars-bound space liner, with remote-piloted robots as the murder method; the impostor killer is caught and the couple's honeymoon resumes, so horizon +1."
+    },
+    {
+      "key": "wearing the lion|wiswell",
+      "title": "Wearing the Lion",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Greek mythology retelling with Heracles, Hera and the monsters of his labours",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Penguin Random House, \"Wearing the Lion\" (publisher description)", "url": "https://www.penguinrandomhouse.com/books/773374/wearing-the-lion-by-john-wiswell/" },
+        { "label": "SFE, entry \"Wiswell, John\"", "url": "https://sf-encyclopedia.com/entry/wiswell_john" }
+      ],
+      "notes": "No Wikipedia article on the novel and SFE only lists it, so the publisher's description was used."
+    }
+  ]
+}

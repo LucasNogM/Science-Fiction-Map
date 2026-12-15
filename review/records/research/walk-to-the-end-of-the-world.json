@@ -1,0 +1,33 @@
+{
+  "id": "walk-to-the-end-of-the-world",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a paperback original by Ballantine Books, New York, in 1974, as Walk to the End of the World, the first book of the Holdfast Chronicles.",
+  "firstEdition": { "publisher": "Ballantine Books", "place": "New York", "year": 1974 },
+  "authors": [
+    { "id": "suzy-mckee-charnas", "name": "Suzy McKee Charnas", "nameOriginal": null, "born": 1939, "died": 2023, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "James Tiptree Jr. Award", "category": "Retrospective", "year": 1996, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Suzy McKee Charnas", "url": "https://www.sfadb.com/Suzy_McKee_Charnas" }, "note": "Retrospective award, given the same year to the sequel Motherlines." }
+  ],
+  "synopsis": "Long after wars and pollution have wrecked the Earth in the 'Wasting', the men of the Holdfast, a seaside community living on seaweed, kelp and hemp, blame women for the catastrophe. They hold the women, called fems, as slaves for breeding and drudge labour, and take baby boys to the Boyhouse, so that no father knows his son; fear that sons will overthrow their fathers shapes the whole society. Eykar Bek, Endtendant of Endpath, the state euthanasia station, sets out with other men on a journey across the decaying Holdfast, joined by the fem Alldera, a messenger linked to the fems' hidden resistance. The sources read do not tell the ending; the series blurb says Alldera escapes and is taken in by a tribe of free women, where Motherlines begins.",
+  "readings": "SFE describes the Holdfast as an 'elaborately structured, neurotic' misogynist dystopia whose rule by old men, male homosexuality and disgust at reproduction 'clearly knowingly' echo Burdekin's Swastika Night. It calls the series 'emotionally intense and tightly argued', notable for the 'extreme clarity' of Charnas's 'dramatic examinations of extreme positions'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Charnas, Suzy McKee\"", "url": "https://sf-encyclopedia.com/entry/charnas_suzy_mckee" },
+    { "label": "Wikipedia (en), \"The Holdfast Chronicles\"", "url": "https://en.wikipedia.org/wiki/Walk_to_the_End_of_the_World", "note": "The title redirects to a stub on the series; no plot." },
+    { "label": "Worlds Without End, review of Walk to the End of the World", "url": "https://worldswithoutend.com/novel_review.asp?ID=8479", "note": "Reader review; used for the setting and the fems' hidden resistance. Opened because neither SFE nor Wikipedia gives a plot." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:WalkToTheEndOfTheWorld.jpg",
+    "edition": "Ballantine Books, New York, 1974, paperback",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file from the infobox of the English Wikipedia article on the Holdfast Chronicles; licence would be 'citation'. The file page describes it as 'First edition of first book in the series' but names neither publisher nor artist; the edition is inferred from that description and from SFE's first edition. A Wikimedia Commons search found no image of the book."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in SFE (Ballantine, New York, 1974), sfadb and Wikipedia, so the identity is sound; confidence is medium because the content is thin. Neither SFE nor Wikipedia (only a series stub) gives the plot or the ending; one reader review and two searches did not give the ending either, so the synopsis states the setup and marks the ending as unknown, using the series blurb (seen in search results) for Alldera's escape. A coder should check the ending. The Locus poll place (21st, novel, 1975) is left out; the Gaylactic Spectrum Hall of Fame (2003) went to the whole series and is not the work's. For a reviewer: SFE states that the novel 'clearly knowingly' echoes Katharine Burdekin's Swastika Night (1937); not recorded as a relation lead because light records carry none."
+}

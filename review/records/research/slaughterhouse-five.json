@@ -1,0 +1,42 @@
+{
+  "id": "slaughterhouse-five",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by Delacorte Press/Seymour Lawrence, New York, on 31 March 1969, as Slaughterhouse-Five, or The Children's Crusade: A Duty-Dance with Death (jacket design by Paul Bacon).",
+  "firstEdition": { "publisher": "Delacorte Press/Seymour Lawrence", "place": "New York", "year": 1969 },
+  "authors": [
+    { "id": "kurt-vonnegut", "name": "Kurt Vonnegut", "nameOriginal": null, "born": 1922, "died": 2007, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1970, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kurt Vonnegut Jr", "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 1970, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kurt Vonnegut Jr", "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr" } }
+  ],
+  "synopsis": "A narrator who, as a prisoner of war, survived the firebombing of Dresden tells how hard this book was to write. Billy Pilgrim, an optometrist from Ilium, New York, has come 'unstuck in time' and lives the moments of his life out of order. Captured in the Battle of the Bulge with the bully Roland Weary, whose death from gangrene leads fellow prisoner Paul Lazzaro to swear revenge on Billy, he is held in Dresden, survives the Allied firebombing in a slaughterhouse meat locker and then digs out corpses; Edgar Derby is shot for taking a teapot. After the war Billy breaks down, marries and prospers. On his daughter's wedding night he is abducted by Tralfamadorians, who see all moments at once and shrug at death, and is displayed in a zoo with the film star Montana Wildhack. After a plane crash in 1968, while his wife dies hurrying to his bedside, he begins to preach the Tralfamadorian message. He foresees his own death and accepts it: in 1976 an assassin hired by Lazzaro shoots him at a Chicago lecture. The book closes in Dresden in spring 1945, with the war over and a bird asking 'Poo-tee-weet?'",
+  "readings": "The SFE entry calls it 'the central text in Vonnegut's career', his most successful though not his best novel, gathering the imagery of his work around the Dresden firestorm he lived through; the refrain 'So it goes' is 'seemingly slick (but cumulatively devastating)', and Billy's choice to live only in happy moments is 'a Time Opera where good things happen'. Much criticism asks whether the book is quietist: Charles Harris finds its main idea to be 'resigned acceptance', Anthony Burgess 'a kind of evasion', Alfred Kazin an 'arch fatalism', and Tony Tanner 'total sympathy' with quietism, while Robert Merrill and Peter A. Scholl note that critics 'seem to think' Vonnegut shares the Tralfamadorian view. Aleksandra Czajkowska reads Billy as an untreated trauma victim. The attitude is anti-war and darkly comic, with its fatalism open to doubt.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vonnegut, Kurt Jr\"", "url": "https://sf-encyclopedia.com/entry/vonnegut_kurt_jr" },
+    { "label": "Wikipedia (en), \"Slaughterhouse-Five\"", "url": "https://en.wikipedia.org/wiki/Slaughterhouse-Five", "note": "Plot; themes; critics on quietism (Merrill and Scholl, Burgess, Harris, Kazin, Tanner); Czajkowska on trauma; reception." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Slaughterhouse-Five_(first_edition)_-_Kurt_Vonnegut.jpg",
+    "edition": "Delacorte Press/Seymour Lawrence, New York, 1969, hardcover (jacket design by Paul Bacon)",
+    "isFirstEdition": true,
+    "notes": "On Wikimedia Commons, tagged public domain in the US because the 1969 jacket was published without a copyright notice; it may still be protected in countries that do not apply the rule of the shorter term. Paul Bacon is credited on the jacket flap, per the file page; SFE also credits Bacon."
+  },
+  "relationLeads": [
+    {
+      "work": "The Sirens of Titan (Kurt Vonnegut, 1959)",
+      "corpusId": "the-sirens-of-titan",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "One leading character takes advantage of an extratemporal coign of vantage, a 'chronosynclastic infundibulum' from which all moments appear co-existent – a theme which crops up again, along with the Tralfamadorians, in Vonnegut's novel about the firestorming of Dresden, Slaughterhouse-Five.",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Vonnegut, Kurt Jr\"", "url": "https://sf-encyclopedia.com/entry/vonnegut_kurt_jr", "note": "Same author: the later novel reuses the Tralfamadorians and the theme of co-existent time." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Delacorte Press/Seymour Lawrence, 1969) and Wikipedia (Delacorte, 31 March 1969). The 1972 film won a Hugo (Dramatic Presentation), which belongs to the film, not the novel. Wikipedia also reports that the opening 'Listen' 'has been said to mimic' Beowulf's 'Hwaet!' and that Stanley Schatt reads the book as contrasting Bunyan's Pilgrim's Progress with Billy's story; both left out as minor. Kilgore Trout, introduced in God Bless You, Mr Rosewater (1965), recurs here and in Breakfast of Champions (1973), a shared character rather than a stated relation."
+}

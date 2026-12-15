@@ -1,0 +1,33 @@
+{
+  "id": "waldo",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in Astounding Science-Fiction, August 1942 (vol. 29 no. 6), as by Anson MacDonald. Its first book appearance was Heinlein's two-novella volume Waldo & Magic, Inc. (Doubleday, Garden City, 1950), reissued as Waldo: Genius in Orbit (Avon, 1958).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "robert-a-heinlein", "name": "Robert A. Heinlein", "nameOriginal": null, "born": 1907, "died": 1988, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Retro Hugo Award", "category": "Novella", "year": 2018, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Robert A. Heinlein", "url": "https://www.sfadb.com/Robert_A_Heinlein" }, "note": "The 1943 Retro Hugo, presented at Worldcon 76 (San Jose) in 2018; Locus's results page lists it too." }
+  ],
+  "synopsis": "A brilliant dancer leaves the stage to go and practise neurosurgery; the story then tells how he got there. In a future run on broadcast power, the deKalb receptors that drive every vehicle and machine begin to fail, and North American Power-Air's chief engineer, Stevens, turns to Waldo Farthingwaite-Jones. Born with myasthenia gravis, too weak to hold a spoon, Waldo is a rich, misanthropic inventor who lives in his orbital home, Freehold, and works through the remote manipulators named after him. He agrees only when his old physician, Grimes, who suspects that broadcast power is sapping human health, presses him. A failed deKalb has been revived by Gramps Schneider, an old Pennsylvania hex doctor, who tells Waldo that the mind can draw power from an 'Other World' and lends him the strength to lift a cup. Waldo concludes that people worn down by broadcast power pass their fatigue to the machines, repairs deKalbs so that they draw on the Other World, and forces the company into a rich settlement. Learning to reach that power himself, he builds up his body, walks out of his ship on Earth, and becomes the dancer and surgeon of the opening.",
+  "readings": "The SFE notes that the story 'gave rise to a significant item of Terminology': real remote manipulators came to be called waldoes, a term later used by NASA. George Slusser (EBSCO Research Starters, 2019) reads it as 'a deep exploration of the relationship between mind and body': Waldo is healed when he unites them instead of separating them, 'dualism is bested', and the 'boundaries between science and magic are more porous than they appear'. Whether its Other World makes it science fiction or fantasy has been debated since Panshin's study of Heinlein (1968). L. Sprague de Camp (1950) praised Heinlein's 'prodigality of invention' and 'shrewd grasp of human nature' but felt the story 'peter[ed] out at the end'. Its outlook is hopeful: the misanthropic hero is cured and rejoins humanity, though broadcast power is shown quietly harming the people who depend on it.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Heinlein, Robert A\"", "url": "https://sf-encyclopedia.com/entry/heinlein_robert_a" },
+    { "label": "Wikipedia, Waldo (short story)", "url": "https://en.wikipedia.org/wiki/Waldo_(short_story)", "note": "Plot, NASA's use of the term, and L. Sprague de Camp's review (Astounding, August 1950)." },
+    { "label": "George Slusser, \"Waldo and Magic, Inc. by Robert Heinlein\", EBSCO Research Starters (2019)", "url": "https://www.ebsco.com/research-starters/literature-and-writing/waldo-and-magic-inc-robert-heinlein" }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Waldo_Astounding_SF_Aug_1942.jpg",
+    "edition": "Astounding Science-Fiction, August 1942 (Street & Smith, New York)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use, 269 x 370 px), the article's infobox image, captioned '1942 original publication magazine cover'; its description page muddles it with the 1950 book jacket, but its upload note and licence section call it the magazine cover of the first appearance. Artist not named. A free alternative on Commons is the first book appearance, the Doubleday jacket of Waldo & Magic, Inc. (1950), tagged PD-US-no-notice: https://commons.wikimedia.org/wiki/File:Waldo_%26_Magic,_Inc._(1950)_1st_edition_dust_jacket.jpg (a front-cover file of the same book is in the same category). No 1942 Astounding issue was found on Commons."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, magazine and pseudonym agree in the SFE and Wikipedia. Wikipedia's lead calls it a 'short story', but sfadb and the Retro Hugo place it in the novella category, which supports the corpus format. firstEdition is null because the novella has never had a book of its own: Waldo & Magic, Inc. joins it with an unrelated novella; a reviewer may decide that a book named after it counts. The Retro Hugo is recorded under 2018, the year of presentation, per the protocol. The Panshin point in the readings comes from a search excerpt of an eNotes essay (Panshin's Heinlein in Dimension, 1968, treating it as science fiction against a reader who calls it fantasy), not from the book itself."
+}

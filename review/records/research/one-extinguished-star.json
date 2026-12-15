@@ -1,0 +1,30 @@
+{
+  "id": "one-extinguished-star",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a book, Једна угашена звезда: илустровани роман (One Extinguished Star: An Illustrated Novel), by the printing house of D. Dimitrijević in Belgrade in 1902. A facsimile reprint was issued in 2006 by the Lazar Komarčić Society of Fantasy Enthusiasts.",
+  "firstEdition": { "publisher": "Štamparija D. Dimitrijevića", "place": "Belgrade", "year": 1902 },
+  "authors": [
+    { "id": "lazar-komarcic", "name": "Lazar Komarčić", "nameOriginal": "Лазар Комарчић", "born": 1839, "died": 1909, "country": "RS", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A narrator dozing during an astronomy lecture is led through space by the spirit of the astronomer Pierre-Simon Laplace. After brief visits to the Moon and the star Mizar, they reach Arudža-Dari, an imaginary planet of the Amadurama system, where they find the remains of an extinct but advanced civilization that controlled its climate, used solar energy and built with techniques a modern reader might liken to holograms. Laplace instructs him on how stars and planets form and die and on Darwinian evolution, while the spirit of an imperial librarian praises the vanished civilization's ethics; through them the author condemns the malice, hatred and 'animality' of Earth. The narrator wakes in his bed, unsure whether the journey was a dream.",
+  "readings": "Serbian Wikipedia reads it as a voyage of cosmic education in which a lost, ethically superior civilization serves as a foil for social critique: through Laplace's spirit the author condemns Earth's malice, spite, hatred, vengefulness and 'a kind of animality'. The frame stays ambiguous, ending on the question whether it was all a dream.",
+  "contentSources": [
+    { "label": "Serbian Wikipedia, \"Једна угашена звезда\"", "url": "https://sr.wikipedia.org/wiki/%D0%88%D0%B5%D0%B4%D0%BD%D0%B0_%D1%83%D0%B3%D0%B0%D1%88%D0%B5%D0%BD%D0%B0_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0" },
+    { "label": "Wikipedia, Lazar Komarčić", "url": "https://en.wikipedia.org/wiki/Lazar_Komar%C4%8Di%C4%87", "note": "Used in place of the SFE entry 'Yugoslavia', which could not be reached (connection reset on every attempt)." }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:LazarK_JednaUgasxenaZvezda_-_titlepage.png",
+    "edition": "Štamparija D. Dimitrijevića, Belgrade, 1902",
+    "isFirstEdition": true,
+    "notes": "Public domain (Public Domain Mark) on Commons; title page reading 'Једна угашена звезда : илустровани роман', dated 1902, produced by the SrpELTeC team (COST action CA16204). The file page names no edition or holding copy; it is taken as the 1902 first edition, the only edition before the 2006 facsimile. The full scan is File:LazarK_JednaUgasxenaZvezda.pdf. The Serbian Wikipedia article has no infobox image."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry 'Yugoslavia' could not be reached (connection reset on every attempt). For the relevance reviewer: English Wikipedia calls it 'the first modern Serbian science fiction novel' (and his 'most popular novel', 'heavily influenced by spiritism'), whereas the screening found no named source making a first claim; the sentence's sourcing was not checked. English Wikipedia gives the death date as 9 January 1909 and Commons as 22 January 1909 (likely Old and New Style). Born at Komartica near Pljevlja, now in Montenegro; country kept as RS. Serbian Wikipedia categorizes the book as epic fantasy while its lead calls it science fiction."
+}

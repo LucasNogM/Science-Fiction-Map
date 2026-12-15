@@ -1,0 +1,37 @@
+{
+  "work": "ringworld",
+  "relations": [
+    {
+      "source": "ringworld",
+      "target": "consider-phlebas",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Banks's Orbitals, such as the Vavatch Orbital central to Consider Phlebas, are named by Wikipedia among the variants other authors devised of Niven's Ringworld, 'best described as miniature Ringworlds'.",
+      "sources": [
+        { "label": "Wikipedia: Ringworld (Influence)", "url": "https://en.wikipedia.org/wiki/Ringworld", "note": "'Other science fiction authors have devised their own variants of Niven's Ringworld'; Banks's Culture Orbitals are 'best described as miniature Ringworlds'. No footnote." },
+        { "label": "marathon.bungie.org: Iain M. Banks' Culture references in Halo", "url": "https://marathon.bungie.org/Story/halo_culture.html", "note": "Calls the Vavatch Orbital of Consider Phlebas a 'mini-ringworld' (the site's own gloss)." }
+      ]
+    },
+    {
+      "source": "ringworld",
+      "target": "ready-player-one",
+      "type": "homage",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Cline's virtual universe OASIS includes a sector built as an adaptation of Niven's Ringworld, one of the novel's many explicit nods to earlier science fiction, as the Wikipedia article on Ringworld records.",
+      "sources": [
+        { "label": "Wikipedia: Ringworld (In other works)", "url": "https://en.wikipedia.org/wiki/Ringworld", "note": "In Ready Player One (2011) one OASIS sector 'is mentioned as being an adaptation of Ringworld'. No footnote." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia: Ringworld", "url": "https://en.wikipedia.org/wiki/Ringworld" },
+    { "label": "SFE: Niven, Larry", "url": "https://sf-encyclopedia.com/entry/niven_larry" },
+    { "label": "SFE: Big Dumb Objects", "url": "https://sf-encyclopedia.com/entry/big_dumb_objects" },
+    { "label": "SFE: Dyson Sphere", "url": "https://sf-encyclopedia.com/entry/dyson_sphere" },
+    { "label": "Search: Banks Orbital Ringworld Niven Consider Phlebas", "url": "https://marathon.bungie.org/Story/halo_culture.html" },
+    { "label": "Search: Orbitsville Bob Shaw Ringworld response", "url": "https://sf-encyclopedia.com/entry/shaw_bob" }
+  ],
+  "notes": "Both relations are weak: the Wikipedia statements carry no footnote, and no statement by Banks linking his Orbitals to Ringworld was found. Orbitsville (1974) is set beside Ringworld by SFE and by readers only as another macrostructure tale; no source says Shaw drew on or answered Ringworld, so nothing is recorded. SFE and Wikipedia name the Dyson sphere concept (Freeman Dyson's 1960 paper, not a work of the index) as the basis of Ringworld; no source ties Ringworld to Stapledon's Star Maker. Works outside the index that draw on Ringworld: Terry Pratchett, Strata (1981), a 'piss-take/homage/satire' Niven enjoyed (Wikipedia, citing L-Space); William R. Forstchen, The Alexandrian Ring (1987); Jerry Oltion, 'All in Fun' (2009); Larry Niven and Gregory Benford, Bowl of Heaven (2012), which SFE says returns to Ringworld's macrostructure sublime and sets it against a more complex successor. The Halo video games took inspiration from the novel (IGN), but games are not works of the index. The Ringworld Engineers is series order, not a relation."
+}

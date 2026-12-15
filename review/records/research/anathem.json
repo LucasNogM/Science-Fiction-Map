@@ -1,0 +1,38 @@
+{
+  "id": "anathem",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover by William Morrow, New York, on 9 September 2008; a British hardcover from Atlantic Books, London, appeared the same year.",
+  "firstEdition": { "publisher": "William Morrow", "place": "New York", "year": 2008 },
+  "authors": [
+    { "id": "neal-stephenson", "name": "Neal Stephenson", "nameOriginal": null, "born": 1959, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Locus Award", "category": "SF Novel", "year": 2009, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Arthur C. Clarke Award", "category": "Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "Shortlisted; the award has a single category." },
+    { "award": "BSFA Award", "category": "Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "The award for 2008 novels; Wikipedia dates it 2008, sfadb 2009." },
+    { "award": "John W. Campbell Memorial Award", "category": "Science Fiction Novel", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" } },
+    { "award": "Endeavour Award", "category": "Novel or collection", "year": 2009, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "sfadb gives no category; the award, for Pacific Northwest writers, has a single one." },
+    { "award": "SF Site Readers Poll", "category": "SF/Fantasy Book", "year": 2009, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Neal Stephenson", "url": "https://www.sfadb.com/Neal_Stephenson" }, "note": "First place in a reader poll without a shortlist." }
+  ],
+  "synopsis": "On the planet Arbre, scholars called avout live cloistered in concents. When Fraa Erasmas's mentor, Orolo, is expelled by the rite of Anathem for observing an alien ship in orbit that the authorities are hiding, Erasmas is summoned to a Convox, but instead crosses the polar ice with companions to find Orolo, who dies saving the remains of an alien during a strike that destroys the site of Orithena. The aliens come from four parallel cosmi, split between raiders and negotiators. Erasmas joins a mission that boards the ship; the narrative branches into alternative outcomes, but peace is made, the avout and the secular powers agree to work as equals, and Erasmas and his friends found a new concent.",
+  "readings": "The SFE entry finds Anathem 'overtly science-fictional': the avout's debates retrace Western philosophy under new names until a vast armed starship tests their worldview through, 'perhaps unexpectedly', space adventure and parallel worlds. It is a book about Stephenson's central concern, 'what rationality can do'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stephenson, Neal\"", "url": "https://sf-encyclopedia.com/entry/stephenson_neal" },
+    { "label": "Wikipedia (en), \"Anathem\"", "url": "https://en.wikipedia.org/wiki/Anathem", "note": "Plot, branching ending, publication date, awards, reviews." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Anathem.png",
+    "edition": "William Morrow, New York, 2008, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free file in the English Wikipedia infobox, captioned 'Cover of the hardcover first edition, featuring an analemma behind the author's name'; the artist is not named. The SFE instead cites the Atlantic Books hardback (London, 2008, cover by Ghost). Not on Wikimedia Commons as far as the infobox shows; licence would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and format agree in the SFE and Wikipedia. The first edition is in doubt: Wikipedia gives William Morrow, 9 September 2008, but the SFE cites Atlantic Books, London, 2008 as the edition, which would make the country GB rather than the corpus's US. The Morrow date is kept, as the only dated edition, but the order of the two 2008 editions was not checked; a reviewer may confirm the Atlantic Books date. Author from the SFE: Neal Town Stephenson, born Fort Meade, Maryland, 31 October 1959."
+}

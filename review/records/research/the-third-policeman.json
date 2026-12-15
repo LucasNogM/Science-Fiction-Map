@@ -1,0 +1,71 @@
+{
+  "id": "the-third-policeman",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1939-1940 and rejected by Longman's, the novel stayed unpublished in the author's lifetime; after his death in 1966 his widow sent it to MacGibbon and Kee, who published it in hardcover in London in 1967 (jacket by John Farman).",
+  "firstEdition": { "publisher": "MacGibbon and Kee", "place": "London", "year": 1967 },
+  "authors": [
+    { "id": "flann-o-brien", "name": "Flann O'Brien", "nameOriginal": null, "born": 1911, "died": 1966, "country": "IE", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The unnamed narrator, an orphan with a wooden leg, devotes his life to the crank scientist-philosopher de Selby. To pay for publishing his commentary he joins John Divney, who runs his farm and pub, in robbing the rich old Mathers, finishing him off with a spade. Divney hides the cash box; three years later he sends the narrator to fetch it from under the floorboards of Mathers's house. As he reaches for it 'something happened': the box vanishes, Mathers sits in the room, apparently alive, and the narrator finds he has a soul, which he calls Joe. Seeking the box, he reaches a strange police barracks where Sergeant Pluck and Policeman MacCruiskeen talk mostly of bicycles, show him nested chests and an underground 'Eternity' where time stands still, and decide to hang him because, having no name, he is not a person. He escapes on a bicycle and finds the third policeman, Fox, who wears Mathers's face and sends the box to his home. There Divney, sixteen years older, sees him and collapses, crying that the box held a bomb: the narrator has been dead all along. The two walk to the barracks, and the story begins again.",
+  "readings": "The SFE entry classes the novel as a 'Posthumous Fantasy' in which a murderer bicycles through a 'phantasmagorical Pocket Universe' whose circularity 'is not spatial but temporal', with sf devices such as a basilisk paint of unendurable colour and a leakage of identity between man and bicycle. O'Nolan himself wrote that the hero 'has been dead throughout the book', in a hell that 'goes on for ever'. Anne Clissman (1975) places its core in 'reality viewed through the medium of scientific and philosophical concepts' and finds the overall effect 'anything but funny'; Keith Hopper (1995) calls it 'the first great masterpiece' of postmodernism, a quest for 'the borderland between reality and fiction'; Hugh Kenner (1997) sees a 'cartoon of Ireland', 'brilliant but disturbingly coherent'. Its science is crank comedy, and its outlook a nightmare of guilt and endless repetition.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"O'Brien, Flann\"", "url": "https://sf-encyclopedia.com/entry/obrien_flann", "note": "Bibliography: London: MacGibbon and Kee, 1967, written circa 1940, hb/John Farman; real name Brian O'Nolan (Ó Nualláin), born Strabane 5 October 1911, died Dublin 1 April 1966." },
+    { "label": "Wikipedia (en), \"The Third Policeman\"", "url": "https://en.wikipedia.org/wiki/The_Third_Policeman", "note": "Composition and publication; plot; O'Nolan's letter to Saroyan (14 February 1940); Clissman (1975), Hopper (1995), Kenner (1997), Long (2014)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ThirdPoliceman.jpg",
+    "edition": "MacGibbon and Kee, London, 1967, hardcover (jacket by John Farman)",
+    "isFirstEdition": true,
+    "notes": "Local non-free (fair use) file on English Wikipedia, captioned 'First edition' in the infobox and described as the first-edition cover (source: an AbeBooks listing); no artist named on the file page, SFE credits the jacket to John Farman. Nothing on Wikimedia Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "At Swim-Two-Birds (Flann O'Brien, 1939)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "in many ways a continuation of some of the ideas expressed in At Swim",
+      "source": { "label": "Wikipedia (en), \"The Third Policeman\"", "url": "https://en.wikipedia.org/wiki/The_Third_Policeman", "note": "Anne Clissman's 1975 study, as reported by Wikipedia; a continuation of ideas, not of a story." }
+    },
+    {
+      "work": "The Dalkey Archive (Flann O'Brien, 1964)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "later",
+      "quote": "He later used elements of The Third Policeman in his 1964 novel The Dalkey Archive.",
+      "source": { "label": "Wikipedia (en), \"The Third Policeman\"", "url": "https://en.wikipedia.org/wiki/The_Third_Policeman", "note": "SFE agrees that The Dalkey Archive 'utilizes material from the previously written book', such as the leakage of identity between man and bicycle. 'Later' refers to writing: The Dalkey Archive was written after The Third Policeman but published three years before it." }
+    },
+    {
+      "work": "The Playboy of the Western World (J. M. Synge, 1907)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "including John M. Synge's play The Playboy of the Western World, J.K. Huysmans's novel À rebours",
+      "source": { "label": "Wikipedia (en), \"The Third Policeman\"", "url": "https://en.wikipedia.org/wiki/The_Third_Policeman", "note": "Fragment of the sentence reporting the sources Keith Hopper identifies for the novel; the same list adds Einstein's relativity, J. W. Dunne's writings and Cartesian dualism." }
+    },
+    {
+      "work": "À rebours (J.-K. Huysmans, 1884)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "including John M. Synge's play The Playboy of the Western World, J.K. Huysmans's novel À rebours",
+      "source": { "label": "Wikipedia (en), \"The Third Policeman\"", "url": "https://en.wikipedia.org/wiki/The_Third_Policeman", "note": "Same sentence as above, reporting Keith Hopper's list of sources." }
+    },
+    {
+      "work": "An Experiment with Time (J. W. Dunne, 1927)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "[Hopper lists among the novel's sources] Einstein's relativity theory, J. W. Dunne's writings, and Cartesian dualism",
+      "source": { "label": "Wikipedia (en), \"The Third Policeman\"", "url": "https://en.wikipedia.org/wiki/The_Third_Policeman", "note": "Paraphrased from the same sentence; the source names 'J. W. Dunne's writings' without a title, so the choice of An Experiment with Time is the researcher's and should be checked." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (London: MacGibbon and Kee, 1967) and Wikipedia (MacGibbon & Kee, 1967). Wikipedia's infobox gives 'Ireland' as the place of publication; SFE gives London, which matches the corpus country GB. writtenYear would be 1940. The author was born in Strabane (now Northern Ireland, GB) but is an Irish writer who lived and worked in Dublin, so country IE; his real name was Brian O'Nolan (Irish: Brian Ó Nualláin). No sf award (the novel was published posthumously; sfadb has no author page). The novel's uses in Lost (2005), Django Bates (1990), Hozier (2023) and the Ridiculusmus stage adaptation are adaptations or references, not recorded as relations."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "the-death-of-the-earth",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in eight instalments in the Paris weekly Les Annales politiques et littéraires from 29 May to 17 July 1910, as La Mort de la Terre, illustrated by Guillot de Saix. The first book edition, La Mort de la Terre, roman, suivi de contes, followed from Plon-Nourrit in Paris in 1912.",
+  "firstEdition": { "publisher": "Plon-Nourrit et Cie", "place": "Paris", "year": 1912 },
+  "authors": [
+    { "id": "j-h-rosny-aine", "name": "J.-H. Rosny aîné", "nameOriginal": null, "born": 1856, "died": 1940, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In a far future the Earth has dried out; a few thousand humans survive in scattered oases linked by the Grand Planétaire, while the ferromagnétaux, a mineral-metallic life born of human-modified iron, spread and drain blood from sleepers. Targ, watchman of the Terres-Rouges oasis, flies with his sister Arva and Manô to a quake-stricken settlement, rescues Erê and, descending a chasm, discovers underground water that saves his people for a time. Other oases die out, largely by voluntary euthanasia. Targ marries Erê and has children, but the reservoirs keep failing; after a new quake the Grand Conseil decrees mass euthanasia. Targ refuses and flees with Arva, Erê and the children to the Équatoriale des Dunes, fortifying it against the burrowing ferromagnétaux. The undermined ground collapses and kills Erê and the children; Arva chooses euthanasia; the last people of the Terres-Rouges die. Alone, Targ reviews the history of life from the first seas to man, refuses the euthanasia drug, and lies down among the ferromagnétaux, so that 'a few particles of the last human life entered the New Life'.",
+  "readings": "The SFE places the novella among Rosny's central texts, a far-future tale of the last human settlements dying of exhaustion amid ecological and cataclysmic disasters, told in a 'tense, telegraphic, blessedly metaphor-shy manner', a Last Man story that ends in a near-suicide with a faint hint of Posthuman Transcendence. French criticism stresses water as the core issue and the resignation of a humanity that hastens its own end by euthanasia, against which one man resists; Alain Musset (2011) sees it anticipating the Gaia hypothesis by half a century, and Clément Hummel calls it very pessimistic. The title misleads: it is the end of humanity's reign, not of the planet, and the succession by a new mineral life is presented as cosmic order rather than horror, elegiac and resigned.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Rosny aîné, J-H\"", "url": "https://sf-encyclopedia.com/entry/rosny_aine_j_h" },
+    { "label": "Wikipedia (fr), La Mort de la Terre", "url": "https://fr.wikipedia.org/wiki/La_Mort_de_la_Terre" },
+    { "label": "Project Gutenberg, La Mort de la Terre, roman, suivi de contes (Plon-Nourrit, 1912)", "url": "https://www.gutenberg.org/ebooks/57687", "note": "Full text, read for the plot and ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:La_Mort_de_la_Terre_(édition_1912).jpg",
+    "edition": "Plon-Nourrit et Cie, Paris, 1912",
+    "isFirstEdition": true,
+    "notes": "Commons file titled 'La Mort de la Terre (édition 1912)', described as the cover of a work published in 1912 and taken from Gallica (bpt6k9816629f, view f376); the publisher is not named on the file page, but the only 1912 edition is the Plon-Nourrit first book edition, and the French Wikipedia infobox captions it as the cover of the 1912 edition. Public Domain Mark. The Gallica record could not be opened (HTTP 403) to confirm the scan. The English Wikipedia infobox shows a 1958 Denoël edition instead (File:La_Mort_de_la_Terre.jpg)."
+  },
+  "relationLeads": [
+    {
+      "work": "Les Xipéhuz (J.-H. Rosny aîné, 1887)",
+      "corpusId": "the-xipehuz",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Il reprend à nouveau ce thème dans son roman post-apocalyptique La Mort de la Terre (1910)",
+      "source": { "label": "Wikipedia (fr), Les Xipéhuz", "url": "https://fr.wikipedia.org/wiki/Les_Xipéhuz", "note": "The theme is humanity facing intelligent inorganic beings; in La Mort de la Terre the ferromagnétaux replace humanity. Same lead already recorded from the Xipéhuz side." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1910 (serial), author, title and novella length agree in the SFE and the French Wikipedia (which calls it a 'court roman'; no word count found). Conflict on the book: the SFE dates the Plon, Nourrit et Cie edition to 1910, but the Gutenberg transcription of the title page carries 'Copyright 1912 by Plon-Nourrit et Cie', the Université de Liège catalogue dates it 1912, and the French Wikipedia gives Plon 1912; the record follows 1912 (bookYear). The SFE names the serial venue 'Annales littéraires et politiques'; the French Wikipedia gives the usual title Les Annales politiques et littéraires. The English Wikipedia gives Belgium as the country of first publication, which is wrong for the Paris serial; the corpus value FR stands. Author: born Joseph-Henri-Honoré Boex, Brussels, 17 February 1856, died Paris, 15 February 1940; the SFE calls him a French-speaking Belgian author, but he lived and published in Paris, so FR as in the Xipéhuz record. The only sfadb entry for Rosny (2013 SF&F Translation Award, long form, nominee) is for the Wesleyan collection Three Science Fiction Novellas (2012), which includes this work in translation; it is an award to the translation of a collection, not to this work, and is left out. Synopsis note: Arva is Targ's sister and Erê his wife (the batch description of a family including 'his wife, his sister Arva' agrees)."
+}

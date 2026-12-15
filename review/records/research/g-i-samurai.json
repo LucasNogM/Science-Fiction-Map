@@ -1,0 +1,24 @@
+{
+  "id": "g-i-samurai",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in two parts in S-F Magazine (Hayakawa Shobō), September and October 1971 issues. Collected in Hanmura's story collection Waga Furusato wa Yomi no Kuni (Hayakawa Shobō, 1974), it first gave its title to a book in the Hayakawa Bunko edition of 1975.",
+  "firstEdition": { "publisher": "Hayakawa Shobō (Hayakawa Bunko)", "place": "Tokyo", "year": 1975 },
+  "authors": [
+    { "id": "ryo-hanmura", "name": "Ryō Hanmura", "nameOriginal": "半村良", "born": 1933, "died": 2002, "country": "JP", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "During a Self-Defense Forces exercise, about thirty soldiers led by Third Lieutenant Iba Yoshiaki are thrown by a 'time quake' into the Warring States period with their modern weapons. They ally with Nagao Kagetora, the future Uesugi Kenshin, win battle after battle, take the Kinai and come close to unifying the country. Iba finds that this past differs subtly from known history: Saitō Dōsan and Oda Nobunaga do not exist. With their modern weapons nearly spent, the unit is betrayed in Kyoto by Hosokawa Fujitaka, acting for the court on the Emperor's wishes, and its men are killed one by one in a burning temple. Dying, Iba realizes that by taking Nobunaga's place they have repaired history.",
+  "readings": "The Japanese Wikipedia, naming no critic, calls the novella a landmark of sf that gives a realistic answer to what would happen if a modern army fought Sengoku warriors armed with bows and swords, and an originator of kakū senki, alternate-history military fiction; its soldiers end as the unwitting instruments of a history that corrects itself.",
+  "contentSources": [
+    { "label": "Wikipedia (ja), \"戦国自衛隊\"", "url": "https://ja.wikipedia.org/wiki/戦国自衛隊", "note": "Serialization, book editions, length (中編), full plot with ending, assessment." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Hanmura Ryō\" (JonC)", "url": "https://sf-encyclopedia.com/entry/hanmura_ryo", "note": "'best-known book ... not for its dramatic merit, but for its role as the source for the movie'." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year (1971 serialization), author, title and Hayakawa publication agree in the Japanese Wikipedia and the SFE, but the details differ: the SFE calls it a 'Timeslip novel' and dates it 1974 (Hayakawa Shobō), the year of the collection, while the Japanese Wikipedia calls it a 中編 (novella) and dates the first book under its own title to the 1975 Hayakawa Bunko; the Japanese Wikipedia article on Hanmura gives that Bunko as 1974. The Japanese Wikipedia says the 1975 Bunko made it the '表題作' (title piece), which may mean the volume held other stories too; if so, firstEdition might better be null, as for a story collected only under its own title. The English title G.I. Samurai is that of the 1979 film and appears in neither source read (the SFE glosses the title 'Civil War Self-Defence Force' and dates the film 1981), so titles.en is unchecked. The Japanese Wikipedia article on Hanmura adds that the ending carries a scathing criticism of the imperial house. No award: no sfadb page exists at Ryo_Hanmura, and neither source names one for this work. No cover: the Japanese Wikipedia article has no infobox image, and a Commons search on the title and author found nothing for it."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "the-library-of-babel",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in Borges's collection El jardín de senderos que se bifurcan (Buenos Aires: Editorial Sur), printed on 30 December 1941 and distributed in 1942; no earlier periodical appearance is recorded. Collected in Ficciones (Sur, 1944); Borges revised the hexagons' shelving for the 1956 edition. English translations by James E. Irby (Labyrinths) and Anthony Kerrigan (Ficciones), both 1962.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "jorge-luis-borges", "name": "Jorge Luis Borges", "nameOriginal": null, "born": 1899, "died": 1986, "country": "AR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The narrator, an old librarian who expects to die a few leagues from the hexagon where he was born, describes the universe, which others call the Library: an endless series of identical hexagonal galleries lined with books of 410 pages, joined by vestibules and spiral stairs. Every book combines the same twenty-five symbols, and nearly all are gibberish. Five centuries ago a librarian deduced that the Library is total: since no two books are alike, its shelves hold every possible text in every language, including true prophecies, the autobiographies of the archangels and the faithful catalogue of the Library itself. Joy turned to despair. Pilgrims hunted the 'Vindications' of their own lives and killed one another over them, inquisitors sought the Library's origin in vain, Purifiers destroyed books they judged useless, and others revered the Man of the Book, said to have read the total book that explains all the rest. Suicide and disease thin the population, and the narrator suspects the human species is near its end, while the Library will endure. He closes by proposing that the Library is unlimited and periodic: an eternal traveller would find the same volumes recurring in the same disorder, which would then be an Order, and this elegant hope gladdens his solitude.",
+  "readings": "The SFE reads it as a story in which 'the Library and the universe are implacably intertwined: they are in fact One', and holds that sf using the image of the Library 'will necessarily navigate seas of imagination he already plumbed'. Critics place it among Borges's signature motifs, infinity, the labyrinth and kabbalistic reasoning, and treat it as a thought experiment: Quine reduced the library to two volumes, William Goldbloom Bloch (2008) worked out its mathematics, and Max Tegmark and Brian Greene compared it with a universe that repeats at vast distances. It dramatizes the futility of total information: every true text is lost among countless meaningless ones, and the librarians fall into cults, violence and despair. The attitude is bleak about the search for meaning but ends in a stoic, aesthetic consolation, the narrator's 'elegant hope' of an underlying order.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Borges, Jorge Luis\"", "url": "https://sf-encyclopedia.com/entry/borges_jorge_luis" },
+    { "label": "Wikipedia (es), \"La biblioteca de Babel\"", "url": "https://es.wikipedia.org/wiki/La_biblioteca_de_Babel", "note": "First publication, structure of the Library, the 1939 essay and its precursors, Tegmark and Greene." },
+    { "label": "Wikipedia (en), \"The Library of Babel\"", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "Publication history, plot, themes, Quine, Bloch, antecedents and later works." },
+    { "label": "Shmoop, \"La biblioteca de Babel: Resumen\"", "url": "https://www.shmoop.com/study-guides/la-biblioteca-de-babel/resumen.html", "note": "Study guide, used only for the ending (extinction of the species, the periodic Library, the 'elegant hope')." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:ElJard%C3%ADnDeSenderosQueSeBifurcan.jpg",
+    "edition": "El jardín de senderos que se bifurcan, Editorial Sur, Buenos Aires, 1941",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 274 x 383 px, from an AbeBooks listing), captioned 'Collection first edition' in the infobox of 'The Garden of Forking Paths'; this is the book in which the story first appeared. The SFE describes the first edition as bound in 'light blue nonpictorial wrappers', which a reviewer can check against the image. Nothing on Commons; neither Wikipedia article on the story has a usable cover (the English infobox shows a later English edition illustrated by Érik Desmazières, the Spanish none). License: citation."
+  },
+  "relationLeads": [
+    {
+      "work": "The Universal Library (Kurd Lasswitz, 1904)",
+      "corpusId": "the-universal-library",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The story repeats the theme of Borges' 1939 essay \"The Total Library\" (\"La biblioteca total\"), which in turn acknowledges the earlier development of this theme by Kurd Lasswitz in his 1901 story \"The Universal Library\" (\"Die Universalbibliothek\").",
+      "source": { "label": "Wikipedia (en), \"The Library of Babel\"", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "The sentence was returned in fragments and is reassembled here; the article dates Lasswitz's story 1901 in the text and 1904 in its notes (the corpus has 1904). The Spanish article also names Lasswitz (1904), Carroll's Sylvie and Bruno and Theodor Wolff among the precursors Borges lists in the essay." }
+    },
+    {
+      "work": "The Total Library (Jorge Luis Borges, 1939)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "The story repeats the theme of Borges' 1939 essay \"The Total Library\" (\"La biblioteca total\")",
+      "source": { "label": "Wikipedia (en), \"The Library of Babel\"", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "The Spanish article adds that the essay ran in Sur no. 59 (1939) and that Borges's prologue to Ficciones says he wrote it before the story. An essay, so outside the corpus." }
+    },
+    {
+      "work": "City at the End of Time (Greg Bear, 2008)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Bear has stated that this was inspired by Borges, who is also namechecked in the novel.",
+      "source": { "label": "Wikipedia (en), \"The Library of Babel\", section on later works", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "'This' is the 'Babel', an infinite library of every permutation of characters, into which the novel's sum-runners are meant to be merged. The sentence carries a [citation needed] tag." }
+    },
+    {
+      "work": "The Name of the Rose (Umberto Eco, 1980)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "later",
+      "quote": "Umberto Eco's postmodern novel The Name of the Rose (1980) features a labyrinthine library, presided over by a blind monk named Jorge of Burgos.",
+      "source": { "label": "Wikipedia (en), \"The Library of Babel\", section on later works", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "Listed among works drawing on the story; the sentence implies the allusion (the blind librarian Jorge) without naming the relation, so the type is a judgement. The monk's name is paraphrased in the fetched text." }
+    },
+    {
+      "work": "Darwin's Dangerous Idea (Daniel Dennett, 1995)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "He describes the Library of Mendel and the Library of Toshiba as subsets within the Library of Babel.",
+      "source": { "label": "Wikipedia (en), \"The Library of Babel\", section on later works", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "Non-fiction: Dennett adapts Borges's library to picture the set of all possible genetic sequences." }
+    },
+    {
+      "work": "A Short Stay in Hell (Steven L. Peck, 2009)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "In Steven L. Peck's novella A Short Stay in Hell (2009), the protagonist must find the book of his life's story within a library containing every possible book.",
+      "source": { "label": "Wikipedia (en), \"The Library of Babel\", section on later works", "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel", "note": "Second half of the sentence paraphrased in the fetched text; the article adds that Peck's library is 'explicitly finite in size'. Listed among later works, without an explicit statement of debt." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, titles and format agree in the SFE, the SFADB author page and both Wikipedias. The SFE dates the collection 'coll 1942' in its story entries but notes it was 'published 30 December 1941, distributed 1942'; 1941 is kept. The relevance text's '(Sur, 1941)' is the publisher Editorial Sur, not the magazine Sur: no magazine appearance before the book is recorded (the 1939 essay 'La biblioteca total' did appear in Sur no. 59). firstEdition is null because the story had no Spanish book of its own; separate illustrated English editions exist (the English infobox shows one with art by Érik Desmazières). The SFADB lists no award for the story; Borges's career awards (World Fantasy life achievement 1979, Balrog special award 1981) are not the work's. The English Wikipedia's later-works section is tagged for missing references."
+}

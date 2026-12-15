@@ -1,0 +1,30 @@
+{
+  "id": "the-mysterious-island",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized as L'Île mystérieuse in Hetzel's Magasin d'éducation et de récréation from 1 January 1874 to 15 December 1875, according to French Wikipedia (after Gondolo della Riva); English Wikipedia dates the French serial August 1874 to September 1875 and records an English serial in Scribner's Monthly from April 1874. Hetzel issued the book in Paris in three parts, Les Naufragés de l'air, L'Abandonné and Le Secret de l'île; the illustrated edition, with drawings by Jules Férat, followed in November 1875.",
+  "firstEdition": { "publisher": "J. Hetzel", "place": "Paris", "year": 1874 },
+  "authors": [
+    { "id": "jules-verne", "name": "Jules Verne", "nameOriginal": null, "born": 1828, "died": 1905, "country": "FR", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1865 five Union prisoners led by the engineer Cyrus Smith escape besieged Richmond by balloon; a hurricane casts them onto an uninhabited Pacific island they name Lincoln Island. From nothing they rebuild fire, pottery, iron, explosives and a telegraph, helped at critical moments by an unseen protector. They rescue Ayrton, marooned on nearby Tabor Island, and defeat a band of pirates. The protector is Captain Nemo, dying aboard the Nautilus; reconciled with humanity, he dies and the submarine becomes his tomb. A volcanic eruption destroys the island, leaving the colonists on a rock until the Duncan rescues them; with Nemo's jewels they found a colony in Iowa.",
+  "readings": "French Wikipedia reads it, with Daniel Compère, as a Robinsonade meant to 'imiter, égaler, voire dépasser' Robinson Crusoe, and argues that solitude dehumanises while the group humanises (Ayrton, Nemo). Its confidence in science meets a limit at the eruption, where, in Verne's words, 'toute leur science, toute leur intelligence ne pouvait rien'.",
+  "contentSources": [
+    { "label": "Wikipédia (fr), \"L'Île mystérieuse\"", "url": "https://fr.wikipedia.org/wiki/L%27%C3%8Ele_myst%C3%A9rieuse" },
+    { "label": "Wikipedia, \"The Mysterious Island\"", "url": "https://en.wikipedia.org/wiki/The_Mysterious_Island", "note": "Read in place of the SFE entry, which could not be reached (connection reset on every attempt); used for the ending (Duncan, Iowa colony)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:L%27ile_mysterieuse_1874_(151897609).jpg",
+    "edition": "J. Hetzel, Paris, [1874] (Voyages extraordinaires), National Library of Poland copy",
+    "isFirstEdition": true,
+    "notes": "First file of the Commons category 'L'île mystérieuse (1874)', uploaded from the Polona digital library (National Library of Poland, accession 78.416) and filed under 'Book covers of works by Jules Verne'; public domain (PD mark 1.0). The catalogue gives pages [4], 6-16 and 28 cm, so the item looks like an 1874 instalment (livraison) of Hetzel's edition rather than a bound volume; a reviewer should look at the image. The infobox images of the French and English Wikipedia articles (Ile_Mysterieuse_1.jpg, Ile_Mysterieuse_02.jpg) are Férat illustrations scanned from a later, unnamed edition."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry 'Verne, Jules' could not be fetched (connection reset on every attempt). The year 1874 holds in both Wikipedias, but the serial's dates conflict (French Wikipedia 1 January 1874 to 15 December 1875 in the Magasin d'éducation et de récréation; English Wikipedia August 1874 to September 1875, venue not named). Both Wikipedias date the French book to November 1875 (the illustrated grand in-8, 22 November 1875 in French Wikipedia); firstEdition.year 1874 follows the screening's SFE note (book in three volumes, 1874-75) and the Hetzel [1874] imprint in the Polish catalogue, and should be checked. English Wikipedia says Sampson Low's English edition (September 1875) predates the French book. Verne's draft, rejected by Hetzel, was titled 'Shipwrecked Family: Marooned with Uncle Robinson' (translated by Sidney Kravitz, 2011). A crossover sequel to Vingt mille lieues sous les mers and Les Enfants du capitaine Grant."
+}

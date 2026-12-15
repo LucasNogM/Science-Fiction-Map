@@ -1,0 +1,362 @@
+{
+  "coder": "ctl-17",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "sylva|vercors",
+      "title": "Sylva",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Vercors\"", "url": "https://sf-encyclopedia.com/entry/vercors" }
+      ],
+      "notes": "A philosophical fable inverting Lady into Fox: an unexplained vixen-to-woman change followed as her rise to human awareness (SFE links it to Uplift), hence fabulation rather than out; no Wikipedia article exists and the review pages timed out, so the ending is known only as her eventual reversion and the horizon stays at 0."
+    },
+    {
+      "key": "masks of time|silverberg",
+      "title": "The Masks of Time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Masks of Time\"", "url": "https://en.wikipedia.org/wiki/The_Masks_of_Time" }
+      ],
+      "notes": "A sardonic take on salvation: the visitor from 2999 tours a millennium-crazed 1999 and is raised to messiah, then the crowd seizes him when his shield fails and he is never found, read as bleak."
+    },
+    {
+      "key": "protector|niven",
+      "title": "Protector",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Protector (novel)\"", "url": "https://en.wikipedia.org/wiki/Protector_(novel)" }
+      ],
+      "notes": "Humans are the breeder stage of the alien Pak, turned into Protectors by the tree-of-life virus; the converted, childless colony of Home prepares to fight the Pak fleet to save humanity, read as hopeful at a cost."
+    },
+    {
+      "key": "moonstar odyssey|gerrold",
+      "title": "Moonstar Odyssey",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Moonstar Odyssey\"", "url": "https://en.wikipedia.org/wiki/Moonstar_Odyssey" },
+        { "label": "SFE, entry \"Gerrold, David\"", "url": "https://sf-encyclopedia.com/entry/gerrold_david" }
+      ],
+      "notes": "A hermaphroditic society on a terraformed moon-world whose young choose their sex after adolescence (SFE: a free-lifestyle surface over traditional morality); no page found gives the ending, so the horizon stays at 0."
+    },
+    {
+      "key": "millennium|varley",
+      "title": "Millennium",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Millennium (novel)\"", "url": "https://en.wikipedia.org/wiki/Millennium_(novel)" },
+        { "label": "SFE, entry \"Varley, John\"", "url": "https://sf-encyclopedia.com/entry/varley_john" },
+        { "label": "Goodreads, \"Millennium\" (reader reviews, for the ending)", "url": "https://www.goodreads.com/book/show/49848" }
+      ],
+      "notes": "A genetically ruined, war-poisoned far future snatches doomed air passengers to restart humanity; the paradox is resolved by the Big Computer as deus ex machina and the restart goes ahead, read as hopeful at a cost though readers find the personal outcomes bleak."
+    },
+    {
+      "key": "boat of a million years|anderson",
+      "title": "The Boat of a Million Years",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Boat of a Million Years\"", "url": "https://en.wikipedia.org/wiki/The_Boat_of_a_Million_Years" },
+        { "label": "SFE, entry \"Anderson, Poul\"", "url": "https://sf-encyclopedia.com/entry/anderson_poul" }
+      ],
+      "notes": "Born immortals cross recorded history and, estranged from a future Earth where everyone is ageless and purposeless (SFE: Anderson's late disenchantment), take a starship out to the galaxy, read as enduring hope at a cost."
+    },
+    {
+      "key": "beggars and choosers|kress",
+      "title": "Beggars and Choosers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Kress, Nancy\"", "url": "https://sf-encyclopedia.com/entry/kress_nancy" },
+        { "label": "Wikipedia, \"Beggars in Spain\" (the series article; the sequel has none of its own)", "url": "https://en.wikipedia.org/wiki/Beggars_in_Spain" }
+      ],
+      "notes": "Middle volume of the Sleepless sequence: a genemod society split into idle Livers, working Donkeys and the Sleepless elite, weighing Rand against Le Guin; no page found gives this volume's ending, so the horizon stays at 0."
+    },
+    {
+      "key": "darwinia|wilson",
+      "title": "Darwinia",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Darwinia (novel)\"", "url": "https://en.wikipedia.org/wiki/Darwinia_(novel)" },
+        { "label": "infinity plus, review of \"Darwinia\" (for the ending)", "url": "https://infinityplus.co.uk/nonfiction/darwinia.htm" }
+      ],
+      "notes": "Europe replaced in 1912 by an alien ecology turns out to be a psion corruption of the Archive, a cosmic simulation preserving all minds; the last battle breaks the stalemate and Guilford, a pawn, reaches free will and mortal contentment, read as hopeful at a cost (SFE refused connections)."
+    },
+    {
+      "key": "mars crossing|landis",
+      "title": "Mars Crossing",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mars Crossing\"", "url": "https://en.wikipedia.org/wiki/Mars_Crossing" },
+        { "label": "SFE, entry \"Landis, Geoffrey A\"", "url": "https://sf-encyclopedia.com/entry/landis_geoffrey_a" },
+        { "label": "Goodreads, \"Mars Crossing\" (reader reviews, for the ending)", "url": "https://www.goodreads.com/book/show/6239950" }
+      ],
+      "notes": "Hard-SF survival trek of a stranded Mars crew to a derelict Brazilian return ship that seats only three, with deaths and murders on the way; the remaining three leave Mars, read as hopeful at a heavy cost."
+    },
+    {
+      "key": "going postal|pratchett",
+      "title": "Going Postal",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Discworld secondary world with golems, banshees and magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Going Postal\"", "url": "https://en.wikipedia.org/wiki/Going_Postal" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "boneshaker|priest",
+      "title": "Boneshaker",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "conventional" },
+        { "code": "extraordinary-invention", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Boneshaker (novel)\"", "url": "https://en.wikipedia.org/wiki/Boneshaker_(novel)" }
+      ],
+      "notes": "Steampunk alternate Seattle walled off after Leviticus Blue's drill released the Blight gas that raises non-supernatural rotters; Briar finds Zeke, the false Blue is killed and mother and son reconcile, read as hopeful at a cost."
+    },
+    {
+      "key": "glamour in glass|kowal",
+      "title": "Glamour in Glass",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: Regency historical with glamour as a magical art",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Mary Robinette Kowal\" (the novel has no article)", "url": "https://en.wikipedia.org/wiki/Mary_Robinette_Kowal" },
+        { "label": "Fantasy Literature, review of \"Glamour in Glass\" (found by search)", "url": "https://fantasyliterature.com/?p=49601" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "all the birds in the sky|anders",
+      "title": "All the Birds in the Sky",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "climate-change", "mode": "conventional" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "new-physics", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "collective-response", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"All the Birds in the Sky\"", "url": "https://en.wikipedia.org/wiki/All_the_Birds_in_the_Sky" }
+      ],
+      "notes": "A witch and an engineer, magic against science, in a world unravelling through storms, quakes and war; Laurence's AI and wormhole generator stand for science, and the pair finally join science and magic to halt the Unraveling, read as hopeful at a cost."
+    },
+    {
+      "key": "marque of caine|gannon",
+      "title": "Marque of Caine",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Charles E. Gannon\" (the novel has no article; SFE refused connections)", "url": "https://en.wikipedia.org/wiki/Charles_E._Gannon" },
+        { "label": "Baen, publisher's page for \"Marque of Caine\"", "url": "https://www.baen.com/marque-of-caine.html" }
+      ],
+      "notes": "Fifth Caine Riordan space opera: Riordan searches the failing, aloof Dornaani empire for Elena's lost cryocell and finds its collapse engineered to open the way for an enemy of Earth; no page found gives the ending of this series volume, so the horizon stays at 0."
+    },
+    {
+      "key": "terraformers|newitz",
+      "title": "The Terraformers",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Terraformers\"", "url": "https://en.wikipedia.org/wiki/The_Terraformers" }
+      ],
+      "notes": "A corporate-owned terraformed planet across 1,600 years, where uplifted animals, bots and bioengineered trains are people and fight enslavement, orbital strikes and land monopoly; it ends with Spider and the trains petitioning to make Sask-E a public planet, read as hopeful at a cost (reviewers note its hopeful outlook)."
+    }
+  ]
+}

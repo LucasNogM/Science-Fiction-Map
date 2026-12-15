@@ -1,0 +1,205 @@
+{
+  "coder": "ctx-53 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-only-neat-thing-to-do",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No question code covers self-sacrifice or moral duty (choosing one's death to protect others), which is the core of this novella's reception; coded with the nearest, mortality. A question code for sacrifice and duty, or a widening of mortality to include chosen death, would fit."
+      ],
+      "notes": "The brain-dwelling alien parasite is an old idea; the mode is develops because Tiptree turns it into a friendship whose biology makes it lethal, not an invasion. Novum -1: Syl is a friend but its spores are a mortal threat to humanity. Horizon +1: humanity is warned and spared at the cost of Coati's and Syl's deaths."
+    },
+    {
+      "id": "burning-chrome-1986",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "originates" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs (rule 6): the Sprawl stories criticism singles out (title story, \"Johnny Mnemonic\", \"New Rose Hotel\") share hacking and cyberspace, implants and corporate rule; \"The Gernsback Continuum\" carries technology-progress. Originates because the collection gathers the stories that coined cyberspace and set the cyberpunk form, though it appeared after Neuromancer; develops would be the alternative. Horizon -1 for the dominant noir endings (loss, betrayal), with exceptions such as \"Red Star, Winter Orbit\"; 0 is the conservative alternative."
+    },
+    {
+      "id": "many-waters",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "limits-of-knowledge", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary agreed: a laboratory accident is the only scientific frame; the antediluvian world of seraphim, nephilim and unicorns reads as myth and the supernatural. art-culture 2 for the retelling of the Flood story; limits-of-knowledge 1 for the empirically minded twins who must learn to believe (Hettinga). Society -1: the pre-Flood world is shown in a gradual Fall, with the hostile nephilim, though Noah's household is not; 0 is the alternative."
+    },
+    {
+      "id": "the-forge-of-god",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the planet-killing self-replicating probes, developed as an answer to the Fermi paradox (cosmic-meaning); alien-contact for the rescuing faction and the dying messenger. collective-response for the government's paralysis and the military strike; religion-faith 1 for the president's religious fatalism (from general knowledge of the novel, not stated in the research file); justice-vengeance 1 for the Ship of the Law sent to hunt the killers. Horizon -1: Earth is destroyed, with a remnant on Mars (Langford's 'flicker of optimism')."
+    },
+    {
+      "id": "the-urth-of-the-new-sun",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary agreed: the dying-Earth frame and its renewal by the New Sun are science-fictional, but Severian's powers, the eidolons and his apotheosis read as myth and miracle. parallel-worlds for Yesod and the SFE's 'reality levels of the Universe'; time-travel develops for the loops by which Severian becomes the source of his own legend (Apu-Punchau, the Sleeper). heroism-leadership for the messianic figure, beside religion-faith; evolution-transcendence for the Teilhardian, posthuman judgement (SFE). Novum +1: the New Sun is presented as rebirth of light despite the drowning of Urth; 0 is the conservative alternative. Society -1 for the decaying Commonwealth of the earlier books."
+    },
+    {
+      "id": "mona-lisa-overdrive",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cyberspace is conventional here: the trilogy's close, which the SFE says fails to advance much further. mind-uploading for the Aleph, into which Bobby and Angie pass, letting their bodies die; embodiment central on the SFE's reading of the trilogy as 'all about escaping the flesh', with Mona surgically remade as Angie's double (identity) for the simstim industry (media-consumerism). Horizon 0: the plot resolves neatly for its characters and the matrix reaches out to an alien AI, but the Sprawl is unchanged; +1 is the alternative."
+    },
+    {
+      "id": "the-player-of-games",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "alternative-society covers both the Empire of Azad, a society built on one game, and the Culture it is measured against; interstellar-civilization for the Culture's interventions through Special Circumstances; artificial-intelligence for the drones and Minds that manipulate Gurgeh. freedom-control for the game as a totalizing system that reorders how players see the world, and for Gurgeh used as a pawn. Society +1 codes the Culture, the work's frame and model, with its costs shown in the blackmail and manipulation; Azad, where most of the book is set, would be -2. Horizon +1: the brutal empire collapses, by the Culture's design."
+    },
+    {
+      "id": "rama-ii",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Conventional modes: a second, identical Raman ship explored much as the first, with the Avians the new contact. The sources give the stranding ending but not Earth's reaction; otherness 2 (humanity now guarded toward the alien, the crew's 'catastrophe for humankind' to avert, per a reader review), media-consumerism 1 (the journalists' hidden agendas) and religion-faith 1 (O'Toole's Catholicism) rest partly on general knowledge of the novel. Society 0: Earth after the Great Chaos and a crew divided by private schemes, not examined as a social order; -1 is possible. Horizon 0: three crew carried out of the Solar System, open."
+    },
+    {
+      "id": "queen-of-angels",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Technological entry into another person's mind (Burke's probe of the 'Country of the Mind') has no specific novum code: psi-powers is for innate powers, mind-uploading excludes contact between minds and points to psi-powers. Coded under social-engineering with the nanotech therapy; a note in psi-powers or mind-uploading covering machine-mediated mind-reading would settle it."
+      ],
+      "notes": "social-engineering for nanotech 'therapy' that reshapes minds and has nearly abolished murder, and for the mind probe; artificial-intelligence for AXIS and its Earth counterpart becoming self-aware; cyborgs-body-modification for the body 'transforms' such as Mary Choy's. consciousness central (AI awakening, the Country of the Mind); human-nature for a murderer whose evil therapy has not reached ('something like a demon'); justice-vengeance for the Selectors and Albigoni's private justice; inequality-class for the untherapied underclass. The sources do not give the ending of Burke's journey or the AXIS strand, so horizon stays 0. Society 0: fewer crimes against a marginalized class, neither better nor worse on balance."
+    },
+    {
+      "id": "beggars-in-spain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops: within a familiar frame of superior children persecuted by normals (SFE), Kress turns engineered sleeplessness into an argument about what the able owe the unable. inequality-class central for the ethics of 'superiority' and the Yagaiist ledger; good-society for the closing 'ecology of help'; otherness for the normals' hostility; family-reproduction for Leisha and her ordinary twin Alice, and the abused child Stella. Society -1: growing hostility, Tony jailed and killed. Horizon +1: Leisha's ecology of help, with the Sleepless withdrawn to Sanctuary."
+    }
+  ]
+}

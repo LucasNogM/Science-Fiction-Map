@@ -1,0 +1,39 @@
+{
+  "id": "dr-jekyll-and-mr-hyde",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published directly as a book in January 1886 under the title Strange Case of Dr Jekyll and Mr Hyde: Charles Scribner's Sons, New York, issued an authorized edition on 5 January, and Longmans, Green & Co., London, a one-shilling paperback a few days later, its distribution held up by the book trade since December 1885.",
+  "firstEdition": { "publisher": "Charles Scribner's Sons", "place": "New York", "year": 1886 },
+  "authors": [
+    { "id": "robert-louis-stevenson", "name": "Robert Louis Stevenson", "nameOriginal": null, "born": 1850, "died": 1894, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The London lawyer Utterson hears from his cousin Enfield of a repellent man, Edward Hyde, who trampled a child and paid her family with a cheque signed by the respected Dr Henry Jekyll, whose will leaves everything to Hyde. Utterson suspects blackmail; Jekyll brushes him off. A year later Hyde beats Sir Danvers Carew to death and vanishes, and Jekyll, after a brief recovery, shuts himself away; his old friend Dr Lanyon dies of a shock, leaving a sealed letter. The butler Poole fetches Utterson, who breaks into the laboratory and finds Hyde dead in Jekyll's clothes, apparently a suicide. Lanyon's letter tells how he watched Hyde drink a potion and become Jekyll. Jekyll's own statement explains: ashamed of his hidden vices, he made a drug that split off his evil side as Hyde; at first he changed at will, but the transformations began to come unbidden, needed ever larger doses to reverse, and after the murder could no longer be controlled. When his supply of a salt ran out and new batches failed, the original evidently impure, he wrote his confession, knowing he would remain Hyde for good.",
+  "readings": "The SFE calls the story 'a Faustian moral fable in the form of a tale of mystery and horror' and insists that Jekyll and Hyde are literally two separate persons, not a change of personality; Hyde's ape-like look ties the tale to Victorian fears of devolution, and the doubled protagonist became an icon, 'deeply influential on the development of the theme of Psychology in sf'. Critics read it as the split between Victorian respectability and secret desire (Irving Saposnik), as a Freudian drama of id and superego, as a portrait of addiction (Daniel L. Wright), or through the period's suppressed homosexuality (Wayne Koestenbaum); Nabokov warned against reducing it to good against evil, since Jekyll himself is no saint. Its attitude is dark: the scientist's experiment frees what he repressed and destroys him.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stevenson, Robert Louis\"", "url": "https://sf-encyclopedia.com/entry/stevenson_robert_louis" },
+    { "label": "Wikipedia (en), \"Strange Case of Dr Jekyll and Mr Hyde\"", "url": "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson,_Strange_Case_of_Dr_Jekyll_and_Mr_Hyde,_1886,_title_page_(UCLA_Library_copy).jpg",
+    "edition": "Longmans, Green & Co., London, 1886",
+    "isFirstEdition": false,
+    "notes": "Title page of the first London edition (Longmans, Green, and Co.; printed by Spottiswoode), UCLA Library copy via the Internet Archive (strangecaseofdrj00stevrich); public domain. It is the first British edition, but the New York Scribner edition appeared a few days earlier and no image of it was found on Commons. The same scan's printed paper wrapper is on Commons as https://commons.wikimedia.org/wiki/File:Strange_Case_of_Dr_Jekyll_and_Mr_Hyde_001.jpg (dated there 12 June 1886, probably a library date). The English Wikipedia infobox uses File:Jekyll_and_Hyde_Title.jpg, a lower-resolution scan of the London title page taken from Richard Dury's annotated edition (2005). File:JekyllAndHyde-EarlyAmericanCover.jpg is a George Munro paperback, probably pirated, and not usable as a first edition."
+  },
+  "relationLeads": [
+    {
+      "work": "The Private Memoirs and Confessions of a Justified Sinner (James Hogg, 1824)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "...hearkens back directly to James Hogg's Private Memoirs and Confessions of a Justified Sinner (1824).",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Stevenson, Robert Louis\"", "url": "https://sf-encyclopedia.com/entry/stevenson_robert_louis", "note": "Fragment of a longer sentence that also says the story 'transcends some echoes' of the case of Deacon Brodie (executed 1788)." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE and English Wikipedia agree on January 1886, Longmans in London and an American edition a few days earlier; Wikipedia names Scribner's, 5 January 1886, and says the UK edition followed four days later, while SFE says the US edition appeared three days before the UK one. The corpus country US matches the American edition's priority; the British author's country is GB. Wikipedia calls the work a Gothic novella of 141 pages; the main title has no initial 'The', which Stevenson never approved (SFE). SFADB has no award records for Stevenson. The SFE also says that The Picture of Dorian Gray 'in some respects resembles it', which is not stated as an influence and was not recorded as a lead."
+}

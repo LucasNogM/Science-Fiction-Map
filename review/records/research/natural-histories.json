@@ -1,0 +1,26 @@
+{
+  "id": "natural-histories",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Einaudi, Turin, in 1966, in the I Coralli series (no. 234), as Storie naturali, under the pseudonym Damiano Malabaila, with cover-flap text by Italo Calvino. Nine of the fifteen stories had appeared earlier in Il Mondo, Il Giorno and L'Italia Socialista, the earliest, \"I mnemagoghi\", on 19 December 1948.",
+  "firstEdition": { "publisher": "Einaudi (I Coralli, 234)", "place": "Turin", "year": 1966 },
+  "authors": [
+    { "id": "primo-levi", "name": "Primo Levi", "nameOriginal": null, "born": 1919, "died": 1987, "country": "IT", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Premio Bagutta", "category": "Main prize", "year": 1967, "result": "winner", "note": "The Italian Wikipedia says only 'Premio Bagutta 1967'; the category is the prize's single main award.", "source": { "label": "Wikipedia (it), \"Storie naturali (Primo Levi)\"", "url": "https://it.wikipedia.org/wiki/Storie_naturali_(Primo_Levi)" } }
+  ],
+  "synopsis": "Fifteen stories of inventions and experiments. In five, Simpson, a salesman for the American firm NATCA, offers ever stranger devices: a verse-writing machine, the Mimete duplicator, with which the accountant Gilberto Gatti copies his wife, a beauty meter, and insects hired for precision work. Elsewhere a country doctor keeps vials of scents bound to his memories, starving Berliners in 1945 eat the birds of a professor's experiments, a drug that turns pain into pleasure destroys its inventor, a woman frozen for 140 years wakes in 2115, and a board of specialists designing Man learns he already exists, made of mud. In the last story Simpson's Torec, which plays recorded sensations into the brain, leaves him addicted and facing early death.",
+  "readings": "The English Wikipedia says the stories explore ethical and philosophical questions by imagining how inventions that many would call beneficial might affect society, inventions in which Levi saw serious implications. The attitude it describes is wary rather than enthusiastic about the machines.",
+  "contentSources": [
+    { "label": "Wikipedia (it), \"Storie naturali (Primo Levi)\"", "url": "https://it.wikipedia.org/wiki/Storie_naturali_(Primo_Levi)", "note": "Publication history, the fifteen stories with first appearances and summaries, the Bagutta prize." },
+    { "label": "Wikipedia (en), \"Primo Levi\"", "url": "https://en.wikipedia.org/wiki/Primo_Levi", "note": "Author's dates; the two science-fiction collections as Damiano Malabaila; thematic description." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year (1966), author, title, English title and format agree in the Italian and English Wikipedia. The SFE could not be read: every request to sf-encyclopedia.com (levi_primo, also with www) failed with a connection reset. The SFADB page for Primo Levi exists but lists no awards. Story order and summaries follow the Italian Wikipedia; its summary of \"Angelica farfalla\" speaks of 'birds' eaten by the starving Berliners, and the specialists of \"Il sesto giorno\" answer to Arimane. The Italian article's unsourced comparisons (Strange Days, The Prestige, Lem's Cyberiad) are not leads. Cover: the Italian infobox has no image and a Commons search for 'Storie naturali' Levi found no cover of the 1966 Einaudi edition, so coverCandidate is null."
+}

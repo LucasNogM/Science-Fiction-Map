@@ -1,0 +1,33 @@
+{
+  "id": "the-road-to-ein-harod",
+  "conflicts": [
+    {
+      "field": "year",
+      "corpus": "1984",
+      "decision": "keep",
+      "value": "1984",
+      "reason": "The Library of Congress record (LCCN 84169970) and Harvard's record (OCLC 12370596), both read through Open Library's MARC imports, catalogue the first edition as 'ha-Derekh le-ʻEn Ḥarod', Tel Aviv, ʻAm ʻoved, 1984, 120 pp., 'Novel', with no earlier printing; the Encyclopaedia Judaica (2nd ed., Anat Feinberg) also gives 1984 and the earliest review is of 9 March 1984, so the SFE excerpt's 1983 is unsupported.",
+      "sources": [
+        {
+          "label": "Open Library edition OL2933456M, from the Library of Congress MARC record LCCN 84169970 (Tel Aviv: ʻAm ʻoved, 1984, 120 pp.)",
+          "url": "https://openlibrary.org/books/OL2933456M"
+        },
+        {
+          "label": "Open Library, editions of the work OL5279892W (Harvard record OCLC 12370596, 1984; Columbia record of the 2015 re-edition)",
+          "url": "https://openlibrary.org/works/OL5279892W/editions.json"
+        },
+        {
+          "label": "Encyclopaedia Judaica, 2nd ed., Anat Feinberg, 'Kenan, Amos' (via Encyclopedia.com): 'Ha-Derekh le-Ein Harod (1984; The Road to Ein Harod, 1988)'",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kenan-amos"
+        },
+        {
+          "label": "Israeli Institute for Hebrew Literature, 'The Road to Ein Harod' (Am Oved, 120 pp.; French translation Albin Michel, Paris, 1984)",
+          "url": "https://www.ithl.org.il/book/the-road-to-ein-harod/"
+        }
+      ]
+    }
+  ],
+  "verified": ["year", "authors", "titles.main", "titles.en", "format"],
+  "confidence": "high",
+  "note": "The year was in doubt between 1984 (corpus, Hebrew and English Wikipedias, a review of 9 March 1984) and 1983 (an SFE search excerpt). The Library of Congress (LCCN 84169970) and Harvard (OCLC 12370596) both record the first edition as Tel Aviv, Am Oved, 1984, 120 pages, a novel with the English title 'The road to Ein Harod' on the verso of the title page, and the Encyclopaedia Judaica agrees, so 1984 stands and the first edition's place is Tel Aviv. The first English edition is Al Saqi, London, 1986 (the ITHL list, matching the 1986 Guardian review), followed by Grove, New York, 1988, translated from the French by Anselm Hollo."
+}

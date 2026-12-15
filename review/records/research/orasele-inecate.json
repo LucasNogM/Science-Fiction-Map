@@ -1,0 +1,32 @@
+{
+  "id": "orasele-inecate",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": [
+      { "field": "titles.first", "corpus": "X-O. Romanul viitorului", "found": "X–O, romanul viitorului", "source": { "label": "Wikipedia (ro), \"Orașele înecate\"", "url": "https://ro.wikipedia.org/wiki/Ora%C8%99ele_%C3%AEnecate" }, "note": "Orthographic variant only: the work article writes the serial title with an en dash and a comma; the ro Wikipedia article on Aderca writes 'X-O. Romanul viitorului', as the corpus does." }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in the Bucharest illustrated weekly Realitatea ilustrată from 29 September to 15 December 1932 (12 issues, nos. 296-307) as \"X–O, romanul viitorului\", under the pseudonym Leone Palmantini, presented as an Italian novelist. Revised and published as a book under Aderca's own name as Orașele înecate (Editura Vremea, Bucharest, 15 October 1936); retitled Orașele scufundate, the author's preferred title, from the 1966 edition on.",
+  "firstEdition": { "publisher": "Editura Vremea", "place": "Bucharest", "year": 1936 },
+  "authors": [
+    { "id": "felix-aderca", "name": "Felix Aderca", "nameOriginal": null, "born": 1891, "died": 1962, "country": "RO", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In Bucharest in the year 5000, cinema operator Ioan Doicin dreams of the far future. The Sun has faded and Earth frozen; humanity lives in four glass cities on the ocean floor, sleepless, loveless, fed on pills and degenerating. Dying President Pi warns that a new planet must be found. Whitt, who becomes president, floods three cities to concentrate energy on drilling toward the Earth's hot core, and plans to drown Mariana's surplus workers; a revolt led by Iran brings down the drilling city Formosa. Xavier discovers that Pi's missing gas is oxygen and flies with Olivia toward a habitable double planet, while Whitt and his secretary Lucia stay to rebuild. Doicin wakes beside his wife: it was a dream.",
+  "readings": "The ro Wikipedia records it as a counter-utopia: Opriță calls it 'the truly valuable counter-utopia of its era', Nicolae Manolescu a 'negative utopia'; Cubleșan reads it as a warning against human isolation, and Sorohan finds it now reads with 'the fear of a plausible prophecy'. The open ending leaves survival hanging between the planet's core and emigration to the stars.",
+  "contentSources": [
+    { "label": "Wikipedia (ro), \"Orașele înecate\"", "url": "https://ro.wikipedia.org/wiki/Ora%C8%99ele_%C3%AEnecate", "note": "Serial and book history, the three titles, plot with ending, contemporary and later criticism (Călinescu, Sebastian, Crohmălniceanu, Opriță, Hobana, N. Manolescu, Cubleșan, Sorohan)." },
+    { "label": "Wikipedia (ro), \"Felix Aderca\"", "url": "https://ro.wikipedia.org/wiki/Felix_Aderca", "note": "Author's dates and places; serialization under the Palmantini pseudonym and the 1936 Vremea edition." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ro.wikipedia.org/wiki/Fi%C8%99ier:Orasele_inecate.jpg",
+    "edition": "Editura Vremea, Bucharest, 1936 (first edition, as Orașele înecate)",
+    "isFirstEdition": true,
+    "notes": "Non-free file local to the Romanian Wikipedia (fair use, citation); described as the cover of the 'ediția princeps', 1936; artist not identified. Not on Wikimedia Commons."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Identity rests on the Romanian Wikipedia only (work and author articles): the SFE (sf-encyclopedia.com) refused every connection during this research (connection reset), and the SFADB has no page for Aderca (404), so no award was found there. The ro Wikipedia notes that some studies wrongly date the book to 1935 or 1937. Real name Froim Zelig Aderca; born 26 March 1891 (13 March Old Style), Puiești, Tutova County; died 12 December 1962, Bucharest. Translations not in the batch's relevance note: Hungarian (Az elsűllyedt városok, 1970) and German (Die Unterwasserstädte, Kriterion, Bucharest, 1970; Heyne, Munich, 1977)."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "prophet-song",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as Prophet Song by Oneworld Publications, London, in 2023 (the English Wikipedia gives the year and the Oneworld edition, 320 pages, ISBN 9780861546459, but no day); it won the Booker Prize on 26 November 2023.",
+  "firstEdition": { "publisher": "Oneworld Publications", "place": "London", "year": 2023 },
+  "authors": [
+    { "id": "paul-lynch", "name": "Paul Lynch", "nameOriginal": null, "born": 1977, "died": null, "country": "IE", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Booker Prize", "category": "Fiction", "year": 2023, "result": "winner", "source": { "label": "Wikipedia (en), Prophet Song", "url": "https://en.wikipedia.org/wiki/Prophet_Song" }, "note": "sfadb has no page for Paul Lynch; the Booker has a single category." }
+  ],
+  "synopsis": "In a near-future Ireland, the far-right National Alliance Party takes power, suspends the constitution under emergency laws and creates a secret police, the GNSB. Larry Stack, a Dublin teacher and union leader, is arrested at a protest and disappears. His wife Eilish petitions for him and trusts that foreign outrage will topple the regime. Her eldest son Mark evades conscription and joins the rebels. As the insurgents take Dublin and the regime bombs the city, her son Bailey, thirteen, is wounded by shrapnel, vanishes from hospital and is found in the morgue, tortured. Eilish flees with her two youngest children towards Northern Ireland and, on a beach, prepares to board a refugee boat, telling her daughter that 'the sea is life'.",
+  "readings": "Per the English Wikipedia, Lynch drew on the Syrian civil war and the West's indifference to refugees, and rejects the dystopia label because such events are already happening elsewhere; Melissa Harrison (The Guardian) finds the breakdown of civil society 'lingeringly and brutally drawn', and Aimée Walsh (The Observer) calls the novel 'a literary manifesto for empathy for those in need'.",
+  "contentSources": [
+    { "label": "Wikipedia (en), Prophet Song", "url": "https://en.wikipedia.org/wiki/Prophet_Song" },
+    { "label": "Wikipedia (en), Paul Lynch (writer)", "url": "https://en.wikipedia.org/wiki/Paul_Lynch_(writer)", "note": "Used for the author's dates and the London publisher; sfadb has no page for him." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Prophet_Song.jpg",
+    "edition": "Unclear: probably the US edition (Grove Atlantic, New York); see notes",
+    "isFirstEdition": false,
+    "notes": "Fair-use file in the English Wikipedia infobox; the file page credits the cover art to Oneworld Publications but gives its source as Grove Atlantic's page for the book (the US publisher), and names no edition or designer. It may show the US edition rather than the Oneworld first edition (London, 2023); a reviewer should compare it with the Oneworld cover. Not on Commons (copyrighted): license would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year, author, title and publisher rest on the English Wikipedia alone (the work's article names Oneworld and lists Ireland as country, the author's article places Oneworld in London); sfadb has no page for Paul Lynch (404) and no SFE entry was read, so the corpus country GB rests on Oneworld being a London house. Author data from the English Wikipedia: born Limerick, 9 May 1977, Irish. Left out of the awards: the 2025 International Dublin Literary Award longlist (a longlist, not a shortlist). The ending is ambiguous: Wikipedia says so explicitly; Eilish is about to board the boat when the novel ends."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "time-shelter",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in Bulgarian in 2020 by Zhanet 45 (Жанет 45) as Времеубежище; Angela Rodel's English translation, Time Shelter, followed in 2022 (Weidenfeld & Nicolson, London; Liveright, New York).",
+  "firstEdition": { "publisher": "Zhanet 45", "place": "Plovdiv", "year": 2020 },
+  "authors": [
+    { "id": "georgi-gospodinov", "name": "Georgi Gospodinov", "nameOriginal": "Георги Господинов", "born": 1968, "died": null, "country": "BG", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Strega European Prize (Premio Strega Europeo)", "category": "European novel in Italian translation", "year": 2021, "result": "winner", "source": { "label": "Wikipedia (en), Time Shelter", "url": "https://en.wikipedia.org/wiki/Time_Shelter" }, "note": "Awarded to the Italian translation, Cronorifugio (tr. Giuseppe Dell'Agata, Voland); the Bulgarian Wikipedia agrees." },
+    { "award": "International Booker Prize", "category": "Fiction in translation", "year": 2023, "result": "winner", "source": { "label": "Wikipedia (en), Time Shelter", "url": "https://en.wikipedia.org/wiki/Time_Shelter" }, "note": "With the translator Angela Rodel, who shared the £50,000 prize; the first Bulgarian-language winner. Also confirmed by the SFE entry." }
+  ],
+  "synopsis": "The enigmatic psychiatrist Gaustine opens a clinic in Zurich for people with Alzheimer's disease, where each floor reconstructs one past decade in exact detail, down to its smells, so that patients can live in the time they remember. The unnamed narrator, a writer, travels across Europe collecting objects of the past for it. Soon healthy people check in to escape the present; clinics multiply, and European nations, on the model of Brexit, hold referendums on which decade each will relive, most choosing some point in the 1980s. Countries stage mass reenactments of their history, such as the failed April Uprising of 1876. In the end the past swallows the present: the crises of past and present collapse together and no future is offered.",
+  "readings": "The SFE reads the 'overriding portrait' of populations strangled under lockdown, retreating into 'various and intersecting better times', as showing 'the power of the fantastic to make sense of the real', and finds satire in national votes modelled on 'Great Brexitania' to choose 'which bolthole seems safest to the majority': nostalgia as a refuge the novel views with ironic alarm.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Gospodinov, Georgi\"", "url": "https://sf-encyclopedia.com/entry/gospodinov_georgi" },
+    { "label": "Wikipedia (en), Time Shelter", "url": "https://en.wikipedia.org/wiki/Time_Shelter" },
+    { "label": "Wikipedia (bg), Времеубежище", "url": "https://bg.wikipedia.org/wiki/Времеубежище" },
+    { "label": "Izidora Angel, \"The Future Is Canceled\", Astra Magazine, 10 May 2022", "url": "https://astra-mag.com/articles/the-future-is-canceled/" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Time_Shelter_cover.jpg",
+    "edition": "English translation, 2022 (Weidenfeld & Nicolson, London, or Liveright, New York; the file does not say which)",
+    "isFirstEdition": false,
+    "notes": "No image of the 2020 Zhanet 45 first edition on Wikimedia Commons, and the Bulgarian Wikipedia infobox shows none. The English Wikipedia infobox has a local non-free file captioned 'English edition'. A translation, not the original-language edition; a reviewer may prefer null."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, title and publisher agree in the SFE and the English and Bulgarian Wikipedias. Place of the first edition conflicts: the SFE gives Plovdiv (Zhanet 45's home city), the Bulgarian Wikipedia Sofia; Plovdiv kept. The SFE says the novel 'begins as a Pandemic (which can be identified with Covid) ravages Europe'; left out of the synopsis because no other source read mentions it. The sources read do not describe the last chapters in detail: the synopsis's last sentence rests on Astra Magazine's verdict that the novel 'collapses the crises of the past and present without offering a future', read after the three standard pages left the ending open. Not verified in any source read, and so left out of the synopsis: that the narrator himself loses his memory and that the book closes as a reenactment approaches the outbreak of the Second World War (1 September 1939); a reviewer may want to confirm. sfadb has no page for Gospodinov (HTTP 404). The closing words of readings ('ironic alarm') gloss the SFE's 'satire'."
+}

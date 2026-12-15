@@ -1,0 +1,206 @@
+{
+  "coder": "ctx-15 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "chapterhouse-dune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the Bene Gesserit's arts of steering people and history, rethought as the order learns to accept emotion and absorb the Honored Matres; gholas, the revived Teg and the axlotl secret are the conventional genetic strand. Horizon kept at 0 rather than +1: Langford calls the resolution humane, but the novel ends on a cliffhanger left open by Herbert's death. Survival at 3 reads the Sisterhood's flight from extinction, a stretch of the code's 'catastrophe' clause."
+    },
+    {
+      "id": "the-postman",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cyclops, the thinking machine, is dead and its voice faked, so the AI novum is subverted; the postman's lie of a Restored United States is the matching hoax, hence reality-illusion. The cause of the collapse (war and plagues) is only background in the sources and is not coded. Gender-sexuality at 1 rests on the final section's women's plan against the Holnists, known from the novel rather than the research file. Horizon +1, not +2: the book only hints that the communities will unite."
+    },
+    {
+      "id": "count-zero",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "networks-cyberspace", "mode": "conventional" },
+        { "code": "cyborgs-body-modification", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The fragmented Neuromancer/Wintermute AIs appearing as voodoo loa develop the first novel's AI; cyberspace is the Sprawl's established convention; Angie's biosoft-laced brain is the body modification. Virek's quest for immortality is coded through mortality rather than a novum code, for lack of a fourth slot. Horizon +1: the three strands end in fairly settled lives, at the cost of the corporate world remaining 'a wilderness'."
+    },
+    {
+      "id": "robot-dreams",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "consciousness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Scientific-responsibility covers the Three Laws giving way, in the robot's dream, to self-preservation, and Calvin's answer. Novum -1: the dreaming robot is treated as a danger to be destroyed at once, though the reading of the story stresses the unbalance of robot/human relations. Horizon 0 between two readings: the threat is averted for humans and the dream of liberation crushed for robots."
+    },
+    {
+      "id": "the-sea-and-summer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "climate-change", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "labor-automation", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The ending is unknown: neither the research file's pages nor a review read for this coding describe it, so the horizon is kept at 0. A frame of later researchers reconstructing the Greenhouse era (with a far-future thread of survivors facing an ice age) suggests survival, and a subplot exposes a government plot against its own people (state-power). Climate-change is 'develops' rather than 'originates', since greenhouse warming had appeared in earlier sf; ecological-crisis covers the overpopulation."
+    },
+    {
+      "id": "when-gravity-fails",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Moddies and daddies, personality and skill modules plugged into a wired brain, are the main novum; the Budayeen's routine sex-change surgery is the conventional biological alteration, and the 22nd-century Islamic world over a declining West the setting. Freedom-control: Audran is wired against his will by Friedlander Bey. Horizon -1: he ends as Bey's lieutenant, shunned and nearly alone, after killing in a module-induced rage."
+    },
+    {
+      "id": "prelude-to-foundation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Psychohistory is shown at its conception, with Trantor's sectors as its model, and the robot Daneel Olivaw is revealed as humanity's hidden guardian under the Zeroth Law, tying the Robot and Foundation sequences together. Society -1 for a decaying empire with oppressive sectors (Dahl), not a dystopia. Novum +1: both psychohistory and Daneel's guardianship are presented favourably."
+    },
+    {
+      "id": "an-acceptable-time",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with the science-fantasy boundary: the time gate opens at sites sacred to a druidic people and the book is steeped in L'Engle's Christian mysticism (Kairos, the Psalm of its title, sacrifice redeemed by love). Mortality is Zachary's failing heart and the sacrifice that would cure him; childhood-youth follows the SFE on the series' portrait of complex young people. Horizon +1: the two peoples make peace and Zachary is partly healed, at the cost of Polly's break with him."
+    },
+    {
+      "id": "the-mountains-of-mourning",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No code fits a work whose speculation is a lost colony regressed to a feudal society: alternative-society and space-colonization each catch half of it. A clarifying note under space-colonization (colonies cut off and regressed) would help."
+      ],
+      "notes": "The ending was checked in Reactor's Vorkosigan reread, since the research file lacks it: Harra's mother killed the baby, and two of her own, as a 'mutant'; Miles commutes the death sentence and puts the mother's life and property in Harra's hands. The novum is weak and conventional: Barrayar's backcountry, a lost colony that kills its 'mutants', is the setting for a story about disability, justice and the coming of modern medicine and schooling. Horizon +1: change comes through Harra and Lem, at the cost of a dead child and an unsettling sentence."
+    },
+    {
+      "id": "the-fall-of-hyperion",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The TechnoCore AIs, living inside the farcaster network and behind the attacks on the Web, are the main novum; Gladstone's destruction of the farcasters, ending humanity's dependence on them, carries technology-progress. Evolution-transcendence and religion-faith cover the new pantheon of Keats's titles (the Ultimate Intelligences, the Shrike, Sol's Abrahamic gift of Rachel). Novum -1 rather than -2, since the Core is divided and its cybrid of Keats is sympathetic; horizon +1 for the Web's collapse at a high cost."
+    }
+  ]
+}

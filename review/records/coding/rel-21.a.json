@@ -1,0 +1,202 @@
+{
+  "coder": "rel-21 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-caves-of-steel",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The detective plot is strong, but the murder turns on the robot premise and the Earth-Spacer debate, so not a mystery boundary case. Society -1 for the crowded, rationed, agoraphobic Cities (overpopulation is folded into alternative-society, not coded as ecological-crisis); novum +1 because partnership with Daneel and robot-aided emigration are the way out the book endorses."
+    },
+    {
+      "id": "the-cold-equations",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "mortality", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops' rather than 'originates': the jettisoned-stowaway plot has earlier versions (Cromie, Tubb, Feldstein), but the story made the fuel-mass constraint an absolute moral law, read as a metaphor for hard sf. justice-vengeance at 1 records the no-exception law that critics (Doctorow, Roberts) read as authoritarian. Novum 0: the physics is presented as indifferent, not as a threat."
+    },
+    {
+      "id": "double-star",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "interstellar-civilization says 'societies that span many worlds' but its label and examples are interstellar; a polity of one solar system (Earth, Mars, Venus, the Moon, Jupiter's moons) fits the definition but not the label. Clarify that interplanetary polities are included."
+      ],
+      "notes": "The impersonation itself is not speculative; the novum is the setting: a parliamentary empire across the Solar System and the Martians' admission to citizenship. The Martian prejudice that Lorenzo sheds could be read as a racial allegory (race-racism); coded only as otherness, since the sources do not make that reading explicit. Horizon +1, not +2: the happy ending costs Lorenzo his own self."
+    },
+    {
+      "id": "the-minority-report",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "originates" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "'originates' because the story introduced precrime, arrest for a foreseen crime, in the form later taken up by the film and by criminology; 'develops' would be the cautious alternative. Novum -1, not -2: the irony stops short of condemnation and the hero saves the system. Horizon 0 rather than -1: Anderton survives into exile, and the final warning to Witwer leaves the outcome open."
+    },
+    {
+      "id": "on-the-beach",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "nuclear-catastrophe", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "collective-response", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Not post-collapse: Melbourne keeps its routines intact until the end. collective-response at 1 for the government's suicide pills and the orderly waiting; family-reproduction for Peter and Mary's infant and Towers's imagined family. Society 0: an ordinary, decent society facing extinction."
+    },
+    {
+      "id": "a-case-of-conscience",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": true },
+      "proposals": [],
+      "notes": "alternative-society is the overcrowded Shelter Earth of part two, where Egtverchi becomes a demagogue. Society 0 between two readings: the Lithians look like a model and Shelter Earth like a decayed society (-1). Ambivalent because the novel deliberately keeps open whether Lithia is Satan's work and whether the exorcism or Cleaver's experiment destroyed it; human-nature records the question of goodness without God, seen from a sinless species."
+    },
+    {
+      "id": "flowers-for-algernon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops', not 'originates': intelligence enhancement predates it (Anderson's Brain Wave, 1954), though this story fixed the rise-and-fall form. embodiment covers intellectual disability; alienation (the SFE's 'estrangement') could also be central. Horizon -1 rather than -2: the decline is certain, but Charlie keeps his dignity and his kindness."
+    },
+    {
+      "id": "time-out-of-joint",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "simulated-reality is a staged physical town, not a computer simulation; the code covers 'a constructed reality'. psi-powers follows the SFE's word 'precognition' for Gumm's gift; it may be read as a mere talent. Mode 'develops': earlier constructed-reality stories exist (Heinlein's 'They', Pohl's 'The Tunnel Under the World'). freedom-control records the conformist consensus of the town (Burton's reading); state-power at 1 for the war state that builds it."
+    },
+    {
+      "id": "the-dragon-masters",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The SFE says the science 'could equally be considered Magic', but every element (breeding, alien raiders, spaceships) is framed as science, so 'in' rather than science-fantasy. post-collapse records the far-future human remnant that has lost Earth and the stars. The mirrored breeding of each species into the other's tools is coded as otherness. Horizon 0: the humans survive and take the ship, but the ending defers any return to the stars."
+    },
+    {
+      "id": "cats-cradle",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "satirizes" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "post-collapse", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ice-nine is coded new-physics ('impossible materials') rather than extraordinary-invention, following the most-specific rule; a reviewer may prefer extraordinary-invention. alternative-society is San Lorenzo, a dictatorship deliberately built around an outlawed, avowedly false religion; post-collapse is the frozen aftermath. reality-illusion records Bokononism's comforting lies (foma). Not a satire boundary case: the speculative frame is coherent."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "time-and-again",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a hardcover novel by Simon and Schuster, New York, in 1970, illustrated with period photographs and drawings presented as Si Morley's own; no earlier serial is recorded.",
+  "firstEdition": { "publisher": "Simon and Schuster", "place": "New York", "year": 1970 },
+  "authors": [
+    { "id": "jack-finney", "name": "Jack Finney", "nameOriginal": null, "born": 1911, "died": 1995, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Grand Prix de l'Imaginaire", "category": "Translated Novel", "year": 1994, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Jack Finney", "url": "https://www.sfadb.com/Jack_Finney" }, "note": "For the French translation." }
+  ],
+  "synopsis": "In 1970 Si Morley, a New York commercial illustrator, is recruited into a secret government project that sends people into the past by self-hypnosis inside re-created period settings. His girlfriend Kate owns an 1882 letter, linked to a later note in which a man named Carmody blames himself for a fire that destroyed 'the entire World' before killing himself. Living from the Dakota, Si reaches 1882 Manhattan, takes a room at a Gramercy Park boarding house and falls in love with Julia, the landlady's niece, engaged to the blackmailer Jake Pickering. Meanwhile another traveller's change to the past erases a man from the present, and the project's founder, Dr Danziger, resigns. Si and Julia witness the fire that destroys the New York World building, are falsely accused of arson, and hide inside the Statue of Liberty's arm in Madison Square; Si briefly brings Julia to 1970, which appals her, and she returns. When the project's directors plan to alter history on purpose, Si goes back to 1882, prevents Danziger's parents from meeting so that the project will never exist, and stays with Julia.",
+  "readings": "The SFE reads the novel as a time-travel tale that 'equipoises sf and fantasy tropes': it is sf in Morley's growing abhorrence of the life of 1970 and his condemnation of where it is heading, and fantasy in its endorsement of his personal undoing of the 'Century of Progress', since he chooses the past and abolishes the official programme that meant to reshape history to the armed forces' liking. The SFE also notes the book's construction around 'a clever selection of period photographs'. Its attitude is nostalgic and distrustful of progress and of state control of science. Carl Sagan listed it in 1978 among stories 'so tautly constructed' that readers are carried along, and Stephen King called it 'the great time-travel story'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Finney, Jack\"", "url": "https://sf-encyclopedia.com/entry/finney_jack" },
+    { "label": "Wikipedia (en), \"Time and Again (Finney novel)\"", "url": "https://en.wikipedia.org/wiki/Time_and_Again_(Finney_novel)", "note": "Plot, Sagan (New York Times, 1978), King's afterword to 11/22/63, sequel." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Time_and_Again.jpg",
+    "edition": "Simon and Schuster, New York, 1970, hardcover",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned 'First edition cover' in the infobox and 'First edition hardcover' on the file page; artist not named there. SFE's bibliography credits Vincent Ceci for the 1970 hardback, probably the jacket design. No Commons file found."
+  },
+  "relationLeads": [
+    {
+      "work": "From Time to Time (Jack Finney, 1995)",
+      "corpusId": "from-time-to-time",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "A sequel, From Time to Time (1995), was published during the final year of the author's life.",
+      "source": { "label": "Wikipedia (en), \"Time and Again (Finney novel)\"", "url": "https://en.wikipedia.org/wiki/Time_and_Again_(Finney_novel)", "note": "Same series (simon-morley #2); excluded from the corpus. SFE says it turns on 'whether or not to attempt to prevent World War One' and 'repeats diminishingly many of the same effects'." }
+    },
+    {
+      "work": "11/22/63 (Stephen King, 2011)",
+      "corpusId": "11-22-63",
+      "type": "homage",
+      "direction": "later",
+      "quote": "In the afterword of 11/22/63, Stephen King states that Time and Again is [...] 'the great time-travel story.' He had originally intended to dedicate his book to Jack Finney.",
+      "source": { "label": "Wikipedia (en), \"Time and Again (Finney novel)\"", "url": "https://en.wikipedia.org/wiki/Time_and_Again_(Finney_novel)", "note": "Acknowledgement in the later novel's afterword; the source does not use the word influence. Excluded from the corpus." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in SFE (New York: Simon and Schuster, 1970) and Wikipedia (Simon & Schuster, 1970, first edition cover). The 1987 World Fantasy life achievement award is the author's career, not the work's. Wikipedia mentions that the film Somewhere in Time (1980), from Matheson's Bid Time Return (1975), uses 'a similar time travel technique'; a resemblance, not a stated influence, so not recorded as a lead. Author born Walter Braden Finney, Milwaukee, 2 October 1911; died Greenbrae, California, 14 November 1995 (SFE)."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "rite-of-passage",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Ace Books, New York, in 1968, in the first series of Ace Science Fiction Specials, with a cover by Diane and Leo Dillon. A portion had appeared earlier as the novelette \"Down to the Worlds of Men\" in If, July 1963; the novel is an expansion of it.",
+  "firstEdition": { "publisher": "Ace Books", "place": "New York", "year": 1968 },
+  "authors": [
+    { "id": "alexei-panshin", "name": "Alexei Panshin", "nameOriginal": null, "born": 1940, "died": 2022, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Nebula Award", "category": "Novel", "year": 1969, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Alexei Panshin", "url": "https://www.sfadb.com/Alexei_Panshin" } },
+    { "award": "Hugo Award", "category": "Novel", "year": 1969, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Alexei Panshin", "url": "https://www.sfadb.com/Alexei_Panshin" } }
+  ],
+  "synopsis": "In 2198 humanity's knowledge is kept aboard eight great asteroid Ships that survived Earth's destruction 150 years earlier; they trade information sparingly with the backward colony worlds, whose 'Mudeaters' the shipboard elite despise, and every fourteen-year-old must survive Trial, a month alone on a colony planet. Mia Havero, daughter of the Ship's council chairman, narrates her twelfth to fourteenth years: survival training, the folk tales of the Ship, a rivalry that turns to love with the clever Jimmy Dentremont. Dropped on Tintera after quarrelling with Jimmy, she escapes horsemen herding enslaved natives and finds that Tinterans, 'Free Birthers', resent and kill Shipfolk. Injured and stripped of her signalling device, she is sheltered by Daniel Kutsov, an old dissident, and learns that the Tinterans have seized a scoutship and imprisoned another candidate, Jimmy. She frees him; they watch Kutsov killed in a purge, flee, become lovers, recover Jimmy's signaller and disable the captured ship. Back aboard, the Ship's Assembly, led by her father, votes to destroy Tintera as 'moral discipline'. Mia, who now sees the Tinterans as people, cannot accept it; as adults, she and Jimmy hope one day to change their society.",
+  "readings": "SFE calls the novel 'complex and expertly told', an 'adroit use of the basic rite-of-passage structure' that underlies almost all generation-starship tales: Mia passes from childhood into questioning adulthood and challenges the Ship's 'stratified \"adult\" quasidemocracy', which destroys the planet of her trial 'for no good reason'. Algis Budrys praised an 'intensely believable, movingly personalized story' and James Blish 'a fully realized, lived-in world', while Aldiss and Wingrove found its 'intelligent updating of a Heinlein juvenile' tiresome. Wikipedia notes that, against the tradition of planet-wrecking heroes in E. E. Smith's Skylark and Lensman series, the book condemns the destruction as something no one may rightfully do, and reads Mia's final stance as broadly Kantian: 'there is not a single solitary spear carrier'. The attitude is humanist and critical of an elite's moral complacency.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Panshin, Alexei\"", "url": "https://sf-encyclopedia.com/entry/panshin_alexei" },
+    { "label": "Wikipedia (en), \"Rite of Passage (novel)\"", "url": "https://en.wikipedia.org/wiki/Rite_of_Passage_(novel)", "note": "Plot; reviews by Budrys, Blish, Aldiss and Wingrove; themes (unattributed Kantian reading; planetary destruction)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:RiteOfPassage(Panshin).jpg",
+    "edition": "Ace Books (Ace Science Fiction Special), New York, 1968, paperback, cover by Diane and Leo Dillon",
+    "isFirstEdition": true,
+    "notes": "Non-free (fair use) file on English Wikipedia, captioned 'Cover of first edition' in the article; the file page names Ace Books but no year. Cover artists from SFE and the Wikipedia infobox. Licence would be 'citation'. No image was found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Down to the Worlds of Men (Alexei Panshin, 1963)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "[A] portion first appeared July 1963 [in] If [as 'Down to the Worlds of Men'].",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Panshin, Alexei\"", "url": "https://sf-encyclopedia.com/entry/panshin_alexei", "note": "Same author; SFE tags the novel 'exp 1968', an expansion of the novelette. Only the unbracketed words are verbatim." }
+    },
+    {
+      "work": "Skylark and Lensman series (E. E. Smith, 1928-1965)",
+      "corpusId": null,
+      "type": "subversion",
+      "direction": "earlier",
+      "quote": "Rite of Passage departs from this tradition by condemning the destruction of Tintera as an act that no one, in principle, [could rightfully commit].",
+      "source": { "label": "Wikipedia (en), \"Rite of Passage (novel)\"", "url": "https://en.wikipedia.org/wiki/Rite_of_Passage_(novel)", "note": "The preceding sentence gives Smith's Skylark and Lensman series as examples of the tradition of planetary destruction; it names series, not single books. Corpus volumes: the-skylark-of-space, skylark-three, the-skylark-of-valeron, skylark-duquesne, triplanetary, galactic-patrol, gray-lensman. The theme analysis is unattributed in Wikipedia." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "SFE (New York: Ace Books, 1968, cover Diane and Leo Dillon) and Wikipedia (Ace Science Fiction Special, 1968) agree. Wikipedia and SFE date the Nebula 1968 (award year); sfadb records it as presented in 1969. Aldiss and Wingrove call the book an updating of 'a Heinlein juvenile' without naming one, so no lead is recorded for Heinlein. SFE gives Panshin's full name as Alexis Adams Panshin. The 1975 Locus all-time poll is a reference list and is left out."
+}

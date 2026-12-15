@@ -1,0 +1,57 @@
+{
+  "id": "the-cold-equations",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Published in Astounding Science Fiction, August 1954 (vol. 53, no. 6, pp. 62-84), edited by John W. Campbell and illustrated by Kelly Freas, under the same title. Reprinted in The Science Fiction Hall of Fame, Volume One (1970) and many later anthologies; Baen titled Godwin's 2003 collection The Cold Equations & Other Stories.",
+  "firstEdition": null,
+  "authors": [
+    { "id": "tom-godwin", "name": "Tom Godwin", "nameOriginal": null, "born": 1915, "died": 1980, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 2178 Barton, pilot of a small one-person Emergency Dispatch Ship launched from the cruiser Stardust, is carrying medicine urgently needed by the colonists of the frontier world Woden. He finds a stowaway: Marilyn Lee Cross, eighteen, who slipped aboard to see her brother Gerry on Woden, unaware of the law and expecting at worst a fine. The ship carries fuel calculated exactly for its pilot's mass, and the law orders that any stowaway be jettisoned at once. Barton explains that her extra weight would make a safe landing impossible, so that the crash would kill them both and doom the colonists waiting for the medicine; no rescue is possible, and the rules leave no exception. He gives her what time he can. After the shock passes, Marilyn speaks with her brother by radio and says goodbye. Then, accepting the verdict, she walks into the airlock of her own accord and is ejected into space, and Barton flies on alone.",
+  "readings": "The SFE notes that the tale obeys its thought-experiment constraints as 'absolutely binding', excluding every miracle rescue, and that this double-edged hardness may have led David G. Hartwell to propose it as a metaphor for reading hard sf in general. Its fame also rests on that rigour: Campbell sent it back three times because Godwin kept saving the girl, and called it a test that makes the reader accept a deliberate sacrifice as valid. Later critics dissent: Gary Westfahl called it 'good physics' but 'lousy engineering', Cory Doctorow a 'moral hazard' in which writers, not physics, set the constraints, useful to authoritarians, and Adam Roberts 'inherently right-wing'. The story's own stance is stoic and bleak: the universe's laws are indifferent, and grief, not escape, is the human response.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Godwin, Tom\"", "url": "https://sf-encyclopedia.com/entry/godwin_tom" },
+    { "label": "Wikipedia, The Cold Equations", "url": "https://en.wikipedia.org/wiki/The_Cold_Equations" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "A Weighty Decision (Al Feldstein, 1952)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The plot is lifted directly from 'A Weighty Decision,' a story in the May–June, 1952, issue of the EC comic Weird Science.",
+      "source": { "label": "Wikipedia, The Cold Equations", "url": "https://en.wikipedia.org/wiki/The_Cold_Equations", "note": "David Drake's statement as quoted by Wikipedia; Wikipedia itself says the comic and Tubb's 'Precedent' 'also have been cited as potential inspirations'." }
+    },
+    {
+      "work": "Precedent (E. C. Tubb, 1952)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "'A Weighty Decision' (Al Feldstein in Weird Science, 1952) and the story 'Precedent' (E. C. Tubb in New Worlds, 1952) ... also have been cited as potential inspirations.",
+      "source": { "label": "Wikipedia, The Cold Equations", "url": "https://en.wikipedia.org/wiki/The_Cold_Equations" }
+    },
+    {
+      "work": "A Plunge into Space (Robert Cromie, 1890)",
+      "corpusId": "a-plunge-into-space",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "The Encyclopedia of Science Fiction points to A Plunge into Space (Robert Cromie, 1890) as having a subplot very similar to 'The Cold Equations'.",
+      "source": { "label": "Wikipedia, The Cold Equations", "url": "https://en.wikipedia.org/wiki/The_Cold_Equations", "note": "A resemblance rather than an explicit debt: the SFE Godwin entry only notes 'resemblances' to Cromie's novel; Wikipedia lists it among earlier stories with a similar concept, then says the other two 'also have been cited as potential inspirations'. Reviewer should decide whether it counts. Cromie's novel is in the corpus index as excluded." }
+    },
+    {
+      "work": "The Cold Solution (Don Sakers, 1991)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "Writer Don Sakers' short story 'The Cold Solution' deconstructs the premise.",
+      "source": { "label": "Wikipedia, The Cold Equations", "url": "https://en.wikipedia.org/wiki/The_Cold_Equations", "note": "Published in Analog, 1991; Wikipedia adds that it won the Analog readers' award in 1992." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Astounding, August 1954, agrees in the SFE and Wikipedia. No awards: sfadb has no records for Godwin. Left out as reference lists or anthology selections: SFWA's choice for The Science Fiction Hall of Fame, Volume One (1970), the 1971 Analog all-time poll (tied 9th) and the 1999 Locus all-time poll (8th novelette). No cover: Commons has no Astounding issue of 1954 and the Wikipedia article has no infobox image, so coverCandidate is null. Godwin born Arizona, 6 June 1915, died Las Vegas, 31 August 1980 (SFE). Later adaptations (X Minus One 1955, Out of This World 1962, The Twilight Zone 1985-89, a 1996 TV film, the 2021 film Stowaway, which Wikipedia says uses 'a similar premise') are not literary works and are not recorded as leads."
+}

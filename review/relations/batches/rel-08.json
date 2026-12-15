@@ -1,0 +1,439 @@
+{
+  "batch": "rel-08",
+  "pairs": [
+    {
+      "pair": "aelita--andromeda",
+      "source": {
+        "id": "aelita",
+        "title": "Aelita",
+        "original": "Аэлита",
+        "year": 1922,
+        "authors": [
+          "Aleksey Tolstoy"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "andromeda",
+        "title": "Andromeda: A Space-Age Tale",
+        "original": "Туманность Андромеды",
+        "year": 1957,
+        "authors": [
+          "Ivan Yefremov"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "aelita",
+          "type": "influence",
+          "quote": "прямым продолжением «Аэлиты» называла «Туманность Андромеды»",
+          "source": {
+            "label": "Википедия (ru), \"Аэлита (роман)\"",
+            "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)",
+            "note": "Attributed to Galina Stefan (University of Southern California), who calls Andromeda a 'direct continuation' of Aelita in a figurative sense, not a sequel; hence 'influence'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "heshoram-hushiyarer-diary--the-diary-of-a-space-traveller",
+      "source": {
+        "id": "heshoram-hushiyarer-diary",
+        "title": "হেশোরাম হুশিয়ারের ডায়েরি",
+        "year": 1922,
+        "authors": [
+          "Sukumar Ray"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-diary-of-a-space-traveller",
+        "title": "The Diary of a Space Traveller",
+        "original": "ব্যোমযাত্রীর ডায়রি",
+        "year": 1961,
+        "authors": [
+          "Satyajit Ray"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-diary-of-a-space-traveller",
+          "type": "influence",
+          "quote": "Ray admitted that he had based Prof. Shonku on the character Professor Challenger, by Arthur Conan Doyle, [and on] Hesoram Hushiar, [devised by his father Sukumar Ray]",
+          "source": {
+            "label": "Wikipedia (en), \"Professor Shonku\"",
+            "url": "https://en.wikipedia.org/wiki/Professor_Shonku",
+            "note": "Only the opening clause was read verbatim; the rest of the sentence, which names Hesoram Hushiar as devised by Sukumar Ray, was read in paraphrase, so the bracketed words need checking against the article. This part of the sentence carries no citation."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "plutonia--sannikov-land",
+      "source": {
+        "id": "plutonia",
+        "title": "Plutonia",
+        "original": "Плутония",
+        "year": 1924,
+        "authors": [
+          "Vladimir Obruchev"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "sannikov-land",
+        "title": "Sannikov Land",
+        "original": "Земля Санникова",
+        "year": 1926,
+        "authors": [
+          "Vladimir Obruchev"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "sannikov-land",
+          "type": "influence",
+          "quote": "В обзоре В. А. Друянова (1984) «Земля Санникова» названа «слепком» предыдущего романа, озаглавленного «Плутония».",
+          "source": {
+            "label": "Википедия (ru), \"Земля Санникова (роман)\"",
+            "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%BB%D1%8F_%D0%A1%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)",
+            "note": "Druyanov calls it a 'cast' of the author's earlier novel; the SFE also pairs the two as similar lost-world novels. The type is the reviewer's to judge."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "we--blocks",
+      "source": {
+        "id": "we",
+        "title": "We",
+        "original": "Мы",
+        "year": 1924,
+        "authors": [
+          "Yevgeny Zamyatin"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "blocks",
+        "title": "Blocks",
+        "original": "Blokken",
+        "year": 1931,
+        "authors": [
+          "Ferdinand Bordewijk"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "blocks",
+          "type": "influence",
+          "quote": "De overeenkomst is te sterk om een onafhankelijk ontstaan van Blokken te kunnen volhouden.",
+          "source": {
+            "label": "J.A. Dautzenberg, \"F. Bordewijk, Blokken\", Lexicon van literaire werken (DBNL)",
+            "url": "https://dbnl.org/tekst/anbe001lexi01_01/lvlw00058.php",
+            "note": "Dautzenberg reports this as Ton Anbeek's view (dress rules, a geometric city, ruins as the dissidents' meeting place); Goedegebuure suspects Bordewijk knew We, and Dautzenberg himself says the influence is unproven. The Dutch Wikipedia only places Blokken in the same dystopian tradition as 'de Russische roman Wij (1920) van Jevgeni Zamjatin'."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "we--kallocain",
+      "source": {
+        "id": "we",
+        "title": "We",
+        "original": "Мы",
+        "year": 1924,
+        "authors": [
+          "Yevgeny Zamyatin"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "kallocain",
+        "title": "Kallocain",
+        "year": 1940,
+        "authors": [
+          "Karin Boye"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "kallocain",
+          "type": "influence",
+          "quote": "En trolig inspirationskälla är också romanen Vi av Jevgenij Zamjatin från 1924",
+          "source": {
+            "label": "Wikipedia (sv), \"Kallocain\"",
+            "url": "https://sv.wikipedia.org/wiki/Kallocain",
+            "note": "Disputed: the en Wikipedia cites Boye's biographer Johan Svedjedal, 'there is nothing that indicates that Boye was aware of We when she wrote the novel'; the SFE entry on Sweden (per the screening) also names We as an inspiration."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-fatal-eggs--heart-of-a-dog",
+      "source": {
+        "id": "the-fatal-eggs",
+        "title": "The Fatal Eggs",
+        "original": "Роковые яйца",
+        "year": 1925,
+        "authors": [
+          "Mikhail Bulgakov"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "heart-of-a-dog",
+        "title": "Heart of a Dog",
+        "original": "Собачье сердце",
+        "year": 1968,
+        "authors": [
+          "Mikhail Bulgakov"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "heart-of-a-dog",
+          "type": "influence",
+          "quote": "вновь находит отражение высказанная в повести «Роковые яйца» мысль",
+          "source": {
+            "label": "Википедия (ru), \"Собачье сердце\"",
+            "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D0%B0%D1%87%D1%8C%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5",
+            "note": "Attributed to Nikolai Stepanov: the idea of The Fatal Eggs, that the Bolsheviks cannot govern because they do not take the work seriously, is reflected again. The SFE calls Heart of a Dog 'thematically and stylistically close to its immediate predecessor', The Fatal Eggs. A thematic continuation within the author's work; the type is the reviewer's to judge."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-fatal-eggs--the-bedbug",
+      "source": {
+        "id": "the-fatal-eggs",
+        "title": "The Fatal Eggs",
+        "original": "Роковые яйца",
+        "year": 1925,
+        "authors": [
+          "Mikhail Bulgakov"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "the-bedbug",
+        "title": "The Bedbug",
+        "original": "Клоп",
+        "year": 1929,
+        "authors": [
+          "Vladimir Mayakovsky"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "the-bedbug",
+          "type": "response",
+          "quote": "Идея «красной свадьбы» … придуманная Олегом Баяном, — это пародийная вариация на тему «Роковых яиц»",
+          "source": {
+            "label": "Википедия (ru), \"Клоп (пьеса)\"",
+            "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%BE%D0%BF_(%D0%BF%D1%8C%D0%B5%D1%81%D0%B0)",
+            "note": "Attributed to Yevgeny Yablokov, Mikhail Bulgakov, Vladimir Mayakovsky: dialog satirikov (Moscow, 1994). A parodic variation on one motif (the 'red' wedding against Persikov's red ray); 'subversion' is an alternative type."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "last-and-first-men--star-maker",
+      "source": {
+        "id": "last-and-first-men",
+        "title": "Last and First Men",
+        "year": 1930,
+        "authors": [
+          "Olaf Stapledon"
+        ],
+        "level": "core"
+      },
+      "target": {
+        "id": "star-maker",
+        "title": "Star Maker",
+        "year": 1937,
+        "authors": [
+          "Olaf Stapledon"
+        ],
+        "level": "core"
+      },
+      "leads": [
+        {
+          "reportedBy": "last-and-first-men",
+          "type": "continuation",
+          "quote": "Another work by Stapledon, called Star Maker (1937) could also be considered a sequel to Last and First Men.",
+          "source": {
+            "label": "Wikipedia, Last and First Men",
+            "url": "https://en.wikipedia.org/wiki/Last_and_First_Men"
+          }
+        },
+        {
+          "reportedBy": "star-maker",
+          "type": "continuation",
+          "quote": "Continuing the theme of the author's previous book, Last and First Men (1930)—which narrated a history of the human species ...",
+          "source": {
+            "label": "Wikipedia, Star Maker",
+            "url": "https://en.wikipedia.org/wiki/Star_Maker",
+            "note": "The Last and First Men article also says Star Maker 'could also be considered a sequel to Last and First Men'; the SFE calls Star Maker the capstone of the Future History/Last Men sequence. The corpus records Star Maker with no series."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "the-shape-of-things-to-come--ashes-ashes",
+      "source": {
+        "id": "the-shape-of-things-to-come",
+        "title": "The Shape of Things to Come",
+        "year": 1933,
+        "authors": [
+          "H. G. Wells"
+        ],
+        "level": "context"
+      },
+      "target": {
+        "id": "ashes-ashes",
+        "title": "Ashes, Ashes",
+        "original": "Ravage",
+        "year": 1943,
+        "authors": [
+          "René Barjavel"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "ashes-ashes",
+          "type": "influence",
+          "quote": "[the future cities] rappelle Wells dont Barjavel était un grand lecteur",
+          "source": {
+            "label": "Wikipedia (fr), Ravage (roman)",
+            "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)",
+            "note": "Same passage as the previous lead; the French title given is Histoire des temps à venir."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "universe--non-stop",
+      "source": {
+        "id": "universe",
+        "title": "Universe",
+        "year": 1941,
+        "authors": [
+          "Robert A. Heinlein"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "non-stop",
+        "title": "Non-Stop",
+        "year": 1958,
+        "authors": [
+          "Brian W. Aldiss"
+        ],
+        "level": "relevant"
+      },
+      "leads": [
+        {
+          "reportedBy": "universe",
+          "type": "response",
+          "quote": "Brian W Aldiss, who loved the idea but thought it crudely developed by Heinlein, devoted his first novel, Non-Stop (1956 Science Fantasy #17; exp 1958; cut vt Starship 1959), to a very successful reworking of the same theme.",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Generation Starships\"",
+            "url": "https://sf-encyclopedia.com/entry/generation_starships",
+            "note": "The quote joins three verbatim fragments returned separately, with link markup removed."
+          }
+        }
+      ],
+      "flags": []
+    },
+    {
+      "pair": "ashes-ashes--future-times-three",
+      "source": {
+        "id": "ashes-ashes",
+        "title": "Ashes, Ashes",
+        "original": "Ravage",
+        "year": 1943,
+        "authors": [
+          "René Barjavel"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "future-times-three",
+        "title": "Future Times Three",
+        "original": "Le Voyageur imprudent",
+        "year": 1943,
+        "authors": [
+          "René Barjavel"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "ashes-ashes",
+          "type": "continuation",
+          "quote": "Dans Le Voyageur imprudent, suite de Ravage publiée la même année",
+          "source": {
+            "label": "Wikipedia (fr), Ravage (roman)",
+            "url": "https://fr.wikipedia.org/wiki/Ravage_(roman)",
+            "note": "The SFE says Le voyageur imprudent is 'partly set in the same future world as the previous novel'."
+          }
+        }
+      ],
+      "flags": [
+        "same year: check which came first"
+      ]
+    },
+    {
+      "pair": "earth-abides--the-stand",
+      "source": {
+        "id": "earth-abides",
+        "title": "Earth Abides",
+        "year": 1949,
+        "authors": [
+          "George R. Stewart"
+        ],
+        "level": "relevant"
+      },
+      "target": {
+        "id": "the-stand",
+        "title": "The Stand",
+        "year": 1978,
+        "authors": [
+          "Stephen King"
+        ],
+        "level": "context"
+      },
+      "leads": [
+        {
+          "reportedBy": "earth-abides",
+          "type": "influence",
+          "quote": "Stephen King acknowledged its influence on The Stand",
+          "source": {
+            "label": "The Encyclopedia of Science Fiction, entry \"Stewart, George R\"",
+            "url": "https://sf-encyclopedia.com/entry/stewart_george_r",
+            "note": "Wikipedia agrees: 'Stephen King has stated that Earth Abides was an inspiration for his post-apocalyptic novel The Stand.'"
+          }
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

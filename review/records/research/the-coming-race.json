@@ -1,0 +1,56 @@
+{
+  "id": "the-coming-race",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published anonymously as a book, The Coming Race, by William Blackwood and Sons, Edinburgh and London, in May 1871 (292 pp.); Blackwood issued four more impressions that year, and anonymous American and Canadian editions followed in August 1871 as The Coming Race; or, The New Utopia. Bulwer-Lytton was known as the author by 1872. The title Vril: The Power of the Coming Race dates from a 1972 Rudolf Steiner Publications edition.",
+  "firstEdition": { "publisher": "William Blackwood and Sons", "place": "Edinburgh", "year": 1871 },
+  "authors": [
+    { "id": "edward-bulwer-lytton", "name": "Edward Bulwer-Lytton", "nameOriginal": null, "born": 1803, "died": 1873, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "The narrator, a wealthy young American, goes down a newly opened chasm in a mine with an engineer friend; the friend's rope fails and he is killed, and the narrator, stranded, enters a vast underground world lit by artificial light. Its people, the Vril-ya, descendants of a race that fled below before the Flood, are taller and wiser than humans and master vril, a force of will-driven energy that heals, lights, powers wings and automata, controls the weather and can destroy a city. Taken into the house of the magistrate Aph-Lin, he learns their language and their ways: a society without war, crime or competition, in which women, the Gy-ei, are larger and stronger than men and do the courting. Aph-Lin's daughter Zee, a scientist, falls in love with him, and so does another Gy; since marriage with an inferior race would degrade the stock, the ruling magistrate orders the boy Taë to kill him with his vril staff. Zee carries him up the chasm by flight and parts from him. Back on the surface he lives quietly; dying, he writes his account as a warning that the Vril-ya will one day emerge and destroy humankind.",
+  "readings": "The SFE calls it 'Lytton's sole sf novel proper', an underground utopia whose 'extremely wide influence' owes much to 'Lytton's lack of horror at science' and to the professional gloss of a thin plot, and 'one of the seminal sf texts before the age of H G Wells'; it links the book to evolution, eugenics and power sources, and reads its ending as humanity's coming extinction. The English Wikipedia stresses its satirical critique of contemporary philosophical, scientific and political currents (democracy, women's emancipation) and its afterlife as occult truth for Blavatsky and later esotericists. The attitude is ambivalent: the Vril-ya's perfection is admired but found sterile and frightening, and the book closes in dread of human obsolescence.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Lytton, Edward Bulwer\"", "url": "https://sf-encyclopedia.com/entry/lytton_edward_bulwer" },
+    { "label": "Wikipedia (en), \"The Coming Race\" (article on the novel, titled Vril: The Power of the Coming Race)", "url": "https://en.wikipedia.org/wiki/The_Coming_Race", "note": "Publication history, plot, occult reception and later relations." },
+    { "label": "The Encyclopedia of Science Fiction, entry \"XYZ\"", "url": "https://sf-encyclopedia.com/entry/xyz", "note": "The Vril Staff (1891) as an unauthorized sequel." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:The_Coming_Race_(1871).png",
+    "edition": "William Blackwood and Sons, Edinburgh and London, 1871 (impression not identified)",
+    "isFirstEdition": true,
+    "notes": "Commons file captioned 'Cover of an 1871 edition of The Coming Race', public domain; the file page names no publisher, and the Blackwood attribution comes from the English Wikipedia infobox caption ('Cover of one 1871 Blackwood \"edition\"'). Blackwood printed five impressions in 1871, so it may not be the first; the anonymous US edition of 1871 cannot be ruled out from the file page. The protocol prefers a title page for books before 1900, but no title page of the 1871 edition was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Vril Staff (XYZ, 1891)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Vril Staff (1891), an unauthorized Sequel by Other Hands to Edward Bulwer Lytton's The Coming Race (1871)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"XYZ\"", "url": "https://sf-encyclopedia.com/entry/xyz", "note": "London, David Stott, 1891; vril powers a weapon used first in the American West, then to keep the peace among European nations." }
+    },
+    {
+      "work": "The Time Machine (H. G. Wells, 1895)",
+      "corpusId": "the-time-machine",
+      "type": "influence",
+      "direction": "later",
+      "quote": "The influence of the author of The Coming Race is still powerful.",
+      "source": { "label": "Wikipedia (en), \"The Coming Race\"", "url": "https://en.wikipedia.org/wiki/The_Coming_Race", "note": "From The Guardian's 1895 review of The Time Machine, as quoted in the article." }
+    },
+    {
+      "work": "The Mound (H. P. Lovecraft and Zealia Bishop, 1940)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "apparently clearly inspired by Lytton",
+      "source": { "label": "Wikipedia (en), \"The Coming Race\"", "url": "https://en.wikipedia.org/wiki/The_Coming_Race", "note": "Fragment of the article's sentence on Lovecraft's 'The Mound' (written 1929-1930, published 1940); the same passage says the 1935 serial The Phantom Empire was 'perhaps inspired by Lytton', which the SFE calls a very loose film version." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1871, anonymous publication by Blackwood, Edinburgh, and the title agree in the SFE and the English Wikipedia. No English title differs from the main title. The SFE gives Lytton's full name as Edward George Earle Lytton Bulwer-Lytton, First Baron Lytton, born London 25 May 1803, died Torquay 18 January 1873. Not recorded as leads: Butler's Erewhon (1872, in the corpus as 'erewhon') was at first 'assumed to be a sequel to The Coming Race' until Butler was named, a misattribution rather than a relation; Jules Lermina's 1910 novel with a vril-powered craft (title not given); the Theosophical use of vril by Blavatsky (Isis Unveiled, 1877; The Secret Doctrine, 1888); Bovril (1886), named 'in honour of vril'. The plot detail on the second suitor and on who orders the death comes from the fetched summary and may be imprecise."
+}

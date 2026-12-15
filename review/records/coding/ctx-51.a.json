@@ -1,0 +1,203 @@
+{
+  "coder": "ctx-51 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-lathe-of-heaven",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Orr's effective dreaming is coded psi-powers (an innate power over reality, framed by Haber's sleep research); the dissolving reality at the climax could also suggest simulated-reality. Social-engineering is Haber's dream-amplifier used to steer society toward his utopias. Horizon +1 rather than 0: the patched-together world survives and Orr and Heather begin again."
+    },
+    {
+      "id": "the-fifth-head-of-cerberus",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cloning (a father replicating himself through his sons) leads; the shape-changing natives of Sainte Anne, who may have replaced the colonists, are coded alien-contact rather than alien-invasion since the book frames them as a colonized people whose nature is uncertain. Horizon -1 rather than -2: the SFE calls the vision singularly bleak, but the cycles are left open rather than foreclosed."
+    },
+    {
+      "id": "the-word-for-world-is-forest",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "war-violence", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Colonization is treated as conquest and despoliation of a forest world (the inversion of the frontier story could also be read as subverts; develops kept as the conservative choice); ecological-crisis covers the logging of Athshe by a deforested Earth. Society -1 rather than -2: the colony runs on slavery, but the League's intervention keeps the wider order from being totalizing. Horizon +1: the Terrans leave and the planet is closed, at the cost of the Athsheans having learned to kill."
+    },
+    {
+      "id": "the-women-men-dont-see",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The first contact is told by a male narrator who misreads everything, and the women choose the aliens over their own world: the convention of the heroic encounter is turned against itself, hence subverts (develops is the alternative). The aliens are neither threat nor promise (novum 0); the SFE reads the women's escape as possibly into a zoo and the outlook as bleak (horizon -1)."
+    },
+    {
+      "id": "the-mote-in-gods-eye",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Moties' biology (castes, the imperative to breed or die, endless cycles of collapse) is the speculative core, coded under alien-contact. The feudal Second Empire is presented approvingly (critics fault the book's conservative politics), so society is 0 rather than negative. The blockade instead of war leaves the outcome open (horizon 0)."
+    },
+    {
+      "id": "the-man-who-awoke",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" },
+        { "code": "ecological-crisis", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The succession of five future societies leads; the sleeper's suspended animation is the conventional vehicle (time-travel). The 'Age of Waste' and the 'wasters' are coded ecological-crisis (exhausted resources); the SFE frames them as consequences of climate change, so climate-change is the alternative. The sources stop at the 25,000 AD era of bored immortals scattering into the universe and do not say what becomes of Winters, so the horizon is kept at 0."
+    },
+    {
+      "id": "children-of-dune",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Leto's merging with the sandtrout, the SFE's 'Evolution of Man into Superman', leads; psi-powers covers prescience, the Golden Path and the ancestral memories that possess Alia. Space-colonization is the terraforming of Arrakis that threatens the sandworms (the codebook sends remaking other worlds there). Horizon 0 rather than +1: Leto's millennia-long reign is meant to save humanity, but the novel leaves its cost and worth unresolved."
+    },
+    {
+      "id": "the-alteration",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "embodiment", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A Europe without the Reformation, ruled by the Church and its Holy Office: society -2. The counterfactual is the setting, and the hostility to it is carried by the society axis, so novum is 0. Horizon -1 rather than -2: Hubert loses his escape and his manhood to a 'cruel turn of nature' and grieves fifteen years later, but the freer New England remains in the world."
+    },
+    {
+      "id": "where-late-the-sweet-birds-sang",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cloning leads; ecological-crisis is coded as the shown cause of the collapse (pollution, with epidemics and war). The clone groups' shared, conformist sensibility verges on collective-minds, left uncoded since the sources describe close-knit groups rather than a merged mind. Art-culture records the clones' loss of creativity. Horizon +1 rather than +2: the naturally born community thrives, but only after the clones die out and Mark takes the fertile women by force."
+    },
+    {
+      "id": "inherit-the-stars",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The relics (Charlie's corpse, the Ganymean ship) drive a scientific detective story; alien-worlds covers the reconstruction of the lost planet Minerva. Evolution-transcendence records the revelation that modern humans descend from the Lunarians. Society 0 rather than +1: the peaceful, disarmed Earth of 2027 is background rather than examined. Novum and horizon +1 (not +2): the SFE stresses the exhilaration of science at work, tempered by humanity's inheritance from an aggressive species."
+    }
+  ]
+}

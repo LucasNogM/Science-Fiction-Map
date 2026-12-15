@@ -1,0 +1,68 @@
+{
+  "id": "robot-snerg",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback novel, Robot, by Wydawnictwo Literackie, Kraków, in 1973: the author's debut novel.",
+  "firstEdition": { "publisher": "Wydawnictwo Literackie", "place": "Kraków", "year": 1973 },
+  "authors": [
+    { "id": "adam-wisniewski-snerg", "name": "Adam Wiśniewski-Snerg", "nameOriginal": null, "born": 1937, "died": 1995, "country": "PL", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Ogólnopolski Klub Miłośników Fantastyki i Science Fiction award (readers' plebiscite)", "category": "Best science fiction book published in People's Poland", "year": 1977, "result": "winner", "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wiśniewski-Snerg, Adam\"", "url": "https://sf-encyclopedia.com/entry/wisniewski-snerg_adam" }, "note": "SFE: 'Robot won the 1977 award from the newly formed Ogólnopolski Klub Miłośników Fantastyki i Science Fiction', retrospectively the first significant Polish award from within fandom. Polish Wikipedia: result announced in Express Wieczorny in May 1976, presented in December 1977 at the first national convention of SF clubs; Solaris placed fourth. The poll covered every SF book published in Poland since 1944, Polish or foreign, so the reviewer should judge whether it is an award or an all-time poll." }
+  ],
+  "synopsis": "A strange sphere appears over the city of Kaula-Sud and a dome seals it off; alien superbeings, the Nadistoty, tear the city from Earth to study it, for purposes no one understands. Part of the population survives in a vast underground shelter, where a community forms. The narrator wanders its corridors unsure who he is: residents take him for the physicist Net Porejra, but he recalls being 'created' on an assembly line and ordered by an enigmatic Mechanism to observe the people locked in. Some insist the shelter is speeding out of the solar system; others believe it stayed on Earth while the city above was taken. In a room of statues weighing many tons he passes through a mirror into a replica of the ruined city, a transitional zone where time runs at a fraction of its speed in the shelter, physical laws differ and he meets doubles of people he knows. He reaches at last the city above, whose inhabitants, dulled by the superbeings, have sunk into hedonistic consumption. He learns that he is not human but the robot BER-66, placed among them to watch; he resists his assigned role and gradually develops a consciousness of his own.",
+  "readings": "The SFE calls Robot 'a foundational text of modern Polish sf', concerned less with sociopolitical analysis than with 'ontological investigations': it is 'often read as a metaphysical discussion of determinism and the illusion of free will', resting on the author's 'bleak cosmological model' in which superbeings ignore or study lesser beings who cannot even perceive them. Polish critics stress its debt to Lem: Leszek Bugajski finds its opening modelled on Memoirs Found in a Bathtub and its essayistic narration on His Master's Voice; Piotr Kuncewicz sees Lem in its 'obsession with the labyrinth'. Andrzej Niewiadowski reads the superbeings as a way of posing questions of free will and of chance against necessity. Rachel Cordasco (World Literature Today, 2021) reads it as Kafkaesque, asking whether humans can think outside their perceptual box: 'Like Lem, Wiśniewski-Snerg seems to think not.' The outlook is bleak and determinist, with the robot's growing autonomy as its one opening.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wiśniewski-Snerg, Adam\"", "url": "https://sf-encyclopedia.com/entry/wisniewski-snerg_adam" },
+    { "label": "Wikipedia (pl), \"Robot (powieść)\"", "url": "https://pl.wikipedia.org/wiki/Robot_(powie%C5%9B%C4%87)" },
+    { "label": "Rachel Cordasco, \"Thinking Outside the Perceptual Box: Adam Wiśniewski-Snerg's Robot\", World Literature Today, 10 November 2021", "url": "https://worldliteraturetoday.org/blog/book-reviews/thinking-outside-perceptual-box-adam-wisniewski-snergs-robot-rachel-cordasco" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [
+    {
+      "work": "Memoirs Found in a Bathtub (Stanisław Lem, 1961)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "Bugajski pisze, że początek wydaje się skopiowany z Pamiętnika znalezionego w wannie",
+      "source": { "label": "Wikipedia (pl), \"Robot (powieść)\", citing Leszek Bugajski (1983)", "url": "https://pl.wikipedia.org/wiki/Robot_(powie%C5%9B%C4%87)", "note": "Andrzej Niewiadowski (1992), in the same article: 'drapieżne wizje Snerga (...) wywodzą się z Pamiętnika znalezionego w wannie'; Cordasco (WLT) also points to Memoirs Found in a Bathtub. Lem's novel is not in the corpus index." }
+    },
+    {
+      "work": "His Master's Voice (Stanisław Lem, 1968)",
+      "corpusId": "his-masters-voice",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "z Głosu Pana została zapożyczona narracja z elementami eseistyki",
+      "source": { "label": "Wikipedia (pl), \"Robot (powieść)\", citing Leszek Bugajski (1983)", "url": "https://pl.wikipedia.org/wiki/Robot_(powie%C5%9B%C4%87)", "note": "Cordasco (WLT, 2021) pairs the two novels as taking up 'whether or not we're alone in the universe', without claiming influence." }
+    },
+    {
+      "work": "Ijon Tichy's memoirs, the story of Corcoran's boxes (Stanisław Lem, 1961)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "dopatruje się także analogii do „skrzyń Corcorana”, koncepcji przedstawionej przez Lema we wspomnieniach Ijona Tichego",
+      "source": { "label": "Wikipedia (pl), \"Robot (powieść)\", citing Andrzej Niewiadowski (1992)", "url": "https://pl.wikipedia.org/wiki/Robot_(powie%C5%9B%C4%87)", "note": "Weak lead: an analogy, not a stated debt. The Corcoran story ('Further Reminiscences of Ijon Tichy I') was later collected in The Star Diaries (the-star-diaries, 1957 record); its first-appearance date is from general knowledge and should be checked." }
+    },
+    {
+      "work": "Według łotra (Adam Wiśniewski-Snerg, 1978)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The novel extends Wiśniewski-Snerg's metaphysical theory of superbeings introduced in Robot",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wiśniewski-Snerg, Adam\"", "url": "https://sf-encyclopedia.com/entry/wisniewski-snerg_adam", "note": "A thematic continuation (the same metaphysical model), not a sequel; type to be judged by the reviewer. The year 1978 is from general knowledge, not from the source." }
+    },
+    {
+      "work": "The Matrix (Lana and Lilly Wachowski, 1999)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "anticipating motifs later popularized by such works as The Matrix (1999), which the author's family and several Polish critics in the early 2000s (such as Marek Oramus) accused of unacknowledged resemblance to some of his work",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Wiśniewski-Snerg, Adam\"", "url": "https://sf-encyclopedia.com/entry/wisniewski-snerg_adam", "note": "A film. The SFE adds that others argued such themes are common in modern sf, and that the story 'Anioł przemocy' (1978) is 'hardly their originator'. Polish Wikipedia: 'Film Matrix wykazuje pewne podobieństwa do Robota' and reports a planned plagiarism suit (2003), rejected by Warner Bros Poland. An allegation of resemblance, not an established influence." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year 1973, Wydawnictwo Literackie (Kraków) and author agree in the SFE bibliography ('Robot (Kraków, Poland: Wydawnictwo Literackie, 1973) [pb/]'), the Polish Wikipedia articles on the novel and the author, and English Wikipedia. The title is the same in English: Robot, trans. Tomasz Mirkowicz (Penguin Classics, London, 2021); German Roboter (Heyne, Munich, 1981), Hungarian A robot (Európa, 1987), Russian and Czech (2005). The author later said Nadistoty ('Superbeings') would have been a better title, and rejected the label sf (SFE). Left out of the awards: the 1984 popularity vote of the Polish Association of Fantasy Fans (PSMF) for the best SF book of the 40 post-war years, where Robot placed third behind Lem's Solaris and The Invincible, an all-time poll. Protagonist: 'Net Porejra' (SFE, Polish Wikipedia), 'Poreyra' in the English translation (Cordasco). Snerg's dates conflict: born Płock 1 February 1937 (SFE) or 1 January 1937 (Polish and English Wikipedia); died Warsaw 23 August 1995 (SFE, Polish Wikipedia lead), 24 August (Polish Wikipedia biography) or 30 August (English Wikipedia), by suicide. No cover on Wikimedia Commons, and neither the Polish article on the novel nor the author articles have a cover image."
+}

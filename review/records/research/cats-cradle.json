@@ -1,0 +1,41 @@
+{
+  "id": "cats-cradle",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published in hardcover by Holt, Rinehart and Winston, New York, on 18 March 1963 (jacket by Ben Feder), under the same title, with no prior magazine appearance.",
+  "firstEdition": { "publisher": "Holt, Rinehart and Winston", "place": "New York", "year": 1963 },
+  "authors": [
+    { "id": "kurt-vonnegut", "name": "Kurt Vonnegut", "nameOriginal": null, "born": 1922, "died": 2007, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1964, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kurt Vonnegut Jr.", "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr" } }
+  ],
+  "synopsis": "The narrator, who asks to be called Jonah, plans a book on what Americans did the day Hiroshima was bombed and contacts the children of Felix Hoenikker, a Nobel physicist and father of the bomb. He learns of Hoenikker's last invention, ice-nine, a form of ice stable at room temperature that freezes any water it touches; Felix died with it, and his children Angela, Frank and Newt divided his supply. On assignment to San Lorenzo, a poor Caribbean island ruled by 'Papa' Monzano, the narrator finds everyone secretly practising the outlawed Bokononism, a self-confessedly false religion of comforting lies. Frank, who bought his post with ice-nine, is named Monzano's heir but passes the presidency to the narrator, who is promised the beautiful Mona. The dying Monzano kills himself with ice-nine; at the inauguration a plane crashes into the palace, his frozen body falls into the sea, and all the world's water turns to ice-nine amid lethal storms. The narrator survives in a bunker; the islanders, then Mona, kill themselves as Bokonon mockingly advised. Months later Bokonon tells him he would die on a mountain, thumbing his nose at God.",
+  "readings": "The SFE describes a confrontation between the 'opposing philosophies' of Felix Hoenikker, inventor of the ice-nine that 'threatens to bring about the End of the World', and Bokonon, 'a rebel against rationality and architect of an avowedly fake religion whose purpose is to inure believers to the harshness of reality'; several Bokononist terms, such as foma, karass and granfalloon, 'became nonce-words'. Vonnegut modelled Hoenikker on Irving Langmuir, whom he saw as 'absolutely indifferent to the uses' of his discoveries. Wikipedia stresses Cold War nuclear dread, free will and humanity's relation to its machines, and the satire of religion's purpose; Theodore Sturgeon called it 'appalling, hilarious, shocking, and infuriating'. Its attitude is darkly comic and fatalistic: amoral science destroys the world, and the only consolation offered is a religion that admits it is a lie.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vonnegut, Kurt Jr\"", "url": "https://sf-encyclopedia.com/entry/vonnegut_kurt_jr" },
+    { "label": "Wikipedia, Cat's Cradle", "url": "https://en.wikipedia.org/wiki/Cat%27s_Cradle" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Cat%27s_Cradle_(1st_ed._cover)_-_Vonnegut.jpg",
+    "edition": "Holt, Rinehart and Winston, New York, 1963 (jacket design by Ben Feder, Inc.)",
+    "isFirstEdition": true,
+    "notes": "Commons file, public domain in the US (jacket published before 1978 without its own copyright notice), 773 x 1185 px, sourced from Heritage Auctions and retouched by the uploader; captioned 'First edition hardback cover' in the Wikipedia infobox. The SFE credits the jacket to Ben Feder."
+  },
+  "relationLeads": [
+    {
+      "work": "Moby-Dick (Herman Melville, 1851)",
+      "corpusId": null,
+      "type": "homage",
+      "direction": "earlier",
+      "quote": "The narrator's opening is \"alluding to the first line of Herman Melville's Moby-Dick,\" creating \"a parallel between Moby-Dick and the biblical Jonah's interaction with the large fish.\"",
+      "source": { "label": "Wikipedia, Cat's Cradle", "url": "https://en.wikipedia.org/wiki/Cat%27s_Cradle", "note": "The opening 'Call me Jonah' echoes 'Call me Ishmael'. The inner phrases are verbatim; the frame is the fetch's paraphrase. Not in the corpus index." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Holt, Rinehart and Winston, New York, 1963 agrees in the SFE and Wikipedia (18 March 1963). The 19 reference-list citations at sfadb are left out of awards. The ice-nine idea came from Irving Langmuir's suggestion to H. G. Wells, which Wells never used; this is not a work, so it is not recorded as a lead. Not recorded either: stage, musical and screen adaptations and songs drawn from the novel (Ambrosia, Dave Soldier's Ice-9 Ballads), as non-literary works. The University of Chicago reportedly accepted the novel as Vonnegut's master's thesis in anthropology (1971); not in the sources read, and not an award."
+}

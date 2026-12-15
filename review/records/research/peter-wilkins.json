@@ -1,0 +1,24 @@
+{
+  "id": "peter-wilkins",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published anonymously in two volumes in London by J. Robinson and R. Dodsley in late 1750, with six plates by Louis-Philippe Boitard; the title page is dated 1751 and the dedication is signed only \"R. P.\". Paltock was identified as the author in 1835, when a sale of Dodsley's papers brought the rights agreement to light.",
+  "firstEdition": { "publisher": "J. Robinson and R. Dodsley", "place": "London", "year": 1750 },
+  "authors": [
+    { "id": "robert-paltock", "name": "Robert Paltock", "nameOriginal": null, "born": 1697, "died": 1767, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Peter Wilkins, a Cornishman, goes to sea to escape a tangled life, is taken by a French privateer and sold into bondage on the African coast, escapes in a Portuguese ship and is wrecked on a rock in the far south. After months alone, Crusoe-fashion, he passes through an underground channel into the fertile land of Graundevolet, where he takes in Youwarkee, a gawry, one of a people who fly by means of a membrane, the graundee, and marries her. With her he goes to Nosmnbdsgrutt, land of the flying Glumms and Gawrys, wins the king's ear and helps end slavery there. When Youwarkee dies, the ageing Wilkins sets out for England and dies on landing at Plymouth.",
+  "readings": "Ned Pennant-Rea (The Public Domain Review) places the book in the imaginary-voyage tradition, with Gulliver's Travels as its main model, adding early science-fictional touches such as the graundee that lets its people fly; the society Wilkins finds mirrors English customs, and the essay highlights his reasoning against slavery, which nineteenth-century admirers valued for its utopian leanings.",
+  "contentSources": [
+    { "label": "Ned Pennant-Rea, \"The Life and Adventures of Peter Wilkins, a Cornish Man (1750)\", The Public Domain Review (2018)", "url": "https://publicdomainreview.org/collection/the-life-and-adventures-of-peter-wilkins-a-cornish-man-1750/", "note": "Used in place of the SFE entry, which could not be fetched." },
+    { "label": "Wikipedia, \"Robert Paltock\"", "url": "https://en.wikipedia.org/wiki/Robert_Paltock" }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry \"Paltock, Robert\" could not be read (every fetch of sf-encyclopedia.com failed with a connection reset). Year: the book was issued in 1750 with a title page dated 1751; the Public Domain Review and the Commons/Bonhams record give 1750, the Wikipedia article cites 1751; the corpus 1750 is kept, and firstEdition.year 1750 follows it (the reviewer may prefer the title-page date 1751). No title page or frontispiece of the first edition is on Wikimedia Commons, so coverCandidate is null; the nearest image is a Boitard plate from the first edition (J. Robinson, 1750), https://commons.wikimedia.org/wiki/File:Nasgigs_Engagement_with_Harlokins_General_by_Boitard_for_Paltock.png (public domain, from Bonhams sale 24114, lot 161), usable only if a plate is accepted; Category:Robert_Paltock otherwise holds the 1844 J. W. Parker edition and later ones. The English Wikipedia has no article on the novel (the title redirects to the author) and no infobox image. Too early for any award; SFADB lists only citations for Paltock."
+}

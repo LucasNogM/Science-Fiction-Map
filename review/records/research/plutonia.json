@@ -1,0 +1,30 @@
+{
+  "id": "plutonia",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Written in 1915 and first published in 1924 as a book, Плутония. Необычайное путешествие в недра Земли (Plutonia: An Extraordinary Journey into the Depths of the Earth), by Put' k znaniyu, Leningrad, 464 pp., 3,000 copies.",
+  "firstEdition": { "publisher": "Put' k znaniyu", "place": "Leningrad", "year": 1924 },
+  "authors": [
+    { "id": "vladimir-obruchev", "name": "Vladimir Obruchev", "nameOriginal": "Владимир Афанасьевич Обручев", "born": 1863, "died": 1956, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1914 the astronomer Trukhanov sends an expedition to an unexplored Arctic land; he stays on the ship and gives the geologist Kashtanov a sealed letter. Walking inland, the party finds its instruments showing ever greater depth under a strange red 'sun': the letter reveals Trukhanov's theory that the Earth is hollow and lit by a glowing core. Following a river downstream they pass through ever older epochs, from mammoths to dinosaurs, pterodactyls and giant ants, which they drive off with sulphur fumes, and rescue two comrades taken by primitive people. On the way home an Austro-Hungarian cruiser seizes the ship as war breaks out; the collections are lost, several members die at the front, and Trukhanov gives up hope of returning.",
+  "readings": "Russian Wikipedia cites Evgeny Neyelov (1986), who explains the novel's lasting popularity by its blend of science and fairy tale: the river is a fairy-tale road lined with ever older creatures, the dinosaurs resemble fairy-tale serpents, and the scientific hypothesis and the fairy-tale imagery prove compatible, even merging.",
+  "contentSources": [
+    { "label": "Wikipedia (ru), \"Плутония\"", "url": "https://ru.wikipedia.org/wiki/Плутония" },
+    { "label": "Wikipedia, \"Vladimir Obruchev\"", "url": "https://en.wikipedia.org/wiki/Vladimir_Obruchev" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://ru.wikipedia.org/wiki/Файл:Плутония.png",
+    "edition": "Put' k znaniyu, Leningrad, 1924",
+    "isFirstEdition": true,
+    "notes": "Captioned in the Russian Wikipedia infobox as the cover of the first edition, with an illustration by Matvey Dobrov. The file is local to Russian Wikipedia (it is not on Commons), so its license is probably non-free; check before use."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "The SFE (sf-encyclopedia.com) refused every connection during this research (ECONNRESET), so its Obruchev entry was not read; the batch's screening note from it (written 1915, 1924 edition, English 1956 and 1957) agrees with Russian Wikipedia. English Wikipedia gives both 1915 and 1924 without reconciling them; 1915 is the year of writing (writtenYear), 1924 the first publication. Russian Wikipedia says the 1924 text was the first publication 'in edited form' but names no earlier one. English Wikipedia: Obruchev was born in Rzhev, Tver Governorate, on 10 October 1863 and died in Moscow on 19 June 1956. The SFADB was not checked for Obruchev; no source read mentions an award."
+}

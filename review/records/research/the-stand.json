@@ -1,0 +1,36 @@
+{
+  "id": "the-stand",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, The Stand, by Doubleday, Garden City, New York, on 3 October 1978 (823 pages), a text abridged from King's manuscript at the publisher's request; the restored Complete & Uncut Edition followed from Doubleday in 1990.",
+  "firstEdition": { "publisher": "Doubleday", "place": "Garden City, New York", "year": 1978 },
+  "authors": [
+    { "id": "stephen-king", "name": "Stephen King", "nameOriginal": null, "born": 1947, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "World Fantasy Award", "category": "Novel", "year": 1979, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Stephen King", "url": "https://www.sfadb.com/Stephen_King" } },
+    { "award": "Balrog Award", "category": "Novel", "year": 1979, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Stephen King", "url": "https://www.sfadb.com/Stephen_King" } },
+    { "award": "Gandalf Award", "category": "Book-length fantasy", "year": 1979, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Stephen King", "url": "https://www.sfadb.com/Stephen_King" } },
+    { "award": "Balrog Award", "category": "Novel", "year": 1980, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Stephen King", "url": "https://www.sfadb.com/Stephen_King" }, "note": "sfadb lists a second Balrog novel nomination for The Stand in 1980, after the 1979 one; recorded as given there." },
+    { "award": "Locus Award", "category": "Horror/Dark Fantasy Novel", "year": 1991, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Stephen King", "url": "https://www.sfadb.com/Stephen_King" }, "note": "2nd place in the reader poll, for The Stand: The Complete & Uncut Edition (1990), the restored text of the same novel." }
+  ],
+  "synopsis": "A weaponised flu escapes a military laboratory and kills most of humanity. Survivors are drawn by shared dreams either to Mother Abagail, who leads them to found the Boulder Free Zone, or to Randall Flagg, the supernatural 'dark man' who builds a brutal regime in Las Vegas. After Flagg's converts bomb the Free Zone's committee, Stu, Glen, Larry and Ralph walk west to face him; Stu breaks a leg and stays behind, Glen is killed, and the others are about to be executed when the Trashcan Man brings a nuclear warhead, which a 'Hand of God' sets off, destroying Las Vegas. Stu is rescued, and he and Frannie leave Boulder with their newborn son as the world recovers.",
+  "readings": "The SFE reads it as 'a long and intelligent story of the Holocaust in the USA', in which the survivors' rival visions of a good society set 'Utopia against Dystopia'. It judges the novel 'a very superior example of its genre', though the supernatural struggle of light and darkness in its second half weakens its impact as sf.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"King, Stephen\"", "url": "https://sf-encyclopedia.com/entry/king_stephen" },
+    { "label": "Wikipedia, \"The Stand\"", "url": "https://en.wikipedia.org/wiki/The_Stand" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Stand_(1978)_front_cover,_first_edition.png",
+    "edition": "Doubleday, Garden City, New York, 1978",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia, captioned 'First edition cover'; cover art by John Cayea (Wikipedia and SFE). Not on Commons (copyrighted cover)."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and format agree in the SFE and Wikipedia. Left out: Locus 1979 sf novel, 15th place (outside the top five). The 1991 Locus placing is for the Complete & Uncut Edition; a reviewer may decide whether it counts for the 1978 work. The two Balrog nominations (1979 and 1980) are as sfadb gives them. Incidental, not researched as a relation lead: the SFE says the novel is 'clearly owing something to George R Stewart's Earth Abides (1949), but not imitative of it'."
+}

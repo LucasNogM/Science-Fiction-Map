@@ -1,0 +1,49 @@
+{
+  "id": "blocks",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by De Gemeenschap, Utrecht, in May 1931 (112 pages, only 75 of them printed), with a typographic cover and title page by A.M. Oosterbaan and a dedication to Eisenstein and Einstein; the subtitle reads 'de mislukking van een heilstaat'. No earlier magazine printing is recorded. It was reprinted in 1949 in the omnibus Blokken. Knorrende beesten. Bint (Nijgh & Van Ditmar), which made its name.",
+  "firstEdition": { "publisher": "De Gemeenschap", "place": "Utrecht", "year": 1931 },
+  "authors": [
+    { "id": "ferdinand-bordewijk", "name": "Ferdinand Bordewijk", "nameOriginal": null, "born": 1884, "died": 1965, "country": "NL", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Around 1960 a technologically advanced totalitarian State, ruled by a Council of five men and five women, orders all life in square blocks: uniform dress, a fixed cycle of work, rest and festival days, no privacy or property, national songs for music and astronomy for religion. Ten chapters follow it from November to March: the airship Mammoth lands, a rest day brings processions and an organ concert, a prisoner lectures for the Council's amusement, and in the forbidden old city centre the dissident Group A meets in an attic to claim the right to question and to be individuals. The Council crushes the revolt, razes the old centre into a round 'core square' and publicly executes the five leaders, then celebrates with a rocket launch, a giant meteorite and a projected vision of the future city. But vices never stamped out, money, drink and gambling, spread at night in the empty tunnels, and at the March weapons review the Council sees from the air its straight lines breaking into rebellious circles, while a dome rises on the core square. The State looks triumphant, but its decay has begun from within; the book ends as a new day breaks.",
+  "readings": "J.A. Dautzenberg (Lexicon van literaire werken, 1991) calls it an anti-utopian vision of the future whose message is that 'humanity is not a mechanism but an organism': the State is a machine of squares, while revolt arrives in organic images of microbes and cell division, and circles gain ground at the end. Its regime mixes communist and fascist traits, and the narrator rejects both the dictatorship and the utopian promise of a final state; romantic at heart, it is told in Bordewijk's cold 'reinforced-concrete' style. Vijfvinkel reads it as a five-act tragedy modelled on Eisenstein's Potemkin; Van Houdt (2017) as a radical, ironic realization of More's Utopia; the SFE as 'an attack on repressive societies of all kinds'. The attitude is dystopian, with a hint that life undermines the mechanical state.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Benelux\"", "url": "https://sf-encyclopedia.com/entry/benelux", "note": "The SFE entry 'Bordewijk, F' is only a cross-reference to this one." },
+    { "label": "J.A. Dautzenberg, \"F. Bordewijk, Blokken\", Lexicon van literaire werken 10 (May 1991), DBNL", "url": "https://dbnl.org/tekst/anbe001lexi01_01/lvlw00058.php" },
+    { "label": "Wikipedia (nl), \"Blokken (boek)\"", "url": "https://nl.wikipedia.org/wiki/Blokken_(boek)", "note": "First edition, plot with ending, interpretations (Dupuis, Vijfvinkel, Van Houdt, Bakker), translations, graphic novel." },
+    { "label": "Wikipedia (nl), \"Ferdinand Bordewijk\"", "url": "https://nl.wikipedia.org/wiki/Ferdinand_Bordewijk", "note": "Dates and places; Bordewijk's verdict on Brave New World." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Bordewijk3.jpg",
+    "edition": "De Gemeenschap, Utrecht, 1931",
+    "isFirstEdition": true,
+    "notes": "Public domain (PD-Art, PD-old-70; designer Andries Oosterbaan, 1882-1935), from the antiquarian Burgersdijk & Niermans; described as the cover of Blokken published by De Gemeenschap, Utrecht, 1931; infobox image of the Dutch Wikipedia article. Commons also has File:Bordewijk5.jpg, the 1931 dust jacket by the same designer (public domain, smaller, 253 x 350 px)."
+  },
+  "relationLeads": [
+    {
+      "work": "We (Yevgeny Zamyatin, 1924)",
+      "corpusId": "we",
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "De overeenkomst is te sterk om een onafhankelijk ontstaan van Blokken te kunnen volhouden.",
+      "source": { "label": "J.A. Dautzenberg, \"F. Bordewijk, Blokken\", Lexicon van literaire werken (DBNL)", "url": "https://dbnl.org/tekst/anbe001lexi01_01/lvlw00058.php", "note": "Dautzenberg reports this as Ton Anbeek's view (dress rules, a geometric city, ruins as the dissidents' meeting place); Goedegebuure suspects Bordewijk knew We, and Dautzenberg himself says the influence is unproven. The Dutch Wikipedia only places Blokken in the same dystopian tradition as 'de Russische roman Wij (1920) van Jevgeni Zamjatin'." }
+    },
+    {
+      "work": "Utopia (Thomas More, 1516)",
+      "corpusId": "utopia",
+      "type": "subversion",
+      "direction": "earlier",
+      "quote": "Dat maakt van de Staat een radicaal doorgevoerde vorm van Mores Utopia: een perfecte, tijdloze en dus eeuwige samenleving.",
+      "source": { "label": "Wikipedia (nl), \"Blokken (boek)\", citing B. van Houdt, \"In de schaduw van More. Over Blokken van Bordewijk\", Streven (2017)", "url": "https://nl.wikipedia.org/wiki/Blokken_(boek)", "note": "The paragraph, sourced to Van Houdt, presents Bordewijk as ironizing More's ideal so as to expose utopia as an illusion; the type 'subversion' rests on that reading." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format (a short book, which the SFE calls a novella) agree in the SFE Benelux entry, the DBNL Lexicon and the Dutch Wikipedia; the English title 'Blocks' is the SFE's gloss (no English translation is recorded; German Blöcke 1988/1991, Italian Blocchi 2002). No award. The Dutch Wikipedia counts 37 printings of the 1949 omnibus, not 26 as in the screening note. Other sources named but not recorded as leads: Eisenstein's Battleship Potemkin and October (films; dedication and structure), the dystopian tradition of Metropolis, Brave New World (which Bordewijk called 'een enorme prul') and Ruyslinck's Het reservaat (1964), compared by the SFE; Viktor Hachmang's graphic-novel adaptation (Nijgh & Van Ditmar, 2018)."
+}

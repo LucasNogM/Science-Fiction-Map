@@ -1,0 +1,52 @@
+{
+  "id": "the-glamour",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardcover novel, The Glamour, by Jonathan Cape, London, in 1984 (jacket credited to Brian Robins). A revised text appeared from Doubleday, Garden City, New York, in 1985, and Priest revised the book again for later editions (a fully revised text in 1996), the ending above all.",
+  "firstEdition": { "publisher": "Jonathan Cape", "place": "London", "year": 1984 },
+  "authors": [
+    { "id": "christopher-priest", "name": "Christopher Priest", "nameOriginal": null, "born": 1943, "died": 2024, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "BSFA Award", "category": "Novel", "year": 1985, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Christopher Priest", "url": "https://www.sfadb.com/Christopher_Priest" } },
+    { "award": "Kurd-Laßwitz-Preis", "category": "Foreign Novel", "year": 1988, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Christopher Priest", "url": "https://www.sfadb.com/Christopher_Priest" } }
+  ],
+  "synopsis": "Richard Grey, a television news cameraman, is convalescing in a rural hospital after a bomb attack on a London police station and has lost all memory of the weeks before it. Susan Kewley visits him, saying they were lovers. In his own account Grey recalls meeting her in the south of France, their growing closeness and the strange hold on her of her former boyfriend Niall; Susan's longer account contradicts his. She and Niall have the glamour, a natural power to pass unnoticed, effectively invisible, which keeps those who have it on the margins of society; Niall, wholly invisible, will not let either of them go. Susan then reveals that she never went to France, that their affair took place in London, and that Grey has the glamour too without knowing it. Grey refuses to believe it even when she demonstrates it, and rejects her. An authorial voice, perhaps Niall's, then halts time, freezes Grey, scorns him as a narrow man who trusts only physical evidence, and removes him from the story; a short epilogue finds him on holiday in southern France and ends with a postcard to Susan.",
+  "readings": "SFE groups the novel with The Prestige and The Extremes as 'central both to Priest's career, and to late twentieth century Fantastika in the UK', books best read as 'explorations of ravenous psyches' controlling unreal worlds; it moved even further from sf than The Affirmation. SFE's Invisibility entry credits it with developing 'the idea of unnoticed communities existing in the interstices of everyday society'. Dave Langford (White Dwarf, 1984) called it 'hypnotic, tricky, uneasy and full of double meaning', relating 'in the same skewed way' to Wells's The Invisible Man. Martin Crookall reads the ending's 'authorial voice' as 'the ultimate manipulator', perhaps Niall, perhaps Priest. Critics read it as a novel about memory, unreliable narration, social invisibility and the making of fictions; its tone is unsettling and ambiguous, neither alarmed nor hopeful.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Priest, Christopher\"", "url": "https://sf-encyclopedia.com/entry/priest_christopher" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Invisibility\"", "url": "https://sf-encyclopedia.com/entry/invisibility" },
+    { "label": "Reviews for The Glamour, Christopher Priest's website", "url": "https://christopher-priest.co.uk/?p=205", "note": "Excerpts from Langford (White Dwarf), The Independent, Publishers Weekly, New Statesman and others." },
+    { "label": "Martin Crookall, \"Pursuing Christopher Priest: The Glamour\" (blog, 2014)", "url": "https://mbc1955.wordpress.com/2014/03/02/pursuing-christopher-priest-the-glamour/", "note": "Structure, narrators, Part 4 reversal, authorial voice and epilogue; compares the 1984 and 1996 texts." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:The_Glamour_(Christopher_Priest_book)_cover.jpg",
+    "edition": "Doubleday, Garden City, New York, 1985 (revised text), hardcover",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia, taken from Open Library record OL2851359M, which is the Doubleday, Garden City, 1985 edition (302 pages, ISBN 0385197616); the file description says 1984 but its date field says 1985. Not the 1984 Jonathan Cape first edition, of which no image was found. No cover on Wikimedia Commons; the French Wikipedia article has no image."
+  },
+  "relationLeads": [
+    {
+      "work": "The Invisible Man (H. G. Wells, 1897)",
+      "corpusId": "the-invisible-man",
+      "type": "response",
+      "direction": "earlier",
+      "quote": "The Glamour relates in the same skewed way to H.G. Wells's The Invisible Man.",
+      "source": { "label": "David Langford, review of The Glamour, White Dwarf 60 (December 1984), quoted on Christopher Priest's website", "url": "https://christopher-priest.co.uk/?p=205", "note": "Clause quoted from a longer sentence comparing it with The Affirmation's oblique relation to parallel worlds; 'response' is a loose fit for 'relates in the same skewed way'." }
+    },
+    {
+      "work": "The Invisible Man (G. K. Chesterton, 1911)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "earlier",
+      "quote": "The review also nods to a Chesterton tale with the same title, which the reviewer sees as an even closer fit.",
+      "source": { "label": "David Langford, review of The Glamour, White Dwarf 60 (December 1984), quoted on Christopher Priest's website", "url": "https://christopher-priest.co.uk/?p=205", "note": "Paraphrase of the review, not Langford's words; the Father Brown story of a man nobody notices. Check the exact wording on the page before use." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and the Cape 1984 first edition agree in SFE, sfadb and Wikipedia; the Doubleday 1985 text is a revision (SFE: 'rev of the above'). The ending varies between editions: Paul Kincaid (Strange Horizons, 2022) found the original ending weak and received a revised one, 'the first of many revisions that the book underwent', and Crookall reports four earlier versions gathered in the 1996 text. The synopsis follows Crookall's account, which leaves open whether the authorial voice is Niall's or Priest's, and he admits he does not 'fully understand the ending'. The bomb's target (a police station) comes from the Speculiction review (2015). The 1985 Locus poll placed the novel 26th, not recorded. French Wikipedia also calls it a BSFA finalist."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "the-sentinel",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written in 1948 for a BBC short-story competition, in which it did not place. First published as \"Sentinel of Eternity\" in 10 Story Fantasy (Avon, New York), Spring 1951; collected as \"The Sentinel\" in Expedition to Earth (1953) and later the title story of a Berkley collection (1983).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "arthur-c-clarke", "name": "Arthur C. Clarke", "nameOriginal": null, "born": 1917, "died": 2008, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In 1996 Wilson, a veteran selenologist on a lunar expedition, climbs a mountain on the Moon and finds a glittering, roughly pyramidal structure inside an invisible shield. It is immensely old, built neither by humans nor by any lunar civilization. Only after twenty years is the shield broken, with atomic power, and the structure wrecked; its remains are beyond human understanding. Wilson concludes that beings from another star left it as a sentinel, signalling across the ages, which humanity could reach and silence only once it had mastered spaceflight and atomic energy. Its silence will tell its makers that intelligent life has emerged, and he expects them soon to turn their gaze upon the Earth.",
+  "readings": "The SFE calls it 'a simple but haunting story' and the first clear appearance of the 'Clarke paradox': a hard-sf writer drawn to the mystical, who casts humanity as childlike beside ancient alien wisdom. It already intertwines religion and evolutionary transcendence, which 2001: A Space Odyssey makes even clearer.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c" },
+    { "label": "Wikipedia, \"The Sentinel (short story)\"", "url": "https://en.wikipedia.org/wiki/The_Sentinel_(short_story)", "note": "Plot to the ending; BBC contest 1948; 10 Story Fantasy, Spring 1951; Budrys (Galaxy, October 1967); Clarke's 'acorn' remark (Heavy Metal, 1984)." }
+  ],
+  "coverCandidate": {
+    "kind": "magazine-cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:10_Story_Fantasy_Spring_1951.jpg",
+    "edition": "10 Story Fantasy, Spring 1951 (Avon Periodicals, New York)",
+    "isFirstEdition": true,
+    "notes": "On Wikimedia Commons, tagged PD-US-not_renewed, source philsp.com; used in the English Wikipedia article as 'First appearance in 10 Story Fantasy, 1951'. The artist is inconsistent on the file page: the description says 'unknown', the Author field credits 'Avon Publishing / James Bama'. The article's infobox image, File:SentinelOfEternity.png, is a local non-free scan of the story's opening page in the magazine, not the cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, first title and magazine agree in the SFE and Wikipedia. No award for the story on the sfadb Clarke page: the Locus 3rd place of 1984 went to the 1983 Berkley collection The Sentinel, not to the story, and no Retro Hugos were given for 1951 works. firstEdition is null: the story never had a book of its own; the 1983 book that bears its title is a collection. Author country GB, as in the other Clarke records; the corpus country US is the place of first publication (New York)."
+}

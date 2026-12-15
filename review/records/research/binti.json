@@ -1,0 +1,38 @@
+{
+  "id": "binti",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as Binti, a standalone novella, by Tor.com Publishing (Tor Books), New York, in 2015, in paperback and e-book, with a cover by David Palumbo; the first of the Binti trilogy.",
+  "firstEdition": { "publisher": "Tor.com", "place": "New York", "year": 2015 },
+  "authors": [
+    { "id": "nnedi-okorafor", "name": "Nnedi Okorafor", "nameOriginal": null, "born": 1974, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novella", "year": 2016, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" } },
+    { "award": "Nebula Award", "category": "Novella", "year": 2016, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "The Nebula for 2015 works, presented in 2016; Wikipedia gives 2015." },
+    { "award": "Locus Award", "category": "Novella", "year": 2016, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "3rd place." },
+    { "award": "British Fantasy Award", "category": "Novella", "year": 2016, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" } },
+    { "award": "BSFA Award", "category": "Short Fiction", "year": 2016, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "Wikipedia gives 2015, the award's nominal year." },
+    { "award": "BookTube SFF Award", "category": "Novella", "year": 2016, "result": "winner", "source": { "label": "Wikipedia, \"Binti (novella)\"", "url": "https://en.wikipedia.org/wiki/Binti_(novella)" }, "note": "Popular vote; not in sfadb." },
+    { "award": "Nommo Award", "category": "Novella", "year": 2017, "result": "winner", "source": { "label": "Wikipedia, \"Binti (novella)\"", "url": "https://en.wikipedia.org/wiki/Binti_(novella)" }, "note": "African Speculative Fiction Society; not in sfadb." },
+    { "award": "Ignotus Award", "category": "Foreign Short Story", "year": 2019, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "sfadb lists 'Binti' with no publisher; presumably the Spanish translation of this novella, as the screening assumed, but the entry does not say so." }
+  ],
+  "synopsis": "Binti, a young Himba woman, is the first of her people admitted to Oomza University, an elite interstellar institution, and leaves home in secret to take ship there, carrying otjize, a paste of her homeland's clay, and an edan, an ancient artefact. Mid-voyage the Meduse, jellyfish-like aliens at war with the human Khoush, seize the ship and kill everyone aboard except Binti, who shuts herself in her room. Through the edan she can speak with them, and she finds that her otjize heals their tentacles. She befriends the young Meduse Okwu and negotiates a fragile truce, at the price of a physical transformation of her own. At the university she brokers a peace between the Meduse and the humans, and commits herself to her studies.",
+  "readings": "Wikipedia gives no critical reading of the novella; it cites David Pilling (Financial Times, 2021) for calling it Africanfuturist, a mode that in his headline's words 'is partly an attempt to grapple with the past'. Its plot centres on a young woman who carries her culture into space and makes peace with an alien enemy.",
+  "contentSources": [
+    { "label": "Wikipedia, \"Binti (novella)\"", "url": "https://en.wikipedia.org/wiki/Binti_(novella)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Binti_-_book_cover.jpg",
+    "edition": "Tor.com, New York, 2015 (paperback)",
+    "isFirstEdition": true,
+    "notes": "English Wikipedia infobox, captioned 'Paperback edition', cover by David Palumbo; non-free file. The Tor.com first edition was a paperback (with an e-book), so this is probably the first edition, but the caption does not say so."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE kept answering HTTP 429, so the author's dates come from the English Wikipedia article 'Nnedi Okorafor' (born Cincinnati, 8 April 1974). The Wikipedia infobox gives the country as Nigeria and the publisher as Tor Books (the lead says Tor.com); the novella was published in New York, so corpus country US stands. Wikipedia credits the author's daughter, Anyaugo Okorafor, with 'essentially coming up with the plot' (acknowledgements). The exact 2015 publication date is not given by the sources read."
+}

@@ -1,0 +1,206 @@
+{
+  "coder": "rel-20 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "microcosmic-god",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'develops' for artificial life, though 'originates' is arguable for the specific form: the SFE makes the story the starting point of the pocket-universe line of humans shaping a fast-evolving synthetic civilization. Novum 0 rather than +1: the story admires the Neoterics' inventions and Kidder's genius, and makes the greedy banker the villain, but shows Kidder as a ruthless god and ends uneasily on a race advancing beyond human control behind its shield."
+    },
+    {
+      "id": "beyond-this-horizon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Cosmic-meaning is central because the SFE describes a society of plenty whose people seek the meaning of life, and the novel ends on research into what life is for and whether anything survives death (mortality 1). The novel endorses its planned, armed society and its controlled genetic selection, while rejecting the conspirators' unrestricted engineering of a superman caste; society and novum are +1 rather than +2 for those costs and limits (duels, Felix's purposelessness, the coup), and horizon +1 rather than +2 by the conservative rule, the ending being warm but leaving the rebirth question open. Theobald's hinted telepathy was not coded as psi-powers: it is a closing hint, not a premise."
+    },
+    {
+      "id": "mimsy-were-the-borogoves",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "Intelligence or cognition reshaped by non-biological means (here, educational toys from the future that recondition children's minds) has no clear home: biological-alteration names 'intelligence enhancement' but is defined for bodies changed by science, and social-engineering names 'conditioning' but is defined for controlling people and societies. Biological-alteration's inclusion could say 'by any means', or a note could send such cases to one code."
+      ],
+      "notes": "Parallel-worlds (higher dimensions) put first because the story's speculation is a fourth-dimensional way of thinking the toys teach and the children's escape into it; time-travel, the future scientist's machine that sends the boxes back, is the conventional delivery device. Novum and horizon 0: the children's escape is seen with wonder and the parents' loss with quiet horror; not marked ambivalent, since the story does not sustain two opposing readings so much as two feelings about one outcome."
+    },
+    {
+      "id": "adventures-in-time-and-space",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs across the 35 pieces (contents checked on Wikipedia, subjects from knowledge of the stories): alien encounters ('Forgetfulness', 'Black Destroyer', 'A Matter of Size', 'Who Goes There?', 'Asylum', 'Quietus', 'Farewell to the Master', 'Within the Pyramid'), time travel ('The Sands of Time', 'Time Locker', 'As Never Was', 'The Twonky', 'By His Bootstraps', plus an essay) and robots ('The Proud Robot', 'Mechanical Mice', 'Q. U. R.', 'Robot's Return', 'Farewell to the Master'). 'Develops' for the Campbell-era rationalization of each idea. Evolution-transcendence for the recurring far-future and successor stories ('Forgetfulness', 'Seeds of the Dusk', 'The Link', 'Adam and No Eve', 'Quietus'). Stance 0 throughout: the selection sets technological confidence and fear side by side and criticism reads it as a canon-forming showcase rather than a statement."
+    },
+    {
+      "id": "earth-abides",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "pandemic", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Art-culture for Ish's failed effort to keep reading and learning alive (Perrin: Joey's death decides whether the new society will be literate); religion-faith for the young people's reverence of the hammer and the old 'Americans'. Novum -1 rather than the usual -2 for a catastrophe: the plague and the fall are told as elegy and as a natural, ecological correction rather than with alarm. Horizon +1: civilization is lost but nature and a simpler humanity endure."
+    },
+    {
+      "id": "the-man-who-sold-the-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Space-travel 'develops': it rethinks the first Moon flight as a private business venture, the model of the entrepreneur-driven space race; 'originates' is arguable for that form. Corporate-power records the question (markets, commodification of the Moon, private against public enterprise), not the story's libertarian answer. Horizon +1: the venture succeeds, but Harriman is barred from the colony ship, Moses before the promised land."
+    },
+    {
+      "id": "the-illustrated-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "space-colonization", "mode": "conventional" },
+        { "code": "alien-invasion", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "childhood-youth", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs among the eighteen stories: rockets and space voyages ('Kaleidoscope', 'The Rocket Man', 'No Particular Night or Morning', 'The Long Rain', 'The Rocket'), Mars settlement ('The Other Foot', 'The Fire Balloons', 'The Exiles', 'The Visitor') and invasion ('Zero Hour', 'The Concrete Mixer', 'The City'); 'The Veldt' and 'Marionettes, Inc.' are singled out by critics but their novums do not recur. Gate 1 kept 'in': the moving tattoos are a fantastical frame (the SFE calls them magical), but they are said to come from a woman from the future and the stories themselves are science fiction; a reviewer could consider supernatural-frame. Stance -1 on all three axes for mostly cautionary futures (machines, war, conformity), softened by stories of tenderness and reconciliation."
+    },
+    {
+      "id": "city",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "robots-androids", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration covers the uplifted Dogs, the mutants and the ants set on the road to civilization (and, nearest, the men transformed into Jovian Lopers); deep-time the legends of a Man the canine scholars doubt ever existed; robots the custodian Jenkins. Art-culture 1 for the frame of legends with scholarly notes. Society +1 for the Dogs' gentle society that forbids killing, set against human isolation and violence; horizon 0 because humanity fades away and the Dogs cede Earth to the ants, so the hope that remains belongs to successors who themselves withdraw."
+    },
+    {
+      "id": "the-space-merchants",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Modes are 'develops', not 'satirizes': the book uses its corporate dystopia to satirize the reader's consumer capitalism, but treats the extrapolation itself seriously (the SFE finds it prescient). Social-engineering is coded for advertising as manipulation and the addictive additives that keep consumers hooked; the Venus colony is left uncoded as the plot's prize rather than its subject. Horizon +1: the launch to Venus offers escape and a fresh start, at the cost of leaving an exhausted Earth."
+    },
+    {
+      "id": "mission-of-gravity",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-worlds rather than new-physics for Mesklin, following the codebook's own example; 'develops' rather than 'originates' since planetary speculation is old, though the novel set the model for rigorous hard-SF world-building. Technology-progress 2 for the Mesklinites' conquest of their fear of gravity through science and Barlennan's bargain to be taught it; otherness only 1, since critics find the aliens too human."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "the-sirens-of-titan",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Dell, New York, in 1959, as The Sirens of Titan: An Original Novel (cover by Richard Powers), with no earlier serial. Wikipedia's infobox also names a Delacorte hardcover; the SFE lists no separate hardcover before the omnibus editions.",
+  "firstEdition": { "publisher": "Dell", "place": "New York", "year": 1959 },
+  "authors": [
+    { "id": "kurt-vonnegut", "name": "Kurt Vonnegut", "nameOriginal": null, "born": 1922, "died": 2007, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Hugo Award", "category": "Novel", "year": 1960, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Kurt Vonnegut, Jr.", "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr" } },
+    { "award": "Seiun Award", "category": "Foreign Novel", "year": 1973, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Kurt Vonnegut, Jr.", "url": "https://www.sfadb.com/Kurt_Vonnegut_Jr" }, "note": "Given to the Japanese translation." }
+  ],
+  "synopsis": "Malachi Constant, the richest man in America, takes his luck for a sign of divine favour. Winston Niles Rumfoord, who flew with his dog Kazak into a chrono-synclastic infundibulum, now exists as a wave spread along a spiral from the sun to Betelgeuse, materializes on Earth from time to time and sees past and future. He tells Constant that he will travel to Mars, Mercury, Earth and Titan, and father a child on Rumfoord's wife Beatrice. It all happens. Ruined, Constant is taken to Mars, his memory erased, to serve as a soldier in an army steered by antennas in its heads; Rumfoord sends that army against Earth to be slaughtered, so that a guilty humanity unites in his new Church of God the Utterly Indifferent. After years in the caves of Mercury, Constant returns to Earth as the church's scapegoat and is exiled to Titan with Beatrice and their son Chrono. There Rumfoord's friend Salo, a Tralfamadorian robot messenger stranded for 200,000 years, reveals that all human history was steered to deliver a spare part for his ship: Chrono's lucky charm. Rumfoord is blown into space; Salo's message proves to be one dot, meaning 'Greetings'. After Beatrice dies, Salo takes the old Constant to Indianapolis, where he dies in the snow waiting for a bus, comforted by an illusion of paradise.",
+  "readings": "The SFE calls it 'a fine complex Satire in Widescreen Baroque mode', aimed among other things at the error of taking good fortune for divine approval; it introduces 'the Church of God the Utterly Indifferent', the first of Vonnegut's mock-religions, and ends by revealing that Tralfamadorians have steered human history to send signals to their stranded messenger. Wikipedia makes free will its centre: the characters lose theirs, humanity has been manipulated for millennia toward a trivial end, and the only purpose left is that stated by Constant: 'to love whoever is around to be loved'. William Deresiewicz saw it as the book in which 'Kurt Vonnegut has become Kurt Vonnegut'; Douglas Adams called it 'an absolute tour de force'. Its attitude is comic and deflating about cosmic purpose and religion, but tender towards the people caught in it.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Vonnegut, Kurt, Jr\"", "url": "https://sf-encyclopedia.com/entry/vonnegut_kurt_jr" },
+    { "label": "Wikipedia, The Sirens of Titan", "url": "https://en.wikipedia.org/wiki/The_Sirens_of_Titan" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Cover_of_first_edition_(hardcover.jpeg",
+    "edition": "Dell, New York, 1959 (cover by Richard Powers, per the SFE)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 250 x 399 px), source AbeBooks, the infobox image of the article; the file name lacks its closing parenthesis. The file page calls it the first 'hardcover' edition yet gives Dell 1959 as publisher, while the SFE lists the first edition as a Dell paperback with a Richard Powers cover; the image should be checked to see which it shows. Not on Commons. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Slaughterhouse-Five (Kurt Vonnegut, 1969)",
+      "corpusId": "slaughterhouse-five",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Tralfamadore, a world that also figures in Vonnegut's novel Slaughterhouse-Five, among others",
+      "source": { "label": "Wikipedia, The Sirens of Titan", "url": "https://en.wikipedia.org/wiki/The_Sirens_of_Titan", "note": "The SFE says the theme of simultaneous time returns in Slaughterhouse-Five, where the Tralfamadorians also appear; Wikipedia adds that free will became a major theme of the later novels, 'especially Slaughterhouse-Five'. A shared invented world and theme rather than a sequel; a reviewer may prefer 'influence' or drop it." }
+    },
+    {
+      "work": "The Hitchhiker's Guide to the Galaxy (Douglas Adams, 1979)",
+      "corpusId": "the-hitchhikers-guide-to-the-galaxy",
+      "type": "influence",
+      "direction": "later",
+      "quote": "Douglas Adams discussed Vonnegut as an influence on The Hitchhiker's Guide to the Galaxy",
+      "source": { "label": "Wikipedia, The Sirens of Titan", "url": "https://en.wikipedia.org/wiki/The_Sirens_of_Titan", "note": "From a 1979 interview published in 2007, in which Adams called The Sirens of Titan 'an absolute tour de force'. The influence is credited to Vonnegut's writing in general, with this novel singled out." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher and year agree in the SFE (New York: Dell, 1959, pb, Richard Powers) and Wikipedia (1959); neither gives the month. Wikipedia's infobox names Delacorte for the hardcover, which may be a later edition; the first hardcover is often given as Houghton Mifflin (1961), not confirmed here. The Seiun Award of 1973 went to the Japanese translation; whether it counts is a reviewer's call. Pringle's list and other citations are reference lists, left out of awards."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rama-ii",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback novel, Rama II, by Victor Gollancz, London, in November 1989, credited to Arthur C. Clarke and Gentry Lee; the first of three sequels to Rendezvous with Rama, written mostly by Lee.",
+  "firstEdition": { "publisher": "Victor Gollancz", "place": "London", "year": 1989 },
+  "authors": [
+    { "id": "arthur-c-clarke", "name": "Arthur C. Clarke", "nameOriginal": null, "born": 1917, "died": 2008, "country": "GB", "gender": "man" },
+    { "id": "gentry-lee", "name": "Gentry Lee", "nameOriginal": null, "born": 1942, "died": null, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "After decades of economic collapse on Earth, the 'Great Chaos', a second Raman ship, identical to the one explored seventy years before, is sighted in 2197, and in 2200 the Newton carries an international crew of twelve to meet it, among them the doctor Nicole des Jardins, the engineer Richard Wakefield and the general Michael O'Toole. Friction divides the crew even before launch, and soon after arrival the commander, Valeriy Borzov, dies in a mishap while the crew is still outside Rama. Exploring with tools devised from the first expedition's findings, the crew meets further tragedies; in the end Nicole, Richard and Michael, who have encountered the bird-like Avians, are left stranded inside Rama as it leaves the Solar System.",
+  "readings": "The SFE treats the three Rama sequels together: their text 'seems to have been Lee's', in a style 'less compact and more stereotyped than Clarke's', with 'embarrassing prose' and passages 'reminiscent of popular romance', though the books are 'progressively more confidently written'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Clarke, Arthur C\"", "url": "https://sf-encyclopedia.com/entry/clarke_arthur_c" },
+    { "label": "Wikipedia (en), \"Rama II (novel)\"", "url": "https://en.wikipedia.org/wiki/Rama_II_(novel)", "note": "Brief plot with ending (flagged as needing improvement); 'written primarily by Lee'." },
+    { "label": "Wikipedia (fr), \"Rama II (roman)\"", "url": "https://fr.wikipedia.org/wiki/Rama_II_(roman)", "note": "Crew list, the Great Chaos, the three stranded astronauts and the Avians; Gollancz, London, November 1989." },
+    { "label": "Wikipedia (en), \"Gentry Lee\"", "url": "https://en.wikipedia.org/wiki/Gentry_Lee", "note": "Lee's dates; Nicole des Jardins as the main character of Rama II." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Rama_II_gollancz.jpg",
+    "edition": "Victor Gollancz, London, 1989, hardcover",
+    "isFirstEdition": true,
+    "notes": "Infobox image of the English Wikipedia article, captioned 'Dust-jacket from the UK edition'; Gollancz's is the first edition (SFE, fr Wikipedia). Non-free file on the English Wikipedia (license `citation`). The only Commons hit, File:Rama16wiki.jpg, is not a cover."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Gollancz, London, 1989 agrees in SFE, en and fr Wikipedia. The 1990 Locus poll placed it 7th, below the places recorded, so no award. The plot sources are thin: neither Wikipedia gives the 'further tragedies' or Earth's reaction, so the synopsis stops at the stranding. Gentry Lee's dates come from the English Wikipedia (Bert Gentry Lee, born 29 March 1942, New York City, living), because the SFE entry on Lee refused connection (HTTP 429); that article is tagged as needing citations."
+}

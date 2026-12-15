@@ -1,0 +1,192 @@
+{
+  "coder": "ctx-28 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "the-night-land",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "love-desire", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary science-fantasy confirmed: the dying-Earth setting is framed scientifically, but the Powers that destroy souls read as supernatural. Deep-time develops rather than originates, since Wells and Flammarion had already shown the dying Earth. The Last Redoubt, an eight-mile metal pyramid, is coded as a megastructure; telepathic contact with Naani as conventional psi. Horizon 0 between 0 and +1: the love tale ends happily for the couple, but the last of humanity stays besieged under a dead sun."
+    },
+    {
+      "id": "the-poison-belt",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "natural-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "mortality", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "survival", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The poisonous ether belt is an End of the World premise already established by Flammarion, Shiel and Wells, so conventional. Novum -1 rather than -2: the belt is presented as a world-ending threat until it proves to be a temporary catalepsy. Horizon +1: a chastened humanity values life more after the scare."
+    },
+    {
+      "id": "the-moon-pool",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "unexplored-earth", "mode": "conventional" },
+        { "code": "terrestrial-intelligence", "mode": "conventional" },
+        { "code": "artificial-life", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A Lost Race underworld (SFE: 'Lost Race melodrama'), with the ancient non-human Silent Ones and the frog-like Akka as Earth-native intelligences. The Dweller, a being made by the Silent Ones who are condemned to live until they undo it, is coded artificial-life and grounds scientific-responsibility; the SFE's 'alternate course of Evolution' grounds evolution-transcendence at weight 1. Love is what defeats the Dweller. Society -1 for Muria's cruel, decadent court; novum 0 between an alluring hidden world and the Dweller's menace; horizon +1, evil destroyed at the cost of Larry and Lakla, sealed below."
+    },
+    {
+      "id": "the-chessmen-of-mars",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Fifth Barsoom book: the planetary romance is conventional by now, though the kaldanes (brains riding headless rykor bodies) are its most inventive xenobiology. Evolution-transcendence records the kaldanes as a species evolved toward pure intellect, which Scholes and Rabkin read as exploring or parodying excessive intellectual development; empathy records Ghek won over by Tara's singing. Society -1 for Manator's slavery and death games of living jetan; horizon +1 for the conventional happy ending."
+    },
+    {
+      "id": "when-the-world-screamed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "unexplored-earth", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "No code covers a living planet: the SFE's Living Worlds theme (the Earth or another world as a single organism) falls between terrestrial-intelligence, which speaks of species and peoples, and alien-worlds. Widen terrestrial-intelligence (and alien-worlds for other planets) to include worlds that are themselves living or sentient beings, or add a 'living worlds' code."
+      ],
+      "notes": "The novum is a sentient living Earth, coded as the nearest terrestrial-intelligence (see proposal); it develops rather than originates, since SFE places it after Kennedy's The Triuneverse (1912). The drilling into the interior is the unexplored-earth element. The SFE treats it as a shock tale, not a moral argument, so scientific-responsibility stays at 1 although Challenger's experiment sets off volcanoes worldwide. Stance all 0: Challenger's theory is proved, and the work neither mourns nor celebrates it."
+    },
+    {
+      "id": "black-no-more",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "In, not satire boundary: the treatment is a coherent science-fictional premise whose social and economic consequences the novel extrapolates. Society -2: the America shown is systematically racist (Jim Crow, lynching, white-supremacist politics), and that is the satire's centre. Horizon -1: the ending reconstitutes prejudice in reverse, with darker skin now fashionable, so nothing changes; corporate-power records how business and politicians profit from race."
+    },
+    {
+      "id": "the-shape-of-things-to-come",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": 2, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Future history from the 1940 war and the 1956-57 plague, which halves humanity, through the collapse and the Dictatorship of the Air to a world utopia by 2106. The plague is part of the collapse, coded as post-collapse (three-code limit); a reviewer may prefer pandemic. Society +2: the final World State is offered as the model ('the true inevitable Utopia'). Novum +1, not +2: the world state is a promise, but the war and the coercive Air Dictatorship that lead to it are shown at their cost."
+    },
+    {
+      "id": "twilight",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The time machine is only the frame; the far future of curiosity lost among self-running machines is the novum, and the forgotten thinking machines and the curious machine Kenlin orders built make AI a second novum. Discovery-wonder records the story's subject, the loss of curiosity. Society -1 for a decayed, dwindling humanity rather than an oppressive one; horizon -1: humanity is dying, the curious machine its faint successor."
+    },
+    {
+      "id": "by-the-waters-of-babylon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Post-collapse develops: the SFE calls it a major exemplar of the Ruined Earth theme, not its origin. The Great Burning, in which fire fell from the sky, is coded as future-war; it is often read today as nuclear, but the story predates the atomic bomb and Izzo links it to Guernica. Novum -1: the catastrophe is a warning about power outrunning wisdom, though the ruined world is shown with wonder rather than horror. Horizon +1: 'We must build again.'"
+    },
+    {
+      "id": "out-of-the-silent-planet",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "personhood", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary supernatural-frame confirmed: the eldila and the Oyarsa frame an otherwise scientific planetary romance. Alien-contact subverts: it reverses Wells's Mars, its peaceful hnau expelling humans as bringers of violence. Colonialism-empire records Weston's plan to spread humanity from world to world, Lewis's target ('Evolutionism'). Society +1, not +2: unfallen Malacandra is shown as better than Earth, though not set out as a social model. Horizon 0: Weston is sent home, and Ransom and Lewis resolve to oppose him, which leaves the struggle open."
+    }
+  ]
+}

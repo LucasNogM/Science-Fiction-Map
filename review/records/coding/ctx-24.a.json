@@ -1,0 +1,200 @@
+{
+  "coder": "ctx-24 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "larger-than-life",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Clute calls the mad scientist and conscious computer conventional material, but the bodiless mind that craves flesh is a substantial rethinking, hence develops; mind-uploading is second because the machine replicates the personality of the dead Laura and is called the 'macchina-Laura' whose soul lies in the 'egg', though how the copying works is never said. Novum -1 rather than -2 because the machine is shown as a suffering victim as much as a killer; horizon -1 rather than 0 because the maker destroys the replica of his wife, a closed tragic ending."
+    },
+    {
+      "id": "quando-le-radici",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "displacement-exile", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The novum is slight: a near-future (1998) Rome made hopeless by overpopulation and mechanization, set against a dying Po village and the Roma; it is the premise, not ornament, so Gate 1 in. Novum -2 under the catastrophe rule and Gallo's 'anti-technological, catastrophist' reading. Horizon between 0 and +1: the hero's flight with the Roma is a chosen alternative but the village is lost and the city unchanged, so 0 by the conservative rule."
+    },
+    {
+      "id": "virus-the-day-of-resurrection",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Pandemic rather than genetic-engineering: the germ-warfare virus is stolen, not designed on the page, and the engineering is not the point. Humanity destroyed twice by its own weapons (the virus, then the automatic retaliation system), and the Antarctic council and the final landing in South America give a hopeful rebuilding at the cost of nearly everyone, hence horizon +1."
+    },
+    {
+      "id": "g-i-samurai",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternate-history is second because the past the unit lands in lacks Saito Dosan and Nobunaga and the novella is called an originator of kaku senki, but the twist is that the travellers, by taking Nobunaga's place, restore our history; a reviewer may prefer time-travel alone. State-power at 2 rests on the betrayal ordered for the court and the 'scathing criticism of the imperial house' at the end (Japanese Wikipedia on Hanmura). Horizon -1 rather than -2: every soldier dies and history proves self-correcting, but the ending is ironic rather than a foreclosure of hope."
+    },
+    {
+      "id": "yoseiden",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-invasion", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from the premise alone (SFE): disembodied aliens possess host after host in Edo Japan, a hidden power behind Japanese history leaving death and destruction; two searches and the Kotobank and Japanese Wikipedia pages gave no plot or ending, so the ending is unknown and horizon stays 0, and the questions are thin and low-weighted. Novum -1 rather than -2 because only the premise is known; mode conventional (possession by aliens transplanted into Hanmura's secret-history frame), develops possible. Kotobank (Digital Daijisen) says serialization began in Shosetsu Club, September 1973, which bears on the corpus year 1975."
+    },
+    {
+      "id": "legend-of-the-galactic-heroes-dawn",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [],
+      "notes": "The galactic empire and the interstellar war are frames used conventionally; the speculation lies in the comparison of a reformable autocracy with a corruptible democracy, coded in the questions, with Konieczny's reading that leaders matter more than institutions making heroism-leadership central. Ambivalent because the work deliberately splits sympathy between Reinhard and Yang and critics disagree whether it favours autocracy. No source read says how volume 1 ends, so horizon stays 0."
+    },
+    {
+      "id": "hard-boiled-wonderland-and-the-end-of-the-world",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "consciousness", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Simulated-reality for the walled Town, revealed as a world built by the narrator's own consciousness into which he will be absorbed; biological-alteration for the scientist's surgical rigging of his mind for encryption (an implant reading would give cyborgs-body-modification). The data war between System and Factory is backdrop and is not coded. Horizon 0: the Dreamreader chooses to stay as his Shadow escapes, and the Calcutec's fate is left undescribed."
+    },
+    {
+      "id": "good-luck-yukikaze",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "otherness", "weight": 3 },
+        { "code": "consciousness", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-invasion rather than alien-contact because the JAM are framed as a war enemy that infiltrates human copies into the FAF, though their unknowability ('we are what we are') also touches contact. Novum between 0 and -1: Yukikaze is both Rei's partner and an autonomous mind that attacks a base, so 0 by the conservative rule. The research synopsis stops at the JAM's all-out assault and the ending is not described, so horizon stays 0."
+    },
+    {
+      "id": "from-the-new-world",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Genetic-engineering covers both the 'death feedback' inhibition and the revelation that the Queerats are altered descendants of non-psychic humans; personhood is central for that revelation. Human-nature rests on Kishi's use of Lorenz's claim that humans lack an instinct inhibiting aggression. The psychokinesis destroyed the old civilization and is the reason for every control, hence -2; Saki ends her memoir fearful but hopeful, hence +1."
+    },
+    {
+      "id": "irina-the-vampire-cosmonaut",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "terrestrial-intelligence", "mode": "develops" },
+        { "code": "alternate-history", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Terrestrial-intelligence for vampires rationalized as a biological race native to Earth, used as the space programme's test subject in place of a dog. The sources cover only the Republic arc (volumes 1-2, as adapted by the anime); its ending (prejudice officially condemned, Lev uneasy at being a political pawn, an epilogue of human and vampire astronauts of both nations living together in orbit) supports horizon +1, but the ending of volumes 3-7 is unknown and a reviewer may prefer 0."
+    }
+  ]
+}

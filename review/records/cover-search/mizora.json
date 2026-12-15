@@ -1,0 +1,42 @@
+{
+  "id": "mizora",
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": null,
+    "imageUrl": "https://covers.openlibrary.org/b/id/12998938-L.jpg",
+    "sourcePage": "https://openlibrary.org/books/OL5186638M",
+    "sourceLabel": "Open Library, edition OL5186638M (Gregg Press, 1975)",
+    "edition": "Gregg Press, Boston, 1975",
+    "isFirstEdition": false,
+    "credit": null,
+    "license": "citation",
+    "notes": "Title page of the 1975 Gregg Press reprint, the earliest edition with an image: no image of the 1890 Dillingham first edition was found (Open Library's 1890 record has no cover, the Internet Archive has no 1890 scan)."
+  },
+  "searched": [
+    {
+      "label": "Open Library search, mizora",
+      "url": "https://openlibrary.org/search.json?q=mizora&fields=key,title,author_name,first_publish_year,edition_count&limit=5"
+    },
+    {
+      "label": "Open Library editions of OL469079W (1890 Dillingham record OL17528037M has no cover)",
+      "url": "https://openlibrary.org/works/OL469079W/editions.json?limit=100"
+    },
+    {
+      "label": "Project Gutenberg #24750, HTML with images (title page transcribed as text; only image is the publisher's logo)",
+      "url": "https://gutenberg.org/cache/epub/24750/pg24750-images.html"
+    },
+    {
+      "label": "Internet Archive advanced search, title mizora (no 1890 scan; Gregg Press 1975 and Tredition 2012 only)",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28mizora%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=publisher&fl%5B%5D=year&rows=50&output=json"
+    },
+    {
+      "label": "Web search, \"Mizora\" 1890 Dillingham \"Vera Zarovitch\" archive.org OR hathitrust OR wikisource",
+      "url": null
+    },
+    {
+      "label": "Web search, \"Mizora\" \"Dillingham\" 1890 first edition cover image",
+      "url": null
+    }
+  ],
+  "notes": "HathiTrust was not checked within the fetch limit and may hold a scan of the 1890 Dillingham edition whose title page would be the preferred image."
+}

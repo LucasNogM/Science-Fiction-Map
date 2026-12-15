@@ -1,0 +1,107 @@
+{
+  "coder": "trial-02 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "tlon-uqbar-orbis-tertius",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "identity", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Question code 'ideology': the appeal and danger of totalizing systems of thought (philosophical, political or religious) that reorder how people see the world, apart from the state that may enforce them. Here the world's surrender to Tlön's orderly system, set beside dialectical materialism, antisemitism and Nazism, is coded with the nearest code, state-power (weight 1), which strictly needs a state."
+      ],
+      "notes": "Tlön is coded alternative-society as an invented culture built as a philosophical thought experiment (idealism taken literally); simulated-reality covers the constructed world that intrudes on and replaces ours (reality breaking down). The alternative-society mode could also be read as subverts (an ordered invented world whose appeal is the danger); develops is the safer value. Society 0 rather than -1 (the postscript's world yielding to Tlön); horizon -1 rather than -2 (the narrator's resigned retreat), both by the conservative rule."
+    },
+    {
+      "id": "cat-country",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "art-culture", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": -2, "ambivalent": false },
+      "proposals": [
+        "Question code 'nation-nationalism': nationhood, national character and national self-criticism, patriotism and nationalism. The codebook's identity code excludes collective belonging to a nation and points to displacement-exile, race-racism or religion-faith, none of which fits a satire of a nation's supposed flaws of character. Coded here with the nearest code, history-civilization."
+      ],
+      "notes": "Agree with the satire boundary: the Martian voyage only carries the satire of Republican China and the work shows little interest in its science. The mode of alternative-society could be read as conventional (a Gulliverian invented society aimed at the reader's own), but the society is drawn as caricature throughout, hence satirizes. Novum attitude 0 because Mars and the cat people are a vehicle; the condemnation of the society sits on the society axis."
+    },
+    {
+      "id": "kallocain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The truth drug extends surveillance into the inner self, hence social-engineering first; the World State is coded too because both matter. Horizon -1 rather than -2 by the conservative rule: the SFE sees 'no light at the end of the tunnel', as in Orwell, but Linda's freely given love and the sect's dream of trust survive in Kall's account. Scientific-responsibility only 1: Kall invents and promotes the drug, but the novel weighs his conformity more than the ethics of research."
+    },
+    {
+      "id": "bokko-chan",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode satirizes because the android hostess is an ironic device aimed at the people around her (the infatuated customer, the profit-minded master); develops is the other reading, since a machine that only echoes its interlocutor anticipates ELIZA. Novum attitude 0: the deaths come from human acts, not from the robot, and the tone is ironic, not alarmed. Horizon -1 for the closed, deadly twist; it is a dark joke rather than a foreclosed future, so not -2."
+    },
+    {
+      "id": "the-venus-expedition",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Light record; the ending is not in any source, so alien-contact (the Alpha being; the publisher says the book imagines how humans and aliens would learn each other's language) and the horizon rest on partial evidence. War-violence stands for the Cold War rivalry of the two crews and the closing plea 'The Earth is one'; horizon +1 because that plea comes as an officer's last message. Novum +2: written to foster adventurous spirit and show science's usefulness; the dangers come from the human rivalry, not from space travel."
+    }
+  ]
+}

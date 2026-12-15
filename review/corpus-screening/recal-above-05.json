@@ -1,0 +1,565 @@
+{
+  "batch": "recal-above-05",
+  "entries": [
+    {
+      "id": "ball-lightning",
+      "evidence": {
+        "awards": [{ "award": "Seiun Award", "category": "translated novel", "year": 2023, "result": "finalist" }],
+        "lists": [],
+        "adaptations": [{ "medium": "television", "title": "球状闪电", "year": 2022, "wide": false }],
+        "translations": 7,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No source states its standing in Chinese sf: the SFE Liu Cixin entry uses it as an example ('Most notably') of his neo-Classicist mode, the SFE China entry does not name it, and no history or study calling it a classic or best-known work was found." }],
+      "justification": "No award win: one Seiun translated-novel nomination (sfadb). Translated into English, German, Japanese, French, Spanish, Polish and Russian, so reach 2; the 2022 television series is unreleased. The SFE Liu Cixin entry describes it as an example of his neo-Classicism, without stating its standing; the SFE China entry omits it. Tradition standing falls to 1.",
+      "sources": [
+        { "label": "Science Fiction Awards Database, Cixin Liu", "url": "https://www.sfadb.com/Cixin_Liu", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Liu Cixin\"", "url": "https://sf-encyclopedia.com/entry/liu_cixin", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"China\"", "url": "https://sf-encyclopedia.com/entry/china", "note": "names Liu among the 'three generals', not this novel" },
+        { "label": "BookBrainz, work record for 球状闪电 (translations)", "url": "https://bookbrainz.org/work/25ba4d89-a09b-4ac0-aa4e-de194f3790b1", "note": "French, Polish, Russian and German titles; Spanish Nova edition 2019 via Goodreads" }
+      ],
+      "notes": "Falls to one score of 2 (reach). Widely read as the precursor of the Three-Body trilogy, but no history or study found that says so in terms of standing."
+    },
+    {
+      "id": "red-ocean",
+      "evidence": {
+        "awards": [
+          { "award": "Galaxy Award (Yinhe)", "category": "third prize, for the part \"The Abyss\"", "year": 2000, "result": "winner" },
+          { "award": "Galaxy Award (Yinhe)", "category": "readers' nomination, for the part \"Waters Under Heaven\"", "year": 2002, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "Renditions (Chinese University of Hong Kong), author profile \"Han Song\"; Mingwei Song, 2023 book chapter", "quote": "His best-known novels include Hongse haiyang [Crimson ocean] (2004) and Ditie [The underground] (2010)" },
+        "first": { "claim": "one of the first Chinese sf works to present a complete world system built on posthuman imagery", "source": "Mingwei Song (2023), as cited by zh.wikipedia", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 0, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "Only parts were honoured: a third-prize Galaxy Award for 'The Abyss' (2000) and a readers' nomination, so acclaim 1. No translation. Renditions names it among Han Song's 'best-known novels'; Mingwei Song places it among the first complete posthuman world systems in Chinese sf (a qualified first, so historical role 1); Wang Quangen says it 'opened up' new themes.",
+      "sources": [
+        { "label": "Renditions, author profile \"Han Song\"", "url": "https://www.cuhk.edu.hk/renditions/authors/hans.html", "note": null },
+        { "label": "zh.wikipedia, 红色海洋 (科幻小说)", "url": "https://zh.wikipedia.org/wiki/红色海洋_(科幻小说)", "note": "pointer to Mingwei Song (2023), Wu Yan (2013, 2018) and Wang Quangen" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Han Song\"", "url": "https://sf-encyclopedia.com/entry/han_song", "note": null }
+      ],
+      "notes": "The Galaxy prize went to a part published separately, not to the novel; counted 1 at most. Song's and Wang's wording taken from zh.wikipedia's citations."
+    },
+    {
+      "id": "subway",
+      "evidence": {
+        "awards": [{ "award": "Chinese Nebula (Xingyun)", "category": "best novel, silver award", "year": 2011, "result": "finalist" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "Renditions (Chinese University of Hong Kong), author profile \"Han Song\"", "quote": "His best-known novels include Hongse haiyang [Crimson ocean] (2004) and Ditie [The underground] (2010)" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "Its 2011 Chinese Nebula was a silver award, the runner-up tier below gold, so acclaim stays 1. Reissued in 2020 as the first book of Han's Rail trilogy; no full translation found. Renditions names Ditie among Han Song's 'best-known novels'; the SFE Han Song entry discusses its Kafkaesque metro dystopia at length as a mode he repeated.",
+      "sources": [
+        { "label": "Renditions, author profile \"Han Song\"", "url": "https://www.cuhk.edu.hk/renditions/authors/hans.html", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Han Song\"", "url": "https://sf-encyclopedia.com/entry/han_song", "note": null },
+        { "label": "zh.wikipedia, 全球华语科幻星云奖", "url": "https://zh.wikipedia.org/wiki/全球华语科幻星云奖", "note": "silver award, best novel 2011" }
+      ],
+      "notes": "Chinese Nebula silver awards treated as runner-up places, not wins. Tradition standing rests on an author profile in Renditions, an academic translation journal; the SFE entry alone gives description, not standing."
+    },
+    {
+      "id": "the-discovery-of-the-austral-continent-by-a-flying-man",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"France\"", "quote": "among its landmarks were ... Restif de la Bretonne's La découverte australe" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 3 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 3, "reason": "The SFE France entry names La Découverte australe among the 'landmarks' of early French speculative fiction, alongside Voltaire and Mercier." }],
+      "justification": "Pre-award work. The SFE France entry lists it among the 'landmarks' of early French speculative fiction, with Voltaire and Mercier; the SFE Restif entry calls it 'this significantly inventive work', close to 'genuine Proto SF', with a proto-evolutionary cosmogony prefiguring eugenics. No claim of a first. English translation by Brian Stableford (2016) only.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Restif de la Bretonne\"", "url": "https://sf-encyclopedia.com/entry/restif_de_la_bretonne", "note": null }
+      ],
+      "notes": null
+    },
+    {
+      "id": "the-begums-fortune",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [{ "medium": "film", "title": "Tajemství Ocelového města", "year": 1979, "wide": false }],
+        "translations": 4,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "reach", "from": 1, "to": 2, "reason": "Translated into English (1879, 1958, 2005), Spanish (1880), Finnish (1921) and Russian (still in print), reprinted continuously as a Voyage extraordinaire since 1879, and filmed in Czechoslovakia (1979)." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No source states its standing in French sf: the SFE Verne entry describes Stahlstadt as a 'hellish Dystopia' without calling the book important, the SFE France entry does not name it, and Universalis judges it Verne's 'most accomplished' political fiction, a judgement of quality." }
+      ],
+      "justification": "Pre-award Voyage extraordinaire. Reach rises to 2: English (1879, 1958, 2005), Spanish (1880), Finnish (1921) and Russian translations, continuous reprinting, a 1979 Czechoslovak film. Tradition standing falls to 1: the SFE Verne entry only describes its 'hellish Dystopia' and 'super-Weapon', the SFE France entry omits it, Universalis gives quality judgement only.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules", "note": null },
+        { "label": "Encyclopædia Universalis, \"Les Cinq Cents Millions de la Bégum\" (Marc Soriano)", "url": "https://www.universalis.fr/encyclopedie/les-cinq-cents-millions-de-la-begum/", "note": "'le premier et le plus réussi des romans de politique-fiction de Jules Verne'" },
+        { "label": "Wikipedia, The Begum's Fortune", "url": "https://en.wikipedia.org/wiki/The_Begum%27s_Fortune", "note": "pointer: English translations and 1979 film" },
+        { "label": "Fantlab, Пятьсот миллионов бегумы", "url": "https://fantlab.ru/work7204", "note": "Russian translation; Spanish 1880 edition in Biblioteca Virtual de Defensa" }
+      ],
+      "notes": "Still two scores of 2 (reach, innovation), but the reach rise decides it: a reviewer may want to confirm the continuous-reprinting reading."
+    },
+    {
+      "id": "the-blue-peril",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [
+          { "medium": "television", "title": "Le Péril bleu (Antenne 2 TV film, Jean-Christophe Averty)", "year": 1975, "wide": false },
+          { "medium": "rewrite", "title": "Up Above: The Story of the Sky Folk (J. N. Raphael, Pearson's Magazine)", "year": 1912, "wide": false }
+        ],
+        "translations": 1,
+        "traditionSource": { "source": "Jorge Morais, \"Da lua a Paris: a ficção-científica francesa no Brasil no século XX\", Lettres Françaises (UNESP), 2023", "quote": "apenas quatro de seus romances se sobressaem e continuam a ser reeditados: Le Docteur Lerne, sous-dieu (1908), Le Péril bleu (1911) ..." },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "Pre-award work. A scholarly survey of French sf (Morais, 2023) names it one of only four Renard novels that stand out and 'continuam a ser reeditados'; thirteen French editions from 1911 to 2021, but with a thirty-year gap, so reach stays 1 with one English translation (2010) and a 1975 Antenne 2 TV film. It inspired Raphael's Up Above (1912).",
+      "sources": [
+        { "label": "Morais, \"Da lua a Paris\", Lettres Françaises, 2023", "url": "https://periodicos.fclar.unesp.br/lettres/article/download/17285/15685/64255", "note": "p. 283" },
+        { "label": "fr.wikipedia, Le Péril bleu", "url": "https://fr.wikipedia.org/wiki/Le_P%C3%A9ril_bleu", "note": "pointer: editions 1911-2021, 1975 TV film, Raphael rewrite" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Renard, Maurice\"", "url": "https://sf-encyclopedia.com/entry/renard_maurice", "note": "inspiration for Raphael's Up Above" }
+      ],
+      "notes": "Tradition standing rests on the 'continue to be reprinted' phrase of a scholarly survey; the SFE Renard entry praises its 'considerable intensity' (quality) and notes it was 'acknowledged as the inspiration' for Raphael's Up Above, but gives no standing phrase."
+    },
+    {
+      "id": "the-navigators-of-space",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [{ "medium": "comic", "title": "Les Navigateurs de l'infini (Bressy and Borel-Rosny, L'Humanité)", "year": 1974, "wide": false }],
+        "translations": 1,
+        "traditionSource": { "source": "Jacques Sadoul, Histoire de la science-fiction moderne 1. Domaine français (1973), p. 14", "quote": "Les Navigateurs de l'infini, qui date de 1925, est peut-être le chef-d'œuvre de Rosny aîné" },
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "Sadoul's 'perhaps Rosny's masterpiece' is a judgement of quality, which the rule excludes; the SFE France entry names it only in passing ('to the futuristic Les navigateurs de l'infini')." }],
+      "justification": "Pre-award work. Sadoul's national history calls it 'peut-être le chef-d'œuvre de Rosny aîné', a judgement of quality, not of standing; the SFE France entry names it only in passing in a list of Rosny's range. Reprinted often since 1960 (Rayon fantastique, Présence du futur, Bragelonne) but with gaps; English translation 2010. Tradition standing falls to 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": null },
+        { "label": "fr.wikipedia, Les Navigateurs de l'infini", "url": "https://fr.wikipedia.org/wiki/Les_Navigateurs_de_l%27infini", "note": "pointer to Sadoul (1973) and the list of editions" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Rosny aîné, J-H\"", "url": "https://sf-encyclopedia.com/entry/rosny_aine_j_h", "note": "'his short novel', no standing claim" }
+      ],
+      "notes": "Falls to one score of 2 (innovation). The SFE Rosny aîné entry calls it only 'his short novel', with no standing claim."
+    },
+    {
+      "id": "future-times-three",
+      "evidence": {
+        "awards": [{ "award": "Prix des Dix", "category": null, "year": 1944, "result": "winner" }],
+        "lists": [],
+        "adaptations": [{ "medium": "television", "title": "Le Voyageur imprudent (TV film, Pierre Tchernia)", "year": 1982, "wide": false }],
+        "translations": 1,
+        "traditionSource": { "source": "Jorge Morais, \"Da lua a Paris\", Lettres Françaises (UNESP), 2023; SFE, entry \"France\"", "quote": "viagem no tempo ... seu mais famoso representante que seria Le Voyageur imprudent de Barjavel" },
+        "first": { "claim": "may be the first novel to pose the grandfather paradox", "source": "SFE, entry \"Barjavel, René\"", "contested": true }
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 2, "traditionStanding": 2 },
+      "changes": [{ "dimension": "reach", "from": 1, "to": 2, "reason": "Reprinted continuously for five decades: Présence du futur 1958, Livre de poche 1970, Folio from 1973 with reprints to 1996, Omnibus 1995 and 2008." }],
+      "justification": "Prix des Dix (1944) is a minor wartime prize: acclaim 1. Morais's survey calls it French sf's 'most famous' time-travel novel; the SFE France entry names it for the 1940s' 'only one writer of note'. The SFE says it 'may be the first novel' to pose the grandfather paradox, hedged. Reprinted continuously 1958-2008, so reach 2.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Barjavel, René\"", "url": "https://sf-encyclopedia.com/entry/barjavel_rene", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": null },
+        { "label": "Morais, \"Da lua a Paris\", Lettres Françaises, 2023", "url": "https://periodicos.fclar.unesp.br/lettres/article/download/17285/15685/64255", "note": "p. 285" },
+        { "label": "fr.wikipedia, Le Voyageur imprudent", "url": "https://fr.wikipedia.org/wiki/Le_Voyageur_imprudent", "note": "pointer: editions 1944-2008 and 1982 TV film" }
+      ],
+      "notes": null
+    },
+    {
+      "id": "fantastic-planet",
+      "evidence": {
+        "awards": [],
+        "lists": [{ "list": "La Bibliothèque idéale de la SF (Albin Michel, 1988)", "rank": null }],
+        "adaptations": [
+          { "medium": "film", "title": "La Planète sauvage (René Laloux)", "year": 1973, "wide": true },
+          { "medium": "comic", "title": "Les univers de Stefan Wul: Oms en série (Ankama)", "year": 2012, "wide": false }
+        ],
+        "translations": 3,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No qualifying source states the novel's standing: the SFE Wul entry says only that it 'inspired the animated film'; the SFE France entry and Morais praise Wul as an author; the Bibliothèque idéale ranking is a reference guide known only through fr.wikipedia." }],
+      "justification": "No award. Reach 2 through René Laloux's widely released La Planète sauvage (1973), Italian (1959), Portuguese (1961) and English (2010) translations. The SFE Wul entry says only that it 'inspired the animated film'; the SFE France entry and Morais praise Wul, not this book. One reference-guide listing (Bibliothèque idéale de la SF, 1988): acclaim 1, tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Wul, Stefan\"", "url": "https://sf-encyclopedia.com/entry/wul_stefan", "note": null },
+        { "label": "fr.wikipedia, Oms en série", "url": "https://fr.wikipedia.org/wiki/Oms_en_s%C3%A9rie", "note": "pointer: reference works, translations, editions, adaptations" },
+        { "label": "Morais, \"Da lua a Paris\", Lettres Françaises, 2023", "url": "https://periodicos.fclar.unesp.br/lettres/article/download/17285/15685/64255", "note": "pp. 281, 284" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "Wul among 'the best' Fleuve noir authors" }
+      ],
+      "notes": "Falls to one score of 2 (reach). Its fame rests on the film; the EBSCO Research Starter on Wul also mentions the novel only as the film's source."
+    },
+    {
+      "id": "niourk",
+      "evidence": {
+        "awards": [],
+        "lists": [{ "list": "Annick Béguin, Les 100 principaux titres de la science-fiction (1981)", "rank": null }],
+        "adaptations": [{ "medium": "comic", "title": "Niourk (Olivier Vatine, Ankama)", "year": 2012, "wide": false }],
+        "translations": 4,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "reach", "from": 1, "to": 2, "reason": "Reprinted continuously for over four decades: Présence du futur from 1970 with reprints to 1999, Folio Junior 1981-2002, Folio SF 2001-2003, Castelmore and Bragelonne 2013." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Wul entry only summarizes it ('a J G Ballard-like tale'), the SFE France entry praises Wul but not this book, and the 'grand classique' label comes from reference guides known only through fr.wikipedia, not from a history or study read here." }
+      ],
+      "justification": "No award. French reference guides (Béguin's 100 principaux titres, Murail, Barets, Young) reportedly treat it as a 'grand classique', known only via fr.wikipedia: acclaim 1, tradition standing 1, as the SFE Wul entry only summarizes it. Reprinted continuously since 1970 (Présence du futur, Folio Junior, Folio SF, Bragelonne): reach rises to 2; four translations, Vatine's comic.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Wul, Stefan\"", "url": "https://sf-encyclopedia.com/entry/wul_stefan", "note": null },
+        { "label": "fr.wikipedia, Niourk", "url": "https://fr.wikipedia.org/wiki/Niourk", "note": "pointer: reference guides, translations, editions" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "Wul among 'the best' Fleuve noir authors" }
+      ],
+      "notes": "Still two scores of 2 (reach, representativeness). If the reference guides' own wording ('grand classique') were confirmed, tradition standing could be 2 or 3; whether Béguin's list counts as a List B equivalent is unsettled."
+    },
+    {
+      "id": "the-immortals-barjavel",
+      "evidence": {
+        "awards": [{ "award": "Prix Maison de la Presse", "category": null, "year": 1973, "result": "winner" }],
+        "lists": [],
+        "adaptations": [{ "medium": "television", "title": "Le Grand Secret (serial, André Cayatte and Jacques Trébouta)", "year": 1989, "wide": true }],
+        "translations": 3,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No source states its standing: the SFE Barjavel entry gives two descriptive sentences ('Similarly lacking in hope is Le grand secret'), the SFE France entry and Morais's survey do not discuss it, and fr.wikipedia cites no history." }],
+      "justification": "Prix Maison de la Presse is a booksellers' prize, not in list A: acclaim 1. Reach 2: English (1974), Spanish and Brazilian (1973) translations, decades of Pocket reprints, an international TV serial (1989). The SFE Barjavel entry only summarizes it ('Similarly lacking in hope'), and no French history found discusses it, so tradition standing falls to 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Barjavel, René\"", "url": "https://sf-encyclopedia.com/entry/barjavel_rene", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Le Grand Secret" },
+        { "label": "fr.wikipedia, Le Grand Secret (roman)", "url": "https://fr.wikipedia.org/wiki/Le_Grand_Secret_(roman)", "note": "pointer: TV adaptation" },
+        { "label": "Morais, \"Da lua a Paris\", Lettres Françaises, 2023", "url": "https://periodicos.fclar.unesp.br/lettres/article/download/17285/15685/64255", "note": "Brazilian translation O Grande Segredo, Nova Época, 1973" }
+      ],
+      "notes": "Falls to one score of 2 (reach)."
+    },
+    {
+      "id": "brave-old-world",
+      "evidence": {
+        "awards": [{ "award": "Prix Apollo", "category": "novel", "year": 1977, "result": "winner" }],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [
+        { "dimension": "acclaim", "from": 2, "to": 1, "reason": "The Prix Apollo is a French award not in list A (neither the Grand Prix de l'Imaginaire nor the Rosny aîné), so its win counts 1." },
+        { "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Curval entry only summarizes the novel and records the Apollo; the SFE France entry praises Curval as 'the most personal voice' but does not name this book." }
+      ],
+      "justification": "Its Prix Apollo (1977) is a national award outside list A: acclaim 1. One English translation (Steve Cox, 1981) and French reprints (J'ai lu 1981, Livre de poche 1990): reach 1. The SFE Curval entry summarizes its slow-time premise without stating its standing; the SFE France entry praises Curval generally, not this book.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Curval, Philippe\"", "url": "https://sf-encyclopedia.com/entry/curval_philippe", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": null },
+        { "label": "BDFI, prix 1977", "url": "https://v2.bdfi.net/prix/annee/1977", "note": "Prix Apollo" }
+      ],
+      "notes": "National award not in list A: Prix Apollo (France, 1972-1990). Falls to no score of 2."
+    },
+    {
+      "id": "the-silent-city",
+      "evidence": {
+        "awards": [
+          { "award": "Grand Prix de la science-fiction française (now Grand Prix de l'Imaginaire)", "category": "novel", "year": 1982, "result": "winner" },
+          { "award": "Prix Rosny aîné", "category": "novel", "year": 1982, "result": "winner" },
+          { "award": "Prix Boréal", "category": null, "year": 1982, "result": "winner" },
+          { "award": "Aurora Award", "category": "long-form, English", "year": 1989, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No source states its standing: the SFE Vonarburg entry summarizes the plot, the SFE Canada entry names Vonarburg but none of her books, and the Canadian Encyclopedia notes only that it was her first novel and won the Grand Prix." }],
+      "justification": "Won the 1982 Grand Prix de la SF française and Prix Rosny aîné, both list A (same season, one piece of evidence): acclaim 2. English translation by Jane Brierley (1988), an Aurora finalist. The SFE Vonarburg and Canada entries and the Canadian Encyclopedia describe it without stating its standing in Quebec or French sf, so tradition standing falls to 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Vonarburg, Élisabeth\"", "url": "https://sf-encyclopedia.com/entry/vonarburg_elisabeth", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Canada\"", "url": "https://sf-encyclopedia.com/entry/canada", "note": "names Vonarburg among Quebec authors, no works" },
+        { "label": "The Canadian Encyclopedia, \"Élisabeth Vonarburg\"", "url": "https://thecanadianencyclopedia.ca/fr/article/elisabeth-vonarburg", "note": null },
+        { "label": "Science Fiction Awards Database, Elisabeth Vonarburg", "url": "https://www.sfadb.com/Elisabeth_Vonarburg", "note": "Aurora nomination 1989" }
+      ],
+      "notes": "Falls to one score of 2 (acclaim). The scholarship on it as Quebec feminist sf mentioned in the old justification was not located; a study stating its standing would restore tradition standing 2."
+    },
+    {
+      "id": "empire-of-the-ants",
+      "evidence": {
+        "awards": [{ "award": "Prix des lecteurs de Sciences et Avenir", "category": null, "year": 1991, "result": "winner" }],
+        "lists": [],
+        "adaptations": [{ "medium": "game", "title": "Les Fourmis (video game)", "year": null, "wide": false }],
+        "translations": 30,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Werber entry discusses its method and tone but never calls it best known, a classic or important; it is absent from the SFE France entry, and no history or scholarly study stating its standing was found." }],
+      "justification": "Readers' prize of Sciences et Avenir is minor: acclaim 1. Over two million copies, more than thirty translations, a major Korean success: reach 2. The SFE Werber entry analyses its horror-tinged, infodump-rich, 'contemplatively dispassionate' manner without stating its standing; the SFE France entry omits Werber. Tradition standing falls to 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Werber, Bernard\"", "url": "https://sf-encyclopedia.com/entry/werber_bernard", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Werber" },
+        { "label": "Library of Congress Information Bulletin, 2000, \"Bernard Werber\"", "url": "https://loc.gov/loc/lcib/0011/werber.html", "note": "cult following in France; 17 languages by 2000" },
+        { "label": "fr.wikipedia, Les Fourmis (Werber)", "url": "https://fr.wikipedia.org/wiki/Les_Fourmis_(Werber)", "note": "pointer: sales, translations" }
+      ],
+      "notes": "Falls to one score of 2 (reach). A popular phenomenon (cult following, 30+ languages) that French sf histories and the SFE do not rate; a reviewer may weigh whether reach should be 3."
+    },
+    {
+      "id": "in-the-mothers-land",
+      "evidence": {
+        "awards": [
+          { "award": "Aurora Award", "category": "best work in French", "year": 1993, "result": "winner" },
+          { "award": "Prix Boréal", "category": "novel or collection", "year": 1993, "result": "winner" },
+          { "award": "Prix Jacques-Brossard", "category": "author", "year": 1993, "result": "winner" },
+          { "award": "Philip K. Dick Award", "category": "special citation", "year": 1993, "result": "finalist" },
+          { "award": "James Tiptree Jr. Award", "category": null, "year": 1993, "result": "finalist" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Vonarburg entry summarizes it and the SFE Canada entry names none of her books; the Canadian Encyclopedia's 'son chef-d'œuvre' is a judgement of quality, and the 'best known' remark comes from a reading magazine, neither of which the rule counts." }],
+      "justification": "Aurora Award for the best work in French (1993), list A: acclaim 2; the regional Boréal and Brossard, a Philip K. Dick special citation and a Tiptree shortlist add no list-A win. English translation only. The Canadian Encyclopedia calls it 'son chef-d'œuvre', a quality judgement; the SFE entries state no standing. Tradition standing falls to 1.",
+      "sources": [
+        { "label": "BDFI, prix 1993", "url": "https://v2.bdfi.net/prix/annee/1993", "note": "Aurora, Boréal, Jacques-Brossard" },
+        { "label": "Science Fiction Awards Database, Elisabeth Vonarburg", "url": "https://www.sfadb.com/Elisabeth_Vonarburg", "note": "PKD special citation, Tiptree short list" },
+        { "label": "The Canadian Encyclopedia, \"Élisabeth Vonarburg\"", "url": "https://thecanadianencyclopedia.ca/fr/article/elisabeth-vonarburg", "note": null },
+        { "label": "Labrecque, \"Élisabeth Vonarburg: reine de l'imaginaire\", Entre les lignes 3.3 (2007)", "url": "https://www.erudit.org/en/journals/el/2007-v3-n3-el1062951/10629ac.pdf", "note": "'dont le plus connu est sans doute Chroniques du Pays des Mères' (magazine, not counted)" }
+      ],
+      "notes": "Falls to one score of 2 (acclaim). Borderline: a Quebec reading magazine calls it her best-known book; a scholarly study saying the same would restore tradition standing 2."
+    },
+    {
+      "id": "les-guerriers-du-silence",
+      "evidence": {
+        "awards": [
+          { "award": "Grand Prix de l'Imaginaire", "category": "novel", "year": 1994, "result": "winner" },
+          { "award": "Prix Julia-Verlanger", "category": null, "year": 1994, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [{ "medium": "comic", "title": "Les Guerriers du silence", "year": null, "wide": false }],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "No qualifying source states its standing: Bordage has no SFE entry and is absent from the SFE France entry; the 'œuvre majeure du renouveau' phrase is unsourced on fr.wikipedia, and Manfrédo's remark that the cycle brought density to space opera describes a contribution, not standing." }],
+      "justification": "Grand Prix de l'Imaginaire 1994 (list A): acclaim 2; the Julia-Verlanger is minor. Over 50,000 copies, rare for French sf, but no translation found: reach 1. Bordage has no SFE entry and the SFE France entry omits him; Manfrédo's La science-fiction (2005) credits the cycle with adding psychological depth to space opera, without stating its standing.",
+      "sources": [
+        { "label": "BDFI, prix 1994", "url": "https://v2.bdfi.net/prix/annee/1994", "note": null },
+        { "label": "fr.wikipedia, Les Guerriers du silence", "url": "https://fr.wikipedia.org/wiki/Les_Guerriers_du_silence", "note": "pointer to Manfrédo (2005), sales figure, Le Figaro review" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Bordage" },
+        { "label": "Morais, \"Da lua a Paris\", Lettres Françaises, 2023", "url": "https://periodicos.fclar.unesp.br/lettres/article/download/17285/15685/64255", "note": "Bordage among the 'expoentes da nova geração dos anos 90', author-level" }
+      ],
+      "notes": "Falls to one score of 2 (acclaim). The common view that it was a key work of the 1990s revival rests on an unsourced Wikipedia lead."
+    },
+    {
+      "id": "paris-in-the-twentieth-century",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": { "source": "SFE, entry \"Verne, Jules\"", "quote": "caused a considerable stir on its eventual discovery in manuscript form and subsequent publication" },
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [],
+      "justification": "No award or list. A French bestseller on its 1994 publication, translated into English (Richard Howard, 1996), Brazilian Portuguese (Ática, 1995) and many other languages: reach 2. The SFE Verne entry says it 'caused a considerable stir' on discovery and publication and discusses its predictions at length; Morais's survey takes its title from it and reads it as a dystopia.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Verne, Jules\"", "url": "https://sf-encyclopedia.com/entry/verne_jules", "note": null },
+        { "label": "Morais, \"Da lua a Paris\", Lettres Françaises, 2023", "url": "https://periodicos.fclar.unesp.br/lettres/article/download/17285/15685/64255", "note": "pp. 282, 285" },
+        { "label": "Wikipedia, Paris in the Twentieth Century", "url": "https://en.wikipedia.org/wiki/Paris_in_the_Twentieth_Century", "note": "pointer: bestseller, translations" }
+      ],
+      "notes": "Tradition standing 2 reads 'caused a considerable stir' as a statement that the book was widely discussed; the SFE's 'remarkable on several counts' alone would not count."
+    },
+    {
+      "id": "les-racines-du-mal",
+      "evidence": {
+        "awards": [
+          { "award": "Grand Prix de l'Imaginaire", "category": "novel", "year": 1996, "result": "winner" },
+          { "award": "Prix Rosny aîné", "category": "novel", "year": 1996, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Dantec entry lists the novel only in its bibliography, with no comment; the SFE France entry does not name Dantec; no history or study stating its standing was found." }],
+      "justification": "Grand Prix de l'Imaginaire and Prix Rosny aîné in the same season (1996): one piece of evidence, acclaim 2. Only a Brazilian translation (Sulina, 2015), no English: reach 1. The SFE Dantec entry names it only in the bibliography, and the SFE France entry omits Dantec, so tradition standing falls to 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Dantec, Maurice G\"", "url": "https://sf-encyclopedia.com/entry/dantec_maurice_g", "note": null },
+        { "label": "fr.wikipedia, Les Racines du mal", "url": "https://fr.wikipedia.org/wiki/Les_Racines_du_mal", "note": "pointer: awards" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Dantec" }
+      ],
+      "notes": "Falls to one score of 2 (acclaim)."
+    },
+    {
+      "id": "atomised",
+      "evidence": {
+        "awards": [
+          { "award": "International Dublin Literary Award", "category": null, "year": 2002, "result": "winner" },
+          { "award": "Prix Novembre", "category": null, "year": 1998, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [
+          { "medium": "film", "title": "Elementarteilchen (Oskar Roehler)", "year": 2006, "wide": true },
+          { "medium": "stage", "title": "Les Particules élémentaires (Julien Gosselin)", "year": 2013, "wide": false }
+        ],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 2, "to": 1, "reason": "Neither the International Dublin Literary Award nor the Prix Novembre is in list A (the French prize there is the Goncourt, the translation prizes the International Booker and the Prix du Meilleur Livre Étranger); no canonical list names the novel." }],
+      "justification": "Its wins, the International Dublin Literary Award (2002) and the Prix Novembre (1998), are outside list A: acclaim 1. Widely translated and filmed by Oskar Roehler (2006): reach 2. The SFE Houellebecq entry classes it as sf and summarizes its cloned narrators without stating its standing; the SFE France entry omits Houellebecq: tradition standing 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Houellebecq, Michel\"", "url": "https://sf-encyclopedia.com/entry/houellebecq_michel", "note": null },
+        { "label": "Wikipedia, Atomised", "url": "https://en.wikipedia.org/wiki/Atomised", "note": "pointer: awards, adaptations" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Houellebecq" }
+      ],
+      "notes": "Falls to one score of 2 (reach). Decisive and debatable: the Dublin award is a major international prize but is not in list A; if it were counted as a principal literary prize, acclaim would be 2 and the work would stay."
+    },
+    {
+      "id": "le-gout-de-limmortalite",
+      "evidence": {
+        "awards": [
+          { "award": "Grand Prix de l'Imaginaire", "category": "francophone novel", "year": 2007, "result": "winner" },
+          { "award": "Prix Rosny aîné", "category": "novel", "year": 2006, "result": "winner" },
+          { "award": "Prix Bob-Morane", "category": null, "year": 2006, "result": "winner" },
+          { "award": "Prix du Lundi", "category": null, "year": 2006, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "Dufour has no SFE entry and is absent from the SFE France entry; fr.wikipedia cites only a Galaxies review and no history, and the Numerama cyberpunk list is press, not a history or study." }],
+      "justification": "Grand Prix de l'Imaginaire and Prix Rosny aîné for the same book, one award season: acclaim 2; Bob-Morane and Prix du Lundi are minor. No translation found: reach 1. Dufour has no SFE entry and the SFE France entry omits her; only press (a Galaxies review, Numerama's cyberpunk list) discusses it, so tradition standing falls to 1.",
+      "sources": [
+        { "label": "fr.wikipedia, Le Goût de l'immortalité", "url": "https://fr.wikipedia.org/wiki/Le_Go%C3%BBt_de_l%27immortalit%C3%A9", "note": "pointer: awards, Galaxies review" },
+        { "label": "fr.wikipedia, Grand prix de l'Imaginaire", "url": "https://fr.wikipedia.org/wiki/Grand_prix_de_l%27Imaginaire", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Dufour" }
+      ],
+      "notes": "Falls to one score of 2 (acclaim)."
+    },
+    {
+      "id": "the-possibility-of-an-island",
+      "evidence": {
+        "awards": [{ "award": "Prix Interallié", "category": null, "year": 2005, "result": "winner" }],
+        "lists": [],
+        "adaptations": [{ "medium": "film", "title": "La Possibilité d'une île (Michel Houellebecq)", "year": 2008, "wide": false }],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "acclaim", "from": 2, "to": 1, "reason": "The Prix Interallié is a French literary prize not in list A (the French prize there is the Goncourt), so its win counts 1; no canonical list names the novel." }],
+      "justification": "Its Prix Interallié (2005) is outside list A: acclaim 1. Translated into English (Gavin Bowd, 2006), German, Portuguese and others: reach 2; Houellebecq's own film (2008) had little release. The SFE says his work 'may be seen to climax' in this novel, a placing within his oeuvre, not in French sf; the SFE France entry omits him.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Houellebecq, Michel\"", "url": "https://sf-encyclopedia.com/entry/houellebecq_michel", "note": null },
+        { "label": "Wikipedia, The Possibility of an Island", "url": "https://en.wikipedia.org/wiki/The_Possibility_of_an_Island", "note": "pointer: award, translations, film" },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Houellebecq" }
+      ],
+      "notes": "Falls to one score of 2 (reach). National literary award not in list A: Prix Interallié (France)."
+    },
+    {
+      "id": "reves-de-gloire",
+      "evidence": {
+        "awards": [
+          { "award": "Grand Prix de l'Imaginaire", "category": "francophone novel", "year": 2012, "result": "winner" },
+          { "award": "Prix Rosny aîné", "category": "novel", "year": 2012, "result": "winner" },
+          { "award": "Prix européen Utopiales", "category": null, "year": 2011, "result": "winner" },
+          { "award": "Prix ActuSF de l'uchronie", "category": null, "year": 2011, "result": "winner" },
+          { "award": "Prix du Lundi", "category": null, "year": 2011, "result": "winner" }
+        ],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "Wagner has no SFE entry and is absent from the SFE France entry; no history or scholarly study discussing the novel was found, only reviews and catalogue pages." }],
+      "justification": "Grand Prix de l'Imaginaire and Prix Rosny aîné for one season (2012): acclaim 2; the Utopiales, ActuSF uchronia and Prix du Lundi awards are specialist or minor. No translation found: reach 1. No SFE entry, no mention in the SFE France entry and no scholarly study located, so tradition standing falls to 1.",
+      "sources": [
+        { "label": "fr.wikipedia, Rêves de gloire", "url": "https://fr.wikipedia.org/wiki/R%C3%AAves_de_gloire", "note": "pointer: awards" },
+        { "label": "Uchronia: The Alternate History List, Rêves de Gloire", "url": "https://www.uchronia.com/label/wagnrevesd.html", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"France\"", "url": "https://sf-encyclopedia.com/entry/france", "note": "does not name Wagner" }
+      ],
+      "notes": "Falls to one score of 2 (acclaim)."
+    },
+    {
+      "id": "les-furtifs",
+      "evidence": {
+        "awards": [{ "award": "Grand Prix de l'Imaginaire", "category": "francophone novel", "year": 2020, "result": "winner" }],
+        "lists": [],
+        "adaptations": [{ "medium": "music", "title": "Entrer dans la couleur (album and concerts with Yan Péchin)", "year": 2020, "wide": false }],
+        "translations": 1,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 0, "acclaim": 2, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "Damasio has no SFE entry and is absent from the SFE France entry; its standing rests on press (Lire's book of the year, first-month sales), and no history or scholarly study stating its standing was found." }],
+      "justification": "Grand Prix de l'Imaginaire 2020 (list A): acclaim 2. Over 65,000 copies in its first month and Lire's book of the year, but one translation (German, 2021) and only musical spin-offs: reach 1. No SFE entry, absent from the SFE France entry, no scholarly study located: tradition standing falls to 1.",
+      "sources": [
+        { "label": "BDFI, prix 2020", "url": "https://v2.bdfi.net/prix/annee/2020", "note": null },
+        { "label": "fr.wikipedia, Les Furtifs", "url": "https://fr.wikipedia.org/wiki/Les_Furtifs", "note": "pointer: sales, Lire, adaptations" },
+        { "label": "TU Dresden, reading of Die Flüchtigen (German translation)", "url": "https://tu-dresden.de/gsw/slk/romanistik/das-institut/einrichtungen/cff/rueckblicke/lesungen-1/lesung-die-fluechtigen-alain-damasio-milena-adam-im-gespraech", "note": null }
+      ],
+      "notes": "Falls to one score of 2 (acclaim). Recent work: standing statements may yet appear in scholarship."
+    },
+    {
+      "id": "the-speedy-journey",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": 1,
+        "traditionSource": { "source": "SFE, entry \"Kindermann, Eberhard Christian\"", "quote": "It has been argued that Kindermann's essayistic tale is the first example of Proto SF in the German language" },
+        "first": { "claim": "first proto-sf in the German language", "source": "SFE, entry \"Kindermann, Eberhard Christian\"", "contested": true }
+      },
+      "scores": { "influence": 0, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 2 },
+      "changes": [{ "dimension": "historicalRole", "from": 2, "to": 1, "reason": "The only named source, the SFE, hedges the first ('It has been argued that'); de.wikipedia's 'allgemein als erster Science-Fiction-Text in deutscher Sprache angesehen' is unsourced. A qualified first scores 1." }],
+      "justification": "Pre-award text. The SFE entry reports, hedged, that 'it has been argued' to be the first proto-sf in German: a standing claim for tradition standing 2, but a qualified first, so historical role falls to 1. The SFE Germany entry does not discuss it. Reprints 1784, 1961, 2006, 2010; English translation 2014 (Vesper Press).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Kindermann, Eberhard Christian\"", "url": "https://sf-encyclopedia.com/entry/kindermann_eberhard_christian", "note": null },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Germany\"", "url": "https://sf-encyclopedia.com/entry/germany", "note": "Kindermann only in the see-also list" },
+        { "label": "de.wikipedia, Eberhard Christian Kindermann", "url": "https://de.wikipedia.org/wiki/Eberhard_Christian_Kindermann", "note": "pointer: unsourced 'first German sf text' claim, editions" }
+      ],
+      "notes": "Falls to one score of 2 (tradition standing). A named German history stating the first without hedging would restore historical role 2."
+    },
+    {
+      "id": "die-macht-der-drei",
+      "evidence": {
+        "awards": [],
+        "lists": [],
+        "adaptations": [],
+        "translations": null,
+        "traditionSource": null,
+        "first": null
+      },
+      "scores": { "influence": 1, "acclaim": 1, "reach": 1, "historicalRole": 1, "representativeness": 2, "innovation": 1, "traditionStanding": 1 },
+      "changes": [{ "dimension": "traditionStanding", "from": 2, "to": 1, "reason": "The SFE Germany entry calls Dominik 'by far the most popular author of the Zukunftsroman' but names this book only as 'his first novel'; the SFE Dominik entry is a cross-reference; de.wikipedia's success claim is unsourced. No phrase states the novel's own standing." }],
+      "justification": "No award. The SFE Germany entry calls Dominik 'by far the most popular author of the Zukunftsroman' and names this only as 'his first novel'; Wolfgang Braun devoted a 1980 essay to its technology and ideology, but no source located states its standing. Reissued by Heyne (1997): reach 1. Tradition standing falls to 1.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Germany\"", "url": "https://sf-encyclopedia.com/entry/germany", "note": null },
+        { "label": "de.wikipedia, Die Macht der Drei", "url": "https://de.wikipedia.org/wiki/Die_Macht_der_Drei", "note": "pointer to Braun, 'Technik und Ideologie in Hans Dominiks Die Macht der Drei', in Ermert (ed.), 1980" },
+        { "label": "de.wikipedia, Hans Dominik", "url": "https://de.wikipedia.org/wiki/Hans_Dominik", "note": "success claim unfootnoted" }
+      ],
+      "notes": "Falls to one score of 2 (representativeness). Braun's 1980 essay, a scholarly study devoted to the novel, was not read; if it calls the book a landmark or typical of the Zukunftsroman, tradition standing would return to 2."
+    }
+  ]
+}

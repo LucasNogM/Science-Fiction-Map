@@ -1,0 +1,56 @@
+{
+  "id": "dune-messiah",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Serialized in five parts in Galaxy Science Fiction, issues dated July to November 1969, with illustrations by Jack Gaughan; published as a book by G. P. Putnam's Sons, New York, in October 1969.",
+  "firstEdition": { "publisher": "G. P. Putnam's Sons", "place": "New York", "year": 1969 },
+  "authors": [
+    { "id": "frank-herbert", "name": "Frank Herbert", "nameOriginal": null, "born": 1920, "died": 1986, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Twelve years into his reign, Paul Atreides, emperor and Fremen messiah Muad'Dib, presides over a jihad that has spread slaughter across the universe; his prescience shows every alternative to be worse, so he lets it run. The Bene Gesserit Reverend Mother Mohiam, the Guild Navigator Edric, who hides the plot from Paul's sight, the Tleilaxu Face Dancer Scytale and Paul's wife, Princess Irulan, conspire against him. Irulan secretly feeds his concubine Chani contraceptives to prevent an Atreides heir, and the Tleilaxu give Paul Hayt, a ghola grown from the dead Duncan Idaho and conditioned to kill him. Chani conceives after changing her diet, but the long poisoning endangers her. A Fremen plot is crushed, and an atomic stone burner blinds Paul, who goes on 'seeing' by living out his vision step by step. Chani dies giving birth to twins, Leto and Ghanima; the shock breaks Hayt's conditioning and restores Duncan's mind. When Scytale threatens the newborns, Paul, seeing through his son's eyes, kills him. Blind now in vision too, Paul walks alone into the desert as Fremen custom demands, leaving his sister Alia as regent; the conspirators are executed, but Irulan is spared to raise the children.",
+  "readings": "Herbert likened his first trilogy to a fugue: 'while Dune was a heroic melody, Dune Messiah was its inversion', and the novel undercuts Paul's triumph with setbacks and philosophical paradoxes, letting him escape deification only by leaving as a mortal man. Herbert's stated aim for the trilogy, quoted in the Wikipedia article on Dune, was a warning: 'The bottom line of the Dune trilogy is: beware of heroes'; elsewhere he said a leader's mistakes are 'amplified by the numbers who follow without question'. On this reading the novel is alarmed and tragic about messianic power rather than heroic. The SFE judges that the book 'elaborates the intrigue at the cost of other elements'; Spider Robinson noticed 'the holes in its logic' but admired its 'majestic rolling grandeur', and Brian Herbert wrote that it 'hadn't been favorably received by the critics'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Herbert, Frank\"", "url": "https://sf-encyclopedia.com/entry/herbert_frank" },
+    { "label": "Wikipedia, Dune Messiah", "url": "https://en.wikipedia.org/wiki/Dune_Messiah" },
+    { "label": "Wikipedia, Dune (novel), section on heroism", "url": "https://en.wikipedia.org/wiki/Dune_(novel)" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Dune_Messiah_(1969)_cover.jpg",
+    "edition": "Book club edition, 1969, jacket art by Jack Gaughan (the first edition is G. P. Putnam's Sons, New York, 1969)",
+    "isFirstEdition": false,
+    "notes": "Commons file tagged public domain in the US (PD-US-no_notice, PD-scan), uploader's own scan, described on its page as a 'Book Club cover'; the Wikipedia infobox captions it 'Reproduction of first edition cover'. The SFE credits the Putnam first edition's cover to Jack Gaughan, so the book club jacket probably reuses the first-edition art, but this is not confirmed. No image of the Putnam trade jacket was found on Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Dune (Frank Herbert, 1965)",
+      "corpusId": "dune",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "A sequel to Dune (1965)",
+      "source": { "label": "Wikipedia, Dune Messiah", "url": "https://en.wikipedia.org/wiki/Dune_Messiah", "note": "Lead section; the SFE lists it as the direct sequel to Dune in the Dune series." }
+    },
+    {
+      "work": "Dune (Frank Herbert, 1965)",
+      "corpusId": "dune",
+      "type": "subversion",
+      "direction": "earlier",
+      "quote": "while Dune was a heroic melody, Dune Messiah was its inversion",
+      "source": { "label": "Wikipedia, Dune Messiah", "url": "https://en.wikipedia.org/wiki/Dune_Messiah", "note": "Herbert's own description; he 'likened the initial trilogy of novels (Dune, Dune Messiah, and Children of Dune) to a fugue'." }
+    },
+    {
+      "work": "Children of Dune (Frank Herbert, 1976)",
+      "corpusId": "children-of-dune",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Parts of Dune Messiah (and its sequel Children of Dune) were written prior to the completion of Dune itself.",
+      "source": { "label": "Wikipedia, Dune Messiah", "url": "https://en.wikipedia.org/wiki/Dune_Messiah" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE (Galaxy, July-November 1969; Putnam, New York, 1969) and Wikipedia (Putnam, October 1969). Wikipedia says the serial ran from June to October 1969 with issues cover-dated July to November; the year is 1969 either way. sfadb lists no award or poll place for the book. A secondhand account (Tim O'Reilly's 1981 study of Herbert, not fetchable) says John W. Campbell rejected the serial for Analog because Paul had become an antihero; it is not used here. The 2003 miniseries and the film scheduled for 18 December 2026 are adaptations, not relations."
+}

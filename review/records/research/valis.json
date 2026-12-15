@@ -1,0 +1,66 @@
+{
+  "id": "valis",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a paperback original by Bantam Books, New York, in 1981, with cover art credited on Wikipedia's file page to John Berkey. Dick wrote it after Radio Free Albemuth (written 1976, published 1985), which the SFE calls 'a kind of draft' of it.",
+  "firstEdition": { "publisher": "Bantam Books", "place": "New York", "year": 1981 },
+  "authors": [
+    { "id": "philip-k-dick", "name": "Philip K. Dick", "nameOriginal": null, "born": 1928, "died": 1982, "country": "US", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Kurd Laßwitz Preis", "category": "Foreign Novel", "year": 1985, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" }, "note": "For the German translation." },
+    { "award": "Readercon Award", "category": "Reissue", "year": 1989, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Philip K. Dick", "url": "https://www.sfadb.com/Philip_K_Dick" }, "note": "A small-press award for a reissued edition of the novel; sfadb lists it under VALIS." }
+  ],
+  "synopsis": "The narrator, Phil, tells the story of his friend Horselover Fat, who is in fact his own split-off self. After failing to save his suicidal friend Gloria, Fat breaks down and, in March 1974, is struck by a beam of pink light that pours knowledge into him; he takes it for God, or for VALIS, a Vast Active Living Intelligence System, and fills a private exegesis with Gnostic theories, such as that the world is a Black Iron Prison. With Phil and their friends Kevin and David he forms the Rhipidon Society, and they see a science fiction film called Valis, about a satellite that brings down a Nixon-like president, whose imagery matches Fat's visions. They visit its makers, the rock musician Eric Lampton, his wife Linda and the composer Brent Mini, and meet two-year-old Sophia, whom they take for the Messiah and Holy Wisdom. She heals Phil's split, so that Fat vanishes, and tells them to worship humanity rather than gods. Days later she dies in an accident with Mini's laser. Fat reappears and sets off on a worldwide search for her next incarnation, while Phil waits at home before the television for a sign.",
+  "readings": "The SFE calls VALIS 'a fragile but deeply valiant self-analysis' and 'the finest book of Dick's last years': a 'longing search for the structure of meaning' in which 'a man who is mad and a man who is not' form 'a double portrait of the author himself', working through the religious experience of March 1974 that Dick analysed for years in his Exegesis and drawing on Julian Jaynes's idea of the bicameral mind. Wikipedia stresses its blend of Gnostic, Platonic and Buddhist thought and its Black Iron Prison, an 'all-pervasive system of social control'. Thomas M. Disch found its interest in how 'the line between Dick and Fat shifts and wavers'; Umberto Rossi concludes that 'the condition of the quester is one of doubt, not certainty'. The book holds faith and skepticism in tension, yearning for salvation while admitting it may be madness.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k", "note": "Bantam Books, New York, 1981; the VALIS trilogy; Radio Free Albemuth as a draft; critical judgement." },
+    { "label": "Wikipedia (en), \"VALIS\"", "url": "https://en.wikipedia.org/wiki/VALIS", "note": "Plot (including the rationalist explanation of the visions), themes, reviews (Costikyan, Langford, Disch, Rossi), influence on The Invisibles, the Machover opera." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:VALIS(1stEd).jpg",
+    "edition": "Bantam Books, New York, 1981, paperback original, cover art by John Berkey",
+    "isFirstEdition": true,
+    "notes": "Non-free file on English Wikipedia (fair use), described as the front cover of the first-edition paperback (Bantam Books, 1981) and captioned 'Cover of first edition (paperback)' in the infobox. The artist is not named in the description; the file is filed under 'Book covers by John Berkey'. No file on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "Radio Free Albemuth (Philip K. Dick, 1985)",
+      "corpusId": "radio-free-albemuth",
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "Since Radio Free Albemuth is essentially the first draft of VALIS",
+      "source": { "label": "Wikipedia (en), \"VALIS\"", "url": "https://en.wikipedia.org/wiki/VALIS", "note": "Radio Free Albemuth was written in 1976 and published only in 1985, after VALIS; 'earlier' refers to its writing. The SFE calls it 'a kind of draft' of VALIS. It is excluded from the corpus but listed in the index." }
+    },
+    {
+      "work": "The Divine Invasion (Philip K. Dick, 1981)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "VALIS is joined by The Divine Invasion and The Transmigration of Timothy Archer",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k", "note": "Wording as returned by the fetch tool, which may paraphrase. Wikipedia calls VALIS the first book of the unfinished VALIS trilogy, which The Divine Invasion continues; The Transmigration of Timothy Archer (1982) is only thematically linked." }
+    },
+    {
+      "work": "The Invisibles (Grant Morrison, 1994)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "later",
+      "quote": "Grant Morrison used VALIS as a source of inspiration for The Invisibles, in particular for the Barbelith sentient satellite.",
+      "source": { "label": "Wikipedia (en), \"VALIS\"", "url": "https://en.wikipedia.org/wiki/VALIS" }
+    },
+    {
+      "work": "The Origin of Consciousness in the Breakdown of the Bicameral Mind (Julian Jaynes, 1976)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "the notion of bicameralism",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Dick, Philip K\"", "url": "https://sf-encyclopedia.com/entry/dick_philip_k", "note": "Only this phrase was quoted by the fetch tool; the entry says VALIS draws on Dick's engagement with the notion of bicameralism in Jaynes's 1976 study, which also shaped the Exegesis. A non-fiction source." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (Bantam Books, New York, 1981) and Wikipedia (Bantam Books, 1981); neither gives the month. The Locus 1982 poll placed it 27th, outside the places recorded. Wikipedia notes that Robert Anton Wilson's Cosmic Trigger, released shortly before Dick began VALIS, explores similar ideas, without stating an influence, so it is not recorded. Tod Machover's opera VALIS (Centre Pompidou, 1987) is an adaptation. The SFE's body text dates the trilogy omnibus 1989 and its bibliography 1991; this does not affect the record. The closing image of Phil waiting before the television is from the novel's last chapter, not from the sources read; Wikipedia says only that Fat resumes his search and that Dick offers a rationalist explanation of the visions."
+}

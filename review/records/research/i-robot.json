@@ -1,0 +1,56 @@
+{
+  "id": "i-robot",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Gnome Press, New York, on 2 December 1950 (5,000 copies, jacket by Edd Cartier), gathering nine robot stories first printed in Super Science Stories and Astounding Science Fiction from 1940 to 1950, the earliest 'Robbie' (as 'Strange Playfellow', Super Science Stories, September 1940), within a new frame narrative. Asimov wanted the title Mind and Iron; the publisher chose I, Robot.",
+  "firstEdition": { "publisher": "Gnome Press", "place": "New York", "year": 1950 },
+  "authors": [
+    { "id": "isaac-asimov", "name": "Isaac Asimov", "nameOriginal": null, "born": 1920, "died": 1992, "country": "US", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A reporter interviews Susan Calvin, the retiring robopsychologist of U.S. Robots and Mechanical Men, and her memories frame nine stories that trace robots from curiosities to world managers. Robbie, a mute nursemaid robot taken from the girl who loves him because her mother distrusts machines, saves the child's life. The field engineers Powell and Donovan meet robots whose Three Laws produce strange behaviour: Speedy circles endlessly on Mercury, caught between an order and self-preservation; Cutie, on a space station, decides that humans cannot have made him and worships the station's energy converter, yet keeps its beam perfectly on target; a robot directing subsidiary units freezes under pressure. A mind-reading robot lies to spare people's feelings until Calvin drives it to collapse; a robot with a weakened First Law hides among identical models; a positronic Brain designs a hyperspace drive. The politician Stephen Byerley, suspected of being a robot, is elected, and by 2052, as World Co-ordinator, he finds that the Machines running the world economy have been making small 'errors' that harm an anti-Machine movement. Calvin concludes that the Machines now guide humanity's future for its own good, and that humans, who never truly controlled their fate, may at last have peace.",
+  "readings": "The SFE credits the stories gathered here with the Three Laws of Robotics, which 'put paid to the increasingly worn-out Pulp-magazine convention that the robot was an inimical metal Monster' and turned the robot's history into 'a series of conundrums to be solved', generating countless stories in which 'various loopholes might be probed and exploited'; it notes that the Laws are 'matters of jurisprudence rather than scientific principle'. Wikipedia reads the book as a fictional history of robotics concerned with humans, machines and ethics, whose Laws had 'large influence on later science fiction' and on thinking about the ethics of artificial intelligence. The last story ends in a debate: Byerley fears humanity has lost its say, while Calvin welcomes machine management as the end of scarcity and war; Stanisław Lem found that idea 'futurologically and empirically valuable'. The book's attitude to the robot is confident and favourable, with a lingering question about human autonomy.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Asimov, Isaac\"", "url": "https://sf-encyclopedia.com/entry/asimov_isaac" },
+    { "label": "Wikipedia, I, Robot", "url": "https://en.wikipedia.org/wiki/I,_Robot" },
+    { "label": "Wikipedia, The Evitable Conflict", "url": "https://en.wikipedia.org/wiki/The_Evitable_Conflict" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:I_robot.jpg",
+    "edition": "Gnome Press, New York, 1950 (dust jacket by Edd Cartier)",
+    "isFirstEdition": true,
+    "notes": "Non-free English Wikipedia file (fair use, 255 x 390 px), described as the 'Dust-jacket illustration by Ed Cartier' and captioned 'First edition cover' in the article infobox; source ISFDB. Not on Commons (searches for the Gnome Press jacket found nothing). License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "I, Robot (Eando Binder, 1939)",
+      "corpusId": null,
+      "type": "influence",
+      "direction": "earlier",
+      "quote": "'I, Robot' (1939) by Eando Binder, pseudonym of Earl and Otto Binder, which greatly influenced Asimov",
+      "source": { "label": "Wikipedia, I, Robot", "url": "https://en.wikipedia.org/wiki/I,_Robot", "note": "A clause; the article adds that Asimov 'objected when the publisher made the title the same as Binder's' and wrote 'Otto's story was there first'." }
+    },
+    {
+      "work": "I, Robot (Cory Doctorow, 2007)",
+      "corpusId": null,
+      "type": "response",
+      "direction": "later",
+      "quote": "Author Cory Doctorow wrote a story called 'I, Robot' as homage to and critique of Asimov",
+      "source": { "label": "Wikipedia, I, Robot", "url": "https://en.wikipedia.org/wiki/I,_Robot", "note": "Both homage and critique; dated by its collection Overclocked: Stories of the Future Present (2007), where the source places it; it may have appeared earlier online." }
+    },
+    {
+      "work": "I, Robot: To Protect (Mickey Zucker Reichert, 2011)",
+      "corpusId": null,
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The Asimov estate asked Mickey Zucker Reichert, best known for the Norse fantasy Renshai series, to write three prequels for I, Robot",
+      "source": { "label": "Wikipedia, I, Robot", "url": "https://en.wikipedia.org/wiki/I,_Robot", "note": "The opening words are reconstructed; the clause from 'asked Mickey Zucker Reichert' on is verbatim. Three authorized prequels, 2011-2016; the first is named here." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Publisher, place and year agree in the SFE (Gnome Press, New York, 1950) and Wikipedia (Gnome Press, 2 December 1950). No award for the book itself: the awards on sfadb belong to stories in it ('Robbie', Retro Hugo short story winner 2016; 'Runaround', Retro Hugo short story finalist 2018), and its NPR 2011 place (16th) is a reference list. The middle-story details of the synopsis (Speedy, Cutie, the Brain) follow the stories as generally known; the sources read summarize the frame and the last story only. Not recorded as leads: Harlan Ellison's screenplay (published 1994) and the 2004 film, adaptations rather than literary relations."
+}

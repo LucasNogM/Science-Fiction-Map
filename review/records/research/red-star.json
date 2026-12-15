@@ -1,0 +1,57 @@
+{
+  "id": "red-star",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book, Красная звезда (роман-утопия), in Saint Petersburg in 1908 by the fiction-publishing cooperative Tovarishchestvo khudozhestvennoi pechati, in plain paper wrappers. Reissued by the Petrograd Soviet in 1918, again in 1922, in a revised second edition in 1924 (reissued 1925) and with Engineer Menni as a supplement to Vokrug sveta in 1929; English translations by Leland Fetzer (1982) and Charles Rougle (Red Star: The First Bolshevik Utopia, 1984).",
+  "firstEdition": { "publisher": "Tovarishchestvo khudozhestvennoi pechati", "place": "Saint Petersburg", "year": 1908 },
+  "authors": [
+    { "id": "alexander-bogdanov", "name": "Alexander Bogdanov", "nameOriginal": "Александр Богданов", "born": 1873, "died": 1928, "country": "RU", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "During the 1905 revolution the Bolshevik mathematician Leonid is recruited by his comrade Menni, who proves to be a Martian, and travels in an antigravity 'etheroneph' to Mars to learn its ways and teach the Martians about Earth; on the voyage the old Letta dies sealing a breach in the hull. Mars is a classless communist society with identical housing, voluntary work allotted by need, equality of the sexes and fluid, non-exclusive love. Overwhelmed, Leonid falls ill and is nursed by the doctor Netti, who turns out to be a woman; they become lovers. He learns that the Martians, short of resources, are debating whether to colonize Venus or Earth, and that the engineer Sterni argues for exterminating humanity, while Netti and Menni win one more attempt on Venus. Breaking down, Leonid kills Sterni and is sent back to Earth, where he wakes in the psychiatric clinic of his comrade Werner, who treats Mars as delirium. He escapes and rejoins the revolution. In a closing letter Werner reports that the wounded Leonid was brought to his hospital after a revolutionary victory, that Netti took him away, and that the two have vanished, apparently to Mars.",
+  "readings": "The SFE describes a technocratic utopia of 'rational management', advanced technology and a 'blessed' absence of ambitious individualism, and suggests its 1918 reissue made it the 'first authentic example of Soviet sf'; the 1977 Soviet reprint cut its passages on free love. The Russian Wikipedia notes that Bogdanov wrote it to popularize his philosophy, presenting Martian inventions (atomic energy, computers, television) as forecasts for Earth, and that early readers took it as a sign of the revolution's revival (Georgy Gloveli). Daniel Gerould (Science Fiction Studies, 1987) calls Bogdanov less a novelist than a thinker using fiction to express ideas, and finds the 1984 edition's apparatus brings out his ambivalence toward utopia. The attitude is enthusiastic about collectivism and technology but troubled: the ideal society weighs genocide to survive, and the revolutionary who visits it breaks down.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Bogdanov, Alexander\"", "url": "https://sf-encyclopedia.com/entry/bogdanov_alexander" },
+    { "label": "Wikipedia (en), \"Red Star (novel)\"", "url": "https://en.wikipedia.org/wiki/Red_Star_(novel)", "note": "Detailed plot in four parts with ending, prequel, Robinson." },
+    { "label": "Wikipedia (ru), \"Красная звезда (роман)\"", "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)", "note": "First edition, ending (Werner's letter), Gloveli, Bogdanov's 1923 afterword on his 'foresights'." },
+    { "label": "Daniel Gerould, \"Alexander Bogdanov, Founder of Soviet Science Fiction\", Science Fiction Studies 42 (July 1987)", "url": "https://www.depauw.edu/sfs/reviews_pages/r42.htm", "note": "Review of the 1984 Indiana UP edition; the page returned HTTP 404 and was read only through search-result excerpts." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0.jpg",
+    "edition": "Tovarishchestvo khudozhestvennoi pechati, Saint Petersburg, 1908 (as captioned)",
+    "isFirstEdition": true,
+    "notes": "On Commons, public domain (PD-Art), 375 x 545 px, uploaded 2012 from an ex.ua link, in the category '1908 book covers'; the English Wikipedia captions it 'Cover of the 1908 edition'. The file names no publisher. The SFE describes the 1908 edition as a paperback with a nonpictorial cover and the Bogdanov Library calls it 'pretty boring', while the 1918 (Petrograd Soviet, with a slogan) and 1924 (big-eyed Martians) covers are illustrated: a reviewer should check that the image is the plain 1908 cover."
+  },
+  "relationLeads": [
+    {
+      "work": "Engineer Menni (Alexander Bogdanov, 1912)",
+      "corpusId": "engineer-menni",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Bogdanov followed the novel with a prequel in 1913, Engineer Menni, which detailed the creation of the communist society on Mars.",
+      "source": { "label": "Wikipedia (en), \"Red Star (novel)\", section \"Sequels\"", "url": "https://en.wikipedia.org/wiki/Red_Star_(novel)", "note": "The last words ('on Mars') are paraphrased in the fetched text. The SFE dates Engineer Menni 1912 (also recording 1913); the corpus has 1912. A prequel in story order, a continuation of the series in publication order." }
+    },
+    {
+      "work": "Red Mars (Kim Stanley Robinson, 1992)",
+      "corpusId": "red-mars",
+      "type": "homage",
+      "direction": "later",
+      "quote": "Red Star was influential on American writer Kim Stanley Robinson. His character Arkady Bogdanov, from his Mars Trilogy, is supposed to be a descendant of Alexander Bogdanov.",
+      "source": { "label": "Wikipedia (en), \"Red Star (novel)\", section \"Cultural influences\"", "url": "https://en.wikipedia.org/wiki/Red_Star_(novel)", "note": "The SFE says Robinson acknowledged Red Star's influence on Red Mars (1992) by naming a lead character Arkady Bogdanov. Influence or homage: the naming is a homage, the source also says 'influential'." }
+    },
+    {
+      "work": "A Martian Stranded on Earth (Alexander Bogdanov, 1924)",
+      "corpusId": "a-martian-stranded-on-earth",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "In 1924 Bogdanov published a poem entitled \"A Martian Stranded on Earth\" that was to be the outline for a third novel, but he died before completing it.",
+      "source": { "label": "Wikipedia (en), \"Red Star (novel)\", section \"Sequels\"", "url": "https://en.wikipedia.org/wiki/Red_Star_(novel)", "note": "The final clause is paraphrased in the fetched text. The corpus lists the poem as red-star #3." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, title and format agree in the SFE, the English and Russian Wikipedias and the Bogdanov Library (Saint Petersburg, 1908). The Russian Wikipedia gives the publisher as «Товарищество художников печати», the Bogdanov Library as «Товарищество Художественной печати»; the SFE glosses it as a cooperative of fiction publishing; the transliteration follows the latter. Real name Alexander Alexandrovich Malinovsky, born Sokółka (then Russian Empire, now Poland) 22 August 1873, died Moscow 7 April 1928 (SFE). The Russian Wikipedia's ending has the reunion after a revolutionary victory; the English article stresses Leonid's escape and Werner's letter; both agree that Leonid and Netti vanish together. Engineer Menni is called a prequel by the English Wikipedia and a sequel by Gerould and the SFE (it is set in Mars's past). Aelita appears only as a 'see also' in the English article, so no lead. The Russian Wikipedia's Commons file is the same as the English one. No awards."
+}

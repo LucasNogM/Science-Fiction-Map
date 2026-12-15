@@ -1,0 +1,106 @@
+{
+  "coder": "trial-01 a",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "the-states-and-empires-of-the-moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "good-society", "weight": 1 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "discovery-wonder", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1: kept in, though the Earthly Paradise, the daemon of Socrates and the devil who carries the host off are supernatural figures; they are treated ironically inside a cosmology the SFE calls non-supernatural, and the satire rides on a coherent voyage-and-world frame, so neither supernatural-frame nor satire seemed to apply. Space-travel mode: develops, since the Moon voyage existed before (Lucian, Kepler, Godwin); originates is arguable for the first rocket-propelled flight credited by the SFE and Clarke. Novum +1 rather than +2: enthusiasm for Copernican science and plural worlds, but delivered as comic history."
+    },
+    {
+      "id": "the-future-eve",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "robots-androids", "mode": "originates" }
+      ],
+      "questions": [
+        { "code": "love-desire", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1, "ambivalent": true },
+      "proposals": [],
+      "notes": "Boundary supernatural-frame confirmed: Hadaly is engineered by Edison but animated by Sowana's spirit, so psi-powers was not coded for Sowana. Mode originates (modern sense of 'android', per Stableford) though earlier automata exist; develops is the fallback. Ambivalent because the work deliberately offers the artificial ideal as truer than the real woman while mocking Edison's science and destroying Hadaly ('Fatum'). Gender-sexuality could be 3 given the misogyny readings; horizon could be -2 (Ewald's 'Adieu', Edison shivering under indifferent stars), both lowered by the conservative rule."
+    },
+    {
+      "id": "the-hands-of-orlac",
+      "gate1": "boundary",
+      "boundaryKind": "mystery",
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "Organ and limb transplants have no clear code: a graft from a corpse sits between artificial-life (organs kept alive artificially), biological-alteration (surgical transformation) and cyborgs-body-modification (prosthetics). Suggest naming transplants explicitly in the includes of one of them, probably biological-alteration, and excluding them from the others."
+      ],
+      "notes": "Boundary mystery confirmed: the graft is real but the blackmail-and-haunting plot, solved as a criminal hoax, dominates. Mode develops for the graft; originates is arguable for the motif of hands carrying the donor's nature, and subverts for the novel's debunking of it. Novum 0 between wary (the dread through most of the book) and reassuring (the hands prove clean). Society 0: Bould's reading of industrial-capitalist modernity is one critic's and not central to the plot."
+    },
+    {
+      "id": "the-bedbug",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "artificial-life", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": true },
+      "proposals": [
+        "Philistinism (meshchanstvo, petty-bourgeois taste and way of life) is the play's central target and has no exact code; media-consumerism was used as the nearest. Suggest adding philistinism and petty-bourgeois mores to the includes of media-consumerism, or a question code for everyday mores and conformity."
+      ],
+      "notes": "Gate 1: kept in; a satire boundary is arguable, but the resurrected-man-in-1979 frame is coherent and the future society is itself an object of the satire, not only a device. Artificial-life for the scientific resurrection of the frozen Prisypkin (codebook: reanimation). Ambivalent because the satire deliberately cuts both ways (SFE: both the overclean future and the alcoholic prole are undesirable; 1929 readings split between anti-philistine and 'anti-Soviet whiff'), so society and novum sit at 0 between +1 (a clean, rational future) and -1 (a sterile one that cages a man). Media-consumerism could be 3 if philistinism is taken as the second central question."
+    },
+    {
+      "id": "paginas-da-historia-do-brasil",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded from Ribeiro, Remate de Males 32.2 (2012), read in full (the research file had only its abstract): from December 1869 a Russian medium, Tsherepanoff, puts Pedro II to sleep and he wakes on 1 January 2000 in Guaicuí, capital of a 122-state republican confederation with no nobility and no racial distinctions, a president descended from Guarani and slaves, airships, a cholera vaccine and a Channel tunnel, while Petrópolis is a ruin where 'here comes the Emperor' frightens children; the serial has no plan and was left suspended in 1872. Boundary satire confirmed (Ribeiro: science and technique 'more decorative than essential'); the spiritist sleep would also fit supernatural-frame. Both nova conventional, following Mercier's sleeper-in-a-future-utopia form; society +1 rather than +2 because the republic is only sketched and most of the serial depicts the corrupt imperial present."
+    }
+  ]
+}

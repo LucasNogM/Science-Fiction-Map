@@ -1,0 +1,255 @@
+{
+  "batch": "sg-19",
+  "works": [
+    {
+      "id": "the-discovery-of-the-austral-continent-by-a-flying-man",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipédia (fr): La Découverte australe", "url": "https://fr.wikipedia.org/wiki/La_D%C3%A9couverte_australe", "note": "\"est un roman utopique publié par Restif de La Bretonne en 1781\"; category \"Littérature utopique\"" }
+        },
+        { "id": "extraordinary-voyage", "evidence": "inferred", "reason": "A young inventor's flying machine carries him and his descendants on voyages of discovery to the austral islands and Megapatagonia, told for their wonders and the philosophy they teach." }
+      ],
+      "doubt": "The voyage is an 18th-century imaginary voyage rather than a Verne-style scientific one; the isolated austral islands with their man-animal peoples could suggest a lost world, but they are not lost races."
+    },
+    {
+      "id": "the-coming-race",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Coming Race", "url": "https://en.wikipedia.org/wiki/The_Coming_Race", "note": "category \"Utopian novels\"; an early title \"The Coming Race or The New Utopia\"" }
+        },
+        {
+          "id": "lost-world",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Coming Race", "url": "https://en.wikipedia.org/wiki/The_Coming_Race", "note": "\"a science and subterranean fiction novel\"; categories \"Lost world novels\", \"Fiction about the Hollow Earth\"" }
+        }
+      ],
+      "doubt": "Wikipedia also files it under \"Dystopian novels\"; the narrator's verdict on the Vril-ya is ambivalent, so it is kept as an ambiguous utopia."
+    },
+    {
+      "id": "the-angel-of-the-revolution",
+      "subgenres": [
+        { "id": "extraordinary-voyage", "evidence": "inferred", "reason": "An edisonade: a poor young inventor's flying machine becomes the airship fleet that decides a world war." }
+      ],
+      "doubt": "It is chiefly a future-war tale (already coded by novum and movement), so the edisonade may be secondary; the final pax aeronautica has a utopian touch (Wikipedia compares it to the utopian visions of News from Nowhere) but is too brief for utopia."
+    },
+    {
+      "id": "le-meraviglie-del-duemila",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia (it): Le meraviglie del Duemila", "url": "https://it.wikipedia.org/wiki/Le_meraviglie_del_Duemila", "note": "category \"Romanzi distopici\"; the article reports critic Felice Pozzo's reading of it as an \"anti-utopia\"" }
+        }
+      ],
+      "doubt": "The year 2000 is shown mostly as a marvel of progress whose frantic pace drives the sleepers mad; the verdict is ambivalent, and the tour of future wonders (flying machines, undersea cities, the North Pole) has a touch of the extraordinary voyage."
+    },
+    {
+      "id": "the-moon-pool",
+      "subgenres": [
+        {
+          "id": "lost-world",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Moon Pool", "url": "https://en.wikipedia.org/wiki/The_Moon_Pool", "note": "\"Although Merritt did not invent the 'lost world' novel … this work extended the tradition\"; infobox genre \"Lost World\"; category \"Lost world novels\"" }
+        }
+      ]
+    },
+    {
+      "id": "the-bedbug",
+      "subgenres": [
+        {
+          "id": "utopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Bedbug", "url": "https://en.wikipedia.org/wiki/The_Bedbug", "note": "\"He is revived in the supposedly utopian world of 1979\"; plot: \"an ideal communist world, almost a utopia\"" }
+        }
+      ],
+      "doubt": "The play is above all a satire of NEP philistinism, and its sterile communist future is ironic; kept as an ambiguous utopia, not a dystopia (no source names it so)."
+    },
+    { "id": "the-shadow-out-of-time", "subgenres": [] },
+    { "id": "donovans-brain", "subgenres": [] },
+    {
+      "id": "the-martian-chronicles",
+      "subgenres": [
+        { "id": "planetary-romance", "evidence": "inferred", "reason": "Linked stories set on one world, Mars, whose old telepathic people, canals and landscapes shape every episode of the colonization." },
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Martian Chronicles", "url": "https://en.wikipedia.org/wiki/The_Martian_Chronicles", "note": "infobox genre \"post-apocalyptic fiction\"; category \"American post-apocalyptic novels\"; lead: \"a troubled Earth that is eventually devastated by nuclear war\"" }
+        }
+      ],
+      "doubt": "Wikipedia also files it under \"Space Western novels\" (space opera), but the single world that shapes the plot makes it a planetary romance; it is also filed under \"Dystopian novels\", which fits only the story \"Usher II\"."
+    },
+    {
+      "id": "from-the-earth-to-mars",
+      "subgenres": [
+        {
+          "id": "extraordinary-voyage",
+          "evidence": "named",
+          "source": { "label": "The Encyclopedia of Science Fiction: Zheng Wenguang", "url": "https://sf-encyclopedia.com/entry/zheng_wenguang", "note": "seen only in WebSearch results (page not opened): the entry classes the 1954 story as an \"Edisonade\" whose adventure doubles as a vehicle for lessons" }
+        }
+      ],
+      "doubt": "The SFE wording was seen only as a search summary, not the page text; the story (children taking a spaceship to Mars and back, with didactic scenes of weightlessness and the asteroid belt) is post-1914, but its Verne-style didactic voyage fits the definition."
+    },
+    {
+      "id": "the-big-time",
+      "subgenres": [],
+      "doubt": "Military SF was considered: the characters are soldiers on leave from the Change War, but the novel is a closed-room drama of time paradox at a recuperation station rather than a work centred on armed forces; no source calls it military SF."
+    },
+    {
+      "id": "a-rose-for-ecclesiastes",
+      "subgenres": [
+        { "id": "planetary-romance", "evidence": "inferred", "reason": "Set on an old Mars of the last Martians, whose dying race, temple and religion shape the Earth linguist's story; Wikipedia quotes R. D. Mullen calling it \"perhaps the best story ever on Mars as a dying world\"." }
+      ]
+    },
+    { "id": "the-spider", "subgenres": [] },
+    {
+      "id": "nova",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Nova (novel)", "url": "https://en.wikipedia.org/wiki/Nova_(novel)", "note": "\"Nominally space opera, it explores the politics and culture of a future where cyborg technology is universal\"; category \"Space opera novels\"" }
+        }
+      ],
+      "doubt": "Wikipedia calls it \"one of the major forerunners of the cyberpunk movement\", but a forerunner is not cyberpunk; left out."
+    },
+    {
+      "id": "the-lathe-of-heaven",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Lathe of Heaven", "url": "https://en.wikipedia.org/wiki/The_Lathe_of_Heaven", "note": "category \"Dystopian novels\"; \"the dystopic worlds she describes in Lathe\"" }
+        }
+      ],
+      "doubt": "Wikipedia also files it under \"American post-apocalyptic novels\" (an original nuclear war, a dreamed plague that kills billions), but each altered world is a functioning society, not one living through collapse; apocalyptic left out."
+    },
+    { "id": "the-women-men-dont-see", "subgenres": [] },
+    {
+      "id": "gateway",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Gateway (novel)", "url": "https://en.wikipedia.org/wiki/Gateway_(novel)", "note": "category \"Space opera novels\"" }
+        }
+      ],
+      "doubt": "Its tone is psychological rather than romantic, though the gamble of Heechee voyages to unknown stars is interstellar adventure; hard SF (black holes, time dilation) was considered but no source found calls it so."
+    },
+    {
+      "id": "on-wings-of-song",
+      "subgenres": [
+        { "id": "dystopia", "evidence": "inferred", "reason": "Wikipedia calls it \"a bitter satire that depicts a near-future America falling into worsening economic and social crisis\", where fundamentalist farm states jail a boy for an out-of-state newspaper: a functioning oppressive order offered as a warning." }
+      ]
+    },
+    {
+      "id": "foundations-edge",
+      "subgenres": [
+        { "id": "space-opera", "evidence": "inferred", "reason": "Galaxy-wide intrigue among the Foundations and a ship's voyage between the stars in search of legendary Earth, on the scale of a former Galactic Empire." }
+      ]
+    },
+    {
+      "id": "blood-music",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Blood Music (novel)", "url": "https://en.wikipedia.org/wiki/Blood_Music_(novel)", "note": "category \"Apocalyptic novels\"" }
+        },
+        {
+          "id": "cyberpunk",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Blood Music (novel)", "url": "https://en.wikipedia.org/wiki/Blood_Music_(novel)", "note": "category \"American biopunk novels\"" }
+        }
+      ],
+      "doubt": "Hard SF is plausible (Greg Bear, an Analog novelette grown from cell biology), but the late turn to observer-shaped reality strains rigour and no opened source calls it hard SF; left out."
+    },
+    {
+      "id": "the-jaguar-hunter",
+      "subgenres": [],
+      "doubt": "Two stories (\"Salvador\", \"R & R\") depict a near-future American war in Central America and could be military SF, but the collection as a whole is not centred on armed forces."
+    },
+    {
+      "id": "take-back-plenty",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Take Back Plenty", "url": "https://en.wikipedia.org/wiki/Take_Back_Plenty", "note": "Michael Moorcock quoted: \"intelligent, literate space opera\"" }
+        }
+      ]
+    },
+    {
+      "id": "la-primera-calle-de-la-soledad",
+      "subgenres": [
+        {
+          "id": "cyberpunk",
+          "evidence": "named",
+          "source": { "label": "Wikipedia (es): La primera calle de la soledad", "url": "https://es.wikipedia.org/wiki/La_primera_calle_de_la_soledad", "note": "\"Se conoce a esta obra como la que inauguró el género del cyberpunk en México\"; category \"Novelas ciberpunk\"" }
+        }
+      ],
+      "doubt": "The plot involves a war between \"post-apocalyptic religious sects\", but the article does not show a collapsed civilisation; apocalyptic left out."
+    },
+    {
+      "id": "the-calcutta-chromosome",
+      "subgenres": [],
+      "doubt": "Wikipedia calls it \"a medical thriller\", but it is a literary counter-science mystery, not a thriller built around a technology to contain or win; technothriller left out."
+    },
+    {
+      "id": "the-telling",
+      "subgenres": [
+        { "id": "dystopia", "evidence": "inferred", "reason": "On Aka a repressive corporate state outlaws the old customs and books and imposes uniformity in the name of progress, modelled on China's Cultural Revolution." }
+      ],
+      "doubt": "The novel is a quiet anthropological study whose verdict leans to understanding rather than warning; planetary romance (one world whose culture shapes the plot) was considered and left out."
+    },
+    {
+      "id": "river-of-gods",
+      "subgenres": [
+        {
+          "id": "cyberpunk",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: River of Gods", "url": "https://en.wikipedia.org/wiki/River_of_Gods", "note": "category \"Postcyberpunk novels\"" }
+        }
+      ]
+    },
+    {
+      "id": "utopia-towfik",
+      "subgenres": [
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Utopia (Tawfik novel)", "url": "https://en.wikipedia.org/wiki/Utopia_(Tawfik_novel)", "note": "category \"Dystopian novels\"; reference title \"Egyptian dystopias in translation\"" }
+        }
+      ]
+    },
+    {
+      "id": "the-emissary",
+      "subgenres": [
+        {
+          "id": "apocalyptic",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Emissary (novel)", "url": "https://en.wikipedia.org/wiki/The_Emissary_(novel)", "note": "category \"Japanese post-apocalyptic novels\"" }
+        },
+        {
+          "id": "dystopia",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: The Emissary (novel)", "url": "https://en.wikipedia.org/wiki/The_Emissary_(novel)", "note": "Kirkus Reviews quoted: \"a dystopian Japan reckoning with its own identity\"" }
+        }
+      ],
+      "doubt": "The Guardian review, as described in the article, says \"It is no dystopian novel, as satirical as it is tragic\"; kept both because a privatized, sealed-off, self-policing order functions on the ruins of the calamity."
+    },
+    {
+      "id": "network-effect",
+      "subgenres": [
+        {
+          "id": "space-opera",
+          "evidence": "named",
+          "source": { "label": "Wikipedia: Network Effect (novel)", "url": "https://en.wikipedia.org/wiki/Network_Effect_(novel)", "note": "Locus review quoted: \"a perfectly paced space opera adventure novel\"" }
+        }
+      ]
+    }
+  ]
+}

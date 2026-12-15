@@ -1,0 +1,358 @@
+{
+  "coder": "ctl-02",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "not this august|kornbluth",
+      "title": "Not This August",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "future-war", "mode": "conventional" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Not This August\"", "url": "https://en.wikipedia.org/wiki/Not_This_August" }
+      ],
+      "notes": "Horizon 0 rather than +1: the uprising wins, but the novel ends on the orbital-weapon ultimatum and the hero's dread of mutual destruction."
+    },
+    {
+      "key": "plague of demons|laumer",
+      "title": "A Plague of Demons",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Laumer, Keith\"", "url": "https://sf-encyclopedia.com/entry/laumer_keith" }
+      ],
+      "notes": "Novum -1 rather than -2: the alien harvest of human brains is a threat, but the hero's own enhancement and war-machine body become his means of revolt; no Wikipedia article found."
+    },
+    {
+      "key": "tower of glass|silverberg",
+      "title": "Tower of Glass",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "artifacts-megastructures", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "personhood", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Tower of Glass\"", "url": "https://en.wikipedia.org/wiki/Tower_of_Glass" }
+      ],
+      "notes": "Religion-faith 2 rather than 3: the androids' creed is the engine of the plot, but the novel's question is whether they count as persons."
+    },
+    {
+      "key": "heritage of hastur|bradley",
+      "title": "The Heritage of Hastur",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Heritage of Hastur\"", "url": "https://en.wikipedia.org/wiki/The_Heritage_of_Hastur" }
+      ],
+      "notes": "Boundary science-fantasy: a Darkover novel where psi matrices such as Sharra work like sorcery inside a frame of a planet in contact with the Terran Empire."
+    },
+    {
+      "key": "beyond the blue event horizon|pohl",
+      "title": "Beyond the Blue Event Horizon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Beyond the Blue Event Horizon\"", "url": "https://en.wikipedia.org/wiki/Beyond_the_Blue_Event_Horizon" }
+      ],
+      "notes": "Novum 0: Heechee technology brings wealth but also the dream-fever plague and Robin's dread of the Heechee's power."
+    },
+    {
+      "key": "footfall|niven",
+      "title": "Footfall",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "conventional" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Footfall\"", "url": "https://en.wikipedia.org/wiki/Footfall" }
+      ],
+      "notes": "Future-war develops for the Orion-drive warship Michael; humanity wins after the asteroid strike devastates India, hence +1."
+    },
+    {
+      "key": "redshift rendezvous|stith",
+      "title": "Redshift Rendezvous",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Stith, John E\"", "url": "https://sf-encyclopedia.com/entry/stith_john_e" },
+        { "label": "Worlds Without End, review of \"Redshift Rendezvous\"", "url": "https://worldswithoutend.com/novel_review.asp?ID=10873" },
+        { "label": "John E. Stith, reviews page", "url": "https://neverend.com/reviews" }
+      ],
+      "notes": "Not a mystery boundary case (SFE puts the appeal in the slow-light thought experiment); no page read gives the ending, only a search snippet saying the officer beats the antagonists with light-speed effects, so horizon stays 0."
+    },
+    {
+      "key": "expiration date|powers",
+      "title": "Expiration Date",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: ghosts and mythic magic in contemporary Los Angeles",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Powers, Tim\"", "url": "https://sf-encyclopedia.com/entry/powers_tim" }
+      ],
+      "notes": "SFE calls Powers fundamentally a fantasy writer and finds only a minimal sf element in the Fault Lines sequence, whose ghosts are supernatural."
+    },
+    {
+      "key": "mockingbird|stewart",
+      "title": "Mockingbird",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: spirit possession by the Riders in contemporary Houston",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Sean Stewart\"", "url": "https://en.wikipedia.org/wiki/Sean_Stewart" }
+      ],
+      "notes": "No article on the novel and SFE refused connections; the premise (six spirits that ride the heroine after her mother's death) was confirmed by a search summary, and the novel was a World Fantasy Award finalist."
+    },
+    {
+      "key": "humans|sawyer",
+      "title": "Humans",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Humans (novel)\" (covers the Neanderthal Parallax trilogy)", "url": "https://en.wikipedia.org/wiki/Humans_(novel)" },
+        { "label": "Steven H Silver, review of \"Humans\"", "url": "https://stevenhsilver.com/humans.html" }
+      ],
+      "notes": "Horizon 0: the novel ends by revealing Ponter's crime and opening fresh trials for him and Mary in the next volume; society +1 for a Neanderthal world better than ours at the cost of surveillance and eugenic punishment."
+    },
+    {
+      "key": "to crush the moon|mccarthy",
+      "title": "To Crush the Moon",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"To Crush the Moon\" (Queendom of Sol series article)", "url": "https://en.wikipedia.org/wiki/To_Crush_the_Moon" },
+        { "label": "SFE, entry \"McCarthy, Wil\"", "url": "https://sf-encyclopedia.com/entry/mccarthy_wil" }
+      ],
+      "notes": "Both pages describe the series, of which this is the last volume; novum 0 because SFE finds the invention exuberant yet shows entropy and economics exacting a price, and horizon +1 because the inner planets end burned out but an evolved humanity carries hope."
+    },
+    {
+      "key": "hundred thousand kingdoms|jemisin",
+      "title": "The Hundred Thousand Kingdoms",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with enslaved gods and magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Hundred Thousand Kingdoms\"", "url": "https://en.wikipedia.org/wiki/The_Hundred_Thousand_Kingdoms" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "stranger in olondria|samatar",
+      "title": "A Stranger in Olondria",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with a haunting ghost",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Stranger in Olondria\"", "url": "https://en.wikipedia.org/wiki/A_Stranger_in_Olondria" }
+      ],
+      "notes": ""
+    },
+    {
+      "key": "raven stratagem|lee",
+      "title": "Raven Stratagem",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Raven Stratagem\" (Machineries of Empire series article)", "url": "https://en.wikipedia.org/wiki/Raven_Stratagem" }
+      ],
+      "notes": "Boundary science-fantasy as in the corpus record for Ninefox Gambit (calendrical exotic technology works like collective ritual); horizon +1 because Cheris destroys Kel Command and reboots the calendar after the Mwennin massacre."
+    },
+    {
+      "key": "machinehood|divya",
+      "title": "Machinehood",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "labor-automation", "weight": 3 },
+        { "code": "personhood", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Machinehood\"", "url": "https://en.wikipedia.org/wiki/Machinehood" },
+        { "label": "SFE, entry \"Divya, S B\"", "url": "https://sf-encyclopedia.com/entry/divya_s_b" },
+        { "label": "Ancillary Review of Books, \"Dehumanized Labor\"", "url": "https://ancillaryreviewofbooks.org/2021/05/26/dehumanized-labor-review-of-machinehood-by-s-b-divvya/" }
+      ],
+      "notes": "Horizon 0: none of the three pages gives the ending (one reviewer only says it draws humans and robots into deeper exploitation); novum 0 because pills, bots and surveillance are presented as an accepted backdrop."
+    },
+    {
+      "key": "someone you can build a nest in|wiswell",
+      "title": "Someone You Can Build a Nest In",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: shapeshifting monster in a pre-modern secondary world",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Someone You Can Build a Nest In\"", "url": "https://en.wikipedia.org/wiki/Someone_You_Can_Build_a_Nest_In" }
+      ],
+      "notes": "The monster's biology (egg sacs, asexual reproduction) is described in natural terms, but within a fantasy-horror premise with no speculative frame."
+    }
+  ]
+}

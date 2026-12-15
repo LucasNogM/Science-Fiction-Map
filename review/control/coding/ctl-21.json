@@ -1,0 +1,353 @@
+{
+  "coder": "ctl-21",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "key": "planet buyer|smith",
+      "title": "The Planet Buyer",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "longevity-immortality", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "embodiment", "weight": 1 },
+        { "code": "inequality-class", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Norstrilia\"", "url": "https://en.wikipedia.org/wiki/Norstrilia" },
+        { "label": "Worlds Without End, review of \"The Planet Buyer\"", "url": "https://worldswithoutend.com/novel_review.asp?ID=7044" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); first half of Norstrilia: the stroon-rich, austere Norstrilia that culls its unfit young is shown with ambivalence (society 0 rather than -1); Rod survives, buys Earth and the whole novel returns him home, read as hopeful at a cost."
+    },
+    {
+      "key": "jagged orbit|brunner",
+      "title": "The Jagged Orbit",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "media-consumerism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Jagged Orbit\"", "url": "https://en.wikipedia.org/wiki/The_Jagged_Orbit" },
+        { "label": "SFE, entry \"Brunner, John\"", "url": "https://sf-encyclopedia.com/entry/brunner_john" }
+      ],
+      "notes": "Dystopia of a 2014 America split by racial strife, armed by a mafia-like arms cartel and policed by a psychiatric establishment; novum -1 rather than -2 by the conservative rule; neither page nor two searches gave the ending, so horizon kept at 0."
+    },
+    {
+      "key": "autumn angels|cover",
+      "title": "Autumn Angels",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "exclusion": null,
+      "novum": [
+        { "code": "deep-time", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Arthur Byron Cover\"", "url": "https://en.wikipedia.org/wiki/Arthur_Byron_Cover" },
+        { "label": "Publishers Weekly, review of \"Autumn Angels\"", "url": "https://www.publishersweekly.com/9781500695200" }
+      ],
+      "notes": "SFE refused connections (HTTP 429) and the work has no Wikipedia article; a comic far-future parable of near-divine men who play at literary and pop figures, read as science fantasy satirizing classic SF; the ending was not found, so horizon kept at 0."
+    },
+    {
+      "key": "faded sun|cherryh",
+      "title": "The Faded Sun: Kesrith",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "displacement-exile", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Faded Sun: Kesrith\"", "url": "https://en.wikipedia.org/wiki/The_Faded_Sun:_Kesrith" },
+        { "label": "Search excerpts of reviews (fantasyliterature.com, James Nicoll) for the ending", "url": "https://fantasyliterature.com/?p=94464" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); the regul betray their mri mercenaries and destroy their base, leaving only Niun and Melein, who escape with the human Duncan and the sacred relic: bleak, with a faint possibility."
+    },
+    {
+      "key": "emergence|palmer",
+      "title": "Emergence",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "conventional" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Emergence (Palmer novel)\"", "url": "https://en.wikipedia.org/wiki/Emergence_(Palmer_novel)" }
+      ],
+      "notes": "SFE refused connections earlier (HTTP 429); a girl of the hidden successor species Homo post hominem survives a near-extinction attack, gathers a found family and defuses an orbital doomsday bomb, then is rescued: hopeful at the cost of most of humanity."
+    },
+    {
+      "key": "ivory|resnick",
+      "title": "Ivory",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Ivory: A Legend of Past and Future\"", "url": "https://en.wikipedia.org/wiki/Ivory:_A_Legend_of_Past_and_Future" },
+        { "label": "Bryan Thomas Schmidt, \"Review: Ivory by Mike Resnick\"", "url": "https://bryanthomasschmidt.net/review-ivory-by-mike-resnick/" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); a far-future researcher traces the Kilimanjaro tusks through vignettes of their owners for the last Maasai; the review says the ending leaves its questions of tradition and faith open, so horizon 0."
+    },
+    {
+      "key": "night in the lonesome october|zelazny",
+      "title": "A Night in the Lonesome October",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: occult ritual game to open or close the way for the Great Old Ones",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"A Night in the Lonesome October\"", "url": "https://en.wikipedia.org/wiki/A_Night_in_the_Lonesome_October" }
+      ],
+      "notes": "Gothic pastiche whose cast includes Victor Frankenstein, but the premise runs on occult ritual with no science-fictional frame."
+    },
+    {
+      "key": "last hawk|asaro",
+      "title": "The Last Hawk",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"The Last Hawk\"", "url": "https://en.wikipedia.org/wiki/The_Last_Hawk" }
+      ],
+      "notes": "SFE refused connections (HTTP 429); Coba's matriarchy, which replaced war with the game Quis but keeps Kelric as a traded captive, is ambivalent (society 0 rather than -1); he escapes amid open fighting, leaving wives and children, read as open."
+    },
+    {
+      "key": "kiln people|brin",
+      "title": "Kiln People",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "mind-uploading", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "mortality", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Kiln People\"", "url": "https://en.wikipedia.org/wiki/Kiln_People" }
+      ],
+      "notes": "Detective plot inside an SF premise that dominates (in, not mystery boundary): day-long clay copies that carry their owner's memories remake work and society; the plot to become a god is foiled, Albert ascends and his independent copy inherits his body and life, read as hopeful at a cost."
+    },
+    {
+      "key": "farthing|walton",
+      "title": "Farthing",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "race-racism", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "inequality-class", "weight": 1 },
+        { "code": "nation-nationalism", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Farthing (novel)\"", "url": "https://en.wikipedia.org/wiki/Farthing_(novel)" }
+      ],
+      "notes": "Country-house mystery in a Britain that made peace with Nazi Germany; coded in rather than mystery boundary because the slide into authoritarianism is the point; the murder is used to seize power, the inquiry is buried and the Kahns flee, so bleak with a faint possibility."
+    },
+    {
+      "key": "love we share without knowing|barzak",
+      "title": "The Love We Share Without Knowing",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: linked stories of contemporary Japan with supernatural elements",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "SFE, entry \"Barzak, Christopher\"", "url": "https://sf-encyclopedia.com/entry/barzak_christopher" },
+        { "label": "Wikipedia, \"Christopher Barzak\"", "url": "https://en.wikipedia.org/wiki/Christopher_Barzak" }
+      ],
+      "notes": "Neither page summarizes the novel (no Wikipedia article); SFE says his novels from 2007 'tend to be gay-themed supernatural Fantasy or Horror' and gives sf interest only to a later book, so out on that basis."
+    },
+    {
+      "key": "fire with fire|gannon",
+      "title": "Fire with Fire",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "interstellar-civilization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Baen Books, \"Fire with Fire\" (publisher's description)", "url": "https://www.baen.com/fire-with-fire.html" },
+        { "label": "Worlds Without End, review of \"Fire with Fire\"", "url": "https://worldswithoutend.com/novel_review.asp?ID=14752" }
+      ],
+      "notes": "SFE refused connections (HTTP 429) and there is no Wikipedia article; an intelligence analyst woken after twelve years finds a once-sentient species' lost civilization and Earth drawn into an interstellar power struggle; the ending was not found, so horizon kept at 0."
+    },
+    {
+      "key": "too like the lightning|palmer",
+      "title": "Too Like the Lightning",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "good-society", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 0, "horizon": 0 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Too Like the Lightning\"", "url": "https://en.wikipedia.org/wiki/Too_Like_the_Lightning" },
+        { "label": "Strange Horizons, column \"Scores\" on \"Too Like the Lightning\"", "url": "https://strangehorizons.com/non-fiction/columns/scores-3/" }
+      ],
+      "notes": "Corpus screening already found it in; a near-utopian 25th century of chosen Hives told by an unreliable convict-historian; Bridger's miracles could read as science fantasy; the first half stops abruptly with the peace 'about to explode', so horizon 0 (open) rather than -1 by the conservative rule."
+    },
+    {
+      "key": "black sun|roanhorse",
+      "title": "Black Sun",
+      "gate1": "out",
+      "boundaryKind": null,
+      "exclusion": "fantasy: secondary world with gods and magic",
+      "novum": null,
+      "questions": null,
+      "stance": null,
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Black Sun (Roanhorse novel)\"", "url": "https://en.wikipedia.org/wiki/Black_Sun_(Roanhorse_novel)" }
+      ],
+      "notes": "Epic fantasy on the Meridian, inspired by pre-Columbian cultures; no science-fictional frame."
+    },
+    {
+      "key": "alien clay|tchaikovsky",
+      "title": "Alien Clay",
+      "gate1": "in",
+      "boundaryKind": null,
+      "exclusion": null,
+      "novum": [
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 1, "horizon": 1 },
+      "proposals": [],
+      "sources": [
+        { "label": "Wikipedia, \"Alien Clay\"", "url": "https://en.wikipedia.org/wiki/Alien_Clay" }
+      ],
+      "notes": "A biologist exiled by a fascist Earth to a penal colony finds an ecology of merging macro-species that awakens to sentience and destroys the regime's base; the survivors plan to carry it to Earth, hopeful at the cost of crushed revolts; novum +1 rather than +2 by the conservative rule."
+    }
+  ]
+}

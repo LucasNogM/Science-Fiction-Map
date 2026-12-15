@@ -1,0 +1,59 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "gullivers-travels",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        {
+          "code": "alternative-society",
+          "mode": "satirizes"
+        },
+        {
+          "code": "longevity-immortality",
+          "mode": "subverts"
+        },
+        {
+          "code": "unexplored-earth",
+          "mode": "satirizes"
+        }
+      ],
+      "questions": [
+        {
+          "code": "personhood",
+          "weight": 3
+        },
+        {
+          "code": "state-power",
+          "weight": 2
+        },
+        {
+          "code": "good-society",
+          "weight": 2
+        },
+        {
+          "code": "technology-progress",
+          "weight": 2
+        },
+        {
+          "code": "war-violence",
+          "weight": 1
+        },
+        {
+          "code": "mortality",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -1,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept longevity-immortality (A, B); kept extraordinary-invention (A, C); kept unexplored-earth (B, C); dropped extraordinary-invention (over the limit of 3)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "egalias-daughters",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a novel, Egalias døtre, by Pax Forlag, Oslo, in 1977. The English translation by Louis McKay appeared in 1985 as The Daughters of Egalia (Journeyman Press, London) and as Egalia's Daughters: A Satire of the Sexes (Seal Press, Seattle).",
+  "firstEdition": { "publisher": "Pax Forlag", "place": "Oslo", "year": 1977 },
+  "authors": [
+    { "id": "gerd-brantenberg", "name": "Gerd Brantenberg", "nameOriginal": null, "born": 1941, "died": null, "country": "NO", "gender": "woman" }
+  ],
+  "awards": [],
+  "synopsis": "In Egalia the 'wim' hold power and property and work as directors, politicians and 'seawim', while the 'menwim' keep house, take their wives' names, dress to please them and wear a 'peho', a penis-holder that parodies the bra; even the language is built on the female form. Sixteen-year-old Petronius, son of the director Ruth Bram and her househusband Christopher, dreams of going to sea. He suffers the humiliations of a boy's coming of age, among them a sexual assault and the male contraceptive pill, and at times longs for a quiet life looked after by a strong woman; yet with friends and an unmarried teacher he founds a 'masculist' movement for men's liberation, to his mother's disgust. None of the sources read gives the ending.",
+  "readings": "The English Wikipedia reads the novel, like much of Brantenberg's work, as breaking with convention to examine the social, existential and erotic place of women: by reversing the roles of the sexes and rebuilding everyday language on a female root, it shows how speech and custom encode patriarchal assumptions. It is called a classic of feminist literature; the SFE calls it 'sharply comic'.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Brantenberg, Gerd\"", "url": "https://sf-encyclopedia.com/entry/brantenberg_gerd", "note": "Born Oslo, 27 October 1941; Pax Forlag, Oslo, 1977; 'a sharply comic take on Sex conveyed through a sex-role reversal plot'. No plot." },
+    { "label": "Wikipedia (en), \"Egalia's Daughters\"", "url": "https://en.wikipedia.org/wiki/Egalia%27s_Daughters", "note": "Pax Forlag 1977; plot set-up, the inverted language, Megalia. No ending." },
+    { "label": "Wikipedia (de), \"Die Töchter Egalias\"", "url": "https://de.wikipedia.org/wiki/Die_T%C3%B6chter_Egalias", "note": "Read only to look for the ending, which it does not give; German translation 1980 (Olle & Wolter). The Swedish article ('Egalias döttrar') was also checked: no ending, and it notes the 1980 Swedish translation is abridged." },
+    { "label": "The Modern Novel, \"Gerd Brantenberg: Egalias døtre\"", "url": "https://www.themodernnovelblog.com/?p=10777", "note": "Review; the family (Ruth Bram, Christopher, Ba) and the masculist movement founded at sixteen. No ending." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Egalias_d%C3%B8tre.jpg",
+    "edition": "Pax Forlag, Oslo, 1977",
+    "isFirstEdition": true,
+    "notes": "Non-free file hosted locally on the English Wikipedia (fair use, low resolution, source Goodreads), so a 'citation' cover; captioned 'First edition (Norwegian)' in the infobox. Artist not named. Nothing on Wikimedia Commons; there is no Norwegian Wikipedia article."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Identity agrees in the SFE and the English Wikipedia (1977, Pax Forlag; the SFE prints the title as 'Egalias Dotre' without the ø). The usual English title differs by edition: UK 'The Daughters of Egalia', US 'Egalia's Daughters: A Satire of the Sexes'; the SFE dates both to 1985 (the batch source gave Seattle 1986). Death year left null: the SFE gives none. SFADB has no page for Brantenberg; no awards found. The ending is not given by any source read (the SFE, the English, German and Swedish Wikipedias, one review, two searches, beyond the light-record limit only to look for it); the synopsis stops at the founding of the masculist movement, and a reviewer should supply the ending before coding the horizon. No Norwegian Wikipedia article exists (404)."
+}

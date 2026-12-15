@@ -1,0 +1,47 @@
+{
+  "coder": "trial-double adjudicator",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "kallocain",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The truth drug is coded social-engineering (a state instrument of surveillance into inner thought), not biological-alteration; truth serums predate 1940, so the mode is develops, not originates. The horizon is a choice between -2 and -1: the SFE sees 'no light at the end of the tunnel', but Linda's freely given love, the dissenters' dream of a life of trust and Kall's lingering hope in the captivity frame keep a faint possibility, so the conservative -1 was chosen. Masad reads relationships as the novel's heart, which would argue for love-desire at weight 3."
+    },
+    {
+      "id": "dune-messiah",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "state-power", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "Herbert's stated theme, 'beware of heroes' (the charismatic leader or messiah, and the danger of followers who do not question), has no code. It is split here between state-power (the messianic emperor as trapped tyrant) and religion-faith (the deified Muad'Dib, the Qizarate). Proposed code: heroism-leadership, covering charismatic leaders, messiahs and the cult of the hero, and the responsibility of leaders and followers (also Dune, Lord of Light, the Mule in Foundation and Empire)."
+      ],
+      "notes": "Prescience as a trap that compels the jihad, that rival oracles can hide from, and that finally leaves Paul blind could also be read as subverts, since it undoes the psi-superman convention. develops was chosen because Dune had already set up the trap. The ghola (Hayt/Duncan, grown from a dead man's cells) and the Bene Gesserit breeding plot behind Irulan's contraceptives are coded genetic-engineering (cloning, breeding programmes), not artificial-life. On society, the theocratic empire and its jihad lean toward -2, but the novel examines the court more than the social order, so the conservative -1 was chosen. The novum axis is -1 because prescience is a burden and a prison, yet it is also what lets Paul see after he is blinded."
+    }
+  ]
+}

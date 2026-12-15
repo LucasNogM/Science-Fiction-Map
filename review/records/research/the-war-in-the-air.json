@@ -1,0 +1,30 @@
+{
+  "id": "the-war-in-the-air",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "magazine",
+  "firstPublication": "Written in 1907 and serialized in The Pall Mall Magazine in 1908 (January to December, per the SFE as cited in the batch), with illustrations by A. C. Michael. The first book edition was published in London by George Bell & Sons in 1908, with a US edition from Macmillan the same year; a 1924 edition added a new epilogue.",
+  "firstEdition": { "publisher": "George Bell & Sons", "place": "London", "year": 1908 },
+  "authors": [
+    { "id": "h-g-wells", "name": "H. G. Wells", "nameOriginal": null, "born": 1866, "died": 1946, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "Bert Smallways, an unremarkable young man from a London suburb, drifts off in the balloon of the inventor Butteridge, with the plans of his flying machine, and lands at a secret German air base. Carried along with Prince Karl Albert's airship fleet, he sees the American navy sunk and New York bombed. An East Asian air fleet enters the war; at Niagara Bert kills the prince and escapes with the plans, which the American president has spread abroad. The war splinters into countless local wars, credit collapses, a plague, the Purple Death, follows, and civilisation falls. Bert returns home, kills the local bully, marries Edna and lives on as a chieftain in a barbarous England.",
+  "readings": "The Wikipedia article reads it as a future history that anticipates the Second World War more than the First, with a world-wrecking finale that foreshadows later Third World War fiction, and traces Bert's course from jingoism to revulsion at war and then to brutality; it links the East Asian air power to \"Yellow Peril\" fears.",
+  "contentSources": [
+    { "label": "Wikipedia, \"The War in the Air\"", "url": "https://en.wikipedia.org/wiki/The_War_in_the_Air" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Wells, H G\"", "url": "https://sf-encyclopedia.com/entry/wells_h_g", "note": "Not read: every fetch failed (connection reset); serial dates taken from the batch's screening note." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:WarInTheAir.jpg",
+    "edition": "George Bell & Sons, London, 1908",
+    "isFirstEdition": true,
+    "notes": "First UK edition cover (infobox of the English Wikipedia article), cover art associated with A. C. Michael; tagged PD-US, and the file page says it will not be public domain in its home country until 1 January 2036, so it must stay off Commons until then. Commons has only interior images from a 1908 scan (\"The war in the air, and particularly how Mr. Bert Smallways fared while it lasted (1908)\", Internet Archive book images)."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry \"Wells, H G\" could not be read; the year, the Pall Mall Magazine serial and the George Bell edition rest on Wikipedia, with the batch's SFE note for the serial's months. Too early for any award."
+}

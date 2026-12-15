@@ -1,0 +1,145 @@
+{
+  "batch": "series-09",
+  "entries": [
+    {
+      "candidate": "simon-morley | Simon Morley | Jack Finney | position 2: From Time to Time (1995)",
+      "id": "from-time-to-time",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no score reaches 2. No award, no canonical list (its one sfadb citation is Magill's Guide, a guide that covers everything), no known translation or adaptation beyond an abridged audiobook, and no source that gives it standing of its own.",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "titles": { "main": "From Time to Time", "first": null, "mainLatin": null, "en": null, "pt": null },
+      "authors": [
+        { "name": "Jack Finney", "role": "author", "nameOriginal": null, "born": 1911, "died": 1995, "country": "US", "gender": "man" }
+      ],
+      "year": 1995,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": ["anglophone"],
+      "series": { "id": "simon-morley", "title": "Simon Morley", "position": 2 },
+      "relevance": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 0, "traditionStanding": 1 },
+      "justification": "Simon & Schuster, 1995: Simon Morley leaves his life in 1880s New York for 1912 and boards the Titanic to stop the First World War. No award; its one sfadb citation is Magill's Guide, not a canonical list. SFE says it 'repeats diminishingly many of the same effects' as Time and Again; reviews were mixed (Publishers Weekly, New York Times).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Finney, Jack\"", "url": "https://sf-encyclopedia.com/entry/finney_jack", "note": "From Time to Time (New York: Simon and Schuster, 1995), listed under the Time and Again series; 'the sequel', on 'whether or not to attempt to prevent World War One'; it 'repeats diminishingly many of the same effects'." },
+        { "label": "Science Fiction Awards Database, Jack Finney", "url": "https://www.sfadb.com/Jack_Finney", "note": "Only Time and Again (Grand Prix de l'Imaginaire, translated novel, 1994) and a World Fantasy life achievement award (1987); nothing for From Time to Time." },
+        { "label": "Science Fiction Awards Database, Jack Finney citations", "url": "https://www.sfadb.com/Jack_Finney_Citations", "note": "From Time to Time cited once, in Magill's Guide to Science Fiction and Fantasy Literature (1996), which is not a canonical list." },
+        { "label": "Wikipedia, \"From Time to Time (novel)\" (pointer)", "url": "https://en.wikipedia.org/wiki/From_Time_to_Time_(novel)", "note": "Simon & Schuster, 1995, 303 pages; Simon Morley as protagonist; reviews in Publishers Weekly and the New York Times; abridged audiobook 1995; Finney died in November 1995 with a further sequel unfinished." }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": ["year", "authors", "titles.main"],
+      "notes": "Series simon-morley has two volumes, both by Finney: 1 Time and Again (1970), 2 From Time to Time (1995); a third was planned but never finished. The long-series rule does not apply. Gate 1 kept as boundary science-fantasy for the same self-hypnosis time travel that SFE says 'equipoises sf and fantasy tropes' in the first volume. Format novel from its 303-page length, not a word count. Brazilian edition: one search and the earlier Time and Again check (an Amazon.com.br listing 'Do tempo ao tempo' that appears to be an English Scribner copy) found none, so pt is null but not verified. Innovation 0 rests on the SFE's judgement that it repeats the first volume's effects."
+    },
+    {
+      "candidate": "metro | Метро | Dmitry Glukhovsky | position 2: Metro 2034 (2009)",
+      "id": "metro-2034",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only reach scores 2. Its one award record is a nomination (Mir Fantastiki year's results, 2009), it is on no canonical list, and no history of Russian sf gives it standing of its own, so the non-anglophone exception does not apply.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": { "main": "Метро 2034", "first": null, "mainLatin": "Metro 2034", "en": "Metro 2034", "pt": null },
+      "authors": [
+        { "name": "Dmitry Glukhovsky", "role": "author", "nameOriginal": "Дмитрий Глуховский", "born": 1979, "died": null, "country": "RU", "gender": "man" }
+      ],
+      "year": 2009,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "ru",
+      "country": "RU",
+      "traditions": ["russian-soviet"],
+      "series": { "id": "metro", "title": "Метро", "position": 2 },
+      "relevance": { "influence": 0, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "justification": "AST, 2009: the border guard Hunter and the old chronicler Homer set out from Sevastopolskaya station, a year after Metro 2033. Russia's top homegrown bestseller of 2009 (about 300,000 copies in six months), translated into over twenty languages. Its only award record is a Mir Fantastiki nomination; SFE says only that the later volumes are 'very popular in Russia'.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Glukhovsky, Dmitry\"", "url": "https://sf-encyclopedia.com/entry/glukhovsky_dmitry", "note": "Metro 2034 (Moscow: AST, 2009); trans Andrew Bromfield (London: Gollancz, 2014); the later volumes are 'very popular in Russia' and 'tend to maintain consistency with the game'." },
+        { "label": "FantLab, \"Метро 2034\"", "url": "https://fantlab.ru/work55627", "note": "Released 10 March 2009 and posted chapter by chapter on m2034.ru; nominee, Mir Fantastiki 'Itogi goda' 2009, best domestic sf book; translations into some 25 languages from 2009 (German, Serbian) to 2021." },
+        { "label": "Wikipedia, \"Metro 2034\" (pointer)", "url": "https://en.wikipedia.org/wiki/Metro_2034", "note": "AST, 16 March 2009; sequel to Metro 2033 with Hunter and Homer; 'some 300,000 copies in just six months', Russia's top homegrown bestseller of 2009; free online text; soundtrack and painting art project." },
+        { "label": "The Encyclopedia of Science Fiction, entry \"Metro 2033\"", "url": "https://sf-encyclopedia.com/entry/metro_2033", "note": "The game series: Metro 2034 is 'a sequel to the original novel', and the storyline of Metro: Last Light 'is quite different to that of Metro 2034'." }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": ["year", "authors", "titles.main", "titles.en"],
+      "notes": "Series metro has three volumes by Glukhovsky: 1 Metro 2033 (online 2002, Eksmo 2005), 2 Metro 2034 (2009), 3 Metro 2035 (2015). Metro 2034 changes the cast (Hunter, Homer, Sasha) and FantLab calls it 'not a direct sequel', but Hunter and Melnik return from Metro 2033 and the author numbers it in the trilogy, so it is kept as volume 2. The multi-author 'Universe of Metro 2033' books share the setting only and are not part of the series; the long-series rule does not apply. Year: chapters were also posted online, on LiveJournal and m2034.ru, around the March 2009 book release; I could not confirm whether posting began before 2009. No Brazilian edition found (searches by 'Metrô 2034' turned up only Spanish, French and English editions); pt null but not verified. Format novel from length, not a word count."
+    },
+    {
+      "candidate": "metro | Метро | Dmitry Glukhovsky | position 3: Metro 2035 (2015)",
+      "id": "metro-2035",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: only reach scores 2. Its one win is a readers' vote (Runet Book Prize, users' choice), its other records are nominations (RosCon, Mir Fantastiki, FantLab), it is on no canonical list, and no source gives it standing in Russian sf, so the non-anglophone exception does not apply.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": { "main": "Метро 2035", "first": null, "mainLatin": "Metro 2035", "en": "Metro 2035", "pt": null },
+      "authors": [
+        { "name": "Dmitry Glukhovsky", "role": "author", "nameOriginal": "Дмитрий Глуховский", "born": 1979, "died": null, "country": "RU", "gender": "man" }
+      ],
+      "year": 2015,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "ru",
+      "country": "RU",
+      "traditions": ["russian-soviet"],
+      "series": { "id": "metro", "title": "Метро", "position": 3 },
+      "relevance": { "influence": 1, "acclaim": 1, "reach": 2, "historicalRole": 1, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "justification": "Serialized from March 2015 in the free Metro newspaper, then AST, June 2015: Artyom, two years after Metro 2033, seeks survivors beyond Moscow, in a plot drawn from the game Metro: Last Light and continued by Metro Exodus. Translated into 21 languages. Its one win is the users' choice Runet Book Prize; RosCon and Mir Fantastiki nominations only.",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Glukhovsky, Dmitry\"", "url": "https://sf-encyclopedia.com/entry/glukhovsky_dmitry", "note": "Metro 2035 (Moscow: AST, 2015); trans (Scotts Valley, California: CreateSpace/future Corp, 2016); later volumes 'very popular in Russia'." },
+        { "label": "FantLab, \"Метро 2035\"", "url": "https://fantlab.ru/work454928", "note": "2015; in the Metro newspaper (nos 9 and 10, 2015); won Runet Book Prize 2015 (fiction, users' choice); nominated FantLab book of the year 2015, Mir Fantastiki 2015, RosCon 2016; translations into 21 languages, 2015 to 2021." },
+        { "label": "FantLab, Dmitry Glukhovsky awards", "url": "https://fantlab.ru/autor148/awards", "note": "Confirms the four Metro 2035 records and no others." },
+        { "label": "Wikipedia, \"Metro 2035\" (pointer)", "url": "https://en.wikipedia.org/wiki/Metro_2035", "note": "Daily chapters in the free Metro newspaper from March 2015; released 12 June 2015; follows Artyom; 'partially inspired by the video game Metro: Last Light'; 'Metro Exodus is a game loosely based on Metro 2035'." }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": ["year", "authors", "titles.main", "titles.en"],
+      "notes": "Third and last volume of series metro (see metro-2034 for the list). Year 2015 covers both the newspaper serial (March) and the AST book (12 June). Reach 2 rests on the 21 translations; the game link (Metro Exodus continues its story, per Wikipedia only) is not counted as an adaptation. The Runet Book Prize is a readers' vote counted as a minor award, not in list A; name noted as required. Russian Wikipedia says the novel 'has almost no science-fiction elements but strong dystopian traits'; the post-nuclear-war setting keeps it in Gate 1. No Brazilian edition found (one search; Spanish, French and English editions only); pt null but not verified. Format novel from length (384 pages in Russian), not a word count."
+    },
+    {
+      "candidate": "cheela | Cheela | Robert L. Forward | position 2: Starquake (1985)",
+      "id": "starquake",
+      "decision": "exclude",
+      "mergeInto": null,
+      "reason": "Gate 2: no score reaches 2. No award win or finalist place (26th in the 1986 Locus poll), no canonical list (all five of Forward's sfadb citations are for Dragon's Egg), one known translation, and the SFE's praise is for the sequence, not this volume.",
+      "gate1": "in",
+      "boundaryKind": null,
+      "titles": { "main": "Starquake", "first": null, "mainLatin": null, "en": null, "pt": null },
+      "authors": [
+        { "name": "Robert L. Forward", "role": "author", "nameOriginal": null, "born": 1932, "died": 2002, "country": "US", "gender": "man" }
+      ],
+      "year": 1985,
+      "bookYear": null,
+      "firstPartYear": null,
+      "writtenYear": null,
+      "circa": false,
+      "format": "novel",
+      "language": "en",
+      "country": "US",
+      "traditions": ["anglophone"],
+      "series": { "id": "cheela", "title": "Cheela", "position": 2 },
+      "relevance": { "influence": 0, "acclaim": 0, "reach": 1, "historicalRole": 0, "representativeness": 1, "innovation": 1, "traditionStanding": 1 },
+      "justification": "Del Rey, 1985: the sequel opens where Dragon's Egg ends; a starquake kills nearly all the cheela on the neutron star's surface, and those in orbit, now far beyond their human teachers, help rebuild. Its only award record is 26th place in the 1986 Locus poll; Forward's list citations all go to Dragon's Egg. One known translation (German, Sternbeben).",
+      "sources": [
+        { "label": "The Encyclopedia of Science Fiction, entry \"Forward, Robert L\"", "url": "https://sf-encyclopedia.com/entry/forward_robert_l", "note": "Starquake! (New York: Ballantine Books/Del Rey, 1985); omnibus Dragon's Egg/Starquake (1994); 'In the sequel the cheela, now evolved far beyond their glacial human teachers... very quickly explore the entire Galaxy'; Forward 'made a very considerable impact with the Dragon's Egg sequence'." },
+        { "label": "Science Fiction Awards Database, Robert L. Forward", "url": "https://www.sfadb.com/Robert_L_Forward", "note": "Starquake: Locus Awards 1986, sf novel, 26th place; no other record." },
+        { "label": "Science Fiction Awards Database, Robert L. Forward citations", "url": "https://www.sfadb.com/Robert_L_Forward_Citations", "note": "Five citations, all for Dragon's Egg (Essential SF, Anatomy of Wonder 5th ed., Olexa, Clute, Pringle); none for Starquake." },
+        { "label": "AuthorWars, Robert L. Forward bibliography", "url": "https://authorwars.com/authors/robert-l-forward.html", "note": "German translation 'Sternbeben: Krieg auf dem Neutronenstern'; no Portuguese title for any Forward book." }
+      ],
+      "corrections": null,
+      "confidence": "medium",
+      "verified": ["year", "authors", "titles.main"],
+      "notes": "Series cheela has two volumes by Forward: 1 Dragon's Egg (1980), 2 Starquake (1985), also issued as the omnibus Dragon's Egg/Starquake (1994); the Rocheworld books are, per SFE, 'unrelated to the earlier series'. The long-series rule does not apply. Title: SFE prints the 1985 title as 'Starquake!'; sfadb and most later references use 'Starquake', so main is 'Starquake' and the exclamation mark is not treated as a separate first title. Acclaim 0: a 26th place in the Locus poll is not a finalist place; a reviewer who counts any Locus placing would give 1, which does not change the decision. Italian, Romanian and Ukrainian Wikipedia articles exist but do not prove translations. No Brazilian edition found (one search; the Dragon's Egg check found none either); pt null but not verified. Format novel from its 268-page length (Wikipedia), not a word count."
+    }
+  ]
+}

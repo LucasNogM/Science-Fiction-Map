@@ -1,0 +1,197 @@
+{
+  "coder": "ctx-39 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "life-and-times-of-michael-k",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "race-racism", "weight": 1 },
+        { "code": "ecology-nature", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with boundary/fabulation: the only novum is an imagined civil-war South Africa of camps, permits and forced labour, used as the frame of a Kafkaesque fable; coded as a future state (alternative-society) with the war as a second, background code. Horizon kept at 0 rather than +1: the ending is not defeat but only a minimal image of how 'one can live', with the war unresolved."
+    },
+    {
+      "id": "the-shining-girls",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "justice-vengeance", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "determinism-free-will", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "human-nature", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other': a serial-killer thriller (crime and horror awards) whose time-travel House is never explained and seems to will the murders, so it sits between sf, horror and science fantasy; 'mystery' would also fit the investigation half. Mode conventional although the token loop gives the device some structure; novum -1 rather than -2 because the House is chiefly the killer's instrument. Horizon +1: Kirby survives, burns the tokens and leaves Harper in the blaze, at the cost of many dead."
+    },
+    {
+      "id": "man-below-zero",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "organized-science", "mode": "conventional" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "alienation", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A borderless, uniform world of 2067 remade by science (seventy-second rockets, foetuses grown in jars, a recounted Third World War and epidemic), set against faith. The story's own resolution is not described by the sources, only the author's closing address to God, so horizon stays 0. Society 0 because the one reading stresses a neutral tone; novum -1 for the suggestion that material progress made people forget God."
+    },
+    {
+      "id": "beyond-the-barrier-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "alien-worlds", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 3 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Thinly sourced: no source read (two searches added nothing) gives the plot or the ending; coded only from Campbell's chapter as summarized by Holmes: set on a foreign planet, 'superficially trite', estranging the elite reader's belief that an alternative to despotism can emerge without violence. Ending unknown, so horizon 0; society -1 rather than -2 because how oppressive the planet's order is cannot be checked. The title's 'time' was not used to infer time travel."
+    },
+    {
+      "id": "utopia-towfik",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "inequality-class", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 1 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A class-divide dystopia of 2023 Egypt (walled rich enclave, slums, the hunt of the poor for sport), read as anticipating the 2011 uprising; mode conventional. The sources say only that 'the Others do eventually revolt', not how the hunt or the revolt ends, so horizon stays 0; the research notes an unverified recollection that Alaa kills Gaber, which would point to -1."
+    },
+    {
+      "id": "a-costela-de-adao",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "genetic-engineering", "mode": "satirizes" },
+        { "code": "artificial-life", "mode": "satirizes" },
+        { "code": "alternative-society", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs across the stories: human incubators and reproduction machines that make women obsolete (genetic-engineering, artificial gestation), synthetic women made as ideal wives, and futures with sex roles reversed, all aimed at feminism and female 'frivolity'; Souza attributes the synthetic women and incubators to this book and Século XXI together. No single story or ending is summarized, so horizon 0; society -1 for futures presented as absurd, novum 0 because the inventions are vehicles of the joke rather than threats or promises. The eugenic tone the sources note was not coded as race-racism."
+    },
+    {
+      "id": "santa-clara-poltergeist",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "psi-powers", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 kept 'in' with a doubt: the telepathic and healing powers come with Afro-Brazilian religious iconography and could be read as science fantasy. Mode 'satirizes' for Ginway's tupinipunk reading, a parody of US cyberpunk and Brazilian high culture in which the body resists the penetration of American capital; the unspecified 'cyberpunk devices' were not coded as networks-cyberspace. The plot rests on one study's digression and nothing beyond the climax (sex that stops a bomb) is established, so horizon 0; society 0 because the near-future Rio is not described."
+    },
+    {
+      "id": "a-jovo-szazad-regenye",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 2, "ambivalent": false },
+      "proposals": [],
+      "notes": "A thesis novel of 1872: a Russian invasion fought with balloons, then airplanes of the impossible substance ichor, which force disarmament and lead to world peace and the Otthon shareholder commonwealth. The ichor airplane is coded within future-war (a super-weapon) rather than as a separate extraordinary-invention; novum +1 because the weapon is presented as what ends war. Society +1 rather than +2 because the dystopian first half and the naive, contrived utopia keep it short of a model."
+    },
+    {
+      "id": "after-a-million-years",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "deep-time", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "human-nature", "weight": 3 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "empathy", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "A million years on, the last two humans are caged and studied as specimens by the rational, emotionless Spirit-people who rule Earth and the planets; biological-alteration records humanity's divergent successors, though the sources do not say whether the Spirit race descends from humans. Society -1: Jović reads it as a serio-comic dystopia whose rulers are superior yet incomplete and comical rather than systematically oppressive. Horizon -2: it ends in human extinction through the suicides of the last two men."
+    },
+    {
+      "id": "one-extinguished-star",
+      "gate1": "boundary",
+      "boundaryKind": "supernatural-frame",
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "alternative-society", "mode": "conventional" },
+        { "code": "environmental-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "reality-illusion", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Agree with boundary/supernatural-frame: the spirit of Laplace carries the narrator through space and the book ends on whether it was a dream, while the speculation (the remains of an extinct, ethically superior civilization that controlled its climate and used solar energy, lectures on stellar evolution and Darwin) is scientific. The cosmic voyage itself is not coded as space-travel because spirit guidance carries it. Society +1 rather than +2: the vanished civilization is a model but is known only through ruins and a librarian's praise; horizon 0 for the open dream frame."
+    }
+  ]
+}

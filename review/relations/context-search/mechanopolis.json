@@ -1,0 +1,25 @@
+{
+  "work": "mechanopolis",
+  "relations": [
+    {
+      "source": "erewhon",
+      "target": "mechanopolis",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Unamuno's story opens by invoking Butler's Erewhon and what its 'Book of the Machines' says about machines, which leads the narrator to recall a friend's journey to Mecanópolis, a city run wholly by machines; the anti-machine premise is taken from Butler (the story's own text, as given in its online editions).",
+      "sources": [
+        { "label": "Miguel de Unamuno, 'Mecanópolis' (1913), text at textos.info", "url": "https://textos.info/miguel-de-unamuno/mecanopolis/pdf", "note": "The opening paragraph cites Samuel Butler's Erewhon and the Erewhonian author of the 'Book of the Machines' before turning to the friend's trip to Mecanópolis (seen through search-result excerpts; the page itself was blocked here)." },
+        { "label": "Gerard Bibiloni Isern, 'Unamuno, Mecanópolis', Revista Hélice 39", "url": "https://www.revistahelice.com/revista_textos/n_39/BibiloniIsern-UnamunoMecanopolis.pdf", "note": "Scholarly article on the story (reason versus irrationality, Unamuno between science and faith); the PDF could not be read as text here." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (es): Mecanópolis (HTTP 404, no article)", "url": "https://es.wikipedia.org/wiki/Mecan%C3%B3polis" },
+    { "label": "Web search: Unamuno \"Mecanópolis\" 1913 cuento influencia Erewhon Butler", "url": "https://www.google.com/search?q=Unamuno+%22Mecan%C3%B3polis%22+1913+cuento+influencia+Erewhon+Butler" },
+    { "label": "Revista Hélice 39: Bibiloni Isern on Mecanópolis (PDF, not readable as text)", "url": "https://www.revistahelice.com/revista_textos/n_39/BibiloniIsern-UnamunoMecanopolis.pdf" },
+    { "label": "Liter·Alia (USC Scalar): Mecanópolis (server error)", "url": "https://scalar.usc.edu/works/literalia/mecanpolis" },
+    { "label": "textos.info: Mecanópolis (blocked by the corporate proxy)", "url": "https://www.textos.info/miguel-de-unamuno/mecanopolis" }
+  ],
+  "notes": "There is no Wikipedia article on the story, and SFE was not consulted, the fetch budget having gone on pages that failed. The Erewhon link rests on the story's own opening, seen only through search-result excerpts of two online editions (they differ on one word of that sentence); a reviewer should confirm the wording against a printed edition. No later work of the index is named as drawing on Mecanópolis."
+}

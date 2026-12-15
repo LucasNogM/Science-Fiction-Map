@@ -1,0 +1,203 @@
+{
+  "coder": "ctx-18 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "shadow-of-the-giant",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "future-war", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "family-reproduction", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Genetic engineering 'develops' here: the novel turns on whether Bean's engineered condition has passed to his stolen embryos, and ends with his relativistic flight with the affected children to wait for a cure. Mortality 2 rather than 3 (conservative), though Bean's fatal giantism runs through the book; horizon +1 because Earth unites in Peter's federation at the price of Bean's exile."
+    },
+    {
+      "id": "blindsight",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "cyborgs-body-modification", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "consciousness", "weight": 3 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "empathy", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'subverts' ('develops' is the alternative): first contact with an intelligence that has no consciousness and reads human signals as an attack, against the genre's assumption that contact means understanding. Genetic engineering is for the resurrected vampires, an extinct hominid revived; horizon -1 rather than -2 (conservative) for Siri's lone return with the findings while humanity's 'comeuppance looms' (SFE)."
+    },
+    {
+      "id": "how-to-talk-to-girls-at-parties",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alien-contact", "mode": "subverts" }],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "love-desire", "weight": 1 },
+        { "code": "memory", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The girls' alien origin is only implied ('tourists' who speak of other worlds and the Sun), which brings the story close to fabulation; kept 'in' as Wikipedia and the corpus class it as sf. Mode 'subverts': a first contact that goes unrecognized at a teenage party, as a figure for adolescent boys' incomprehension of girls; gender-sexuality 2 rather than 3 (conservative)."
+    },
+    {
+      "id": "the-yiddish-policemens-union",
+      "gate1": "boundary",
+      "boundaryKind": "mystery",
+      "novum": [{ "code": "alternate-history", "mode": "develops" }],
+      "questions": [
+        { "code": "displacement-exile", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'mystery' agreed: a murder investigation drives the novel, in an alternate history where Israel fell in 1948 and Sitka is a temporary Jewish homeland facing Reversion. Religion-faith 2 rather than 3 (conservative), though the victim's messianic standing and the Temple plot drive the mystery; horizon 0 because the sources leave open whether Landsman's call to a journalist exposes the conspiracy and how the Reversion turns out."
+    },
+    {
+      "id": "pump-six-and-other-stories",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Coded by what recurs (SFE: genetic engineering, energy scarcity, ecological ruin): agribusiness and engineered crops in 'The Calorie Man', humans modified past need of nature in 'The People of Sand and Slag', life extension bought with sterility in 'Pop Squad'. The sources give no story endings; horizon -1 rests on a review (Cult of the New, found by search) that finds the mood one of doom, with a note of hope for the protagonist in perhaps half the stories."
+    },
+    {
+      "id": "embassytown",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "alien-worlds", "mode": "develops" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "language-communication", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien worlds for the Ariekei's biorigged xenobiology (the SFE's 'fascinating' first half); genetic engineering for the cloned twin Ambassadors bred to speak Language. Horizon +1: the addiction to EzRa's voice is broken and the Hosts learn to lie and speak anew, at the cost of a civil war and of their old Language; resistance-revolution 1 for that war, which the SFE likens to the Russian Revolution."
+    },
+    {
+      "id": "redshirts",
+      "gate1": "boundary",
+      "boundaryKind": "satire",
+      "novum": [
+        { "code": "simulated-reality", "mode": "satirizes" },
+        { "code": "time-travel", "mode": "satirizes" },
+        { "code": "interstellar-civilization", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "determinism-free-will", "weight": 3 },
+        { "code": "art-culture", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "media-consumerism", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'satire' kept, though the Star Trek parody grows into a near-metafiction about reality and authorship (SFE), and 'fabulation' would also fit, since the Narrative that shapes the crew's world is not framed scientifically; simulated-reality is the nearest code for a world written by a television show. Novum -1: the Narrative is what kills the extras and what they must escape; horizon +1 as they stop the deaths, though Dahl still wonders whose story he is in."
+    },
+    {
+      "id": "lagoon",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "alien-contact", "mode": "subverts" },
+        { "code": "psi-powers", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "nation-nationalism", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 differs from the corpus ('in'): figures of Nigerian folklore wake as real beings (Legba, the Bone Collector) and the narrator is the spider god Udide, which reads as science fantasy around an sf first contact. Mode 'subverts': a contact written against District 9, landing in Lagos to change how humans govern 'a planet we have tortured too long'; horizon +1 rather than +2 (conservative), though the SFE calls its hope a 'fait accompli'."
+    },
+    {
+      "id": "the-long-way-to-a-small-angry-planet",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "interstellar-civilization", "mode": "subverts" },
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "artificial-intelligence", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "otherness", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "personhood", "weight": 1 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode 'subverts' ('develops' is the alternative) for a space opera that runs 'against the general grain', eschews weapons and settles crises by cooperation and diplomacy (SFE); alien-contact for life among the multispecies crew, AI for the ship's mind Lovelace. Society 0 rather than +1 (conservative) for the Galactic Commons; the sources stop at the ending's general outcome (the crew changed by the damage to the ship), which with the book's tone supports +1."
+    },
+    {
+      "id": "children-of-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "space-colonization", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Uplift 'develops': told from inside the spiders' evolving society over generations; space-colonization for the ark Gilgamesh and the terraformed world. Horizon +1 rather than +2 (conservative): the spiders' empathy virus lets the two species settle together, after humanity's near-extinction; gender-sexuality 1 is for the spiders' subordination of males, a strand of the novel the research file does not mention."
+    }
+  ]
+}

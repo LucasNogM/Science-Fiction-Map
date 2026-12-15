@@ -1,0 +1,396 @@
+{
+  "batch": "low-02",
+  "works": [
+    {
+      "id": "the-steam-man-of-the-prairies",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "The Steam Man of the Prairies",
+          "first": "The Huge Hunter; or, The Steam Man of the Prairies"
+        },
+        "authors": [
+          {
+            "id": "edward-s-ellis",
+            "name": "Edward S. Ellis",
+            "born": 1840,
+            "died": 1916,
+            "country": "US",
+            "gender": "man"
+          }
+        ],
+        "year": 1868,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novella",
+        "language": "en",
+        "country": "US",
+        "series": null
+      },
+      "firstPublication": "Published in August 1868 as no. 45 of Irwin P. Beadle's American Novels, a New York dime-novel series. It was reissued six times to 1904, mostly as \"The Huge Hunter; or, The Steam Man of the Prairies\" (Frank Starr's American Novels 1869, Beadle's Pocket Novels 1876, Beadle's Half Dime Library 1882 and 1904, Beadle's New Dime Novels 1885), and once as \"Baldy's Boy Partner; or, Young Brainerd's Steam Man\" (Pocket Library, 1888).",
+      "firstEdition": {
+        "publisher": "Irwin P. Beadle and Company (Beadle's American Novels, no. 45)",
+        "place": "New York",
+        "year": 1868
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt",
+        "cover"
+      ],
+      "note": "Conflict on the first title: Wikipedia (both the novel's and Ellis's article) gives the August 1868 first printing as \"The Steam Man of the Prairies\", with \"The Huge Hunter; or, ...\" on the later reprints; the SFE, seen only through a search excerpt, appears to give the 1868 appearance as \"The Huge Hunter, or the Steam Man of the Prairies\", which is the corpus value. The cover image on Commons can decide it. The same excerpt says the SFE bibliography names the publisher as American Novels Publishing Co.; firstEdition follows the series name, Irwin P. Beadle. Format novella is consistent with the LibriVox length estimate in the batch (about 24,000 to 29,000 words). Too early for any award.",
+      "proposedCorrections": [
+        {
+          "field": "titles.first",
+          "corpus": "The Huge Hunter; or, The Steam Man of the Prairies",
+          "found": "The Steam Man of the Prairies (the first printing carried the main title; \"The Huge Hunter; or, The Steam Man of the Prairies\" is the title of five of the six reprints of 1869 to 1904)",
+          "source": {
+            "label": "Wikipedia, \"The Steam Man of the Prairies\" (citing Tim DeForest), and Wikipedia, \"Edward S. Ellis\"",
+            "url": "https://en.wikipedia.org/wiki/The_Steam_Man_of_the_Prairies"
+          }
+        }
+      ],
+      "recordBatch": "ctx-46"
+    },
+    {
+      "id": "the-twenty-second-century",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "बाईसवीं सदी",
+          "mainLatin": "Bāīsvīṃ Sadī",
+          "en": "The Twenty-Second Century"
+        },
+        "authors": [
+          {
+            "id": "rahul-sankrityayan",
+            "name": "Rahul Sankrityayan",
+            "nameOriginal": "राहुल सांकृत्यायन",
+            "born": 1893,
+            "died": 1963,
+            "country": "IN",
+            "gender": "man"
+          }
+        ],
+        "year": 1924,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "hi",
+        "country": "IN",
+        "series": null
+      },
+      "firstPublication": "A Hindi book, presented as the travel account of Vishvabandhu. The author's preface dates the vision to April or May 1918 and says the text was rewritten from memory in Hazaribagh jail from 9 February 1924, after a first short draft was lost; the sources read do not give the year or publisher of the first edition. It is now published by Kitab Mahal (third edition per its preface).",
+      "firstEdition": null,
+      "verified": [
+        "authors",
+        "titles.main",
+        "titles.en",
+        "titles.pt",
+        "format"
+      ],
+      "note": "No SFE entry for the author (sankrityayan_rahul returns 404), no SFADB page, no Hindi or English Wikipedia article on the work, and the Consolaro study page (IRIS Torino) refused access (403). Year: no source read confirms first publication in 1924; Wikipedia says 1923, while the preface says the surviving text was written from February 1924, so 1924 (or later) is more likely than 1923, but the first edition was not found. firstEdition is null because publisher, place and year of the first book edition are unknown, not because there was no book. The synopsis rests on the publisher's note, the preface and the chapter titles; the actual ending (whether Vishvabandhu returns to his own time) is not described in any source read. The Kitab Mahal edition spells the title बाइसवीं सदी (short i), the corpus बाईसवीं सदी; both spellings are in use. Cover: Commons has no image of the book, and there is no Wikipedia article on the work.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1924,
+          "found": 1923,
+          "source": {
+            "label": "Wikipedia (en), \"Rahul Sankrityayan\"",
+            "url": "https://en.wikipedia.org/wiki/Rahul_Sankrityayan",
+            "note": "Lists 'Baaeesween Sadi' under 1923 among his Hindi novels. The author's own preface (Kitab Mahal edition) says the text was rewritten from memory in Hazaribagh jail starting 9-2-24, after an earlier short draft was lost, which argues against 1923 as a publication year."
+          }
+        }
+      ],
+      "recordBatch": "ctx-27"
+    },
+    {
+      "id": "la-ciudad-muerta-de-korad",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "La ciudad muerta de Korad"
+        },
+        "authors": [
+          {
+            "id": "oscar-hurtado",
+            "name": "Oscar Hurtado",
+            "born": 1919,
+            "died": 1977,
+            "country": "CU",
+            "gender": "man"
+          }
+        ],
+        "year": 1964,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "poem",
+        "language": "es",
+        "country": "CU",
+        "series": null
+      },
+      "firstPublication": "Published as a book of verse, La ciudad muerta de Korad, by Ediciones R, Havana, in 1964 (the cover, reproduced in Acosta's 2019 article, reads 'Oscar Hurtado / Ediciones R / La Ciudad Muerta de Korad'); Hurtado discussed it in an interview in Bohemia, 21 August 1964. Reprinted in full in the posthumous anthology Los papeles de Valencia el Mudo, edited and prefaced by Daína Chaviano (La Habana: Letras Cubanas, 1983).",
+      "firstEdition": {
+        "publisher": "Ediciones R",
+        "place": "Havana",
+        "year": 1964
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt"
+      ],
+      "note": "Year and author agree in the SFE (Oscar Hurtado, 1919-1977; 'long poem', 1964), the Spanish Wikipedia and Acosta (born Havana 8 August 1919, died 23 January 1977; full name Oscar Manuel González y Hurtado). The format is in conflict: 'long poem' (SFE), 'poemario' / 'cuaderno de poesía' (Spanish Wikipedia, Acosta, who quotes separately titled pieces), 'primera novela en verso' (Korad); the corpus has 'poem'. No source gives the poem's story or ending, so the synopsis is a description, not a plot summary, and the coders should know this; the book would have to be read (Los papeles de Valencia el Mudo, 1983). There is no English title in use; the SFE glosses 'The Dead City of Korad'. Acosta notes that the SFE credits an earlier sf poetry book (The Wine of Wonder, 1952) against Hurtado's claim to the second sf poem ever written. No image of the book exists on Commons or in the Spanish Wikipedia (whose infobox shows no cover); the 1964 Ediciones R cover is reproduced only in Acosta's article. No awards.",
+      "proposedCorrections": [],
+      "recordBatch": "rel-17"
+    },
+    {
+      "id": "z-for-zachariah",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Z for Zachariah"
+        },
+        "authors": [
+          {
+            "id": "robert-c-o-brien",
+            "name": "Robert C. O'Brien",
+            "born": 1918,
+            "died": 1973,
+            "country": "US",
+            "gender": "man"
+          }
+        ],
+        "year": 1975,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "en",
+        "country": "US",
+        "series": null
+      },
+      "firstPublication": "Published posthumously in 1975, completed from the author's notes by his wife Sally M. Conly and daughter Jane Leslie Conly; SFE lists the hardcover from Victor Gollancz, London, 1975. A serial version ran in the British girls' magazine Jackie soon after publication.",
+      "firstEdition": {
+        "publisher": "Victor Gollancz",
+        "place": "London",
+        "year": 1975
+      },
+      "verified": [
+        "year",
+        "titles.main",
+        "titles.pt",
+        "authors",
+        "format",
+        "cover"
+      ],
+      "note": "Year conflict: SFE and sfadb give 1975, the Wikipedia lead and infobox 1974 (G K Hall, unreferenced); the weight of evidence favours 1975. First edition: SFE lists only the Gollancz edition (London, 1975), while Wikipedia's categories point to Atheneum (New York) and its infobox to G K Hall; the order of the UK and US editions is not settled by these pages. If Gollancz came first, the corpus country (US) would need review. sfadb has no award records for O'Brien; the awards come from Wikipedia. SFE: the author, Robert Leslie Conly, died before finishing the book; the man's role links to the Last Man theme. Filmed for BBC Play for Today (1984) and as a feature film (2015).",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1975,
+          "found": 1974,
+          "source": {
+            "label": "Wikipedia (en), \"Z for Zachariah\"",
+            "url": "https://en.wikipedia.org/wiki/Z_for_Zachariah",
+            "note": "Lead: 'published posthumously in 1974'; infobox: '1974 (G K Hall)'. Neither is referenced. SFE (London: Victor Gollancz, 1975) and sfadb (1975) support the corpus year, and the earliest reviews the article cites date from April 1975."
+          }
+        }
+      ],
+      "recordBatch": "ctx-32"
+    },
+    {
+      "id": "the-lord-from-the-spinach-field",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "السيد من حقل السبانخ",
+          "mainLatin": "al-Sayyid min ḥaql al-sabānikh",
+          "en": "The Lord from the Spinach Field"
+        },
+        "authors": [
+          {
+            "id": "sabri-moussa",
+            "name": "Sabri Moussa",
+            "nameOriginal": "صبري موسى",
+            "born": 1932,
+            "died": 2018,
+            "country": "EG",
+            "gender": "man"
+          }
+        ],
+        "year": 1987,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "ar",
+        "country": "EG",
+        "series": null
+      },
+      "firstPublication": "Serialized, according to Bakker, in Sabah al-Khayr, the magazine Moussa co-founded, in 1981, under the title al-Sayyid min ḥaql al-sabānikh. Campbell dates the novel 1987, which may be its first book edition; no source read names the publisher.",
+      "firstEdition": null,
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "format"
+      ],
+      "note": "The SFE has no entry for Moussa (sf-encyclopedia.com/entry/musa_sabri returns 404) and its \"Arabic SF\" entry does not mention him; Wikipedia has no article on him or the novel in English or Arabic. The year conflicts: Bakker gives a 1981 serial in Sabah al-Khayr, Campbell 1987. If the serial is confirmed, year becomes 1981 and bookYear 1987; the first book edition (publisher, place) was not found, so firstEdition is null and venue is magazine on Bakker's word alone. The English title varies: 'The Lord Arrived from the Spinach Field' (ArabLit), 'The Gentleman from the Spinach Field' (Campbell), 'The Man from the Spinach Field' (Bakker); the corpus's 'The Lord from the Spinach Field' was not found verbatim, so titles.en is not checked. No source read names the protagonist or gives a fuller plot. Moussa was born in Damietta; exact dates of birth and death not found. No image on Wikimedia Commons, so coverCandidate is null.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1987,
+          "found": 1981,
+          "source": {
+            "label": "Barbara Bakker, \"Dystopic Trends in Modern Arabic Literature\", Al Jadid 22, no. 75 (2018)",
+            "url": "https://aljadid.com/node/2131"
+          },
+          "note": "Bakker says the novel was serialized in installments in Sabah al-Khayr magazine in 1981. Campbell's Arabic Science Fiction (2018), as summarized by Holmes and by Alhashmi, dates it 1987, probably the book edition. Unresolved."
+        }
+      ],
+      "recordBatch": "ctx-20"
+    },
+    {
+      "id": "ammonite",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "Ammonite"
+        },
+        "authors": [
+          {
+            "id": "nicola-griffith",
+            "name": "Nicola Griffith",
+            "born": 1960,
+            "country": "GB",
+            "gender": "woman"
+          }
+        ],
+        "year": 1993,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "en",
+        "country": "US",
+        "series": null
+      },
+      "firstPublication": "Published as a paperback original, Griffith's first novel, by Ballantine Books/Del Rey, New York, in 1993 (Wikipedia dates it 23 December 1992), with cover art by Bruce Jensen; the first British edition, from Grafton, followed.",
+      "firstEdition": {
+        "publisher": "Ballantine Books/Del Rey",
+        "place": "New York",
+        "year": 1993
+      },
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "format",
+        "titles.pt"
+      ],
+      "note": "Year conflict: the SFE gives Del Rey, New York, 1993, which the corpus follows, while the Wikipedia infobox gives 23 December 1992. sfadb dates the Lambda win 1993, which, since the Lambda Awards honour the previous year's books, would fit a 1992 copyright, while the Tiptree (1993 award) and the Locus first-novel poll of 1994 treat it as a 1993 book. A late-December release of a book dated 1993 would reconcile them; the copyright page should be checked. Author: the SFE calls Griffith a 'UK author', born 30 September 1960 in Leeds and 'resident in the US from 1989'; the country is given as US because the corpus places the work there and she has lived and published in the US throughout her career, but GB is defensible and the reviewer should decide. The SFE notes that four of her novels won Lambda Awards without naming them; sfadb's Lambda entry for Ammonite is used, with sfadb's category wording. Wikipedia calls the Tiptree 'Otherwise Award (1993)', the award year; it is dated 1994 here by presentation.",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 1993,
+          "found": 1992,
+          "source": {
+            "label": "Wikipedia, Ammonite (novel)",
+            "url": "https://en.wikipedia.org/wiki/Ammonite_(novel)",
+            "note": "The infobox gives the publication date as 23 December 1992; the SFE gives 1993."
+          }
+        }
+      ],
+      "recordBatch": "ctx-16"
+    },
+    {
+      "id": "patalghar",
+      "record": "light",
+      "corpus": {
+        "titles": {
+          "main": "পাতালঘর",
+          "mainLatin": "Patalghar",
+          "en": "The Underground Chamber"
+        },
+        "authors": [
+          {
+            "id": "shirshendu-mukhopadhyay",
+            "name": "Shirshendu Mukhopadhyay",
+            "nameOriginal": "শীর্ষেন্দু মুখোপাধ্যায়",
+            "born": 1935,
+            "country": "IN",
+            "gender": "man"
+          }
+        ],
+        "year": 2000,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "bn",
+        "country": "IN",
+        "series": null
+      },
+      "firstPublication": "A Bengali children's novel of Shirshendu Mukhopadhyay's Adbhutude series, dated 2000 by the SFE and 1996 by the Bengali Wikipedia; neither source names the magazine or publisher of its first appearance. Abhijit Chaudhuri filmed it in 2003.",
+      "firstEdition": null,
+      "verified": [
+        "year",
+        "authors",
+        "titles.main",
+        "titles.pt",
+        "titles.en"
+      ],
+      "note": "Year in conflict: SFE 2000, Bengali Wikipedia 1996; first venue and publisher not found. The synopsis follows the plot of Abhijit Chaudhuri's 2003 film as summarized by the English Wikipedia, which says only that the film is 'based on the story of same name'; no source read summarizes the novel, so characters such as Begum and Kartik's uncle Subuddhi may be the film's. Format 'novel' not confirmed by a source read (the English Wikipedia calls it a 'story'; the Bengali Wikipedia lists it in the Adbhutude series). Cover: the English Wikipedia infobox shows the film's DVD cover (PATALGHAR.jpg), not usable; Commons has nothing. Gender: the Bengali article uses Bengali's ungendered pronouns; Shirshendu is publicly known as a man. SFADB not consulted (no award is plausible; the National Film Awards went to the film).",
+      "proposedCorrections": [
+        {
+          "field": "year",
+          "corpus": 2000,
+          "found": 1996,
+          "source": {
+            "label": "Wikipedia (bn), \"শীর্ষেন্দু মুখোপাধ্যায়\"",
+            "url": "https://bn.wikipedia.org/wiki/শীর্ষেন্দু_মুখোপাধ্যায়"
+          },
+          "note": "The Bengali Wikipedia bibliography lists পাতালঘর under 1996, in the অদ্ভুতুড়ে (Adbhutude) series; the SFE entry \"Bengal\" gives 2000, as the corpus does. Neither says whether its year is of a magazine or a book."
+        }
+      ],
+      "recordBatch": "ctx-27"
+    },
+    {
+      "id": "frankenstein-in-baghdad",
+      "record": "full",
+      "corpus": {
+        "titles": {
+          "main": "فرانكشتاين في بغداد",
+          "mainLatin": "Frankenstein fi Baghdad (SFE: Farankanstayin fi Baghdad)",
+          "en": "Frankenstein in Baghdad"
+        },
+        "authors": [
+          {
+            "id": "ahmed-saadawi",
+            "name": "Ahmed Saadawi",
+            "nameOriginal": "أحمد سعداوي",
+            "born": 1973,
+            "country": "IQ",
+            "gender": "man"
+          }
+        ],
+        "year": 2013,
+        "bookYear": null,
+        "firstPartYear": null,
+        "format": "novel",
+        "language": "ar",
+        "country": "LB",
+        "series": null
+      },
+      "firstPublication": null,
+      "firstEdition": null,
+      "verified": [],
+      "note": "ISFDB returned HTTP 403 and could not be consulted. Sources conflict on the place of first publication. A library catalogue record gives Beirut (منشورات الجمل, 2013, 354 pp.), which is used here (country LB). SFE gives 'Cologne, Germany: Al Kamel Publishing, 2013'. The house, known in German as Al-Kamel Verlag and in Arabic as Manshurat al-Jamal ('al-Jamal' = camel), was founded in Cologne in 1983 by the Iraqi poet Khalid al-Maaly and later spread to Beirut and Baghdad (Banipal; Words Without Borders: https://wordswithoutborders.org/dispatches/article/doves-wailing-in-the-same-tree-an-interview-with-khalid-al-maaly-publisher). en.wikipedia gives only 'Iraq' and 'al-Kamel'. Booker & Daraiseh call it a 2014 novel, but the other sources say 2013. Brazilian edition: none found. The only Portuguese-language edition is European, 'Frankenstein em Bagdade' (Gradiva, Lisbon, 2021, ISBN 9789896169404), and a 2022 Brazilian university paper says no Brazilian translation existed then. No pt.wikipedia article. The author was born in 1973 in Iraq (SFE and en.wikipedia; neither names a city). No direct statement by Saadawi about Shelley's novel was found; the Frankenstein relation rests on the title, epigraph and critics. The Kitschies award (sfadb) is a minor UK prize.",
+      "proposedCorrections": [],
+      "recordBatch": "pilot"
+    }
+  ]
+}

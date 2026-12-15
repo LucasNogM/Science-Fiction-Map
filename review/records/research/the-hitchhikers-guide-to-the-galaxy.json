@@ -1,0 +1,49 @@
+{
+  "id": "the-hitchhikers-guide-to-the-galaxy",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "The novel adapts the first four episodes of Adams's BBC radio comedy series (broadcast from 1978); it was first published as a paperback original by Pan Books, London, on 12 October 1979, under the title The Hitch Hiker's Guide to the Galaxy.",
+  "firstEdition": { "publisher": "Pan Books", "place": "London", "year": 1979 },
+  "authors": [
+    { "id": "douglas-adams", "name": "Douglas Adams", "nameOriginal": null, "born": 1952, "died": 2001, "country": "GB", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Ditmar Award", "category": "International Fiction", "year": 1980, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Douglas Adams", "url": "https://www.sfadb.com/Douglas_Adams" } }
+  ],
+  "synopsis": "Arthur Dent wakes to find his English country house about to be demolished for a bypass. His friend Ford Prefect, secretly a researcher for the Hitchhiker's Guide to the Galaxy from near Betelgeuse, takes him to the pub and then aboard a Vogon ship just as the Vogons destroy Earth to make way for a hyperspace bypass. After being subjected to Vogon poetry, the two are thrown out of an airlock and rescued, by an absurdly improbable chance, by the Heart of Gold, a ship powered by the Infinite Improbability Drive and stolen by the galactic president Zaphod Beeblebrox, travelling with Trillian and the depressed robot Marvin. They land on the legendary planet-building world Magrathea, where the planet designer Slartibartfast tells Arthur that the computer Deep Thought found the Answer to Life, the Universe and Everything, 42, and that Earth was a greater computer built to find the Question, destroyed five minutes before finishing. Trillian's pet mice, the hyperintelligent beings behind the project, try to buy Arthur's brain; the friends escape, survive a police ambush when Marvin talks the police ship into suicide, and leave Magrathea for a restaurant at the end of the universe.",
+  "readings": "The SFE entry reads the Guide as satire whose 'underlying corrosiveness of wit' grows through the sequence: Earth turns out to be a computer built to find the question to 'life, the universe and everything' and is destroyed minutes before it can, so the joke itself mocks the hope of finding meaning. In retrospect, the entry argues, 'a satirist's intrinsic failure to be amused by pain' underlay even the most ebullient early moments, and it judges that the Guide 'has become folklore'. Contemporary reviewers stressed the comedy: Greg Costikyan praised its 'superb English wit' and C. J. Henderson called it 'silly, happy, absurd stuff'. Its attitude is comic and sceptical rather than alarmed: bureaucracy, technology and cosmic purpose are all treated as absurd.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Adams, Douglas\"", "url": "https://sf-encyclopedia.com/entry/adams_douglas" },
+    { "label": "Wikipedia (en), \"The Hitchhiker's Guide to the Galaxy (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)", "note": "Plot; publication date; reviews by Greg Costikyan (Ares, 1981) and C. J. Henderson (Pegasus)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:H2G2_UK_front_cover.jpg",
+    "edition": "Pan Books, London, paperback, cover design by Hipgnosis with Ian Wright",
+    "isFirstEdition": false,
+    "notes": "Non-free file on English Wikipedia (fair use), captioned in the novel's infobox as the 'original UK paperback edition'; the file page notes the same cover was reprinted in a commemorative edition after Adams's death in 2001, so the scan may come from that later printing rather than the 1979 first printing. The design is the first edition's, but the printing is not confirmed. No cover of the Pan edition found on Wikimedia Commons."
+  },
+  "relationLeads": [
+    {
+      "work": "The Hitchhiker's Guide to the Galaxy, radio series (Douglas Adams, 1978)",
+      "corpusId": null,
+      "type": "rewriting",
+      "direction": "earlier",
+      "quote": "It was adapted from the first four parts of his radio comedy series",
+      "source": { "label": "Wikipedia (en), \"The Hitchhiker's Guide to the Galaxy (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)", "note": "A BBC radio series, not a printed work; the SFE also says the Guide 'first appeared' as a BBC radio series in 1978." }
+    },
+    {
+      "work": "The Restaurant at the End of the Universe (Douglas Adams, 1980)",
+      "corpusId": "the-restaurant-at-the-end-of-the-universe",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "Followed by: The Restaurant at the End of the Universe",
+      "source": { "label": "Wikipedia (en), \"The Hitchhiker's Guide to the Galaxy (novel)\"", "url": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)", "note": "Infobox; the lead also names it as the second book of the series, published in 1980." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (Pan Books, London, 1979) and Wikipedia (Pan Books, London, 12 October 1979). The SFE gives the first edition's title as 'The Hitch Hiker's Guide to the Galaxy' (two words); this is a spelling variant of the main title, not a different title, so no correction is made. sfadb lists no other award for the novel; the 1980 Ditmar Pat Terry Award is listed without a work and is not counted. Bestseller lists and reader polls (Sunday Times no. 1, BBC Big Read 4th, Waterstone's 1996) are lists, not awards."
+}

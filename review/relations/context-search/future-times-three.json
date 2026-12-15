@@ -1,0 +1,26 @@
+{
+  "work": "future-times-three",
+  "relations": [
+    {
+      "source": "the-time-machine",
+      "target": "future-times-three",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 2,
+      "description": "Barjavel's novel takes from Wells the solitary scientist who travels in time and reuses Wells's theme of human degeneration (Eloi and Morlocks) in its far future; French Wikipedia calls it 'very evidently inspired' by The Time Machine.",
+      "sources": [
+        {
+          "label": "French Wikipedia: Le Voyageur imprudent",
+          "url": "https://fr.wikipedia.org/wiki/Le_Voyageur_imprudent",
+          "note": "Says the novel 'est très évidemment inspiré de La Machine à explorer le temps de H. G. Wells', takes up the concept of the scientist as solitary time traveller, and reuses the Eloi/Morlock degeneration theme."
+        }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "English Wikipedia: Future Times Three", "url": "https://en.wikipedia.org/wiki/Future_Times_Three" },
+    { "label": "French Wikipedia: Le Voyageur imprudent", "url": "https://fr.wikipedia.org/wiki/Le_Voyageur_imprudent" },
+    { "label": "SFE: Barjavel, René (HTTP 429)", "url": "https://sf-encyclopedia.com/entry/barjavel_rene" }
+  ],
+  "notes": "SFE returned HTTP 429; not retried. Both Wikipedias credit the novel as the first to state the grandfather paradox (clearly only in the 1958 postscript), but name no later literary work that drew on it; the 1982 TV film adaptation does not count."
+}

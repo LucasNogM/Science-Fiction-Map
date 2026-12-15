@@ -1,0 +1,38 @@
+{
+  "id": "after-a-million-years",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "titles.en", "format"],
+    "corrections": [
+      {
+        "field": "titles.en",
+        "corpus": "After a Million Years",
+        "found": "A Million Years After",
+        "source": { "label": "Dragutin J. Ilić, A Million Years After, trans. Marko Đurišić et al., ed. Zorica Đergović-Joksimović, introduction by Bojan Jović (Belgrade: Institute for Literature and Arts; Novi Sad: Faculty of Philosophy, 2016)", "url": "http://digitalna.ff.uns.ac.rs/sites/default/files/db/books/978-86-6065-352-1.pdf", "note": "The only published English translation uses 'A Million Years After'; English Wikipedia uses 'After a Million Years' in its external link (and 'After Million of Years' in the text). Which counts as the usual English title is for the reviewer." }
+      }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "First published in instalments in the Belgrade magazine Kolo, issues 15 and 16 of 1889 (2 June to 10 September 1889), as a 'tragicomedy in three acts with a prologue'. The 2016 English edition says instead that it first appeared in the magazine Javor in 1889. First staged in 1995 at the National Theatre in Belgrade, directed by Saša Latinović.",
+  "firstEdition": { "publisher": "Narodna biblioteka Srbije and Dečje novine", "place": "Belgrade and Gornji Milanovac", "year": 1988 },
+  "authors": [
+    { "id": "dragutin-j-ilic", "name": "Dragutin J. Ilić", "nameOriginal": "Драгутин Ј. Илић", "born": 1858, "died": 1926, "country": "RS", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "A million years from now, on the forested site where Paris once stood, Nathan the Wise and his son Daniel, the last two humans, hide from the Spirit-world, an emotionless, long-lived new race that rules Earth and colonises the planets. The scientist Zoran captures them and presents them, caged, to his wife Svetlana, who studies them as rare animals while Mercurian emissaries scheme to take them as specimens. Daniel falls in love with Svetlana, who cannot understand love and offers kisses as a cure. Realising she sees him only as a specimen, he stabs himself; Nathan follows him. Svetlana notes that the skins can be stitched, keeps Daniel and hands Nathan to Mercury.",
+  "readings": "Bojan Jović (introduction to the 2016 translation) reads it as a dystopian, serio-comic drama in the Menippean tradition about uncontrolled science and technology: the purely rational Spirit-people are superior yet incomplete and somewhat comical, while unbalanced human passion is self-destructive. It ends in humanity's extinction through the suicides of its last two members.",
+  "contentSources": [
+    { "label": "Serbian Wikipedia, \"После милијон година\"", "url": "https://sr.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5_%D0%BC%D0%B8%D0%BB%D0%B8%D1%98%D0%BE%D0%BD_%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0" },
+    { "label": "Bojan Jović, \"Dragutin J. Ilić's SF drama of (mis)understanding\", introduction to Dragutin J. Ilić, A Million Years After (Belgrade and Novi Sad, 2016)", "url": "http://digitalna.ff.uns.ac.rs/sites/default/files/db/books/978-86-6065-352-1.pdf", "note": "Read in place of the SFE entry 'Yugoslavia', which could not be reached; the volume also contains the full play and three reviews (Milica Živković, Ivana Đurić Paunović, Tijana Tropin)." },
+    { "label": "Wikipedia, Dragutin Ilić", "url": "https://en.wikipedia.org/wiki/Dragutin_Ili%C4%87" }
+  ],
+  "coverCandidate": {
+    "kind": "title-page",
+    "filePage": "https://commons.wikimedia.org/wiki/File:Prva_stranica_drame_%22Posle_milijon_godina%22.png",
+    "edition": "Kolo, Belgrade, 1889 (first page of the play in the magazine)",
+    "isFirstEdition": true,
+    "notes": "On Commons, tagged public domain (Public Domain Mark), uploaded 1 March 2026; the file page gives no source or periodical, but the Serbian Wikipedia infobox caption says it shows the first instalment as printed in Kolo in 1889. The uploader's summary calls it a clipping of a non-free work, at odds with the public-domain tag, and a US public-domain tag is still missing: check before use. It is the first page of the play's text, not a cover; there was no book edition before 1988."
+  },
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "The SFE entry 'Yugoslavia' could not be reached (connection reset on every attempt). Doubt on the first venue: Serbian Wikipedia (and, per the screening, the SFE) give Kolo, 1889, while the 2016 English edition (title-page verso and editor's note) gives Javor, 1889; the year agrees. English Wikipedia's works list gives 1888 and its lead 1889 as the year of writing. The 1988 facsimile (ed. Sava Damjanov) shares its volume with Ilić's Sekund večnosti; Serbian Wikipedia calls a 2017 Portalibris edition the third. A second, revised manuscript version from about 25 years after publication is kept at the Serbian Academy of Arts and Sciences (Jović). Born 2 or 14 February 1858 (Old and New Style), died 1 May 1926, both in Belgrade."
+}

@@ -1,0 +1,55 @@
+{
+  "coder": "final (adjudicated)",
+  "codebookVersion": "1.0",
+  "works": [
+    {
+      "id": "war-with-the-newts",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        {
+          "code": "alien-contact",
+          "mode": "satirizes"
+        },
+        {
+          "code": "alien-invasion",
+          "mode": "subverts"
+        }
+      ],
+      "questions": [
+        {
+          "code": "corporate-power",
+          "weight": 3
+        },
+        {
+          "code": "war-violence",
+          "weight": 2
+        },
+        {
+          "code": "colonialism-empire",
+          "weight": 2
+        },
+        {
+          "code": "race-racism",
+          "weight": 2
+        },
+        {
+          "code": "collective-response",
+          "weight": 1
+        },
+        {
+          "code": "history-civilization",
+          "weight": 1
+        }
+      ],
+      "stance": {
+        "society": -1,
+        "novum": -2,
+        "horizon": -1,
+        "ambivalent": false
+      },
+      "proposals": [],
+      "notes": "kept alien-invasion (A, C); dropped future-war (B); kept history-civilization (A, C); dropped personhood (B)"
+    }
+  ]
+}

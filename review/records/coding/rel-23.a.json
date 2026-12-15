@@ -1,0 +1,186 @@
+{
+  "coder": "rel-23 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "cities-in-flight",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "develops" },
+        { "code": "deep-time", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "technology-progress", "weight": 1 },
+        { "code": "mortality", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the spindizzy and the flying Okie cities; the anti-agathic drugs (longevity-immortality) also run through all four novels and were the fourth candidate, left out for the end of the universe in The Triumph of Time. Horizon 0 rather than -1: the Spenglerian cycle and the death of the universe are fatalistic, but the last novel ends with the birth of new universes ('a dawn as well as a twilight')."
+    },
+    {
+      "id": "time-and-again",
+      "gate1": "boundary",
+      "boundaryKind": "science-fantasy",
+      "novum": [
+        { "code": "time-travel", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary agreed: SFE says it 'equipoises sf and fantasy tropes' (time travel by self-hypnosis inside a government project). Scientific-responsibility for Si's choice to unmake the project before it can alter history for the military. Society 0 rather than -1: the 1970 present is criticised through Si's growing abhorrence, but both New Yorks are ordinary historical societies, and the critique of the present is carried by technology-progress."
+    },
+    {
+      "id": "again-dangerous-visions",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "freedom-control", "weight": 1 },
+        { "code": "race-racism", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Anthology coded by what recurs (near-future societies of media power, drugs, medicine and overpopulation) and by the two stories criticism singles out: Le Guin's 'The Word for World Is Forest' (colonists and a native people) and Russ's 'When It Changed' (a colony of women). Horizon 0 rather than -1: the book is mostly critical and the singled-out stories end in loss, but across 46 stories the outlook is mixed."
+    },
+    {
+      "id": "the-gods-themselves",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alien-contact", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "scientific-responsibility", "weight": 3 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "technology-progress", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Inter-Universe Electron Pump is also a source of new energy (environmental-engineering), which parallel-worlds and new-physics cover here. Collective-response could be central (the title: no one will give up cheap energy for a warning); kept at 2 beside scientific-responsibility. Novum -1: the Pump is a threat for most of the book, though science supplies the fix in the third part."
+    },
+    {
+      "id": "when-it-changed",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "subverts" },
+        { "code": "genetic-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode subverts because Russ's afterword says she wrote it against male writers' all-female societies (women writhing with lust or a static beelike society); develops would be the alternative. Genetic-engineering is the merging of ova by which Whileaway reproduces. Horizon -1 rather than -2: Janet knows Whileaway will be absorbed, but the story ends in grief and resistance, not foreclosure stated as fact."
+    },
+    {
+      "id": "gravitys-rainbow",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary agreed: a postmodern historical novel whose sf element is Slothrop's power to predict or attract V-2 strikes, perhaps through Jamf's infant conditioning; fabulation is a possible kind. The invented S-Gerät and Imipolex G could add extraordinary-invention. Horizon -2 for the final rocket over the cinema, though Weisenburger reads a theme of anticipated redemption; society -1 rather than -2 because the system of 'They' is paranoid and uncertain rather than a depicted dystopia."
+    },
+    {
+      "id": "the-girl-who-was-plugged-in",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "cyborgs-body-modification", "mode": "develops" },
+        { "code": "artificial-life", "mode": "develops" },
+        { "code": "alternative-society", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [
+        "No code covers the remote operation of another body (telepresence): P. Burke, wired into a console, lives through the vat-grown Delphi. Coded cyborgs-body-modification as nearest; its includes could name 'bodies operated remotely through a machine link', or mind-uploading's 'technological body swaps' could be widened to it."
+      ],
+      "notes": "Artificial-life for Delphi, a body grown without a working brain; alternative-society for the near future where advertising is banned and corporations sell through manufactured celebrities. Mode develops rather than originates, though critics call it proto-cyberpunk."
+    },
+    {
+      "id": "before-the-golden-age",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "space-travel", "mode": "conventional" },
+        { "code": "alien-contact", "mode": "conventional" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "otherness", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Anthology coded by what recurs in its 1931-1938 pulp stories: interplanetary voyages, aliens met on other worlds or on Earth, and travel in time ('World of the Red Sun', 'The Moon Era', 'Past, Present and Future'); evolution for 'The Man Who Evolved' and 'Devolution'. Mode conventional for the anthology as a retrospective of pulp conventions, though some stories developed them ('Sidewise in Time'). Art-culture for Asimov's commentary, a memoir of what these stories did to a young reader."
+    },
+    {
+      "id": "orbitsville",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artifacts-megastructures", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "corporate-power", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 0, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "History-civilization for the ending: with limitless room humanity loses the wish to travel, spaceflight stops and the sphere becomes its 'last resting place'. Novum 0 rather than -1: the sphere is the book's wonder for most of its length and turns into stagnation only at the end; the gloom shows in the horizon. Society -1 for Starflight's monopoly and its vindictive president."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "quarantine",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as a hardback, Quarantine, by Legend, London, in 1992, with cover art by Peter Gudynas; it was the first volume of Egan's loose Subjective Cosmology sequence.",
+  "firstEdition": { "publisher": "Legend", "place": "London", "year": 1992 },
+  "authors": [
+    { "id": "greg-egan", "name": "Greg Egan", "nameOriginal": null, "born": 1961, "died": null, "country": "AU", "gender": "man" }
+  ],
+  "awards": [
+    { "award": "Ditmar Award", "category": "Long Fiction", "year": 1993, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" } },
+    { "award": "Seiun Award", "category": "Translated Long Fiction", "year": 2000, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Greg Egan", "url": "https://www.sfadb.com/Greg_Egan" }, "note": "For the Japanese translation; sfadb's category is 'overseas long fiction'." }
+  ],
+  "synopsis": "Since 2034 an impenetrable alien Bubble has hidden the stars from the Solar System. Nick, an ex-policeman turned private investigator who numbs his grief for his dead wife with neural mods, is hired to find Laura, kidnapped from a mental institution. Her captors, the Ensemble, bind him with a loyalty mod and set him guarding their Eigenmod, which lets a brain stay 'smeared' across quantum possibilities and choose which one becomes real. Using it, Nick reaches Laura, who reveals that the Bubble shields smeared alien minds from humanity's collapsing of the wave function. A rogue faction makes the mod contagious; New Hong Kong dissolves into impossibilities and millions die. Freed of his mods, in a refugee camp, Nick wonders whether smeared humanity collapsed back or spread into the universe.",
+  "readings": "Van Ikin (Sydney Morning Herald, as Wikipedia reports) called it the 'fastest-moving Australian sf novel yet', granting that traditional humanists might find hollow its surrender to technology, in a world where trusting cherished values or new mod software makes little difference; Colin Steele (SF Commentary) found it 'a work of staggering imagination but flawed incompleteness'.",
+  "contentSources": [
+    { "label": "Wikipedia (en), Quarantine (Egan novel)", "url": "https://en.wikipedia.org/wiki/Quarantine_(Egan_novel)" },
+    { "label": "The Encyclopedia of Science Fiction, entry \"Egan, Greg\"", "url": "https://sf-encyclopedia.com/entry/egan_greg" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Quarantine_(Greg_Egan_novel)_cover_art.jpg",
+    "edition": "Probably Legend, London, 1992",
+    "isFirstEdition": false,
+    "notes": "Fair-use file in the English Wikipedia infobox; its description names neither the edition nor the artist, and gives as source an sfreviews.com page whose URL carries the year 1992. It may show the Legend first edition (cover art by Peter Gudynas, per the SFE), but this is not confirmed, so it is marked as not the first edition until a reviewer checks it. Nothing on Wikimedia Commons. License would be citation."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "Year, publisher and author agree in the SFE (Legend, London, 1992) and the English Wikipedia (Legend, 1992, 280 pages). The Wikipedia infobox oddly calls Legend's edition the 'initial Australian publication'; the SFE gives London, which supports the corpus country GB. The readings come from Wikipedia's reception section, which summarizes two Australian reviews; the SFE offers no clear verdict on this novel beyond calling its plot 'extremely intricate'."
+}

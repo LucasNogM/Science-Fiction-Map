@@ -1,0 +1,39 @@
+{
+  "id": "star-maker",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published as a book by Methuen and Co, London, in 1937 (339 pages), with jacket artwork the SFE credits to Bip Pares. No earlier serial is recorded; drafts of it were published posthumously as Nebula Maker (1976).",
+  "firstEdition": { "publisher": "Methuen", "place": "London", "year": 1937 },
+  "authors": [
+    { "id": "olaf-stapledon", "name": "Olaf Stapledon", "nameOriginal": null, "born": 1886, "died": 1950, "country": "GB", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "An Englishman on a suburban hilltop at night is drawn out of his body by unexplained means and finds he can travel through space as a disembodied viewpoint. On the Other Earth, a world like ours in an earlier age, he shares the mind of a native philosopher, whose sharper senses of taste and smell show him how relative human values are. More minds join theirs as they travel, and the account widens from single worlds to whole types: strange mankinds such as the Human Echinoderms, and a long symbiosis of ichthyoids and arachnoids whose united civilisation intervenes at the last moment to stop another world from imposing its mind on others. Worlds wage war, form communities and link into a galactic mind; stars and nebulae prove to be minded too. At the 'supreme moment of the cosmos' the collective mind, the narrator within it, touches the Star Maker, who judges his creation as an artist would, without pity for those who suffer in it. In a vision the narrator watches the Star Maker make and discard universe after universe, ours among the immature ones, up to an ultimate cosmos. He then finds himself back on Earth, at the place and moment he left, and resumes his life.",
+  "readings": "The SFE calls it 'often regarded as Stapledon's greatest work': its scope, inventiveness, prose and attempt at a philosophy for modern people 'permit cautious comparison' with Dante's Divine Comedy. It reads the book's xenobiology as metaphors for community, the human couple as microcosm and a cosmos of minded worlds as macrocosm, and its climax as the discovery of the Star Maker's 'pitiless nature'. Wikipedia names its themes as the nature of life and mortality, 'progressive unity' within and between civilisations, collective minds, and the relation of creator to creation, including the creator's detachment from suffering; Stapledon called it 'an essay in myth making'. Admirers include Clarke ('probably the most powerful work of imagination ever written'), Aldiss and Borges; C. S. Lewis called the ending 'sheer devil worship'. Its attitude is reverent awe before a cosmos indifferent to suffering, joined to a hope for community.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Stapledon, Olaf\"", "url": "https://sf-encyclopedia.com/entry/stapledon_olaf" },
+    { "label": "Wikipedia, Star Maker", "url": "https://en.wikipedia.org/wiki/Star_Maker" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Starmaker_firstedition.jpg",
+    "edition": "Methuen, London, 1937 (dust jacket)",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 232 x 348 px), captioned 'First Edition cover', source an eBay UK listing; not on Wikimedia Commons. Artist not named on the file page; the SFE credits the first edition's artwork to Bip Pares. License would be 'citation'."
+  },
+  "relationLeads": [
+    {
+      "work": "Last and First Men (Olaf Stapledon, 1930)",
+      "corpusId": "last-and-first-men",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "Continuing the theme of the author's previous book, Last and First Men (1930)—which narrated a history of the human species ...",
+      "source": { "label": "Wikipedia, Star Maker", "url": "https://en.wikipedia.org/wiki/Star_Maker", "note": "The Last and First Men article also says Star Maker 'could also be considered a sequel to Last and First Men'; the SFE calls Star Maker the capstone of the Future History/Last Men sequence. The corpus records Star Maker with no series." }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, publisher, author and title agree in the SFE (Methuen, London, 1937) and Wikipedia (Methuen, 1937, 339 pages). No award or poll place: the sfadb page for Stapledon lists only career honours and Retro Hugo nominations for other books, and no Retro Hugos exist for 1937. Not a relation lead, because the source is not a work of fiction: Freeman Dyson admitted 'basing his concept of Dyson spheres on a section of the book' (Wikipedia). The corpus records no series for Star Maker while the SFE and Wikipedia treat it as continuing Last and First Men; worth a look by whoever reviews series."
+}

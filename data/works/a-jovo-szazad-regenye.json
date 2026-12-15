@@ -1,0 +1,154 @@
+{
+  "id": "a-jovo-szazad-regenye",
+  "titles": {
+    "main": "A jövő század regénye"
+  },
+  "authors": [
+    "mor-jokai"
+  ],
+  "year": 1872,
+  "format": "novel",
+  "language": "hu",
+  "country": "HU",
+  "traditions": [
+    "central-eastern-european"
+  ],
+  "movements": [
+    "future-war-fiction"
+  ],
+  "subgenres": [
+    {
+      "id": "utopia",
+      "evidence": "named",
+      "source": {
+        "label": "Wikipédia (hu): A jövő század regénye",
+        "url": "https://hu.wikipedia.org/wiki/A_j%C3%B6v%C5%91_sz%C3%A1zad_reg%C3%A9nye",
+        "note": "\"utópisztikus alkotásnak\" (a utopian work); its second part presents the state of \"Otthon\" as a utopia"
+      }
+    },
+    {
+      "id": "extraordinary-voyage",
+      "evidence": "inferred",
+      "reason": "An edisonade: the inventor Dávid Tatrangi builds a flying machine from the new substance ichor and with it defeats the invaders."
+    }
+  ],
+  "venue": "book",
+  "relevance": {
+    "influence": 1,
+    "acclaim": 0,
+    "reach": 1,
+    "historicalRole": 1,
+    "representativeness": 1,
+    "innovation": 1,
+    "traditionStanding": 2,
+    "justification": {
+      "en": "SFE's \"Hungary\" entry calls it \"Jókai's most significant sf novel\" and summarizes its plot over several sentences; the Jókai entry calls it \"a dazzlingly inventive tale of the future\". Only a German translation (Pester Lloyd, 1873; Pozsony, 1879); unprinted from 1928 to 1981. No awards, lists or adaptations. A single 2.",
+      "es": "La entrada “Hungary” de la SFE la llama “la novela de CF más significativa de Jókai” y resume su argumento en varias frases; la entrada sobre Jókai la llama “un relato del futuro deslumbrantemente imaginativo”. Solo una traducción, al alemán (Pester Lloyd, 1873; Pozsony, 1879); sin reimprimir de 1928 a 1981. Sin premios, listas ni adaptaciones. Un solo 2.",
+      "esFrom": "4c417ea7",
+      "pt": "O verbete “Hungary” da SFE o chama de “o romance de FC mais significativo de Jókai” e resume seu enredo ao longo de várias frases; o verbete sobre Jókai o chama de “uma história do futuro deslumbrantemente inventiva”. Só uma tradução alemã (Pester Lloyd, 1873; Pozsony, 1879); sem reedições de 1928 a 1981. Nenhum prêmio, lista ou adaptação. Um único 2.",
+      "ptFrom": "4c417ea7"
+    },
+    "sources": [
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Hungary\"",
+        "url": "https://sf-encyclopedia.com/entry/hungary"
+      },
+      {
+        "label": "The Encyclopedia of Science Fiction, entry \"Jókai, Mór\"",
+        "url": "https://sf-encyclopedia.com/entry/jokai_mor"
+      },
+      {
+        "label": "Hungarian Wikipedia, \"A jövő század regénye\"",
+        "url": "https://hu.wikipedia.org/wiki/A_jövő_század_regénye",
+        "note": "Pointer to editions, the German translation and the postwar ban."
+      }
+    ]
+  },
+  "codebookVersion": "2.0",
+  "novum": [
+    {
+      "code": "future-war",
+      "mode": "develops",
+      "description": {
+        "en": "From 1952 Nihil, an anarchist Russian state, invades the Habsburg monarchy and bombs its army from balloons, until the Székely inventor Dávid Tatrangi defeats it with airplanes made of ichor, a volcanic substance, a weapon that forces the powers to disarm and wins a final air battle against a rebuilt Russian air fleet.",
+        "es": "A partir de 1952, Nihil, un Estado ruso anarquista, invade la monarquía de los Habsburgo y bombardea su ejército desde globos, hasta que el inventor székely Dávid Tatrangi lo derrota con aviones hechos de icor, una sustancia volcánica, un arma que obliga a las potencias a desarmarse y gana una última batalla aérea contra una flota aérea rusa reconstruida.",
+        "esFrom": "9d82054d",
+        "pt": "A partir de 1952, Nihil, um Estado russo anarquista, invade a monarquia dos Habsburgo e bombardeia seu exército a partir de balões, até que o inventor sículo Dávid Tatrangi o derrota com aviões feitos de ichor, uma substância vulcânica, arma que obriga as potências a se desarmar e vence uma batalha aérea final contra uma frota aérea russa reconstruída.",
+        "ptFrom": "9d82054d"
+      }
+    },
+    {
+      "code": "alternative-society",
+      "mode": "conventional",
+      "description": {
+        "en": "Exiled by the peace treaty to the Danube Delta, Tatrangi and thousands of soldiers found Otthon ('Home'), a free shareholder commonwealth, and the novel ends in world peace and scientific progress.",
+        "es": "Desterrados por el tratado de paz al delta del Danubio, Tatrangi y miles de soldados fundan Otthon (“Hogar”), una libre comunidad de accionistas, y la novela termina en la paz mundial y el progreso científico.",
+        "esFrom": "c9377fb6",
+        "pt": "Exilados no delta do Danúbio pelo tratado de paz, Tatrangi e milhares de soldados fundam Otthon (“Lar”), uma comunidade livre formada por acionistas, e o romance termina com paz mundial e progresso científico.",
+        "ptFrom": "c9377fb6"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "code": "war-violence",
+      "weight": 3
+    },
+    {
+      "code": "good-society",
+      "weight": 2
+    },
+    {
+      "code": "technology-progress",
+      "weight": 2
+    },
+    {
+      "code": "nation-nationalism",
+      "weight": 2
+    },
+    {
+      "code": "heroism-leadership",
+      "weight": 1
+    }
+  ],
+  "stance": {
+    "society": 1,
+    "novum": 1,
+    "horizon": 2,
+    "ambivalent": false,
+    "note": {
+      "en": "Otthon and the peace that follows are offered as a better order, but the dystopian first half and social ideas critics find naive or contrived keep it short of a model (+1). The ichor airplane is presented as the weapon that ends war (+1), and the novel closes on world peace and scientific progress (+2).",
+      "es": "Otthon y la paz que sigue se ofrecen como un orden mejor, pero la primera mitad distópica y unas ideas sociales que los críticos consideran ingenuas o artificiosas le impiden ser un modelo (+1). El avión de icor se presenta como el arma que pone fin a la guerra (+1), y la novela se cierra con la paz mundial y el progreso científico (+2).",
+      "esFrom": "91383cdb",
+      "pt": "Otthon e a paz que se segue são oferecidos como uma ordem melhor, mas a primeira metade distópica e ideias sociais que os críticos acham ingênuas ou forçadas não deixam que essa ordem chegue a ser um modelo (+1). O avião de ichor é apresentado como a arma que acaba com a guerra (+1), e o romance se encerra com paz mundial e progresso científico (+2).",
+      "ptFrom": "91383cdb"
+    }
+  },
+  "cover": {
+    "kind": "title-page",
+    "edition": {
+      "publisher": "Athenaeum",
+      "place": "Pest",
+      "year": 1872
+    },
+    "firstEdition": true,
+    "license": "public-domain",
+    "source": {
+      "label": "commons.wikimedia.org, \"Jövőszázadelsőcím.png\"",
+      "url": "https://commons.wikimedia.org/wiki/File:J%C3%B6v%C5%91sz%C3%A1zadels%C5%91c%C3%ADm.png"
+    },
+    "credit": "Jókai Mór"
+  },
+  "confidence": {
+    "level": "high",
+    "verified": [
+      "year",
+      "authors",
+      "titles.main",
+      "format",
+      "titles.pt",
+      "cover"
+    ],
+    "note": "The SFE entries 'Jókai, Mór' and 'Hungary' could not be read (connection reset on every attempt); the Hungarian article and the English author article stood in. No awards (the SFADB has no page for Jókai's works; none expected for 1872). The corpus has no English title; English Wikipedia uses both 'Novel of the Next Century' and 'The Novel of the Coming Century' for this untranslated book. English Wikipedia says two volumes, the Hungarian article nine (1872-1874). Jókai was born in Komárom, now Komárno, Slovakia; country kept as HU."
+  }
+}

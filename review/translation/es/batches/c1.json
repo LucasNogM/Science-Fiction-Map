@@ -1,0 +1,870 @@
+{
+  "about": "the codebook: each code's definition, what it includes and what it excludes (the labels come from the glossary)",
+  "items": [
+    {
+      "key": "codebook.json::codes[0].definition",
+      "en": "A non-biological mind: a computer, program or network that thinks, decides or is aware of itself.",
+      "context": "novum code \"Artificial intelligence\" (artificial-intelligence): its definition"
+    },
+    {
+      "key": "codebook.json::codes[0].includes",
+      "en": "Disembodied AIs, ship minds, intelligences that emerge from networks.",
+      "context": "novum code \"Artificial intelligence\" (artificial-intelligence): its includes"
+    },
+    {
+      "key": "codebook.json::codes[0].excludes",
+      "en": "Artificial beings whose body is the point (use robots-androids); automation with no mind behind it.",
+      "context": "novum code \"Artificial intelligence\" (artificial-intelligence): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[1].definition",
+      "en": "Artificial beings built to act in the physical world, often in human form.",
+      "context": "novum code \"Robots and androids\" (robots-androids): its definition"
+    },
+    {
+      "key": "codebook.json::codes[1].includes",
+      "en": "Robots, androids, automatons and replicants, whatever they are made of (the robots of R.U.R. are synthetic organic matter).",
+      "context": "novum code \"Robots and androids\" (robots-androids): its includes"
+    },
+    {
+      "key": "codebook.json::codes[1].excludes",
+      "en": "Living beings created in a laboratory (use artificial-life); humans fitted with machines (use cyborgs-body-modification).",
+      "context": "novum code \"Robots and androids\" (robots-androids): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[2].definition",
+      "en": "Computer networks or information spaces that people inhabit, navigate or are shaped by.",
+      "context": "novum code \"Networks and cyberspace\" (networks-cyberspace): its definition"
+    },
+    {
+      "key": "codebook.json::codes[2].includes",
+      "en": "Cyberspace, metaverses, pervasive computing, machine-mediated communication, hacking.",
+      "context": "novum code \"Networks and cyberspace\" (networks-cyberspace): its includes"
+    },
+    {
+      "key": "codebook.json::codes[2].excludes",
+      "en": "Worlds that are simulations indistinguishable from reality (use simulated-reality).",
+      "context": "novum code \"Networks and cyberspace\" (networks-cyberspace): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[3].definition",
+      "en": "The world the characters experience is, or may be, artificial: a simulation, an illusion, a constructed reality.",
+      "context": "novum code \"Simulated reality\" (simulated-reality): its definition"
+    },
+    {
+      "key": "codebook.json::codes[3].includes",
+      "en": "Simulations mistaken for reality, nested realities, reality breaking down.",
+      "context": "novum code \"Simulated reality\" (simulated-reality): its includes"
+    },
+    {
+      "key": "codebook.json::codes[3].excludes",
+      "en": "Network spaces entered knowingly (use networks-cyberspace); hallucinations with nothing at stake about what is real.",
+      "context": "novum code \"Simulated reality\" (simulated-reality): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[4].definition",
+      "en": "A mind is copied, moved or stored outside its original body.",
+      "context": "novum code \"Mind uploading and transfer\" (mind-uploading): its definition"
+    },
+    {
+      "key": "codebook.json::codes[4].includes",
+      "en": "Uploads, backups and new bodies, technological body swaps, digital afterlives.",
+      "context": "novum code \"Mind uploading and transfer\" (mind-uploading): its includes"
+    },
+    {
+      "key": "codebook.json::codes[4].excludes",
+      "en": "Contact between minds (use psi-powers).",
+      "context": "novum code \"Mind uploading and transfer\" (mind-uploading): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[5].definition",
+      "en": "Minds made of many: group minds, hive minds, individuals merged into one awareness, by any means.",
+      "context": "novum code \"Collective minds\" (collective-minds): its definition"
+    },
+    {
+      "key": "codebook.json::codes[5].includes",
+      "en": "Telepathic communion, hive species, planetary or cosmic minds formed by joining many.",
+      "context": "novum code \"Collective minds\" (collective-minds): its includes"
+    },
+    {
+      "key": "codebook.json::codes[5].excludes",
+      "en": "Telepathy between individuals who stay separate (use psi-powers); a single machine mind (use artificial-intelligence).",
+      "context": "novum code \"Collective minds\" (collective-minds): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[6].definition",
+      "en": "Living beings created, assembled or brought back to life by science.",
+      "context": "novum code \"Artificial life\" (artificial-life): its definition"
+    },
+    {
+      "key": "codebook.json::codes[6].includes",
+      "en": "Reanimation, synthetic organisms, laboratory creatures, organs or bodies kept alive artificially.",
+      "context": "novum code \"Artificial life\" (artificial-life): its includes"
+    },
+    {
+      "key": "codebook.json::codes[6].excludes",
+      "en": "Changes to existing species (use genetic-engineering or biological-alteration).",
+      "context": "novum code \"Artificial life\" (artificial-life): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[7].definition",
+      "en": "Deliberate design of heredity or reproduction: engineered organisms, designer humans, cloning, artificial gestation.",
+      "context": "novum code \"Genetic and reproductive engineering\" (genetic-engineering): its definition"
+    },
+    {
+      "key": "codebook.json::codes[7].includes",
+      "en": "Cloning, de-extinction, gene-edited species, selective breeding programmes, engineered plagues when the engineering is the point.",
+      "context": "novum code \"Genetic and reproductive engineering\" (genetic-engineering): its includes"
+    },
+    {
+      "key": "codebook.json::codes[7].excludes",
+      "en": "Changes to an individual body after birth (use biological-alteration).",
+      "context": "novum code \"Genetic and reproductive engineering\" (genetic-engineering): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[8].definition",
+      "en": "Existing bodies or species changed by science or by nature: mutation, enhancement, uplift, surgical transformation.",
+      "context": "novum code \"Biological alteration\" (biological-alteration): its definition"
+    },
+    {
+      "key": "codebook.json::codes[8].includes",
+      "en": "Intelligence enhancement, uplifted animals, mutant humans, humans whose biology differs from ours (in sex, for instance), the divergent evolution of humanity, drugs that remake the body or mind; organ and limb transplants; species-wide sterility or a collapse of fertility.",
+      "context": "novum code \"Biological alteration\" (biological-alteration): its includes"
+    },
+    {
+      "key": "codebook.json::codes[8].excludes",
+      "en": "Designed heredity (use genetic-engineering); machine parts (use cyborgs-body-modification); devices that shape mood or emotion (use social-engineering).",
+      "context": "novum code \"Biological alteration\" (biological-alteration): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[9].definition",
+      "en": "Human bodies merged with machines or radically rebuilt by technology.",
+      "context": "novum code \"Cyborgs and body modification\" (cyborgs-body-modification): its definition"
+    },
+    {
+      "key": "codebook.json::codes[9].includes",
+      "en": "Implants, prosthetics, cyborgs, bodies redesigned for other environments.",
+      "context": "novum code \"Cyborgs and body modification\" (cyborgs-body-modification): its includes"
+    },
+    {
+      "key": "codebook.json::codes[9].excludes",
+      "en": "Transplants of living organs or limbs (use biological-alteration).",
+      "context": "novum code \"Cyborgs and body modification\" (cyborgs-body-modification): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[10].definition",
+      "en": "Lifespans radically extended, or death overcome.",
+      "context": "novum code \"Longevity and immortality\" (longevity-immortality): its definition"
+    },
+    {
+      "key": "codebook.json::codes[10].includes",
+      "en": "Life-extension treatments, rejuvenation, ageless people.",
+      "context": "novum code \"Longevity and immortality\" (longevity-immortality): its includes"
+    },
+    {
+      "key": "codebook.json::codes[10].excludes",
+      "en": "Survival through copies of the mind (use mind-uploading).",
+      "context": "novum code \"Longevity and immortality\" (longevity-immortality): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[11].definition",
+      "en": "Intelligent species or beings native to Earth, neither arriving from elsewhere nor made or altered by science.",
+      "context": "novum code \"Non-human intelligence of Earth\" (terrestrial-intelligence): its definition"
+    },
+    {
+      "key": "codebook.json::codes[11].includes",
+      "en": "Intelligent animals, surviving or hidden species that think, a non-human people sharing the planet with humans.",
+      "context": "novum code \"Non-human intelligence of Earth\" (terrestrial-intelligence): its includes"
+    },
+    {
+      "key": "codebook.json::codes[11].excludes",
+      "en": "Uplifted or engineered animals (use biological-alteration or genetic-engineering); beings from other worlds (use alien-contact or alien-invasion).",
+      "context": "novum code \"Non-human intelligence of Earth\" (terrestrial-intelligence): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[12].definition",
+      "en": "Journeys beyond Earth, by rocket, spaceship or any other means, as a central element.",
+      "context": "novum code \"Space travel\" (space-travel): its definition"
+    },
+    {
+      "key": "codebook.json::codes[12].includes",
+      "en": "Voyages to the Moon and planets, interstellar flight, relativistic travel.",
+      "context": "novum code \"Space travel\" (space-travel): its includes"
+    },
+    {
+      "key": "codebook.json::codes[12].excludes",
+      "en": "Space as a mere backdrop for another novum (code that novum instead).",
+      "context": "novum code \"Space travel\" (space-travel): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[13].definition",
+      "en": "Humans settling other worlds, orbital habitats or generation ships.",
+      "context": "novum code \"Space colonization\" (space-colonization): its definition"
+    },
+    {
+      "key": "codebook.json::codes[13].includes",
+      "en": "Colonies, terraforming, generation ships, life on Mars or in the asteroids.",
+      "context": "novum code \"Space colonization\" (space-colonization): its includes"
+    },
+    {
+      "key": "codebook.json::codes[14].definition",
+      "en": "Encounter with non-human intelligence, where understanding, communication or coexistence is at stake.",
+      "context": "novum code \"Alien contact\" (alien-contact): its definition"
+    },
+    {
+      "key": "codebook.json::codes[14].includes",
+      "en": "First contact, alien visitors, life among aliens, signals from elsewhere.",
+      "context": "novum code \"Alien contact\" (alien-contact): its includes"
+    },
+    {
+      "key": "codebook.json::codes[14].excludes",
+      "en": "Arrivals framed as conquest and war (use alien-invasion); intelligent species native to Earth (use terrestrial-intelligence).",
+      "context": "novum code \"Alien contact\" (alien-contact): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[15].definition",
+      "en": "Non-human beings arriving to conquer, replace or destroy.",
+      "context": "novum code \"Alien invasion\" (alien-invasion): its definition"
+    },
+    {
+      "key": "codebook.json::codes[15].includes",
+      "en": "Open invasion, infiltration, replacement of humans.",
+      "context": "novum code \"Alien invasion\" (alien-invasion): its includes"
+    },
+    {
+      "key": "codebook.json::codes[15].excludes",
+      "en": "Intelligent species native to Earth (use terrestrial-intelligence).",
+      "context": "novum code \"Alien invasion\" (alien-invasion): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[16].definition",
+      "en": "Societies that span many worlds, as the frame of the story.",
+      "context": "novum code \"Interstellar civilization\" (interstellar-civilization): its definition"
+    },
+    {
+      "key": "codebook.json::codes[16].includes",
+      "en": "Galactic empires, federations, interstellar trade and politics.",
+      "context": "novum code \"Interstellar civilization\" (interstellar-civilization): its includes"
+    },
+    {
+      "key": "codebook.json::codes[17].definition",
+      "en": "Vast constructed objects, or the traces of unknown or vanished makers, alien or not.",
+      "context": "novum code \"Artifacts and megastructures\" (artifacts-megastructures): its definition"
+    },
+    {
+      "key": "codebook.json::codes[17].includes",
+      "en": "Megastructures, derelict ships, relics of lost civilizations, zones left behind by visitors.",
+      "context": "novum code \"Artifacts and megastructures\" (artifacts-megastructures): its includes"
+    },
+    {
+      "key": "codebook.json::codes[18].definition",
+      "en": "Imagined planets, their environments and their life, explored as objects of speculation.",
+      "context": "novum code \"Alien worlds\" (alien-worlds): its definition"
+    },
+    {
+      "key": "codebook.json::codes[18].includes",
+      "en": "Planetary romance, xenobiology, the ecology of another world; invented secondary worlds with no place in our space or time, explored as objects of speculation with their species and ecology.",
+      "context": "novum code \"Alien worlds\" (alien-worlds): its includes"
+    },
+    {
+      "key": "codebook.json::codes[18].excludes",
+      "en": "Encounters with an alien intelligence (use alien-contact; code both when both matter).",
+      "context": "novum code \"Alien worlds\" (alien-worlds): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[19].definition",
+      "en": "Movement through time, or communication across it.",
+      "context": "novum code \"Time travel\" (time-travel): its definition"
+    },
+    {
+      "key": "codebook.json::codes[19].includes",
+      "en": "Time machines, involuntary displacement in time, messages to the past, time loops, devices that show the future or the past; the long sleep or suspended animation that carries a sleeper into the future.",
+      "context": "novum code \"Time travel\" (time-travel): its includes"
+    },
+    {
+      "key": "codebook.json::codes[20].definition",
+      "en": "History that diverged from ours at some point of change.",
+      "context": "novum code \"Alternate history\" (alternate-history): its definition"
+    },
+    {
+      "key": "codebook.json::codes[20].includes",
+      "en": "Counterfactual versions of a historical period even without a stated point of divergence, when no crossing between worlds is involved.",
+      "context": "novum code \"Alternate history\" (alternate-history): its includes"
+    },
+    {
+      "key": "codebook.json::codes[21].definition",
+      "en": "Other universes, dimensions or versions of reality that coexist with ours.",
+      "context": "novum code \"Parallel worlds and dimensions\" (parallel-worlds): its definition"
+    },
+    {
+      "key": "codebook.json::codes[21].includes",
+      "en": "Multiverses, higher dimensions, crossings between worlds.",
+      "context": "novum code \"Parallel worlds and dimensions\" (parallel-worlds): its includes"
+    },
+    {
+      "key": "codebook.json::codes[21].excludes",
+      "en": "A single divergent history with no crossing (use alternate-history).",
+      "context": "novum code \"Parallel worlds and dimensions\" (parallel-worlds): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[22].definition",
+      "en": "Settings in the very far future or across vast spans of time.",
+      "context": "novum code \"Deep time and the far future\" (deep-time): its definition"
+    },
+    {
+      "key": "codebook.json::codes[22].includes",
+      "en": "Dying earths, the end of humanity or of the universe, histories spanning millions of years.",
+      "context": "novum code \"Deep time and the far future\" (deep-time): its includes"
+    },
+    {
+      "key": "codebook.json::codes[23].definition",
+      "en": "Invented or extreme physics, astronomical events or cosmic scenarios that drive the story.",
+      "context": "novum code \"New physics and cosmic phenomena\" (new-physics): its definition"
+    },
+    {
+      "key": "codebook.json::codes[23].includes",
+      "en": "Altered physical laws, impossible materials, extreme planets and stars.",
+      "context": "novum code \"New physics and cosmic phenomena\" (new-physics): its includes"
+    },
+    {
+      "key": "codebook.json::codes[23].excludes",
+      "en": "Cosmic events whose role is to destroy (use natural-catastrophe).",
+      "context": "novum code \"New physics and cosmic phenomena\" (new-physics): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[24].definition",
+      "en": "An imagined social, political or economic order presented as the world of the story.",
+      "context": "novum code \"Alternative society\" (alternative-society): its definition"
+    },
+    {
+      "key": "codebook.json::codes[24].includes",
+      "en": "Utopias, dystopias, future states, societies built on one changed rule, invented cultures as thought experiments.",
+      "context": "novum code \"Alternative society\" (alternative-society): its includes"
+    },
+    {
+      "key": "codebook.json::codes[25].definition",
+      "en": "Technologies or sciences for predicting, shaping or controlling people and societies.",
+      "context": "novum code \"Social engineering\" (social-engineering): its definition"
+    },
+    {
+      "key": "codebook.json::codes[25].includes",
+      "en": "Surveillance, conditioning, mind control, eugenic policy, engineered drugs, sciences that forecast and steer history (such as psychohistory); technologies that shape emotion and mood, imposed or chosen.",
+      "context": "novum code \"Social engineering\" (social-engineering): its includes"
+    },
+    {
+      "key": "codebook.json::codes[25].excludes",
+      "en": "The society itself (use alternative-society; code both when both matter).",
+      "context": "novum code \"Social engineering\" (social-engineering): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[26].definition",
+      "en": "The war of the future and its weapons as a central speculative element.",
+      "context": "novum code \"Future war\" (future-war): its definition"
+    },
+    {
+      "key": "codebook.json::codes[26].includes",
+      "en": "Super-weapons, future wars between nations, interstellar war.",
+      "context": "novum code \"Future war\" (future-war): its includes"
+    },
+    {
+      "key": "codebook.json::codes[26].excludes",
+      "en": "Nuclear war and its aftermath (use nuclear-catastrophe); alien conquest (use alien-invasion).",
+      "context": "novum code \"Future war\" (future-war): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[27].definition",
+      "en": "Disaster from nature or the cosmos.",
+      "context": "novum code \"Natural and cosmic catastrophe\" (natural-catastrophe): its definition"
+    },
+    {
+      "key": "codebook.json::codes[27].includes",
+      "en": "Comets, floods, poison clouds, a changing sun, new ice ages.",
+      "context": "novum code \"Natural and cosmic catastrophe\" (natural-catastrophe): its includes"
+    },
+    {
+      "key": "codebook.json::codes[27].excludes",
+      "en": "Disasters caused by human technology (use nuclear-catastrophe, climate-change or ecological-crisis); disease (use pandemic).",
+      "context": "novum code \"Natural and cosmic catastrophe\" (natural-catastrophe): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[28].definition",
+      "en": "Atomic war, weapons or accidents, and their aftermath.",
+      "context": "novum code \"Nuclear catastrophe\" (nuclear-catastrophe): its definition"
+    },
+    {
+      "key": "codebook.json::codes[29].definition",
+      "en": "Human-caused change in the planet's climate, and its consequences.",
+      "context": "novum code \"Climate change\" (climate-change): its definition"
+    },
+    {
+      "key": "codebook.json::codes[29].includes",
+      "en": "The responses to it as well: mitigation, adaptation, geoengineering, climate politics.",
+      "context": "novum code \"Climate change\" (climate-change): its includes"
+    },
+    {
+      "key": "codebook.json::codes[29].excludes",
+      "en": "Climate changed by natural causes (use natural-catastrophe).",
+      "context": "novum code \"Climate change\" (climate-change): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[30].definition",
+      "en": "Human damage to the environment other than climate change.",
+      "context": "novum code \"Ecological crisis\" (ecological-crisis): its definition"
+    },
+    {
+      "key": "codebook.json::codes[30].includes",
+      "en": "Pollution, overpopulation, exhausted resources, mass extinction.",
+      "context": "novum code \"Ecological crisis\" (ecological-crisis): its includes"
+    },
+    {
+      "key": "codebook.json::codes[31].definition",
+      "en": "Disease spreading through a population, natural or engineered.",
+      "context": "novum code \"Pandemic\" (pandemic): its definition"
+    },
+    {
+      "key": "codebook.json::codes[32].definition",
+      "en": "Life after the fall of civilization, whatever caused it.",
+      "context": "novum code \"After the collapse\" (post-collapse): its definition"
+    },
+    {
+      "key": "codebook.json::codes[32].includes",
+      "en": "Survival, rebuilding, new societies among the ruins. Code the cause as well when the work shows it.",
+      "context": "novum code \"After the collapse\" (post-collapse): its includes"
+    },
+    {
+      "key": "codebook.json::codes[33].definition",
+      "en": "Mental or innate powers presented as natural or scientific.",
+      "context": "novum code \"Psychic powers\" (psi-powers): its definition"
+    },
+    {
+      "key": "codebook.json::codes[33].includes",
+      "en": "Telepathy, precognition, telekinesis, inborn powers over matter or energy.",
+      "context": "novum code \"Psychic powers\" (psi-powers): its includes"
+    },
+    {
+      "key": "codebook.json::codes[33].excludes",
+      "en": "Minds merged into one (use collective-minds).",
+      "context": "novum code \"Psychic powers\" (psi-powers): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[34].definition",
+      "en": "Uncharted or hidden regions of the Earth, explored as speculative territory.",
+      "context": "novum code \"Unexplored Earth\" (unexplored-earth): its definition"
+    },
+    {
+      "key": "codebook.json::codes[34].includes",
+      "en": "Ocean depths, polar wastes, the interior of the Earth, lost lands, hidden civilizations, surviving prehistoric worlds.",
+      "context": "novum code \"Unexplored Earth\" (unexplored-earth): its includes"
+    },
+    {
+      "key": "codebook.json::codes[35].definition",
+      "en": "Technologies that harness energy or reshape the environment and weather on purpose.",
+      "context": "novum code \"Environmental engineering\" (environmental-engineering): its definition"
+    },
+    {
+      "key": "codebook.json::codes[35].includes",
+      "en": "Solar and other new energy, weather control, large-scale engineering of the Earth itself.",
+      "context": "novum code \"Environmental engineering\" (environmental-engineering): its includes"
+    },
+    {
+      "key": "codebook.json::codes[35].excludes",
+      "en": "Remaking other worlds (use space-colonization); responses to climate change (use climate-change).",
+      "context": "novum code \"Environmental engineering\" (environmental-engineering): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[36].definition",
+      "en": "A single remarkable invention that drives the story.",
+      "context": "novum code \"Extraordinary invention\" (extraordinary-invention): its definition"
+    },
+    {
+      "key": "codebook.json::codes[36].includes",
+      "en": "Invisibility, flying machines or submarines ahead of their time, death rays.",
+      "context": "novum code \"Extraordinary invention\" (extraordinary-invention): its includes"
+    },
+    {
+      "key": "codebook.json::codes[36].excludes",
+      "en": "Use only for an invention no specific code covers. It may sit next to codes for other speculative elements of the work, never as a second code for the same element; Science as an institution or a programme of many inventions (use organized-science).",
+      "context": "novum code \"Extraordinary invention\" (extraordinary-invention): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[37].definition",
+      "en": "Science itself imagined as the speculative element: research institutions, programmes of discovery and invention, and the scientists who run them, when the work invents them rather than merely using them as background.",
+      "context": "novum code \"Organized science\" (organized-science): its definition"
+    },
+    {
+      "key": "codebook.json::codes[37].includes",
+      "en": "Academies and colleges of research, catalogues of anticipated inventions, the projector or mad scientist as a type, a society remade by science as a whole.",
+      "context": "novum code \"Organized science\" (organized-science): its includes"
+    },
+    {
+      "key": "codebook.json::codes[37].excludes",
+      "en": "A single invention that drives the story (use extraordinary-invention or the specific code); the ethics of research (use the question scientific-responsibility).",
+      "context": "novum code \"Organized science\" (organized-science): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[38].definition",
+      "en": "What makes someone a particular self, and the same self over time.",
+      "context": "question code \"Identity\" (identity): its definition"
+    },
+    {
+      "key": "codebook.json::codes[38].includes",
+      "en": "Doubles, divided selves, continuity of the self, multiple bodies or copies.",
+      "context": "question code \"Identity\" (identity): its includes"
+    },
+    {
+      "key": "codebook.json::codes[38].excludes",
+      "en": "Collective belonging to a nation, people or faith (use nation-nationalism, displacement-exile, race-racism or religion-faith); the nature of humankind (use human-nature).",
+      "context": "question code \"Identity\" (identity): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[39].definition",
+      "en": "What awareness is, and who or what has it.",
+      "context": "question code \"Consciousness\" (consciousness): its definition"
+    },
+    {
+      "key": "codebook.json::codes[40].definition",
+      "en": "How memory makes and unmakes people and societies.",
+      "context": "question code \"Memory\" (memory): its definition"
+    },
+    {
+      "key": "codebook.json::codes[40].includes",
+      "en": "Erased or implanted memories, collective memory, remembrance and forgetting.",
+      "context": "question code \"Memory\" (memory): its includes"
+    },
+    {
+      "key": "codebook.json::codes[41].definition",
+      "en": "Death, finitude, and what to make of them.",
+      "context": "question code \"Mortality\" (mortality): its definition"
+    },
+    {
+      "key": "codebook.json::codes[42].definition",
+      "en": "Living in a body: bodily autonomy, disability, transformation, the body as a site of control.",
+      "context": "question code \"Embodiment\" (embodiment): its definition"
+    },
+    {
+      "key": "codebook.json::codes[42].includes",
+      "en": "Physical and cognitive or intellectual disability alike.",
+      "context": "question code \"Embodiment\" (embodiment): its includes"
+    },
+    {
+      "key": "codebook.json::codes[43].definition",
+      "en": "Where the line between human and non-human runs, and who counts as a person.",
+      "context": "question code \"Personhood\" (personhood): its definition"
+    },
+    {
+      "key": "codebook.json::codes[43].excludes",
+      "en": "The nature and worth of humankind as such (use human-nature).",
+      "context": "question code \"Personhood\" (personhood): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[44].definition",
+      "en": "What humans are by nature: rational, corrupt or perfectible; the beast within, and good and evil in the species.",
+      "context": "question code \"Human nature\" (human-nature): its definition"
+    },
+    {
+      "key": "codebook.json::codes[44].includes",
+      "en": "Misanthropy and human pride, moral evil, the morally divided self, humankind judged from a non-human vantage.",
+      "context": "question code \"Human nature\" (human-nature): its includes"
+    },
+    {
+      "key": "codebook.json::codes[44].excludes",
+      "en": "Who counts as a person (use personhood); what makes a particular self (use identity).",
+      "context": "question code \"Human nature\" (human-nature): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[45].definition",
+      "en": "Facing the radically different: fear, prejudice, understanding or kinship.",
+      "context": "question code \"Otherness\" (otherness): its definition"
+    },
+    {
+      "key": "codebook.json::codes[46].definition",
+      "en": "How language shapes thought, and whether different minds can communicate at all.",
+      "context": "question code \"Language and communication\" (language-communication): its definition"
+    },
+    {
+      "key": "codebook.json::codes[47].definition",
+      "en": "The capacity to feel for others, its limits, and what tests it.",
+      "context": "question code \"Empathy\" (empathy): its definition"
+    },
+    {
+      "key": "codebook.json::codes[48].definition",
+      "en": "Concentrated political power and its abuse.",
+      "context": "question code \"State power\" (state-power): its definition"
+    },
+    {
+      "key": "codebook.json::codes[48].includes",
+      "en": "Totalitarianism, authoritarian states, theocracies, police states; bureaucracy and administrative indifference to individuals.",
+      "context": "question code \"State power\" (state-power): its includes"
+    },
+    {
+      "key": "codebook.json::codes[49].definition",
+      "en": "The freedom of the individual against conditioning, surveillance, censorship or social pressure.",
+      "context": "question code \"Freedom and control\" (freedom-control): its definition"
+    },
+    {
+      "key": "codebook.json::codes[49].includes",
+      "en": "Totalizing ideologies and systems of thought that reorder how people see the world.",
+      "context": "question code \"Freedom and control\" (freedom-control): its includes"
+    },
+    {
+      "key": "codebook.json::codes[49].excludes",
+      "en": "The structure of the state itself (use state-power; code both when both matter).",
+      "context": "question code \"Freedom and control\" (freedom-control): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[50].definition",
+      "en": "Rebellion and revolution, and how change against power happens.",
+      "context": "question code \"Resistance and revolution\" (resistance-revolution): its definition"
+    },
+    {
+      "key": "codebook.json::codes[51].definition",
+      "en": "Class division, exploitation, and unequal access to the future.",
+      "context": "question code \"Inequality and class\" (inequality-class): its definition"
+    },
+    {
+      "key": "codebook.json::codes[52].definition",
+      "en": "Markets, corporations and commodification as the forces that rule lives.",
+      "context": "question code \"Corporate power\" (corporate-power): its definition"
+    },
+    {
+      "key": "codebook.json::codes[53].definition",
+      "en": "Conquest, empire and colonial domination, of other peoples or of other worlds.",
+      "context": "question code \"Colonialism and empire\" (colonialism-empire): its definition"
+    },
+    {
+      "key": "codebook.json::codes[54].definition",
+      "en": "War, militarism, and the ethics of violence.",
+      "context": "question code \"War and violence\" (war-violence): its definition"
+    },
+    {
+      "key": "codebook.json::codes[55].definition",
+      "en": "Crime, guilt, punishment and revenge: who is to blame, and what justice demands.",
+      "context": "question code \"Justice and vengeance\" (justice-vengeance): its definition"
+    },
+    {
+      "key": "codebook.json::codes[56].definition",
+      "en": "Mass media, spectacle, advertising and consumer culture.",
+      "context": "question code \"Media and consumerism\" (media-consumerism): its definition"
+    },
+    {
+      "key": "codebook.json::codes[56].includes",
+      "en": "Philistinism: petty-bourgeois taste, mores and conformity.",
+      "context": "question code \"Media and consumerism\" (media-consumerism): its includes"
+    },
+    {
+      "key": "codebook.json::codes[57].definition",
+      "en": "What a good society would be: utopian designs, their costs, and their critics.",
+      "context": "question code \"The good society\" (good-society): its definition"
+    },
+    {
+      "key": "codebook.json::codes[57].includes",
+      "en": "The city and its architecture as the form of a social order.",
+      "context": "question code \"The good society\" (good-society): its includes"
+    },
+    {
+      "key": "codebook.json::codes[58].definition",
+      "en": "How societies organize and govern a collective response to a crisis: institutions, cooperation, policy.",
+      "context": "question code \"Collective response\" (collective-response): its definition"
+    },
+    {
+      "key": "codebook.json::codes[58].includes",
+      "en": "Public trust in science and expertise, when a warning contradicts what people see.",
+      "context": "question code \"Collective response\" (collective-response): its includes"
+    },
+    {
+      "key": "codebook.json::codes[58].excludes",
+      "en": "The abuse of concentrated power (use state-power); designs for an ideal society (use good-society).",
+      "context": "question code \"Collective response\" (collective-response): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[59].definition",
+      "en": "Isolation, and the loss of connection or meaning in modern and technological life.",
+      "context": "question code \"Alienation\" (alienation): its definition"
+    },
+    {
+      "key": "codebook.json::codes[60].definition",
+      "en": "Work and labour, and what becomes of them and of workers when machines do the work.",
+      "context": "question code \"Labour and automation\" (labor-automation): its definition"
+    },
+    {
+      "key": "codebook.json::codes[61].definition",
+      "en": "Heroes, messiahs and charismatic leaders, and what following them costs.",
+      "context": "question code \"Heroism and leadership\" (heroism-leadership): its definition"
+    },
+    {
+      "key": "codebook.json::codes[61].includes",
+      "en": "The cult of the hero, messianic figures, the responsibility of leaders and of their followers.",
+      "context": "question code \"Heroism and leadership\" (heroism-leadership): its includes"
+    },
+    {
+      "key": "codebook.json::codes[61].excludes",
+      "en": "The power of a state as such (use state-power); faith and religious institutions (use religion-faith; code both when both matter).",
+      "context": "question code \"Heroism and leadership\" (heroism-leadership): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[62].definition",
+      "en": "Gender roles and sexuality, and how they are constructed.",
+      "context": "question code \"Gender and sexuality\" (gender-sexuality): its definition"
+    },
+    {
+      "key": "codebook.json::codes[63].definition",
+      "en": "Race, racism and racial hierarchies, including allegories of them.",
+      "context": "question code \"Race and racism\" (race-racism): its definition"
+    },
+    {
+      "key": "codebook.json::codes[63].includes",
+      "en": "Works that criticise racial hierarchies and works that endorse them: the code records the question, not the work's answer.",
+      "context": "question code \"Race and racism\" (race-racism): its includes"
+    },
+    {
+      "key": "codebook.json::codes[64].definition",
+      "en": "Faith, religion, the sacred, and religious institutions.",
+      "context": "question code \"Religion and faith\" (religion-faith): its definition"
+    },
+    {
+      "key": "codebook.json::codes[65].definition",
+      "en": "Parenthood, reproduction, kinship and the family.",
+      "context": "question code \"Family and reproduction\" (family-reproduction): its definition"
+    },
+    {
+      "key": "codebook.json::codes[65].excludes",
+      "en": "Childhood and coming of age as such (use childhood-youth).",
+      "context": "question code \"Family and reproduction\" (family-reproduction): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[66].definition",
+      "en": "Romantic love, desire and intimacy, and what the speculative premise does to them.",
+      "context": "question code \"Love and desire\" (love-desire): its definition"
+    },
+    {
+      "key": "codebook.json::codes[67].definition",
+      "en": "Homeland, exile, migration, refugees and diaspora: belonging to a place, and losing it.",
+      "context": "question code \"Displacement and exile\" (displacement-exile): its definition"
+    },
+    {
+      "key": "codebook.json::codes[68].definition",
+      "en": "Nationhood, national character and national rivalry: patriotism, nationalism and national decline.",
+      "context": "question code \"Nation and nationalism\" (nation-nationalism): its definition"
+    },
+    {
+      "key": "codebook.json::codes[68].includes",
+      "en": "Invasion fears and national unpreparedness, national self-criticism, satire of a nation's supposed character.",
+      "context": "question code \"Nation and nationalism\" (nation-nationalism): its includes"
+    },
+    {
+      "key": "codebook.json::codes[68].excludes",
+      "en": "Conquest and rule of other peoples (use colonialism-empire); the war itself (use war-violence; code both when both matter).",
+      "context": "question code \"Nation and nationalism\" (nation-nationalism): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[69].definition",
+      "en": "Childhood, adolescence and coming of age, and what the speculative premise does to them.",
+      "context": "question code \"Childhood and youth\" (childhood-youth): its definition"
+    },
+    {
+      "key": "codebook.json::codes[69].includes",
+      "en": "Education and upbringing, the use and exploitation of children, the passage to adulthood.",
+      "context": "question code \"Childhood and youth\" (childhood-youth): its includes"
+    },
+    {
+      "key": "codebook.json::codes[69].excludes",
+      "en": "Parenthood, kinship and the family as such (use family-reproduction).",
+      "context": "question code \"Childhood and youth\" (childhood-youth): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[70].definition",
+      "en": "The ethics of research and invention: what makers and scientists owe for what their work does.",
+      "context": "question code \"Scientific responsibility\" (scientific-responsibility): its definition"
+    },
+    {
+      "key": "codebook.json::codes[70].includes",
+      "en": "Creators facing what their research or invention has done; experiments on living beings; the choice to pursue or withhold a discovery; the safeguards and rules built into created beings, and how they fail (machine ethics).",
+      "context": "question code \"Scientific responsibility\" (scientific-responsibility): its includes"
+    },
+    {
+      "key": "codebook.json::codes[70].excludes",
+      "en": "General faith in or fear of technology (use technology-progress); science misused by states or markets (use state-power or corporate-power).",
+      "context": "question code \"Scientific responsibility\" (scientific-responsibility): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[71].definition",
+      "en": "What cannot be known or understood: an unknowable universe, the failures of science.",
+      "context": "question code \"Limits of knowledge\" (limits-of-knowledge): its definition"
+    },
+    {
+      "key": "codebook.json::codes[72].definition",
+      "en": "What is real, and how anyone can tell: illusion, simulation, unreliable perception.",
+      "context": "question code \"Reality and illusion\" (reality-illusion): its definition"
+    },
+    {
+      "key": "codebook.json::codes[72].includes",
+      "en": "Lies, hoaxes and unreliable accounts: whether testimony and travellers' tales can be believed.",
+      "context": "question code \"Reality and illusion\" (reality-illusion): its includes"
+    },
+    {
+      "key": "codebook.json::codes[73].definition",
+      "en": "Faith in progress and its critique: whether technology, science or social and moral reform make human life better.",
+      "context": "question code \"Technology and progress\" (technology-progress): its definition"
+    },
+    {
+      "key": "codebook.json::codes[73].includes",
+      "en": "The idea of progress in general, technological, moral or social.",
+      "context": "question code \"Technology and progress\" (technology-progress): its includes"
+    },
+    {
+      "key": "codebook.json::codes[74].definition",
+      "en": "Fate, prediction and choice: whether the future can be known, or changed.",
+      "context": "question code \"Determinism and free will\" (determinism-free-will): its definition"
+    },
+    {
+      "key": "codebook.json::codes[75].definition",
+      "en": "Humanity's place and meaning in a vast or indifferent universe.",
+      "context": "question code \"Cosmic meaning\" (cosmic-meaning): its definition"
+    },
+    {
+      "key": "codebook.json::codes[76].definition",
+      "en": "The pursuit and the wonder of discovery: exploration, and scientific inquiry for its own sake.",
+      "context": "question code \"Discovery and wonder\" (discovery-wonder): its definition"
+    },
+    {
+      "key": "codebook.json::codes[76].excludes",
+      "en": "What cannot be known (use limits-of-knowledge).",
+      "context": "question code \"Discovery and wonder\" (discovery-wonder): its excludes"
+    },
+    {
+      "key": "codebook.json::codes[77].definition",
+      "en": "Art, storytelling and culture: what stories, books and art do, and what becomes of them.",
+      "context": "question code \"Art and culture\" (art-culture): its definition"
+    },
+    {
+      "key": "codebook.json::codes[77].includes",
+      "en": "Authorship, storytelling about stories, metafiction, the survival or destruction of art and books; myth and legend, and their retelling through a speculative frame.",
+      "context": "question code \"Art and culture\" (art-culture): its includes"
+    },
+    {
+      "key": "codebook.json::codes[78].definition",
+      "en": "Humanity's relationship with nature and ecosystems.",
+      "context": "question code \"Ecology and nature\" (ecology-nature): its definition"
+    },
+    {
+      "key": "codebook.json::codes[79].definition",
+      "en": "Staying alive against hostile environments, scarcity or catastrophe.",
+      "context": "question code \"Survival\" (survival): its definition"
+    },
+    {
+      "key": "codebook.json::codes[80].definition",
+      "en": "The evolution of humanity or of life, past or future: origins and survivals, degeneration, successors, transcendence, the posthuman.",
+      "context": "question code \"Evolution and transcendence\" (evolution-transcendence): its definition"
+    },
+    {
+      "key": "codebook.json::codes[80].includes",
+      "en": "Humanity's evolutionary past and the antiquity of life, surviving prehistoric species and missing links, reversion and degeneration.",
+      "context": "question code \"Evolution and transcendence\" (evolution-transcendence): its includes"
+    },
+    {
+      "key": "codebook.json::codes[81].definition",
+      "en": "The course of history, and the rise and fall of civilizations.",
+      "context": "question code \"History and civilization\" (history-civilization): its definition"
+    }
+  ]
+}

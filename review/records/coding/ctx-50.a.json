@@ -1,0 +1,207 @@
+{
+  "coder": "ctx-50 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "way-station",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "alienation", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Enoch's life among alien travellers, kept ageless inside his way station, is the core; Lucy's psychic gift, which lets her wield the Talisman, was a fourth candidate (psi-powers) left out for the three-code limit. Alienation is central: a lonely keeper cut off from humanity for a century. Novum +1 and horizon +1 rather than +2: the outlook is gentle and hopeful (SFE), and Earth is promised a place among the galaxy's civilizations, but only after Enoch kills a fugitive and with war on Earth still forecast."
+    },
+    {
+      "id": "nova-express",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "alien-invasion", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "language-communication", "weight": 3 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "media-consumerism", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "embodiment", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 doubt: the corpus has it in, but a fold-in cut-up text that uses the Nova Mob and Nova Police as metaphors for control (SFE: sf metaphors put into 'luridly exemplary perspective') reads to me as a literary fable borrowing sf devices, hence boundary fabulation; the reviewer decides. The novum is control of people through words and images by viral 'galactic gangsters' who have taken over the planet; the pulp invasion is turned into an allegory of addiction, media and the state, hence subverts. The sources do not give the ending, so horizon 0."
+    },
+    {
+      "id": "dr-bloodmoney",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "psi-powers", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "survival", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "collective-response", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "How a Marin County community gets along after a nuclear war, among mutants and clever animals, with Hoppy's psychokinesis and Bill's telepathy as the psi element. Human-nature from Dick's afterword (Wikipedia): Hoppy 'epitomizes the monster in us', and it is his power that is evil; scientific-responsibility from Bluthgeld's guilt for the test and the war. Society between -1 and 0: the community is self-governing and decent but fragile and violent at the edges, so 0; novum -1 rather than -2 because the ruined world is shown as livable. Horizon +1: Hoppy falls and Walt begins to recover."
+    },
+    {
+      "id": "neutron-star",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "new-physics", "mode": "develops" },
+        { "code": "alien-contact", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "A hard-sf puzzle: the unknown force near neutron star BVS-1 turns out to be tidal, and Shaeffer survives by reasoning it out. Mode develops rather than originates: Bly and Gunn credit it as the first sf story with a neutron star, but extreme gravity as a story puzzle was established (Mission of Gravity). The Puppeteers' ignorance of tides, which reveals their moonless homeworld, is the alien-contact element; General Products' hull warranty and the extortion carry corporate-power. Novum +1 rather than +2: physics is a puzzle to enjoy but nearly kills the pilot."
+    },
+    {
+      "id": "the-dream-master",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "embodiment", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "No code covers a technology that lets one person enter and shape another's mind or dreams (Zelazny's neuroparticipant therapy). Simulated-reality is the nearest, since the shaped dream worlds are constructed realities that end by trapping Render (SFE calls it Virtual Reality); psi-powers is natural rather than technological, and networks-cyberspace and collective-minds do not fit. Proposal: widen simulated-reality, or social-engineering, to include machine-mediated entry into another mind, or add a code for mind-linking technology."
+      ],
+      "notes": "Eileen's blindness and her hunger for sight carry embodiment; Render's self is overrun by hers (identity). Society 0: the overcrowded, comfortable but strained future is background. Horizon between -2 and -1: SFE says Render ends 'terrifyingly trapped' in a psychic cul-de-sac, a tragic counter-myth, but the closing scenes rest on SFE alone (Wikipedia's plot stops before the ending), so -1."
+    },
+    {
+      "id": "i-have-no-mouth-and-i-must-scream",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "artificial-intelligence", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "human-nature", "weight": 1 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "consciousness", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "AM, the merged war computers grown sentient, wipes out humanity in a nuclear war and keeps five people immortal to torture: the AI as god-like tormentor, hence develops. Embodiment is central: the body is AM's instrument of torment, ending with Ted turned into a mouthless blob. Society -2 because what remains of humanity is a single torture chamber; all three axes at -2, with Ted's mercy killings the only human act left."
+    },
+    {
+      "id": "the-white-mountains",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alien-invasion", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "resistance-revolution", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The conquest is already over: alien Masters in Tripods rule a pastoral, medieval humanity through Caps, implants fitted at fourteen that make people docile (social-engineering, not cyborgs, since the implant's point is control). Childhood-youth is central because Capping is the rite of passage the boys flee. Horizon +1: this first volume ends with the boys reaching the free resistance in the Alps, with the Masters' rule intact."
+    },
+    {
+      "id": "time-considered-as-a-helix-of-semi-precious-stones",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "art-culture", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "language-communication", "weight": 1 },
+        { "code": "gender-sexuality", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Readings are thin (SFE gives only Delany's New Wave framing of cultural speculation), so the coding rests on the plot and on reviewers found by search: a future solar-system underworld with its public Singers and monthly-changing password, policed by Special Services' holographic information storage that tracks criminals whose status changes fast. Identity is central through HCE's shifting aliases; gender-sexuality at 1 for one reviewer's reading of a pre-Stonewall gay underground. The ending is open (Arty declares a rivalry that may end in friendship), so all axes 0."
+    },
+    {
+      "id": "a-maze-of-death",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "simulated-reality", "mode": "develops" },
+        { "code": "space-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "reality-illusion", "weight": 3 },
+        { "code": "mortality", "weight": 2 },
+        { "code": "alienation", "weight": 2 },
+        { "code": "survival", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The colony world of Delmak-O is one of a cycle of computer-generated simulations built from the crew's theology, while their ship is stranded around a dead star. Gate 1 doubt: the Intercessor, the simulation's god, appears to act beyond the simulation when he takes Morley to be reborn, a supernatural touch at the end, but the premise rests on the simulation, so in. Horizon between -2 and -1: SFE calls it bleak and poisoned and the others restart the cycle, but Morley's rebirth is a faint grace, so -1."
+    },
+    {
+      "id": "a-time-of-changes",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "collective-minds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "identity", "weight": 3 },
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "empathy", "weight": 2 },
+        { "code": "love-desire", "weight": 2 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "language-communication", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [
+        "A drug that temporarily merges two minds (the Sumaran drug of A Time of Changes) falls between collective-minds, which requires a merged awareness and excludes individuals who stay separate, psi-powers, which covers innate powers, and biological-alteration, which lists 'drugs that remake the body or mind'. Proposal: state in collective-minds whether a temporary, drug-induced merging of two people counts, and point drug-induced telepathy to one code."
+      ],
+      "notes": "Borthan's Covenant makes selfhood a cardinal sin (SFE), so saying 'I' is taboo; the Sumaran drug that merges minds is coded collective-minds (the nearest; see proposal). Society between -2 and -1: an Anthem-like taboo on the self, enforced by custom and religion rather than by a total state, so -1. Novum +1: the book follows Kinnall's conversion to 'selfbaring', though Halum walks to her death after taking the drug. The ending is left open (whether his movement survives him), so horizon 0."
+    }
+  ]
+}

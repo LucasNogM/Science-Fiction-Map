@@ -1,0 +1,26 @@
+{
+  "id": "a-record-of-nonchalant",
+  "identity": {
+    "checked": ["year", "authors", "format"],
+    "corrections": [
+      { "field": "titles.main", "corpus": "のんしゃらん記録", "found": "のん・しゃらん記録", "source": { "label": "Wikipedia (ja), \"佐藤春夫\"", "url": "https://ja.wikipedia.org/wiki/佐藤春夫" }, "note": "Orthographic variant only: the Japanese Wikipedia writes the title with a middle dot. The SFE romanizes it 'Nonchalant Kiroku'." }
+    ]
+  },
+  "venue": "magazine",
+  "firstPublication": "Published in the general-interest magazine Kaizō in 1929 (issue not given in the sources read).",
+  "firstEdition": null,
+  "authors": [
+    { "id": "haruo-sato", "name": "Haruo Satō", "nameOriginal": "佐藤春夫", "born": 1892, "died": 1964, "country": "JP", "gender": "man" }
+  ],
+  "awards": [],
+  "synopsis": "In a Japanese city of the twenty-ninth century, built thirty storeys above and thirty below the ground, most people live underground in coffin-like capsules, fed on gas instead of food, while propaganda broadcasts urge them to volunteer for schemes that relieve overpopulation. A teenager who longs to see life on the surface agrees to be turned into a rose. Potted and set above ground, he sees the surface world for a short while, until his flowerpot is accidentally dropped from a ledge.",
+  "readings": "The SFE says Satō is remembered in sf terms for 'an early experiment in Dystopia' and files the story under Cities, Underground, Keeps and Overpopulation: a vision of an overcrowded, regimented future in which people are reduced to capsule-dwellers and the escape to the surface is brief and ends in accident.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Satō Haruo\"", "url": "https://sf-encyclopedia.com/entry/sato_haruo", "note": "Calls the story 'Nonchalant Kiroku' ('An Account of Nonchalant'), 1929 Kaizō; plot to the falling flowerpot." },
+    { "label": "Wikipedia (ja), \"佐藤春夫\"", "url": "https://ja.wikipedia.org/wiki/佐藤春夫", "note": "Lists 'のん・しゃらん記録' (1929, 改造) among his works; birth and death." }
+  ],
+  "coverCandidate": null,
+  "relationLeads": [],
+  "confidence": "medium",
+  "notes": "Year (1929) and venue (Kaizō) agree in the SFE and the Japanese Wikipedia author article; there is no Japanese Wikipedia article for the story itself (404), so the author article was used. Neither source gives the issue month. English title not confirmed: the SFE glosses the title as 'An Account of Nonchalant'; the corpus 'A Record of Nonchalant' is presumably the title of Angela Yiu's translation, which these sources do not mention. The SFE's dystopia sentence is not tied to the story by name in its text as fetched, but the story is its only sf work described. Synopsis: the setting, the gas diet, the propaganda, the rose and the dropped flowerpot are all from the SFE; whether the fall kills the rose-boy is not stated. Format: a short story in a magazine; firstEdition null (no book of its own; later reprinted in collections such as the Chikuma edition named by the screening). Awards: none; the SFADB has no page for a 1929 Japanese story and was not consulted. Cover: no Kaizō 1929 cover found on Commons (search 改造 1929), and the issue month is unknown, so coverCandidate is null. Satō was born in Shingū, Wakayama, on 9 April 1892 and died in Tokyo on 6 May 1964 (SFE and Japanese Wikipedia agree)."
+}

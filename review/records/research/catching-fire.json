@@ -1,0 +1,51 @@
+{
+  "id": "catching-fire",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "Published in hardcover as Catching Fire by Scholastic Press, New York, on 1 September 2009 (moved up from 8 September at booksellers' request), with a first printing of 350,000 copies and a cover illustrated by Tim O'Brien; second volume of The Hunger Games trilogy.",
+  "firstEdition": { "publisher": "Scholastic Press", "place": "New York", "year": 2009 },
+  "authors": [
+    { "id": "suzanne-collins", "name": "Suzanne Collins", "nameOriginal": null, "born": 1962, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "Golden Duck Award", "category": "Hal Clement Award (Young Adult)", "year": 2010, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Suzanne Collins", "url": "https://www.sfadb.com/Suzanne_Collins" } },
+    { "award": "Locus Award", "category": "Young Adult Novel", "year": 2010, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Suzanne Collins", "url": "https://www.sfadb.com/Suzanne_Collins" }, "note": "4th place." },
+    { "award": "Geffen Award", "category": "Translated SF Book", "year": 2012, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Suzanne Collins", "url": "https://www.sfadb.com/Suzanne_Collins" }, "note": "Israeli award, for the Hebrew translation; sfadb's category is 'sf book'." }
+  ],
+  "synopsis": "Six months after their double victory, Katniss Everdeen and Peeta Mellark are back in District 12 when President Snow warns Katniss that her defiance has sparked unrest: she must convince Panem that her love for Peeta is real, or her family and Gale will die. On the Victory Tour an old man in District 11 salutes her and is executed, and Peeta's televised proposal does not appease Snow. At home, harsher Peacekeepers flog Gale for poaching, and refugees from District 8 tell Katniss of uprisings and of a District 13 that may survive underground. Snow announces the 75th Games, with tributes drawn from past victors: Katniss must return, and Peeta volunteers in Haymitch's place. Her stylist Cinna, who dressed her as a mockingjay, is beaten and dragged away. In a clock-shaped arena of timed hazards, Katniss and Peeta ally with Finnick, Mags, Johanna, Beetee and Wiress; Katniss fires an arrow that carries Beetee's lightning into the force field and brings it down. She wakes aboard a hovercraft bound for District 13: Haymitch and the Gamemaker Plutarch Heavensbee planned her rescue as the rebellion's symbol, Peeta and Johanna are prisoners of the Capitol, and District 12 has been destroyed.",
+  "readings": "The SFE reads the trilogy as a 'traditional Young Adult sf narrative' that 'dramatizes the conflict between Dystopia and the adolescents in its grip', set in a climate-ruined Panem ruled by top-down utopianism and a television reality show; this second volume is the heroine's 'costly escape from bondage'. Reviewers and Wikipedia stress survival, authoritarianism, rebellion, the media's power over public feeling, and the balance between relying on others and standing alone: Margo Dill notes that Katniss and Peeta 'are definitely interdependent' while more Peacekeepers are sent to crush the districts' hope. Gabrielle Zevin (New York Times) found 'a sequel that improves upon the first book'; Jennifer Reese (Entertainment Weekly) saw 'little distinction between the two thinly imagined guys'. Its outlook is dystopian, turning from survival in the arena to the first stirrings of revolt.",
+  "contentSources": [
+    { "label": "The Encyclopedia of Science Fiction, entry \"Collins, Suzanne\"", "url": "https://sf-encyclopedia.com/entry/collins_suzanne" },
+    { "label": "Wikipedia (en), \"Catching Fire\"", "url": "https://en.wikipedia.org/wiki/Catching_Fire", "note": "Publication, plot and ending, themes (Margo Dill, Booklist) and reviews (Gabrielle Zevin, Rollie Welch, Jennifer Reese, Publishers Weekly)." }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:Catching_Fire_(Suzanne_Collins_novel_-_cover_art).jpg",
+    "edition": "Scholastic Press, New York, 2009, hardcover, cover illustration by Tim O'Brien",
+    "isFirstEdition": true,
+    "notes": "Non-free file on the English Wikipedia (fair use, 257 x 388 px), captioned 'North American first edition cover' in the infobox; its source is a Barnes & Noble image for EAN 9780439023498, the 2009 Scholastic Press hardcover. The file page credits no artist; the infobox names Tim O'Brien. Not on Commons: license would be citation."
+  },
+  "relationLeads": [
+    {
+      "work": "The Hunger Games (Suzanne Collins, 2008)",
+      "corpusId": "the-hunger-games",
+      "type": "continuation",
+      "direction": "earlier",
+      "quote": "The sequence for which Collins has become best known ... comprising The Hunger Games (2008), Catching Fire (2009) and Mockingjay (2010)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Collins, Suzanne\"", "url": "https://sf-encyclopedia.com/entry/collins_suzanne" }
+    },
+    {
+      "work": "Mockingjay (Suzanne Collins, 2010)",
+      "corpusId": "mockingjay",
+      "type": "continuation",
+      "direction": "later",
+      "quote": "The sequence for which Collins has become best known ... comprising The Hunger Games (2008), Catching Fire (2009) and Mockingjay (2010)",
+      "source": { "label": "The Encyclopedia of Science Fiction, entry \"Collins, Suzanne\"", "url": "https://sf-encyclopedia.com/entry/collins_suzanne" }
+    }
+  ],
+  "confidence": "high",
+  "notes": "Year, author, publisher and format agree in the SFE (New York: Scholastic Press, 2009) and the English Wikipedia (Scholastic, 1 September 2009). Wikipedia's honours for the volume (Time, People and Publishers Weekly best-of-2009 lists) are lists, not awards, and are left out. The SFE's statements on the myth of Theseus and the Minotaur and on Spartacus concern the trilogy as a whole and are already a lead in the first volume's record; not repeated here. Author born in Hartford, Connecticut, 10 August 1962 (SFE)."
+}

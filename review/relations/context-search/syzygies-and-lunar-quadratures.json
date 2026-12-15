@@ -1,0 +1,60 @@
+{
+  "work": "syzygies-and-lunar-quadratures",
+  "relations": [
+    {
+      "source": "micromegas",
+      "target": "syzygies-and-lunar-quadratures",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Rivas's epistolary account of a flying vessel's voyage to the Moon, written around 1775, draws on Voltaire's philosophical cosmic voyage. Wikipedia, citing Trujillo Muñoz (2000), lists Micromégas among the European lunar narratives that 'evidently influenced' Rivas. The claim covers a list of works and is not argued in detail.",
+      "sources": [
+        { "label": "Wikipedia (en): Manuel Antonio de Rivas", "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "'Rivas was evidently influenced by European narratives of lunar exploration', listing eight works ending with Voltaire's Micromégas, footnoted to Trujillo Muñoz, Biografías del futuro (2000), p. 28." },
+        { "label": "Wikipedia (es): Manuel Antonio de Rivas", "url": "https://es.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "Same list: 'Rivas estaba evidentemente influenciado por las historias europeas de exploración lunar', citing Dziubinskyj (2003) and Trujillo Muñoz (2000)." }
+      ]
+    },
+    {
+      "source": "the-states-and-empires-of-the-moon",
+      "target": "syzygies-and-lunar-quadratures",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Rivas's flight of a Frenchman to the Moon and his satirical, heterodox lunar debate draw on Cyrano's comic lunar voyage. Wikipedia, citing Dziubinskyj (2003, Science Fiction Studies) and Trujillo Muñoz (2000), names Cyrano's Voyage to the Moon among the narratives that 'evidently influenced' Rivas.",
+      "sources": [
+        { "label": "Wikipedia (en): Manuel Antonio de Rivas", "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "Lists 'The Voyage to the Moon' by Cyrano de Bergerac among the European lunar narratives that evidently influenced Rivas." },
+        { "label": "Wikipedia (es): Manuel Antonio de Rivas", "url": "https://es.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "Lists 'Viaje a la luna de Cyrano de Bergerac' in the same sentence." }
+      ]
+    },
+    {
+      "source": "a-true-story",
+      "target": "syzygies-and-lunar-quadratures",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Rivas's lunar voyage draws on the oldest model of the genre, Lucian's fantastic voyage to the Moon. Wikipedia, citing Dziubinskyj (2003) and Trujillo Muñoz (2000), opens its list of narratives that 'evidently influenced' Rivas with Lucian's True History. This is a list-level claim, not a detailed argument.",
+      "sources": [
+        { "label": "Wikipedia (en): Manuel Antonio de Rivas", "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "Lists Lucian's 'True History' first among the European lunar narratives that evidently influenced Rivas." },
+        { "label": "Wikipedia (es): Manuel Antonio de Rivas", "url": "https://es.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "'la Historia verdadera de Luciano de Samósata' in the same list." }
+      ]
+    },
+    {
+      "source": "somnium",
+      "target": "syzygies-and-lunar-quadratures",
+      "type": "influence",
+      "evidence": "documented",
+      "strength": 1,
+      "description": "Rivas's astronomically framed lunar voyage, which voices Newtonian and Copernican views, draws on Kepler's scientific dream-voyage to the Moon. Wikipedia, citing Dziubinskyj (2003) and Trujillo Muñoz (2000), names the Somnium among the narratives that 'evidently influenced' Rivas.",
+      "sources": [
+        { "label": "Wikipedia (en): Manuel Antonio de Rivas", "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "Lists Kepler's 'Somnium' among the European lunar narratives that evidently influenced Rivas." },
+        { "label": "Wikipedia (es): Manuel Antonio de Rivas", "url": "https://es.wikipedia.org/wiki/Manuel_Antonio_de_Rivas", "note": "'el Somnium de Johannes Kepler' in the same list." }
+      ]
+    }
+  ],
+  "searched": [
+    { "label": "Wikipedia (es): Sizigias y cuadraturas lunares (HTTP 404, no article)", "url": "https://es.wikipedia.org/wiki/Sizigias_y_cuadraturas_lunares" },
+    { "label": "Wikipedia (es): Manuel Antonio de Rivas", "url": "https://es.wikipedia.org/wiki/Manuel_Antonio_de_Rivas" },
+    { "label": "Wikipedia (en): Manuel Antonio de Rivas", "url": "https://en.wikipedia.org/wiki/Manuel_Antonio_de_Rivas" },
+    { "label": "Web search: Dziubinskyj Birth of Science Fiction in Spanish America Rivas", "url": "https://www.google.com/search?q=Dziubinskyj+%22Birth+of+Science+Fiction+in+Spanish+America%22+Rivas+Sizigias" }
+  ],
+  "notes": "All four relations rest on one Wikipedia sentence, in both the English and the Spanish article, listing eight works that 'evidently influenced' Rivas. It is footnoted to Dziubinskyj, 'The Birth of Science Fiction in Spanish America', Science Fiction Studies 30.1 (2003), and to Trujillo Muñoz (2000); the article text was not available to verify. Also on the list: Godwin's The Man in the Moone (already recorded) and Bacon's New Atlantis (in the index, left out for the four-relation limit and because it is not a lunar voyage). Not in the index: John Wilkins, The Discovery of a World in the Moone (1638); Fontenelle, Entretiens sur la pluralité des mondes (1686); Tobias Swinden, An Enquiry into the Nature and Place of Hell (1714), the source of Dutalón's theory that hell lies in the Sun. The index year (1994) is the first edition; the text dates from about 1775. SFE not consulted (fetch limit)."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "who-fears-death",
+  "identity": {
+    "checked": ["year", "authors", "titles.main", "format"],
+    "corrections": []
+  },
+  "venue": "book",
+  "firstPublication": "First published as Who Fears Death by DAW Books (then part of Penguin), New York, on 1 June 2010, in hardcover, with cover art by Greg Ruth.",
+  "firstEdition": { "publisher": "DAW Books", "place": "New York", "year": 2010 },
+  "authors": [
+    { "id": "nnedi-okorafor", "name": "Nnedi Okorafor", "nameOriginal": null, "born": 1974, "died": null, "country": "US", "gender": "woman" }
+  ],
+  "awards": [
+    { "award": "World Fantasy Award", "category": "Novel", "year": 2011, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" } },
+    { "award": "Nebula Award", "category": "Novel", "year": 2011, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" } },
+    { "award": "Locus Award", "category": "Fantasy Novel", "year": 2011, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "5th place." },
+    { "award": "James Tiptree Jr. Award", "category": "Honor list", "year": 2011, "result": "finalist", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "Honor list, recorded as finalist." },
+    { "award": "Carl Brandon Kindred Award", "category": null, "year": 2012, "result": "winner", "source": { "label": "The Science Fiction Awards Database, Nnedi Okorafor", "url": "https://www.sfadb.com/Nnedi_Okorafor" }, "note": "sfadb dates it 2012; Wikipedia calls it the 2010 Kindred Award (the year of the works considered)." }
+  ],
+  "synopsis": "In a post-apocalyptic Africa where the light-skinned Nuru persecute the dark-skinned Okeke, Onyesonwu, whose name means 'who fears death', tells her story to a journalist while awaiting execution. Conceived when the Nuru sorcerer Daib raped her Okeke mother, she grows up shunned as Ewu, discovers powers of shape-shifting and passage into the spirit 'wilderness', and wins training from the sorcerer Aro. A prophecy names her as the one who will rewrite the Great Book that sanctions the Okeke's oppression. With her lover Mwita and three friends she crosses the desert to Daib's city; Daib kills Mwita, she rewrites the Book in Nsibidi script and is captured. An epilogue reports her stoned to death; an alternative ending has her escape in dragon form toward Mwita.",
+  "readings": "Wikipedia's account stresses race and ethnicity, female genital cutting against cultural tradition, and rape as a weapon of genocide, drawn partly from Emily Wax's reporting on Darfur; the Washington Post found it 'both wondrously magical and terribly realistic', and Okorafor defended it as a critique of cutting as 'control and suppression of women'.",
+  "contentSources": [
+    { "label": "Wikipedia, \"Who Fears Death\"", "url": "https://en.wikipedia.org/wiki/Who_Fears_Death" }
+  ],
+  "coverCandidate": {
+    "kind": "cover",
+    "filePage": "https://en.wikipedia.org/wiki/File:WhoFearsDeathbook.jpg",
+    "edition": "DAW Books, New York, 2010 (edition inferred)",
+    "isFirstEdition": true,
+    "notes": "English Wikipedia infobox; non-free file from nnedi.com described only as 'The cover art for Who Fears Death', dated 2010 in its rationale. The infobox credits the cover to Greg Ruth, the DAW first-edition artist, so it is probably the first-edition cover, but the file page names no edition."
+  },
+  "relationLeads": [],
+  "confidence": "high",
+  "notes": "SFE kept answering HTTP 429, so the author's dates come from the English Wikipedia article 'Nnedi Okorafor' (born Cincinnati, 8 April 1974; Nigerian-American, calls herself 'Naijamerican'). The Wikipedia infobox gives the novel's country as Nigeria, which is its setting's region, not its place of publication (DAW, New York). Wikipedia also lists a Prix Imaginales for best foreign novel, without a year, for the French translation; not in sfadb and not recorded here. A TIME list of the 100 best fantasy books is a reference list, left out."
+}

@@ -1,0 +1,91 @@
+{
+  "coder": "ctx-double-5 b",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "virtue-and-vice-in-the-middle-time",
+      "gate1": "boundary",
+      "boundaryKind": "other",
+      "novum": [{ "code": "deep-time", "mode": "develops" }],
+      "questions": [
+        { "code": "art-culture", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Boundary 'other': an inverted frame, a far-future writer's frame around a realist 1970s Aarhus crime-and-love story on the Monte Cristo pattern (fabulation is a close alternative). The sources do not describe the future society or give the ending, so society and horizon stay at 0."
+    },
+    {
+      "id": "ukiut-300-ngornerat",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "alternative-society", "mode": "conventional" }],
+      "questions": [
+        { "code": "colonialism-empire", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "good-society", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "A future-Greenland utopia of 2021 in the established anticipation form, hence conventional. Society and novum +1 rather than +2 (conservative: thriving and modern, but traditional culture barely survives). The sources give neither the crime plot nor the ending, so horizon 0."
+    },
+    {
+      "id": "the-land-ironclads",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [{ "code": "future-war", "mode": "develops" }],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than originates: it extends the existing future-war tale into mechanised war won by engineers, and its tank 'prophecy' is partly legend. Novum 0, between Wells's cool admiration for the engineers' efficiency and the slaughter of the riflemen."
+    },
+    {
+      "id": "anthem",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "post-collapse", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "identity", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "language-communication", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "love-desire", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Develops the collectivist dystopia by abolishing the word 'I' itself. Horizon +1 rather than +2 (conservative): the escaped couple's plan to restore the individual is exultant, but the collectivist order still stands."
+    },
+    {
+      "id": "the-weapon-shops-of-isher",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "longevity-immortality", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "state-power", "weight": 3 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "heroism-leadership", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "justice-vengeance", "weight": 1 },
+        { "code": "war-violence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Main novum is the Isher empire balanced by the inviolable Weapon Shops (the right to arms as freedom); the time-pendulum and the immortal Hedrock are secondary. Society -1 (a corrupt, finance-bound empire, but checked); novum +1 rather than +2 (conservative) for the admiringly presented Shops; horizon +1 as Cayle thwarts the Empress, though McAllister's fate is left open in the source read."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "coder": "ctx-11 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "surface-tension",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "space-colonization", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "discovery-wonder", "weight": 3 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "survival", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Mode develops rather than originates: the term pantropy was coined for The Seedling Stars (1957) and the story reworks 'Sunken Universe' (1942); a reviewer may prefer originates for the adapted-colonist idea. Horizon +1 rather than +2 by the conservative rule, although the breakthrough into the next 'world' ends the story on a triumphant note; space-colonization is coded because pantropy is colonization by adapting people instead of worlds."
+    },
+    {
+      "id": "children-of-the-atom",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "childhood-youth", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Radiation-born child geniuses are mutant humans (biological-alteration); the atomic-plant accident is backstory and not coded. Mode develops: the SFE says the book avoids the pulp formula of super-children destined to rule, which could be argued as subverts; otherness held at 2 though the fear of persecution is close to central."
+    },
+    {
+      "id": "second-variety",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "robots-androids", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -2, "horizon": -2, "ambivalent": false },
+      "proposals": [],
+      "notes": "Scientific-responsibility in its machine-ethics sense: the claws were built to spare UN soldiers and their new varieties get round that safeguard; the war is a nuclear war, so nuclear-catastrophe rather than future-war. Horizon -2 because the machines replace their makers and doom the Moon Base; the closing sight of machines arming against each other is bitter irony, not hope (-1 is the alternative reading)."
+    },
+    {
+      "id": "the-midas-plague",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "satirizes" },
+        { "code": "robots-androids", "mode": "satirizes" }
+      ],
+      "questions": [
+        { "code": "media-consumerism", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "labor-automation", "weight": 2 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The SFE's 'Comic Inferno': a society of compulsory consumption mocked rather than mourned, so society -1 rather than -2. Horizon +1 because the story ends happily when the Ration Board adopts Morey's consuming robots, but the fix is ironic and leaves the system intact (0 is arguable)."
+    },
+    {
+      "id": "the-long-tomorrow",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "post-collapse", "mode": "develops" },
+        { "code": "nuclear-catastrophe", "mode": "conventional" },
+        { "code": "organized-science", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "religion-faith", "weight": 2 },
+        { "code": "childhood-youth", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Organized-science stands for Bartorstown, the hidden research enclave that keeps nuclear power and a computer working on a defence against atomic weapons; the rural anti-technology America is rendered warmly but shown stoning, whipping and burning a town, hence society -1. Novum -1 weighs the remembered war and Len's horror at nuclear power against the novel's cautious endorsement of recovering science, which shows in the horizon."
+    },
+    {
+      "id": "the-death-of-grass",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "pandemic", "mode": "develops" },
+        { "code": "post-collapse", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "human-nature", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "war-violence", "weight": 1 },
+        { "code": "state-power", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -2, "horizon": -1, "ambivalent": false },
+      "proposals": [
+        "The Chung-Li virus kills grasses and cereals, not people: pandemic is the nearest code because natural-catastrophe excludes disease, but neither definition says whether crop blights and plant diseases count. Pandemic could add 'disease of crops or livestock that threatens a population' to its includes, or natural-catastrophe could take blights explicitly."
+      ],
+      "notes": "Society -2 because the work is about England breaking down (a government ready to bomb its own cities, lawless roads) rather than about an ordinary society; -1 is the conservative alternative. Horizon -1: the group survives in the valley, but only by murder and with Custance hardened into its master, the SFE's Cain-and-Abel ending."
+    },
+    {
+      "id": "the-shrinking-man",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "embodiment", "weight": 3 },
+        { "code": "survival", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "cosmic-meaning", "weight": 2 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Gate 1 in although Pringle listed it among modern fantasy: the shrinking has a stated pseudo-scientific cause (insecticide plus radioactive mist). Gender-sexuality follows Jancovich's reading of 1950s masculinity; cosmic-meaning carries the ending, where Carey finds that nature has endless levels and goes on into the smaller world (horizon +1)."
+    },
+    {
+      "id": "the-big-time",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "time-travel", "mode": "develops" },
+        { "code": "future-war", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "determinism-free-will", "weight": 2 },
+        { "code": "resistance-revolution", "weight": 1 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "The Change War rewrites history, so time-travel is the main code and future-war records the war itself; resistance-revolution is Bruce's attempt to make the patrol quit the war. Horizon 0 rather than -1 by the conservative rule: the bomb is defused and the war goes on, but the closing talk frames it as the universe's next evolutionary stage."
+    },
+    {
+      "id": "dorsai",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "future-war", "mode": "develops" },
+        { "code": "interstellar-civilization", "mode": "conventional" },
+        { "code": "biological-alteration", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "heroism-leadership", "weight": 3 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "evolution-transcendence", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Biological-alteration covers Donal as an emergent 'intuitive superman' and the divergent splinter cultures; psi-powers is a possible alternative for the power he strikes William with. Novum +1 and horizon +1 are the conservative values for a novel that celebrates its superhuman commander and ends with him uniting the worlds (+2 on both is arguable)."
+    },
+    {
+      "id": "venus-plus-x",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "gender-sexuality", "weight": 3 },
+        { "code": "good-society", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "religion-faith", "weight": 1 },
+        { "code": "family-reproduction", "weight": 1 }
+      ],
+      "stance": { "society": 1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Ledom is close to a traditional utopia (SFE) but its androgyny rests on surgery after birth and the ending argues for and against it, so society +1 rather than +2; not marked ambivalent because the work leans towards Ledom. Horizon +1: Ledom survives behind its shield while fallout from humanity's war rains down; the staged time travel and the memories placed in Quesbu are plot twists, not coded."
+    }
+  ]
+}

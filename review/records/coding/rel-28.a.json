@@ -1,0 +1,191 @@
+{
+  "coder": "rel-28 a",
+  "codebookVersion": "2.0",
+  "works": [
+    {
+      "id": "darwins-radio",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "pandemic", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "evolution-transcendence", "weight": 3 },
+        { "code": "family-reproduction", "weight": 2 },
+        { "code": "collective-response", "weight": 2 },
+        { "code": "discovery-wonder", "weight": 2 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Pandemic is coded subverts because the novel takes the plague-thriller form and turns the 'menacing Other of plague' into speciation (Gevers). Society -1 for the hysterical establishment, botched quarantines and preventive massacres abroad; 0 is defensible since it is the reader's own society under strain. Novum +1 rather than +2 because the SFE notes the sequence's melancholy."
+    },
+    {
+      "id": "the-separation",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "history-civilization", "weight": 3 },
+        { "code": "reality-illusion", "weight": 2 },
+        { "code": "war-violence", "weight": 2 },
+        { "code": "identity", "weight": 2 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Parallel-worlds is added because characters 'cross back and forth between these separate realities' (infinity plus review), so strictly the codebook's crossing rule could make it the main code; alternate-history stays first as the SFE, the Sidewise nomination and the corpus frame it. Alternate-history could also be read as subverts (no settled divergence, contradictory documents). The novel deliberately refuses to judge the 1941 peace; ambivalent left false because the opposition is between histories rather than between readings of the work's attitude."
+    },
+    {
+      "id": "air",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "networks-cyberspace", "mode": "develops" },
+        { "code": "mind-uploading", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "technology-progress", "weight": 3 },
+        { "code": "inequality-class", "weight": 2 },
+        { "code": "gender-sexuality", "weight": 2 },
+        { "code": "memory", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 1 },
+        { "code": "identity", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "colonialism-empire covers conquest and colonial domination but not cultural imperialism, cultural appropriation or economic globalization reaching the periphery, which Melzack makes central to Air (and which also runs through The Windup Girl and The Dervish House). Proposal: widen colonialism-empire to include cultural imperialism and neo-colonial globalization, or add a question code such as 'globalization-modernization' (traditional communities transformed by global markets and new technology)."
+      ],
+      "notes": "Mind-uploading records Mrs Tung's mind and memories carried inside Mae after the failed test of Air. Inequality-class reflects the original title's 'have not / have' digital divide. Novum 0: the network is inevitable, disastrous at first and empowering later ('ambivalent but humane'), so neither threat nor promise; +1 is defensible. Ryman's own 'Mundane fantasy' label and Mae's quasi-miraculous pregnancy are not enough to move it to a boundary case."
+    },
+    {
+      "id": "in-war-times",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "parallel-worlds", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "time-travel", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "war-violence", "weight": 3 },
+        { "code": "human-nature", "weight": 2 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "technology-progress", "weight": 2 },
+        { "code": "art-culture", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 1, "horizon": 1, "ambivalent": false },
+      "proposals": [],
+      "notes": "The SFE files it as Alternate History, but the device opens 'different time streams' from which Wink and warnings cross back (Kincaid), so parallel-worlds is coded instead of alternate-history; social-engineering is the device meant to end war by acting on the mind, and time-travel is the daughter's trip to 1963. Parallel-worlds as develops is generous given Kincaid's view that the idea is 'grafted on'. Jazz is weight 1: central for the SFE, peripheral for Kincaid."
+    },
+    {
+      "id": "the-city-and-the-city",
+      "gate1": "boundary",
+      "boundaryKind": "mystery",
+      "novum": [
+        { "code": "alternative-society", "mode": "develops" },
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "parallel-worlds", "mode": "subverts" }
+      ],
+      "questions": [
+        { "code": "freedom-control", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "justice-vengeance", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "otherness", "weight": 1 }
+      ],
+      "stance": { "society": -1, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternative-society is the crosshatched cities built on one rule (unseeing); social-engineering is the childhood conditioning and Breach's enforcement. Parallel-worlds as subverts is a judgement call: the novel invites a two-worlds or hidden-third-city reading (Orciny) and then grounds the separation entirely in perception and politics; a reviewer may drop it. Horizon -1 for the melancholy ending (case solved, justice not done, Borlú cannot go home); 0 is defensible."
+    },
+    {
+      "id": "the-windup-girl",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "genetic-engineering", "mode": "develops" },
+        { "code": "ecological-crisis", "mode": "develops" },
+        { "code": "climate-change", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "corporate-power", "weight": 3 },
+        { "code": "personhood", "weight": 2 },
+        { "code": "colonialism-empire", "weight": 2 },
+        { "code": "ecology-nature", "weight": 2 },
+        { "code": "state-power", "weight": 1 },
+        { "code": "evolution-transcendence", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": -1, "horizon": -1, "ambivalent": false },
+      "proposals": [],
+      "notes": "Genetic-engineering covers the windups, the engineered crop plagues and the calorie companies' patented seed; ecological-crisis the post-oil calorie economy. Personhood could be a second weight 3 (Emiko is the title figure) but is kept at 2. Novum -1 rather than -2: corporate biotech is the instrument of devastation, yet Gibbons's offer to make the New People fertile presents engineered life as a future; evolution-transcendence 1 records that successor theme."
+    },
+    {
+      "id": "the-dervish-house",
+      "gate1": "in",
+      "boundaryKind": null,
+      "novum": [
+        { "code": "social-engineering", "mode": "develops" },
+        { "code": "robots-androids", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "religion-faith", "weight": 3 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "freedom-control", "weight": 2 },
+        { "code": "history-civilization", "weight": 1 },
+        { "code": "corporate-power", "weight": 1 },
+        { "code": "determinism-free-will", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": 0, "horizon": 1, "ambivalent": false },
+      "proposals": [
+        "No novum code covers nanotechnology, the pervasive speculative element of The Dervish House (the nanopowder vector of the hallucinogen, the nanotech boom and Leyla's cousins' start-up, Can's shape-changing swarm robot) and of many works since the 1980s. Coded here as social-engineering (the hallucinogen that manufactures religious visions) and robots-androids (Can's BitBot). Proposal: a novum code 'nanotechnology' (molecular machines, nanotech manufacturing and medicine, swarms), excluding uses where another code names the point (mind control, engineered plagues)."
+      ],
+      "notes": "Social-engineering is the nanotech hallucinogen meant to induce mass religious visions, plus Georgios's think tank that forecasts terror plots (determinism-free-will 1). Nation-nationalism follows Keen: Turkey's place in Europe, the 1980 coup and the army's role. Novum 0: the plot's threat is averted and the nanotech society is treated with curiosity rather than alarm; -1 would weigh the hallucinogen plot alone."
+    },
+    {
+      "id": "annihilation",
+      "gate1": "boundary",
+      "boundaryKind": "weird",
+      "novum": [
+        { "code": "alien-contact", "mode": "develops" },
+        { "code": "biological-alteration", "mode": "develops" },
+        { "code": "artifacts-megastructures", "mode": "develops" }
+      ],
+      "questions": [
+        { "code": "ecology-nature", "weight": 3 },
+        { "code": "limits-of-knowledge", "weight": 3 },
+        { "code": "otherness", "weight": 2 },
+        { "code": "identity", "weight": 2 },
+        { "code": "reality-illusion", "weight": 1 },
+        { "code": "alienation", "weight": 1 }
+      ],
+      "stance": { "society": 0, "novum": -1, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alien-contact for the unknowable intelligence of Area X and the Crawler (its origin is left unexplained in this volume); biological-alteration for the assimilating mutation of life, the biologist's 'brightening' included; artifacts-megastructures for the tower and Area X as a Zone (SFE). Ambivalent was considered (Area X both annihilates and heals, and Ulstein reads the monstrous as kin) but left false; novum -1 records the uneasy, not alarmed, attitude."
+    },
+    {
+      "id": "the-underground-railroad",
+      "gate1": "boundary",
+      "boundaryKind": "fabulation",
+      "novum": [
+        { "code": "alternate-history", "mode": "develops" },
+        { "code": "extraordinary-invention", "mode": "develops" },
+        { "code": "social-engineering", "mode": "conventional" }
+      ],
+      "questions": [
+        { "code": "race-racism", "weight": 3 },
+        { "code": "history-civilization", "weight": 2 },
+        { "code": "nation-nationalism", "weight": 2 },
+        { "code": "state-power", "weight": 2 },
+        { "code": "family-reproduction", "weight": 1 },
+        { "code": "scientific-responsibility", "weight": 1 }
+      ],
+      "stance": { "society": -2, "novum": 0, "horizon": 0, "ambivalent": false },
+      "proposals": [],
+      "notes": "Alternate-history for the counterfactual antebellum states (no point of divergence); extraordinary-invention for the literal subterranean railway, the fantastic hinge no other code covers; social-engineering (conventional) for South Carolina's sterilization and syphilis-study programme. Nation-nationalism records the national self-criticism of the 'self-exculpating Dream of America' (SFE). Horizon 0: Cora's escape west is a guarded hope against a bleak national picture, between -1 and +1."
+    }
+  ]
+}
