@@ -1,5 +1,7 @@
 # Science Fiction Map
 
+**Open the live map:** [Science Fiction Map](https://lucasnogm.github.io/Science-Fiction-Map/)
+
 **Contents**
 
 <!-- toc -->
